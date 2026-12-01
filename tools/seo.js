@@ -60,7 +60,7 @@ function loadCatalog() {
 // Pages that are neither a game nor its rules or history page: their own
 // title and description keys (seo_title_<name>, seo_desc_<name>).
 const OTHER_PAGES = ["index", "about", "games", "guide", "devices", "impressum", "datenschutz", "stats", "history", "calm", "press", "school",
-  "games-new", "games-popular", "games-cards", "games-kids", "games-strategy", "games-race", "games-puzzles", "games-party", "games-favorites"];
+  "games-new", "games-popular", "games-cards", "games-kids", "games-strategy", "games-race", "games-puzzles", "games-party", "games-favorites", "support"];
 
 function isStub(html, file) {
   return /http-equiv="refresh"/i.test(html) || /^google[0-9a-f]+\.html$/.test(file);
@@ -255,9 +255,12 @@ function main() {
     }
     updatePage(file, spec, LANGUAGE_ORDER);
   });
-  sitemap(pages, LANGUAGE_ORDER);
+  // Pages marked noindex (support.html: only used inside the store apps)
+  // stay out of the sitemap.
+  const listed = pages.filter((f) => !/<meta name="robots" content="noindex">/.test(fs.readFileSync(path.join(ROOT, f), "utf8")));
+  sitemap(listed, LANGUAGE_ORDER);
   updateGameCount(en, catalog.length);
-  console.log("seo: " + pages.length + " pages, sitemap with " + pages.length + " addresses, " + catalog.length + " games");
+  console.log("seo: " + pages.length + " pages, sitemap with " + listed.length + " addresses, " + catalog.length + " games");
   problems.forEach((p) => console.log("  problem: " + p));
   process.exit(problems.length ? 1 : 0);
 }

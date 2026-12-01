@@ -100,3 +100,12 @@ const Theme = (function () {
 })();
 
 if (typeof window !== "undefined") window.Theme = Theme;
+
+// Store apps (task 241): the app build sets window.PAPERGAMES_STORE = 1
+// before the page loads; only then is the purchase code loaded (store.js
+// with its placeholder connection store-bridge.js). The website never sets
+// it, loads nothing more and shows no purchase button.
+if (typeof window !== "undefined" && window.PAPERGAMES_STORE === 1 && !window.PGStore &&
+    typeof document !== "undefined" && document.readyState === "loading") {
+  document.write('<script src="store-bridge.js"><\/script><script src="store.js"><\/script>');
+}

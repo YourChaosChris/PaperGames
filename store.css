@@ -1,0 +1,118 @@
+/* store.css (task 241): only loaded by store.js in the store apps
+   (window.PAPERGAMES_STORE = 1), never on the website. Black on white,
+   no grey areas, no animation. */
+
+/* Website-only parts (PayPal donation link and its privacy note, "nothing
+   to buy") are hidden in the store apps, like in the iOS wrapper. */
+:root.pg-store .web-only {
+  display: none !important;
+}
+
+/* Extra card backs of the supporter pack, for every game that draws a
+   hidden card with one of these classes. */
+:root[data-pg-back="dots"] .pc-card-back,
+:root[data-pg-back="dots"] .klondike-card-back,
+:root[data-pg-back="dots"] .spider-card-back,
+:root[data-pg-back="dots"] .pyramidsolitaire-card-back,
+:root[data-pg-back="dots"] .maumau-stock,
+:root[data-pg-back="dots"] .pairs-card-down {
+  background: radial-gradient(circle, var(--border) 1.6px, #fff 2.2px) 0 0 / 8px 8px;
+}
+
+:root[data-pg-back="check"] .pc-card-back,
+:root[data-pg-back="check"] .klondike-card-back,
+:root[data-pg-back="check"] .spider-card-back,
+:root[data-pg-back="check"] .pyramidsolitaire-card-back,
+:root[data-pg-back="check"] .maumau-stock,
+:root[data-pg-back="check"] .pairs-card-down {
+  background:
+    repeating-linear-gradient(45deg, transparent, transparent 5px, var(--border) 5px, var(--border) 6px),
+    repeating-linear-gradient(-45deg, #fff, #fff 5px, var(--border) 5px, var(--border) 6px);
+}
+
+:root[data-pg-back="waves"] .pc-card-back,
+:root[data-pg-back="waves"] .klondike-card-back,
+:root[data-pg-back="waves"] .spider-card-back,
+:root[data-pg-back="waves"] .pyramidsolitaire-card-back,
+:root[data-pg-back="waves"] .maumau-stock,
+:root[data-pg-back="waves"] .pairs-card-down {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='8'%3E%3Cpath d='M0 4 Q4 0 8 4 T16 4' fill='none' stroke='%23111' stroke-width='1.4'/%3E%3C/svg%3E") 0 0 / 16px 8px #fff;
+}
+
+.store-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.5rem 0 1rem;
+}
+
+.store-buttons button,
+.store-restore {
+  min-height: 44px;
+  max-width: 100%;
+  white-space: normal;
+}
+
+.store-extras {
+  margin: 0.3rem 0 0.6rem;
+  padding-inline-start: 1.4rem;
+}
+
+.store-owned,
+.store-badge {
+  border: 2px solid var(--border);
+  padding: 0.4rem 0.6rem;
+  font-weight: bold;
+}
+
+.store-badge {
+  display: inline-block;
+}
+
+.store-extras-settings label {
+  display: block;
+}
+
+.store-extras-settings select {
+  min-height: 44px;
+  max-width: 100%;
+  margin: 0.3rem 0.5rem 0.3rem 0;
+}
+
+.store-back-sample {
+  display: inline-block;
+  vertical-align: middle;
+  width: 44px;
+  height: 62px;
+  border: 2px solid var(--border);
+}
+
+.store-quillwild {
+  margin-top: 1.5rem;
+  font-size: 0.95rem;
+}
+
+.store-hint {
+  border: 2px solid var(--border);
+  padding: 0.5rem 0.7rem;
+  margin: 0 0 1rem;
+  background: #fff;
+}
+
+.store-hint p {
+  margin: 0.2rem 0;
+}
+
+.store-hint-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.store-hint-actions a,
+.store-hint-close {
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+}

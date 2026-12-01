@@ -104,6 +104,15 @@ first install, so every game keeps working offline afterwards,
 including ones that have never been opened. The home page shows
 whether that has finished.
 
+Tips and the supporter pack (store apps only, task 241): every purchase goes
+through `store.js` and nowhere else in the code; `store-bridge.js` is the
+placeholder that the app build later replaces with the in-app purchase
+plugin. Both are only loaded when the app sets `window.PAPERGAMES_STORE = 1`
+before the page loads (the store build switch); the website never sets it
+and shows no purchase button or hint. The supporter pack holds extras only
+(card backs, a letters motif for Pairs, a badge on the stats page); no game,
+level, hint or feature is ever locked.
+
 ## Requirements
 
 PaperGames needs a current browser. There is no build step and there are

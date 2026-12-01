@@ -347,6 +347,8 @@ const SettingsMenu = (function () {
     wireAiPacing(overlay);
     wireRandomStart(overlay);
     wireUpdate(overlay);
+    // Store apps only (task 241): a "Support" link; store.js decides.
+    if (window.PGStore && typeof PGStore.decorateSettings === "function") PGStore.decorateSettings(overlay);
 
     // Populates the freshly-inserted .lang-switch <select> and translates
     // every data-i18n/data-i18n-attr element just added above - both are

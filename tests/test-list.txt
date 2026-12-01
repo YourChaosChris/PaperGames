@@ -169,3 +169,5 @@
 45 update-once.js
 8 kindle-confirm.js
 8 grid-lines.js
+1 store-core.js
+12 store-ui.js

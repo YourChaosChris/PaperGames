@@ -13,6 +13,12 @@
 
 const RELEASE_NOTES = [
   {
+    version: "v310",
+    date: "2026-12-01",
+    key: "release_v310",
+    text: "Behind the scenes: preparations for the coming PaperGames apps. The website stays exactly as it is."
+  },
+  {
     version: "v309",
     date: "2026-11-28",
     key: "release_v309",
