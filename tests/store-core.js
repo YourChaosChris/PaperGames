@@ -108,8 +108,14 @@ async function main() {
   // add its link, high-contrast.js only loads store.js in the store build).
   const allowed = { "store.js": 1, "store-bridge.js": 1, "settings-menu.js": 1, "high-contrast.js": 1 };
   const users = fs.readdirSync(ROOT).filter((f) => /\.(js|html)$/.test(f) && !allowed[f])
-    .filter((f) => /PGStore|PGStoreBridge|isSupporter|PAPERGAMES_STORE/.test(fs.readFileSync(path.join(ROOT, f), "utf8")));
+    .filter((f) => /PGStoreBridge|isSupporter|PGStore\.(buy|restore|prices|hintDue|noteFinished)/.test(fs.readFileSync(path.join(ROOT, f), "utf8")));
   check("no other file uses the store: " + users.join(", "), users.length === 0);
+  // The store switch itself (task 248: hidden games, no online chess, store
+  // texts) is read only by these files.
+  const switchOk = { "app.js": 1, "game-switcher.js": 1, "games-catalog.js": 1, "i18n.js": 1, "lichess-api.js": 1 };
+  const switchUsers = fs.readdirSync(ROOT).filter((f) => /\.(js|html)$/.test(f) && !allowed[f] && !switchOk[f])
+    .filter((f) => /PGStore|PAPERGAMES_STORE/.test(fs.readFileSync(path.join(ROOT, f), "utf8")));
+  check("store switch only in the known files: " + switchUsers.join(", "), switchUsers.length === 0);
   const settings = fs.readFileSync(path.join(ROOT, "settings-menu.js"), "utf8").match(/PGStore\.[a-zA-Z]+/g) || [];
   check("settings-menu.js only calls decorateSettings: " + settings, settings.every((m) => m === "PGStore.decorateSettings"));
 

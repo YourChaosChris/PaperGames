@@ -1511,3 +1511,10 @@ GAMES_CATALOG.forEach((game) => {
   if (game.kids === true) game.keywords.push(...SEARCH_TERMS.kids);
   if (/two players|local 2-player|two-player/i.test(game.descText)) game.keywords.push(...SEARCH_TERMS.two);
 });
+
+// Store apps (task 248): games that are not in the apps yet leave the
+// catalog (home page, categories, search, related games); the list itself
+// is PGStore.HIDDEN_GAMES in store.js.
+if (typeof window !== "undefined" && window.PGStore && window.PGStore.isHidden) {
+  for (let i = GAMES_CATALOG.length - 1; i >= 0; i--) if (window.PGStore.isHidden(GAMES_CATALOG[i].slug)) GAMES_CATALOG.splice(i, 1);
+}

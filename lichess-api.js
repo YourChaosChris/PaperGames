@@ -17,6 +17,10 @@ const LichessApi = (function () {
   }
 
   function authHeaders() {
+    // Store apps (task 248): no online chess, no data to other servers.
+    if (typeof window !== "undefined" && window.PAPERGAMES_STORE === 1) {
+      throw new Error("Online chess is not part of the app.");
+    }
     const auth = (typeof window !== "undefined" && window.LichessAuth && typeof window.LichessAuth.getAccessToken === "function")
       ? window.LichessAuth
       : null;

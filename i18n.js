@@ -319,6 +319,7 @@ const STRINGS = {
     home_surprise_button: "Surprise me",
     home_languages: "Available in 12 languages",
     home_play_desc: "Local 2-player, vs. the built-in engine, or online via Lichess.",
+    home_play_desc_store: "Local 2-player or against the built-in engine.",
     home_guide_desc: "Get it onto your e-reader and keep it working offline.",
     home_about_desc: "Why this exists, and how to say thanks.",
     home_stats_desc: "See your win/loss record against the computer, for every game.",
@@ -440,6 +441,7 @@ const STRINGS = {
     home_history_title: "Curious where these games come from?",
     home_history_desc: "Read every game's origin story, from ancient Egypt to last decade - no browsing, just history.",
     home_chess_desc: "The classic game. Local 2-player, vs. the built-in engine, or online via Lichess.",
+    home_chess_desc_store: "The classic game. Local 2-player or against the built-in engine.",
     home_go_desc: "The ancient territory game. Local 2-player or vs. the built-in engine, three board sizes, three difficulty levels.",
     home_checkers_desc: "The classic jump-and-capture game. Local 2-player or vs. the built-in engine, three difficulty levels.",
     home_ur_desc: "A 4,600-year-old race game rediscovered from ancient Mesopotamia. Local 2-player or vs. the built-in engine, with rosette squares and capture-by-landing.",
@@ -640,6 +642,7 @@ const STRINGS = {
     guide_intro: "Three ways to get PaperGames onto an e-reader, roughly from easiest to most manual.",
     guide_web_title: "1. Just open it in the browser",
     guide_web_body: "There's nothing to download and nothing to install. Open this same web address in your e-reader's browser and bookmark it. After the first visit, PaperGames caches itself for offline use automatically - close the WiFi and it keeps working. Storing it can take a minute or two; keep the page open until then. The home page shows when it's done (\"Ready offline\"). The only exception is Chess's online Lichess mode, which needs an actual connection; every other game here is offline-only and unaffected.",
+    guide_web_body_store: "There's nothing to download and nothing to install. Open this same web address in your e-reader's browser and bookmark it. After the first visit, PaperGames caches itself for offline use automatically - close the WiFi and it keeps working. Storing it can take a minute or two; keep the page open until then. The home page shows when it's done (\"Ready offline\").",
     guide_devices_title: "Step by step for your device",
     guide_devices_intro: "Menu names differ between models and software versions. Where they are not certain, the step stays general.",
     guide_device_tolino: "Connect to WiFi. On older models open the menu (three lines, top left) and tap the web browser. On current models (for example Vision Color or Shine Color) tap “More”, then “Beta features”, “Web browser” and “Start”. Enter the address and set a bookmark in the browser's menu.",
@@ -651,8 +654,10 @@ const STRINGS = {
     guide_pwa_body: "If your e-reader's browser offers “Add to Home Screen” or “Install app”, use it. PaperGames then opens like a regular app, full-screen, without browser chrome around it.",
     guide_sideload_title: "3. Sideload via USB",
     guide_sideload_body: "Copy all the app's files onto the device over USB and open index.html directly from local storage (a file:// address). Offline play works exactly the same way. The one thing that doesn't work over file:// is Lichess login (OAuth requires a real http/https address) - local 2-player and vs-computer modes are unaffected in every game here.",
+    guide_sideload_body_store: "Copy all the app's files onto the device over USB and open index.html directly from local storage (a file:// address). Offline play works exactly the same way, in every game here.",
     guide_offline_title: "What works offline",
     guide_offline_body: "Everything except Chess's online Lichess games: local 2-player and the built-in computer opponent at every level, in every game here, run entirely on the device with no server involved.",
+    guide_offline_body_store: "Everything runs entirely on the device with no server involved: local 2-player and the built-in computer opponent at every level, in every game here.",
 
     guide_update_title: "Not seeing the latest version?",
     guide_update_body: "PaperGames caches itself so it keeps working offline, which on some e-reader browsers can mean an update takes a while to show up even after a reload. This button clears that cache and forces a fresh copy of every file - you'll need to be online for it to work.",
@@ -675,15 +680,21 @@ const STRINGS = {
     impressum_disclaimer_heading: "Disclaimer",
     impressum_liability_links_heading: "Liability for links",
     impressum_liability_links_body: "This website contains links to external third-party websites, in particular lichess.org and paypal.com, over whose content we have no influence. We therefore cannot accept any liability for this external content. The respective provider or operator of a linked page is always responsible for its content. The linked pages were checked for possible legal violations at the time of linking. No unlawful content was identifiable at that time. However, permanent monitoring of the content of linked pages is not reasonable without concrete evidence of a legal violation. If we become aware of any legal violations, we will remove such links immediately.",
+    impressum_liability_links_body_store: "This app contains no links to third-party services. Should a link to an external website be added, the respective provider or operator of the linked page is responsible for its content.",
     impressum_trademarks_heading: "Trademarks",
     impressum_trademarks_body: "The history pages mention names of commercial games to place the origin of a game principle in context. Some of these names are registered trademarks of their respective owners. PaperGames is not affiliated with these owners and is not endorsed, sponsored or reviewed by them. All games here are independent implementations; no material from commercial editions is used.",
     privacy_title: "Privacy Policy",
     privacy_controller_heading: "1. Controller",
     privacy_controller_body: "The controller responsible for data processing on this website within the meaning of the GDPR is:",
+    privacy_controller_body_store: "The controller responsible for data processing in this app within the meaning of the GDPR is:",
+    privacy_app_heading: "The app: no data collected",
+    privacy_app_body: "The games run entirely on your device. The app collects no personal data, needs no account and has no sign-in, and it sends no data to servers.",
+    privacy_app_purchases: "Tips and the supporter pack are bought only through the App Store (Apple) or Google Play (Google). Payment data is handled only there; we receive no payment data and no personal data from it, only anonymous sales figures. The privacy policies of Apple and Google apply to the purchase.",
     privacy_hosting_heading: "2. Hosting",
     privacy_hosting_body: "This website is hosted via GitHub Pages, a service provided by GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA (a subsidiary of Microsoft Corporation). When you access this website, GitHub automatically collects so-called server log files transmitted by your browser. These typically include: IP address, date and time of the request, the file requested, the amount of data transferred, the status of the request, browser type and version, operating system, and the referring page (referrer URL). This data is processed by GitHub and is not made available to us in personally identifiable form. The legal basis is Art. 6(1)(f) GDPR (legitimate interest in the technically error-free and secure provision of this website). Further information on GitHub's processing is available in GitHub's Privacy Statement: https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement. Data may be transferred to the USA in the process. According to its Privacy Statement (section “International data transfers”), GitHub generally bases such transfers on the Standard Contractual Clauses of the European Commission, and GitHub is certified under the EU-U.S. Data Privacy Framework.",
     privacy_storage_heading: "3. Local storage (no cookies)",
     privacy_storage_body: "PaperGames does not use cookies. To function, the site uses the browser's built-in localStorage and sessionStorage. These store, locally on your device: in-progress games, personal settings (e.g. language, board style), your best scores, and — if you sign in for the online chess feature — your Lichess access token. Games, settings and scores stay on your device and are not transmitted to us or to third parties. Only if you use the Lichess connection is the token you created sent to Lichess, so that moves can be exchanged with Lichess on your behalf (see section 4). The stored data serves solely to provide the functions you explicitly requested (resuming a game, keeping your settings, staying signed in). This storage is therefore strictly necessary, pursuant to Section 25(2) No. 2 TDDDG (Germany's Telecommunications-Digital-Services-Data-Protection Act), to provide a telemedia service you have explicitly requested. Consent is therefore not required, which is why this site does not show a cookie consent banner. You can delete this data at any time via your browser's settings.",
+    privacy_storage_body_store: "The app uses no cookies. Games in progress, settings, best scores and whether you have the supporter pack are stored only on your device, in the app's local storage. They are not transmitted to us or to third parties. This storage serves solely to provide the functions you requested and is therefore strictly necessary (Section 25(2) No. 2 TDDDG).",
     privacy_offline_body: "So that the games also work without an internet connection, this website registers a service worker in your browser. On your first visit it stores the game files (pages, scripts, images) and the rules texts in the language you chose in the browser's Cache Storage on your device. These files are not sent to us or to third parties. When the website is updated, the stored files are replaced by the new version. This storage serves solely to provide the offline use you requested and is therefore strictly necessary pursuant to Section 25(2) No. 2 TDDDG. You can delete the stored files at any time via your browser's settings (for example by deleting the site data of this website).",
     privacy_lichess_heading: "4. Lichess (optional)",
     privacy_lichess_body: "The online chess feature is optional and only activates if you explicitly choose to sign in via “Sign in with Lichess”. Doing so opens an OAuth2 connection from your browser to lichess.org; you sign in directly with Lichess, and PaperGames never receives or stores your password. The access token issued by Lichess is stored only locally in your browser (localStorage) and is used solely to exchange moves and games with Lichess's servers on your behalf. Lichess's own privacy policy exclusively governs its processing of your data: https://lichess.org/privacy. PaperGames is an independent project and is neither affiliated with, nor endorsed or authorized by, Lichess.",
@@ -691,6 +702,7 @@ const STRINGS = {
     privacy_paypal_body: "The About page offers an optional donation link to PayPal. Simply visiting that page does not transmit any data to PayPal. Only if you actively click the link or QR code and open paypal.com does PayPal (PayPal (Europe) S.à r.l. et Cie, S.C.A., 22-24 Boulevard Royal, L-2449 Luxembourg) process your data under its own responsibility and in accordance with PayPal's privacy policy: https://www.paypal.com/webapps/mpp/ua/privacy-full. The QR code itself is generated locally by this website and does not load any content from a third-party server.",
     privacy_no_tracking_heading: "6. No analytics, no advertising, no data sharing",
     privacy_no_tracking_body: "This website uses no analytics or tracking tools, no advertising network, and no web fonts or other third-party embeds that would trigger data transfers to third parties — aside from the technically necessary GitHub Pages hosting and the connections to Lichess or PayPal described above, each of which you explicitly trigger yourself. Your data is not shared with third parties for advertising or analytics purposes. The link “Report an idea or bug” in the games only opens your own email program with a prepared message (game, version, language, browser and window size); nothing is sent until you send the email yourself. We use emails you send us only to answer you and to improve the games.",
+    privacy_no_tracking_body_store: "The app uses no analytics or tracking tools, no advertising and no third-party embeds. Your data is not shared with anyone. The link “Report an idea or bug” in the games only opens your own email program with a prepared message (game, version, language, device and window size); nothing is sent until you send the email yourself. We use emails you send us only to answer you and to improve the games.",
     privacy_rights_heading: "7. Your rights",
     privacy_rights_body: "To the extent personal data is processed, you have the following rights under applicable law: access (Art. 15 GDPR), rectification (Art. 16 GDPR), erasure (Art. 17 GDPR), restriction of processing (Art. 18 GDPR), data portability (Art. 20 GDPR), and objection to processing (Art. 21 GDPR). Please contact us at the email address above to exercise these rights.",
     privacy_complaint_heading: "8. Right to lodge a complaint",
@@ -1029,11 +1041,15 @@ const STRINGS = {
     calm_point_1: "No animations: nothing blinks, slides or jumps. Every change appears in one step.",
     calm_point_2: "No sounds.",
     calm_point_3: "No ads and no notifications. You need no account - only online chess runs through a Lichess account.",
+    calm_point_3_store: "No ads and no notifications. You need no account.",
     calm_point_4: "No tracking and no cookies. Saved games and statistics stay in the browser on your device.",
     calm_point_5: "Made for e-ink readers: dark text on a light background, and differences are never shown by grey or colour alone.",
     calm_point_6: "No time pressure. The exceptions: Categories with an optional round timer (off by default), the running clock in Minesweeper, and the thinking time in online chess on Lichess.",
+    calm_point_6_store: "No time pressure. The exceptions: Categories with an optional round timer (off by default) and the running clock in Minesweeper.",
     calm_point_7: "After the first visit everything works without internet in browsers that support it, except online chess.",
+    calm_point_7_store: "Everything works without internet.",
     calm_point_8: "For children too: there is nothing to buy and nothing to share in the games. The About page has a voluntary donation link to PayPal.",
+    calm_store_tip: "For children too: no game, level or hint is locked. Tips are voluntary and only say thank you; every purchase must be confirmed in the store of the device.",
     calm_kids: "Games for children, most of them playable without reading:",
     seo_title_calm: "Calm play – quiet, ad-free games without animations | PaperGames",
     seo_desc_calm: "PaperGames plays quietly: no animations, no sounds, no ads, no notifications, no account needed, no tracking. Made for e-ink, works offline.",
@@ -6205,9 +6221,14 @@ const I18n = (function () {
   // static HTML), so a new game only needs that script run once.
   const GAME_COUNT = 121;
 
+  // Store apps (task 248): a key "<key>_store", where it exists, replaces
+  // "<key>" (texts without the online chess, the website hosting or the
+  // donation link). The website never sets PAPERGAMES_STORE.
+  const STORE_APP = typeof window !== "undefined" && window.PAPERGAMES_STORE === 1;
   function t(key, lang) {
     const l = lang || getLang();
     const table = STRINGS[l] || STRINGS[DEFAULT_LANG];
+    if (STORE_APP && ((table && table[key + "_store"]) || (STRINGS[DEFAULT_LANG] && STRINGS[DEFAULT_LANG][key + "_store"]))) key += "_store";
     const text = (table && table[key]) || (STRINGS[DEFAULT_LANG] && STRINGS[DEFAULT_LANG][key]) || key;
     return text.indexOf("{games}") === -1 ? text : text.split("{games}").join(String(GAME_COUNT));
   }

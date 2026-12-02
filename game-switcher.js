@@ -148,6 +148,10 @@
   ];
 
   var GAME_SLUGS = {};
+  // Store apps (task 248): games that are not in the apps yet are dropped
+  // here; the list itself is PGStore.HIDDEN_GAMES in store.js.
+  if (window.PGStore && window.PGStore.isHidden) GAMES = GAMES.filter(function (g) { return !window.PGStore.isHidden(g[0]); });
+
   GAMES.forEach(function (pair) {
     GAME_SLUGS[pair[0]] = true;
   });

@@ -32,6 +32,11 @@ const PGStore = (function () {
   const HINT_AFTER = 20;
   const HINT_PAUSE_MS = 30 * 24 * 60 * 60 * 1000;
   const BACKS = ["lines", "dots", "check", "waves"];
+  // Games that are not in the store apps yet (task 248): their distance to
+  // a commercial game is not `ok` yet (RECHTSCHECK point 11, task 247). The
+  // one list for the apps: home page, game menu, links and direct calls.
+  // When a game is cleared, its entry goes - nothing else changes.
+  const HIDDEN_GAMES = ["cardduel", "cake", "teufelsieben"];
 
   function enabled() {
     return typeof window !== "undefined" && window.PAPERGAMES_STORE === 1;
@@ -353,8 +358,33 @@ const PGStore = (function () {
     GameStats.__store = true;
   }
 
+  // Is `slug` (or a page name like "cake-rules.html") hidden in the apps?
+  function isHidden(slug) {
+    const m = /^([a-z0-9]+)/.exec(String(slug || "").replace(/^.*\//, ""));
+    return enabled() && !!m && HIDDEN_GAMES.indexOf(m[1]) !== -1;
+  }
+
+  // "cake-rules.html" -> "cake".
+  function pageSlug() {
+    return (location.pathname.split("/").pop() || "").replace(/\.html$/, "").replace(/-(rules|history)$/, "");
+  }
+
+  // Pages of a hidden game are not reachable in the apps: back to the home
+  // page; links to them disappear (timeline, related games, footers).
+  function hideGames() {
+    if (HIDDEN_GAMES.indexOf(pageSlug()) !== -1) { location.replace("index.html"); return; }
+    document.querySelectorAll("a[href]").forEach((a) => {
+      const href = (a.getAttribute("href") || "").split(/[?#]/)[0];
+      if (!/\.html$/.test(href) || /^[a-z]+:/i.test(href) || !isHidden(href.replace(/\.html$/, "").replace(/-(rules|history)$/, ""))) return;
+      const item = a.closest("li") || a;
+      item.classList.add("hidden");
+      item.setAttribute("hidden", "");
+    });
+  }
+
   function init() {
     if (!enabled()) return;
+    hideGames();
     wrapStats();
     addPairsMotif();
     decorateLinks();
@@ -367,13 +397,15 @@ const PGStore = (function () {
   if (enabled() && typeof document !== "undefined") {
     loadCss();
     document.documentElement.classList.add("pg-store");
+    // A hidden game's page leaves before anything is drawn.
+    if (HIDDEN_GAMES.indexOf(pageSlug()) !== -1) location.replace("index.html");
     applyCardBack();
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
     else init();
   }
 
   return {
-    PRODUCTS, HINT_AFTER, HINT_PAUSE_MS, BACKS,
+    PRODUCTS, HINT_AFTER, HINT_PAUSE_MS, BACKS, HIDDEN_GAMES, isHidden,
     enabled, isSupporter, prices, buy, restore, hintDue, noteFinished,
     cardBack, setCardBack, decorateSettings, PairsLetters
   };

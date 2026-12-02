@@ -4,8 +4,19 @@
 
 /* Website-only parts (PayPal donation link and its privacy note, "nothing
    to buy") are hidden in the store apps, like in the iOS wrapper. */
-:root.pg-store .web-only {
+:root.pg-store .web-only,
+:root.pg-store .no-store {
   display: none !important;
+}
+
+/* Parts only for the store apps (task 248): the app privacy section and
+   the calm-page line about tips; base.css hides them on the website. */
+:root.pg-store p.store-only,
+:root.pg-store h2.store-only {
+  display: block !important;
+}
+:root.pg-store li.store-only {
+  display: list-item !important;
 }
 
 /* Extra card backs of the supporter pack, for every game that draws a

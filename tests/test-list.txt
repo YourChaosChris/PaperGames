@@ -172,3 +172,4 @@
 8 grid-lines.js
 1 store-core.js
 12 store-ui.js
+10 store-app.js

@@ -448,6 +448,7 @@ function initApp() {
   }
 
 loginBtn.addEventListener("click", async () => {
+    if (window.PAPERGAMES_STORE === 1) return; // store apps: no online chess (task 248)
     try {
       if (window.LichessAuth && typeof window.LichessAuth.login === "function") {
         await window.LichessAuth.login();
@@ -832,7 +833,8 @@ aiLevelInline.addEventListener("change", () => {
   }
 
   // Versuchen, bestehenden Login aus Redirect zu vervollständigen
-  LichessAuth.maybeFinishLoginFromRedirect()
+  // (not in the store apps, task 248: they have no online chess).
+  if (window.PAPERGAMES_STORE !== 1) LichessAuth.maybeFinishLoginFromRedirect()
     .then(async (didLogin) => {
       await refreshAccount(!!didLogin);
       // maybeFinishLoginFromRedirect() fails silently on several distinct

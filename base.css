@@ -2633,6 +2633,11 @@ margin-bottom: 0.5rem;
   display: none !important;
 }
 
+/* Parts only for the store apps (task 248), shown by store.css there. */
+.store-only {
+  display: none !important;
+}
+
 /* Opt-in high-contrast mode for low-light e-ink reading conditions -
    see high-contrast.js. Overrides the same shared CSS custom
    properties every card, button and board grid line across all 46
