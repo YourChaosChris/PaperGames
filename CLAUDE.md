@@ -18,7 +18,9 @@ Aufgaben-Repositorys; hier nur, was dort fehlt.
 
 1. `git pull` im Aufgaben-Repository und `git pull origin main` im
    Code-Repository.
-2. Alles in `offen/` nach Dateinamen abarbeiten, jede Datei ganz lesen.
+2. Vor dem Lauf alle Dateien in `offen/` ganz lesen, dann in der
+   sparsamsten Art und Reihenfolge abarbeiten (README des
+   Aufgaben-Repositorys, Schritte 3 und 4; Christopher 02.12.2026).
 3. Ist `offen/` leer: noch einmal pullen und mit neuen Aufgaben
    weitermachen. Erst dann aufhören.
 4. Am Ende eine kurze Liste: erledigte Aufgaben mit Commit.
