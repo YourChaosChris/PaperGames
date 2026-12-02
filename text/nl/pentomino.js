@@ -15,6 +15,8 @@ Object.assign(STRINGS.nl, {
     pt_rules_fixed: "Op 6 × 10 liggen enkele stukken vast (gestippelde binnenranden); de andere passen er op precies één manier bij. Makkelijk: 3 stukken te leggen, Gemiddeld: 5, Moeilijk: 7.",
     pt_term_pattern: "Patroon vullen",
     pt_rules_pattern: "Er verschijnt een willekeurige vorm van 3 stukken (Makkelijk), 4 (Gemiddeld) of 5 (Moeilijk), zijde aan zijde samengevoegd. De zwarte vakjes zijn geblokkeerd. Leg precies de stukken onder het bord zo dat ze de vorm vullen. Elke vorm is oplosbaar en er is geen tijdslimiet.",
+    pt_term_blocks: "Geblokkeerde vakjes",
+    pt_rules_blocks: "Een bord van 7 × 7 met negen zwarte, geblokkeerde vakjes en een set van tien stukken: telkens één van 1, 2, 3 en 4 vakjes en zes van vijf vakjes (L, N, P, T, U, Y). Samen bedekken ze precies de 40 vrije vakjes. Elke puzzel heeft een nummer van 1 tot 99999: hetzelfde nummer geeft altijd dezelfde puzzel, dus je kunt het doorgeven. Laat het veld leeg voor een willekeurig nummer. Elke puzzel is oplosbaar en er is geen tijdslimiet.",
     pt_term_help: "Tip",
     pt_rules_help: "De tip markeert waar het volgende stuk past. Blokkeert een gelegd stuk elke weg naar het einde, dan noemt hij dat stuk.",
     pt_rules_example_title: "Voorbeeld",
@@ -23,6 +25,8 @@ Object.assign(STRINGS.nl, {
     pt_history_early_title: "Dudeney en Golomb",
     pt_history_early_p1: "De oudst bekende puzzel met alle twaalf stukken staat in Henry Dudeneys boek The Canterbury Puzzles uit 1907. De naam ‘pentomino’ komt van de wiskundige Solomon Golomb, die deze vormen vanaf 1953 beschreef; de puzzelrubriek van Martin Gardner in Scientific American maakte ze bekend.",
     pt_history_count_title: "De oplossingen geteld",
-    pt_history_count_p1: "Op hoeveel manieren kun je 6 × 10 vullen? C. B. en Jenifer Haselgrove rekenden het in 1960 met de computer uit: 2339, gedraaide of gespiegelde kopieën van een hele oplossing niet meegeteld. Voor 5 × 12 zijn het er 1010, voor 4 × 15 zijn het er 368 en voor 3 × 20 maar 2."
+    pt_history_count_p1: "Op hoeveel manieren kun je 6 × 10 vullen? C. B. en Jenifer Haselgrove rekenden het in 1960 met de computer uit: 2339, gedraaide of gespiegelde kopieën van een hele oplossing niet meegeteld. Voor 5 × 12 zijn het er 1010, voor 4 × 15 zijn het er 368 en voor 3 × 20 maar 2.",
+    pt_history_blocks_title: "Geblokkeerde vakjes",
+    pt_history_blocks_p1: "Puzzels waarin enkele vakjes van een bord geblokkeerd zijn en de rest gevuld wordt met stukken van vierkantjes, gaan terug op de pentominoproblemen van de 20e eeuw: in 1958 liet Dana Scott een computer alle manieren vinden om een bord van 8 × 8 te vullen met de twaalf pentomino's rond een gat van 2 × 2 in het midden. De variant hier heeft een eigen bord van 7 × 7, een eigen set van tien stukken en een puzzelnummer dat bepaalt welke negen vakjes geblokkeerd zijn."
 });
 I18n.markTextLoaded("nl");

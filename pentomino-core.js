@@ -18,8 +18,15 @@
 //              3 / 4 / 5 pieces edge to edge (Easy / Medium / Hard); the
 //              squares of its bounding box outside the shape are blocked.
 //              Solvable by construction (the joined pieces are a solution).
+//   blocks   - "Blocked squares" (task 245): a 7 x 7 board, 9 squares
+//              blocked, and a set of 10 pieces of 1 to 5 squares (one each
+//              of 1, 2, 3 and 4 squares, six pentominoes: 1+2+3+4+30 = 40 =
+//              49 - 9). The puzzle number (1..99999) seeds the generator,
+//              which lays all ten pieces first; the 9 squares left over
+//              become the blocked ones, so every puzzle can be solved.
 // A puzzle: { mode, level, rows, cols, pieces: [letters to use],
-//             givens: [{ piece, cells }], blocked: [cells] (pattern only) }.
+//             givens: [{ piece, cells }], blocked: [cells] (pattern and
+//             blocks), number (blocks only) }.
 
 const PentominoCore = (function () {
   const SHAPES = {
@@ -34,9 +41,16 @@ const PentominoCore = (function () {
     W: [[0, 0], [1, 0], [1, 1], [2, 1], [2, 2]],
     X: [[0, 1], [1, 0], [1, 1], [1, 2], [2, 1]],
     Y: [[0, 1], [1, 0], [1, 1], [2, 1], [3, 1]],
-    Z: [[0, 0], [0, 1], [1, 1], [2, 1], [2, 2]]
+    Z: [[0, 0], [0, 1], [1, 1], [2, 1], [2, 2]],
+    // Small pieces of the "blocks" set, named by their size.
+    1: [[0, 0]],
+    2: [[0, 0], [1, 0]],
+    3: [[0, 0], [1, 0], [1, 1]],
+    4: [[0, 0], [0, 1], [0, 2], [1, 1]]
   };
-  const LETTERS = Object.keys(SHAPES);
+  const LETTERS = ["F", "I", "L", "N", "P", "T", "U", "V", "W", "X", "Y", "Z"];
+  const BLOCK_PIECES = ["1", "2", "3", "4", "L", "N", "P", "T", "U", "Y"];
+  const BLOCK_SIZE = 7, BLOCK_COUNT = 9, BLOCK_MAX_NUMBER = 99999;
   const FREE_SIZES = { easy: [[5, 5]], medium: [[8, 5]], hard: [[10, 6], [12, 5], [15, 4], [20, 3]] };
   const FIXED_FREE = { easy: 3, medium: 5, hard: 7 };
   const PATTERN_PIECES = { easy: 3, medium: 4, hard: 5 };
@@ -59,7 +73,7 @@ const PentominoCore = (function () {
 
   // The distinct orientations of every piece (1 to 8).
   const ORIENTS = {};
-  LETTERS.forEach((L) => {
+  Object.keys(SHAPES).forEach((L) => {
     const seen = {};
     ORIENTS[L] = [];
     for (let m = 0; m < 2; m++) {
@@ -201,8 +215,62 @@ const PentominoCore = (function () {
     return { mode: "pattern", level: lv, rows, cols, pieces: letters.slice().sort(), givens: [], blocked, solution };
   }
 
+  // Seeded generator (mulberry32) so a puzzle number always gives the
+  // same puzzle on every device.
+  function numberRng(n) {
+    let a = 0;
+    const s = "pentomino-blocks:" + n;
+    for (let i = 0; i < s.length; i++) a = (Math.imul(a, 31) + s.charCodeAt(i)) | 0;
+    return function () {
+      a = (a + 0x6D2B79F5) | 0;
+      let t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  // Lay the ten pieces (biggest first) at random free places on 7 x 7,
+  // backtracking within a step budget; the uncovered squares are blocked.
+  function generateBlocks(number) {
+    const N = BLOCK_SIZE, random = numberRng(number);
+    const order = BLOCK_PIECES.slice().sort((a, b) => SHAPES[b].length - SHAPES[a].length);
+    for (let attempt = 0; attempt < 100; attempt++) {
+      const occ = new Array(N * N).fill(null), sol = [];
+      let steps = 0;
+      const rec = (k) => {
+        if (k === order.length) return true;
+        if (++steps > 5000) return false;
+        const L = order[k], options = [];
+        for (const shape of ORIENTS[L]) {
+          for (let at = 0; at < N * N; at++) {
+            const cells = cellsAt(N, N, shape, 0, at);
+            if (cells && cells.every((i) => occ[i] === null)) options.push(cells);
+          }
+        }
+        for (const cells of shuffle(options, random).slice(0, 6)) {
+          cells.forEach((i) => { occ[i] = L; });
+          sol.push({ piece: L, cells });
+          if (rec(k + 1)) return true;
+          sol.pop();
+          cells.forEach((i) => { occ[i] = null; });
+        }
+        return false;
+      };
+      if (!rec(0)) continue;
+      const blocked = [];
+      for (let i = 0; i < N * N; i++) if (occ[i] === null) blocked.push(i);
+      return { mode: "blocks", level: "easy", number, rows: N, cols: N, pieces: BLOCK_PIECES.slice(), givens: [], blocked, solution: sol };
+    }
+    return null;
+  }
+
   function generatePuzzle(mode, level, opts, rng) {
     const random = rng || Math.random;
+    if (mode === "blocks") {
+      let n = opts && parseInt(opts.number, 10);
+      if (!(n >= 1 && n <= BLOCK_MAX_NUMBER)) n = 1 + Math.floor(random() * BLOCK_MAX_NUMBER);
+      return generateBlocks(n);
+    }
     const lv = FIXED_FREE[level] ? level : "easy";
     if (mode === "pattern") {
       for (let attempt = 0; attempt < 500; attempt++) {
@@ -280,7 +348,7 @@ const PentominoCore = (function () {
     return { kind: "none" };
   }
 
-  return { SHAPES, LETTERS, ORIENTS, FREE_SIZES, FIXED_FREE, PATTERN_PIECES, BLOCKED, normalize, transform, cellsAt, countSolutions, solve, generatePuzzle, fits, isComplete, findHint, emptyBoard };
+  return { SHAPES, LETTERS, BLOCK_PIECES, BLOCK_SIZE, BLOCK_COUNT, BLOCK_MAX_NUMBER, ORIENTS, FREE_SIZES, FIXED_FREE, PATTERN_PIECES, BLOCKED, normalize, transform, cellsAt, countSolutions, solve, generatePuzzle, fits, isComplete, findHint, emptyBoard };
 })();
 
 if (typeof module !== "undefined" && module.exports) {

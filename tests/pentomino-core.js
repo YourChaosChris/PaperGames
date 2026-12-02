@@ -24,7 +24,7 @@ const PER = 500, HINT_PLAY = 50, PATTERN_PER = 1000;
 const fails = [];
 const key = (cells) => JSON.stringify(P.normalize(cells));
 
-const total = Object.values(P.ORIENTS).reduce((a, o) => a + o.length, 0);
+const total = P.LETTERS.reduce((a, L) => a + P.ORIENTS[L].length, 0);
 if (total !== 63) fails.push("orientations " + total + ", expected 63");
 // 3 x 20 has 2 solutions up to symmetry, so 8 placed on the board (each
 // turned/flipped 4 ways on a 20 x 3 rectangle).
@@ -150,7 +150,43 @@ console.log("pattern boxes seen: " + Object.keys(patternSeen).length);
   if (h.kind !== "remove" || h.piece !== "X") fails.push("blocking X not reported: " + JSON.stringify(h));
 }
 
+// "Blocked squares" (task 245): puzzle numbers 1..500. Same number, same
+// puzzle; 7 x 7, 9 distinct blocked squares, the 10 pieces of 1-5 squares
+// (40 squares); the stored solution replayed piece by piece with fits()
+// fills every free square (isComplete); the first 50 solve by hint alone.
+const BLOCK_PER = 500;
+let blockHint = 0, blockMs = 0;
+const blockSizes = P.BLOCK_PIECES.map((L) => P.SHAPES[L].length).sort().join(",");
+if (blockSizes !== "1,2,3,4,5,5,5,5,5,5") fails.push("blocks set sizes " + blockSizes);
+if (JSON.stringify(P.generatePuzzle("blocks", "easy", { number: 77 })) !== JSON.stringify(P.generatePuzzle("blocks", "hard", { number: "77" }))) fails.push("blocks: same number gives a different puzzle");
+const blockSeen = {};
+for (let n = 1; n <= BLOCK_PER; n++) {
+  const tag = "blocks #" + n;
+  const t0 = Date.now();
+  const p = P.generatePuzzle("blocks", "easy", { number: n });
+  blockMs = Math.max(blockMs, Date.now() - t0);
+  if (!p) { fails.push(tag + ": no puzzle"); continue; }
+  if (p.number !== n || p.rows !== 7 || p.cols !== 7) fails.push(tag + ": number/size");
+  if (p.blocked.length !== 9 || new Set(p.blocked).size !== 9 || p.blocked.some((i) => i < 0 || i >= 49)) fails.push(tag + ": blocked " + JSON.stringify(p.blocked));
+  blockSeen[p.blocked.join(",")] = true;
+  const placements = [];
+  let bad = null;
+  for (const pl of p.solution) {
+    const shape = pl.cells.map((i) => [Math.floor(i / p.cols), i % p.cols]);
+    if (!P.ORIENTS[pl.piece].some((o) => JSON.stringify(o) === key(shape))) bad = pl.piece + " illegal shape";
+    if (!P.fits(p, placements, pl.cells)) bad = pl.piece + " does not fit when replayed";
+    placements.push(pl);
+  }
+  if (!bad && !P.isComplete(p, placements)) bad = "replayed solution does not fill the board";
+  if (bad) { fails.push(tag + ": " + bad); continue; }
+  if (n <= HINT_PLAY) {
+    const hb = hintPlay(p, tag);
+    if (hb) fails.push(hb); else blockHint++;
+  }
+}
+console.log("blocks: " + Object.keys(blockSeen).length + " different block layouts in " + BLOCK_PER + ", slowest generation " + blockMs + " ms");
+
 console.log("free fields seen: " + Object.keys(sizesSeen).join(", "));
 fails.slice(0, 20).forEach((f) => console.log("FAIL " + f));
-console.log("\n=== PENTOMINO CORE: " + (PER * 6) + " puzzles (500 per mode and level) + " + (PATTERN_PER * 3) + " patterns (1000 per level), " + (HINT_PLAY * 9) + " solved by hint only, " + fails.length + " failure(s) ===");
+console.log("\n=== PENTOMINO CORE: " + (PER * 6) + " puzzles (500 per mode and level) + " + (PATTERN_PER * 3) + " patterns (1000 per level) + " + BLOCK_PER + " blocked-squares puzzles, " + (HINT_PLAY * 9 + blockHint) + " solved by hint only, " + fails.length + " failure(s) ===");
 process.exit(fails.length ? 1 : 0);

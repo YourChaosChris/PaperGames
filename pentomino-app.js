@@ -52,11 +52,16 @@ const PT_PATTERNS = {
   W: '<rect width="8" height="8" fill="#fff"/><rect width="4" height="4" fill="#141413"/><rect x="4" y="4" width="4" height="4" fill="#141413"/>',
   X: '<rect width="8" height="8" fill="#fff"/><circle cx="4" cy="4" r="2.6" fill="#141413"/>',
   Y: '<rect width="8" height="8" fill="#fff"/><circle cx="4" cy="4" r="2.4" fill="none" stroke="#141413" stroke-width="1.3"/>',
-  Z: '<rect width="8" height="8" fill="#fff"/><path d="M0 4L4 0L8 4L4 8Z" fill="none" stroke="#141413" stroke-width="1.2"/>'
+  Z: '<rect width="8" height="8" fill="#fff"/><path d="M0 4L4 0L8 4L4 8Z" fill="none" stroke="#141413" stroke-width="1.2"/>',
+  // The small pieces of "Blocked squares" (named by their size).
+  1: '<rect width="8" height="8" fill="#fff"/>',
+  2: '<rect width="8" height="8" fill="#fff"/><rect width="8" height="3" fill="#141413"/>',
+  3: '<rect width="8" height="8" fill="#fff"/><path d="M4 1V7M1 4H7" stroke="#141413" stroke-width="1.6"/>',
+  4: '<rect width="8" height="8" fill="#fff"/><circle cx="2" cy="2" r="1.1" fill="#141413"/><circle cx="6" cy="6" r="1.1" fill="#141413"/>'
 };
 
 function ptDefs(prefix) {
-  return "<defs>" + PentominoCore.LETTERS.map((L) =>
+  return "<defs>" + Object.keys(PT_PATTERNS).map((L) =>
     '<pattern id="' + prefix + L + '" width="8" height="8" patternUnits="userSpaceOnUse">' + PT_PATTERNS[L] + "</pattern>").join("") + "</defs>";
 }
 
@@ -104,6 +109,8 @@ function initPtApp() {
   const levelSel = document.getElementById("pt-level");
   const sizeSel = document.getElementById("pt-size");
   const sizeWrap = document.getElementById("pt-size-wrap");
+  const numberWrap = document.getElementById("pt-number-wrap");
+  const numberInput = document.getElementById("pt-number-input");
   if (menuToggle && settingsPanel) {
     menuToggle.addEventListener("click", () => {
       const hidden = settingsPanel.classList.toggle("hidden");
@@ -112,13 +119,21 @@ function initPtApp() {
   }
   // The field size can only be chosen when all 12 pieces go into a free
   // rectangle (Hard, free laying).
+  // "Blocked squares" has no level; it takes a puzzle number instead.
   function updateSize() {
+    const blocks = modeSel.value === "blocks";
     if (sizeWrap) sizeWrap.classList.toggle("hidden", !(modeSel.value === "free" && levelSel.value === "hard"));
+    levelSel.classList.toggle("hidden", blocks);
+    if (numberWrap) numberWrap.classList.toggle("hidden", !blocks);
   }
   modeSel.addEventListener("change", updateSize);
   levelSel.addEventListener("change", updateSize);
   updateSize();
-  document.getElementById("start-pt-game").addEventListener("click", () => startNewPtGame(modeSel.value, levelSel.value, sizeSel ? sizeSel.value : null));
+  document.getElementById("start-pt-game").addEventListener("click", () => {
+    startNewPtGame(modeSel.value, levelSel.value, sizeSel ? sizeSel.value : null, numberInput ? numberInput.value : "");
+    // An empty field means "a random number" next time too.
+    if (numberInput) numberInput.value = "";
+  });
   document.getElementById("pt-rotate").addEventListener("click", () => turnPt(1, false));
   document.getElementById("pt-mirror").addEventListener("click", () => turnPt(0, true));
   document.getElementById("pt-hint").addEventListener("click", hintPt);
@@ -148,8 +163,8 @@ function showBoardPt() {
   renderPt();
 }
 
-function startNewPtGame(mode, level, size) {
-  const p = PentominoCore.generatePuzzle(mode, level, { size: size });
+function startNewPtGame(mode, level, size, number) {
+  const p = PentominoCore.generatePuzzle(mode, level, { size: size, number: number });
   if (!p) return;
   AppStatePt.puzzle = p;
   AppStatePt.placements = [];
@@ -245,7 +260,8 @@ function onCellPt(i) {
 
 function winPt() {
   AppStatePt.gameOver = true;
-  const text = AppStatePt.puzzle.mode === "pattern" ? "The pattern is full - solved!" : "The rectangle is full - solved!";
+  const mode = AppStatePt.puzzle.mode;
+  const text = mode === "pattern" ? "The pattern is full - solved!" : mode === "blocks" ? "All free squares are filled - solved!" : "The rectangle is full - solved!";
   const result = document.getElementById("game-result");
   if (result) I18n.setMsg(result, text);
   setStatusPt(text);
@@ -326,6 +342,11 @@ function renderPt() {
   });
   renderTrayPt();
   renderCurrentPt();
+  const numberEl = document.getElementById("pt-number");
+  if (numberEl) {
+    numberEl.classList.toggle("hidden", p.mode !== "blocks");
+    numberEl.textContent = p.mode === "blocks" ? tPt("pt_number_line").split("{N}").join(String(p.number)) : "";
+  }
   const info = document.getElementById("pt-info");
   const toLay = p.pieces.length - p.givens.length;
   if (info) I18n.setMsg(info, "Pieces laid: " + AppStatePt.placements.length + " of " + toLay);

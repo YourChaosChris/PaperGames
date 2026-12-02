@@ -15,6 +15,8 @@ Object.assign(STRINGS.en, {
     pt_rules_fixed: "On 6 × 10 some pieces lie fixed (dashed inner frames); the others fit around them in exactly one way. Easy: 3 pieces to lay, Medium: 5, Hard: 7.",
     pt_term_pattern: "Fit the Pattern",
     pt_rules_pattern: "A random shape appears, made of 3 pieces (Easy), 4 (Medium) or 5 (Hard) joined edge to edge. The black squares are blocked. Lay exactly the pieces shown below the board so that they fill the shape. Every shape can be solved, and there is no time limit.",
+    pt_term_blocks: "Blocked squares",
+    pt_rules_blocks: "A 7 × 7 board with nine black, blocked squares and a set of ten pieces: one each of 1, 2, 3 and 4 squares and six of five squares (L, N, P, T, U, Y). Together they cover exactly the 40 free squares. Each puzzle has a number from 1 to 99999: the same number always gives the same puzzle, so you can pass it on. Leave the field empty for a random number. Every puzzle can be solved, and there is no time limit.",
     pt_term_help: "Hint",
     pt_rules_help: "The hint marks where the next piece can go. If a laid piece blocks every way to finish, it names that piece.",
     pt_rules_example_title: "Example",
@@ -23,6 +25,8 @@ Object.assign(STRINGS.en, {
     pt_history_early_title: "Dudeney and Golomb",
     pt_history_early_p1: "The earliest known puzzle with a complete set of the twelve pieces is in Henry Dudeney's book The Canterbury Puzzles from 1907. The name \"pentomino\" comes from the mathematician Solomon Golomb, who began to describe these shapes in 1953; the puzzle column of Martin Gardner in Scientific American made them widely known.",
     pt_history_count_title: "Counting the solutions",
-    pt_history_count_p1: "How many ways are there to fill 6 × 10? C. B. and Jenifer Haselgrove worked it out by computer in 1960: 2339, not counting turned or flipped copies of a whole solution. For 5 × 12 there are 1010, for 4 × 15 there are 368, and for 3 × 20 only 2."
+    pt_history_count_p1: "How many ways are there to fill 6 × 10? C. B. and Jenifer Haselgrove worked it out by computer in 1960: 2339, not counting turned or flipped copies of a whole solution. For 5 × 12 there are 1010, for 4 × 15 there are 368, and for 3 × 20 only 2.",
+    pt_history_blocks_title: "Blocked squares",
+    pt_history_blocks_p1: "Puzzles in which a few squares of a board are blocked and the rest is filled with pieces made of squares go back to the pentomino problems of the 20th century: in 1958 Dana Scott had a computer find every way to fill an 8 × 8 board with the twelve pentominoes around a 2 × 2 hole in the middle. The variant here has its own 7 × 7 board, its own set of ten pieces and a puzzle number that decides which nine squares are blocked."
 });
 I18n.markTextLoaded("en");

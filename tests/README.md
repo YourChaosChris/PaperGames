@@ -397,12 +397,22 @@ all parts back into one log in list order. The last line is exactly
   patterns per level (3 / 4 / 5 pieces): a connected shape of the right
   area that fits the screen, the stored solution fills it exactly, a
   separate search finds a filling too, the first 50 per level can be
-  finished with the hint alone. About 45 seconds.
+  finished with the hint alone. Also "Blocked squares" (task 245): puzzle
+  numbers 1 to 500, same number same puzzle, 7 x 7 with 9 distinct
+  blocked squares, the ten pieces of 1-5 squares, the stored solution
+  replayed piece by piece fills every free square, the first 50 solved by
+  hint alone. About 45 seconds.
 - `node tests/pentomino-ui.js [base url]` - "Fit the Pattern" in the
   browser (German, 360 x 640): mode in the list, blocked squares drawn
   black and labelled, a blocked square refuses a piece, Hint marks cells,
   save and load after a reload, laying the stored solution shows the
   message "pattern is full", no sideways scroll, no page error.
+- `node tests/pentomino-blocks-ui.js [base url]` - "Sperrfelder" in the
+  browser (German, 360 x 740 and 600 x 800): level hidden and number field
+  shown, number 1234 gives the same 7 x 7 board twice, empty field a
+  random number, real clicks on piece, Turn, Flip and board, tapping the
+  laid piece takes it back, Hint marks one piece, controls 44 px, no
+  sideways scroll, reload keeps the game, the solved message.
 - `node tests/glidelanes-core.js` - no server or browser needed. 500
   "Glide Lanes" puzzles per level: every arrow a line of neighbouring cells
   with its head pointing the way of its last step, no overlaps, the

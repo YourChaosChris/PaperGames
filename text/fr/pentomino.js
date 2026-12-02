@@ -15,6 +15,8 @@ Object.assign(STRINGS.fr, {
     pt_rules_fixed: "Sur 6 × 10, certaines pièces sont fixes (cadres intérieurs en pointillés) ; les autres s'y emboîtent d'une seule façon. Facile : 3 pièces à poser, Moyen : 5, Difficile : 7.",
     pt_term_pattern: "Remplir la forme",
     pt_rules_pattern: "Une forme au hasard apparaît, composée de 3 pièces (Facile), 4 (Moyen) ou 5 (Difficile) jointes côté à côté. Les cases noires sont bloquées. Posez exactement les pièces affichées sous le plateau pour remplir la forme. Chaque forme a une solution, et il n'y a pas de limite de temps.",
+    pt_term_blocks: "Cases bloquées",
+    pt_rules_blocks: "Un plateau de 7 × 7 avec neuf cases noires bloquées et un jeu de dix pièces : une pièce de 1, de 2, de 3 et de 4 cases et six pièces de cinq cases (L, N, P, T, U, Y). Ensemble, elles couvrent exactement les 40 cases libres. Chaque puzzle porte un numéro de 1 à 99999 : le même numéro donne toujours le même puzzle, vous pouvez donc le transmettre. Laissez le champ vide pour un numéro au hasard. Chaque puzzle a une solution, et il n’y a pas de limite de temps.",
     pt_term_help: "Indice",
     pt_rules_help: "L'indice marque où va la pièce suivante. Si une pièce posée bloque toute solution, il la nomme.",
     pt_rules_example_title: "Exemple",
@@ -23,6 +25,8 @@ Object.assign(STRINGS.fr, {
     pt_history_early_title: "Dudeney et Golomb",
     pt_history_early_p1: "La plus ancienne énigme connue avec les douze pièces se trouve dans le livre de Henry Dudeney The Canterbury Puzzles, paru en 1907. Le nom « pentomino » vient du mathématicien Solomon Golomb, qui a commencé à décrire ces formes en 1953 ; la rubrique de jeux de Martin Gardner dans Scientific American les a fait connaître.",
     pt_history_count_title: "Les solutions comptées",
-    pt_history_count_p1: "Combien de façons y a-t-il de remplir 6 × 10 ? C. B. et Jenifer Haselgrove l'ont calculé par ordinateur en 1960 : 2339, sans compter les copies tournées ou retournées d'une solution entière. Pour 5 × 12, il y en a 1010, pour 4 × 15, 368, et pour 3 × 20, seulement 2."
+    pt_history_count_p1: "Combien de façons y a-t-il de remplir 6 × 10 ? C. B. et Jenifer Haselgrove l'ont calculé par ordinateur en 1960 : 2339, sans compter les copies tournées ou retournées d'une solution entière. Pour 5 × 12, il y en a 1010, pour 4 × 15, 368, et pour 3 × 20, seulement 2.",
+    pt_history_blocks_title: "Cases bloquées",
+    pt_history_blocks_p1: "Les puzzles où quelques cases d’un plateau sont bloquées et le reste est rempli de pièces faites de carrés remontent aux problèmes de pentominos du XXe siècle : en 1958, Dana Scott fit chercher par un ordinateur toutes les façons de remplir un plateau de 8 × 8 avec les douze pentominos autour d’un trou de 2 × 2 au centre. La variante proposée ici a son propre plateau de 7 × 7, son propre jeu de dix pièces et un numéro de puzzle qui décide quelles sont les neuf cases bloquées."
 });
 I18n.markTextLoaded("fr");

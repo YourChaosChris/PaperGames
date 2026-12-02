@@ -15,6 +15,8 @@ Object.assign(STRINGS.es, {
     pt_rules_fixed: "En 6 × 10 algunas piezas están fijas (marcos interiores discontinuos); las demás encajan de una sola manera. Fácil: 3 piezas por colocar, Medio: 5, Difícil: 7.",
     pt_term_pattern: "Rellenar la figura",
     pt_rules_pattern: "Aparece una figura al azar formada por 3 piezas (Fácil), 4 (Medio) o 5 (Difícil) unidas por los lados. Las casillas negras están bloqueadas. Coloca exactamente las piezas que hay bajo el tablero para llenar la figura. Toda figura tiene solución y no hay límite de tiempo.",
+    pt_term_blocks: "Casillas bloqueadas",
+    pt_rules_blocks: "Un tablero de 7 × 7 con nueve casillas negras bloqueadas y un juego de diez piezas: una de cada tamaño de 1, 2, 3 y 4 casillas y seis de cinco casillas (L, N, P, T, U, Y). Juntas cubren exactamente las 40 casillas libres. Cada puzle tiene un número del 1 al 99999: el mismo número da siempre el mismo puzle, así que se puede compartir. Si el campo queda vacío, se elige un número al azar. Todos los puzles tienen solución y no hay límite de tiempo.",
     pt_term_help: "Pista",
     pt_rules_help: "La pista marca dónde va la siguiente pieza. Si una pieza colocada bloquea toda solución, la nombra.",
     pt_rules_example_title: "Ejemplo",
@@ -23,6 +25,8 @@ Object.assign(STRINGS.es, {
     pt_history_early_title: "Dudeney y Golomb",
     pt_history_early_p1: "El rompecabezas más antiguo que se conoce con las doce piezas está en el libro de Henry Dudeney The Canterbury Puzzles, de 1907. El nombre «pentominó» procede del matemático Solomon Golomb, que empezó a describir estas formas en 1953; la columna de pasatiempos de Martin Gardner en Scientific American las dio a conocer.",
     pt_history_count_title: "Las soluciones contadas",
-    pt_history_count_p1: "¿Cuántas formas hay de llenar 6 × 10? C. B. y Jenifer Haselgrove lo calcularon con ordenador en 1960: 2339, sin contar copias giradas o volteadas de una solución entera. Para 5 × 12 hay 1010, para 4 × 15 hay 368 y para 3 × 20 solo 2."
+    pt_history_count_p1: "¿Cuántas formas hay de llenar 6 × 10? C. B. y Jenifer Haselgrove lo calcularon con ordenador en 1960: 2339, sin contar copias giradas o volteadas de una solución entera. Para 5 × 12 hay 1010, para 4 × 15 hay 368 y para 3 × 20 solo 2.",
+    pt_history_blocks_title: "Casillas bloqueadas",
+    pt_history_blocks_p1: "Los puzles en los que algunas casillas de un tablero están bloqueadas y el resto se rellena con piezas hechas de cuadrados se remontan a los problemas de pentominós del siglo XX: en 1958, Dana Scott hizo que un ordenador encontrara todas las formas de llenar un tablero de 8 × 8 con los doce pentominós alrededor de un hueco de 2 × 2 en el centro. La variante de aquí tiene su propio tablero de 7 × 7, su propio juego de diez piezas y un número de puzle que decide qué nueve casillas quedan bloqueadas."
 });
 I18n.markTextLoaded("es");

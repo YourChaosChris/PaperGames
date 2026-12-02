@@ -69,6 +69,7 @@
         <option value="free" selected data-i18n="pt_mode_free">Free laying</option>
         <option value="fixed" data-i18n="pt_mode_fixed">Start pieces given</option>
         <option value="pattern" data-i18n="pt_mode_pattern">Fit the Pattern</option>
+        <option value="blocks" data-i18n="pt_mode_blocks">Blocked squares</option>
       </select>
     <select id="pt-level" data-i18n-attr="aria-label:bl_level_label" aria-label="Level">
         <option value="easy" selected data-i18n="level_easy">Easy</option>
@@ -82,6 +83,8 @@
         <option value="15x4">4 × 15</option>
         <option value="20x3">3 × 20</option>
       </select></span>
+    <span id="pt-number-wrap" class="hidden"><label for="pt-number-input" data-i18n="pt_number_label">Puzzle no.:</label>
+    <input id="pt-number-input" type="number" min="1" max="99999" step="1" inputmode="numeric" data-i18n-attr="placeholder:pt_number_placeholder" placeholder="random"></span>
   </div>
 </section>
 </div>
@@ -103,6 +106,7 @@
     </div>
   </div>
   <div id="board-container" class="hidden">
+    <div id="pt-number" class="sk-game-line hidden"></div>
     <div id="pt-info" class="sk-game-line"></div>
     <div id="pt-board" class="pt-board" role="group" data-i18n-attr="aria-label:game_pentomino" aria-label="Pentomino Puzzle"></div>
     <div class="pt-hand">

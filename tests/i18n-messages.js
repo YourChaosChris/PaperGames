@@ -445,6 +445,7 @@ const SAMPLES = [
   "Piece W picked up.",
   "The rectangle is full - solved!",
   "The pattern is full - solved!",
+  "All free squares are filled - solved!",
   "Hint: piece L goes in the marked place.",
   "Hint: piece X blocks the solution - take it off.",
   "Hint: no way found - take off a piece.",

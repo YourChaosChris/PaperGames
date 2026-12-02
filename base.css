@@ -3534,6 +3534,17 @@ button.concan-meld {
    grid of buttons on top, the piece in hand with its dot, turn and flip
    buttons, and the pieces to choose from. Laid pieces in the tray are
    dashed, the chosen one has a thick frame. */
+#pt-number-input {
+  box-sizing: border-box;
+  width: 6.5rem;
+  min-height: 44px;
+  font: inherit;
+  padding: var(--space-1) var(--space-2);
+  border: 2px solid var(--border);
+  border-radius: var(--radius);
+  background: #fff;
+  color: #141413;
+}
 .pt-board {
   position: relative;
   width: 100%;
