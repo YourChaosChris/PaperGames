@@ -13,6 +13,12 @@
 
 const RELEASE_NOTES = [
   {
+    version: "v311",
+    date: "2026-12-02",
+    key: "release_v311",
+    text: "Xiangqi and Shogi have newly drawn pieces, Pentomino has a new variant “Blocked squares”, and Forest Village has new rules: everyone moves one squirrel across a small forest map."
+  },
+  {
     version: "v310",
     date: "2026-12-01",
     key: "release_v310",
