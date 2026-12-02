@@ -1,78 +1,41 @@
 // xiangqi-pieces.js
 // Symbol-style Xiangqi piece drawings (inline SVG) for xiangqi-app.js.
 //
-// License of this file: CC BY-SA 4.0
-// (https://creativecommons.org/licenses/by-sa/4.0/). This file is NOT
-// under the PolyForm Noncommercial License of the rest of PaperGames; it
-// is kept apart so that the ShareAlike license of the drawings stays clear.
+// Own drawings made for PaperGames (task 244, December 2026), under the
+// same license as the rest of PaperGames (LICENSE). They replace earlier
+// third-party line art, so the app can also be distributed through app
+// stores.
 //
-// Authors: original piece drawings by Inductiveload (Wikimedia Commons),
-// adapted per piece by Kadagaden in "xiangqi_wikipedia_intl_modded"
-// (https://github.com/Kadagaden/chess-pieces).
-// Changes made for PaperGames: each drawing's own background disc and
-// outer ring were removed (only the line art is kept, see below), and
-// the drawings were embedded as SVG strings, one for each side.
-// See also the file NOTICE and about.html.
+// One consistent pictorial set for all seven piece types: crown (General),
+// official's hat (Advisor), elephant head (Elephant), horse head (Horse),
+// cart (Chariot), cannon on a wheel (Cannon), spear and shield (Soldier).
+// Every drawing uses currentColor, so the same SVG shows black ink on the
+// light Red disc and light ink on the dark Black disc (.xq-piece-red /
+// .xq-piece-black set `color`). Thick strokes and solid shapes only: no
+// grey, readable on E-Ink at 360 px.
 
-// Symbol style: all seven piece types use one consistent Xiangqi-native
-// pictorial set, not a mix of borrowed Western chess glyphs (King/
-// Knight/Rook/Pawn) for some pieces and Xiangqi-specific line art for
-// others - that mix used to read as two unrelated styles on the same
-// board. The set is adapted from the Xiangqi piece drawings originally
-// by Inductiveload (Wikimedia Commons), adapted per piece by Kadagaden
-// in "xiangqi_wikipedia_intl_modded" under CC BY-SA 4.0
-// (https://creativecommons.org/licenses/by-sa/4.0/). Each source file draws
-// its own background disc and ring; both are stripped here so every
-// piece instead sits on this app's own `.xq-piece-filled` board-square
-// disc, keeping only the line art (plus, for Cannon, its two small
-// wheel-hub circles, which are the barrel's own decoration and not the
-// piece's outer ring). See about.html for the required attribution.
-const XQ_GENERAL_SVG = {
-  r: '<svg viewBox="0 0 92 92"><g><g fill="none" stroke="#000"><g stroke-width="1.010084" transform="matrix(-.53812597093 1.79183667635 -1.79183667635 -.53812597093 878.14369067998 -424.73287422343)"><path d="m378.25463 342.35677c-6.15812-1.89574-26.27581-4.43582-13.98614 10.57576"/><path d="m375.15587 341.89173 5.33321 17.72168"/><path d="m377.0299 349.03315-14.29067 4.06422"/><path d="m378.39052 352.59164-14.35136 4.24992"/><path d="m358.85038 354.86948c-.37247-.76392-.74495-1.52783-1.11743-2.29175 1.12757-.30123 2.08147-.58618 3.20905-.88742.15011.92355.23394 1.54428.38405 2.46783l1.61096-1.51447c.42075 1.52823.8415 3.05646 1.26225 4.58468-.84274-.1665-1.28389-.41775-2.12662-.58426.45056.94077.49945 1.60774.95002 2.54851-1.02142.21136-2.04609.53127-3.06751.74263-.0975-.90859-.22629-1.5568-.32382-2.46539-.68309.43359-1.33158.85681-2.01467 1.2904l-1.20748-4.02063c.7409.0532 1.7003.0766 2.4412.12987z" stroke-linejoin="round"/></g><path d="m31.703728 68.833207c-6.710701-10.014198-21.936773-44.458981 11.574917-30.51602" stroke-width="1.889764"/><path d="m62.325685 68.199341-31.816182.02238" stroke-width="1.889764"/></g></g></svg>',
-  b: '<svg viewBox="0 0 92 92"><g stroke="#fdfdfd"><g fill="none"><g stroke-width="1.010084" transform="matrix(-.53812597093 1.79183667635 -1.79183667635 -.53812597093 878.14369067998 -424.73287422343)"><path d="m378.25463 342.35677c-6.15812-1.89574-26.27581-4.43582-13.98614 10.57576"/><path d="m375.15587 341.89173 5.33321 17.72168"/><path d="m377.0299 349.03315-14.29067 4.06422"/><path d="m378.39052 352.59164-14.35136 4.24992"/><path d="m358.85038 354.86948c-.37247-.76392-.74495-1.52783-1.11743-2.29175 1.12757-.30123 2.08147-.58618 3.20905-.88742.15011.92355.23394 1.54428.38405 2.46783l1.61096-1.51447c.42075 1.52823.8415 3.05646 1.26225 4.58468-.84274-.1665-1.28389-.41775-2.12662-.58426.45056.94077.49945 1.60774.95002 2.54851-1.02142.21136-2.04609.53127-3.06751.74263-.0975-.90859-.22629-1.5568-.32382-2.46539-.68309.43359-1.33158.85681-2.01467 1.2904l-1.20748-4.02063c.7409.0532 1.7003.0766 2.4412.12987z" stroke-linejoin="round"/></g><path d="m31.703728 68.833207c-6.710701-10.014198-21.936773-44.458981 11.574917-30.51602" stroke-width="1.889764"/><path d="m62.325685 68.199341-31.816182.02238" stroke-width="1.889764"/></g></g></svg>'
-};
-const XQ_ADVISOR_SVG = {
-  r: '<svg viewBox="0 0 92 92"><g><g stroke="#000"><g fill="none" stroke-width="1.3" transform="matrix(1.7646 0 0 1.7646 -704.6273 -672.2753)"><path d="m419.5 403.59375c-.86079 1.1323-1.34375 2.53337-1.34375 4.03125 0 1.86072.79538 3.54695 2.0625 4.78125-2.50925 1.48035-4.31127 4.02565-4.84375 7h20c-.53248-2.97435-2.3345-5.51965-4.84375-7 1.26712-1.2343 2.03125-2.92053 2.03125-4.78125 0-1.43388-.49195-2.77029-1.28125-3.875z" stroke-linecap="round" stroke-linejoin="round"/><path d="m431.42341 403.68264-12.32701-.0975-2.79029-6.74796 6.48273 1.47375 2.75068-3.63455 2.44584 3.97189 7.06889-1.30416-3.63084 6.33852z" stroke-linejoin="round"/><g stroke-linecap="round"><path d="m428.90115 406.53666-1.96869 1.97952"/><path d="m421.82763 406.45315 1.96869 1.97952"/></g></g></g></g></svg>',
-  b: '<svg viewBox="0 0 92 92"><g stroke="#fdfdfd"><g fill="none" stroke-width="1.3" transform="matrix(1.7646 0 0 1.7646 -704.6273 -672.2753)"><path d="m419.5 403.59375c-.86079 1.1323-1.34375 2.53337-1.34375 4.03125 0 1.86072.79538 3.54695 2.0625 4.78125-2.50925 1.48035-4.31127 4.02565-4.84375 7h20c-.53248-2.97435-2.3345-5.51965-4.84375-7 1.26712-1.2343 2.03125-2.92053 2.03125-4.78125 0-1.43388-.49195-2.77029-1.28125-3.875z" stroke-linecap="round" stroke-linejoin="round"/><path d="m431.42341 403.68264-12.32701-.0975-2.79029-6.74796 6.48273 1.47375 2.75068-3.63455 2.44584 3.97189 7.06889-1.30416-3.63084 6.33852z" stroke-linejoin="round"/><g stroke-linecap="round"><path d="m428.90115 406.53666-1.96869 1.97952"/><path d="m421.82763 406.45315 1.96869 1.97952"/></g></g></g></svg>'
-};
-const XQ_ELEPHANT_SVG = {
-  r: '<svg viewBox="0 0 92 92"><g><g stroke="#000"><g stroke-linejoin="round" transform="translate(2.29 -1.33)"><g fill="none"><path d="m47.064588 53.683811c1.948125 2.351345 2.686542 6.462037 1.885289 10.220845l-25.32568-.268075c-5.1869-.05498 1.57106-13.907083 1.57106-13.907083" stroke-width="2.3"/><path d="m40.277558 45.037955s-1.164733 5.674796-4.713215 7.204877c-3.548483 1.530081-14.453877-3.015986-14.453877-3.015986s7.963534-18.259428 10.211988-19.436405 8.012468.502671 8.012468.502671c13.712891-7.82814 16.862772 6.982704 18.77669 17.349531.527326 4.989282 9.782247 14.906139 6.424641 18.200979l-2.912033.234291c-8.56514 2.630333 9.675021-1.123141-9.473328-13.467284 0 0-3.140326.923427-5.71457.732219-2.574227-.191228-6.158764-8.304932-6.158764-8.304932z" stroke-width="2.3"/><path d="m50.174012 48.390196c4.939804 4.666342 13.152163 5.105119 19.048856 6.256559-6.758428-2.053547-14.465314-4.630902-17.016322-9.753045z" stroke-width="1.5"/></g><ellipse cx="38.41" cy="-50.4" fill="#000" rx=".85" ry=".8" stroke-linecap="round" stroke-width="1.8" transform="rotate(90)"/></g></g></g></svg>',
-  b: '<svg viewBox="0 0 92 92"><g stroke="#fdfdfd"><g stroke-linejoin="round" transform="translate(2.29 -1.33)"><g fill="none"><path d="m47.064588 53.683811c1.948125 2.351345 2.686542 6.462037 1.885289 10.220845l-25.32568-.268075c-5.1869-.05498 1.57106-13.907083 1.57106-13.907083" stroke-width="2.3"/><path d="m40.277558 45.037955s-1.164733 5.674796-4.713215 7.204877c-3.548483 1.530081-14.453877-3.015986-14.453877-3.015986s7.963534-18.259428 10.211988-19.436405 8.012468.502671 8.012468.502671c13.712891-7.82814 16.862772 6.982704 18.77669 17.349531.527326 4.989282 9.782247 14.906139 6.424641 18.200979l-2.912033.234291c-8.56514 2.630333 9.675021-1.123141-9.473328-13.467284 0 0-3.140326.923427-5.71457.732219-2.574227-.191228-6.158764-8.304932-6.158764-8.304932z" stroke-width="2.3"/><path d="m50.174012 48.390196c4.939804 4.666342 13.152163 5.105119 19.048856 6.256559-6.758428-2.053547-14.465314-4.630902-17.016322-9.753045z" stroke-width="1.5"/></g><ellipse cx="38.41" cy="-50.4" fill="#fdfdfd" rx=".85" ry=".8" stroke-linecap="round" stroke-width="1.8" transform="rotate(90)"/></g></g></svg>'
-};
-const XQ_HORSE_SVG = {
-  r: '<svg viewBox="0 0 92 92"><g><g fill="none" stroke="#000"><path d="m48.126905 28.604819c-13.656691 3.102688-21.868938 19.514614-20.318437 36.218646l31.650794.109794c-1.41985-5.2227-6.910806-9.204753-10.406802-15.229199 5.252819 1.906163 4.779834-3.023286 15.854082 5.694581.15549-1.142318.411515-1.998535.727367-2.648056 1.825383-3.75373 5.648987-.603904 3.613556-5.877595l-11.245871-11.285664-1.323794-5.55288" stroke-width="2.27194"/><ellipse cx="19.805824" cy="-67.816071" rx=".570748" ry="1.777606" stroke-width="1.822844" transform="matrix(-.35490661 .93490176 -.9421121 -.33529807 0 0)"/><path d="m54.510583 34.393639 5.61951-10.248603c-4.926278.121702-13.065563 3.547108-15.532595 8.370546" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.123167"/><ellipse cx="23.253637" cy="-77.650299" rx=".345173" ry="1.07505" stroke-width="1.102409" transform="matrix(-.35490661 .93490176 -.9421121 -.33529807 0 0)"/></g></g></svg>',
-  b: '<svg viewBox="0 0 92 92"><g stroke="#fdfdfd"><g fill="none"><path d="m48.126905 28.604819c-13.656691 3.102688-21.868938 19.514614-20.318437 36.218646l31.650794.109794c-1.41985-5.2227-6.910806-9.204753-10.406802-15.229199 5.252819 1.906163 4.779834-3.023286 15.854082 5.694581.15549-1.142318.411515-1.998535.727367-2.648056 1.825383-3.75373 5.648987-.603904 3.613556-5.877595l-11.245871-11.285664-1.323794-5.55288" stroke-width="2.27194"/><ellipse cx="19.805824" cy="-67.816071" rx=".570748" ry="1.777606" stroke-width="1.822844" transform="matrix(-.35490661 .93490176 -.9421121 -.33529807 0 0)"/><path d="m54.510583 34.393639 5.61951-10.248603c-4.926278.121702-13.065563 3.547108-15.532595 8.370546" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.123167"/><ellipse cx="23.253637" cy="-77.650299" rx=".345173" ry="1.07505" stroke-width="1.102409" transform="matrix(-.35490661 .93490176 -.9421121 -.33529807 0 0)"/></g></g></svg>'
-};
-const XQ_CHARIOT_SVG = {
-  r: '<svg viewBox="0 0 92 92"><g stroke-linecap="round"><g fill="none" stroke="#000"><g stroke-linejoin="round" stroke-width="1.128305" transform="matrix(1.67486901022 0 0 1.67486901022 -826.99957399526 -1041.24764075241)"><path d="m515.18573 643.56158h12.097403v11.620048h-12.097403z"/><g><path d="m512.62168 655.491947h17.225668v2.690011h-17.225668z"/><path d="m510.74347 658.363815h20.982143v2.410714h-20.982143z"/></g><path d="m530.25 637.53314h-3.875v2.46875h-3.21875v-2.46875h-3.84375v2.46875h-3.21875v-2.46875h-3.875l.0312 5.6875h17.96875v-2.25z"/></g></g></g></svg>',
-  b: '<svg viewBox="0 0 92 92"><g stroke="#fdfdfd" stroke-linecap="round"><g fill="none"><g stroke-linejoin="round" stroke-width="1.128305" transform="matrix(1.67486901022 0 0 1.67486901022 -826.99957399526 -1041.24764075241)"><path d="m515.18573 643.56158h12.097403v11.620048h-12.097403z"/><g><path d="m512.62168 655.491947h17.225668v2.690011h-17.225668z"/><path d="m510.74347 658.363815h20.982143v2.410714h-20.982143z"/></g><path d="m530.25 637.53314h-3.875v2.46875h-3.21875v-2.46875h-3.84375v2.46875h-3.21875v-2.46875h-3.875l.0312 5.6875h17.96875v-2.25z"/></g></g></g></svg>'
-};
-const XQ_CANNON_SVG = {
-  r: '<svg viewBox="0 0 92 92"><g transform="matrix(1.136 0 0 1.136 -95.663 -3.011)"><g fill="none" stroke="#000"><g stroke-width="1.2" transform="matrix(0 1.6096 -1.6897 0 1021.1269 -482.7349)"><circle cx="328.36" cy="530.18" r="3.09" stroke-linecap="round" stroke-linejoin="round"/><circle cx="328.36" cy="530.18" r="5.11" stroke-linecap="round" stroke-linejoin="round"/><path d="m328.93092 525.18882c.10522-1.45209-.29463-5.24017-.56821-8.27062l-3.34613-.0631c-2.82833 7.30933-5.75997 14.2007-4.9245 18.18274.83548 3.98203 5.1928 5.53828 7.95496 2.46225l1.95717 2.77791.00003 3.72494 2.27284.18944-.0631-4.35629-2.90419-4.48254"/></g></g></g></svg>',
-  b: '<svg viewBox="0 0 92 92"><g stroke="#fdfdfd" transform="matrix(1.136 0 0 1.136 -251.88 -1.4045)"><g fill="none"><g stroke-width="1.2" transform="matrix(0 1.6096 -1.6897 0 1158.6451 -484.1491)"><circle cx="328.36" cy="530.18" r="3.09" stroke-linecap="round" stroke-linejoin="round"/><circle cx="328.36" cy="530.18" r="5.11" stroke-linecap="round" stroke-linejoin="round"/><path d="m328.93092 525.18882c.10522-1.45209-.29463-5.24017-.56821-8.27062l-3.34613-.0631c-2.82833 7.30933-5.75997 14.2007-4.9245 18.18274.83548 3.98203 5.1928 5.53828 7.95496 2.46225l1.95717 2.77791.00003 3.72494 2.27284.18944-.0631-4.35629-2.90419-4.48254"/></g></g></g></svg>'
-};
-const XQ_SOLDIER_SVG = {
-  r: '<svg viewBox="0 0 92 92"><g stroke-linecap="round" transform="matrix(1.1359702 0 0 1.1359702 -84.819407 -4.215927)"><g fill="none" stroke="#000"><path d="m131.55335 63.633336c-1.14775-4.810578-4.32372-8.844906-8.59691-11.073971 2.73224-2.255935 4.46845-5.660679 4.46845-9.471167 0-5.39964-3.50743-9.969975-8.35407-11.608238.36338-.650448.58286-1.387658.58286-2.185651 0-2.492928-2.02412-4.517003-4.51702-4.517003-2.49291 0-4.51701 2.024075-4.51701 4.517003 0 .8024.26432 1.532689.63143 2.185651-4.86355 1.62871-8.35407 6.196496-8.35407 11.608238 0 3.810488 1.74965 7.215232 4.46845 9.471167-4.27321 2.229065-7.449179 6.263393-8.59691 11.073971z" stroke-linejoin="round" stroke-width="2"/></g></g></svg>',
-  b: '<svg viewBox="0 0 92 92"><g stroke="#fdfdfd" stroke-linecap="round" transform="matrix(1.1359701 0 0 1.1359701 -191.63605 .60359)"><g fill="none"><path d="m225.58457 59.390695c-1.14775-4.810578-4.32372-8.844906-8.59691-11.073971 2.73224-2.255935 4.46845-5.660679 4.46845-9.471167 0-5.39964-3.50743-9.969975-8.35407-11.608238.36338-.650448.58286-1.387658.58286-2.185651 0-2.492928-2.02412-4.517003-4.51702-4.517003-2.49291 0-4.51701 2.024075-4.51701 4.517003 0 .8024.26432 1.532689.63143 2.185651-4.86355 1.62871-8.35407 6.196496-8.35407 11.608238 0 3.810488 1.74965 7.215232 4.46845 9.471167-4.27321 2.229065-7.44918 6.263393-8.59691 11.073971z" stroke-linejoin="round" stroke-width="2"/></g></g></svg>'
+const XQ_SVG_OPEN = '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">';
+
+const XQ_SYMBOL_PARTS = {
+  // Crown: three points, a band and a jewel.
+  G: '<path d="M18 70 L13 30 L34 48 L50 18 L66 48 L87 30 L82 70 Z"/><path d="M18 84 H82"/><circle cx="50" cy="58" r="5" fill="currentColor" stroke="none"/>',
+  // Official's hat: dome, brim with two side wings, knob on top.
+  A: '<path d="M28 62 Q28 30 50 30 Q72 30 72 62 Z"/><path d="M12 72 H88"/><path d="M12 72 L8 56 M88 72 L92 56"/><circle cx="50" cy="18" r="6" fill="currentColor" stroke="none"/><path d="M30 84 H70"/>',
+  // Elephant head from the front: two ears, head, trunk curling right, tusks.
+  E: '<ellipse cx="24" cy="40" rx="13" ry="17"/><ellipse cx="76" cy="40" rx="13" ry="17"/><path d="M36 30 Q50 16 64 30 Q66 46 58 56 L58 74 Q58 86 70 82"/><path d="M36 30 Q34 46 42 56 L42 70"/><path d="M40 60 L30 70 M60 60 L70 70" stroke-width="5"/><circle cx="43" cy="38" r="3.5" fill="currentColor" stroke="none"/><circle cx="57" cy="38" r="3.5" fill="currentColor" stroke="none"/>',
+  // Horse head in profile, facing left, with a mane line.
+  H: '<path d="M36 86 L40 62 Q30 60 20 54 Q16 50 20 44 L34 30 L38 16 L46 26 Q66 26 74 46 Q80 64 74 86 Z"/><path d="M50 30 Q64 40 66 58" stroke-width="5"/><circle cx="34" cy="38" r="4" fill="currentColor" stroke="none"/>',
+  // Cart from the side: box on a platform, two wheels with hubs, shaft.
+  R: '<path d="M20 30 H62 V56 H20 Z"/><path d="M12 56 H74 L90 44"/><circle cx="30" cy="72" r="12"/><circle cx="62" cy="72" r="12"/><circle cx="30" cy="72" r="3" fill="currentColor" stroke="none"/><circle cx="62" cy="72" r="3" fill="currentColor" stroke="none"/>',
+  // Cannon: thick barrel pointing up-right, muzzle ring, one big wheel.
+  C: '<path d="M22 66 L76 30" stroke-width="15"/><circle cx="80" cy="27" r="7"/><circle cx="40" cy="68" r="17"/><circle cx="40" cy="68" r="4" fill="currentColor" stroke="none"/><path d="M14 88 H72"/>',
+  // Soldier: spear on the right, shield with a centre line on the left.
+  P: '<path d="M76 24 V90"/><path d="M68 28 L76 10 L84 28 Z" fill="currentColor"/><path d="M16 36 H58 V58 Q58 78 37 88 Q16 78 16 58 Z"/><path d="M37 42 V80" stroke-width="5"/>'
 };
 
-const XQ_SYMBOL_SVG = {
-  r: {
-    G: XQ_GENERAL_SVG.r,
-    A: XQ_ADVISOR_SVG.r,
-    E: XQ_ELEPHANT_SVG.r,
-    H: XQ_HORSE_SVG.r,
-    R: XQ_CHARIOT_SVG.r,
-    C: XQ_CANNON_SVG.r,
-    P: XQ_SOLDIER_SVG.r
-  },
-  b: {
-    G: XQ_GENERAL_SVG.b,
-    A: XQ_ADVISOR_SVG.b,
-    E: XQ_ELEPHANT_SVG.b,
-    H: XQ_HORSE_SVG.b,
-    R: XQ_CHARIOT_SVG.b,
-    C: XQ_CANNON_SVG.b,
-    P: XQ_SOLDIER_SVG.b
-  }
-};
+const XQ_SYMBOL_SVG = { r: {}, b: {} };
+Object.keys(XQ_SYMBOL_PARTS).forEach(function (type) {
+  const svg = XQ_SVG_OPEN + XQ_SYMBOL_PARTS[type] + "</svg>";
+  XQ_SYMBOL_SVG.r[type] = svg;
+  XQ_SYMBOL_SVG.b[type] = svg;
+});

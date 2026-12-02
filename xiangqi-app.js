@@ -20,8 +20,8 @@ const XQ_CLASSIC_CHARS = {
 
 const XQ_PIECE_NAMES = { G: "General", A: "Advisor", E: "Elephant", H: "Horse", R: "Chariot", C: "Cannon", P: "Soldier" };
 
-// The symbol-style drawings (XQ_SYMBOL_SVG) are in xiangqi-pieces.js,
-// which keeps their own license (CC BY-SA 4.0) apart from this file.
+// The symbol-style drawings (XQ_SYMBOL_SVG, own drawings) are in
+// xiangqi-pieces.js.
 
 const AppStateXiangqi = {
   mode: "offline",        // "offline" | "offline-ai"
