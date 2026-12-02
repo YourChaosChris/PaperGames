@@ -1662,7 +1662,7 @@ const FILE_HASHES = {
   "shogi-app.js": "91acdbcb",
   "sudoku-core.js": "4a266e11",
   "sudoku-app.js": "fa5404ed",
-  "pegsolitaire-core.js": "eb7b970e",
+  "pegsolitaire-core.js": "e7da0a9d",
   "pegsolitaire-app.js": "f2eacb39",
   "minesweeper-core.js": "be615f31",
   "minesweeper-app.js": "3949af6e",

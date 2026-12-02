@@ -243,30 +243,55 @@ const PegSolitaireCore = (function () {
 
   // Hint (task 181): the first jump of a way that ends with one peg, found
   // by depth-first search that remembers dead positions. When the search
-  // budget runs out or no way exists, any jump that keeps the most jumps
+  // budget (50000 positions, well under a second on a PC) runs out or
+  // no way exists, any jump that keeps the most jumps
   // open is given (sure: false). null when no jump is left.
   function hintMove(board, variant, budget) {
     const moves = getLegalMoves(board, variant);
     if (!moves.length) return null;
     const dead = new Set();
     let nodes = 0;
-    const limit = budget || 200000;
-    const key = (b) => b.map((row) => row.map((v) => (v === true ? "1" : v === false ? "0" : "x")).join("")).join("|");
-    function solve(b) {
-      if (countPegs(b) === 1) return true;
-      const k = key(b);
+    const limit = budget || 50000;
+    // One board changed in place (jump, then take back): same search order
+    // and result as before, without copying the board at every step.
+    const b = cloneBoard(board);
+    let pegs = countPegs(b);
+    const key = () => {
+      let k = "";
+      for (let r = 0; r < b.length; r++) {
+        const row = b[r];
+        for (let c = 0; c < row.length; c++) k += row[c] === true ? "1" : row[c] === false ? "0" : "x";
+        k += "|";
+      }
+      return k;
+    };
+    const jump = (m, on) => {
+      b[m.from[0]][m.from[1]] = !on;
+      b[m.over[0]][m.over[1]] = !on;
+      b[m.to[0]][m.to[1]] = on;
+      pegs += on ? -1 : 1;
+    };
+    function solve() {
+      if (pegs === 1) return true;
+      const k = key();
       if (dead.has(k)) return false;
       if (++nodes > limit) throw new Error("budget");
       const next = getLegalMoves(b, variant);
       for (let i = 0; i < next.length; i++) {
-        if (solve(applyMove(b, next[i]))) return true;
+        jump(next[i], true);
+        const ok = solve();
+        jump(next[i], false);
+        if (ok) return true;
       }
       dead.add(k);
       return false;
     }
     try {
       for (let i = 0; i < moves.length; i++) {
-        if (solve(applyMove(board, moves[i]))) return { move: moves[i], sure: true };
+        jump(moves[i], true);
+        const ok = solve();
+        jump(moves[i], false);
+        if (ok) return { move: moves[i], sure: true };
       }
     } catch (e) { /* budget used up */ }
     let best = moves[0];
