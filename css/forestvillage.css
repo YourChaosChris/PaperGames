@@ -36,7 +36,7 @@
 .fv-field {
   display: flex;
   flex-direction: column;
-  width: 23.5%;
+  width: 32%;
   margin: 0 2% var(--space-2) 0;
   padding: var(--space-1);
   background: #fff;
@@ -48,8 +48,20 @@
   line-height: 1.25;
 }
 
-.fv-field:nth-child(4n) {
+/* The forest is a 3 x 3 map: three fields per row on every screen. */
+.fv-field:nth-child(3n) {
   margin-right: 0;
+}
+
+.fv-field-name,
+.fv-field-gain,
+.fv-field-shared {
+  hyphens: auto;
+  overflow-wrap: break-word;
+}
+
+.fv-field-shared {
+  font-style: italic;
 }
 
 .fv-field:disabled {
@@ -187,12 +199,12 @@ li.fv-card {
 }
 
 @media (max-width: 520px) {
-  /* Narrow screens: forest 2 per row, cards one per row. */
+  /* Narrow screens: the forest stays 3 x 3 with smaller text, cards one per row. */
   .fv-field {
-      width: 49%;
+      font-size: 0.7rem;
     }
-    .fv-field:nth-child(2n) {
-      margin-right: 0;
+    .fv-field-name {
+      font-size: 0.78rem;
     }
     .fv-cards > li,
     li.fv-card {

@@ -1,18 +1,19 @@
 // forestvillage-app.js
 // Wires ForestVillageCore ("Forest Village") to forestvillage.html.
 //
-// Layout: a status line, the shared season, the player's squirrels and
-// resources, the forest map (8 field buttons with what they give, the extra
-// for the first squirrel and who stands there), the Clearing (6 open
-// cards), the hand, the action buttons (Build, End turn), the village, the
-// task card, the points (also of the others) and the log. A turn: tap a
-// field to send a squirrel, then tap a card (Clearing or hand) and "Build",
-// or "End turn" - "Build" shows what is missing when it can't be paid.
+// Layout: a status line, the turn count, where the squirrel stands and the
+// resources, the forest map (3 x 3 field buttons with what they give alone
+// and shared and whose squirrel stands there; fields in reach are framed),
+// the Clearing (6 open cards), the hand, the action buttons (Build, End
+// turn), the village, the task card, the points (also of the others) and
+// the log. A turn: tap a field to move the squirrel, then tap a card
+// (Clearing or hand) and "Build", or "End turn" - "Build" shows what is
+// missing when it can't be paid.
 //
 // Against the computer the human is player 0; with several people on one
 // device the hand is covered between turns; alone there is no opponent,
 // the target score counts. Every text comes from fv_* i18n keys.
-// Saves of older rules (no `rules: 3`) are dropped without a message.
+// Saves of older rules (no `rules: 4`) are dropped without a message.
 
 const FV_SAVE_KEY = "einkchess_save_forestvillage_v2";
 const FV_OLD_SAVE_KEY = "einkchess_save_forestvillage";
@@ -60,27 +61,25 @@ function cardTextFv(id) {
   if (c.fx.prod) parts.push(fillFv("fv_fx_prod", { s: resTextFv(c.fx.prod) }));
   if (c.fx.gain) parts.push(fillFv("fv_fx_gain", { s: resTextFv(c.fx.gain) }));
   if (c.fx.draw) parts.push(c.fx.draw === 1 ? tFv("fv_fx_draw1") : fillFv("fv_fx_draw", { n: c.fx.draw }));
-  if (c.fx.end) parts.push(fillFv("fv_fx_end_" + c.fx.end.per, { n: c.fx.end.n }));
+  if (c.fx.end) {
+    const e = c.fx.end;
+    parts.push(e.per === "habitat" ? fillFv("fv_fx_end_habitat", { n: e.n, s: tFv("fv_habitat_" + e.h) }) : fillFv("fv_fx_end_" + e.per, { n: e.n }));
+  }
   return parts.join(" ");
 }
 
 function drawTextFv(n) { return n === 1 ? tFv("fv_field_draw1") : fillFv("fv_field_draw", { n }); }
 
-function fieldTextFv(f) {
+// What a field gives: { resources, draw } as "+2 clay, +1 card".
+function gainTextFv(g, draw) {
   const parts = [];
-  if (f.gain) parts.push("+" + resTextFv(f.gain));
-  if (f.draw) parts.push(drawTextFv(f.draw));
+  if (FC().RES.some((k) => g && g[k])) parts.push("+" + resTextFv(g));
+  if (draw) parts.push(drawTextFv(draw));
   return parts.join(tFv("fv_list_sep"));
 }
-
-// The extra for the first squirrel on a field: "first: +1 clay".
-function firstTextFv(f) {
-  const x = f.first || {};
-  const parts = [];
-  if (FC().RES.some((k) => x[k])) parts.push("+" + resTextFv(x));
-  if (x.draw) parts.push(drawTextFv(x.draw));
-  return parts.length ? fillFv("fv_field_first", { s: parts.join(tFv("fv_list_sep")) }) : "";
-}
+function fieldTextFv(f) { return gainTextFv(f.gain, f.draw); }
+// The smaller amount when another squirrel stands there: "shared: +1 clay".
+function sharedTextFv(f) { return fillFv("fv_field_shared", { s: gainTextFv(f.shared, f.shared.draw) }); }
 
 function taskTextFv(id) {
   const t = FC().TASKS.find((x) => x.id === id);
@@ -170,7 +169,7 @@ function showBoardFv() {
   if (menuToggle) I18n.setKey(menuToggle, "menu_toggle");
 }
 
-// Task 235: cards drawn face down (field, building, new season) are marked
+// Task 235: cards drawn face down (field or building) are marked
 // (card-new) in the hand until the player's next own action, and named in
 // the status line. The core counts the cards drawn per player
 // (players[p].drawn); a drawn card goes to the end of the hand.
@@ -248,7 +247,7 @@ function doFv(act) {
 
 function onFieldFv(i) {
   if (!humanTurnFv()) return;
-  doFv({ type: "place", field: i });
+  doFv({ type: "move", field: i });
 }
 
 function onCardFv(from, index) {
@@ -336,16 +335,16 @@ function cardHtmlFv(id, from, index, p, s, canTap, fresh) {
   const c = FC().card(id);
   const sel = AppStateFv.sel && AppStateFv.sel.from === from && AppStateFv.sel.index === index;
   const built = from === "village";
-  const discounted = !built && FC().discountedAnimal(p, id);
   const ok = built || FC().canBuild(s, p, id);
   const cls = ["fv-card"];
   if (sel) cls.push("fv-selected");
   if (!ok) cls.push("fv-unaffordable");
   if (fresh) cls.push("card-new");
   // Cards already in the village show no price.
-  const cost = built ? "" : discounted ? fillFv("fv_cost_discount", { s: resTextFv(FC().costFor(p, id)) }) : fillFv("fv_cost", { s: resTextFv(c.cost) });
-  const kind = tFv(c.kind === "animal" ? "fv_kind_animal" : "fv_kind_building");
-  const lines = [kind + " · " + fillFv("fv_points", { n: c.pts }), cost, cardTextFv(id), fillFv("fv_habitat_line", { s: tFv("fv_habitat_" + c.habitat) })].filter(Boolean);
+  const cost = built ? "" : fillFv("fv_cost", { s: resTextFv(c.cost) });
+  // Open cards of the forest say which field they lie on.
+  const where = from === "clearing" ? fillFv("fv_card_field", { s: tFv("fv_field_" + FC().FIELDS[index].id) }) : "";
+  const lines = [where, fillFv("fv_points", { n: c.pts }), cost, cardTextFv(id), fillFv("fv_habitat_line", { s: tFv("fv_habitat_" + c.habitat) })].filter(Boolean);
   const label = [cardNameFv(id)].concat(lines).concat(ok ? [] : [tFv("fv_aria_unaffordable")]).join(", ");
   const inner = '<span class="fv-card-name">' + escFv(cardNameFv(id)) + "</span>" + lines.map((l) => '<span class="fv-card-line">' + escFv(l) + "</span>").join("");
   if (!canTap) return '<li class="' + cls.join(" ") + '" aria-label="' + escFv(label) + '">' + inner + "</li>";
@@ -369,29 +368,29 @@ function renderFv() {
   const myTurn = humanTurnFv() && s.current === me;
   const legal = myTurn ? FC().legalActions(s) : [];
 
-  // Season, workers, resources.
+  // Turn, squirrel, resources.
+  const turnNo = Math.min(FC().TURNS, p.turns + (s.current === me && s.phase === "move" ? 1 : 0));
   document.getElementById("fv-me").innerHTML =
-    "<strong>" + escFv(playerNameFv(me)) + "</strong> · " + escFv(fillFv("fv_season_now", { s: tFv("fv_season_" + FC().season(s)) })) +
-    " · " + escFv(fillFv("fv_workers", { n: p.workers - p.placed, m: p.workers })) +
+    "<strong>" + escFv(playerNameFv(me)) + "</strong> · " + escFv(fillFv("fv_turn_now", { n: Math.max(1, turnNo), m: FC().TURNS })) +
+    " · " + escFv(fillFv("fv_pos_now", { x: tFv("fv_field_" + FC().FIELDS[p.pos].id) })) +
     '<br><span class="fv-res">' + FC().RES.map((k) => escFv(fillFv("fv_res_amount", { n: p.res[k], r: tFv("fv_res_" + k) }))).join(" · ") + "</span>";
 
-  // Forest map.
+  // Forest map (3 x 3).
   const fields = document.getElementById("fv-fields");
   fields.innerHTML = FC().FIELDS.map((f, i) => {
-    const who = s.fields[i].map(playerNameFv);
-    const firstFree = !s.fields[i].length;
-    const can = legal.some((a) => a.type === "place" && a.field === i);
+    const who = s.players.map((q, j) => (q.pos === i ? playerNameFv(j) : null)).filter(Boolean);
+    const can = legal.some((a) => a.type === "move" && a.field === i);
     const cls = ["fv-field"];
-    if (!firstFree) cls.push("fv-taken");
+    if (who.length) cls.push("fv-taken");
     if (can) cls.push("fv-target");
-    // The extra is shown only while nobody has been there this season.
-    const first = firstFree ? firstTextFv(f) : "";
-    const text = fieldTextFv(f) + (first ? " · " + first : "");
+    const text = fieldTextFv(f);
+    const shared = sharedTextFv(f);
     const whoText = who.length ? fillFv("fv_field_who", { p: who.join(tFv("fv_list_sep")) }) : "";
-    const label = [tFv("fv_field_" + f.id), text, whoText].filter(Boolean).join(", ");
+    const label = [tFv("fv_field_" + f.id), text, shared, whoText].filter(Boolean).join(", ");
     return '<button type="button" class="' + cls.join(" ") + '" data-field="' + i + '"' + (can ? "" : " disabled") + ' aria-label="' + escFv(label) + '">' +
       '<span class="fv-field-name">' + escFv(tFv("fv_field_" + f.id)) + "</span>" +
       '<span class="fv-field-gain">' + escFv(text) + "</span>" +
+      '<span class="fv-field-shared">' + escFv(shared) + "</span>" +
       (whoText ? '<span class="fv-field-who">' + escFv(whoText) + "</span>" : "") + "</button>";
   }).join("");
   fields.querySelectorAll(".fv-field").forEach((b) => b.addEventListener("click", () => onFieldFv(parseInt(b.getAttribute("data-field"), 10))));
@@ -416,22 +415,22 @@ function renderFv() {
   document.getElementById("resign-button").classList.toggle("hidden", AppStateFv.gameOver);
   let info = "";
   if (selId && !canBuild && myTurn) {
-    if (p.village.length >= FC().MAX_VILLAGE) info = tFv("fv_info_full");
-    else if (s.phase === "place") info = tFv("fv_info_place_first");
+    if (s.phase === "move") info = tFv("fv_info_place_first");
+    else if (sel.from === "clearing" && sel.index !== p.pos) info = fillFv("fv_info_not_here", { c: cardNameFv(selId), s: tFv("fv_field_" + FC().FIELDS[sel.index].id) });
     else info = fillFv("fv_info_missing", { c: cardNameFv(selId), s: missingTextFv(p, selId) });
   } else if (selId) info = cardNameFv(selId) + ": " + (cardTextFv(selId) || fillFv("fv_points", { n: FC().card(selId).pts }));
   document.getElementById("fv-info").textContent = info;
 
   // Village.
-  document.getElementById("fv-village-title").textContent = fillFv("fv_village_title", { n: p.village.length, m: FC().MAX_VILLAGE });
+  document.getElementById("fv-village-title").textContent = fillFv("fv_village_title", { n: p.village.length });
   document.getElementById("fv-village").innerHTML = p.village.map((v) => cardHtmlFv(v.id, "village", 0, p, s, false)).join("") || "<li>" + escFv(tFv("fv_village_empty")) + "</li>";
 
   // Task and points.
-  document.getElementById("fv-task").textContent = taskTextFv(s.task) + " " + (FC().taskDone(s, p) ? tFv("fv_task_done") : "");
+  document.getElementById("fv-task").textContent = taskTextFv(p.task) + " " + (FC().taskDone(s, p) ? tFv("fv_task_done") : "");
   document.getElementById("fv-score").innerHTML = s.players.map((q, i) => {
     const sc = FC().score(s, i);
     // Second line in the name cell: cards in the village (saves a column on narrow screens).
-    const count = tFv("fv_score_count") + ": " + q.village.length + " / " + FC().MAX_VILLAGE;
+    const count = tFv("fv_score_count") + ": " + q.village.length;
     return "<tr><th scope=\"row\">" + escFv(playerNameFv(i)) + '<span class="fv-score-count">' + escFv(count) + "</span></th><td>" + sc.cards + "</td><td>" + sc.ranges + "</td><td>" + sc.bonus + "</td><td>" + sc.task + "</td><td><strong>" + sc.total + "</strong></td></tr>";
   }).join("");
   document.getElementById("fv-solo").textContent = s.players.length === 1 ? fillFv("fv_solo_target", { n: FC().SOLO_TARGET }) : "";
@@ -441,10 +440,9 @@ function renderFv() {
 
 function logLineFv(s, e) {
   switch (e.k) {
-    case "place": return fillFv(e.first ? "fv_log_place_first" : "fv_log_place", { p: playerNameFv(e.p), x: tFv("fv_field_" + FC().FIELDS[e.field].id) }) +
-      (e.produced ? " " + tFv("fv_log_produced") : "");
-    case "build": return fillFv(e.discounted ? "fv_log_build_discount" : "fv_log_build", { p: playerNameFv(e.p), c: cardNameFv(e.c) });
-    case "season": return fillFv("fv_log_season", { p: playerNameFv(e.p), s: tFv("fv_season_" + e.season) });
+    case "move": return fillFv(e.shared ? "fv_log_move_shared" : "fv_log_move", { p: playerNameFv(e.p), x: tFv("fv_field_" + FC().FIELDS[e.field].id) });
+    case "income": return fillFv("fv_log_income", { p: playerNameFv(e.p), s: resTextFv(e.g) });
+    case "build": return fillFv("fv_log_build", { p: playerNameFv(e.p), c: cardNameFv(e.c) });
     case "end": return tFv("fv_log_end");
     default: return "";
   }
@@ -465,7 +463,7 @@ document.addEventListener("DOMContentLoaded", () => {
       return FC().chooseAction(AppStateFv.state, "hard", () => 0.5);
     },
     marks: (a) => {
-      if (a.type === "place") return [`#fv-fields [data-field="${a.field}"]`];
+      if (a.type === "move") return [`#fv-fields [data-field="${a.field}"]`];
       if (a.type === "build") return [`#fv-${a.from} [data-from="${a.from}"][data-index="${a.index}"]`, "#fv-build"];
       return ["#fv-end"];
     }

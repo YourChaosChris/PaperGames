@@ -857,21 +857,22 @@ all parts back into one log in list order. The last line is exactly
   "Forest Village" (rules 3): 50 different cards (25 buildings, 25
   animals) in five habitats with 5 of each kind, all names in 12
   languages; 500 computer games for each number of players (1 to 4),
-  levels mixed - every game ends, every move is legal, resources never
-  below 0, at most 12 cards per village and 6 squirrels, wins rise with
-  the level (printed per level, with points, cards and turns) -; 500
-  games per number of players (2 to 4) with Hard on every seat, each seat
-  within 5 points of its fair share; Hard beats Easy in at least 75 %,
-  Hard beats Medium and Medium beats Easy in more than 50 % of 400
-  two-player games; single rules (first squirrel extra, build phase,
-  habitat discount, home ranges, production after every second squirrel,
-  shared seasons and starter, more squirrels with a bigger village, hands
-  filled up to 4, full village, old saves not current). `GAMES=100` for a
-  short run. About a minute and a half.
+  levels mixed - every game ends after 16 turns each, every move is legal,
+  resources never below 0, wins rise with the level (printed per level,
+  with points and cards) -; 500 games per number of players (2 to 4) with
+  Hard on every seat, each seat within 5 points of its fair share, with 2
+  players the starting player wins 45-55 %; Hard beats Easy in at least
+  75 %, Hard beats Medium and Medium beats Easy in more than 50 % of 400
+  two-player games; single rules of version 4 (3 x 3 map, moves of 1-2
+  steps without diagonals, shared fields give less, build phase, income
+  on every second own turn and not when built, home ranges, end bonuses
+  by habitat, tasks, game end, old saves not current). `GAMES=100` for a
+  short run. About two minutes.
 - `node tests/forestvillage-ui.js` - needs the server (`BASE_URL` or
-  `--base`). German page at 360 x 640: send a squirrel, the extra of the
-  first squirrel, build or end the turn, the computer moves, a whole game
-  to its result, save and reload, old saves (rules 2 and the first key)
+  `--base`). German page at 360 x 640: rules 4, 9 fields with alone and
+  shared amounts, only fields in reach usable, move the squirrel, build
+  or end the turn, the computer moves, a whole game to its result after
+  16 turns, save and reload, old saves (rules 3 and the first key)
   dropped silently, buttons and fields at least 44 px, no horizontal
   scrolling on the game and rules page, no console errors.
 - `node tests/adventurebook-core.js` - no server or browser needed.
