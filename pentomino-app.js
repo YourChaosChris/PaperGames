@@ -240,8 +240,14 @@ function onCellPt(i) {
     setStatusPt("Choose a piece below the board.");
     return;
   }
-  const cells = PentominoCore.cellsAt(p.rows, p.cols, currentShapePt(), 0, i);
-  if (!cells || !PentominoCore.fits(p, AppStatePt.placements, cells)) {
+  // Anchor (dot) first, then each other cell of the piece, in fixed order.
+  const shape = currentShapePt();
+  let cells = null;
+  for (let a = 0; a < shape.length && !cells; a++) {
+    const c = PentominoCore.cellsAt(p.rows, p.cols, shape, a, i);
+    if (c && PentominoCore.fits(p, AppStatePt.placements, c)) cells = c;
+  }
+  if (!cells) {
     setStatusPt("The piece does not fit there.");
     return;
   }

@@ -32,6 +32,16 @@ const check = (name, ok) => { if (!ok) { fails.push(name); console.log("FAIL " +
   // A piece on a blocked square is refused.
   await page.evaluate(() => { selectPt(AppStatePt.puzzle.pieces[0]); onCellPt(AppStatePt.puzzle.blocked[0]); });
   check("blocked square refuses", await page.evaluate(() => AppStatePt.placements.length === 0));
+  // Task 256: tapping a non-anchor cell of the right place lays the piece; an impossible spot still refuses.
+  await page.evaluate(() => {
+    const p = AppStatePt.puzzle, pl = p.solution[0];
+    selectPt(pl.piece);
+    const want = JSON.stringify(PentominoCore.normalize(pl.cells.map((i) => [Math.floor(i / p.cols), i % p.cols])));
+    for (let m = 0; m < 2; m++) for (let r = 0; r < 4; r++) if (JSON.stringify(PentominoCore.transform(pl.piece, r, m === 1)) === want) { AppStatePt.rot = r; AppStatePt.mirror = m === 1; }
+    onCellPt(pl.cells.slice().sort((a, b) => a - b)[4]);
+  });
+  check("tap on last cell lays piece", await page.evaluate(() => { const pl = AppStatePt.puzzle.solution[0], got = AppStatePt.placements[0]; return !!got && got.cells.slice().sort((a, b) => a - b).join() === pl.cells.slice().sort((a, b) => a - b).join(); }));
+  await page.evaluate(() => { AppStatePt.placements.length = 0; AppStatePt.selected = null; });
   // Hint names a place.
   await page.click("#pt-hint");
   check("hint marks cells", (await page.$$eval("#pt-board .pt-hint", (e) => e.length)) === 5);

@@ -8,7 +8,7 @@ Object.assign(STRINGS.it, {
     pt_term_pieces: "I pezzi",
     pt_rules_pieces: "Ci sono esattamente dodici modi di unire cinque quadrati lato contro lato, se le forme ruotate o capovolte contano come uguali. Ogni pezzo porta la sua solita lettera (F, I, L, N, P, T, U, V, W, X, Y, Z) e il suo motivo in bianco e nero.",
     pt_term_lay: "Posare",
-    pt_rules_lay: "Scegli un pezzo sotto il tavoliere. Ruota ↻ e Capovolgi ⇋ cambiano come è messo; il suo punto segna una casella. Tocca la casella dove deve andare il punto: se il pezzo ci sta, viene posato. Tocca un pezzo posato per riprenderlo. Non serve trascinare.",
+    pt_rules_lay: "Scegli un pezzo sotto il tavoliere. Ruota ↻ e Capovolgi ⇋ cambiano come è messo; il suo punto segna una casella. Tocca la casella dove deve andare il punto: se il pezzo ci sta, viene posato. Tocca un pezzo posato per riprenderlo. Non serve trascinare. Se non entra con il punto lì, gli altri quadrati del pezzo vengono provati su quel quadrato, in un ordine fisso.",
     pt_term_free: "Posa libera",
     pt_rules_free: "Posa i pezzi finché il rettangolo è pieno: vale qualsiasi riempimento. Facile: 5 pezzi in 5 × 5. Medio: 8 pezzi in 5 × 8. Difficile: tutti i 12 in 6 × 10, 5 × 12, 4 × 15 o 3 × 20.",
     pt_term_fixed: "Pezzi di partenza dati",

@@ -8,7 +8,7 @@ Object.assign(STRINGS.es, {
     pt_term_pieces: "Las piezas",
     pt_rules_pieces: "Hay exactamente doce formas de unir cinco cuadrados lado con lado, si las formas giradas o volteadas cuentan como iguales. Cada pieza lleva su letra habitual (F, I, L, N, P, T, U, V, W, X, Y, Z) y su propio dibujo en blanco y negro.",
     pt_term_lay: "Colocar",
-    pt_rules_lay: "Elige una pieza debajo del tablero. Girar ↻ y Voltear ⇋ cambian cómo está; su punto marca una casilla. Toca la casilla donde debe ir el punto: si la pieza cabe, se coloca. Toca una pieza colocada para recogerla. No hace falta arrastrar.",
+    pt_rules_lay: "Elige una pieza debajo del tablero. Girar ↻ y Voltear ⇋ cambian cómo está; su punto marca una casilla. Toca la casilla donde debe ir el punto: si la pieza cabe, se coloca. Toca una pieza colocada para recogerla. No hace falta arrastrar. Si no encaja con el punto allí, se prueban los otros cuadrados de la pieza en ese cuadrado, en un orden fijo.",
     pt_term_free: "Colocación libre",
     pt_rules_free: "Coloca las piezas hasta llenar el rectángulo: cualquier relleno vale. Fácil: 5 piezas en 5 × 5. Medio: 8 piezas en 5 × 8. Difícil: las 12 en 6 × 10, 5 × 12, 4 × 15 o 3 × 20.",
     pt_term_fixed: "Piezas de inicio dadas",

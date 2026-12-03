@@ -8,7 +8,7 @@ Object.assign(STRINGS.nl, {
     pt_term_pieces: "De stukken",
     pt_rules_pieces: "Er zijn precies twaalf manieren om vijf vierkantjes rand aan rand te leggen, als gedraaide en gespiegelde vormen als gelijk tellen. Elk stuk draagt zijn gebruikelijke letter - F, I, L, N, P, T, U, V, W, X, Y, Z - en een eigen zwart-wit patroon.",
     pt_term_lay: "Leggen",
-    pt_rules_lay: "Kies een stuk onder het speelveld. Draaien ↻ en Spiegelen ⇋ veranderen hoe het ligt; zijn stip markeert één vakje. Tik op het vakje waar de stip moet komen: past het stuk, dan wordt het gelegd. Tik op een gelegd stuk om het weer op te pakken. Slepen is niet nodig.",
+    pt_rules_lay: "Kies een stuk onder het speelveld. Draaien ↻ en Spiegelen ⇋ veranderen hoe het ligt; zijn stip markeert één vakje. Tik op het vakje waar de stip moet komen: past het stuk, dan wordt het gelegd. Tik op een gelegd stuk om het weer op te pakken. Slepen is niet nodig. Als het niet past met de punt daar, worden de andere vierkanten van het stuk op dat vierkant geprobeerd, in een vaste volgorde.",
     pt_term_free: "Vrij leggen",
     pt_rules_free: "Leg de stukken tot de rechthoek vol is - elke vulling telt. Makkelijk: 5 stukken in 5 × 5. Gemiddeld: 8 stukken in 5 × 8. Moeilijk: alle 12 in 6 × 10, 5 × 12, 4 × 15 of 3 × 20.",
     pt_term_fixed: "Startstukken gegeven",

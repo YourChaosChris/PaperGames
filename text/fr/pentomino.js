@@ -8,7 +8,7 @@ Object.assign(STRINGS.fr, {
     pt_term_pieces: "Les pièces",
     pt_rules_pieces: "Il existe exactement douze façons d'assembler cinq carrés bord à bord, si l'on compte comme identiques les formes tournées ou retournées. Chaque pièce porte sa lettre habituelle (F, I, L, N, P, T, U, V, W, X, Y, Z) et son propre motif noir et blanc.",
     pt_term_lay: "Poser",
-    pt_rules_lay: "Choisissez une pièce sous le plateau. Tourner ↻ et Retourner ⇋ changent son orientation ; son point marque une case. Touchez la case où doit aller le point : si la pièce rentre, elle est posée. Touchez une pièce posée pour la reprendre. Pas besoin de glisser.",
+    pt_rules_lay: "Choisissez une pièce sous le plateau. Tourner ↻ et Retourner ⇋ changent son orientation ; son point marque une case. Touchez la case où doit aller le point : si la pièce rentre, elle est posée. Touchez une pièce posée pour la reprendre. Pas besoin de glisser. S'il ne rentre pas avec le point à cet endroit, les autres cases de la pièce sont essayées sur cette case, dans un ordre fixe.",
     pt_term_free: "Placement libre",
     pt_rules_free: "Posez les pièces jusqu'à remplir le rectangle : tout remplissage compte. Facile : 5 pièces en 5 × 5. Moyen : 8 pièces en 5 × 8. Difficile : les 12 en 6 × 10, 5 × 12, 4 × 15 ou 3 × 20.",
     pt_term_fixed: "Pièces de départ imposées",

@@ -8,7 +8,7 @@ Object.assign(STRINGS.en, {
     pt_term_pieces: "The pieces",
     pt_rules_pieces: "There are exactly twelve ways to join five squares edge to edge, if turned and flipped shapes count as the same. Each piece carries its usual letter - F, I, L, N, P, T, U, V, W, X, Y, Z - and its own black-and-white pattern.",
     pt_term_lay: "Laying",
-    pt_rules_lay: "Choose a piece below the board. Turn ↻ and Flip ⇋ change how it lies; its dot marks one square. Tap the square where the dot should go: the piece is laid if it fits. Tap a laid piece to pick it up again. No dragging is needed.",
+    pt_rules_lay: "Choose a piece below the board. Turn ↻ and Flip ⇋ change how it lies; its dot marks one square. Tap the square where the dot should go: the piece is laid if it fits. Tap a laid piece to pick it up again. No dragging is needed. If it does not fit with the dot there, the piece's other squares are tried on that square, in a fixed order.",
     pt_term_free: "Free laying",
     pt_rules_free: "Lay the pieces until the rectangle is full - any filling counts. Easy: 5 pieces in 5 × 5. Medium: 8 pieces in 5 × 8. Hard: all 12 in 6 × 10, 5 × 12, 4 × 15 or 3 × 20.",
     pt_term_fixed: "Start pieces given",

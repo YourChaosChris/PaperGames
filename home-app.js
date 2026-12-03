@@ -137,7 +137,19 @@
     window.location.href = pick.slug + ".html";
   }
 
+  // Task 257: 1 to 24 December (device date, AdventCore.season) a link to
+  // the Advent calendar; the rest of the year the section stays hidden.
+  function renderAdvent() {
+    const section = document.getElementById("section-advent");
+    const link = document.getElementById("home-advent-link");
+    if (!section || !link || typeof AdventCore === "undefined") return;
+    const on = AdventCore.season() === "advent";
+    section.classList.toggle("hidden", !on);
+    if (on) link.textContent = t("home_advent").split("{n}").join(String(AdventCore.dayOf().day));
+  }
+
   function renderAll() {
+    renderAdvent();
     renderContinuePlaying();
     renderFavorites();
     renderCategories();

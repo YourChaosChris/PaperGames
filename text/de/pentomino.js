@@ -8,7 +8,7 @@ Object.assign(STRINGS.de, {
     pt_term_pieces: "Die Teile",
     pt_rules_pieces: "Es gibt genau zwölf Arten, fünf Quadrate Kante an Kante zusammenzusetzen, wenn gedrehte und gespiegelte Formen als gleich zählen. Jedes Teil trägt seinen üblichen Buchstaben – F, I, L, N, P, T, U, V, W, X, Y, Z – und sein eigenes schwarz-weißes Muster.",
     pt_term_lay: "Legen",
-    pt_rules_lay: "Wähle ein Teil unter dem Feld. Drehen ↻ und Spiegeln ⇋ ändern, wie es liegt; sein Punkt markiert ein Quadrat. Tippe auf das Feld, wohin der Punkt soll: Passt das Teil, wird es gelegt. Tippe ein gelegtes Teil an, um es wieder aufzunehmen. Ziehen ist nicht nötig.",
+    pt_rules_lay: "Wähle ein Teil unter dem Feld. Drehen ↻ und Spiegeln ⇋ ändern, wie es liegt; sein Punkt markiert ein Quadrat. Tippe auf das Feld, wohin der Punkt soll: Passt das Teil, wird es gelegt. Tippe ein gelegtes Teil an, um es wieder aufzunehmen. Ziehen ist nicht nötig. Passt es mit dem Punkt dort nicht, werden die anderen Felder des Teils der Reihe nach auf dieses Feld probiert, in fester Reihenfolge.",
     pt_term_free: "Freies Legen",
     pt_rules_free: "Lege die Teile, bis das Rechteck voll ist – jede Füllung zählt. Leicht: 5 Teile in 5 × 5. Mittel: 8 Teile in 5 × 8. Schwer: alle 12 in 6 × 10, 5 × 12, 4 × 15 oder 3 × 20.",
     pt_term_fixed: "Startteile vorgegeben",

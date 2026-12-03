@@ -13,6 +13,12 @@
 
 const RELEASE_NOTES = [
   {
+    version: "v313",
+    date: "2026-12-03",
+    key: "release_v313",
+    text: "Until Christmas the home page links to the Advent calendar, Pentomino pieces can be laid by tapping any of their squares, and the picture puzzle is explained better."
+  },
+  {
     version: "v312",
     date: "2026-12-03",
     key: "release_v312",

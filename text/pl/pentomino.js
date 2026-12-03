@@ -8,7 +8,7 @@ Object.assign(STRINGS.pl, {
     pt_term_pieces: "Klocki",
     pt_rules_pieces: "Istnieje dokładnie dwanaście sposobów połączenia pięciu kwadratów bokami, jeśli kształty obrócone i odbite liczyć jako takie same. Każdy klocek ma swoją zwykłą literę - F, I, L, N, P, T, U, V, W, X, Y, Z - i własny czarno-biały wzór.",
     pt_term_lay: "Układanie",
-    pt_rules_lay: "Wybierz klocek pod planszą. Obróć ↻ i Odbij ⇋ zmieniają jego położenie; kropka oznacza jedno pole. Dotknij pola, na które ma trafić kropka: jeśli klocek pasuje, zostaje położony. Dotknij położonego klocka, aby go podnieść. Przeciąganie nie jest potrzebne.",
+    pt_rules_lay: "Wybierz klocek pod planszą. Obróć ↻ i Odbij ⇋ zmieniają jego położenie; kropka oznacza jedno pole. Dotknij pola, na które ma trafić kropka: jeśli klocek pasuje, zostaje położony. Dotknij położonego klocka, aby go podnieść. Przeciąganie nie jest potrzebne. Jeśli nie pasuje z kropką tam, inne kwadraty elementu są próbowane na tym kwadracie, w stałej kolejności.",
     pt_term_free: "Swobodne układanie",
     pt_rules_free: "Układaj klocki, aż prostokąt będzie pełny - liczy się każde wypełnienie. Łatwy: 5 klocków w 5 × 5. Średni: 8 klocków w 5 × 8. Trudny: wszystkie 12 w 6 × 10, 5 × 12, 4 × 15 lub 3 × 20.",
     pt_term_fixed: "Podane klocki startowe",

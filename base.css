@@ -3654,6 +3654,20 @@ button.concan-meld {
   font-size: 0.8rem;
 }
 
+/* Task 257: Advent calendar link on the home page, 1 to 24 December. */
+.home-advent {
+  margin: 0;
+}
+
+.home-advent a {
+  display: block;
+  min-height: 44px;
+  padding: 10px 0;
+  box-sizing: border-box;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
 .game-compact-grid {
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
 }

@@ -66,6 +66,9 @@ const report = [];
     for (const data of [false, true]) {
       const c = await browser.newContext({ viewport: { width: W, height: H } });
       await c.addInitScript(([data, favs, recent]) => {
+        // Task 257: June, so the December Advent box doesn't change the heights.
+        const R = Date, f = new R(2026, 5, 15, 12).getTime();
+        window.Date = class extends R { constructor(...a) { if (a.length) super(...a); else super(f); } static now() { return f; } };
         try {
           localStorage.clear();
           localStorage.setItem("einkchess_lang", "de");
