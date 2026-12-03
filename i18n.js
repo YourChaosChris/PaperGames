@@ -665,6 +665,8 @@ const STRINGS = {
     guide_update_done: "Cache cleared. Reloading…",
 
     about_intro: "I searched for a simple chess game for my eReader — but all I found were people searching, not playing. So I built my own. That’s how PaperGames was born, and I’m happy to share it with everyone. It has since grown into a small collection of E-Ink-friendly board games, with more planned.",
+
+    store_about_note: "CalmGames is the app version of the PaperGames website.",
     about_donate_intro: "If you enjoy PaperGames or have ideas for improvements, you can send feedback and support the project here:",
     about_donate_button: "Buy me a coffee",
     about_qr_text: "Or scan this QR code to open the donation page on your phone:",
@@ -809,6 +811,7 @@ const STRINGS = {
     release_v297: "New rule variants: Spanish draughts, Oware for Mancala and Twelve Men's Morris with diagonals. More games have a Hint button, and the settings offer text at 125 or 150 % and high contrast. In Rummy you choose which card a joker at the end of a new run stands for, and an update now loads only once.",
     release_v298: "Marble Brink, Wall Maze, Poker, Fairy-Tale Villains and Forest Village now have a Hint button too.",
     release_v299: "Kindle browsers now ask with Yes and No buttons, so resigning, restarting, resetting statistics, changing draughts rules and opening move links work there. Thanks to Brandon Ooi for reporting this and contributing a fix.",
+    release_v312: "The news now use the game names of your language.",
     release_v311: "Xiangqi and Shogi have newly drawn pieces, Pentomino has a new variant “Blocked squares”, and Forest Village has new rules: everyone moves one squirrel across a small forest map.",
     release_v310: "Behind the scenes: preparations for the coming PaperGames apps. The website stays exactly as it is.",
     release_v309: "Lock Logic: the button is now called Unlock, a new Show solution button gives the puzzle up, and Easy puzzles need only direct conclusions. Peg Solitaire has seven new boards, among them a heart, a house and a small square.",

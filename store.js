@@ -38,6 +38,13 @@ const PGStore = (function () {
   // When a game is cleared, its entry goes - nothing else changes.
   const HIDDEN_GAMES = ["cardduel", "cake", "teufelsieben"];
 
+  // The apps are called CalmGames, the website stays PaperGames (task 250).
+  // Always the full name, never "Calm" alone.
+  const APP_NAME = "CalmGames";
+  // Website-only pages: calm.html sells "calm play" - not in the apps (it
+  // would sound like relaxation, task 250 rule 2).
+  const HIDDEN_PAGES = ["calm"];
+
   function enabled() {
     return typeof window !== "undefined" && window.PAPERGAMES_STORE === 1;
   }
@@ -361,7 +368,49 @@ const PGStore = (function () {
   // Is `slug` (or a page name like "cake-rules.html") hidden in the apps?
   function isHidden(slug) {
     const m = /^([a-z0-9]+)/.exec(String(slug || "").replace(/^.*\//, ""));
-    return enabled() && !!m && HIDDEN_GAMES.indexOf(m[1]) !== -1;
+    return enabled() && !!m && (HIDDEN_GAMES.indexOf(m[1]) !== -1 || HIDDEN_PAGES.indexOf(m[1]) !== -1);
+  }
+
+  // PaperGames -> CalmGames in everything the page shows (text, title,
+  // description, alt/aria texts), also for texts drawn later. The about-page
+  // note names both on purpose and is left alone.
+  function rename() {
+    const re = /PaperGames/g;
+    const skip = (n) => n.parentElement && n.parentElement.closest("[data-i18n='store_about_note']");
+    document.title = document.title.replace(re, APP_NAME);
+    const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+    for (let n = w.nextNode(); n; n = w.nextNode()) {
+      if (n.nodeValue.indexOf("PaperGames") !== -1 && !skip(n)) n.nodeValue = n.nodeValue.replace(re, APP_NAME);
+    }
+    document.querySelectorAll("[alt],[aria-label],[title]").forEach((el) => {
+      ["alt", "aria-label", "title"].forEach((a) => {
+        const v = el.getAttribute(a);
+        if (v && v.indexOf("PaperGames") !== -1) el.setAttribute(a, v.replace(re, APP_NAME));
+      });
+    });
+  }
+
+  function aboutNote() {
+    const intro = document.querySelector("[data-i18n='about_intro']");
+    if (!intro || document.querySelector("[data-i18n='store_about_note']")) return;
+    const p = document.createElement("p");
+    p.setAttribute("data-i18n", "store_about_note");
+    p.textContent = "CalmGames is the app version of the PaperGames website.";
+    intro.insertAdjacentElement("afterend", p);
+    if (window.I18n) I18n.setKey(p, "store_about_note");
+  }
+
+  function watchNames() {
+    let busy = false;
+    const run = () => {
+      if (busy) return;
+      busy = true;
+      aboutNote();
+      rename();
+      busy = false;
+    };
+    run();
+    new MutationObserver(run).observe(document.body, { childList: true, subtree: true, characterData: true });
   }
 
   // "cake-rules.html" -> "cake".
@@ -372,7 +421,7 @@ const PGStore = (function () {
   // Pages of a hidden game are not reachable in the apps: back to the home
   // page; links to them disappear (timeline, related games, footers).
   function hideGames() {
-    if (HIDDEN_GAMES.indexOf(pageSlug()) !== -1) { location.replace("index.html"); return; }
+    if (isHidden(pageSlug())) { location.replace("index.html"); return; }
     document.querySelectorAll("a[href]").forEach((a) => {
       const href = (a.getAttribute("href") || "").split(/[?#]/)[0];
       if (!/\.html$/.test(href) || /^[a-z]+:/i.test(href) || !isHidden(href.replace(/\.html$/, "").replace(/-(rules|history)$/, ""))) return;
@@ -385,6 +434,7 @@ const PGStore = (function () {
   function init() {
     if (!enabled()) return;
     hideGames();
+    watchNames();
     wrapStats();
     addPairsMotif();
     decorateLinks();
@@ -398,14 +448,14 @@ const PGStore = (function () {
     loadCss();
     document.documentElement.classList.add("pg-store");
     // A hidden game's page leaves before anything is drawn.
-    if (HIDDEN_GAMES.indexOf(pageSlug()) !== -1) location.replace("index.html");
+    if (isHidden(pageSlug())) location.replace("index.html");
     applyCardBack();
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
     else init();
   }
 
   return {
-    PRODUCTS, HINT_AFTER, HINT_PAUSE_MS, BACKS, HIDDEN_GAMES, isHidden,
+    PRODUCTS, HINT_AFTER, HINT_PAUSE_MS, BACKS, HIDDEN_GAMES, HIDDEN_PAGES, APP_NAME, isHidden,
     enabled, isSupporter, prices, buy, restore, hintDue, noteFinished,
     cardBack, setCardBack, decorateSettings, PairsLetters
   };

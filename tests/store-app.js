@@ -72,13 +72,21 @@ const HIDDEN = ["cardduel", "cake", "teufelsieben"];
     check("privacy: no PayPal, GitHub or Lichess", !/PayPal|GitHub|Lichess/.test(priv));
     check("privacy: purchases only through Apple and Google", /App Store/.test(priv) && /Google Play/.test(priv));
     check("privacy page: no horizontal scrolling", (await overflow(page)) <= 0);
-    await go(page, "calm.html");
-    check("calm: tip line shown, donation line hidden", (await visible(page, '[data-i18n="calm_store_tip"]')) && !(await visible(page, '[data-i18n="calm_point_8"]')));
-    check("calm: no Lichess, no PayPal", !/Lichess|PayPal/.test(await text(page)));
-    for (const f of ["about.html", "impressum.html", "guide.html"]) {
+    // Task 250: the app is CalmGames, calm.html is not in the app.
+    await page.goto(BASE + "calm.html?lang=de", { waitUntil: "load" }).catch(() => {});
+    await page.waitForTimeout(600);
+    check("calm.html leads back to the home page (" + page.url() + ")", /index\.html/.test(page.url()));
+    for (const f of ["about.html", "impressum.html", "guide.html", "index.html", "support.html"]) {
       await go(page, f);
-      check(f + ": no Lichess text", !/Lichess/i.test(await text(page)));
+      const body = await text(page);
+      check(f + ": no Lichess text", !/Lichess/i.test(body));
+      check(f + ": no PaperGames name (apps say CalmGames)", f === "about.html" ? /CalmGames/.test(body) : !/PaperGames/.test(body.replace(/CalmGames ist die App-Fassung der Website PaperGames\./, "")));
+      check(f + ": no Calm.com, no meditation words", !/Calm\.com|meditation|achtsamkeit|mindfulness/i.test(body));
+      check(f + ": the name Calm only inside CalmGames", !/\bCalm\b(?!Games)/.test(body));
     }
+    await go(page, "about.html");
+    check("about: note on the app version", /CalmGames ist die App-Fassung der Website PaperGames\./.test(await text(page)));
+    check("title says CalmGames", /CalmGames/.test(await page.title()) && !/PaperGames/.test(await page.title()));
     check("store: no request to other servers: " + foreign.slice(0, 5).join(" "), foreign.length === 0);
     await ctx.close();
   }
@@ -98,6 +106,8 @@ const HIDDEN = ["cardduel", "cake", "teufelsieben"];
     await go(page, "calm.html");
     check("website: donation line shown, tip line hidden", (await visible(page, '[data-i18n="calm_point_8"]')) && !(await visible(page, '[data-i18n="calm_store_tip"]')));
     check("website: calm text still names Lichess", /Lichess/.test(await text(page)));
+    await go(page, "about.html");
+    check("website: PaperGames everywhere, no CalmGames", /PaperGames/.test(await text(page)) && !/CalmGames/.test(await text(page)) && !/CalmGames/.test(await page.title()));
     await ctx.close();
   }
 

@@ -13,6 +13,12 @@
 
 const RELEASE_NOTES = [
   {
+    version: "v312",
+    date: "2026-12-03",
+    key: "release_v312",
+    text: "The news now use the game names of your language."
+  },
+  {
     version: "v311",
     date: "2026-12-02",
     key: "release_v311",
