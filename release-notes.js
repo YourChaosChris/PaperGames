@@ -13,6 +13,12 @@
 
 const RELEASE_NOTES = [
   {
+    version: "v314",
+    date: "2026-12-05",
+    key: "release_v314",
+    text: "In Skyscrapers the numbers around the edge are visible again."
+  },
+  {
     version: "v313",
     date: "2026-12-03",
     key: "release_v313",

@@ -15,9 +15,7 @@
   max-width: 540px;
   margin: 0 auto;
   box-sizing: border-box;
-  border: 3px solid var(--border);
-  background: var(--border);
-  overflow: hidden;
+  background: var(--surface);
 }
 
 .skyscrapers-cell {
@@ -29,19 +27,23 @@
   justify-content: center;
 }
 
-.skyscrapers-corner {
-  background: transparent;
+/* Edge clues sit on the white board; only the fillable cells draw lines
+   (a 1px shadow each, meeting in the 1px gap). The old black board showed
+   through transparent clue cells: black text on black, clues invisible. */
+.skyscrapers-corner,
+.skyscrapers-clue-cell {
+  background: var(--surface);
 }
 
-.skyscrapers-clue-cell {
-  background: transparent;
+.skyscrapers-cell-board {
+  box-shadow: 0 0 0 1px var(--border);
 }
 
 .skyscrapers-clue-value {
   font-weight: 700;
   line-height: 1;
   font-size: 0.9rem;
-  font-size: clamp(0.7rem, 3vw, 1.1rem);
+  font-size: clamp(1rem, 5vw, 1.4rem);
 }
 
 .skyscrapers-clue-ok .skyscrapers-clue-value {

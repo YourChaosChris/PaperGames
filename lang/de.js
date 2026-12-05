@@ -800,6 +800,7 @@ STRINGS.de = {
     release_v297: "Neue Regelvarianten: Spanische Dame, Oware bei Mancala und die Zwölfermühle mit Diagonalen. Mehr Spiele haben eine Tipp-Taste, und in den Einstellungen gibt es Schrift in 125 oder 150 % und hohen Kontrast. Bei Rommé wählst du, für welche Karte ein Joker am Ende einer neuen Folge steht, und ein Update wird nur noch einmal geladen.",
     release_v298: "Auch Kugelschub, Mauerlabyrinth, Poker, Märchen-Schurken und Waldsiedlung haben jetzt eine Tipp-Taste.",
     release_v299: "Auf Kindle-Browsern fragt das Spiel jetzt mit den Tasten Ja und Nein, so gehen dort Aufgeben, Neustart, Statistik zurücksetzen, Dame-Regelwechsel und Zuglinks. Danke an Brandon Ooi für die Meldung und den Beitrag zur Lösung.",
+    release_v314: "In Skyscrapers sind die Zahlen am Rand wieder sichtbar.",
     release_v313: "Bis Weihnachten führt die Startseite zum Adventskalender, Legepuzzle-Teile lassen sich an jedem ihrer Felder ablegen, und das Bilderrätsel wird besser erklärt.",
     release_v312: "Die Neuigkeiten verwenden jetzt die Spielnamen in deiner Sprache.",
     release_v311: "Xiangqi und Shogi haben neu gezeichnete Figuren, das Legepuzzle hat die neue Variante „Sperrfelder“, und die Waldsiedlung hat neue Regeln: Alle ziehen ein Eichhörnchen über eine kleine Waldkarte.",

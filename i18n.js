@@ -812,6 +812,7 @@ const STRINGS = {
     release_v297: "New rule variants: Spanish draughts, Oware for Mancala and Twelve Men's Morris with diagonals. More games have a Hint button, and the settings offer text at 125 or 150 % and high contrast. In Rummy you choose which card a joker at the end of a new run stands for, and an update now loads only once.",
     release_v298: "Marble Brink, Wall Maze, Poker, Fairy-Tale Villains and Forest Village now have a Hint button too.",
     release_v299: "Kindle browsers now ask with Yes and No buttons, so resigning, restarting, resetting statistics, changing draughts rules and opening move links work there. Thanks to Brandon Ooi for reporting this and contributing a fix.",
+    release_v314: "In Skyscrapers the numbers around the edge are visible again.",
     release_v313: "Until Christmas the home page links to the Advent calendar, Pentomino pieces can be laid by tapping any of their squares, and the picture puzzle is explained better.",
     release_v312: "The news now use the game names of your language.",
     release_v311: "Xiangqi and Shogi have newly drawn pieces, Pentomino has a new variant “Blocked squares”, and Forest Village has new rules: everyone moves one squirrel across a small forest map.",

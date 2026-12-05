@@ -610,6 +610,7 @@ STRINGS.nl = {
     release_v297: "Nieuwe regelvarianten: Spaans dammen, oware bij mancala en twaalf-mansmolen met diagonalen. Meer spellen hebben een tipknop, en de instellingen bieden tekst op 125 of 150 % en hoog contrast. Bij rummy kies je voor welke kaart een joker aan het eind van een nieuwe reeks staat, en een update wordt nog maar één keer geladen.",
     release_v298: "Ook Knikkerduw, Muurlabyrint, Poker, Sprookjesschurken en Bosdorp hebben nu een tipknop.",
     release_v299: "In Kindle-browsers vraagt het spel nu met de knoppen Ja en Nee, zodat opgeven, opnieuw beginnen, statistieken resetten, damregels wijzigen en zetlinks openen daar werken. Dank aan Brandon Ooi voor de melding en de bijdrage aan de oplossing.",
+    release_v314: "In Skyscrapers zijn de getallen aan de rand weer zichtbaar.",
     release_v313: "Tot Kerstmis verwijst de startpagina naar de adventskalender, pentomino-stukken leg je door op een van hun vierkanten te tikken, en de beeldpuzzel is beter uitgelegd.",
     release_v312: "De nieuwsberichten gebruiken nu de spelnamen in jouw taal.",
     release_v311: "Xiangqi en Shogi hebben nieuw getekende stukken, Pentomino heeft een nieuwe variant ‘Geblokkeerde vakjes’ en Bosdorp heeft nieuwe regels: iedereen verplaatst één eekhoorn over een kleine boskaart.",

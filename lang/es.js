@@ -726,6 +726,7 @@ STRINGS.es = {
     release_v297: "Nuevas variantes: damas españolas, oware para el mancala y el molino de doce piezas con diagonales. Más juegos tienen un botón de pista, y los ajustes ofrecen texto al 125 o 150 % y alto contraste. En el rummy eliges qué carta sustituye un comodín al final de una escalera nueva, y una actualización ya solo se carga una vez.",
     release_v298: "Empuja canicas, Laberinto de Muros, Póquer, Villanos de cuento y Aldea del bosque ya también tienen botón de pista.",
     release_v299: "En los navegadores Kindle, el juego pregunta ahora con los botones Sí y No, así que rendirse, reiniciar, restablecer las estadísticas, cambiar las reglas de las damas y abrir enlaces de jugada ya funcionan. Gracias a Brandon Ooi por avisar del problema y aportar una solución.",
+    release_v314: "En Skyscrapers, los números del borde vuelven a verse.",
     release_v313: "Hasta Navidad la página de inicio enlaza con el calendario de Adviento, las piezas del Pentominó se colocan tocando cualquiera de sus cuadrados y el acertijo de imagen está mejor explicado.",
     release_v312: "Las noticias ahora usan los nombres de los juegos en tu idioma.",
     release_v311: "Xiangqi y Shogi tienen piezas recién dibujadas, Pentominó tiene una nueva variante «Casillas bloqueadas» y Aldea del bosque tiene reglas nuevas: cada jugador mueve una ardilla por un pequeño mapa del bosque.",

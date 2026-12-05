@@ -726,6 +726,7 @@ STRINGS.fr = {
     release_v297: "Nouvelles variantes : dames espagnoles, l'oware pour le mancala et la marelle à douze pions avec diagonales. Plus de jeux ont un bouton Indice, et les réglages proposent un texte à 125 ou 150 % et un contraste élevé. Au rami, tu choisis quelle carte remplace un joker au bout d'une nouvelle suite, et une mise à jour ne se charge plus qu'une fois.",
     release_v298: "Pousse-billes, Labyrinthe de Murs, Poker, Méchants des contes et Village de la forêt ont désormais aussi un bouton Indice.",
     release_v299: "Sur les navigateurs Kindle, le jeu demande désormais confirmation avec les boutons Oui et Non : abandonner, recommencer, réinitialiser les statistiques, changer les règles des dames et ouvrir un lien de coup y fonctionnent. Merci à Brandon Ooi pour le signalement et la solution proposée.",
+    release_v314: "Dans Skyscrapers, les chiffres sur les bords sont de nouveau visibles.",
     release_v313: "Jusqu'à Noël, la page d'accueil mène au calendrier de l'Avent, les pièces du Pentomino se posent en touchant n'importe laquelle de leurs cases, et l'énigme en image est mieux expliquée.",
     release_v312: "Les actualités utilisent désormais les noms des jeux dans votre langue.",
     release_v311: "Le Xiangqi et le Shogi ont de nouvelles pièces dessinées, le Pentomino une nouvelle variante « Cases bloquées », et le Village de la forêt de nouvelles règles : chacun déplace un écureuil sur une petite carte de la forêt.",
