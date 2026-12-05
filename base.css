@@ -2628,8 +2628,11 @@ margin-bottom: 0.5rem;
 }
 
 /* Parts that only make sense on the website (donation link and its
-   privacy note); hidden inside the iOS app, where Apple forbids them. */
-:root.app-ios .web-only {
+   privacy note, the "stored for offline use" line, which no service worker
+   answers in an app, and the guide to e-readers); hidden in the apps. */
+:root.app-ios .web-only,
+:root.app-ios #offline-status,
+:root.app-ios .home-guide-link {
   display: none !important;
 }
 

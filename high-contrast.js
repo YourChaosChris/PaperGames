@@ -52,8 +52,8 @@ if (typeof window !== "undefined") {
   window.HighContrast = HighContrast;
 }
 
-// App mode and colour theme (task 186). The iOS app wrapper sets
-// window.PAPERGAMES_APP = "ios" before the page loads; "?app=ios" does the
+// App mode and colour theme (task 186). The app wrappers set
+// window.PAPERGAMES_APP = "ios" or "android" before the page loads; "?app=ios" does the
 // same for tests (remembered for the browser tab only). In app mode the
 // donation link is hidden (class app-ios, see base.css .web-only) and the
 // cream theme is the default. On the website white stays the default.
@@ -63,7 +63,7 @@ const Theme = (function () {
 
   function isApp() {
     try {
-      if (window.PAPERGAMES_APP === "ios") return true;
+      if (window.PAPERGAMES_APP === "ios" || window.PAPERGAMES_APP === "android") return true;
       if (/[?&]app=ios(?:&|$)/.test(window.location.search)) {
         try { window.sessionStorage.setItem(APP_KEY, "ios"); } catch (e) { /* ignore */ }
         return true;
