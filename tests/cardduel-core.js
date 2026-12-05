@@ -143,9 +143,9 @@ function put(s, side, id, ready) {
 (function rules() {
   // Start: 4 cards each before the first draw, life 17 / 20, 2 power.
   let s = C.createGame(["water", "fire"], 1, C.makeRng(3));
-  check(s.rules === 3 && C.isCurrentState(s), "a new game is not current (rules: 3)");
+  check(s.rules === 4 && C.isCurrentState(s), "a new game is not current (rules: 4)");
   check(s.players[1].hand.length === 5 && s.players[0].hand.length === 4, "start: 4 cards each, the starter draws 1 in the first turn");
-  check(s.players[1].life === 17 && s.players[0].life === 20, "start: the starter has 17 life, the other 20");
+  check(s.players[1].life === 16 && s.players[0].life === 20, "start: the starter has 16 life, the other 20");
   check(s.players[1].power === 2, "the starter's first turn should bring 2 power, got " + s.players[1].power);
   C.apply(s, { type: "end" });
   check(s.players[0].power === 3, "the second player's first turn should bring 3 power");
@@ -171,20 +171,15 @@ function put(s, side, id, ready) {
   // Warden (rules 3, decision 40): it never strikes or stops an attacker;
   // while one stands, every hit on its mage does 1 damage less (not more
   // with two wardens), from creatures and from spells.
-  s = blank();
-  put(s, 0, "fire_sparkimp");
-  put(s, 1, "stone_granitekeeper");
-  put(s, 1, "water_mistotter");
-  let life = s.players[1].life;
-  C.apply(s, { type: "attack", attacker: 0, target: "mage" });
-  check(s.players[0].board.length === 1 && s.players[0].board[0].hp === 2 && s.players[1].life === life - 1, "Warden: the Spark Imp (attack 2) should hit the mage for 1 and take no damage");
-  check(s.log.some((e) => e.k === "ward" && e.n === 1), "Warden: the log should name the protection");
+  // Rules 4 (task 247): creatures cannot reach the mage past a Warden, so
+  // the protection shows against spells.
   s = blank(["fire", "stone"]);
   put(s, 1, "stone_granitekeeper");
   s.players[0].hand = ["fire_lavaspear"];
-  life = s.players[1].life;
+  let life = s.players[1].life;
   C.apply(s, { type: "play", card: 0, target: { side: 1, index: "mage" } });
-  check(s.players[1].life === life - 3, "Warden: a 4-damage spell on the mage should do 3");
+  check(s.players[1].life === life - 4, "Warden: a 5-damage spell on the mage should do 4");
+  check(s.log.some((e) => e.k === "ward" && e.n === 1), "Warden: the log should name the protection");
   s = blank();
   put(s, 0, "stone_oregolem");
   life = s.players[1].life;
@@ -203,19 +198,22 @@ function put(s, side, id, ready) {
   put(s, 0, "forest_mossbear");
   put(s, 1, "stone_granitekeeper");
   put(s, 1, "stone_rockram");
-  check(C.attackTargets(s, 0).length === 3, "a Warden does not stop attacks on other targets");
+  check(C.attackTargets(s, 0).length === 2 && C.attackTargets(s, 0).indexOf("mage") === -1, "rules 4: with creatures on the other side only they can be attacked, not the mage");
+  s = blank();
+  put(s, 0, "forest_mossbear");
+  check(C.attackTargets(s, 0).length === 1 && C.attackTargets(s, 0)[0] === "mage", "rules 4: an empty row leaves the mage as the target");
   // Ranged: no damage back.
   s = blank(["fire", "water"]);
   put(s, 0, "fire_ashwolf");
   put(s, 1, "water_mistotter");
   C.apply(s, { type: "attack", attacker: 0, target: 0 });
-  check(s.players[0].board[0].hp === 3 && s.players[1].board[0].hp === 2, "Ranged: the wolf takes nothing, the otter keeps 2");
+  check(s.players[0].board[0].hp === 3 && s.players[1].board[0].hp === 1, "Ranged: the wolf takes nothing, the otter keeps 1");
   // Thick Skin.
   s = blank();
   put(s, 0, "fire_sparkimp");
   put(s, 1, "stone_quartzknight");
   C.apply(s, { type: "attack", attacker: 0, target: 0 });
-  check(s.players[1].board[0].hp === 2, "Thick Skin: 2 damage should become 1 (life 3 -> 2), got " + s.players[1].board[0].hp);
+  check(s.players[1].board[0].hp === 3, "Thick Skin: 2 damage should become 1 (life 4 -> 3), got " + s.players[1].board[0].hp);
   // Hand limit: with 7 cards no card is drawn, it stays on the deck.
   s = blank();
   s.players[1].hand = ["stone_boulder", "stone_boulder", "stone_rumble", "stone_rumble", "stone_rockram", "stone_rockram", "stone_rockhide"];

@@ -257,7 +257,7 @@ function buildCakeBoardDOM() {
     if (c === n - 1 || p.rooms[i + 1] !== room) cell.classList.add("cake-wall-r");
     cell.innerHTML = '<span class="cake-thing"></span>';
     // The cake's square is part of the floor plan and cannot be changed.
-    if (i === p.cake) {
+    if (CakeCore.onTrail(p, i)) {
       cell.classList.add("cake-cell-cake");
       cell.setAttribute("aria-disabled", "true");
     }
@@ -397,12 +397,14 @@ function renderCakeBoard() {
     const crossed = AppStateCake.crosses.indexOf(i) !== -1;
     const thing = cell.querySelector(".cake-thing");
     if (i === p.cake) thing.innerHTML = CakeIcons.svg(CakeCore.cakeId(p), "cake-thing-icon");
+    else if (CakeCore.onTrail(p, i)) thing.innerHTML = '<span class="cake-crumb" aria-hidden="true">\u2022 \u2022</span>';
     else if (k >= 0) thing.innerHTML = CakeIcons.svg(CakeCore.animalId(p, k), "cake-thing-icon");
     else if (crossed) thing.innerHTML = CakeIcons.svg("x", "cake-thing-icon cake-cross-icon");
     else thing.innerHTML = "";
     cell.classList.toggle("hint-cell", AppStateCake.hintCell === i);
     const parts = [tCake("cake_aria_cell", { R: r + 1, C: c + 1 }), roomName];
     if (i === p.cake) parts.push(CakeCore.cakeName(p, tCake));
+    else if (CakeCore.onTrail(p, i)) parts.push(tCake("cake_crumbs"));
     else if (k >= 0) parts.push(CakeCore.thingName(p, k, tCake));
     else if (crossed) parts.push(tCake("cake_tool_x"));
     if (AppStateCake.hintCell === i) parts.unshift(tCake("cake_aria_hint"));
@@ -511,7 +513,7 @@ function renderCakeMeta() {
 /*** Moves ***/
 
 function onCakeCellClick(i) {
-  if (AppStateCake.gameOver || !AppStateCake.puzzle || i === AppStateCake.puzzle.cake) return;
+  if (AppStateCake.gameOver || !AppStateCake.puzzle || CakeCore.onTrail(AppStateCake.puzzle, i)) return;
   AppStateCake.hintCell = -1;
   AppStateCake.hintClues = [];
   const tool = AppStateCake.tool;

@@ -36,7 +36,10 @@ const PGStore = (function () {
   // a commercial game is not `ok` yet (RECHTSCHECK point 11, task 247). The
   // one list for the apps: home page, game menu, links and direct calls.
   // When a game is cleared, its entry goes - nothing else changes.
-  const HIDDEN_GAMES = ["cardduel", "cake", "teufelsieben"];
+  // teufelsieben is in the apps as "Number Dare" (key game_teufelsieben_store,
+  // task 247); only the name was close to a commercial game.
+  // cake is in the apps since rules 4 (crumb trail, task 247, check ok).
+  const HIDDEN_GAMES = ["cardduel"];
 
   // The apps are called CalmGames, the website stays PaperGames (task 250).
   // Always the full name, never "Calm" alone.

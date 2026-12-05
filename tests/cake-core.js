@@ -1,14 +1,15 @@
 // cake-core.js test
-// "Who Took the Cake?" (rules 3, task 146): generates 500 puzzles per
+// "Who Took the Cake?" (rules 4, task 247): generates 500 puzzles per
 // level from fixed seeds and checks each one against the rules, written
 // out here on their own (not taken from the core), so a change there is
 // caught:
 //   1. the level's own number of rooms (Easy 5x5 with 3, Medium 6x6 with
 //      4, Hard 7x7 with 5 - never N or N-1), exactly one animal in every
 //      room;
-//   2. the cake is given on the board and never on an animal's square;
+//   2. the cake is given on the board with a trail of 2-3 crumbs, each next to
+//      the one before, and no animal stands on the cake or a crumb;
 //   3. no two animals next to each other, not even diagonally;
-//   4. exactly one animal next to the cake (side or corner) - the culprit.
+//   4. the culprit is the animal in the room where the trail ends.
 // Every clue is true for the stored solution (recomputed here), the puzzle
 // has exactly one solution, is solvable by deduction alone at its level,
 // and has exactly cfg.extra clues more than needed (Easy 2, Medium 1, Hard
@@ -47,9 +48,12 @@ function ruleProblem(p, animals) {
   if (roomCount !== m || animals.length !== m) return "board " + n + "x" + n + " has " + roomCount + " rooms, " + animals.length + " animals";
   if (new Set(animals.map((i) => p.rooms[i])).size !== m) return "not one animal in every room";
   if (!(cake >= 0 && cake < n * n)) return "no cake on the board";
-  if (animals.indexOf(cake) !== -1) return "cake on an animal";
+  const tr = p.trail;
+  if (!Array.isArray(tr) || tr.length < 3 || tr.length > 4 || tr[0] !== cake) return "no trail starting at the cake";
+  for (let k = 1; k < tr.length; k++) if (Math.abs(Math.floor(tr[k] / n) - Math.floor(tr[k - 1] / n)) + Math.abs((tr[k] % n) - (tr[k - 1] % n)) !== 1) return "crumbs not in a line of neighbours";
+  if (new Set(tr).size !== tr.length) return "a square twice in the trail";
+  if (animals.some((i) => tr.indexOf(i) !== -1)) return "animal on the cake or a crumb";
   for (let a = 0; a < animals.length; a++) for (let b = a + 1; b < animals.length; b++) if (animals[a] === animals[b] || touch(n, animals[a], animals[b])) return "two animals next to each other";
-  if (animals.filter((i) => touch(n, i, cake)).length !== 1) return "not exactly one animal next to the cake";
   return null;
 }
 function clueTrue(p, cl, cells) {
@@ -83,7 +87,7 @@ function checkReason(p, placed, h) {
   const open = (t, clueIdx) => {
     const out = [];
     for (let i = 0; i < n * n; i++) {
-      if (i === p.cake) continue;
+      if (p.trail.indexOf(i) !== -1) continue;
       let ok = true;
       placed.forEach((at, o) => {
         if (o === t || at < 0) return;
@@ -137,7 +141,7 @@ for (const level of ["easy", "medium", "hard"]) {
     if (!p) { fails.push(tag + ": no puzzle"); continue; }
     st.made++;
     const n = p.n, m = p.solution.length;
-    if (n !== cfg.n || p.rules !== 3) { fails.push(tag + ": size " + n + ", rules " + p.rules); continue; }
+    if (n !== cfg.n || p.rules !== 4) { fails.push(tag + ": size " + n + ", rules " + p.rules); continue; }
     const bad = ruleProblem(p, p.solution);
     if (bad) { fails.push(tag + ": " + bad); continue; }
     if (p.clues.some((cl) => !clueTrue(p, cl, p.solution))) { fails.push(tag + ": a clue is false"); continue; }
@@ -164,7 +168,7 @@ for (const level of ["easy", "medium", "hard"]) {
     for (;;) {
       h = CakeCore.findHint(p, placed, []);
       if (h.kind !== "step") break;
-      if (h.cell !== p.solution[h.thing] || h.cell === p.cake) { ok = false; break; }
+      if (h.cell !== p.solution[h.thing] || p.trail.indexOf(h.cell) !== -1) { ok = false; break; }
       if (seed <= HINT_PLAY) {
         const why = checkReason(p, placed, h);
         if (why) { fails.push(tag + ": reason " + why); ok = false; break; }
@@ -176,7 +180,9 @@ for (const level of ["easy", "medium", "hard"]) {
     }
     if (!ok || h.kind !== "done" || steps !== m) { fails.push(tag + ": hint sequence broken (" + h.kind + ", " + steps + " steps)"); continue; }
     const culprit = CakeCore.culprit(p);
-    if (culprit < 0 || !touch(n, p.solution[culprit], p.cake)) fails.push(tag + ": culprit not next to the cake");
+    if (culprit < 0 || p.rooms[p.solution[culprit]] !== p.rooms[p.trail[p.trail.length - 1]]) fails.push(tag + ": culprit not in the room where the trail ends");
+    const cut = Object.assign({}, p, { trail: [p.cake, p.trail[2]] });
+    if (CakeCore.isCurrent(cut)) fails.push(tag + ": a broken trail counted as current");
   }
 }
 CakeCore.ROOM_NAMES.forEach((r) => { if (!seenRooms.has(r)) fails.push("no " + r + " in " + 3 * PER_LEVEL + " puzzles"); });
@@ -188,21 +194,20 @@ CakeCore.CLUE_TYPES.forEach((t) => { if (!seenTypes.has(t)) fails.push("no clue 
 {
   total++;
   const rooms = [0, 0, 1, 1, 1, 0, 0, 1, 1, 1, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 2];
-  const p = { n: 5, rules: 3, rooms, roomNames: ["kitchen", "garden", "hall"], cake: 17, clues: [], solution: [0, 4, 22] };
-  const ok = (cells, cake) => CakeCore.isSolution(cake === undefined ? p : Object.assign({}, p, { cake }), cells);
+  const p = { n: 5, rules: 4, rooms, roomNames: ["kitchen", "garden", "hall"], cake: 17, trail: [17, 18, 13], clues: [], solution: [0, 4, 22] };
+  const ok = (cells) => CakeCore.isSolution(p, cells);
   if (!ok([0, 4, 22])) fails.push("fixed board: a right placement is refused");
   if (ok([10, 4, 22])) fails.push("fixed board: two animals in one room accepted");
   if (ok([6, 2, 22])) fails.push("fixed board: animals touching diagonally across a wall accepted");
   if (ok([1, 2, 22])) fails.push("fixed board: animals side by side across a wall accepted");
   if (ok([0, 4, 17])) fails.push("fixed board: animal on the cake accepted");
-  if (ok([0, 4, 24])) fails.push("fixed board: cake with no animal next to it accepted");
+  if (ok([0, 4, 18])) fails.push("fixed board: animal on a crumb accepted");
+  if (ok([0, 4, 13])) fails.push("fixed board: animal on the last crumb accepted");
+  if (!ok([0, 4, 24])) fails.push("fixed board: no animal next to the cake refused (rules 4 has no such rule)");
   if (ok([0, 4, 22, 20])) fails.push("fixed board: a fourth animal accepted");
-  if (ok([6, 3, 22], 7)) fails.push("fixed board: cake next to two animals accepted");
-  if (!ok([0, 3, 22], 7)) fails.push("fixed board: cake next to one animal in its room refused");
-  if (!ok([6, 9, 22], 7)) fails.push("fixed board: cake next to one animal in another room refused");
   {
-    const q = Object.assign({}, p, { cake: 7, solution: [6, 9, 22] });
-    if (CakeCore.culprit(q) !== 0) fails.push("fixed board: culprit across the wall not found");
+    const q = Object.assign({}, p, { cake: 8, trail: [8, 3, 2], solution: [0, 4, 22] });
+    if (CakeCore.culprit(q) !== 1) fails.push("fixed board: culprit in the end room of the trail not found");
     if (CakeCore.culprit(p) !== 2) fails.push("fixed board: culprit not found");
   }
   p.clues = [{ t: "steps", a: 0, d: 5 }];

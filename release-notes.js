@@ -13,6 +13,12 @@
 
 const RELEASE_NOTES = [
   {
+    version: "v315",
+    date: "2026-12-05",
+    key: "release_v315",
+    text: "Who Took the Cake? now has a crumb trail: the culprit is in the room where it ends. In Card Duel, creatures attack only creatures while the other side has any. Games saved under the old rules start anew."
+  },
+  {
     version: "v314",
     date: "2026-12-05",
     key: "release_v314",

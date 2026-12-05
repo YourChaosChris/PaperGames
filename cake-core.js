@@ -1,24 +1,28 @@
 // cake-core.js
 // "Who Took the Cake?" - a detective logic puzzle. Dependency-free, no DOM.
 //
-// Rules (puzzle.rules === 3; older saves without it are not used again):
+// Rules (puzzle.rules === 4, task 247; older saves are not used again):
 //   1. The board is an N x N floor plan split into rooms. The number of
 //      rooms (and animals) does not follow from N: Easy 5x5 with 3, Medium
 //      6x6 with 4, Hard 7x7 with 5. Exactly one animal stands in every room.
-//   2. The cake lies on the floor plan from the start, on a square of any
-//      room. It is not placed by the player, and no animal stands on it.
+//   2. The cake lies on the floor plan from the start, with a trail of
+//      crumbs leading away from it (2 to 3 more squares, each next to the
+//      one before it, up, down, left or right). Neither cake nor crumbs are
+//      placed by the player, and no animal stands on them.
 //   3. Two animals never stand directly next to each other, not even
 //      diagonally.
-//   4. Exactly one animal stands directly next to the cake (side or corner,
-//      walls do not matter). That animal took the cake.
+//   4. The trail ends in a room. The animal in that room took the cake - it
+//      follows from where the animals stand, not from their place next to
+//      one square.
 // Clues about the animals pin their placement down to a single solution.
 //
 // A puzzle:
 //   n          board size
-//   rules      3
+//   rules      4
 //   rooms      room index per cell (cell i = row * n + col), rooms 0..m-1
 //   roomNames  room name id per room index ("kitchen", "garden", ...)
-//   cake       the cake's cell (given)
+//   cake       the cake's cell (given), the first square of the trail
+//   trail      the cake's cell and the crumb squares after it, in order
 //   clues      see below
 //   solution   cell per animal (theme order), m animals
 //
@@ -31,7 +35,7 @@
 //                             right; walls do not matter), d >= 2
 
 const CakeCore = (function () {
-  const RULES = 3;
+  const RULES = 4;
   const ANIMALS = ["dog", "cat", "rabbit", "mouse", "hedgehog"];
   // Themes: the same puzzle with other pictures and names (p.motif). Each
   // has five suspects told apart by pattern and name, and its own thing
@@ -74,6 +78,8 @@ const CakeCore = (function () {
   function rowOf(p, i) { return Math.floor(i / p.n); }
   function colOf(p, i) { return i % p.n; }
   function animalCount(p) { return p.solution.length; }
+  // The squares of the trail (cake first) that no animal may stand on.
+  function onTrail(p, i) { return p.trail.indexOf(i) !== -1; }
 
   // Side neighbours (for walls between rooms).
   function neighbours(n, i) {
@@ -175,7 +181,7 @@ const CakeCore = (function () {
   function baseCandidates(p, k) {
     const out = [];
     for (let i = 0; i < p.n * p.n; i++) {
-      if (i === p.cake) continue;
+      if (onTrail(p, i)) continue;
       if (p.clues.every((cl) => !isSingle(cl) || cl.a !== k || pairHolds(p, cl, i, -1))) out.push(i);
     }
     return out;
@@ -187,15 +193,13 @@ const CakeCore = (function () {
     const m = Math.max.apply(null, p.rooms) + 1;
     if (!cells || cells.length !== m) return false;
     if (!(p.cake >= 0 && p.cake < n * n)) return false;
-    for (let k = 0; k < m; k++) if (!(cells[k] >= 0 && cells[k] < n * n) || cells[k] === p.cake) return false;
+    for (let k = 0; k < m; k++) if (!(cells[k] >= 0 && cells[k] < n * n) || onTrail(p, cells[k])) return false;
     const rooms = new Set();
-    let near = 0;
     for (let a = 0; a < m; a++) {
       rooms.add(p.rooms[cells[a]]);
       for (let b = a + 1; b < m; b++) if (cells[a] === cells[b] || touches(n, cells[a], cells[b])) return false;
-      if (touches(n, cells[a], p.cake)) near++;
     }
-    if (rooms.size !== m || near !== 1) return false;
+    if (rooms.size !== m) return false;
     return p.clues.every((cl) => (isSingle(cl) ? pairHolds(p, cl, cells[cl.a], -1) : pairHolds(p, cl, cells[cl.a], cells[cl.b])));
   }
 
@@ -217,7 +221,7 @@ const CakeCore = (function () {
     const cells = new Array(m).fill(-1);
     const usedRoom = new Array(m).fill(false);
     const twoThing = p.clues.filter((cl) => !isSingle(cl));
-    let count = 0, near = 0;
+    let count = 0;
     function fits(k, i) {
       for (const cl of twoThing) if (!clueHolds(p, cl, k, i, cells)) return false;
       return true;
@@ -225,21 +229,19 @@ const CakeCore = (function () {
     function rec(d) {
       if (count >= limit) return;
       if (d === m) {
-        if (near === 1) count++;
+        count++;
         return;
       }
       const k = order[d];
       for (const i of cand[k]) {
         const room = p.rooms[i];
         if (usedRoom[room]) continue;
-        const nearHere = touches(n, i, p.cake) ? 1 : 0;
-        if (near + nearHere > 1) continue;
         let bad = false;
         for (let a = 0; a < m && !bad; a++) if (cells[a] >= 0 && (cells[a] === i || touches(n, cells[a], i))) bad = true;
         if (bad || !fits(k, i)) continue;
-        cells[k] = i; usedRoom[room] = true; near += nearHere;
+        cells[k] = i; usedRoom[room] = true;
         rec(d + 1);
-        cells[k] = -1; usedRoom[room] = false; near -= nearHere;
+        cells[k] = -1; usedRoom[room] = false;
         if (count >= limit) return;
       }
     }
@@ -305,23 +307,16 @@ const CakeCore = (function () {
     return changed;
   }
 
-  // An animal without squares, a room no animal can reach any more, no
-  // animal that can reach the cake, or two that must stand next to it.
+  // An animal without squares, or a room no animal can reach any more.
   function broken(p, cand) {
     if (cand.some((s) => s.size === 0)) return true;
-    const n = p.n, m = cand.length;
+    const m = cand.length;
     for (let room = 0; room < m; room++) {
       let any = false;
       for (let a = 0; a < m && !any; a++) for (const i of cand[a]) if (p.rooms[i] === room) { any = true; break; }
       if (!any) return true;
     }
-    let can = 0, must = 0;
-    for (let a = 0; a < m; a++) {
-      const list = Array.from(cand[a]);
-      if (list.some((i) => touches(n, i, p.cake))) can++;
-      if (list.every((i) => touches(n, i, p.cake))) must++;
-    }
-    return can === 0 || must >= 2;
+    return false;
   }
 
   function level1(p, cand) {
@@ -336,10 +331,6 @@ const CakeCore = (function () {
       if (cand[a].size === 1) {
         const x = cand[a].values().next().value;
         for (let o = 0; o < m; o++) if (o !== a && removeWhere(cand, o, (i) => i === x || touches(n, i, x))) changed = true;
-        // Settled next to the cake: nobody else stands next to it.
-        if (touches(n, x, p.cake)) {
-          for (let o = 0; o < m; o++) if (o !== a && removeWhere(cand, o, (i) => touches(n, i, p.cake))) changed = true;
-        }
       }
     }
     for (let room = 0; room < m; room++) {
@@ -356,14 +347,6 @@ const CakeCore = (function () {
       const ca = Array.from(cand[cl.a]);
       if (removeWhere(cand, cl.b, (j) => !ca.some((i) => i !== j && pairHolds(p, cl, i, j)))) changed = true;
     }
-    // All others settled away from the cake: the last one stands next to it.
-    const open = [];
-    let anyNear = false;
-    for (let a = 0; a < m; a++) {
-      if (cand[a].size !== 1) open.push(a);
-      else if (touches(n, cand[a].values().next().value, p.cake)) anyNear = true;
-    }
-    if (open.length === 1 && !anyNear && removeWhere(cand, open[0], (i) => !touches(n, i, p.cake))) changed = true;
     return changed;
   }
 
@@ -384,15 +367,6 @@ const CakeCore = (function () {
         if (o === a) continue;
         if (removeWhere(cand, a, (i) => Array.from(cand[o]).every((j) => j === i || touches(n, i, j) || p.rooms[j] === p.rooms[i]))) changed = true;
       }
-    }
-    // The cake: if only one animal can still reach it, that one stands
-    // next to it; if one can stand nowhere else, the others keep away.
-    const can = [];
-    for (let a = 0; a < m; a++) if (Array.from(cand[a]).some((i) => touches(n, i, p.cake))) can.push(a);
-    if (can.length === 1 && removeWhere(cand, can[0], (i) => !touches(n, i, p.cake))) changed = true;
-    for (let a = 0; a < m; a++) {
-      if (!Array.from(cand[a]).every((i) => touches(n, i, p.cake))) continue;
-      for (let o = 0; o < m; o++) if (o !== a && removeWhere(cand, o, (i) => touches(n, i, p.cake))) changed = true;
     }
     return changed;
   }
@@ -487,16 +461,20 @@ const CakeCore = (function () {
         byRoom.push(free[0]);
       }
       if (!ok) continue;
-      const spots = [];
-      for (let x = 0; x < n * n; x++) {
-        if (byRoom.indexOf(x) !== -1) continue;
-        if (byRoom.filter((i) => touches(n, i, x)).length === 1) spots.push(x);
+      // The trail: the cake and 2 or 3 crumbs, each next to the one before
+      // it, on squares no animal uses.
+      const trail = [Math.floor(rnd() * n * n)];
+      const len = 3 + Math.floor(rnd() * 2);
+      while (trail.length < len) {
+        const next = neighbours(n, trail[trail.length - 1]).filter((i) => trail.indexOf(i) === -1 && byRoom.indexOf(i) === -1);
+        if (!next.length) break;
+        trail.push(next[Math.floor(rnd() * next.length)]);
       }
-      if (!spots.length) continue;
+      if (trail.length < len || byRoom.indexOf(trail[0]) !== -1) continue;
       // Animal a is the suspect in theme order; which room it lands in is
       // random.
       const sol = shuffle(byRoom.slice(), rnd);
-      return { n, rules: RULES, rooms, roomNames: names, cake: spots[Math.floor(rnd() * spots.length)], clues: [], solution: sol };
+      return { n, rules: RULES, rooms, roomNames: names, cake: trail[0], trail, clues: [], solution: sol };
     }
     return null;
   }
@@ -613,7 +591,7 @@ const CakeCore = (function () {
     const n = p.n, m = animalCount(p), out = [];
     const crossSet = new Set(crosses || []);
     for (let i = 0; i < n * n; i++) {
-      if (crossSet.has(i) || i === p.cake) continue;
+      if (crossSet.has(i) || onTrail(p, i)) continue;
       let ok = true;
       for (let o = 0; o < m && ok; o++) {
         if (o === t || placed[o] < 0) continue;
@@ -732,17 +710,26 @@ const CakeCore = (function () {
     return t("cake_thing_" + cakeId(p));
   }
 
-  // The animal next to the cake, by the solution.
+  // The animal in the room where the trail ends, by the solution.
   function culprit(p) {
-    for (let a = 0; a < p.solution.length; a++) if (touches(p.n, p.solution[a], p.cake)) return a;
+    const room = p.rooms[p.trail[p.trail.length - 1]];
+    for (let a = 0; a < p.solution.length; a++) if (p.rooms[p.solution[a]] === room) return a;
     return -1;
+  }
+
+  // Is a saved trail well formed: the cake first, each square next to the
+  // one before, no square twice?
+  function trailOk(p) {
+    const t = p.trail;
+    return Array.isArray(t) && t.length >= 3 && t.length <= 4 && t[0] === p.cake && new Set(t).size === t.length &&
+      t.every((i, k) => Number.isInteger(i) && i >= 0 && i < p.n * p.n && (k === 0 || steps(p.n, t[k - 1], i) === 1));
   }
 
   // Can a saved puzzle still be played under today's rules?
   function isCurrent(p) {
     try {
       return !!p && p.rules === RULES && Array.isArray(p.rooms) && Array.isArray(p.clues) && Array.isArray(p.solution) &&
-        Number.isInteger(p.cake) && isSolution(p, p.solution) && countSolutions(p, 2) === 1;
+        Number.isInteger(p.cake) && trailOk(p) && isSolution(p, p.solution) && countSolutions(p, 2) === 1;
     } catch (e) {
       return false;
     }
@@ -750,7 +737,7 @@ const CakeCore = (function () {
 
   return {
     RULES, ANIMALS, CATS, BEARS, DOGS, MAGPIES, FAMILY, KIDS, THEMES, MOTIFS, ROOM_NAMES, CLUE_TYPES, LEVELS, animalId, cakeId, themed, always3Key,
-    neighbours, touches, around, steps, roomSize, roomsBorder, pairHolds, clueHolds, baseCandidates, isSolution, countSolutions, deduce,
+    onTrail, neighbours, touches, around, steps, roomSize, roomsBorder, pairHolds, clueHolds, baseCandidates, isSolution, countSolutions, deduce,
     randomRooms, candidateClues, generatePuzzle, addExtraClues, findHint, explainStep, openCells, usableClues, clueText, thingName, cakeName, culprit, isCurrent, fill
   };
 })();

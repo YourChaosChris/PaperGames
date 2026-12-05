@@ -36,10 +36,10 @@ const check = (name, ok) => { if (!ok) fails.push(name); };
   await page.tap("#start-cardduel-game");
   const start = await page.evaluate(() => { const s = AppStateCd.state; return { rules: s.rules, lives: [s.players[0].life, s.players[1].life], starter: s.starter, decks: s.decks }; });
   await waitHuman();
-  check("new game has rules: 3 " + JSON.stringify(start), start.rules === 3);
+  check("new game has rules: 4 " + JSON.stringify(start), start.rules === 4);
   check("decks as chosen: fire and stone " + JSON.stringify(start), start.decks[0] === "fire" && start.decks[1] === "stone");
-  // Neither deck heals, so the starter keeps 17 even if the computer began.
-  check("start life: the starter 17 " + JSON.stringify(start), start.lives[start.starter] === 17);
+  // Neither deck heals, so the starter keeps 16 even if the computer began.
+  check("start life: the starter 16 " + JSON.stringify(start), start.lives[start.starter] === 16);
 
   // A fixed position: a Spark Imp in hand, a Granite Keeper (Warden) on the other side.
   await page.evaluate(() => {
@@ -65,10 +65,11 @@ const check = (name, ok) => { if (!ok) fails.push(name); };
   await page.tap('#cd-hand .cd-card[data-hand="0"]');
   await page.tap("#cd-play");
   await page.tap('#cd-board-bottom .cd-creature[data-index="1"]');
-  await page.tap("#cd-mage-top");
-  const ward = await page.evaluate(() => ({ life: AppStateCd.state.players[1].life, row: AppStateCd.state.players[0].board.length, grave: AppStateCd.state.players[0].grave.slice(), log: document.getElementById("cd-log").textContent }));
-  check("Warden takes 1 off the hit, the wolf survives " + JSON.stringify(ward), ward.life === 16 && ward.row === 2 && ward.grave.indexOf("fire_ashwolf") === -1);
-  check("log names the Warden protection", /schützt den Magier/.test(ward.log));
+  // Rules 4: while the other side has a creature, creatures attack only
+  // creatures; the mage is no target.
+  const ward = await page.evaluate(() => ({ mage: document.getElementById("cd-mage-top").classList.contains("cd-target"), keeper: !!document.querySelector("#cd-board-top .cd-creature.cd-target"), life: AppStateCd.state.players[1].life, row: AppStateCd.state.players[0].board.length }));
+  check("rules 4: the mage is no target while a creature stands, the creature is " + JSON.stringify(ward), !ward.mage && ward.keeper && ward.life === 18 && ward.row === 2);
+  await page.tap("#cd-cancel");
 
   const sizes = await page.evaluate(() => ["#cd-play", "#cd-cancel", "#cd-end", "#cd-mage-top", "#cd-mage-bottom"].concat(Array.from(document.querySelectorAll("#cd-board-bottom .cd-creature, #cd-board-top .cd-creature")).map((b, i) => b)).map((x) => {
     const el = typeof x === "string" ? document.querySelector(x) : x;
@@ -106,7 +107,7 @@ const check = (name, ok) => { if (!ok) fails.push(name); };
 
   // Save and reload.
   await page.reload({ waitUntil: "load" }); await page.waitForTimeout(500);
-  check("save resumes on reload", await page.evaluate(() => !!AppStateCd.state && AppStateCd.state.rules === 3 && AppStateCd.state.players[1].life <= 18));
+  check("save resumes on reload", await page.evaluate(() => !!AppStateCd.state && AppStateCd.state.rules === 4 && AppStateCd.state.players[1].life <= 18));
 
   // An old save (not rules: 3, no discard piles) is dropped quietly. Set from
   // another page: the game page saves its own state when it is left.
@@ -121,7 +122,7 @@ const check = (name, ok) => { if (!ok) fails.push(name); };
   const after = await page.evaluate((k) => {
     const raw = JSON.parse(localStorage.getItem(k) || "null");
     const s = AppStateCd.state;
-    return { stateOk: !s || s.rules === 3, savedOld: !!raw && !!raw.state && raw.state.rules !== 3 };
+    return { stateOk: !s || s.rules === 4, savedOld: !!raw && !!raw.state && raw.state.rules !== 4 };
   }, KEY);
   check("old save dropped " + JSON.stringify(after), after.stateOk && !after.savedOld);
 

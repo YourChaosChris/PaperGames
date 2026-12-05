@@ -3,8 +3,8 @@
 // life each, with ready-made decks of 20 cards, one per element (forest,
 // fire, water, stone). Dependency-free, no DOM.
 //
-// Rules (state.rules === 3, since task 149 and decision 40; older saves
-// are not loaded):
+// Rules (state.rules === 4, since task 247; 3 came with task 149 and decision
+// 40; older saves are not loaded):
 // - Power is a store: each turn 3 power is added (the starter gets only 2
 //   in the very first turn); power that is not used stays, up to 9.
 // - A turn: draw a card, play cards, attack with creatures, end. Cards in
@@ -12,9 +12,10 @@
 //   deck). An empty deck: the own discard pile (spells played, own
 //   creatures defeated) is shuffled and becomes the new deck.
 // - Every creature attacks once per turn, also in the turn it is played.
-//   The attacker picks the target - the other mage or one of their
-//   creatures; two creatures hit each other at the same time. Damage on a
-//   creature stays. There is no limit on creatures a side.
+//   A creature attacks only creatures while the other side has any; it hits
+//   the other mage only when that side has no creature. Two creatures hit
+//   each other at the same time. Damage on a creature stays. There is no
+//   limit on creatures a side.
 // - Decks: ten different cards per element, one to three copies of each
 //   (cheap cards more often, the strongest only once), 20 cards in all.
 // - Evening out the start: both start with 4 cards; the starter's first
@@ -47,16 +48,16 @@
 // A target: { side: 0 | 1, index: board index | "mage" }.
 
 const CardDuelCore = (function () {
-  const RULES = 3;
+  const RULES = 4;
   const START_LIFE = 20;
   const POWER_GAIN = 3;
   const START_GAIN = 2;
-  const STARTER_LIFE = 17;
+  const STARTER_LIFE = 16;
   const MAX_STORE = 9;
   const MAX_HAND = 7;
   const START_HAND = 4;
   const DECK_SIZE = 20;
-  const REGROW = 2;
+  const REGROW = 1;
   const WARD_GUARD = 1;
   const ELEMENTS = ["forest", "fire", "water", "stone"];
   const ABILITIES = ["ward", "ranged", "armor", "regrow"];
@@ -70,12 +71,12 @@ const CardDuelCore = (function () {
     C("forest_mosskin", "forest", 1, 1, 3, [], null, 3),
     C("forest_shroomrunner", "forest", 1, 1, 1, ["ranged"], null, 3),
     C("forest_barkbeetle", "forest", 2, 2, 4, ["regrow"], null, 2),
-    C("forest_foxspirit", "forest", 2, 2, 2, [], null, 2),
+    C("forest_foxspirit", "forest", 2, 2, 3, [], null, 2),
     S("forest_seedcall", "forest", 2, { type: "summon", n: 2, token: "forest_sapling" }, 2),
     S("forest_growth", "forest", 1, { type: "buff", n: 2, m: 2 }, 2),
     C("forest_mossbear", "forest", 4, 3, 5, ["regrow"], null, 2),
     S("forest_choir", "forest", 4, { type: "buffall", n: 1, m: 1 }, 1),
-    C("forest_stardeer", "forest", 5, 4, 6, ["regrow"], null, 2),
+    C("forest_stardeer", "forest", 5, 4, 5, ["regrow"], null, 2),
     C("forest_oldlinden", "forest", 7, 5, 7, ["ward", "regrow"], null, 1),
     // Fire: direct damage.
     C("fire_sparkimp", "fire", 1, 2, 2, [], null, 3),
@@ -83,15 +84,15 @@ const CardDuelCore = (function () {
     S("fire_sparkflight", "fire", 1, { type: "dmg", n: 2 }, 3),
     C("fire_ashwolf", "fire", 3, 3, 3, ["ranged"], null, 2),
     S("fire_emberwave", "fire", 3, { type: "aoe", n: 1 }, 2),
-    S("fire_lavaspear", "fire", 3, { type: "dmg", n: 4 }, 2),
+    S("fire_lavaspear", "fire", 3, { type: "dmg", n: 5 }, 2),
     C("fire_flamedancer", "fire", 3, 3, 4, [], null, 2),
-    C("fire_flamesteed", "fire", 4, 3, 3, ["ranged"], null, 2),
+    C("fire_flamesteed", "fire", 4, 4, 3, ["ranged"], null, 2),
     S("fire_starblaze", "fire", 4, { type: "dmg", n: 5 }, 1),
     C("fire_magmadrake", "fire", 6, 7, 6, [], null, 1),
     // Water: drawing cards and sending creatures back.
     C("water_dropsprite", "water", 2, 2, 3, [], null, 3),
     S("water_whirlpool", "water", 2, { type: "bounce", max: 4 }, 1),
-    C("water_mistotter", "water", 2, 2, 5, ["ward"], null, 2),
+    C("water_mistotter", "water", 2, 2, 4, ["ward"], null, 2),
     S("water_tidesight", "water", 2, { type: "draw", n: 2 }, 3),
     C("water_shellsentry", "water", 3, 2, 5, ["armor"], null, 2),
     C("water_waverider", "water", 4, 4, 4, [], null, 2),
@@ -104,12 +105,12 @@ const CardDuelCore = (function () {
     C("stone_granitekeeper", "stone", 3, 3, 5, ["ward"], null, 2),
     C("stone_rockram", "stone", 3, 3, 4, [], null, 3),
     S("stone_rockhide", "stone", 2, { type: "buffall", n: 0, m: 2 }, 2),
-    C("stone_quartzknight", "stone", 2, 2, 3, ["armor"], null, 3),
+    C("stone_quartzknight", "stone", 2, 2, 4, ["armor"], null, 3),
     S("stone_boulder", "stone", 3, { type: "dmg", n: 3 }, 2),
     C("stone_basalttortoise", "stone", 5, 3, 8, ["ward"], null, 2),
     S("stone_rumble", "stone", 3, { type: "quake", n: 2 }, 1),
     C("stone_oregolem", "stone", 5, 4, 6, ["armor"], null, 1),
-    C("stone_peakcolossus", "stone", 7, 6, 7, ["ward", "armor"], null, 1)
+    C("stone_peakcolossus", "stone", 7, 6, 6, ["ward", "armor"], null, 1)
   ];
   // Creatures only ever summoned by a card, never in a deck.
   const TOKENS = [
@@ -303,9 +304,11 @@ const CardDuelCore = (function () {
     const me = s.current, op = 1 - me;
     const m = s.players[me].board[a];
     if (!m || !m.ready || m.atk <= 0) return [];
-    const out = ["mage"];
-    s.players[op].board.forEach((x, i) => out.push(i));
-    return out;
+    // Rules 4 (task 247): a creature attacks only creatures while the other
+    // side has any; the other mage is its target only when that side's row
+    // is empty. Spells (dmg) can still hit the mage at any time.
+    const row = s.players[op].board;
+    return row.length ? row.map((x, i) => i) : ["mage"];
   }
 
   function legalActions(s) {

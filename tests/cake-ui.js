@@ -49,8 +49,8 @@ const check = (name, ok) => { if (!ok) fails.push(name); };
     stats: JSON.parse(localStorage.getItem("einkchess_stats")).cake.wins,
     saved: JSON.parse(localStorage.getItem("einkchess_save_cake") || "null")
   }));
-  check("old save replaced by a new medium puzzle: " + JSON.stringify({ rules: after.rules, n: after.n, level: after.level }), after.rules === 3 && after.n === 6 && after.level === "medium" && after.placed === 0);
-  check("new puzzle saved with rules 3", after.saved && after.saved.puzzle && after.saved.puzzle.rules === 3);
+  check("old save replaced by a new medium puzzle: " + JSON.stringify({ rules: after.rules, n: after.n, level: after.level }), after.rules === 4 && after.n === 6 && after.level === "medium" && after.placed === 0);
+  check("new puzzle saved with rules 4", after.saved && after.saved.puzzle && after.saved.puzzle.rules === 4);
   check("statistics kept", after.stats === 3);
 
   // A save of rules 2 (4x4, three animals and the cake as the fourth piece).
@@ -66,7 +66,7 @@ const check = (name, ok) => { if (!ok) fails.push(name); };
   await page.waitForTimeout(600);
   const after2 = await page.evaluate(() => ({ rules: AppStateCake.puzzle && AppStateCake.puzzle.rules, n: AppStateCake.puzzle && AppStateCake.puzzle.n, level: AppStateCake.level,
     cells: document.querySelectorAll("#cake-board .cake-cell").length, overflow: document.documentElement.scrollWidth > window.innerWidth }));
-  check("rules 2 save replaced by a new hard puzzle: " + JSON.stringify(after2), after2.rules === 3 && after2.n === 7 && after2.level === "hard" && after2.cells === 49);
+  check("rules 2 save replaced by a new hard puzzle: " + JSON.stringify(after2), after2.rules === 4 && after2.n === 7 && after2.level === "hard" && after2.cells === 49);
   check("no horizontal scrolling at 360 px on 7x7", !after2.overflow);
 
   // A fresh easy puzzle.
@@ -100,7 +100,7 @@ const check = (name, ok) => { if (!ok) fails.push(name); };
   check("cells at least 44 px: " + board.minCell, board.minCell >= 44);
   check("buttons at least 44 px: " + board.minPick, board.minPick >= 44);
   check("no furniture, no window", board.furn === 0 && !board.win);
-  check("always box: " + board.always.join(" | "), board.always.length === 4 && board.always[0].startsWith("In jedem Raum steht genau ein Tier") && /schräg/.test(board.always[2]) && /direkt neben dem Kuchen/.test(board.always[3]));
+  check("always box: " + board.always.join(" | "), board.always.length === 4 && board.always[0].startsWith("In jedem Raum steht genau ein Tier") && /schräg/.test(board.always[2]) && /Krümelspur endet/.test(board.always[3]));
   check("clues German, no raw key: " + board.clues.join(" | "), board.clues.length >= 3 && board.clues.every((c) => !/cake_|[{}]/.test(c) && /Kästchen|weiter|Schritte|Wand/.test(c)));
   check("no horizontal scrolling at 360 px", !board.overflow);
 
