@@ -729,6 +729,7 @@ STRINGS.it = {
     release_v297: "Nuove varianti: dama spagnola, oware per il mancala e il filetto a dodici pedine con diagonali. Più giochi hanno il pulsante Suggerimento, e le impostazioni offrono il testo al 125 o 150 % e il contrasto elevato. Nel ramino scegli quale carta sostituisce un jolly alla fine di una nuova scala, e un aggiornamento ora si carica una volta sola.",
     release_v298: "Anche Spingi biglie, Labirinto di Muri, Poker, Cattivi delle fiabe e Villaggio nel bosco hanno ora il pulsante Suggerimento.",
     release_v299: "Sui browser Kindle il gioco ora chiede conferma con i pulsanti Sì e No: arrendersi, ricominciare, azzerare le statistiche, cambiare le regole della dama e aprire i link delle mosse ora funzionano. Grazie a Brandon Ooi per la segnalazione e il contributo alla soluzione.",
+    release_v316: "Duello di carte è ora disponibile anche nelle app CalmGames.",
     release_v315: "In «Chi ha preso la torta?» una scia di briciole porta al colpevole: si trova nella stanza in cui finisce. Nel Duello di carte le creature attaccano solo creature finché l'altra parte ne ha. Le partite salvate con le vecchie regole ricominciano.",
     release_v314: "In Skyscrapers i numeri sul bordo sono di nuovo visibili.",
     release_v313: "Fino a Natale la pagina iniziale rimanda al calendario dell'Avvento, i pezzi del Pentamino si posano toccando uno qualsiasi dei loro quadrati e l'enigma a immagini è spiegato meglio.",

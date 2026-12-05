@@ -729,6 +729,7 @@ STRINGS.fr = {
     release_v297: "Nouvelles variantes : dames espagnoles, l'oware pour le mancala et la marelle à douze pions avec diagonales. Plus de jeux ont un bouton Indice, et les réglages proposent un texte à 125 ou 150 % et un contraste élevé. Au rami, tu choisis quelle carte remplace un joker au bout d'une nouvelle suite, et une mise à jour ne se charge plus qu'une fois.",
     release_v298: "Pousse-billes, Labyrinthe de Murs, Poker, Méchants des contes et Village de la forêt ont désormais aussi un bouton Indice.",
     release_v299: "Sur les navigateurs Kindle, le jeu demande désormais confirmation avec les boutons Oui et Non : abandonner, recommencer, réinitialiser les statistiques, changer les règles des dames et ouvrir un lien de coup y fonctionnent. Merci à Brandon Ooi pour le signalement et la solution proposée.",
+    release_v316: "Duel de cartes est désormais aussi disponible dans les applis CalmGames.",
     release_v315: "Dans « Qui a pris le gâteau ? », une piste de miettes mène au coupable : il se trouve dans la pièce où elle se termine. Dans le Duel de cartes, les créatures n'attaquent que des créatures tant que l'autre camp en a. Les parties enregistrées avec les anciennes règles recommencent.",
     release_v314: "Dans Skyscrapers, les chiffres sur les bords sont de nouveau visibles.",
     release_v313: "Jusqu'à Noël, la page d'accueil mène au calendrier de l'Avent, les pièces du Pentomino se posent en touchant n'importe laquelle de leurs cases, et l'énigme en image est mieux expliquée.",

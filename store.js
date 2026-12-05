@@ -39,7 +39,9 @@ const PGStore = (function () {
   // teufelsieben is in the apps as "Number Dare" (key game_teufelsieben_store,
   // task 247); only the name was close to a commercial game.
   // cake is in the apps since rules 4 (crumb trail, task 247, check ok).
-  const HIDDEN_GAMES = ["cardduel"];
+  // cardduel is in the apps since 05.12.2026 (rules 4, check "knapp",
+  // risk accepted by Christopher).
+  const HIDDEN_GAMES = [];
 
   // The apps are called CalmGames, the website stays PaperGames (task 250).
   // Always the full name, never "Calm" alone.

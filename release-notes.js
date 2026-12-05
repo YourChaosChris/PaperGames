@@ -13,6 +13,12 @@
 
 const RELEASE_NOTES = [
   {
+    version: "v316",
+    date: "2026-12-05",
+    key: "release_v316",
+    text: "Card Duel can now also be played in the CalmGames apps."
+  },
+  {
     version: "v315",
     date: "2026-12-05",
     key: "release_v315",

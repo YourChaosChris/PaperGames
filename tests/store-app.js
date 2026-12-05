@@ -13,7 +13,7 @@ const BASE = (argBase > 0 && process.argv[argBase + 1]) || process.env.BASE_URL 
 const fails = [];
 let checks = 0;
 const check = (name, ok) => { checks++; if (!ok) fails.push(name); };
-const HIDDEN = ["cardduel"];
+const HIDDEN = [];
 
 (async () => {
   const browser = await chromium.launch();
@@ -55,10 +55,11 @@ const HIDDEN = ["cardduel"];
       const b = await text(page);
       check(f + " (app): stays, says Zahlenwagnis, not Teuflische Sieben", /teufelsieben/.test(page.url()) && /Zahlenwagnis/.test(b + (await page.title())) && !/Teuflische Sieben/.test(b + (await page.title())));
     }
+    // cardduel is in the apps since 05.12.2026 (decision Christopher).
+    check("catalog: cardduel there", cat.indexOf("cardduel") !== -1);
     for (const f of ["cardduel.html", "cardduel-rules.html"]) {
-      await page.goto(BASE + f + "?lang=de", { waitUntil: "load" }).catch(() => {});
-      await page.waitForTimeout(600);
-      check(f + " leads back to the home page (" + page.url() + ")", /index\.html/.test(page.url()));
+      await go(page, f);
+      check(f + " (app): stays (" + page.url() + ")", /cardduel/.test(page.url()));
     }
     await go(page, "history.html");
     check("timeline: no visible link to a hidden game", hiddenLink(await links(page)).length === 0);
