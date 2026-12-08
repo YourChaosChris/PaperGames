@@ -729,6 +729,7 @@ STRINGS.it = {
     release_v297: "Nuove varianti: dama spagnola, oware per il mancala e il filetto a dodici pedine con diagonali. Più giochi hanno il pulsante Suggerimento, e le impostazioni offrono il testo al 125 o 150 % e il contrasto elevato. Nel ramino scegli quale carta sostituisce un jolly alla fine di una nuova scala, e un aggiornamento ora si carica una volta sola.",
     release_v298: "Anche Spingi biglie, Labirinto di Muri, Poker, Cattivi delle fiabe e Villaggio nel bosco hanno ora il pulsante Suggerimento.",
     release_v299: "Sui browser Kindle il gioco ora chiede conferma con i pulsanti Sì e No: arrendersi, ricominciare, azzerare le statistiche, cambiare le regole della dama e aprire i link delle mosse ora funzionano. Grazie a Brandon Ooi per la segnalazione e il contributo alla soluzione.",
+    release_v319: "Calendario dell’Avvento dei rompicapi: con il contrasto elevato, le gabbie delle caselle Calcudoku sono di nuovo visibili.",
     release_v318: "Calendario dell’Avvento dei rompicapi: le caselle si aprono di nuovo sui lettori e-book più vecchi come il Tolino.",
     release_v317: "Le app CalmGames non mostrano più l’avviso offline del sito e sono pronte per Android.",
     release_v316: "Duello di carte è ora disponibile anche nelle app CalmGames.",

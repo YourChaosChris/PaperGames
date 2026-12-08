@@ -613,6 +613,7 @@ STRINGS.nl = {
     release_v297: "Nieuwe regelvarianten: Spaans dammen, oware bij mancala en twaalf-mansmolen met diagonalen. Meer spellen hebben een tipknop, en de instellingen bieden tekst op 125 of 150 % en hoog contrast. Bij rummy kies je voor welke kaart een joker aan het eind van een nieuwe reeks staat, en een update wordt nog maar één keer geladen.",
     release_v298: "Ook Knikkerduw, Muurlabyrint, Poker, Sprookjesschurken en Bosdorp hebben nu een tipknop.",
     release_v299: "In Kindle-browsers vraagt het spel nu met de knoppen Ja en Nee, zodat opgeven, opnieuw beginnen, statistieken resetten, damregels wijzigen en zetlinks openen daar werken. Dank aan Brandon Ooi voor de melding en de bijdrage aan de oplossing.",
+    release_v319: "Puzzel-adventskalender: met hoog contrast zijn de kooien van de Calcudoku-deurtjes weer te zien.",
     release_v318: "Puzzel-adventskalender: de deurtjes gaan weer open op oudere e-readers zoals de Tolino.",
     release_v317: "De CalmGames-apps tonen de offlinemelding van de website niet meer en zijn klaar voor Android.",
     release_v316: "Kaartduel staat nu ook in de CalmGames-apps.",

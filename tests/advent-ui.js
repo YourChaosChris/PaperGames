@@ -147,6 +147,17 @@ const check = (name, ok) => { if (!ok) fails.push(name); };
   });
   check("Arabic: page right to left, puzzle left to right " + JSON.stringify(rtl), rtl.dir === "rtl" && rtl.first < rtl.last);
   await noScroll("Arabic door 15");
+  // High contrast: the calcudoku cages of door 6 keep thin and thick lines
+  // (all cells had 3px, the cages could not be seen).
+  const hc = await page.evaluate(() => {
+    document.documentElement.classList.add("high-contrast");
+    AppStateAdvent.allOpen = true;
+    openDoorAdv(6);
+    const w = Array.from(document.querySelectorAll("#adv-puzzle .adv-cell")).map((c) => parseFloat(getComputedStyle(c).borderLeftWidth));
+    document.documentElement.classList.remove("high-contrast");
+    return { min: Math.min.apply(null, w), max: Math.max.apply(null, w) };
+  });
+  check("high contrast: door 6 cages still thin and thick " + JSON.stringify(hc), hc.min <= 2 && hc.max >= 4);
   check("page errors " + errors.join(" | "), errors.length === 0);
   // Old e-reader browser without globalThis (Tolino, Android 8.1 WebView):
   // every kind of door still opens with its puzzle.
@@ -176,6 +187,6 @@ const check = (name, ok) => { if (!ok) fails.push(name); };
   await oldPage.close();
   await browser.close();
   fails.forEach((f) => console.log("FAIL " + f));
-  console.log("=== ADVENT UI: 24 doors, unlocking by date, solve door 1 by tapping, door 2 opens, save and load, open all, cells and taps at 360 x 640, old saves, no globalThis, " + fails.length + " failure(s) ===");
+  console.log("=== ADVENT UI: 24 doors, unlocking by date, solve door 1 by tapping, door 2 opens, save and load, open all, cells and taps at 360 x 640, old saves, high contrast cages, no globalThis, " + fails.length + " failure(s) ===");
   process.exit(fails.length ? 1 : 0);
 })().catch((e) => { console.error(e); process.exit(1); });

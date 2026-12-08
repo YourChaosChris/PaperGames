@@ -13,6 +13,12 @@
 
 const RELEASE_NOTES = [
   {
+    version: "v319",
+    date: "2026-12-08",
+    key: "release_v319",
+    text: "Puzzle Advent calendar: with high contrast, the cages of the Calcudoku doors are visible again."
+  },
+  {
     version: "v318",
     date: "2026-12-08",
     key: "release_v318",

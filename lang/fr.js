@@ -729,6 +729,7 @@ STRINGS.fr = {
     release_v297: "Nouvelles variantes : dames espagnoles, l'oware pour le mancala et la marelle à douze pions avec diagonales. Plus de jeux ont un bouton Indice, et les réglages proposent un texte à 125 ou 150 % et un contraste élevé. Au rami, tu choisis quelle carte remplace un joker au bout d'une nouvelle suite, et une mise à jour ne se charge plus qu'une fois.",
     release_v298: "Pousse-billes, Labyrinthe de Murs, Poker, Méchants des contes et Village de la forêt ont désormais aussi un bouton Indice.",
     release_v299: "Sur les navigateurs Kindle, le jeu demande désormais confirmation avec les boutons Oui et Non : abandonner, recommencer, réinitialiser les statistiques, changer les règles des dames et ouvrir un lien de coup y fonctionnent. Merci à Brandon Ooi pour le signalement et la solution proposée.",
+    release_v319: "Calendrier de l’Avent à énigmes : avec le contraste élevé, les cages des portes Calcudoku sont de nouveau visibles.",
     release_v318: "Calendrier de l’Avent à énigmes : les portes s’ouvrent à nouveau sur les liseuses plus anciennes comme la Tolino.",
     release_v317: "Les applis CalmGames n’affichent plus l’avis hors ligne du site et sont prêtes pour Android.",
     release_v316: "Duel de cartes est désormais aussi disponible dans les applis CalmGames.",
