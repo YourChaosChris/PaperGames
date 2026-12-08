@@ -13,6 +13,12 @@
 
 const RELEASE_NOTES = [
   {
+    version: "v318",
+    date: "2026-12-08",
+    key: "release_v318",
+    text: "Puzzle Advent calendar: the doors open again on older e-readers such as the Tolino."
+  },
+  {
     version: "v317",
     date: "2026-12-05",
     key: "release_v317",

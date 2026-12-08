@@ -729,6 +729,7 @@ STRINGS.es = {
     release_v297: "Nuevas variantes: damas españolas, oware para el mancala y el molino de doce piezas con diagonales. Más juegos tienen un botón de pista, y los ajustes ofrecen texto al 125 o 150 % y alto contraste. En el rummy eliges qué carta sustituye un comodín al final de una escalera nueva, y una actualización ya solo se carga una vez.",
     release_v298: "Empuja canicas, Laberinto de Muros, Póquer, Villanos de cuento y Aldea del bosque ya también tienen botón de pista.",
     release_v299: "En los navegadores Kindle, el juego pregunta ahora con los botones Sí y No, así que rendirse, reiniciar, restablecer las estadísticas, cambiar las reglas de las damas y abrir enlaces de jugada ya funcionan. Gracias a Brandon Ooi por avisar del problema y aportar una solución.",
+    release_v318: "Calendario de Adviento de acertijos: las puertas vuelven a abrirse en lectores electrónicos antiguos como el Tolino.",
     release_v317: "Las apps de CalmGames ya no muestran el aviso sin conexión de la web y están preparadas para Android.",
     release_v316: "Duelo de cartas ya está también en las apps de CalmGames.",
     release_v315: "En «¿Quién se llevó el pastel?» un rastro de migas lleva al culpable: está en la habitación donde termina. En el Duelo de cartas, las criaturas solo atacan a criaturas mientras el otro bando tenga alguna. Las partidas guardadas con las reglas antiguas empiezan de nuevo.",

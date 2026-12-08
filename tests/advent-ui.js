@@ -148,8 +148,34 @@ const check = (name, ok) => { if (!ok) fails.push(name); };
   check("Arabic: page right to left, puzzle left to right " + JSON.stringify(rtl), rtl.dir === "rtl" && rtl.first < rtl.last);
   await noScroll("Arabic door 15");
   check("page errors " + errors.join(" | "), errors.length === 0);
+  // Old e-reader browser without globalThis (Tolino, Android 8.1 WebView):
+  // every kind of door still opens with its puzzle.
+  const oldPage = await ctx.newPage();
+  const oldErrors = [];
+  oldPage.on("pageerror", (e) => oldErrors.push(e.message));
+  // Playwright itself needs globalThis, so the doors are opened inside the
+  // page; globalThis comes back afterwards and the result is read then.
+  await oldPage.addInitScript(() => {
+    const gt = globalThis;
+    delete window.globalThis;
+    window.addEventListener("load", () => setTimeout(() => {
+      let res;
+      try {
+        AppStateAdvent.allOpen = true;
+        res = [1, 2, 3, 4, 5, 6].map((n) => { openDoorAdv(n); return document.querySelectorAll("#adv-puzzle .adv-cell").length; });
+      } catch (e) { res = String(e); }
+      Object.defineProperty(window, "globalThis", { value: gt, writable: true, configurable: true });
+      document.documentElement.setAttribute("data-old-test", JSON.stringify(res));
+    }, 300));
+  });
+  await oldPage.goto(BASE + "advent.html?lang=de", { waitUntil: "load" });
+  await oldPage.waitForSelector("html[data-old-test]", { timeout: 15000 });
+  const oldDoors = JSON.parse(await oldPage.getAttribute("html", "data-old-test"));
+  const banner = await oldPage.evaluate(() => { const b = document.getElementById("error-banner"); return !!b && !b.hidden && getComputedStyle(b).display !== "none"; });
+  check("no globalThis: doors 1 to 6 show a puzzle " + JSON.stringify(oldDoors) + " " + oldErrors.join(" | "), Array.isArray(oldDoors) && !banner && oldDoors.every((c) => c > 0) && oldErrors.length === 0);
+  await oldPage.close();
   await browser.close();
   fails.forEach((f) => console.log("FAIL " + f));
-  console.log("=== ADVENT UI: 24 doors, unlocking by date, solve door 1 by tapping, door 2 opens, save and load, open all, cells and taps at 360 x 640, old saves, " + fails.length + " failure(s) ===");
+  console.log("=== ADVENT UI: 24 doors, unlocking by date, solve door 1 by tapping, door 2 opens, save and load, open all, cells and taps at 360 x 640, old saves, no globalThis, " + fails.length + " failure(s) ===");
   process.exit(fails.length ? 1 : 0);
 })().catch((e) => { console.error(e); process.exit(1); });

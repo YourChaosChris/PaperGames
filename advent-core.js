@@ -25,14 +25,16 @@
 // or old save never stops the page.
 
 const AdventCore = (function () {
+  // window first: old e-reader browsers (Tolino, Android 8.1) have no globalThis.
+  const G = typeof window !== "undefined" ? window : globalThis;
   const lib = (name, file) => {
-    if (typeof globalThis !== "undefined" && globalThis[name]) return globalThis[name];
+    if (G[name]) return G[name];
     if (typeof require === "function") { try { return require("./" + file); } catch (e) { /* not in node */ } }
     return null;
   };
   // skyscrapers-puzzles.js reads the global SkyscrapersCore (in node too).
   const needSkyCore = () => {
-    if (typeof globalThis !== "undefined" && !globalThis.SkyscrapersCore) globalThis.SkyscrapersCore = lib("SkyscrapersCore", "skyscrapers-core.js");
+    if (!G.SkyscrapersCore) G.SkyscrapersCore = lib("SkyscrapersCore", "skyscrapers-core.js");
   };
   const L = () => (needSkyCore(), {
     lights: lib("LightSwitchCore", "lightswitch-core.js"),
