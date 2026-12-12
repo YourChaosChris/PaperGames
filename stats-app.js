@@ -119,7 +119,8 @@ const STATS_GAME_NAME_KEY = {
   poch: "game_poch",
   dreitafeln: "game_dreitafeln",
   maeusekreis: "game_maeusekreis",
-  zahlenschloss: "game_zahlenschloss"
+  zahlenschloss: "game_zahlenschloss",
+  wuerfelspur: "game_wuerfelspur"
 };
 
 function gameDisplayName(game) {

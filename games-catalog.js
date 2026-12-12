@@ -1487,6 +1487,18 @@ const GAMES_CATALOG = [
     popular: false,
     added: "2026-11-26T14:00",
     icon: "<span class=\"game-select-icon-svg\" aria-hidden=\"true\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#141413\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M7 10V7a5 5 0 0 1 10 0v3\"/><rect x=\"3\" y=\"10\" width=\"18\" height=\"12\" rx=\"2\"/><path d=\"M8 14v4M12 14v4M16 14v4\"/></svg></span>"
+  },
+  {
+    slug: "wuerfelspur",
+    category: "race",
+    family: "dicegames",
+    nameKey: "game_wuerfelspur",
+    nameText: "Dice Drift",
+    descKey: "home_wuerfelspur_desc",
+    descText: "Roll the die and draw one line from your last dot in the direction the table shows. Who reaches the bottom row first wins. Local 2-player or vs. the built-in engine.",
+    popular: false,
+    added: "2026-12-12T03:00",
+    icon: "<span class=\"game-select-icon-svg\" aria-hidden=\"true\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#141413\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 3v6l5 5v7\"/><path d=\"M19 3v5l-3 4 3 3v6\" stroke-dasharray=\"2.6 2\"/><circle cx=\"5\" cy=\"3\" r=\"1.6\" fill=\"#141413\"/><circle cx=\"19\" cy=\"3\" r=\"1.6\" fill=\"#fff\"/></svg></span>"
   }
 ];
 

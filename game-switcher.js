@@ -144,7 +144,8 @@
     ["poch", "game_poch", "casino"],
     ["dreitafeln", "game_dreitafeln", "inarow"],
     ["maeusekreis", "game_maeusekreis", "hunt"],
-    ["zahlenschloss", "game_zahlenschloss"]
+    ["zahlenschloss", "game_zahlenschloss"],
+    ["wuerfelspur", "game_wuerfelspur", "dicegames"]
   ];
 
   var GAME_SLUGS = {};

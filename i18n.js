@@ -816,6 +816,7 @@ const STRINGS = {
     release_v298: "Marble Brink, Wall Maze, Poker, Fairy-Tale Villains and Forest Village now have a Hint button too.",
     release_v299: "Kindle browsers now ask with Yes and No buttons, so resigning, restarting, resetting statistics, changing draughts rules and opening move links work there. Thanks to Brandon Ooi for reporting this and contributing a fix.",
     release_v319: "Puzzle Advent calendar: with high contrast, the cages of the Calcudoku doors are visible again.",
+    release_v320: "New game: Dice Drift, a dice race on a sheet of dots.",
     release_v318: "Puzzle Advent calendar: the doors open again on older e-readers such as the Tolino.",
     release_v317: "The CalmGames apps no longer show the website's offline notice and are ready for Android.",
     release_v316: "Card Duel can now also be played in the CalmGames apps.",
@@ -4210,6 +4211,29 @@ const STRINGS = {
     msg_t_mk_aria_point_cat_can: "Point {n}, the cat can step here",
     msg_t_mk_aria_point_mouse_can: "Point {n}, the mouse can step here",
     msg_t_mk_aria_point_mouse_cat_can: "Point {n}, mouse, the cat can step here",
+    game_wuerfelspur: "Dice Drift",
+    home_wuerfelspur_desc: "Roll the die and draw one line from your last dot in the direction the table shows. Who reaches the bottom row first wins. Local 2-player or vs. the built-in engine.",
+    wuerfelspur_history_intro: "A pencil-and-paper race on a sheet of dots, where a die decides every step.",
+    quickrules_wuerfelspur_1: "Roll the die and draw one line from your last dot in the direction the table shows.",
+    quickrules_wuerfelspur_2: "A line may not leave the grid, end on a used dot or cross a diagonal. Then the step is lost.",
+    quickrules_wuerfelspur_3: "Whoever first reaches the bottom row wins.",
+    ws_roll_button: "Roll the die",
+    ws_board_aria: "Dice Drift board",
+    ws_table_aria: "Which number takes which step",
+    ws_a11y_t_positions: "Solid line at column {x1}, row {y1}. Dashed line at column {x2}, row {y2}.",
+    msg_ws_solid_to_roll: "Solid line to roll.",
+    msg_ws_dashed_to_roll: "Dashed line to roll.",
+    msg_t_ws_rolled: "Rolled {n}: {a}",
+    msg_t_ws_rolled_blocked: "Rolled {n}: no free step, the line stays.",
+    msg_ws_win_bottom_solid: "The solid line wins: it reached the bottom row.",
+    msg_ws_win_bottom_dashed: "The dashed line wins: it reached the bottom row.",
+    msg_ws_win_stuck_solid: "The solid line wins: the dashed line cannot move.",
+    msg_ws_win_stuck_dashed: "The dashed line wins: the solid line cannot move.",
+    msg_ws_draw: "Draw: both reached the bottom row in the same round.",
+    msg_ws_resign_solid: "The solid line wins by resignation.",
+    msg_ws_resign_dashed: "The dashed line wins by resignation.",
+    msg_ws_title_solid: "The solid line wins",
+    msg_ws_title_dashed: "The dashed line wins",
     game_zahlenschloss: "Lock Logic",
     home_zahlenschloss_desc: "Find the secret code of a lock from a few fixed clues: which digits are right, and which are at the right place. Every puzzle has exactly one solution. Three levels with three or four digits, notes and a hint.",
     zahlenschloss_history_intro: "From an old guessing game with numbers to a puzzle in which nothing is guessed.",
@@ -6237,7 +6261,7 @@ const I18n = (function () {
   // The number of games in the collection. Texts write it as {games};
   // tools/seo.js sets this from games-catalog.js (and the copies in the
   // static HTML), so a new game only needs that script run once.
-  const GAME_COUNT = 121;
+  const GAME_COUNT = 122;
 
   // Store apps (task 248): a key "<key>_store", where it exists, replaces
   // "<key>" (texts without the online chess, the website hosting or the

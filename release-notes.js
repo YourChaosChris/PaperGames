@@ -13,6 +13,12 @@
 
 const RELEASE_NOTES = [
   {
+    version: "v320",
+    date: "2026-12-12",
+    key: "release_v320",
+    text: "New game: Dice Drift, a dice race on a sheet of dots."
+  },
+  {
     version: "v319",
     date: "2026-12-08",
     key: "release_v319",

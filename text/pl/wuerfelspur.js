@@ -1,0 +1,26 @@
+// text/pl/wuerfelspur.js
+// Rules and history texts of wuerfelspur (pl). Loaded by wuerfelspur-rules.html and wuerfelspur-history.html only (see i18n.js, data-i18n-text).
+
+Object.assign(STRINGS.pl, {
+    wuerfelspur_rules_title: "Zasady gry Kostkowy szlak",
+    wuerfelspur_rules_intro: "Wyścig na kartce w kropki. Rzucasz kostką i rysujesz jedną linię od swojej ostatniej kropki w kierunku wskazanym w tabeli. Wygrywa ten, kto pierwszy dotrze do dolnego rzędu.",
+    wuerfelspur_rules_basics_title: "Zasady",
+    wuerfelspur_term_board: "Plansza",
+    wuerfelspur_rules_board: "Siatka kropek: 7 w poziomie i 9 w pionie. Dwaj gracze zaczynają w górnym rzędzie na różnych kropkach: linia ciągła i linia przerywana. Tabela pod planszą wskazuje, jaki krok daje każda liczba.",
+    wuerfelspur_term_roll: "Rzut kostką",
+    wuerfelspur_rules_roll: "Gracze wykonują ruchy naprzemiennie. Stuknij Rzuć kostką i narysuj jedną linię od swojej ostatniej kropki, o jeden krok w kierunku wskazanym w tabeli dla wyrzuconej liczby. Kroki prowadzą w lewo, w prawo, w dół i po przekątnej w dół – nigdy w górę.",
+    wuerfelspur_term_blocked: "Zablokowane kroki",
+    wuerfelspur_rules_blocked: "Linia nie może wyjść poza siatkę, nie może kończyć się na kropce, na której jest już linia lub punkt startowy, ani nie może przecinać innej przekątnej. Jeśli wyrzucona liczba wskazuje taki krok, przepada on, a Ty zostajesz na miejscu. Jeśli żadna z sześciu liczb nie daje wolnego kroku, utknąłeś i wygrywa drugi gracz.",
+    wuerfelspur_term_end: "Meta",
+    wuerfelspur_rules_end: "Wygrywa ten, kto pierwszy dotrze do dolnego rzędu. Linia ciągła rzuca pierwsza, więc linia przerywana dostaje jeszcze jeden, ostatni rzut. Jeśli obie dotrą do dolnego rzędu w tej samej rundzie, gra kończy się remisem.",
+    wuerfelspur_term_computer: "Komputer",
+    wuerfelspur_rules_computer: "W grze z komputerem rysujesz linię ciągłą i rzucasz pierwszy; komputer sam rzuca dla linii przerywanej. Nie ma czego wybierać: kostka decyduje o każdym kroku.",
+    wuerfelspur_history_title: "Historia gry Kostkowy szlak",
+    wuerfelspur_history_origins_title: "Gry na papierze w kropki",
+    wuerfelspur_history_origins_p1: "Papier w kratkę i w kropki od dawna służy do gier ołówkowych: gry w kropki i kwadraty, Sprouts i wiele wyścigów, w których każdy gracz rysuje swoją ścieżkę. Potrzeba tylko kartki, długopisu i często kostki.",
+    wuerfelspur_history_chance_title: "Przypadek jako sędzia",
+    wuerfelspur_history_chance_p1: "Gdy o kroku decyduje kostka, nikt nie jest w stanie zaplanować idealnej ścieżki. Zabawa polega na szczęśliwych i pechowych rzutach oraz na ścieżce, która czasem osacza własnego twórcę. Gry wyścigowe z kostką należą do najstarszych rodzajów gier w kości.",
+    wuerfelspur_history_here_title: "Kostkowy szlak tutaj",
+    wuerfelspur_history_here_p1: "Pomysł wyszedł od kogoś, kto zobaczył krótki filmik z wyścigiem ołówkowym na kropkach. Zasady są tutaj nasze własne: nowa tabela kroków, w której nigdy nie idzie się w górę, zablokowany krok przepada, a drugi gracz dostaje ostatni rzut, aby obaj rzucili tyle samo razy."
+});
+I18n.markTextLoaded("pl");

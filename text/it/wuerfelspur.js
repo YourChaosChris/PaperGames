@@ -1,0 +1,26 @@
+// text/it/wuerfelspur.js
+// Rules and history texts of wuerfelspur (it). Loaded by wuerfelspur-rules.html and wuerfelspur-history.html only (see i18n.js, data-i18n-text).
+
+Object.assign(STRINGS.it, {
+    wuerfelspur_rules_title: "Regole di Via del dado",
+    wuerfelspur_rules_intro: "Una corsa su un foglio a punti. Lanci un dado e tracci una linea dal tuo ultimo punto, nella direzione indicata dalla tabella. Chi raggiunge per primo l'ultima riga in basso vince.",
+    wuerfelspur_rules_basics_title: "Le regole",
+    wuerfelspur_term_board: "Il campo",
+    wuerfelspur_rules_board: "Una griglia di punti, 7 in larghezza e 9 in altezza. Due giocatori partono dalla riga in alto da punti diversi: la linea continua e la linea tratteggiata. La tabella sotto il campo indica il passo che dà ciascun numero.",
+    wuerfelspur_term_roll: "Lanciare il dado",
+    wuerfelspur_rules_roll: "Giocate a turno. Tocca Lancia il dado e traccia una linea dal tuo ultimo punto, di un passo nella direzione indicata dalla tabella per quel numero. I passi vanno a sinistra, a destra, in basso e in diagonale verso il basso – mai verso l'alto.",
+    wuerfelspur_term_blocked: "Passi bloccati",
+    wuerfelspur_rules_blocked: "Una linea non può uscire dalla griglia, non può terminare su un punto che ha già una linea o una partenza e non può incrociare un'altra diagonale. Se il tuo numero dà un passo del genere, è perso e rimani dove sei. Se nessuno dei sei numeri dà un passo libero, sei bloccato e l'altro giocatore vince.",
+    wuerfelspur_term_end: "L'arrivo",
+    wuerfelspur_rules_end: "Chi raggiunge per primo l'ultima riga in basso vince. La linea continua lancia per prima, quindi la linea tratteggiata ha un ultimo lancio. Se entrambe raggiungono l'ultima riga nello stesso giro, la partita finisce in parità.",
+    wuerfelspur_term_computer: "Il computer",
+    wuerfelspur_rules_computer: "Contro il computer giochi con la linea continua e lanci per primo; il computer lancia da solo per la linea tratteggiata. Non c'è nulla da scegliere: il dado decide ogni passo.",
+    wuerfelspur_history_title: "La storia di Via del dado",
+    wuerfelspur_history_origins_title: "Giochi su carta a punti",
+    wuerfelspur_history_origins_p1: "La carta a quadretti e a punti è da tempo un terreno di gioco per i giochi a matita: il gioco dei quadratini, sprouts e molte corse in cui ogni giocatore traccia un percorso. Servono solo un foglio, una penna e spesso un dado.",
+    wuerfelspur_history_chance_title: "Il caso come arbitro",
+    wuerfelspur_history_chance_p1: "Quando è un dado a decidere il passo, nessuno può pianificare un percorso perfetto. Il divertimento sta nei lanci fortunati o sfortunati, e in un percorso che a volte intrappola il suo stesso autore. I giochi di corsa con i dadi sono tra i più antichi tipi di giochi di dadi.",
+    wuerfelspur_history_here_title: "Via del dado qui",
+    wuerfelspur_history_here_p1: "L'idea è venuta a qualcuno che aveva visto un breve video di una corsa a matita sui punti. Le regole qui sono le nostre: una nuova tabella di passi che non va mai verso l'alto, un passo bloccato viene perso e il secondo giocatore ha un ultimo lancio affinché entrambi abbiano lanciato lo stesso numero di volte."
+});
+I18n.markTextLoaded("it");

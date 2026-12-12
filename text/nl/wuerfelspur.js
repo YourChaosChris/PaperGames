@@ -1,0 +1,26 @@
+// text/nl/wuerfelspur.js
+// Rules and history texts of wuerfelspur (nl). Loaded by wuerfelspur-rules.html and wuerfelspur-history.html only (see i18n.js, data-i18n-text).
+
+Object.assign(STRINGS.nl, {
+    wuerfelspur_rules_title: "Spelregels Dobbelspoor",
+    wuerfelspur_rules_intro: "Een race op een vel vol stippen. Je gooit met een dobbelsteen en trekt een lijn vanaf je laatste stip, in de richting die de tabel aangeeft. Wie als eerste de onderste rij bereikt, wint.",
+    wuerfelspur_rules_basics_title: "De spelregels",
+    wuerfelspur_term_board: "Het speelbord",
+    wuerfelspur_rules_board: "Een raster van stippen, 7 breed en 9 hoog. Twee spelers beginnen op de bovenste rij op verschillende stippen: de doorgetrokken lijn en de stippellijn. De tabel onder het bord geeft aan welke stap elk getal oplevert.",
+    wuerfelspur_term_roll: "Gooien",
+    wuerfelspur_rules_roll: "Jullie zijn om de beurt aan de beurt. Tik op Gooi de dobbelsteen en trek één lijn vanaf je laatste stip, één stap in de richting die de tabel voor dat getal aangeeft. De stappen gaan naar links, rechts, omlaag en diagonaal omlaag – nooit omhoog.",
+    wuerfelspur_term_blocked: "Geblokkeerde stappen",
+    wuerfelspur_rules_blocked: "Een lijn mag het raster niet verlaten, mag niet eindigen op een stip waar al een lijn of een startpunt staat, en mag een andere diagonale lijn niet kruisen. Als je getal zo'n stap geeft, vervalt deze en blijf je staan waar je bent. Als geen van de zes getallen een vrije stap oplevert, zit je vast en wint de andere speler.",
+    wuerfelspur_term_end: "De finish",
+    wuerfelspur_rules_end: "Wie als eerste de onderste rij bereikt, wint. De doorgetrokken lijn gooit als eerste, dus de stippellijn krijgt nog één laatste worp. Als beide spelers in dezelfde ronde de onderste rij bereiken, eindigt het spel in gelijkspel.",
+    wuerfelspur_term_computer: "De computer",
+    wuerfelspur_rules_computer: "Tegen de computer teken je de doorgetrokken lijn en gooi je als eerste; de computer gooit automatisch voor de stippellijn. Er valt niets te kiezen: de dobbelsteen bepaalt elke stap.",
+    wuerfelspur_history_title: "De geschiedenis van Dobbelspoor",
+    wuerfelspur_history_origins_title: "Spellen op stippenpapier",
+    wuerfelspur_history_origins_p1: "Ruitjes- en stippenpapier is al lang een speelveld voor potloodspelletjes: kamertjes verhuren, sprouts en tal van races waarin elke speler een pad tekent. Je hebt alleen een vel papier, een pen en vaak een dobbelsteen nodig.",
+    wuerfelspur_history_chance_title: "Het toeval als scheidsrechter",
+    wuerfelspur_history_chance_p1: "Wanneer een dobbelsteen de stap bepaalt, kan niemand een perfect pad plannen. Het plezier zit in gelukkige en ongelukkige worpen, en in een pad dat soms zijn eigen maker insluit. Racespellen met een dobbelsteen behoren tot de oudste soorten dobbelspellen.",
+    wuerfelspur_history_here_title: "Dobbelspoor hier",
+    wuerfelspur_history_here_p1: "Het idee ontstond bij iemand die een korte video van een potloodrace op stippen had gezien. De regels hier zijn van ons eigen ontwerp: een nieuwe stappentabel waarin je nooit omhoog gaat, een geblokkeerde stap vervalt, en de tweede speler krijgt een laatste worp zodat beiden even vaak hebben gegooid."
+});
+I18n.markTextLoaded("nl");

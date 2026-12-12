@@ -666,6 +666,16 @@ all parts back into one log in list order. The last line is exactly
   used digits locked on the keys, Delete, mistakes, Hint, the same state
   after a reload, one puzzle solved on each level and the next numbers,
   360 and 600 px without sideways scroll, keys at least 44 px.
+- `node tests/wuerfelspur-core.js` - no server or browser needed (task 259).
+  Dice Drift: the direction table (mirror-symmetric, never up), edges, used
+  dots, crossing diagonals, a lost blocked step, the bottom row with the last
+  roll of the second player, the draw, a stuck player, resign, and a
+  simulation (2000 games, `SIM=20000` for the long run): every game ends and
+  the first player wins 46-54 % of the decided games.
+- `node tests/wuerfelspur-ui.js` - needs the server and Playwright. The grid
+  and the table under it, scripted rolls, a blocked step, the last roll, the
+  draw, the game back after a reload, a whole game against the computer,
+  resign, the roll button at least 44 px, 360 and 600 px.
 - `node tests/zahlenbild-core.js` - no server or browser needed (task 166).
   Every picture of every level: dots numbered from 1 without gaps, no two
   at one place, at least 4 board units apart, inside the board, no crossing

@@ -106,6 +106,8 @@
 15 maeusekreis-ui.js
 5 zahlenschloss-core.js
 15 zahlenschloss-ui.js
+2 wuerfelspur-core.js
+12 wuerfelspur-ui.js
 1 irrgarten-core.js
 10 irrgarten-ui.js
 1 suchbild-core.js

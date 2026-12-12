@@ -1,0 +1,26 @@
+// text/fr/wuerfelspur.js
+// Rules and history texts of wuerfelspur (fr). Loaded by wuerfelspur-rules.html and wuerfelspur-history.html only (see i18n.js, data-i18n-text).
+
+Object.assign(STRINGS.fr, {
+    wuerfelspur_rules_title: "Règles de Piste de dés",
+    wuerfelspur_rules_intro: "Une course sur une feuille de points. Vous lancez un dé et tracez un trait depuis votre dernier point, dans la direction indiquée par le tableau. Le premier qui atteint la rangée du bas gagne.",
+    wuerfelspur_rules_basics_title: "Les règles",
+    wuerfelspur_term_board: "Le plateau",
+    wuerfelspur_rules_board: "Une grille de points, 7 de large et 9 de haut. Deux joueurs commencent sur la rangée du haut, sur des points différents : la ligne continue et la ligne pointillée. Le tableau sous le plateau indique le pas que donne chaque chiffre.",
+    wuerfelspur_term_roll: "Lancer le dé",
+    wuerfelspur_rules_roll: "Jouez à tour de rôle. Appuyez sur Lancer le dé et tracez un trait depuis votre dernier point, d'un pas dans la direction donnée par le tableau pour ce chiffre. Les pas vont vers la gauche, la droite, le bas et en diagonale vers le bas – jamais vers le haut.",
+    wuerfelspur_term_blocked: "Pas bloqués",
+    wuerfelspur_rules_blocked: "Un trait ne peut pas sortir de la grille, ne peut pas se terminer sur un point qui porte déjà un trait ou un départ, et ne peut pas croiser une autre diagonale. Si votre chiffre donne un tel pas, il est perdu et vous restez où vous êtes. Si aucun des six chiffres ne donne de pas libre, vous êtes bloqué et l'autre joueur gagne.",
+    wuerfelspur_term_end: "L'arrivée",
+    wuerfelspur_rules_end: "Le premier qui atteint la rangée du bas gagne. La ligne continue lance en premier, la ligne pointillée a donc un dernier lancer. Si les deux atteignent la rangée du bas au même tour, la partie est nulle.",
+    wuerfelspur_term_computer: "L'ordinateur",
+    wuerfelspur_rules_computer: "Contre l'ordinateur, vous tracez la ligne continue et lancez en premier ; l'ordinateur lance de lui-même pour la ligne pointillée. Il n'y a rien à choisir : le dé décide de chaque pas.",
+    wuerfelspur_history_title: "L'histoire de Piste de dés",
+    wuerfelspur_history_origins_title: "Jeux sur papier à points",
+    wuerfelspur_history_origins_p1: "Le papier quadrillé et à points est depuis longtemps un terrain de jeu pour les jeux de crayon : la pipopipette, les sprouts et de nombreuses courses où chaque joueur trace un chemin. Il ne faut qu'une feuille, un stylo et souvent un dé.",
+    wuerfelspur_history_chance_title: "Le hasard comme arbitre",
+    wuerfelspur_history_chance_p1: "Quand un dé décide du pas, personne ne peut planifier un parcours parfait. Le plaisir vient des lancers chanceux ou malchanceux, et d'un chemin qui enferme parfois son propre auteur. Les jeux de course avec un dé comptent parmi les plus anciens jeux de dés.",
+    wuerfelspur_history_here_title: "Piste de dés ici",
+    wuerfelspur_history_here_p1: "L'idée est venue de quelqu'un qui avait vu une courte vidéo d'une course au crayon sur des points. Les règles ici sont les nôtres : un nouveau tableau de pas qui ne remonte jamais, un pas bloqué est perdu, et le second joueur obtient un dernier lancer pour que tous deux aient lancé le dé le même nombre de fois."
+});
+I18n.markTextLoaded("fr");
