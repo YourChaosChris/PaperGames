@@ -88,6 +88,7 @@ STRINGS.de = {
     toggle_moves_button: "Züge",
 
     home_tagline: "{games} klassische Spiele, gemacht für E-Reader.",
+    home_tagline_app: "{games} klassische Brett-, Karten- und Rätselspiele, offline.",
     home_guide_devices_link: "So kommt PaperGames auf deinen Reader",
     home_intro: "Eine kleine, unabhängige Sammlung klassischer Brett-, Strategie- und Knobelspiele, gebaut für E-Ink-Displays wie Tolino, Boox und PocketBook: hoher Kontrast, keine Animationen, und funktioniert nach dem ersten Öffnen auch ohne Internetverbindung weiter.",
     home_pitch: "Keine Werbung, kein Konto, und über dich wird nichts mitgeschrieben. Einmal geladen, läuft alles auch ohne Internet weiter. Der Computer spielt nie von allein weiter: Du kannst jederzeit aufhören und Stunden später genau dort weitermachen. Der Quellcode ist offen.",
@@ -805,6 +806,7 @@ STRINGS.de = {
     release_v299: "Auf Kindle-Browsern fragt das Spiel jetzt mit den Tasten Ja und Nein, so gehen dort Aufgeben, Neustart, Statistik zurücksetzen, Dame-Regelwechsel und Zuglinks. Danke an Brandon Ooi für die Meldung und den Beitrag zur Lösung.",
     release_v319: "Rätsel-Adventskalender: Mit hohem Kontrast sind die Kästen der Calcudoku-Türchen wieder zu sehen.",
     release_v320: "Neues Spiel: Würfelspur, ein Würfelrennen auf einem Blatt voller Punkte.",
+    release_v321: "Apps: Einstellungen ohne Versionszeile, neuer Satz auf der Startseite.",
     release_v318: "Rätsel-Adventskalender: Die Türchen öffnen sich wieder auf älteren E-Readern wie dem Tolino.",
     release_v317: "Die CalmGames-Apps zeigen den Offline-Hinweis der Website nicht mehr und sind für Android vorbereitet.",
     release_v316: "Kartenduell gibt es jetzt auch in den CalmGames-Apps.",

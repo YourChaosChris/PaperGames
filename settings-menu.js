@@ -330,6 +330,11 @@ const SettingsMenu = (function () {
         '</section>' +
       '</div>';
     document.body.appendChild(overlay);
+    // In the store apps the service worker does not exist: no version line, no force update.
+    if (window.PAPERGAMES_APP) {
+      const vs = overlay.querySelector(".settings-version-section");
+      if (vs) vs.parentNode.removeChild(vs);
+    }
 
     overlay.addEventListener("click", (e) => {
       if (e.target === overlay) hide();

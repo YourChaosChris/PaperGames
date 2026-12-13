@@ -100,6 +100,7 @@ const STRINGS = {
     toggle_moves_button: "Moves",
 
     home_tagline: "{games} classic games, built for e-readers.",
+    home_tagline_app: "{games} classic board, card and puzzle games, offline.",
     home_guide_devices_link: "How to get PaperGames onto your reader",
     home_intro: "A small, dependency-free collection of classic board, strategy, and puzzle games made for E-Ink displays like Tolino, Boox and PocketBook: high contrast, no animations, and it keeps working with no internet connection once you've opened it.",
     home_pitch: "No ads, no account, and nothing about you is recorded. Once it has loaded, everything keeps working without internet. The computer never plays on by itself: stop whenever you like and carry on hours later, exactly where you left off. The source code is open.",
@@ -817,6 +818,7 @@ const STRINGS = {
     release_v299: "Kindle browsers now ask with Yes and No buttons, so resigning, restarting, resetting statistics, changing draughts rules and opening move links work there. Thanks to Brandon Ooi for reporting this and contributing a fix.",
     release_v319: "Puzzle Advent calendar: with high contrast, the cages of the Calcudoku doors are visible again.",
     release_v320: "New game: Dice Drift, a dice race on a sheet of dots.",
+    release_v321: "Apps: no version line in the settings, new sentence on the start page.",
     release_v318: "Puzzle Advent calendar: the doors open again on older e-readers such as the Tolino.",
     release_v317: "The CalmGames apps no longer show the website's offline notice and are ready for Android.",
     release_v316: "Card Duel can now also be played in the CalmGames apps.",
@@ -6676,7 +6678,9 @@ const I18n = (function () {
 
     const rtl = RTL_LANGUAGES.indexOf(l) !== -1;
     document.querySelectorAll("[data-i18n]").forEach((el) => {
-      const key = el.getAttribute("data-i18n");
+      let key = el.getAttribute("data-i18n");
+      // The store apps say "board, card and puzzle games" instead of "built for e-readers".
+      if (key === "home_tagline" && window.PAPERGAMES_APP) key = "home_tagline_app";
       // A key unknown even in English (e.g. a rules text whose file could
       // not be loaded) keeps the English text in the markup instead of
       // showing the bare key.

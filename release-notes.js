@@ -13,6 +13,12 @@
 
 const RELEASE_NOTES = [
   {
+    version: "v321",
+    date: "2026-12-13",
+    key: "release_v321",
+    text: "Apps: no version line in the settings, new sentence on the start page."
+  },
+  {
     version: "v320",
     date: "2026-12-12",
     key: "release_v320",
