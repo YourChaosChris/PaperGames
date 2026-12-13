@@ -615,7 +615,7 @@ const STRINGS = {
     mahjong_history_intro: "A single-player tile-matching game named after, and visually borrowing from, a completely different four-player game it has almost nothing else in common with.",
 
     back_home: "← Back to home",
-    menu_toggle: "☰ Menu",
+    menu_toggle: "Menu",
     mode_two_player: "Two players, one device",
     ui_mode_computer: "Against the computer",
     ui_mode_two_player: "Two players, one device",
@@ -819,6 +819,7 @@ const STRINGS = {
     release_v319: "Puzzle Advent calendar: with high contrast, the cages of the Calcudoku doors are visible again.",
     release_v320: "New game: Dice Drift, a dice race on a sheet of dots.",
     release_v321: "Apps: no version line in the settings, new sentence on the start page.",
+    release_v322: "Menu, close and game-switch symbols are drawn by the page itself and no longer depend on the device font.",
     release_v318: "Puzzle Advent calendar: the doors open again on older e-readers such as the Tolino.",
     release_v317: "The CalmGames apps no longer show the website's offline notice and are ready for Android.",
     release_v316: "Card Duel can now also be played in the CalmGames apps.",
@@ -5344,7 +5345,7 @@ const STRINGS = {
     chess_level_inline_5: "Level 5 – ~2000 Elo (~10–20s/move)",
 
     // Dynamic status/result messages translated by I18n.msg()
-    menu_close: "✕ Close",
+    menu_close: "Close",
     msg_name_black: "Black",
     msg_name_white: "White",
     msg_name_red: "Red",

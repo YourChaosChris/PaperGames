@@ -539,7 +539,7 @@ STRINGS.fr = {
     twenty48_history_intro: "Un jeu construit presque entièrement à partir des idées d'autres jeux, réalisé en un week-end, et cloné par plus de monde que peut-être n'importe quel jeu de navigateur avant lui.",
     mahjong_history_intro: "Un jeu solo d'association de tuiles nommé d'après, et empruntant visuellement à, un jeu à quatre joueurs complètement différent avec lequel il n'a presque rien d'autre en commun.",
     back_home: "← Retour à l'accueil",
-    menu_toggle: "☰ Menu",
+    menu_toggle: "Menu",
     mode_two_player: "Deux joueurs, un appareil",
     ui_mode_computer: "Contre l’ordinateur",
     ui_mode_two_player: "Deux joueurs, un appareil",
@@ -733,6 +733,7 @@ STRINGS.fr = {
     release_v319: "Calendrier de l’Avent à énigmes : avec le contraste élevé, les cages des portes Calcudoku sont de nouveau visibles.",
     release_v320: "Nouveau jeu : Piste de dés, une course de dés sur une feuille de points.",
     release_v321: "Apps : réglages sans ligne de version, nouvelle phrase sur la page d’accueil.",
+    release_v322: "Les symboles du menu, de la fermeture et du changement de jeu sont dessinés par la page et ne dépendent plus de la police de l’appareil.",
     release_v318: "Calendrier de l’Avent à énigmes : les portes s’ouvrent à nouveau sur les liseuses plus anciennes comme la Tolino.",
     release_v317: "Les applis CalmGames n’affichent plus l’avis hors ligne du site et sont prêtes pour Android.",
     release_v316: "Duel de cartes est désormais aussi disponible dans les applis CalmGames.",
@@ -5252,7 +5253,7 @@ STRINGS.fr = {
     chess_level_inline_5: "Niveau 5 – ~2000 Elo (~10–20s/coup)",
 
     // Dynamic status/result messages translated by I18n.msg()
-    menu_close: "✕ Fermer",
+    menu_close: "Fermer",
     msg_name_black: "Noir",
     msg_name_white: "Blanc",
     msg_name_red: "Rouge",

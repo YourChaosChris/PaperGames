@@ -603,7 +603,7 @@ STRINGS.de = {
     mahjong_history_intro: "Ein Einzelspieler-Zuordnungsspiel, benannt nach einem völlig anderen Vierspielerspiel, dessen Optik es sich leiht, mit dem es aber ansonsten fast nichts gemein hat.",
 
     back_home: "← Zurück zur Startseite",
-    menu_toggle: "☰ Menü",
+    menu_toggle: "Menü",
     mode_two_player: "Zu zweit an einem Gerät",
     ui_mode_computer: "Gegen den Computer",
     ui_mode_two_player: "Zu zweit an einem Gerät",
@@ -807,6 +807,7 @@ STRINGS.de = {
     release_v319: "Rätsel-Adventskalender: Mit hohem Kontrast sind die Kästen der Calcudoku-Türchen wieder zu sehen.",
     release_v320: "Neues Spiel: Würfelspur, ein Würfelrennen auf einem Blatt voller Punkte.",
     release_v321: "Apps: Einstellungen ohne Versionszeile, neuer Satz auf der Startseite.",
+    release_v322: "Die Symbole für Menü, Schließen und Spielwechsel zeichnet die Seite selbst und hängen nicht mehr von der Schrift des Geräts ab.",
     release_v318: "Rätsel-Adventskalender: Die Türchen öffnen sich wieder auf älteren E-Readern wie dem Tolino.",
     release_v317: "Die CalmGames-Apps zeigen den Offline-Hinweis der Website nicht mehr und sind für Android vorbereitet.",
     release_v316: "Kartenduell gibt es jetzt auch in den CalmGames-Apps.",
@@ -5332,7 +5333,7 @@ STRINGS.de = {
     chess_level_inline_5: "Level 5 – ~2000 Elo (~10–20s/Zug)",
 
     // Dynamic status/result messages translated by I18n.msg()
-    menu_close: "✕ Schließen",
+    menu_close: "Schließen",
     msg_name_black: "Schwarz",
     msg_name_white: "Weiß",
     msg_name_red: "Rot",

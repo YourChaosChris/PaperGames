@@ -423,7 +423,7 @@ STRINGS.ja = {
     twenty48_history_intro: "ほとんどが他のゲームのアイデアの組み合わせから成り、たった週末だけで作られたにもかかわらず、それ以前のどのブラウザゲームよりも多くの人にクローンされたゲームです。",
     mahjong_history_intro: "まったく別の4人用ゲームから名前と見た目を借りているものの、それ以外にはほとんど共通点のない、1人用の牌合わせゲームです。",
     back_home: "← ホームに戻る",
-    menu_toggle: "☰ メニュー",
+    menu_toggle: "メニュー",
     mode_two_player: "2人で1台の端末",
     ui_mode_computer: "コンピューターと対戦",
     ui_mode_two_player: "2人で1台の端末",
@@ -617,6 +617,7 @@ STRINGS.ja = {
     release_v319: "パズル・アドベントカレンダー：ハイコントラストでも、Calcudokuの扉のケージが再び見えるようになりました。",
     release_v320: "新しいゲーム：「サイコロの道」。点を並べた紙の上で行うサイコロの競走です。",
     release_v321: "アプリ：設定のバージョン行をなくし、スタートページの文を新しくしました。",
+    release_v322: "メニュー・閉じる・ゲーム切り替えの記号はページ自身が描くため、端末のフォントに左右されなくなりました。",
     release_v318: "パズル・アドベントカレンダー：Tolinoなどの古い電子書籍リーダーでも、再び扉が開くようになりました。",
     release_v317: "CalmGamesアプリでサイトのオフライン案内が表示されなくなり、Androidにも対応しました。",
     release_v316: "カード対決がCalmGamesアプリでも遊べるようになりました。",
@@ -5252,7 +5253,7 @@ STRINGS.ja = {
     chess_level_inline_5: "レベル 5 – ~2000 Elo (~10–20秒/手)",
 
     // Dynamic status/result messages translated by I18n.msg()
-    menu_close: "✕ 閉じる",
+    menu_close: "閉じる",
     msg_name_black: "黒",
     msg_name_white: "白",
     msg_name_red: "赤",

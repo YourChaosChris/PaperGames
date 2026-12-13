@@ -543,7 +543,7 @@ STRINGS.pl = {
     twenty48_history_intro: "Gra zbudowana niemal wyłącznie z pomysłów innych gier, stworzona w jeden weekend i sklonowana przez więcej osób niż być może jakakolwiek wcześniejsza gra przeglądarkowa.",
     mahjong_history_intro: "Gra dla jednego gracza polegająca na dopasowywaniu kafelków, nazwana na cześć - i wizualnie zapożyczająca od - zupełnie innej gry dla czterech graczy, z którą nie ma poza tym niemal nic wspólnego.",
     back_home: "← Powrót do strony głównej",
-    menu_toggle: "☰ Menu",
+    menu_toggle: "Menu",
     mode_two_player: "Dwóch graczy, jedno urządzenie",
     ui_mode_computer: "Przeciwko komputerowi",
     ui_mode_two_player: "Dwóch graczy, jedno urządzenie",
@@ -742,6 +742,7 @@ STRINGS.pl = {
     release_v319: "Łamigłówkowy kalendarz adwentowy: przy wysokim kontraście klatki w okienkach Calcudoku znów są widoczne.",
     release_v320: "Nowa gra: Kostkowy szlak, wyścig z kostką na kartce w kropki.",
     release_v321: "Aplikacje: ustawienia bez wiersza wersji, nowe zdanie na stronie głównej.",
+    release_v322: "Symbole menu, zamykania i zmiany gry rysuje sama strona, więc nie zależą już od czcionki urządzenia.",
     release_v318: "Łamigłówkowy kalendarz adwentowy: okienka znów się otwierają na starszych czytnikach, takich jak Tolino.",
     release_v317: "Aplikacje CalmGames nie pokazują już komunikatu offline ze strony i są gotowe na Androida.",
     release_v316: "Pojedynek kart jest teraz dostępny także w aplikacjach CalmGames.",
@@ -5253,7 +5254,7 @@ STRINGS.pl = {
     chess_level_inline_5: "Poziom 5 – ~2000 Elo (~10–20s/ruch)",
 
     // Dynamic status/result messages translated by I18n.msg()
-    menu_close: "✕ Zamknij",
+    menu_close: "Zamknij",
     msg_name_black: "Czarne",
     msg_name_white: "Białe",
     msg_name_red: "Czerwony",

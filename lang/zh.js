@@ -539,7 +539,7 @@ STRINGS.zh = {
     twenty48_history_intro: "一款几乎完全由其他游戏的创意拼凑而成、只用一个周末就做出来的游戏，被克隆的次数或许超过了此前任何一款网页游戏。",
     mahjong_history_intro: "一款单人配对游戏，它的名字和外观都借自另一款四人游戏，但除此之外二者几乎没有任何共通之处。",
     back_home: "← 返回主页",
-    menu_toggle: "☰ 菜单",
+    menu_toggle: "菜单",
     mode_two_player: "两人共用一台设备",
     ui_mode_computer: "与电脑对战",
     ui_mode_two_player: "两人共用一台设备",
@@ -733,6 +733,7 @@ STRINGS.zh = {
     release_v319: "谜题降临节日历：在高对比度下，Calcudoku 小门中的笼子又能看到了。",
     release_v320: "新游戏：《骰子之路》，在点阵纸上掷骰子赛跑。",
     release_v321: "应用：设置中不再显示版本行，首页文字已更新。",
+    release_v322: "菜单、关闭和切换游戏的符号改由页面自行绘制，不再依赖设备字体。",
     release_v318: "谜题降临节日历：在 Tolino 等较旧的电子阅读器上，小门又能打开了。",
     release_v317: "CalmGames 应用不再显示网站的离线提示，并已为 Android 做好准备。",
     release_v316: "卡牌对决现在也可以在 CalmGames 应用中玩了。",
@@ -5252,7 +5253,7 @@ STRINGS.zh = {
     chess_level_inline_5: "等级 5 – ~2000 Elo (~10–20秒/步)",
 
     // Dynamic status/result messages translated by I18n.msg()
-    menu_close: "✕ 关闭",
+    menu_close: "关闭",
     msg_name_black: "黑方",
     msg_name_white: "白方",
     msg_name_red: "红方",

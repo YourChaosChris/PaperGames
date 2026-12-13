@@ -423,7 +423,7 @@ STRINGS.nl = {
     twenty48_history_intro: "Een spel dat bijna volledig is opgebouwd uit ideeën van andere spellen, in een weekend gemaakt, en door meer mensen gekloond dan misschien wel elk browserspel ervoor.",
     mahjong_history_intro: "Een eenspelers-tegelparingsspel, genoemd naar en visueel geleend van een compleet ander vierspelersspel waarmee het verder vrijwel niets gemeen heeft.",
     back_home: "← Terug naar start",
-    menu_toggle: "☰ Menu",
+    menu_toggle: "Menu",
     mode_two_player: "Twee spelers, één apparaat",
     ui_mode_computer: "Tegen de computer",
     ui_mode_two_player: "Twee spelers, één apparaat",
@@ -617,6 +617,7 @@ STRINGS.nl = {
     release_v319: "Puzzel-adventskalender: met hoog contrast zijn de kooien van de Calcudoku-deurtjes weer te zien.",
     release_v320: "Nieuw spel: Dobbelspoor, een dobbelrace op een vel met stippen.",
     release_v321: "Apps: instellingen zonder versieregel, nieuwe zin op de startpagina.",
+    release_v322: "De symbolen voor menu, sluiten en spel wisselen tekent de pagina zelf; ze hangen niet meer af van het lettertype van het apparaat.",
     release_v318: "Puzzel-adventskalender: de deurtjes gaan weer open op oudere e-readers zoals de Tolino.",
     release_v317: "De CalmGames-apps tonen de offlinemelding van de website niet meer en zijn klaar voor Android.",
     release_v316: "Kaartduel staat nu ook in de CalmGames-apps.",
@@ -5252,7 +5253,7 @@ STRINGS.nl = {
     chess_level_inline_5: "Niveau 5 – ~2000 Elo (~10–20s/zet)",
 
     // Dynamic status/result messages translated by I18n.msg()
-    menu_close: "✕ Sluiten",
+    menu_close: "Sluiten",
     msg_name_black: "Zwart",
     msg_name_white: "Wit",
     msg_name_red: "Rood",

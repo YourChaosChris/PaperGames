@@ -539,7 +539,7 @@ STRINGS.it = {
     twenty48_history_intro: "Un gioco costruito quasi interamente dalle idee di altri giochi, realizzato in un weekend, e clonato da più persone di quante forse ne abbia mai avute nessun altro gioco da browser prima di lui.",
     mahjong_history_intro: "Un gioco di abbinamento di tessere a giocatore singolo che prende il nome, e prende in prestito visivamente, da un gioco a quattro giocatori completamente diverso con cui non ha quasi nient'altro in comune.",
     back_home: "← Torna alla home",
-    menu_toggle: "☰ Menu",
+    menu_toggle: "Menu",
     mode_two_player: "Due giocatori, un dispositivo",
     ui_mode_computer: "Contro il computer",
     ui_mode_two_player: "Due giocatori, un dispositivo",
@@ -733,6 +733,7 @@ STRINGS.it = {
     release_v319: "Calendario dell’Avvento dei rompicapi: con il contrasto elevato, le gabbie delle caselle Calcudoku sono di nuovo visibili.",
     release_v320: "Nuovo gioco: Via del dado, una corsa con il dado su un foglio di punti.",
     release_v321: "App: impostazioni senza riga della versione, nuova frase nella pagina iniziale.",
+    release_v322: "I simboli di menu, chiusura e cambio gioco sono disegnati dalla pagina stessa e non dipendono più dal carattere del dispositivo.",
     release_v318: "Calendario dell’Avvento dei rompicapi: le caselle si aprono di nuovo sui lettori e-book più vecchi come il Tolino.",
     release_v317: "Le app CalmGames non mostrano più l’avviso offline del sito e sono pronte per Android.",
     release_v316: "Duello di carte è ora disponibile anche nelle app CalmGames.",
@@ -5252,7 +5253,7 @@ STRINGS.it = {
     chess_level_inline_5: "Livello 5 – ~2000 Elo (~10–20s/mossa)",
 
     // Dynamic status/result messages translated by I18n.msg()
-    menu_close: "✕ Chiudi",
+    menu_close: "Chiudi",
     msg_name_black: "Nero",
     msg_name_white: "Bianco",
     msg_name_red: "Rosso",

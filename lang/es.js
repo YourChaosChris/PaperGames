@@ -539,7 +539,7 @@ STRINGS.es = {
     twenty48_history_intro: "Un juego construido casi por completo a partir de ideas de otros juegos, hecho en un fin de semana, y clonado por más gente que quizás cualquier juego de navegador anterior.",
     mahjong_history_intro: "Un juego de emparejar fichas para un solo jugador que toma su nombre y su aspecto visual de un juego completamente distinto para cuatro jugadores con el que casi no tiene nada más en común.",
     back_home: "← Volver al inicio",
-    menu_toggle: "☰ Menú",
+    menu_toggle: "Menú",
     mode_two_player: "Dos jugadores, un dispositivo",
     ui_mode_computer: "Contra la computadora",
     ui_mode_two_player: "Dos jugadores, un dispositivo",
@@ -733,6 +733,7 @@ STRINGS.es = {
     release_v319: "Calendario de Adviento de acertijos: con alto contraste, las jaulas de las puertas de Calcudoku vuelven a verse.",
     release_v320: "Juego nuevo: Ruta de dado, una carrera de dados sobre una hoja de puntos.",
     release_v321: "Apps: ajustes sin línea de versión, frase nueva en la página de inicio.",
+    release_v322: "Los símbolos de menú, cierre y cambio de juego los dibuja la propia página y ya no dependen de la fuente del dispositivo.",
     release_v318: "Calendario de Adviento de acertijos: las puertas vuelven a abrirse en lectores electrónicos antiguos como el Tolino.",
     release_v317: "Las apps de CalmGames ya no muestran el aviso sin conexión de la web y están preparadas para Android.",
     release_v316: "Duelo de cartas ya está también en las apps de CalmGames.",
@@ -5252,7 +5253,7 @@ STRINGS.es = {
     chess_level_inline_5: "Nivel 5 – ~2000 Elo (~10–20s/jugada)",
 
     // Dynamic status/result messages translated by I18n.msg()
-    menu_close: "✕ Cerrar",
+    menu_close: "Cerrar",
     msg_name_black: "Negras",
     msg_name_white: "Blancas",
     msg_name_red: "Rojo",

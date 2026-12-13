@@ -258,7 +258,7 @@ const SettingsMenu = (function () {
       '<div class="settings-modal" role="dialog" aria-modal="true" aria-labelledby="settings-modal-title">' +
         '<div class="settings-modal-header">' +
           '<h2 id="settings-modal-title" data-i18n="settings_modal_title">Settings</h2>' +
-          '<button type="button" class="secondary small settings-modal-close" data-i18n-attr="aria-label:settings_close">✕</button>' +
+          '<button type="button" class="secondary small settings-modal-close" data-i18n-attr="aria-label:settings_close"></button>' +
         '</div>' +
         '<section class="settings-section">' +
           '<h3 data-i18n="settings_section_language">Language</h3>' +

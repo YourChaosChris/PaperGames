@@ -13,6 +13,12 @@
 
 const RELEASE_NOTES = [
   {
+    version: "v322",
+    date: "2026-12-13",
+    key: "release_v322",
+    text: "Menu, close and game-switch symbols are drawn by the page itself and no longer depend on the device font."
+  },
+  {
     version: "v321",
     date: "2026-12-13",
     key: "release_v321",

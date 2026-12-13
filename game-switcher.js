@@ -227,7 +227,7 @@
     var icon = document.createElement("span");
     icon.className = "game-switch-icon";
     icon.setAttribute("aria-hidden", "true");
-    icon.textContent = "\u{1F3B2}"; // dice, matches the icon used for the "Race" home page section
+    // the die is drawn by CSS (.game-switch-icon), no font glyph needed
     wrap.appendChild(icon);
 
     var select = document.createElement("select");

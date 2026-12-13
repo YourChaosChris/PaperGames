@@ -4706,3 +4706,48 @@ button.concan-meld {
 :focus-visible { outline: 3px solid #000; outline-offset: 2px; }
 
 .school-sheets li { margin-bottom: 12px; line-height: 1.6; }
+
+/* Symbols drawn with CSS, so they do not depend on a device font (the menu bars, the close cross, the die). */
+[data-i18n="menu_toggle"]::before {
+  content: "";
+  display: inline-block;
+  width: 1em;
+  height: 0.8em;
+  margin-right: 0.45em;
+  vertical-align: -0.05em;
+  background:
+    linear-gradient(currentColor, currentColor) 0 0 / 100% 0.14em no-repeat,
+    linear-gradient(currentColor, currentColor) 0 50% / 100% 0.14em no-repeat,
+    linear-gradient(currentColor, currentColor) 0 100% / 100% 0.14em no-repeat;
+}
+
+[data-i18n="menu_close"]::before,
+.settings-modal-close::before {
+  content: "";
+  display: inline-block;
+  width: 0.9em;
+  height: 0.9em;
+  margin-right: 0.45em;
+  vertical-align: -0.1em;
+  background:
+    linear-gradient(45deg, transparent 43%, currentColor 43% 57%, transparent 57%),
+    linear-gradient(-45deg, transparent 43%, currentColor 43% 57%, transparent 57%);
+}
+
+.settings-modal-close::before {
+  margin-right: 0;
+}
+
+.game-switch-icon {
+  display: inline-block;
+  box-sizing: border-box;
+  width: 1.1em;
+  height: 1.1em;
+  border: 0.12em solid currentColor;
+  border-radius: 0.22em;
+  vertical-align: middle;
+  background:
+    radial-gradient(circle at 28% 28%, currentColor 0.09em, transparent 0.1em),
+    radial-gradient(circle at 72% 72%, currentColor 0.09em, transparent 0.1em),
+    radial-gradient(circle at 50% 50%, currentColor 0.09em, transparent 0.1em);
+}
