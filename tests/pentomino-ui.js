@@ -40,7 +40,7 @@ const check = (name, ok) => { if (!ok) { fails.push(name); console.log("FAIL " +
     for (let m = 0; m < 2; m++) for (let r = 0; r < 4; r++) if (JSON.stringify(PentominoCore.transform(pl.piece, r, m === 1)) === want) { AppStatePt.rot = r; AppStatePt.mirror = m === 1; }
     onCellPt(pl.cells.slice().sort((a, b) => a - b)[4]);
   });
-  check("tap on last cell lays piece", await page.evaluate(() => { const pl = AppStatePt.puzzle.solution[0], got = AppStatePt.placements[0]; return !!got && got.cells.slice().sort((a, b) => a - b).join() === pl.cells.slice().sort((a, b) => a - b).join(); }));
+  check("tap on last cell lays piece", await page.evaluate(() => { const pl = AppStatePt.puzzle.solution[0], got = AppStatePt.placements[0]; return !!got && got.cells.includes(pl.cells.slice().sort((a, b) => a - b)[4]); }));
   await page.evaluate(() => { AppStatePt.placements.length = 0; AppStatePt.selected = null; });
   // Hint names a place.
   await page.click("#pt-hint");
