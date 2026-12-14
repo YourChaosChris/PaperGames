@@ -618,6 +618,7 @@ STRINGS.nl = {
     release_v320: "Nieuw spel: Dobbelspoor, een dobbelrace op een vel met stippen.",
     release_v321: "Apps: instellingen zonder versieregel, nieuwe zin op de startpagina.",
     release_v322: "De symbolen voor menu, sluiten en spel wisselen tekent de pagina zelf; ze hangen niet meer af van het lettertype van het apparaat.",
+    release_v323: "In de store-apps verwijst de voettekst niet meer naar Quillwild en naar de geteste apparaten.",
     release_v318: "Puzzel-adventskalender: de deurtjes gaan weer open op oudere e-readers zoals de Tolino.",
     release_v317: "De CalmGames-apps tonen de offlinemelding van de website niet meer en zijn klaar voor Android.",
     release_v316: "Kaartduel staat nu ook in de CalmGames-apps.",

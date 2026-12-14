@@ -743,6 +743,7 @@ STRINGS.pl = {
     release_v320: "Nowa gra: Kostkowy szlak, wyścig z kostką na kartce w kropki.",
     release_v321: "Aplikacje: ustawienia bez wiersza wersji, nowe zdanie na stronie głównej.",
     release_v322: "Symbole menu, zamykania i zmiany gry rysuje sama strona, więc nie zależą już od czcionki urządzenia.",
+    release_v323: "W aplikacjach ze sklepów stopka nie prowadzi już do Quillwild ani do przetestowanych urządzeń.",
     release_v318: "Łamigłówkowy kalendarz adwentowy: okienka znów się otwierają na starszych czytnikach, takich jak Tolino.",
     release_v317: "Aplikacje CalmGames nie pokazują już komunikatu offline ze strony i są gotowe na Androida.",
     release_v316: "Pojedynek kart jest teraz dostępny także w aplikacjach CalmGames.",

@@ -734,6 +734,7 @@ STRINGS.fr = {
     release_v320: "Nouveau jeu : Piste de dés, une course de dés sur une feuille de points.",
     release_v321: "Apps : réglages sans ligne de version, nouvelle phrase sur la page d’accueil.",
     release_v322: "Les symboles du menu, de la fermeture et du changement de jeu sont dessinés par la page et ne dépendent plus de la police de l’appareil.",
+    release_v323: "Dans les applications des boutiques, le pied de page ne renvoie plus à Quillwild ni aux appareils testés.",
     release_v318: "Calendrier de l’Avent à énigmes : les portes s’ouvrent à nouveau sur les liseuses plus anciennes comme la Tolino.",
     release_v317: "Les applis CalmGames n’affichent plus l’avis hors ligne du site et sont prêtes pour Android.",
     release_v316: "Duel de cartes est désormais aussi disponible dans les applis CalmGames.",

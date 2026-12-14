@@ -734,6 +734,7 @@ STRINGS.it = {
     release_v320: "Nuovo gioco: Via del dado, una corsa con il dado su un foglio di punti.",
     release_v321: "App: impostazioni senza riga della versione, nuova frase nella pagina iniziale.",
     release_v322: "I simboli di menu, chiusura e cambio gioco sono disegnati dalla pagina stessa e non dipendono più dal carattere del dispositivo.",
+    release_v323: "Nelle app degli store il piè di pagina non rimanda più a Quillwild né ai dispositivi testati.",
     release_v318: "Calendario dell’Avvento dei rompicapi: le caselle si aprono di nuovo sui lettori e-book più vecchi come il Tolino.",
     release_v317: "Le app CalmGames non mostrano più l’avviso offline del sito e sono pronte per Android.",
     release_v316: "Duello di carte è ora disponibile anche nelle app CalmGames.",

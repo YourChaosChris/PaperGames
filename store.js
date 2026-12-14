@@ -330,7 +330,6 @@ const PGStore = (function () {
       root.appendChild(restoreRow);
       root.appendChild(status);
       if (statusKey) say(statusKey);
-      root.appendChild(el("p", { "class": "store-quillwild" }, "support_quillwild"));
     });
   }
 

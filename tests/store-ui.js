@@ -127,7 +127,7 @@ const check = (name, ok) => { checks++; if (!ok) fails.push(name); };
       text: document.getElementById("support-store").textContent
     }));
     check("support page " + w + " px " + JSON.stringify(Object.assign({}, sp, { text: undefined })), sp.tips === 3 && sp.pack === 1 && sp.restore === 1 && sp.extras === 3 && sp.small === 0 && sp.web);
-    check("support page in German with prices", /Kleines Trinkgeld/.test(sp.text) && /1,99/.test(sp.text) && /Unterstützer-Paket kaufen/.test(sp.text) && /Quillwild/.test(sp.text));
+    check("support page in German with prices", /Kleines Trinkgeld/.test(sp.text) && /1,99/.test(sp.text) && /Unterstützer-Paket kaufen/.test(sp.text) && !/Quillwild/.test(sp.text));
     check("support page no horizontal scrolling at " + w, (await overflow(page)) <= 0);
     if (SHOTS) await page.screenshot({ path: SHOTS + "/support-" + w + ".png", fullPage: true });
   }

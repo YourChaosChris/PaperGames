@@ -734,6 +734,7 @@ STRINGS.es = {
     release_v320: "Juego nuevo: Ruta de dado, una carrera de dados sobre una hoja de puntos.",
     release_v321: "Apps: ajustes sin línea de versión, frase nueva en la página de inicio.",
     release_v322: "Los símbolos de menú, cierre y cambio de juego los dibuja la propia página y ya no dependen de la fuente del dispositivo.",
+    release_v323: "En las apps de las tiendas, el pie de página ya no enlaza a Quillwild ni a los dispositivos probados.",
     release_v318: "Calendario de Adviento de acertijos: las puertas vuelven a abrirse en lectores electrónicos antiguos como el Tolino.",
     release_v317: "Las apps de CalmGames ya no muestran el aviso sin conexión de la web y están preparadas para Android.",
     release_v316: "Duelo de cartas ya está también en las apps de CalmGames.",

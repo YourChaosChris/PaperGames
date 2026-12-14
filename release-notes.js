@@ -13,6 +13,12 @@
 
 const RELEASE_NOTES = [
   {
+    version: "v323",
+    date: "2026-12-14",
+    key: "release_v323",
+    text: "In the store apps the footer no longer links to Quillwild and to the tested devices."
+  },
+  {
     version: "v322",
     date: "2026-12-13",
     key: "release_v322",

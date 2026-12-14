@@ -820,6 +820,7 @@ const STRINGS = {
     release_v320: "New game: Dice Drift, a dice race on a sheet of dots.",
     release_v321: "Apps: no version line in the settings, new sentence on the start page.",
     release_v322: "Menu, close and game-switch symbols are drawn by the page itself and no longer depend on the device font.",
+    release_v323: "In the store apps the footer no longer links to Quillwild and to the tested devices.",
     release_v318: "Puzzle Advent calendar: the doors open again on older e-readers such as the Tolino.",
     release_v317: "The CalmGames apps no longer show the website's offline notice and are ready for Android.",
     release_v316: "Card Duel can now also be played in the CalmGames apps.",
@@ -6932,4 +6933,15 @@ if (typeof window !== "undefined") {
 
 
 });
+}
+
+// Store apps: no link to Quillwild and no "Tested devices" link (decision 14.12.2026).
+if (typeof document !== "undefined") {
+  document.addEventListener("DOMContentLoaded", function () {
+    if (!window.PAPERGAMES_APP) return;
+    var list = document.querySelectorAll('[data-i18n="footer_quillwild"], [data-i18n="nav_devices"]');
+    for (var i = 0; i < list.length; i++) {
+      if (list[i].tagName === "A") list[i].parentNode.removeChild(list[i]);
+    }
+  });
 }
