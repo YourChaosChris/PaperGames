@@ -1800,6 +1800,8 @@ STRINGS.fr = {
     killersudoku_history_intro: "Le Sudoku rencontre les sommes du Kakuro : une variante qui remplace les chiffres donnés par du calcul.",
     msg_t_cage: "cage {s}",
     msg_t_block_cells: "bloc de {n} cases",
+    msg_t_lw_area: "zone {n}",
+    msg_aria_guard: "gardien",
     game_slitherlink: "Slitherlink",
     home_slitherlink_desc: "Tracez une seule boucle entre les points pour que chaque case numérotée ait exactement ce nombre de côtés tracés. Générée à la volée, en trois niveaux de difficulté.",
     slitherlink_new_game: "Nouvelle grille",

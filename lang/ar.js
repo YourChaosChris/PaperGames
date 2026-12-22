@@ -1737,6 +1737,8 @@ STRINGS.ar = {
     killersudoku_history_intro: "السودوكو يلتقي بمجاميع الكاكورو: نسخة تستبدل الأرقام المعطاة بالحساب.",
     msg_t_cage: "قفص {s}",
     msg_t_block_cells: "كتلة من {n} خانات",
+    msg_t_lw_area: "المنطقة {n}",
+    msg_aria_guard: "حارس",
     game_slitherlink: "سليذرلينك",
     home_slitherlink_desc: "ارسم حلقة واحدة بين النقاط بحيث يكون لكل خانة مرقمة ذلك العدد تمامًا من الأضلاع المرسومة حولها. لغز جديد بثلاثة مستويات صعوبة.",
     slitherlink_new_game: "لغز جديد",

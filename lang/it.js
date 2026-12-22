@@ -1800,6 +1800,8 @@ STRINGS.it = {
     killersudoku_history_intro: "Il Sudoku incontra le somme del Kakuro: una variante che scambia le cifre date con l'aritmetica.",
     msg_t_cage: "gabbia {s}",
     msg_t_block_cells: "blocco di {n} caselle",
+    msg_t_lw_area: "area {n}",
+    msg_aria_guard: "guardiano",
     game_slitherlink: "Slitherlink",
     home_slitherlink_desc: "Disegna un unico anello tra i punti in modo che ogni casella numerata abbia esattamente quel numero di lati tracciati. Generato al momento, in tre livelli di difficoltà.",
     slitherlink_new_game: "Nuovo schema",

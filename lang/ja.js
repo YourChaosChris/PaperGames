@@ -1800,6 +1800,8 @@ STRINGS.ja = {
     killersudoku_history_intro: "ナンプレと加算クロスの合計が出会ったパズル。最初の数字の代わりに計算を手がかりにする変種です。",
     msg_t_cage: "ケージ {s}",
     msg_t_block_cells: "{n}マスのブロック",
+    msg_t_lw_area: "エリア{n}",
+    msg_aria_guard: "ガード",
     game_slitherlink: "ループパズル",
     home_slitherlink_desc: "点と点の間に1本のループを描き、数字のあるマスがその数字ちょうどの本数の辺で囲まれるようにするパズルです。プレイのたびに新しく生成され、難易度は3段階。",
     slitherlink_new_game: "新しいパズル",

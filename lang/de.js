@@ -1880,6 +1880,8 @@ STRINGS.de = {
     killersudoku_history_intro: "Sudoku trifft die Summen des Kakuro: eine Variante, die vorgegebene Ziffern gegen Rechnen tauscht.",
     msg_t_cage: "Käfig {s}",
     msg_t_block_cells: "Block aus {n} Feldern",
+    msg_t_lw_area: "Gebiet {n}",
+    msg_aria_guard: "Wächter",
     game_slitherlink: "Slitherlink",
     home_slitherlink_desc: "Zeichne eine einzige Schleife zwischen den Punkten, sodass jedes nummerierte Feld genau so viele Kanten an seinen Seiten hat. Frisch generiert, in drei Schwierigkeitsstufen.",
     slitherlink_new_game: "Neues Rätsel",

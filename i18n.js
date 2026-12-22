@@ -1892,6 +1892,8 @@ const STRINGS = {
     killersudoku_history_intro: "Sudoku meets the sums of Kakuro: a variant that trades given digits for arithmetic.",
     msg_t_cage: "cage {s}",
     msg_t_block_cells: "block of {n} cells",
+    msg_t_lw_area: "area {n}",
+    msg_aria_guard: "guard",
     game_slitherlink: "Slitherlink",
     home_slitherlink_desc: "Draw a single loop between the dots so every numbered cell has exactly that many edges on its sides. Freshly generated, in three difficulty levels.",
     slitherlink_new_game: "New puzzle",

@@ -1800,6 +1800,8 @@ STRINGS.zh = {
     killersudoku_history_intro: "数独遇上数和（Kakuro）的加法：一种用计算代替提示数字的变体。",
     msg_t_cage: "笼子 {s}",
     msg_t_block_cells: "{n}格方块",
+    msg_t_lw_area: "区域{n}",
+    msg_aria_guard: "守卫",
     game_slitherlink: "斯利瑟林克",
     home_slitherlink_desc: "在点之间画出一条唯一的回路，使每个带数字的格子恰好有该数量的边被画出。每次都会重新生成谜题，共有三个难度等级。",
     slitherlink_new_game: "新谜题",

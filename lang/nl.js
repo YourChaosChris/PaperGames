@@ -1800,6 +1800,8 @@ STRINGS.nl = {
     killersudoku_history_intro: "Sudoku ontmoet de sommen van Kakuro: een variant die gegeven cijfers ruilt voor rekenwerk.",
     msg_t_cage: "kooi {s}",
     msg_t_block_cells: "blok van {n} vakjes",
+    msg_t_lw_area: "gebied {n}",
+    msg_aria_guard: "wachter",
     game_slitherlink: "Slitherlink",
     home_slitherlink_desc: "Teken één lus tussen de stippen zodat elk genummerd vakje precies dat aantal getekende zijden heeft. Vers gegenereerd, in drie moeilijkheidsgraden.",
     slitherlink_new_game: "Nieuwe puzzel",

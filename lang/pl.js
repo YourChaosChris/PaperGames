@@ -1801,6 +1801,8 @@ STRINGS.pl = {
     killersudoku_history_intro: "Sudoku spotyka sumy z Kakuro: wariant, który zamienia podane cyfry na rachunki.",
     msg_t_cage: "klatka {s}",
     msg_t_block_cells: "blok z {n} pól",
+    msg_t_lw_area: "obszar {n}",
+    msg_aria_guard: "strażnik",
     game_slitherlink: "Slitherlink",
     home_slitherlink_desc: "Narysuj jedną pętlę między kropkami tak, aby każde ponumerowane pole miało dokładnie tyle narysowanych boków. Generowane na bieżąco, w trzech poziomach trudności.",
     slitherlink_new_game: "Nowa łamigłówka",

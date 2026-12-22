@@ -247,7 +247,7 @@ const RegionPuzzle = (function () {
       cell.classList.toggle("rp-conflict", conflicts.has(i));
       cell.classList.toggle("hint-cell", state.hintCells.indexOf(i) !== -1);
       let aria = "Row " + (Math.floor(i / p.cols) + 1) + ", column " + (i % p.cols + 1);
-      aria += v ? ", " + v + (given ? " (given)" : "") : ", empty";
+      aria += v ? ", " + (p.symbol ? "guard" : v) + (given ? " (given)" : "") : ", empty";
       const regionText = cfg.regionAria(p, state.regionOf[i]);
       if (regionText) aria += ", " + regionText;
       if (conflicts.has(i)) aria += ", conflict";

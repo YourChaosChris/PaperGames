@@ -1800,6 +1800,8 @@ STRINGS.es = {
     killersudoku_history_intro: "El Sudoku se encuentra con las sumas del Kakuro: una variante que cambia cifras dadas por aritmética.",
     msg_t_cage: "jaula {s}",
     msg_t_block_cells: "bloque de {n} casillas",
+    msg_t_lw_area: "área {n}",
+    msg_aria_guard: "guardia",
     game_slitherlink: "Slitherlink",
     home_slitherlink_desc: "Dibuja un único bucle entre los puntos para que cada casilla numerada tenga exactamente esa cantidad de lados trazados. Generado al momento, en tres niveles de dificultad.",
     slitherlink_new_game: "Nuevo puzle",
