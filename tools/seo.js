@@ -106,7 +106,7 @@ function oldBrowserScript() {
 // servers; the only network access to another host is the optional Lichess
 // connection (connect-src). Inline scripts and styles stay allowed because
 // every page has the generated inline scripts of this block.
-const CSP = "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; " +
+const CSP = "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'; style-src 'self' 'unsafe-inline'; " +
   "img-src 'self' data:; connect-src 'self' https://lichess.org; object-src 'none'; base-uri 'self'; form-action 'self'";
 
 function headBlock(file, langs) {
