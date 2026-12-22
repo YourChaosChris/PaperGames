@@ -279,6 +279,37 @@ const overflow = (page) => page.evaluate(() => document.documentElement.scrollWi
     check(w + "message fits the width: " + (box && box.width), box && box.x >= 0 && box.x + box.width <= 360);
     check(w + "no sideways scroll", (await overflow(page)) <= 0);
     check(w + "no page error: " + errors.join(" | "), errors.length === 0);
+    // Task 263: why a card cannot be taken. Run 9-Q of spades (four cards), a
+    // set of three 5s, a set of four with a joker; the human has 7♠ in hand.
+    await setState(page, { players: 2, dealer: 1, takeRule: true }, `
+      const run = C.buildMeld([card(9, "S"), card(10, "S"), card(11, "S"), card(12, "S")]); run.owner = 0;
+      const three = C.buildMeld([card(5, "S"), card(5, "H"), card(5, "D")]); three.owner = 1;
+      const withJoker = C.buildMeld([card(8, "S"), card(8, "H"), card(8, "D"), joker()]); withJoker.owner = 1;
+      s.players[0].hand = [card(7, "S"), card(2, "C"), card(13, "H")];
+      s.players[0].opened = true; s.players[1].opened = true;
+      s.melds = [run, three, withJoker]; s.turn = 0; s.phase = "play"; s.firstTurn = false;`);
+    const reasonWant = lang === "de" ? "mindestens drei Karten" : "At least three cards must stay in the meld";
+    const jokerWant = lang === "de" ? "Joker können nicht genommen werden" : "Jokers can't be taken";
+    const deselectWant = lang === "de" ? "wähle zuerst deine Handkarten ab" : "first deselect your hand cards";
+    const takeable = () => page.evaluate(() => document.querySelectorAll("#romme-table button.romme-takeable").length);
+    // Run of four: first and last card, set of four: every natural card, set of three: none.
+    check(w + "263: triangles on 2 run cards + 3 natural cards of the set " + await takeable(), (await takeable()) === 5);
+    await page.locator('#romme-table [data-meld="0"] .pc-card-small:not(button)').first().click();
+    check(w + "263: middle card of the run says why: " + await text(page, "#board-info"), (await text(page, "#board-info")).includes(reasonWant));
+    await page.locator('#romme-table [data-meld="2"] .pc-card-small:not(button)').first().click();
+    check(w + "263: joker says it cannot be taken: " + await text(page, "#board-info"), (await text(page, "#board-info")).includes(jokerWant));
+    await page.locator('#romme-table [data-meld="1"]').click();
+    check(w + "263: set of three says why: " + await text(page, "#board-info"), (await text(page, "#board-info")).includes(reasonWant));
+    // A selected hand card hides the triangles; a card that does not fit points to deselecting.
+    const sevenId = await page.evaluate(() => AppStateRomme.state.players[0].hand[0].id);
+    await tapCard(page, sevenId);
+    check(w + "263: no triangles while a hand card is selected", (await takeable()) === 0);
+    await page.locator('#romme-table [data-meld="0"]').click();
+    check(w + "263: misfit points to deselecting: " + await text(page, "#board-info"), (await text(page, "#board-info")).includes(deselectWant));
+    await tapCard(page, sevenId);
+    check(w + "263: triangles are back after deselecting", (await takeable()) === 5);
+    check(w + "263: message fits the width", await page.evaluate(() => { const b = document.getElementById("board-info").getBoundingClientRect(); return b.left >= 0 && b.right <= innerWidth; }));
+    check(w + "263: no sideways scroll", (await overflow(page)) <= 0);
     await ctx.close();
   }
   await browser.close();

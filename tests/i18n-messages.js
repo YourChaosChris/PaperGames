@@ -136,6 +136,7 @@ const SAMPLES = [
   "You have already drawn a card this turn.",
   "The discard pile is empty.",
   "That card doesn't fit this meld.",
+  "That card doesn't fit this meld. To take a card from the table instead, first deselect your hand cards - then the cards you can take show a triangle.",
   "Not enough yet: the first meld needs at least 51 points.",
   "Select three or more cards for a meld.",
   "Select exactly one card.",

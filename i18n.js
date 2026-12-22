@@ -995,6 +995,7 @@ const STRINGS = {
     msg_t_rm_takes: "{p} takes the {s} from a meld.",
     msg_rm_err_take_breaks: "At least three cards must stay in the meld - from a run only the first or the last card.",
     msg_rm_err_take_joker: "Jokers can't be taken - swap them instead.",
+    msg_rm_take_deselect: "That card doesn't fit this meld. To take a card from the table instead, first deselect your hand cards - then the cards you can take show a triangle.",
     msg_rm_taken_joker_unusable: "A joker freed by a card you took must go into a new meld - you have no cards for one.",
     msg_t_draw_you_one: "You draw the {s}.",
     msg_t_draw_p_one: "{p} draws the {s}.",

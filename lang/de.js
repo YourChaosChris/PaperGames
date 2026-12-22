@@ -983,6 +983,7 @@ STRINGS.de = {
     msg_t_rm_takes: "{p} nimmt die {s} aus einer Auslage.",
     msg_rm_err_take_breaks: "In der Auslage müssen mindestens drei Karten bleiben – aus einer Folge nur die erste oder die letzte Karte.",
     msg_rm_err_take_joker: "Joker können nicht genommen werden – tausche sie stattdessen.",
+    msg_rm_take_deselect: "Diese Karte passt nicht an diese Figur. Um stattdessen eine Karte vom Tisch zu nehmen, wähle zuerst deine Handkarten ab – dann zeigen die Karten, die du nehmen kannst, ein Dreieck.",
     msg_rm_taken_joker_unusable: "Ein Joker, den eine genommene Karte freimacht, muss in eine neue Meldung – dafür fehlen dir die Karten.",
     msg_t_draw_you_one: "Du ziehst die {s}.",
     msg_t_draw_p_one: "{p} zieht die {s}.",

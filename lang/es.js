@@ -908,6 +908,7 @@ STRINGS.es = {
     msg_t_rm_takes: "{p} toma el {s} de una combinación.",
     msg_rm_err_take_breaks: "En la combinación deben quedar al menos tres cartas: de una escalera solo la primera o la última.",
     msg_rm_err_take_joker: "Los comodines no se pueden tomar: cámbialos en su lugar.",
+    msg_rm_take_deselect: "Esa carta no encaja en esta combinación. Para tomar una carta de la mesa en su lugar, primero deselecciona tus cartas de la mano; luego, las cartas que puedes tomar muestran un triángulo.",
     msg_rm_taken_joker_unusable: "Un comodín liberado por una carta tomada debe ir a una combinación nueva: no tienes cartas para ello.",
     msg_t_draw_you_one: "Robas el {s}.",
     msg_t_draw_p_one: "{p} roba el {s}.",

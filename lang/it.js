@@ -908,6 +908,7 @@ STRINGS.it = {
     msg_t_rm_takes: "{p} prende il {s} da una combinazione.",
     msg_rm_err_take_breaks: "Nella combinazione devono restare almeno tre carte: da una scala solo la prima o l'ultima.",
     msg_rm_err_take_joker: "I jolly non si possono prendere: scambiali invece.",
+    msg_rm_take_deselect: "Quella carta non va in questa combinazione. Per prendere invece una carta dal tavolo, deseleziona prima le carte in mano: le carte che puoi prendere mostreranno un triangolo.",
     msg_rm_taken_joker_unusable: "Un jolly liberato da una carta presa deve andare in una nuova combinazione: non hai le carte per farla.",
     msg_t_draw_you_one: "Peschi il {s}.",
     msg_t_draw_p_one: "{p} pesca il {s}.",

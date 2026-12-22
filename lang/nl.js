@@ -792,6 +792,7 @@ STRINGS.nl = {
     msg_t_rm_takes: "{p} neemt de {s} uit een combinatie.",
     msg_rm_err_take_breaks: "In de combinatie moeten minstens drie kaarten blijven – uit een reeks alleen de eerste of de laatste kaart.",
     msg_rm_err_take_joker: "Jokers kun je niet nemen – ruil ze in plaats daarvan.",
+    msg_rm_take_deselect: "Die kaart past niet bij deze combinatie. Om in plaats daarvan een kaart van tafel te pakken, deselecteer je eerst je handkaarten – de kaarten die je kunt pakken tonen dan een driehoek.",
     msg_rm_taken_joker_unusable: "Een joker die vrijkomt door een genomen kaart moet in een nieuwe combinatie – daarvoor heb je de kaarten niet.",
     msg_t_draw_you_one: "Je trekt de {s}.",
     msg_t_draw_p_one: "{p} trekt de {s}.",

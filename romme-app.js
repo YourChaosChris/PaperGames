@@ -535,6 +535,7 @@ function humanMoveRomme(move) {
   if (reason === "below-threshold") setStatusRomme("Not enough yet: the first meld needs at least " + s.threshold + " points.");
   else if (reason === "joker-unusable" && s.jokerLayoffRule) setStatusRomme("You can only swap that joker if you can lay it out again in a new meld or add it to a meld on the table right away.");
   else if (reason === "joker-first" && s.jokerLayoffRule && !(s.takenIds || []).includes(s.pendingJoker)) setStatusRomme("Lay out the joker you took back in a new meld or add it to a meld first.");
+  else if (reason === "doesnt-fit" && AppStateRomme.selected.length && RommeCore.takeOptions(s).length) setStatusRomme("That card doesn't fit this meld. To take a card from the table instead, first deselect your hand cards - then the cards you can take show a triangle.");
   else setStatusRomme(ROMME_REASON_TEXT[reason] || "That isn't possible right now.");
 }
 
@@ -570,6 +571,7 @@ function onMeldButtonRomme() {
 function onTableMeldRomme(index) {
   if (!humanCanActRomme()) return;
   const s = AppStateRomme.state;
+  if (!AppStateRomme.selected.length && s.takeRule) { setStatusRomme(ROMME_REASON_TEXT["take-breaks-meld"]); return; }
   if (AppStateRomme.selected.length !== 1) { setStatusRomme("Select exactly one card."); return; }
   const id = AppStateRomme.selected[0];
   const card = s.players[s.turn].hand.find((c) => c.id === id);
@@ -662,7 +664,7 @@ function meldTextRomme(meld) {
 // A meld: one button (add to it / swap its joker) when `tappable`; with
 // the house rule, the cards in `takeIds` are buttons of their own that
 // take the card (marked by a corner triangle, not by grey).
-function renderMeldRomme(meld, tappable, onTap, takeIds, onTake) {
+function renderMeldRomme(meld, tappable, onTap, takeIds, onTake, onNoTake) {
   const takes = takeIds || [];
   const group = document.createElement(tappable ? "button" : "span");
   if (tappable) {
@@ -682,7 +684,10 @@ function renderMeldRomme(meld, tappable, onTap, takeIds, onTake) {
       btn.addEventListener("click", () => onTake(e.card.id));
       group.appendChild(btn);
     } else {
-      group.appendChild(cardElRomme(e.card, "span", "pc-card-small", e.card.joker ? e : null));
+      const plain = cardElRomme(e.card, "span", "pc-card-small", e.card.joker ? e : null);
+      // House rule: a tap on a card that cannot be taken says why.
+      if (takes.length && onNoTake) plain.addEventListener("click", () => onNoTake(e.card));
+      group.appendChild(plain);
     }
   });
   I18n.setAria(group, "Meld " + meldTextRomme(meld));
@@ -759,7 +764,7 @@ function renderRomme() {
         if (meld.owner !== owner) return;
         any = true;
         const takeIds = takeOpts.filter((o) => o.meld === i).map((o) => o.id);
-        const group = renderMeldRomme(meld, canTap && !takeIds.length, () => onTableMeldRomme(i), takeIds, (id) => humanMoveRomme({ type: "take", meld: i, id }));
+        const group = renderMeldRomme(meld, canTap && !takeIds.length, () => onTableMeldRomme(i), takeIds, (id) => humanMoveRomme({ type: "take", meld: i, id }), (card) => setStatusRomme(ROMME_REASON_TEXT[card.joker ? "take-joker" : "take-breaks-meld"]));
         group.dataset.meld = String(i);
         area.appendChild(group);
       });

@@ -908,6 +908,7 @@ STRINGS.zh = {
     msg_t_rm_takes: "{p}从一个牌组中取走{s}。",
     msg_rm_err_take_breaks: "牌组中至少要留下三张牌——顺子只能取第一张或最后一张。",
     msg_rm_err_take_joker: "王牌不能取走——请改为交换。",
+    msg_rm_take_deselect: "这张牌不适合这个牌组。 若要改从桌上拿牌，请先取消选中你的手牌——然后你可以拿的牌会显示一个三角形。",
     msg_rm_taken_joker_unusable: "用取来的牌换出的王牌必须放进新牌组——你没有能组成新牌组的牌。",
     msg_t_draw_you_one: "你摸到了{s}。",
     msg_t_draw_p_one: "{p}摸到了{s}。",

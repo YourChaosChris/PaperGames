@@ -908,6 +908,7 @@ STRINGS.fr = {
     msg_t_rm_takes: "{p} prend le {s} dans une combinaison.",
     msg_rm_err_take_breaks: "Il doit rester au moins trois cartes dans la combinaison – dans une suite, seulement la première ou la dernière carte.",
     msg_rm_err_take_joker: "Les jokers ne peuvent pas être pris – échangez-les plutôt.",
+    msg_rm_take_deselect: "Cette carte ne va pas avec cette combinaison. Pour prendre plutôt une carte sur la table, désélectionne d'abord tes cartes en main – les cartes que tu peux prendre affichent alors un triangle.",
     msg_rm_taken_joker_unusable: "Un joker libéré par une carte prise doit aller dans une nouvelle combinaison - vous n'avez pas les cartes pour cela.",
     msg_t_draw_you_one: "Vous piochez le {s}.",
     msg_t_draw_p_one: "{p} pioche le {s}.",

@@ -917,6 +917,7 @@ STRINGS.pl = {
     msg_t_rm_takes: "{p} bierze {s} z układu.",
     msg_rm_err_take_breaks: "W układzie muszą zostać co najmniej trzy karty – z sekwensu tylko pierwsza albo ostatnia karta.",
     msg_rm_err_take_joker: "Jokerów nie można brać – zamiast tego je wymień.",
+    msg_rm_take_deselect: "Ta karta nie pasuje do tego układu. Aby zamiast tego wziąć kartę ze stołu, najpierw odznacz karty z ręki – wtedy karty, które możesz wziąć, pokażą trójkąt.",
     msg_rm_taken_joker_unusable: "Joker uwolniony przez wziętą kartę musi trafić do nowego układu – nie masz do tego kart.",
     msg_t_draw_you_one: "Dobierasz {s}.",
     msg_t_draw_p_one: "{p} dobiera {s}.",
