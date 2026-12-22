@@ -55,6 +55,60 @@
   min-width: 48px;
 }
 
+/* The settings under the board (task 260): always visible, like the Go setup.
+   margin instead of flex `gap` (old E-Ink browsers); black on white only. */
+.ws-setup {
+  margin-top: 12px;
+}
+
+.ws-setup-title {
+  font-size: 1em;
+  margin: 10px 0 6px;
+}
+
+.ws-picks {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.ws-picks .ws-pick {
+  min-height: 44px;
+  min-width: 44px;
+  margin: 0 6px 6px 0;
+  flex: 1 1 auto;
+}
+
+.ws-pick[aria-pressed="true"] {
+  background: #000000;
+  color: #ffffff;
+  border-color: #000000;
+  font-weight: 800;
+}
+
+.ws-setup-note {
+  margin: 6px 0 0;
+}
+
+.ws-you {
+  margin: 0 0 6px;
+  font-weight: 700;
+}
+
+/* The two steps of a rolled number (moves "with a choice"). */
+.ws-choice {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 10px 0 0;
+}
+
+.ws-choice .ws-choice-btn {
+  min-height: 48px;
+  min-width: 48px;
+  margin: 0 6px 6px 0;
+  flex: 1 1 auto;
+  font-weight: 800;
+}
+
 .ws-die-icon {
   font-size: 2.2em;
   line-height: 1;

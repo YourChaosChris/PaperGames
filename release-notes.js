@@ -13,6 +13,12 @@
 
 const RELEASE_NOTES = [
   {
+    version: "v324",
+    date: "2026-12-22",
+    key: "release_v324",
+    text: "New game: Line Guards, a puzzle with one guard in every area. Rummy: a tap on a card that cannot be taken now says why. Dice Drift: choose the start points, crossing diagonals, a larger board, your side and steps with a choice."
+  },
+  {
     version: "v323",
     date: "2026-12-14",
     key: "release_v323",

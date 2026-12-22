@@ -15,6 +15,8 @@ Object.assign(STRINGS.de, {
     wuerfelspur_rules_end: "Wer zuerst die unterste Reihe erreicht, gewinnt. Die durchgezogene Linie würfelt zuerst, deshalb darf die gestrichelte noch ein letztes Mal würfeln. Erreichen beide in derselben Runde die unterste Reihe, endet das Spiel unentschieden.",
     wuerfelspur_term_computer: "Der Computer",
     wuerfelspur_rules_computer: "Gegen den Computer zeichnest du die durchgezogene Linie und würfelst zuerst; der Computer würfelt für die gestrichelte Linie von selbst. Es gibt nichts auszuwählen: Der Würfel bestimmt jeden Schritt.",
+    wuerfelspur_term_settings: "Einstellungen",
+    wuerfelspur_rules_settings: "Die Regeln oben beschreiben das Grundspiel: 7 × 9 Punkte, feste Tabelle, äußere Startpunkte, kein Kreuzen. Unter dem Brett kannst du das fürs nächste Spiel ändern: innere Startpunkte (der zweite und vierte Punkt), sich kreuzende Diagonalen (ein besuchter Punkt bleibt blockiert), ein größeres Brett mit 9 × 13 Punkten und gegen den Computer die Seite, die du spielst. Bei „Mit Auswahl“ ändert sich die Tabelle: 1 und 6 gehen nach unten, 3 nach oben, bei 2 und 4 wählst du zwischen unten-links und unten-rechts, bei 5 zwischen oben-links und oben-rechts. Ist nur einer der beiden Schritte frei, wird er automatisch genommen; der Computer nimmt den Schritt mit mehr freien Punkten darum herum.",
     wuerfelspur_history_title: "Die Geschichte der Würfelspur",
     wuerfelspur_history_origins_title: "Spiele auf Punktpapier",
     wuerfelspur_history_origins_p1: "Kariertes und gepunktetes Papier ist seit langem ein Spielplatz für Stiftspiele: Käsekästchen, Sprouts und viele Rennen, bei denen jeder einen Weg zeichnet. Man braucht nur ein Blatt, einen Stift und oft einen Würfel.",

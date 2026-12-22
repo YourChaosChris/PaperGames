@@ -139,6 +139,83 @@ const check = (name, ok) => { if (!ok) { fails.push(name); console.log("FAIL " +
   check("resign: a loss", await page.evaluate(() => AppStateWuerfelspur.gameOver && /resignation/.test(document.getElementById("game-result").textContent) && window.__wsRec[window.__wsRec.length - 1] === "wuerfelspur:loss"));
   await closeModal();
 
+  // Task 260: the settings under the board.
+  const pressed = () => page.evaluate(() => Array.from(document.querySelectorAll("#ws-setup .ws-pick[aria-pressed='true']")).map((b) => b.dataset.opt + "=" + b.dataset.val).join(","));
+  const pick = (opt, val) => page.click('#ws-setup .ws-pick[data-opt="' + opt + '"][data-val="' + val + '"]');
+  await page.evaluate(() => { localStorage.removeItem("einkchess_wuerfelspur_setup"); });
+  await page.reload({ waitUntil: "load" });
+  await page.waitForTimeout(400);
+  check("defaults pressed: " + await pressed(), await pressed() === "start=outer,cross=false,size=small,side=left,moves=fixed");
+  check("setup buttons at least 44 px", await page.evaluate(() => Array.from(document.querySelectorAll("#ws-setup .ws-pick")).every((b) => { const r = b.getBoundingClientRect(); return r.height >= 44 && r.width >= 44; })));
+  // (The page restores the last mode, here the computer game; the side shows there.)
+  check("side row shows against the computer", await page.evaluate(() => !document.getElementById("ws-side-row").classList.contains("hidden")));
+  await page.evaluate(() => document.getElementById("mode-offline").click());
+  await page.waitForTimeout(150);
+  check("side row hidden for two players", await page.evaluate(() => document.getElementById("ws-side-row").classList.contains("hidden")));
+  check("no sideways scroll with the setup at 360", await page.evaluate(() => document.documentElement.scrollWidth - innerWidth <= 0));
+  await pick("start", "inner"); await pick("cross", "true"); await pick("size", "large"); await pick("moves", "choice");
+  check("choices pressed: " + await pressed(), await pressed() === "start=inner,cross=true,size=large,side=left,moves=choice");
+  await page.reload({ waitUntil: "load" });
+  await page.waitForTimeout(400);
+  check("choices remembered after a reload: " + await pressed(), await pressed() === "start=inner,cross=true,size=large,side=left,moves=choice");
+  await page.evaluate(() => document.getElementById("mode-offline").click());
+  await page.waitForTimeout(150);
+  check("large board: 117 dots, rings at columns 3 and 5", await page.evaluate(() => {
+    const c = Array.from(document.querySelectorAll("#wuerfelspur-board circle"));
+    const rings = c.filter((e) => e.getAttribute("r") === "3.2").map((e) => Math.round((parseFloat(e.getAttribute("cx")) - 6) / 10));
+    return c.filter((e) => e.getAttribute("r") === "0.8").length === 117 && rings.join() === "3,5";
+  }));
+  check("choice table shows two arrows for 2 and 4", await page.evaluate(() => Array.from(document.querySelectorAll("#wuerfelspur-table .ws-cell")).map((e) => e.textContent).join("|") === ["1↓", "2↙↘", "3↑", "4↙↘", "5↖↗", "6↓"].join("|")));
+  // A number with two free steps asks; the roll button waits; the pick moves the line.
+  await next(2); await page.click("#wuerfelspur-roll");
+  check("two choice buttons " + await status(), (await page.locator("#ws-choice .ws-choice-btn").count()) === 2 && /Choose a step/.test(await status()));
+  check("roll button off while choosing", await page.evaluate(() => document.getElementById("wuerfelspur-roll").disabled));
+  check("choice buttons at least 44 px", await page.evaluate(() => Array.from(document.querySelectorAll("#ws-choice .ws-choice-btn")).every((b) => b.getBoundingClientRect().height >= 44)));
+  await page.reload({ waitUntil: "load" });
+  await page.waitForTimeout(400);
+  check("the waiting choice comes back after a reload", (await page.locator("#ws-choice .ws-choice-btn").count()) === 2);
+  await page.locator("#ws-choice .ws-choice-btn").nth(1).click();
+  let cs = await S();
+  check("second step: down-right " + JSON.stringify(cs.pos[0]), cs.pos[0].x === 4 && cs.pos[0].y === 1 && cs.turn === 1 && (await page.locator("#ws-choice .ws-choice-btn").count()) === 0 && /Rolled 2: ↘/.test(await meta()));
+  // Against the computer: the side row shows, "right" puts the person on the right start dot.
+  await page.evaluate(() => { document.getElementById("mode-offline-ai").click(); });
+  check("side row shows against the computer", await page.evaluate(() => !document.getElementById("ws-side-row").classList.contains("hidden")));
+  await pick("side", "right");
+  await page.evaluate(() => { document.getElementById("start-wuerfelspur-game").click(); });
+  await page.waitForTimeout(200);
+  cs = await S();
+  check("person on the right start dot, still begins " + JSON.stringify(cs.pos), cs.pos[0].x === 5 && cs.pos[1].x === 3 && cs.turn === 0 && !(await page.evaluate(() => document.getElementById("wuerfelspur-roll").disabled)));
+  check("label above the board " + await page.evaluate(() => document.getElementById("ws-you").textContent), (await page.evaluate(() => document.getElementById("ws-you").textContent)) === "You play the right start point.");
+  // The computer picks for itself in a whole game with choices.
+  await page.evaluate(() => { Math.random = window.__origRandom; });
+  let r2 = 0;
+  while (r2 < 400) {
+    const st = await page.evaluate(() => ({ over: AppStateWuerfelspur.gameOver, mine: AppStateWuerfelspur.turn === AppStateWuerfelspur.humanColor, pend: AppStateWuerfelspur.pendingRoll !== null }));
+    if (st.over) break;
+    if (st.pend) { await page.locator("#ws-choice .ws-choice-btn").first().click(); r2++; continue; }
+    if (!st.mine) { await page.waitForTimeout(40); continue; }
+    await page.click("#wuerfelspur-roll");
+    r2++;
+  }
+  check("game with choices and the computer ends", await page.evaluate(() => AppStateWuerfelspur.gameOver && !!AppStateWuerfelspur.state.result));
+  await closeModal();
+  // An old saved game (no opts, no starts) loads and plays on.
+  await page.evaluate(() => {
+    const old = WuerfelspurCore.createInitialState();
+    delete old.opts; delete old.starts;
+    localStorage.setItem("einkchess_wuerfelspur_setup", JSON.stringify({ start: "inner", size: "large", moves: "choice" }));
+    GameStorage.save("einkchess_save_wuerfelspur", { mode: "offline", state: old });
+  });
+  await page.reload({ waitUntil: "load" });
+  await page.waitForTimeout(500);
+  check("old save loads as the original game", await page.evaluate(() => AppStateWuerfelspur.state.cols === 7 && !AppStateWuerfelspur.state.starts && document.querySelectorAll("#wuerfelspur-table .ws-cell")[1].textContent === "2↘"));
+  await page.evaluate(() => { Math.random = () => 0.4; });
+  await page.click("#wuerfelspur-roll");
+  check("old save: a roll draws a line", await page.evaluate(() => AppStateWuerfelspur.state.lines.length === 1 && AppStateWuerfelspur.turn === 1));
+  await page.setViewportSize({ width: 600, height: 800 });
+  check("no sideways scroll at 600 with the setup", await page.evaluate(() => document.documentElement.scrollWidth - innerWidth <= 0));
+  await page.setViewportSize({ width: 360, height: 640 });
+
   check("no key names in the page", await page.evaluate(() => !/\b(ws_|wuerfelspur_|msg_t_)/.test(document.body.innerText)));
   check("page errors " + errors.join(" | "), errors.length === 0);
   await browser.close();

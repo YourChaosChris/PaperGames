@@ -15,6 +15,8 @@ Object.assign(STRINGS.fr, {
     wuerfelspur_rules_end: "Le premier qui atteint la rangée du bas gagne. La ligne continue lance en premier, la ligne pointillée a donc un dernier lancer. Si les deux atteignent la rangée du bas au même tour, la partie est nulle.",
     wuerfelspur_term_computer: "L'ordinateur",
     wuerfelspur_rules_computer: "Contre l'ordinateur, vous tracez la ligne continue et lancez en premier ; l'ordinateur lance de lui-même pour la ligne pointillée. Il n'y a rien à choisir : le dé décide de chaque pas.",
+    wuerfelspur_term_settings: "Paramètres",
+    wuerfelspur_rules_settings: "Les règles ci-dessus décrivent le jeu de base : 7 × 9 points, table fixe, points de départ extérieurs, pas de croisement. Sous le plateau, tu peux modifier cela pour la prochaine partie : points de départ intérieurs (les 2e et 4e points), diagonales pouvant se croiser (un point utilisé reste bloqué), un plateau plus grand de 9 × 13 points et, contre l'ordinateur, le côté que tu joues. Avec « Avec choix », la table change : 1 et 6 vont vers le bas, 3 vers le haut, et avec 2 et 4 tu choisis entre bas-gauche et bas-droite, avec 5 entre haut-gauche et haut-droite. Si un seul des deux pas est libre, il est pris automatiquement ; l'ordinateur prend celui qui a le plus de points libres autour.",
     wuerfelspur_history_title: "L'histoire de Piste de dés",
     wuerfelspur_history_origins_title: "Jeux sur papier à points",
     wuerfelspur_history_origins_p1: "Le papier quadrillé et à points est depuis longtemps un terrain de jeu pour les jeux de crayon : la pipopipette, les sprouts et de nombreuses courses où chaque joueur trace un chemin. Il ne faut qu'une feuille, un stylo et souvent un dé.",

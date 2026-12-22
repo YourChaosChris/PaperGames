@@ -89,12 +89,44 @@
     </div>
   </div>
   <div id="board-container" class="hidden">
+    <p id="ws-you" class="ws-you hidden" data-i18n="ws_you_left">You play the left start point.</p>
     <div id="wuerfelspur-board" role="group" data-i18n-attr="aria-label:ws_board_aria" aria-label="Dice Drift board"></div>
     <div id="wuerfelspur-table" class="ws-table" role="group" data-i18n-attr="aria-label:ws_table_aria" aria-label="Which number takes which step"></div>
   </div>
+  <div id="ws-choice" class="ws-choice hidden" role="group" data-i18n-attr="aria-label:ws_choice_aria" aria-label="Choose a step"></div>
   <div id="board-actions" class="board-actions">
     <button id="wuerfelspur-roll" class="primary" type="button" data-i18n="ws_roll_button" disabled>Roll the die</button>
     <button id="resign-button" class="secondary small hidden" data-i18n="resign_button">Resign 🏳</button>
+  </div>
+  <div id="ws-setup" class="ws-setup">
+    <h2 class="ws-setup-title" data-i18n="ws_setup_start">Starting points</h2>
+    <div class="ws-picks" role="group">
+      <button type="button" class="secondary ws-pick" data-opt="start" data-val="outer" aria-pressed="true" data-i18n="ws_start_outer">Outer</button>
+      <button type="button" class="secondary ws-pick" data-opt="start" data-val="inner" aria-pressed="false" data-i18n="ws_start_inner">Inner</button>
+    </div>
+    <h2 class="ws-setup-title" data-i18n="ws_setup_cross">Diagonals may cross</h2>
+    <div class="ws-picks" role="group">
+      <button type="button" class="secondary ws-pick" data-opt="cross" data-val="false" aria-pressed="true" data-i18n="ws_cross_no">No</button>
+      <button type="button" class="secondary ws-pick" data-opt="cross" data-val="true" aria-pressed="false" data-i18n="ws_cross_yes">Yes</button>
+    </div>
+    <h2 class="ws-setup-title" data-i18n="ws_setup_size">Board size</h2>
+    <div class="ws-picks" role="group">
+      <button type="button" class="secondary ws-pick" data-opt="size" data-val="small" aria-pressed="true">7 × 9</button>
+      <button type="button" class="secondary ws-pick" data-opt="size" data-val="large" aria-pressed="false">9 × 13</button>
+    </div>
+    <div id="ws-side-row">
+      <h2 class="ws-setup-title" data-i18n="ws_setup_side">Your side</h2>
+      <div class="ws-picks" role="group">
+        <button type="button" class="secondary ws-pick" data-opt="side" data-val="left" aria-pressed="true" data-i18n="ws_side_left">Left</button>
+        <button type="button" class="secondary ws-pick" data-opt="side" data-val="right" aria-pressed="false" data-i18n="ws_side_right">Right</button>
+      </div>
+    </div>
+    <h2 class="ws-setup-title" data-i18n="ws_setup_moves">Steps</h2>
+    <div class="ws-picks" role="group">
+      <button type="button" class="secondary ws-pick" data-opt="moves" data-val="fixed" aria-pressed="true" data-i18n="ws_moves_fixed">By the table</button>
+      <button type="button" class="secondary ws-pick" data-opt="moves" data-val="choice" aria-pressed="false" data-i18n="ws_moves_choice">With a choice</button>
+    </div>
+    <p class="ws-setup-note" data-i18n="ws_setup_note">Your choices apply to the next game - tap New game. Against the computer you pick the start point you play; the solid line always begins.</p>
   </div>
 </section>
   </main>

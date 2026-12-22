@@ -15,6 +15,8 @@ Object.assign(STRINGS.zh, {
     wuerfelspur_rules_end: "最先到达最下面一行的人获胜。实线先掷，所以虚线还有最后一次掷骰机会。如果双方在同一轮到达最下面一行，则为平局。",
     wuerfelspur_term_computer: "电脑",
     wuerfelspur_rules_computer: "与电脑对战时，你执实线并先掷骰；电脑会自动为虚线掷骰。没有什么需要选择的：每一步都由骰子决定。",
+    wuerfelspur_term_settings: "设置",
+    wuerfelspur_rules_settings: "以上规则为基础游戏：7 × 9 点阵、固定表格、外侧起点、不可相交。在棋盘下方，你可以为下一局游戏更改这些设置：内侧起点（第二和第四个点）、可相交的对角线（使用过的点保持封锁）、更大的 9 × 13 点阵棋盘，以及在对战电脑时选择你玩的一侧。在“自选”模式下，表格会改变：1 和 6 向下，3 向上，2 和 4 可在左下和右下之间选择，5 可在左上和右上之间选择。如果两个方向中只有一个可用，系统会自动采取该方向；电脑会选择周围空闲点更多的方向。",
     wuerfelspur_history_title: "《骰子之路》的历史",
     wuerfelspur_history_origins_title: "点阵纸上的游戏",
     wuerfelspur_history_origins_p1: "方格纸和点阵纸长期以来都是纸笔游戏的乐园：点格棋、Sprouts，以及各种每人画一条路径的竞速游戏。只需要一张纸、一支笔，通常再加一颗骰子。",

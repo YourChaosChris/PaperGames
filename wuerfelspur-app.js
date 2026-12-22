@@ -10,27 +10,44 @@ const AppStateWuerfelspur = {
   state: WuerfelspurCore.createInitialState(),
   turn: 0,                // mirrors state.turn
   humanColor: 0,          // the person's seat against the computer: the solid line
-  gameOver: false
+  gameOver: false,
+  pendingRoll: null       // a rolled number that still waits for the choice between two steps
 };
 
 const WUERFELSPUR_SAVE_KEY = "einkchess_save_wuerfelspur";
+const WUERFELSPUR_SETUP_KEY = "einkchess_wuerfelspur_setup";
 const WS_NS = "http://www.w3.org/2000/svg";
 const WS_U = 10;          // distance between two dots in SVG units
 const WS_PAD = 6;
-const WS_ARROW = { "-1,0": "←", "1,0": "→", "0,1": "↓", "-1,1": "↙", "1,1": "↘" };
+const WS_ARROW = { "-1,0": "←", "1,0": "→", "0,1": "↓", "-1,1": "↙", "1,1": "↘", "0,-1": "↑", "-1,-1": "↖", "1,-1": "↗" };
+const WS_DIR_KEY = { "-1,1": "ws_dir_dl", "1,1": "ws_dir_dr", "-1,-1": "ws_dir_ul", "1,-1": "ws_dir_ur" };
 
-const wsArrow = (n) => WS_ARROW[WuerfelspurCore.TABLE[n].join()];
+// The settings under the board (task 260): remembered on this device, they
+// take effect with "New game".
+const WsSetup = Object.assign({}, WuerfelspurCore.DEFAULTS);
+try {
+  const saved = JSON.parse(window.localStorage.getItem(WUERFELSPUR_SETUP_KEY) || "null");
+  if (saved) Object.assign(WsSetup, WuerfelspurCore.normOpts(saved));
+} catch (e) { /* defaults */ }
+function saveWsSetup() {
+  try { window.localStorage.setItem(WUERFELSPUR_SETUP_KEY, JSON.stringify(WsSetup)); } catch (e) { /* not remembered then */ }
+}
+
+// The arrows a number shows in the table of the running game, e.g. "↙↘".
+const wsArrows = (n) => WuerfelspurCore.stepsFor(AppStateWuerfelspur.state, n).map((st) => WS_ARROW[st.join()]).join("");
+const wsArrow = wsArrows;
 const wsSideName = (p) => (p === 0 ? "Solid line" : "Dashed line");
 
 function setStateWuerfelspur(state) {
   AppStateWuerfelspur.state = state;
   AppStateWuerfelspur.turn = state.turn;
   AppStateWuerfelspur.gameOver = !!state.result;
+  AppStateWuerfelspur.pendingRoll = null;
 }
 
 function saveWuerfelspurGame() {
   if (typeof GameStorage === "undefined") return;
-  GameStorage.save(WUERFELSPUR_SAVE_KEY, { mode: AppStateWuerfelspur.mode, state: AppStateWuerfelspur.state });
+  GameStorage.save(WUERFELSPUR_SAVE_KEY, { mode: AppStateWuerfelspur.mode, state: AppStateWuerfelspur.state, pendingRoll: AppStateWuerfelspur.pendingRoll });
 }
 
 function clearSavedWuerfelspurGame() {
@@ -39,8 +56,11 @@ function clearSavedWuerfelspurGame() {
 }
 
 function isWuerfelspurState(s) {
-  const dot = (q) => q && Number.isInteger(q.x) && Number.isInteger(q.y) && q.x >= 0 && q.x < WuerfelspurCore.COLS && q.y >= 0 && q.y < WuerfelspurCore.ROWS;
-  return !!s && s.cols === WuerfelspurCore.COLS && s.rows === WuerfelspurCore.ROWS && Array.isArray(s.pos) && s.pos.length === 2 &&
+  const dot = (q) => q && Number.isInteger(q.x) && Number.isInteger(q.y) && q.x >= 0 && q.x < s.cols && q.y >= 0 && q.y < s.rows;
+  // A game saved before the settings existed is the 7 x 9 board without opts and starts.
+  const size = !!s && Object.keys(WuerfelspurCore.SIZES).some((k) => WuerfelspurCore.SIZES[k].cols === s.cols && WuerfelspurCore.SIZES[k].rows === s.rows);
+  const startsOk = !s || !s.starts || (Array.isArray(s.starts) && s.starts.length === 2 && s.starts.every(dot));
+  return !!s && size && startsOk && Array.isArray(s.pos) && s.pos.length === 2 &&
     dot(s.pos[0]) && dot(s.pos[1]) && Array.isArray(s.lines) && s.lines.every((l) => l && dot({ x: l.x1, y: l.y1 }) && dot({ x: l.x2, y: l.y2 }) && (l.p === 0 || l.p === 1)) &&
     (s.turn === 0 || s.turn === 1) && Number.isInteger(s.turns);
 }
@@ -89,14 +109,58 @@ function announceResultWuerfelspur(result) {
 
 function humanCanActWuerfelspur() {
   const A = AppStateWuerfelspur;
-  if (A.gameOver) return false;
+  if (A.gameOver || A.pendingRoll !== null) return false;
   return !(A.mode === "offline-ai" && A.turn !== A.humanColor);
 }
 
 function showPromptWuerfelspur() {
   const A = AppStateWuerfelspur;
   const computer = A.mode === "offline-ai" && A.turn !== A.humanColor;
+  if (A.pendingRoll !== null) { setStatusWuerfelspur("board-info", "Choose a step for this number."); return; }
   setStatusWuerfelspur("board-info", computer ? "Computer thinking…" : (A.turn === 0 ? "Solid line to roll." : "Dashed line to roll."));
+}
+
+/*** Settings under the board (task 260) ***/
+
+function renderWuerfelspurSetup() {
+  const A = AppStateWuerfelspur;
+  document.querySelectorAll("#ws-setup .ws-pick").forEach((b) => {
+    const on = String(WsSetup[b.dataset.opt]) === b.dataset.val;
+    b.setAttribute("aria-pressed", on ? "true" : "false");
+  });
+  const sideRow = document.getElementById("ws-side-row");
+  // The side is only a choice against the computer (the next game's mode).
+  const vsAi = (A.pendingMode || A.mode) === "offline-ai";
+  if (sideRow) sideRow.classList.toggle("hidden", !vsAi);
+  const you = document.getElementById("ws-you");
+  if (you) {
+    const running = A.mode === "offline-ai" && !!A.state && !document.getElementById("board-container").classList.contains("hidden");
+    you.classList.toggle("hidden", !running);
+    if (running) I18n.setKey(you, A.state.pos[0] && A.state.starts && A.state.starts[0].x > A.state.starts[1].x ? "ws_you_right" : "ws_you_left");
+  }
+}
+
+// The two steps of a rolled number as buttons (the person picks).
+function showWuerfelspurChoice(n) {
+  const A = AppStateWuerfelspur;
+  const box = document.getElementById("ws-choice");
+  if (!box) return;
+  box.innerHTML = "";
+  WuerfelspurCore.choices(A.state, A.state.turn, n).forEach((c) => {
+    const b = document.createElement("button");
+    b.type = "button";
+    b.className = "secondary ws-choice-btn";
+    b.dataset.pick = String(c.i);
+    b.textContent = I18n.t(WS_DIR_KEY[c.step.join()]) || WS_ARROW[c.step.join()];
+    b.addEventListener("click", () => { if (A.pendingRoll === n) finishRollWuerfelspur(n, c.i); });
+    box.appendChild(b);
+  });
+  box.classList.remove("hidden");
+}
+
+function hideWuerfelspurChoice() {
+  const box = document.getElementById("ws-choice");
+  if (box) { box.classList.add("hidden"); box.innerHTML = ""; }
 }
 
 function initWuerfelspurApp() {
@@ -136,18 +200,23 @@ function initWuerfelspurApp() {
   function startNewGameWuerfelspur(mode) {
     const A = AppStateWuerfelspur;
     A.mode = mode;
-    setStateWuerfelspur(WuerfelspurCore.createInitialState());
+    A.pendingMode = mode;
+    // Two players: the solid line takes the left start point; the side is a choice against the computer only.
+    setStateWuerfelspur(WuerfelspurCore.createInitialState(Object.assign({}, WsSetup, { side: mode === "offline-ai" ? WsSetup.side : "left" })));
+    hideWuerfelspurChoice();
     setGameResultWuerfelspur("");
     showBoardSectionWuerfelspur();
     buildWuerfelspurTable();
     updateWuerfelspurBoard();
     updateGameLabelsWuerfelspur();
     showPromptWuerfelspur();
+    renderWuerfelspurSetup();
   }
 
   // The mode the next "New game" uses; picking "Against the computer" only
   // shows "New game", like the other games here.
   let pendingMode = "offline";
+  AppStateWuerfelspur.pendingMode = pendingMode;
 
   modeOffline.addEventListener("click", () => {
     pendingMode = "offline";
@@ -157,8 +226,19 @@ function initWuerfelspurApp() {
 
   modeOfflineAi.addEventListener("click", () => {
     pendingMode = "offline-ai";
+    AppStateWuerfelspur.pendingMode = pendingMode;
     setActiveModeButton("offline-ai");
     setStatusWuerfelspur("board-info", "");
+    renderWuerfelspurSetup();
+  });
+
+  document.querySelectorAll("#ws-setup .ws-pick").forEach((b) => {
+    b.addEventListener("click", () => {
+      const v = b.dataset.val;
+      WsSetup[b.dataset.opt] = b.dataset.opt === "cross" ? v === "true" : v;
+      saveWsSetup();
+      renderWuerfelspurSetup();
+    });
   });
 
   startGameBtn.addEventListener("click", () => {
@@ -176,6 +256,7 @@ function initWuerfelspurApp() {
       if (A.gameOver) return;
       const next = WuerfelspurCore.resign(A.state, UiStatus.resigner(A));
       setStateWuerfelspur(next);
+      hideWuerfelspurChoice();
       announceResultWuerfelspur(next.result);
       updateWuerfelspurBoard();
       updateGameLabelsWuerfelspur();
@@ -187,16 +268,23 @@ function initWuerfelspurApp() {
     const A = AppStateWuerfelspur;
     A.mode = saved.mode === "offline-ai" ? "offline-ai" : "offline";
     pendingMode = A.mode;
+    A.pendingMode = A.mode;
     setStateWuerfelspur(saved.state);
+    // A roll that was waiting for its choice comes back as it was.
+    if (Number.isInteger(saved.pendingRoll) && WuerfelspurCore.choices(A.state, A.state.turn, saved.pendingRoll).length > 1 && (A.mode === "offline" || A.turn === A.humanColor)) {
+      A.pendingRoll = saved.pendingRoll;
+    }
     setActiveModeButton(A.mode);
     setGameResultWuerfelspur("");
     showBoardSectionWuerfelspur();
     buildWuerfelspurTable();
     updateWuerfelspurBoard();
     updateGameLabelsWuerfelspur();
+    if (A.pendingRoll !== null) showWuerfelspurChoice(A.pendingRoll);
     showPromptWuerfelspur();
     maybeTriggerAiTurnWuerfelspur();
   }
+  renderWuerfelspurSetup();
   // Otherwise no game starts by itself: the placeholder shows until the
   // player picks a mode, like the other games here.
 }
@@ -204,7 +292,23 @@ function initWuerfelspurApp() {
 function rollWuerfelspur() {
   const A = AppStateWuerfelspur;
   const n = 1 + Math.floor(Math.random() * 6);
-  const next = WuerfelspurCore.applyRoll(A.state, n);
+  // With "choice" moves the person picks between two free steps; the computer's rule picks for the computer.
+  const person = A.mode === "offline" || A.turn === A.humanColor;
+  if (person && WuerfelspurCore.choices(A.state, A.state.turn, n).length > 1) {
+    A.pendingRoll = n;
+    showWuerfelspurChoice(n);
+    updateWuerfelspurBoard();
+    updateGameLabelsWuerfelspur();
+    showPromptWuerfelspur();
+    return;
+  }
+  finishRollWuerfelspur(n);
+}
+
+function finishRollWuerfelspur(n, pick) {
+  const A = AppStateWuerfelspur;
+  hideWuerfelspurChoice();
+  const next = WuerfelspurCore.applyRoll(A.state, n, pick);
   setStateWuerfelspur(next);
   updateWuerfelspurBoard();
   updateGameLabelsWuerfelspur();
@@ -291,7 +395,7 @@ function updateWuerfelspurBoard() {
     for (let x = 0; x < st.cols; x++) svg.appendChild(wsEl("circle", { cx: wsX(x), cy: wsY(y), r: 0.8, fill: "#141413" }));
   }
   // The start dots: a ring; the players now: a big dot (solid) / a ring dot (dashed).
-  WuerfelspurCore.STARTS.forEach((s) => svg.appendChild(wsEl("circle", { cx: wsX(s.x), cy: wsY(s.y), r: 3.2, fill: "none", stroke: "#141413", "stroke-width": 0.6 })));
+  (st.starts || WuerfelspurCore.STARTS).forEach((s) => svg.appendChild(wsEl("circle", { cx: wsX(s.x), cy: wsY(s.y), r: 3.2, fill: "none", stroke: "#141413", "stroke-width": 0.6 })));
   st.pos.forEach((q, p) => {
     svg.appendChild(wsEl("circle", { cx: wsX(q.x), cy: wsY(q.y), r: 2.3, fill: p === 0 ? "#141413" : "#fff", stroke: "#141413", "stroke-width": 1 }));
     if (p === 1) svg.appendChild(wsEl("circle", { cx: wsX(q.x), cy: wsY(q.y), r: 0.9, fill: "#141413" }));
@@ -299,7 +403,8 @@ function updateWuerfelspurBoard() {
   boardEl.innerHTML = "";
   boardEl.appendChild(svg);
 
-  document.querySelectorAll("#wuerfelspur-table .ws-cell").forEach((c) => c.classList.toggle("ws-hit", !!st.last && String(st.last.roll) === c.dataset.face));
+  const hitFace = AppStateWuerfelspur.pendingRoll !== null ? String(AppStateWuerfelspur.pendingRoll) : (st.last ? String(st.last.roll) : "");
+  document.querySelectorAll("#wuerfelspur-table .ws-cell").forEach((c) => c.classList.toggle("ws-hit", hitFace === c.dataset.face));
   if (typeof BoardSummary !== "undefined") {
     BoardSummary.set(boardEl, (tr) => {
       const p = { x1: st.pos[0].x + 1, y1: st.pos[0].y + 1, x2: st.pos[1].x + 1, y2: st.pos[1].y + 1 };
@@ -315,7 +420,7 @@ function updateGameLabelsWuerfelspur() {
   const meta = document.getElementById("game-meta");
   if (meta) {
     I18n.setMsg(meta, !last ? "" :
-      (last.blocked ? "Rolled " + last.roll + ": no free step, the line stays." : "Rolled " + last.roll + ": " + wsArrow(last.roll)));
+      (last.blocked ? "Rolled " + last.roll + ": no free step, the line stays." : "Rolled " + last.roll + ": " + (last.step ? WS_ARROW[last.step.join()] : wsArrow(last.roll))));
   }
   const roll = document.getElementById("wuerfelspur-roll");
   if (roll) roll.disabled = !humanCanActWuerfelspur();
@@ -323,6 +428,7 @@ function updateGameLabelsWuerfelspur() {
   if (resign) resign.classList.toggle("hidden", A.gameOver);
   if (A.gameOver) clearSavedWuerfelspurGame();
   else saveWuerfelspurGame();
+  renderWuerfelspurSetup();
 }
 
 document.addEventListener("DOMContentLoaded", initWuerfelspurApp);
