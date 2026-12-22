@@ -220,6 +220,7 @@ const RegionPuzzle = (function () {
     const el = document.getElementById("rp-numpad");
     if (!el) return;
     el.innerHTML = "";
+    if (state.puzzle.toggle) return;
     for (let d = 1; d <= state.puzzle.maxDigit; d++) {
       const btn = document.createElement("button");
       btn.type = "button";
@@ -240,7 +241,7 @@ const RegionPuzzle = (function () {
       const v = state.grid[i];
       const given = !!p.givens[i];
       const valueEl = cell.querySelector(".rp-value");
-      if (valueEl) valueEl.textContent = v ? String(v) : "";
+      if (valueEl) valueEl.textContent = v ? (p.symbol || String(v)) : "";
       cell.classList.toggle("rp-given", given);
       cell.classList.toggle("selected", state.selected === i);
       cell.classList.toggle("rp-conflict", conflicts.has(i));
@@ -259,7 +260,7 @@ const RegionPuzzle = (function () {
     if (meta) {
       if (state.puzzle) {
         const filled = state.grid.filter((v) => v !== 0).length;
-        I18n.setMsg(meta, filled + " / " + state.grid.length + " filled");
+        I18n.setMsg(meta, filled + " / " + (state.puzzle.toggle ? state.puzzle.regions.length : state.grid.length) + " filled");
       } else {
         meta.textContent = "";
       }
@@ -267,9 +268,9 @@ const RegionPuzzle = (function () {
     const undoBtn = document.getElementById("undo-btn");
     if (undoBtn) undoBtn.classList.toggle("hidden", !(state.undoStack.length && !state.gameOver));
     const eraseBtn = document.getElementById("rp-erase-button");
-    if (eraseBtn) eraseBtn.classList.toggle("hidden", state.gameOver || !state.puzzle);
+    if (eraseBtn) eraseBtn.classList.toggle("hidden", state.gameOver || !state.puzzle || state.puzzle.toggle);
     const hintBtn = document.getElementById("hint-btn");
-    if (hintBtn) hintBtn.classList.toggle("hidden", state.gameOver || !state.puzzle || !cfg.hint || !hintSession);
+    if (hintBtn) hintBtn.classList.toggle("hidden", state.gameOver || !state.puzzle || !(cfg.hint || cfg.simpleHint) || !hintSession);
     if (state.gameOver) clearSave();
     else save();
   }
@@ -277,6 +278,8 @@ const RegionPuzzle = (function () {
   function onCellClick(i) {
     if (state.gameOver || !state.puzzle) return;
     state.selected = state.puzzle.givens[i] ? null : i;
+    // puzzle.toggle (one symbol only, e.g. Line Guards): a tap sets or clears it.
+    if (state.puzzle.toggle && state.selected !== null) { enterDigit(state.grid[i] ? 0 : 1); return; }
     updateBoard();
   }
 
@@ -331,8 +334,29 @@ const RegionPuzzle = (function () {
   // reported instead; with no step left that follows without trying
   // things out, the hint says so rather than guessing.
   function onHint() {
-    if (!state.puzzle || state.gameOver || !cfg.hint || !hintSession) return;
+    if (!state.puzzle || state.gameOver || !(cfg.hint || cfg.simpleHint) || !hintSession) return;
     const p = state.puzzle;
+    // cfg.simpleHint (Line Guards): the stored solution decides. A wrong
+    // guard is marked first; otherwise the next missing one is placed.
+    if (cfg.simpleHint) {
+      state.hinted = true;
+      const wrong = state.grid.findIndex((v, i) => v && !p.solution[i]);
+      if (wrong !== -1) {
+        state.hintCells = [wrong];
+        setStatus("board-info", tr(cfg.prefix + "_hint_wrong", "This guard is not in the solution."));
+        updateBoard();
+        save();
+        return;
+      }
+      const missing = p.solution.findIndex((v, i) => v && !state.grid[i]);
+      if (missing === -1) return;
+      state.selected = missing;
+      state.hintCells = [missing];
+      enterDigit(1, true);
+      if (!state.gameOver) setStatus("board-info", tr(cfg.prefix + "_hint_placed", "A guard was placed for you."));
+      updateBoard();
+      return;
+    }
     if (!state.hintModel) state.hintModel = cfg.hint.model(p);
     const model = state.hintModel;
     state.hinted = true;

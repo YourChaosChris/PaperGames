@@ -1499,6 +1499,17 @@ const GAMES_CATALOG = [
     popular: false,
     added: "2026-12-12T03:00",
     icon: "<span class=\"game-select-icon-svg\" aria-hidden=\"true\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#141413\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M5 3v6l5 5v7\"/><path d=\"M19 3v5l-3 4 3 3v6\" stroke-dasharray=\"2.6 2\"/><circle cx=\"5\" cy=\"3\" r=\"1.6\" fill=\"#141413\"/><circle cx=\"19\" cy=\"3\" r=\"1.6\" fill=\"#fff\"/></svg></span>"
+  },
+  {
+    slug: "linienwaechter",
+    category: "puzzles",
+    nameKey: "game_linienwaechter",
+    nameText: "Line Guards",
+    descKey: "home_linienwaechter_desc",
+    descText: "Put one guard in every area so that no two guards share a row, column or diagonal - not even far apart. Three sizes; every puzzle has one solution.",
+    popular: false,
+    added: "2026-12-22T03:00",
+    icon: "<span class=\"game-select-icon-svg\" aria-hidden=\"true\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"#141413\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><rect x=\"2.5\" y=\"2.5\" width=\"19\" height=\"19\"/><path d=\"M9 2.5V15H2.5M15 21.5V9H21.5\"/><circle cx=\"5.5\" cy=\"5.5\" r=\"1.6\" fill=\"#141413\"/><circle cx=\"12\" cy=\"18\" r=\"1.6\" fill=\"#141413\"/><circle cx=\"18.5\" cy=\"12\" r=\"1.6\" fill=\"#141413\"/></svg></span>"
   }
 ];
 

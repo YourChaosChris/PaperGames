@@ -676,6 +676,14 @@ all parts back into one log in list order. The last line is exactly
   and the table under it, scripted rolls, a blocked step, the last roll, the
   draw, the game back after a reload, a whole game against the computer,
   resign, the roll button at least 44 px, 360 and 600 px.
+- `node tests/linienwaechter-core.js` - no server or browser needed (task 262).
+  Line Guards: the known placement counts (4, 92, 724), the line rule, and
+  100 puzzles per size (`PUZZLES=n` for more): connected areas, exactly one
+  solution, the stored solution valid.
+- `node tests/linienwaechter-ui.js` - needs the server and Playwright. An 8 x 8
+  board with area borders, tap sets and clears a guard, a conflict is marked,
+  Hint (wrong guard first, then a new one), the save after a reload, a solved
+  puzzle with one stats entry, 360 and 600 px without sideways scroll.
 - `node tests/zahlenbild-core.js` - no server or browser needed (task 166).
   Every picture of every level: dots numbered from 1 without gaps, no two
   at one place, at least 4 board units apart, inside the board, no crossing

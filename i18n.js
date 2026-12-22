@@ -1870,6 +1870,20 @@ const STRINGS = {
     home_numberblocks_desc: "Fill each region with the digits 1 to its size. Equal digits may never touch, even diagonally. Three difficulty levels; every puzzle has one solution.",
     numberblocks_board_label: "No Neighbors board",
     numberblocks_history_intro: "A modern logic puzzle from Japan with one simple twist: equal digits keep their distance.",
+    game_linienwaechter: "Line Guards",
+    home_linienwaechter_desc: "Put one guard in every area so that no two guards share a row, column or diagonal - not even far apart. Three sizes; every puzzle has one solution.",
+    linienwaechter_board_label: "Line Guards board",
+    linienwaechter_history_intro: "The old eight queens puzzle from the chessboard, with areas added.",
+    linienwaechter_hint: "Tap a cell to place or remove a guard.",
+    linienwaechter_hint_wrong: "This guard is not in the solution.",
+    linienwaechter_hint_placed: "A guard was placed for you.",
+    quickrules_linienwaechter_1: "Put exactly one guard in every area. Thick lines separate the areas.",
+    quickrules_linienwaechter_2: "Tap a cell to place a guard, tap again to take it away.",
+    quickrules_linienwaechter_3: "No two guards may stand in the same row, column or diagonal - at any distance, not only side by side.",
+    linienwaechter_generating: "Generating puzzle…",
+    linienwaechter_undone: "Move undone.",
+    linienwaechter_win_title: "Solved!",
+    linienwaechter_win_message: "Puzzle solved! Well done.",
     game_killersudoku: "Killer Sudoku",
     home_killersudoku_desc: "Sudoku with almost no givens: dashed cages show sums, and no digit repeats inside a cage. Three difficulty levels, unique solution.",
     killersudoku_board_label: "Killer Sudoku board",
@@ -6265,7 +6279,7 @@ const I18n = (function () {
   // The number of games in the collection. Texts write it as {games};
   // tools/seo.js sets this from games-catalog.js (and the copies in the
   // static HTML), so a new game only needs that script run once.
-  const GAME_COUNT = 122;
+  const GAME_COUNT = 123;
 
   // Store apps (task 248): a key "<key>_store", where it exists, replaces
   // "<key>" (texts without the online chess, the website hosting or the

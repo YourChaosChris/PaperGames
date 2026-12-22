@@ -145,7 +145,8 @@
     ["dreitafeln", "game_dreitafeln", "inarow"],
     ["maeusekreis", "game_maeusekreis", "hunt"],
     ["zahlenschloss", "game_zahlenschloss"],
-    ["wuerfelspur", "game_wuerfelspur", "dicegames"]
+    ["wuerfelspur", "game_wuerfelspur", "dicegames"],
+    ["linienwaechter", "game_linienwaechter"]
   ];
 
   var GAME_SLUGS = {};

@@ -120,7 +120,8 @@ const STATS_GAME_NAME_KEY = {
   dreitafeln: "game_dreitafeln",
   maeusekreis: "game_maeusekreis",
   zahlenschloss: "game_zahlenschloss",
-  wuerfelspur: "game_wuerfelspur"
+  wuerfelspur: "game_wuerfelspur",
+  linienwaechter: "game_linienwaechter"
 };
 
 function gameDisplayName(game) {
