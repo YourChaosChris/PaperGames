@@ -13,6 +13,12 @@
 
 const RELEASE_NOTES = [
   {
+    version: "v325",
+    date: "2026-12-22",
+    key: "release_v325",
+    text: "Security: every page now carries a content security policy; only the chess server may be contacted."
+  },
+  {
     version: "v324",
     date: "2026-12-22",
     key: "release_v324",

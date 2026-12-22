@@ -736,6 +736,7 @@ STRINGS.es = {
     release_v322: "Los símbolos de menú, cierre y cambio de juego los dibuja la propia página y ya no dependen de la fuente del dispositivo.",
     release_v323: "En las apps de las tiendas, el pie de página ya no enlaza a Quillwild ni a los dispositivos probados.",
     release_v324: "Juego nuevo: Guardias de línea, un puzle con un guardia en cada área. Rummy: al tocar una carta que no se puede tomar, ahora se explica por qué. Dice Drift: puntos de partida, diagonales que se cruzan, tablero mayor, tu lado y pasos con opción a elegir.",
+    release_v325: "Seguridad: cada página incluye ahora una política de seguridad de contenido; solo se permite conectar con el servidor de ajedrez.",
     release_v318: "Calendario de Adviento de acertijos: las puertas vuelven a abrirse en lectores electrónicos antiguos como el Tolino.",
     release_v317: "Las apps de CalmGames ya no muestran el aviso sin conexión de la web y están preparadas para Android.",
     release_v316: "Duelo de cartas ya está también en las apps de CalmGames.",

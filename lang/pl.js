@@ -745,6 +745,7 @@ STRINGS.pl = {
     release_v322: "Symbole menu, zamykania i zmiany gry rysuje sama strona, więc nie zależą już od czcionki urządzenia.",
     release_v323: "W aplikacjach ze sklepów stopka nie prowadzi już do Quillwild ani do przetestowanych urządzeń.",
     release_v324: "Nowa gra: Strażnicy linii, łamigłówka z jednym strażnikiem w każdym obszarze. Remik: stuknięcie karty, której nie można wziąć, pokazuje teraz powód. Dice Drift: punkty startowe, przecinające się przekątne, większa plansza, twoja strona i kroki z wyborem do ustawienia.",
+    release_v325: "Bezpieczeństwo: każda strona ma teraz politykę bezpieczeństwa treści; połączenie jest możliwe tylko z serwerem szachowym.",
     release_v318: "Łamigłówkowy kalendarz adwentowy: okienka znów się otwierają na starszych czytnikach, takich jak Tolino.",
     release_v317: "Aplikacje CalmGames nie pokazują już komunikatu offline ze strony i są gotowe na Androida.",
     release_v316: "Pojedynek kart jest teraz dostępny także w aplikacjach CalmGames.",

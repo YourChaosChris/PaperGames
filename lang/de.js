@@ -810,6 +810,7 @@ STRINGS.de = {
     release_v322: "Die Symbole für Menü, Schließen und Spielwechsel zeichnet die Seite selbst und hängen nicht mehr von der Schrift des Geräts ab.",
     release_v323: "In den Store-Apps verweist die Fußzeile nicht mehr auf Quillwild und auf die geprüften Geräte.",
     release_v324: "Neues Spiel: Linienwächter, ein Rätsel mit einem Wächter in jedem Gebiet. Rommé: Wer eine nicht nehmbare Karte antippt, erfährt jetzt den Grund. Würfelspur: Startpunkte, kreuzende Diagonalen, ein größeres Brett, die eigene Seite und Schritte mit Auswahl sind wählbar.",
+    release_v325: "Sicherheit: Jede Seite trägt jetzt eine Inhaltssicherheitsrichtlinie; verbunden wird nur mit dem Schachserver.",
     release_v318: "Rätsel-Adventskalender: Die Türchen öffnen sich wieder auf älteren E-Readern wie dem Tolino.",
     release_v317: "Die CalmGames-Apps zeigen den Offline-Hinweis der Website nicht mehr und sind für Android vorbereitet.",
     release_v316: "Kartenduell gibt es jetzt auch in den CalmGames-Apps.",
