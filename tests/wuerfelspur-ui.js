@@ -165,7 +165,7 @@ const check = (name, ok) => { if (!ok) { fails.push(name); console.log("FAIL " +
     const rings = c.filter((e) => e.getAttribute("r") === "3.2").map((e) => Math.round((parseFloat(e.getAttribute("cx")) - 6) / 10));
     return c.filter((e) => e.getAttribute("r") === "0.8").length === 117 && rings.join() === "3,5";
   }));
-  check("choice table shows two arrows for 2 and 4", await page.evaluate(() => Array.from(document.querySelectorAll("#wuerfelspur-table .ws-cell")).map((e) => e.textContent).join("|") === ["1↓", "2↙↘", "3↑", "4↙↘", "5↖↗", "6↓"].join("|")));
+  check("choice table: 2 diagonal down, 4 sideways, 5 diagonal up (task 264)", await page.evaluate(() => Array.from(document.querySelectorAll("#wuerfelspur-table .ws-cell")).map((e) => e.textContent).join("|") === ["1↓", "2↙↘", "3↑", "4←→", "5↖↗", "6↓"].join("|")));
   // A number with two free steps asks; the roll button waits; the pick moves the line.
   await next(2); await page.click("#wuerfelspur-roll");
   check("two choice buttons " + await status(), (await page.locator("#ws-choice .ws-choice-btn").count()) === 2 && /Choose a step/.test(await status()));

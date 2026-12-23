@@ -151,7 +151,7 @@ function showWuerfelspurChoice(n) {
     b.type = "button";
     b.className = "secondary ws-choice-btn";
     b.dataset.pick = String(c.i);
-    b.textContent = I18n.t(WS_DIR_KEY[c.step.join()]) || WS_ARROW[c.step.join()];
+    b.textContent = WS_DIR_KEY[c.step.join()] ? I18n.t(WS_DIR_KEY[c.step.join()]) : WS_ARROW[c.step.join()];
     b.addEventListener("click", () => { if (A.pendingRoll === n) finishRollWuerfelspur(n, c.i); });
     box.appendChild(b);
   });
