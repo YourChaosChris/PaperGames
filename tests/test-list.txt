@@ -109,6 +109,8 @@
 2 wuerfelspur-core.js
 12 wuerfelspur-ui.js
 10 marblepush-ui.js
+6 backgammon-variants.js
+12 backgammon-variants-ui.js
 2 linienwaechter-core.js
 10 linienwaechter-ui.js
 1 irrgarten-core.js

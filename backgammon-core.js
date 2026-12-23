@@ -51,9 +51,20 @@ const BackgammonCore = (function () {
     return color === "w" ? 25 - die : die;
   }
 
-  function createInitialState() {
+  // Task 267/268: variant "tawla31" (all 15 checkers stacked on the farthest
+  // point, no hitting, a point of the other side is closed) and "mahbousa"
+  // (same start; a single opposing checker is pinned instead of hit). No
+  // variant = standard backgammon. A pinned checker sits under the pinner's
+  // stack: the point has the pinner's color and `held: 1`.
+  const VARIANTS = ["tawla31", "mahbousa"];
+
+  function createInitialState(variant) {
     const points = new Array(25).fill(null).map(() => ({ color: null, count: 0 }));
     const set = (p, color, count) => { points[p] = { color, count }; };
+    if (VARIANTS.indexOf(variant) !== -1) {
+      set(24, "w", CHECKERS_PER_PLAYER); set(1, "b", CHECKERS_PER_PLAYER);
+      return { points, bar: { b: 0, w: 0 }, off: { b: 0, w: 0 }, variant };
+    }
     set(24, "w", 2); set(13, "w", 5); set(8, "w", 3); set(6, "w", 5);
     set(1, "b", 2); set(12, "b", 5); set(17, "b", 3); set(19, "b", 5);
     return {
@@ -64,17 +75,26 @@ const BackgammonCore = (function () {
   }
 
   function cloneState(state) {
-    return {
-      points: state.points.map((p) => ({ color: p.color, count: p.count })),
+    const c = {
+      points: state.points.map((p) => (p.held ? { color: p.color, count: p.count, held: p.held } : { color: p.color, count: p.count })),
       bar: { b: state.bar.b, w: state.bar.w },
       off: { b: state.off.b, w: state.off.w }
     };
+    if (state.variant) c.variant = state.variant;
+    return c;
+  }
+
+  // Checkers of `color` on `point`, a pinned one under the opposing stack included.
+  function checkersOn(state, color, point) {
+    const pt = state.points[point];
+    if (pt.color === color) return pt.count;
+    return pt.held ? 1 : 0; // held: the other color's stack stands on one of ours
   }
 
   function allCheckersHome(state, color) {
     if (state.bar[color] > 0) return false;
     for (let p = 1; p <= POINTS; p++) {
-      if (state.points[p].color === color && !isInHome(color, p)) return false;
+      if (checkersOn(state, color, p) > 0 && !isInHome(color, p)) return false;
     }
     return true;
   }
@@ -83,14 +103,16 @@ const BackgammonCore = (function () {
     const pDist = exitDistance(color, point);
     const [lo, hi] = homeRange(color);
     for (let q = lo; q <= hi; q++) {
-      if (state.points[q].color === color && state.points[q].count > 0 && exitDistance(color, q) > pDist) return true;
+      if (checkersOn(state, color, q) > 0 && exitDistance(color, q) > pDist) return true;
     }
     return false;
   }
 
   function pointIsOpenFor(state, color, point) {
     const target = state.points[point];
-    return !target.color || target.color === color || target.count <= 1;
+    if (!target.color || target.color === color) return true;
+    if (state.variant === "tawla31") return false;
+    return target.count <= 1 && !target.held;
   }
 
   // Legal moves using a single die value: { from: 'bar'|point, to: point|'off' }
@@ -129,14 +151,21 @@ const BackgammonCore = (function () {
     } else {
       const src = newState.points[move.from];
       src.count -= 1;
-      if (src.count === 0) src.color = null;
+      if (src.count === 0) {
+        if (src.held) { src.color = opp; src.count = 1; delete src.held; } // the pinned checker is free again
+        else src.color = null;
+      }
     }
 
     if (move.to === "off") {
       newState.off[color] += 1;
     } else {
       const dst = newState.points[move.to];
-      if (dst.color === opp && dst.count === 1) {
+      if (dst.color === opp && dst.count === 1 && newState.variant === "mahbousa") {
+        dst.held = 1; // pinned under the mover's checker
+        dst.color = color;
+        dst.count = 0;
+      } else if (dst.color === opp && dst.count === 1) {
         dst.color = null;
         dst.count = 0;
         newState.bar[opp] += 1;
@@ -223,7 +252,38 @@ const BackgammonCore = (function () {
     return 2;
   }
 
+  // Variants: points a round is worth and the points that win the set.
+  // "tawla31": as many points as the loser has checkers left, set to 31.
+  // "mahbousa": 1 point, 2 if the loser has not borne off a checker, set to 3.
+  const VARIANT_TARGET = { tawla31: 31, mahbousa: 3 };
+
+  function variantScore(state, winner) {
+    const loser = otherColor(winner);
+    if (state.variant === "tawla31") return CHECKERS_PER_PLAYER - state.off[loser];
+    return state.off[loser] > 0 ? 1 : 2;
+  }
+
+  // Neither side can move with any die (a wall in a variant): the round ends.
+  function isDeadlocked(state) {
+    for (const color of ["b", "w"]) {
+      for (let die = 1; die <= 6; die++) if (getLegalMovesForDie(state, color, die).length) return false;
+    }
+    return true;
+  }
+
+  // The side with more checkers borne off wins a deadlocked round; null = level.
+  function deadlockWinner(state) {
+    if (state.off.b === state.off.w) return null;
+    return state.off.b > state.off.w ? "b" : "w";
+  }
+
   return {
+    VARIANTS,
+    VARIANT_TARGET,
+    variantScore,
+    isDeadlocked,
+    deadlockWinner,
+    checkersOn,
     POINTS,
     CHECKERS_PER_PLAYER,
     otherColor,

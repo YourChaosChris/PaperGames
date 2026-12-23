@@ -680,6 +680,14 @@ all parts back into one log in list order. The last line is exactly
   Marble Brink: a push-off names row and position in the status line and
   marks the cell on the board until the next move; the colour choice; no
   sideways scroll at 360 and 600 px.
+- `node tests/backgammon-variants.js [RUNS]` - no server or browser needed
+  (tasks 267/268). Tawla 31 and Mahbousa: stacked start, closed points, pin
+  and release, bearing off with a pinned checker, scores; then RUNS (default
+  100) rounds per variant with the computer on both sides: every round ends,
+  no checker lost.
+- `node tests/backgammon-variants-ui.js` - needs the server and Playwright.
+  The "Version" choice, round points, set at 31 / 3, "Next round", reload
+  between rounds, the pinned checker, 360 and 600 px.
 - `node tests/linienwaechter-core.js` - no server or browser needed (task 262).
   Line Guards: the known placement counts (4, 92, 724), the line rule, and
   100 puzzles per size (`PUZZLES=n` for more): connected areas, exactly one

@@ -29,6 +29,12 @@ Object.assign(STRINGS.zh, {
     backgammon_history_spread_p2: "加倍骰——让任何一方都能在对局中途提高赌注——诞生于 1920 年代的纽约，把西洋双陆棋从一场单纯的竞速，转变成了如今锦标赛选手所熟知的、充满精密风险计算的博弈（PaperGames 也包含加倍骰——详见规则页面）。",
     backgammon_history_modern_title: "人工智能的早期胜利",
     backgammon_history_modern_p1: "西洋双陆棋在人工智能发展史上占有特殊地位：1992 年，IBM 研究员杰拉尔德·特索罗（Gerald Tesauro）开发出名为 TD-Gammon 的程序，它通过与自己对弈数百万局来学习，是如今被称为“强化学习”的最早成功案例之一。",
-    backgammon_history_modern_p2: "TD-Gammon 达到了足以与世界顶尖人类高手抗衡的水平，这比同类技术攻克国际象棋或围棋要早了许多年，它那些非常规的战略思路，最终也改变了顶尖人类棋手对这项运动的理解方式。"
+    backgammon_history_modern_p2: "TD-Gammon 达到了足以与世界顶尖人类高手抗衡的水平，这比同类技术攻克国际象棋或围棋要早了许多年，它那些非常规的战略思路，最终也改变了顶尖人类棋手对这项运动的理解方式。",
+    backgammon_rules_variants_title: "变体：Tawla 31 和 Mahbousa",
+    backgammon_rules_variants_intro: "同一游戏的两个古老版本，开新局前可在“版本”下选择。标准双陆棋保持原样不变。",
+    backgammon_rules_tawla31: "玩家的全部15枚棋子开局时均堆叠在距离己方内圈最远的点上。该变体无吃子规则也无中央禁区（bar）：只能移动到空点或已有己方棋子的点上；有对方棋子的点不可进入。收子规则照常。单局胜者获得的分数等于负者盘上剩余的棋子数；整赛先得31分者胜。若双方均无法走子，本局结束，收子数量较多的一方获胜。",
+    backgammon_rules_mahbousa: "开局相同：15枚棋子堆叠在最远点上。孤立的对方棋子不会被吃掉，而是被压制：将你的棋子叠放在其上方。被压制的棋子（显示在你的棋子下方）在你的最后一枚棋子离开该点前无法移动，其他人也不可落子于此。只有当全部15枚棋子（包括被压制的棋子）均进入内圈后，方可开始收子。单局胜出得1分；若负者未收回任何一枚棋子则得2分；先得3分者赢得整赛。若双方均无法走子，本局结束，收子较多的一方获胜。",
+    backgammon_term_tawla31: "Tawla 31",
+    backgammon_term_mahbousa: "Mahbousa",
 });
 I18n.markTextLoaded("zh");

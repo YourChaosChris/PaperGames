@@ -65,6 +65,15 @@
   </div>
 </section>
 
+    <div class="field-row">
+      <label for="backgammon-variant" data-i18n="backgammon_variant_label">Version:</label>
+      <select id="backgammon-variant">
+        <option value="" data-i18n="backgammon_variant_standard">Standard backgammon</option>
+        <option value="tawla31">Tawla 31</option>
+        <option value="mahbousa">Mahbousa</option>
+      </select>
+    </div>
+
     <section id="offline-ai-controls" class="card hidden">
   <div class="field-row">
     <button id="start-backgammon-game" class="primary" data-i18n="ui_new_game">New game</button>
@@ -129,12 +138,14 @@
       <button id="backgammon-roll-button" class="primary" type="button" data-i18n="ur_roll_dice">Roll dice</button>
       <button id="backgammon-double-button" class="secondary hidden" type="button" data-i18n="backgammon_double_button">Double</button>
       <div id="backgammon-dice-display" class="bg-dice-display"></div>
+      <button id="backgammon-next-round" class="primary hidden" type="button" data-i18n="backgammon_next_round">Next round</button>
     </div>
     <div id="backgammon-double-offer" class="bg-double-offer hidden" role="group" aria-labelledby="backgammon-double-question">
       <p id="backgammon-double-question" class="status-text"></p>
       <button id="backgammon-double-accept" class="primary" type="button" data-i18n="backgammon_double_accept">Accept</button>
       <button id="backgammon-double-decline" class="secondary" type="button" data-i18n="backgammon_double_decline">Decline (game lost)</button>
     </div>
+    <div id="backgammon-match-score" class="status-text hidden"></div>
     <div id="backgammon-cube-display" class="status-text"></div>
     <div id="backgammon-pip-count" class="status-text"></div>
   </div>

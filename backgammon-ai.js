@@ -26,7 +26,8 @@ const BackgammonAi = (function () {
     let pips = state.bar[color] * 25;
     for (let p = 1; p <= BackgammonCore.POINTS; p++) {
       const pt = state.points[p];
-      if (pt.color === color) pips += BackgammonCore.direction(color) === -1 ? p * pt.count : (25 - p) * pt.count;
+      const n = BackgammonCore.checkersOn(state, color, p); // a pinned checker counts too (task 268)
+      if (n) pips += BackgammonCore.direction(color) === -1 ? p * n : (25 - p) * n;
     }
     return pips;
   }
@@ -55,7 +56,25 @@ const BackgammonAi = (function () {
     return exposure;
   }
 
+  // Task 267/268: no hitting in the variants. Race (pips, borne off) and, in
+  // "mahbousa", pins: a pinned checker of the opponent is worth a lot, a
+  // pinned own one costs; in "tawla31" a point of two or more blocks.
+  function evaluateVariant(color, state) {
+    const opp = otherColor(color);
+    let score = (pipCountFor(state, opp) - pipCountFor(state, color)) * 2 + (state.off[color] - state.off[opp]) * 50;
+    for (let p = 1; p <= BackgammonCore.POINTS; p++) {
+      const pt = state.points[p];
+      if (!pt.color) continue;
+      const sign = pt.color === color ? 1 : -1;
+      if (pt.held) score += sign * 14;
+      else if (state.variant === "tawla31" && pt.count >= 2) score += sign * 2;
+      else if (state.variant === "mahbousa" && pt.count === 1) score -= sign * 3; // a lone checker can be pinned
+    }
+    return score;
+  }
+
   function evaluateFor(color, state) {
+    if (state.variant) return evaluateVariant(color, state);
     const opp = otherColor(color);
     let score = 0;
     score += (pipCountFor(state, opp) - pipCountFor(state, color)) * 2; // being ahead on pips is good

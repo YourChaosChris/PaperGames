@@ -29,6 +29,12 @@ Object.assign(STRINGS.en, {
     backgammon_history_spread_p2: "The doubling cube, which lets either player raise the stakes mid-game, was introduced in New York in the 1920s and transformed backgammon from a pure race into the sharp risk-management game tournament players know today (PaperGames includes it too - see the rules page).",
     backgammon_history_modern_title: "An Early Win for Artificial Intelligence",
     backgammon_history_modern_p1: "Backgammon holds a special place in AI history: in 1992, a program called TD-Gammon, built by IBM researcher Gerald Tesauro, used a neural network that learned by playing itself millions of times - one of the earliest successes of what's now called reinforcement learning.",
-    backgammon_history_modern_p2: "TD-Gammon played at a level competitive with the world's best humans years before similar techniques conquered chess or Go, and its unconventional strategic ideas ended up changing how top human players approached the game."
+    backgammon_history_modern_p2: "TD-Gammon played at a level competitive with the world's best humans years before similar techniques conquered chess or Go, and its unconventional strategic ideas ended up changing how top human players approached the game.",
+    backgammon_rules_variants_title: "Variants: Tawla 31 and Mahbousa",
+    backgammon_rules_variants_intro: "Two old versions of the same game, chosen under \"Version\" before a new game. Standard backgammon stays as it is.",
+    backgammon_rules_tawla31: "All 15 checkers of a player start stacked on the point farthest from home. There is no hitting and no bar: you may only move onto an empty point or onto a point with your own checkers; a point with an opposing checker is closed. Bearing off works as usual. The winner of a round scores as many points as the loser has checkers left on the board; the set goes to 31 points. If neither side can move any more, the round ends and the side with more checkers borne off wins it.",
+    backgammon_rules_mahbousa: "The start is the same: 15 checkers stacked on the farthest point. A single opposing checker is not hit but pinned: you put one of your checkers on it. The pinned checker (it is shown under yours) cannot move until your last checker has left that point, and nobody else can land there. You may only start bearing off when all 15 of your checkers, a pinned one too, are in your home board. A round is worth 1 point, or 2 if the loser has not borne off a single checker; three points win the set. If neither side can move any more, the round ends and the side with more checkers borne off wins it.",
+    backgammon_term_tawla31: "Tawla 31",
+    backgammon_term_mahbousa: "Mahbousa",
 });
 I18n.markTextLoaded("en");

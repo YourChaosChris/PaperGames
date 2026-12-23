@@ -82,6 +82,12 @@
   flex-shrink: 0;
 }
 
+/* Mahbousa: the pinned checker under a stack - dashed outline, a shape not a grey. */
+.bg-checker-pinned {
+  outline: 2px dashed var(--text);
+  outline-offset: -4px;
+}
+
 .bg-checker-black {
   background: #111;
   border: 2px solid #000;

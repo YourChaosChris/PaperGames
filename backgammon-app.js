@@ -35,7 +35,9 @@ const AppStateBackgammon = {
   cubeValue: 1,           // 1, 2, 4, 8, ...
   cubeOwner: null,        // null (centered - either side may double) | "b" | "w"
   pendingDouble: null,    // { accept, decline } while a 2-player double waits for its answer
-  moveHistory: []
+  moveHistory: [],
+  match: null,            // variants (tasks 267/268): { b, w, rounds, over } points of the set; null = standard game
+  roundOver: false        // variants: the round is decided, "Next round" waits
 };
 
 function bgPointLabel(ref) {
@@ -80,6 +82,8 @@ function saveBackgammonGame() {
     cubeOwner: AppStateBackgammon.cubeOwner,
     moveHistory: AppStateBackgammon.moveHistory,
     undoStack: AppStateBackgammon.undoStack.slice(-50),
+    match: AppStateBackgammon.match,
+    roundOver: AppStateBackgammon.roundOver
   });
 }
 
@@ -203,7 +207,11 @@ function initBackgammonApp() {
   function startNewGameBg(mode, humanColor, level) {
     hideSavedNoticeBg();
     AppStateBackgammon.mode = mode;
-    AppStateBackgammon.state = BackgammonCore.createInitialState();
+    const variantSel = document.getElementById("backgammon-variant");
+    const variant = variantSel && BackgammonCore.VARIANTS.indexOf(variantSel.value) !== -1 ? variantSel.value : "";
+    AppStateBackgammon.state = BackgammonCore.createInitialState(variant || undefined);
+    AppStateBackgammon.match = variant ? { b: 0, w: 0, rounds: 0, over: false } : null;
+    AppStateBackgammon.roundOver = false;
     AppStateBackgammon.turn = "b";
     AppStateBackgammon.dice = [];
     AppStateBackgammon.selected = null;
@@ -273,6 +281,7 @@ function initBackgammonApp() {
       if (AppStateBackgammon.gameOver) return;
       const loser = UiStatus.resigner(AppStateBackgammon);
       const winner = BackgammonCore.otherColor(loser);
+      if (AppStateBackgammon.state.variant) { finishVariantRoundBg(winner, false); return; }
       AppStateBackgammon.gameOver = true;
       const points = AppStateBackgammon.cubeValue;
       announceGameResultBg(resultTitleBg(winner),
@@ -311,6 +320,8 @@ function initBackgammonApp() {
   if (savedNewBtn) savedNewBtn.addEventListener("click", () => { hideSavedNoticeBg(); startGameBtn.click(); });
 
   if (rollBtn) rollBtn.addEventListener("click", () => { hideSavedNoticeBg(); rollDiceBg(); });
+  const nextRoundBtn = document.getElementById("backgammon-next-round");
+  if (nextRoundBtn) nextRoundBtn.addEventListener("click", startNextRoundBg);
   if (doubleBtn) doubleBtn.addEventListener("click", offerDoubleBg);
   const acceptDoubleBtn = document.getElementById("backgammon-double-accept");
   const declineDoubleBtn = document.getElementById("backgammon-double-decline");
@@ -337,7 +348,9 @@ function initBackgammonApp() {
     AppStateBackgammon.cubeValue = savedGame.cubeValue || 1;
     AppStateBackgammon.cubeOwner = savedGame.cubeOwner || null;
     AppStateBackgammon.moveHistory = savedGame.moveHistory || [];
-    AppStateBackgammon.gameOver = false;
+    AppStateBackgammon.match = savedGame.match || null;
+    AppStateBackgammon.roundOver = !!savedGame.roundOver && !!savedGame.match;
+    AppStateBackgammon.gameOver = AppStateBackgammon.roundOver;
     AppStateBackgammon.undoStack = Array.isArray(savedGame.undoStack) ? savedGame.undoStack : [];
     renderMoveListBg();
     setActiveModeButtonBg(AppStateBackgammon.mode);
@@ -367,6 +380,7 @@ function initBackgammonApp() {
 // The doubling cube may only be offered by whoever currently owns it (or
 // either side while it's centered), at the start of a turn before rolling.
 function canOfferDoubleBg() {
+  if (AppStateBackgammon.state.variant) return false; // no cube in the variants
   if (AppStateBackgammon.gameOver || AppStateBackgammon.dice.length) return false;
   return AppStateBackgammon.cubeOwner === null || AppStateBackgammon.cubeOwner === AppStateBackgammon.turn;
 }
@@ -464,7 +478,68 @@ function laterIfUnchangedBg(fn, ms) {
   }, ms);
 }
 
+// Variants (tasks 267/268): a round is worth points; the set ends at the target.
+function finishVariantRoundBg(winner, blocked) {
+  const A = AppStateBackgammon;
+  const st = A.state;
+  A.gameOver = true;
+  A.roundOver = true;
+  A.dice = [];
+  A.selected = null;
+  const m = A.match;
+  m.rounds++;
+  const pts = winner ? BackgammonCore.variantScore(st, winner) : 0;
+  if (winner) m[winner] += pts;
+  const target = BackgammonCore.VARIANT_TARGET[st.variant];
+  const setWon = !!winner && m[winner] >= target;
+  m.over = setWon;
+  const pre = blocked ? "Nobody can move any more. " : "";
+  const name = winner ? colorNameBg(winner) : "";
+  const tail = pts + ""; // points of this round
+  let msg;
+  if (!winner) msg = "Level: nobody wins the round. Set: Black " + m.b + " · White " + m.w + ".";
+  else msg = name + (setWon ? " wins the set (points: " : " wins the round (points: ") + tail + "). Set: Black " + m.b + " · White " + m.w + ".";
+  updateBackgammonBoard();
+  if (setWon) {
+    announceGameResultBg(resultTitleBg(winner), pre + msg);
+    recordBackgammonStatsIfVsAi(winner === A.humanColor ? "win" : "loss");
+  } else {
+    setGameResultBg("");
+    setStatusBg("board-info", pre + msg);
+  }
+  updateGameLabelsBg();
+}
+
+function startNextRoundBg() {
+  const A = AppStateBackgammon;
+  if (!A.match || !A.roundOver || A.match.over) return;
+  A.state = BackgammonCore.createInitialState(A.state.variant);
+  A.roundOver = false;
+  A.gameOver = false;
+  A.turn = A.match.rounds % 2 ? "w" : "b";
+  A.dice = [];
+  A.selected = null;
+  A.hint = null;
+  A.moveCount = 0;
+  A.lastMove = null;
+  A.pendingDouble = null;
+  resetUndoStackBg();
+  resetMoveHistoryBg();
+  updateBackgammonBoard();
+  updateGameLabelsBg();
+  if (A.mode === "offline-ai" && A.turn !== A.humanColor) {
+    setStatusBg("board-info", "Computer thinking…");
+    setTimeout(aiTurnBg, AiPacing.delay(300));
+  } else {
+    setStatusBg("board-info", colorNameBg(A.turn) + " to move. Roll the dice.");
+  }
+}
+
 function endTurnBg() {
+  if (AppStateBackgammon.state.variant && BackgammonCore.isDeadlocked(AppStateBackgammon.state)) {
+    finishVariantRoundBg(BackgammonCore.deadlockWinner(AppStateBackgammon.state), true);
+    return;
+  }
   AppStateBackgammon.dice = [];
   AppStateBackgammon.selected = null;
   AppStateBackgammon.turn = BackgammonCore.otherColor(AppStateBackgammon.turn);
@@ -573,6 +648,10 @@ function applyBackgammonMove(move, die) {
   updateBackgammonBoard();
   updateGameLabelsBg();
 
+  if (BackgammonCore.hasWon(AppStateBackgammon.state, mover) && AppStateBackgammon.state.variant) {
+    finishVariantRoundBg(mover, false);
+    return;
+  }
   if (BackgammonCore.hasWon(AppStateBackgammon.state, mover)) {
     AppStateBackgammon.gameOver = true;
     const mult = BackgammonCore.scoreMultiplier(AppStateBackgammon.state, mover);
@@ -790,9 +869,15 @@ function hideSavedNoticeBg() {
 
 const MAX_STACK_SHOWN = 5;
 
-function renderCheckerStack(container, color, count) {
+function renderCheckerStack(container, color, count, held) {
   container.innerHTML = "";
   if (!color || count === 0) return;
+  if (held) {
+    // Mahbousa: the pinned checker of the other side sits under the stack, drawn dashed.
+    const pinned = document.createElement("span");
+    pinned.className = "bg-checker bg-checker-pinned " + (color === "b" ? "bg-checker-white" : "bg-checker-black");
+    container.appendChild(pinned);
+  }
   // Task 191: from 5 checkers on, the outermost checker carries the
   // number of the whole stack (as on printed boards), and fitCheckerStackBg
   // lets the checkers overlap when the point is too short - on a 384 px
@@ -854,7 +939,7 @@ function updateBackgammonBoard() {
   boardEl.querySelectorAll(".bg-point").forEach((cell) => {
     const p = parseInt(cell.dataset.point, 10);
     const pt = AppStateBackgammon.state.points[p];
-    renderCheckerStack(cell.querySelector(".bg-point-stack"), pt.color, pt.count);
+    renderCheckerStack(cell.querySelector(".bg-point-stack"), pt.color, pt.count, pt.held);
     fitCheckerStackBg(cell);
     const isSelected = AppStateBackgammon.selected === p;
     const isMovable = destSet.has(p);
@@ -865,6 +950,7 @@ function updateBackgammonBoard() {
 
     let label = "Point " + p;
     label += pt.color ? ", " + pt.count + " " + (pt.color === "b" ? "Black" : "White") + " checker" + (pt.count === 1 ? "" : "s") : ", empty";
+    if (pt.held) label += ", " + (pt.color === "b" ? "White" : "Black") + " checker pinned";
     if (isSelected) label += ", selected";
     else if (isMovable) label += ", movable";
     I18n.setAria(cell, label);
@@ -946,6 +1032,7 @@ function updateDiceDisplayBg() {
 function updateCubeDisplayBg() {
   const el = document.getElementById("backgammon-cube-display");
   if (!el) return;
+  el.classList.toggle("hidden", !!AppStateBackgammon.state.variant);
   const owner = AppStateBackgammon.cubeOwner;
   I18n.setMsg(el, "Cube: " + AppStateBackgammon.cubeValue +
     (owner ? " (" + colorNameBg(owner) + ")" : ""));
@@ -967,7 +1054,17 @@ function updateGameLabelsBg() {
   updateRollButtonVisibilityBg();
   updateDoubleButtonVisibilityBg();
 
-  if (AppStateBackgammon.gameOver) clearSavedBackgammonGame();
+  // Variants: between two rounds the set is kept; a won set is cleared.
+  const A = AppStateBackgammon;
+  const nextBtn = document.getElementById("backgammon-next-round");
+  if (nextBtn) nextBtn.classList.toggle("hidden", !(A.match && A.roundOver && !A.match.over));
+  const scoreEl = document.getElementById("backgammon-match-score");
+  if (scoreEl) {
+    scoreEl.classList.toggle("hidden", !A.match);
+    if (A.match) I18n.setMsg(scoreEl, "Set to " + BackgammonCore.VARIANT_TARGET[A.state.variant] + " points – Black: " + A.match.b + " · White: " + A.match.w);
+  }
+  const keep = A.gameOver && A.match && A.roundOver && !A.match.over;
+  if (A.gameOver && !keep) clearSavedBackgammonGame();
   else saveBackgammonGame();
 }
 
@@ -975,7 +1072,7 @@ function updateUndoButtonVisibilityBg() {
   const btn = document.getElementById("undo-btn");
   if (!btn) return;
   const hasUndo = (AppStateBackgammon.undoStack || []).length > 0;
-  btn.disabled = !(hasUndo);
+  btn.disabled = !(hasUndo) || AppStateBackgammon.roundOver;
 }
 
 function updateResignVisibilityBg() {
