@@ -737,6 +737,7 @@ STRINGS.fr = {
     release_v323: "Dans les applications des boutiques, le pied de page ne renvoie plus à Quillwild ni aux appareils testés.",
     release_v324: "Nouveau jeu : Gardes de lignes, un puzzle avec un gardien dans chaque zone. Rami : toucher une carte qu'on ne peut pas prendre en donne maintenant la raison. Dice Drift : points de départ, diagonales croisées, plateau plus grand, côté et pas avec choix au choix.",
     release_v325: "Sécurité : chaque page porte désormais une politique de sécurité du contenu ; seule la connexion au serveur d'échecs est permise.",
+    release_v326: "Backgammon : les versions Tawla 31 et Mahbousa. Jeu des points et des cases : lignes de départ en option. Rami : le Hand-Rommé peut être activé pour une manche. Marble Brink : la bille éjectée est marquée. Dice Drift : pas de côté. Klappenkasten nomme ce que l'ordinateur a joué. Les portes de l'Avent restent ouvertes jusqu'au 31 janvier.",
     release_v318: "Calendrier de l’Avent à énigmes : les portes s’ouvrent à nouveau sur les liseuses plus anciennes comme la Tolino.",
     release_v317: "Les applis CalmGames n’affichent plus l’avis hors ligne du site et sont prêtes pour Android.",
     release_v316: "Duel de cartes est désormais aussi disponible dans les applis CalmGames.",

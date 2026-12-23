@@ -737,6 +737,7 @@ STRINGS.it = {
     release_v323: "Nelle app degli store il piè di pagina non rimanda più a Quillwild né ai dispositivi testati.",
     release_v324: "Nuovo gioco: Guardiani di linea, un rompicapo con un guardiano in ogni area. Ramino: toccando una carta che non si può prendere ora si vede il motivo. Dice Drift: punti di partenza, diagonali incrociate, griglia più grande, lato e passi con scelta a piacere.",
     release_v325: "Sicurezza: ogni pagina ha ora una politica di sicurezza dei contenuti; ci si può collegare solo al server di scacchi.",
+    release_v326: "Backgammon: le versioni Tawla 31 e Mahbousa. Punti e quadrati: linee iniziali facoltative. Ramino: l'Hand-Rommé si può attivare per una mano. Marble Brink: la biglia spinta fuori è segnata. Dice Drift: passo laterale. Klappenkasten dice cosa ha giocato il computer. Le porte dell'Avvento restano aperte fino al 31 gennaio.",
     release_v318: "Calendario dell’Avvento dei rompicapi: le caselle si aprono di nuovo sui lettori e-book più vecchi come il Tolino.",
     release_v317: "Le app CalmGames non mostrano più l’avviso offline del sito e sono pronte per Android.",
     release_v316: "Duello di carte è ora disponibile anche nelle app CalmGames.",

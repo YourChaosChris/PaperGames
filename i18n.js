@@ -823,6 +823,7 @@ const STRINGS = {
     release_v323: "In the store apps the footer no longer links to Quillwild and to the tested devices.",
     release_v324: "New game: Line Guards, a puzzle with one guard in every area. Rummy: a tap on a card that cannot be taken now says why. Dice Drift: choose the start points, crossing diagonals, a larger board, your side and steps with a choice.",
     release_v325: "Security: every page now carries a content security policy; only the chess server may be contacted.",
+    release_v326: "Backgammon: the versions Tawla 31 and Mahbousa. Dots and Boxes: optional preset lines. Rummy: Hand-Rommé can be switched on for one round. Marble Brink: the marble pushed off is marked. Dice Drift: sideways step. Flap Box names what the computer did. The Advent doors stay open until 31 January.",
     release_v318: "Puzzle Advent calendar: the doors open again on older e-readers such as the Tolino.",
     release_v317: "The CalmGames apps no longer show the website's offline notice and are ready for Android.",
     release_v316: "Card Duel can now also be played in the CalmGames apps.",

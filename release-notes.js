@@ -13,6 +13,12 @@
 
 const RELEASE_NOTES = [
   {
+    version: "v326",
+    date: "2026-12-23",
+    key: "release_v326",
+    text: "Backgammon: the versions Tawla 31 and Mahbousa. Dots and Boxes: optional preset lines. Rummy: Hand-Rommé can be switched on for one round. Marble Brink: the marble pushed off is marked. Dice Drift: sideways step. Flap Box names what the computer did. The Advent doors stay open until 31 January."
+  },
+  {
     version: "v325",
     date: "2026-12-22",
     key: "release_v325",

@@ -737,6 +737,7 @@ STRINGS.zh = {
     release_v323: "商店版应用的页脚不再链接到 Quillwild 和已测试设备。",
     release_v324: "新游戏：守线卫士，在每个区域放一名守卫的谜题。拉米：点击不能拿的牌时会说明原因。骰子漂移：可选择起点、对角线相交、更大的棋盘、你的一侧以及自选步数。",
     release_v325: "安全：每个页面现在都带有内容安全策略，只允许连接国际象棋服务器。",
+    release_v326: "双陆棋：新增 Tawla 31 与 Mahbousa 版本。点格棋：可选预设线条。拉米：可为单局打开一次亮完。Marble Brink：被推出的弹珠会做标记。Dice Drift：向侧面走一步。Klappenkasten 会说明电脑的走法。降临节小门开放到 1 月 31 日。",
     release_v318: "谜题降临节日历：在 Tolino 等较旧的电子阅读器上，小门又能打开了。",
     release_v317: "CalmGames 应用不再显示网站的离线提示，并已为 Android 做好准备。",
     release_v316: "卡牌对决现在也可以在 CalmGames 应用中玩了。",

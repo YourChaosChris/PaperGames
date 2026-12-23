@@ -192,9 +192,10 @@ const MoveLink = (function () {
   // ---- page ------------------------------------------------------------
 
   let noteEl = null;
+  let pendingNote = null; // a message that came before the page had the note element
 
   function notice(text) {
-    if (!noteEl) return;
+    if (!noteEl) { pendingNote = text; return; }
     noteEl.textContent = text;
     noteEl.classList.remove("hidden");
   }
@@ -257,6 +258,7 @@ const MoveLink = (function () {
     wrap.appendChild(noteEl);
     info.parentNode.insertBefore(wrap, info.nextSibling);
     showForMode(wrap);
+    if (pendingNote) { notice(pendingNote); pendingNote = null; }
     let loaded = null;
     try {
       loaded = window.sessionStorage.getItem("papergames_movelink_loaded");

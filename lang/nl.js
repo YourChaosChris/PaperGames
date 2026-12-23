@@ -621,6 +621,7 @@ STRINGS.nl = {
     release_v323: "In de store-apps verwijst de voettekst niet meer naar Quillwild en naar de geteste apparaten.",
     release_v324: "Nieuw spel: Lijnwachters, een puzzel met een wachter in elk gebied. Rummy: wie een kaart aantikt die niet genomen mag worden, ziet nu de reden. Dice Drift: startpunten, kruisende diagonalen, een groter bord, je kant en stappen met keuze zijn instelbaar.",
     release_v325: "Beveiliging: elke pagina heeft nu een contentbeveiligingsbeleid; alleen verbinding met de schaakserver is toegestaan.",
+    release_v326: "Backgammon: de versies Tawla 31 en Mahbousa. Stippen en vakjes: optioneel voorgetekende lijnen. Rummy: Hand-Rommé kan voor één ronde worden aangezet. Marble Brink: de eraf geduwde knikker wordt aangegeven. Dice Drift: stap opzij. Klappenkasten noemt wat de computer deed. De adventsdeurtjes blijven open tot 31 januari.",
     release_v318: "Puzzel-adventskalender: de deurtjes gaan weer open op oudere e-readers zoals de Tolino.",
     release_v317: "De CalmGames-apps tonen de offlinemelding van de website niet meer en zijn klaar voor Android.",
     release_v316: "Kaartduel staat nu ook in de CalmGames-apps.",
