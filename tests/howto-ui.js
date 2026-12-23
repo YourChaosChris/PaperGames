@@ -16,6 +16,10 @@ const GAMES = [
   // Task 127.
   { slug: "war", start: "#start-war-game", act: (p) => p.click("#war-own-pile") },
   { slug: "pairs", start: "#start-pairs-game", before: (p) => p.selectOption("#pairs-opponent", "solo"), act: async (p) => { await p.waitForSelector("#pairs-board .pairs-card", { timeout: 10000 }); await p.click("#pairs-board .pairs-card >> nth=0"); } },
+  // Task 280: three steps each.
+  { slug: "futoshiki", steps: 3, start: "#start-futoshiki-game", act: (p) => p.click("#futoshiki-numpad button >> nth=0") },
+  { slug: "skyscrapers", steps: 3, start: "#start-skyscrapers-game", act: (p) => p.click("#skyscrapers-numpad button >> nth=0") },
+  { slug: "calcudoku", steps: 3, start: "#start-calcudoku-game", act: (p) => p.click("#rp-numpad button >> nth=0") },
   // Task 136.
   { slug: "gipfelwurf", start: "#start-gw-game", before: (p) => p.selectOption("#gw-computers", "0"), act: async (p) => { await p.waitForSelector("#gw-roll:not([disabled])", { timeout: 10000 }); await p.click("#gw-roll"); } },
 ];
@@ -42,7 +46,7 @@ const panelOpen = (p) => p.evaluate(() => { const h = document.getElementById("h
         texts: Array.from(h.querySelectorAll(".howto-text")).map((t) => t.textContent),
         height: h.offsetHeight, wide: document.documentElement.scrollWidth - innerWidth };
     });
-    check(g.slug + ": four steps with pictures", info.steps === 4 && info.pics >= 4);
+    check(g.slug + ": " + (g.steps || 4) + " steps with pictures", info.steps === (g.steps || 4) && info.pics >= (g.steps || 4));
     check(g.slug + ": German texts " + info.texts.join(" / "), info.texts.every((t) => t && !/_howto_/.test(t)));
     check(g.slug + ": panel fits on one screen (" + info.height + " px)", info.height < 740);
     check(g.slug + ": no sideways scrolling", info.wide <= 0);
