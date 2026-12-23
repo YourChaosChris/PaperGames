@@ -737,6 +737,7 @@ STRINGS.es = {
     release_v323: "En las apps de las tiendas, el pie de página ya no enlaza a Quillwild ni a los dispositivos probados.",
     release_v324: "Juego nuevo: Guardias de línea, un puzle con un guardia en cada área. Rummy: al tocar una carta que no se puede tomar, ahora se explica por qué. Dice Drift: puntos de partida, diagonales que se cruzan, tablero mayor, tu lado y pasos con opción a elegir.",
     release_v325: "Seguridad: cada página incluye ahora una política de seguridad de contenido; solo se permite conectar con el servidor de ajedrez.",
+    release_v327: "Caja de fichas y dados de clavijas: el turno del ordenador avanza ahora tirada a tirada; toca Continuar o salta el turno.",
     release_v326: "Backgammon: las versiones Tawla 31 y Mahbousa. Puntos y cajas: líneas iniciales opcionales. Rummy: el Hand-Rommé se puede activar para una ronda. Marble Brink: se marca la canica expulsada. Dice Drift: paso lateral. Klappenkasten nombra lo que jugó el ordenador. Las puertas del Adviento siguen abiertas hasta el 31 de enero.",
     release_v318: "Calendario de Adviento de acertijos: las puertas vuelven a abrirse en lectores electrónicos antiguos como el Tolino.",
     release_v317: "Las apps de CalmGames ya no muestran el aviso sin conexión de la web y están preparadas para Android.",

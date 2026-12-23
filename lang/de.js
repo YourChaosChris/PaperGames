@@ -811,6 +811,7 @@ STRINGS.de = {
     release_v323: "In den Store-Apps verweist die Fußzeile nicht mehr auf Quillwild und auf die geprüften Geräte.",
     release_v324: "Neues Spiel: Linienwächter, ein Rätsel mit einem Wächter in jedem Gebiet. Rommé: Wer eine nicht nehmbare Karte antippt, erfährt jetzt den Grund. Würfelspur: Startpunkte, kreuzende Diagonalen, ein größeres Brett, die eigene Seite und Schritte mit Auswahl sind wählbar.",
     release_v325: "Sicherheit: Jede Seite trägt jetzt eine Inhaltssicherheitsrichtlinie; verbunden wird nur mit dem Schachserver.",
+    release_v327: "Klappenkasten und Steckwürfeln: Der Zug des Computers läuft jetzt Wurf für Wurf; tippe auf Weiter oder überspringe den Zug.",
     release_v326: "Backgammon: die Versionen Tawla 31 und Mahbousa. Käsekästchen: wahlweise vorgegebene Linien. Rommé: Hand-Rommé lässt sich für eine Runde einschalten. Kugelschub: die hinausgeschobene Kugel wird markiert. Würfelspur: Schritt zur Seite. Klappenkasten nennt, was der Computer gespielt hat. Die Adventstürchen bleiben bis 31. Januar offen.",
     release_v318: "Rätsel-Adventskalender: Die Türchen öffnen sich wieder auf älteren E-Readern wie dem Tolino.",
     release_v317: "Die CalmGames-Apps zeigen den Offline-Hinweis der Website nicht mehr und sind für Android vorbereitet.",

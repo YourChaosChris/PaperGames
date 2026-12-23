@@ -13,6 +13,12 @@
 
 const RELEASE_NOTES = [
   {
+    version: "v327",
+    date: "2026-12-24",
+    key: "release_v327",
+    text: "Flap Box and Peg Dice: the computer's turn now runs roll by roll; tap Continue, or skip the turn."
+  },
+  {
     version: "v326",
     date: "2026-12-23",
     key: "release_v326",

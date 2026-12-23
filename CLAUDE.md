@@ -169,7 +169,9 @@ ordentlich, aber mit so wenig Claude-Credits wie möglich.
 6. Im Bericht unter „Eigene Entscheidungen“ nennen, was auf dem Mac, bei
    Ollama/Codex und in der Cloud lief.
 
-## Stand (28.10.2026)
+## Stand (24.12.2026)
+
+- v327 (24.12.2026): 283 Klappenkasten und Steckwürfeln zeigen den Computerzug Wurf für Wurf (`replay` im Spielstand). 284 neues Rätsel `zahlenfaden` („Zahlenfaden“). 285 neues Spiel `animalchess` („Tierschach“, Regeln und Abweichungen auf der Regelseite). Beide Spiele im Rechts-Tor `ok`; „Zip“ nie verwenden. Stand: 125 Spiele. Die älteren Zeilen darunter beschreiben frühere Versionen.
 
 - `CACHE_NAME` `papergames-cache-v276`, 110 Spiele.
 - v276 (28.10.2026): 162 Fehler aus den Vorschlägen. Gemeinsame Hilfen in `ui-status.js`: `UiStatus.resigner(app)` (Aufgeben gegen den Computer: Verlierer ist immer der Mensch, 22 Spiele) und `UiStatus.computerToMove(app)` (nach „Rückgängig“ an den Anfang plant der Computer seinen Zug neu, alle Brettspiele mit Rückgängig); `rewrite()` lässt einen Satz „<Name> to move.“ / „<Name>'s turn.“ nach „Du bist dran.“ weg. Nim: Rückgängig erst nach eigenem Zug, `setup` (Regel/Haufen/Beginner) im Spielstand. Backgammon zu zweit: Verdoppeln mit Knöpfen `#backgammon-double-offer` statt `window.confirm`. Schach online: Hinweise in `#online-status` statt `alert`, Abfrage über `lichess_token_prompt`. Melde-Link mit Browser und Fenstergröße, Version notfalls aus `sw.js`. Fußzeilenlinks, Aktionsknöpfe und Zifferntasten 44 px; Kategorienamen mit Silbentrennung; Spielauswahl mit „…“. Neuer Test `tests/vs-computer-fixes.js`.
