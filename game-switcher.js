@@ -137,6 +137,7 @@
     ["advent", "game_advent", "latin"],
     ["gipfelwurf", "game_gipfelwurf", "dicegames"],
     ["zahlenbild", "game_zahlenbild"],
+    ["zahlenfaden", "game_zahlenfaden"],
     ["irrgarten", "game_irrgarten"],
     ["suchbild", "game_suchbild"],
     ["viererzug", "game_viererzug", "inarow"],

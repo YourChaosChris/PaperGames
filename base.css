@@ -4752,3 +4752,12 @@ button.concan-meld {
     radial-gradient(circle at 72% 72%, currentColor 0.09em, transparent 0.1em),
     radial-gradient(circle at 50% 50%, currentColor 0.09em, transparent 0.1em);
 }
+
+/* Task 283: the sentence of the computer roll shown (Klappenkasten, Steckwuerfeln). */
+.dg-step:not(:empty) {
+  margin: var(--space-2) 0;
+  padding: var(--space-2);
+  border: 2px solid #141413;
+  border-radius: var(--radius);
+  text-align: center;
+}

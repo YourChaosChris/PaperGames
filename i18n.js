@@ -4158,6 +4158,34 @@ const STRINGS = {
     quickrules_zahlenbild_2: "A wrong dot changes nothing; a short note names the dot that comes next.",
     quickrules_zahlenbild_3: "After the last dot the line closes back to dot 1 and the finished picture appears with its name.",
     quickrules_zahlenbild_4: "The board shows the whole picture and does not move; \"Magnify\" shows a fixed part around the next dot.",
+    game_zahlenfaden: "Number Thread",
+    home_zahlenfaden_desc: "Draw one line from number 1 upwards that goes through every square exactly once. A logic puzzle in three sizes, with one solution each, undo and hint.",
+    zf_history_intro: "Paths through a grid are an old puzzle idea: one line, every square once, numbers as signposts.",
+    quickrules_zahlenfaden_1: "The line starts at 1. Tap a square next to its end to draw on.",
+    quickrules_zahlenfaden_2: "Pass the numbers in order: 1, 2, 3 ... The line ends at the highest number.",
+    quickrules_zahlenfaden_3: "Every square is visited exactly once.",
+    quickrules_zahlenfaden_4: "Tap a square of the line to cut it back to there.",
+    zf_level_label: "Size:",
+    zf_level_easy: "5 x 5 (easy)",
+    zf_level_medium: "6 x 6 (medium)",
+    zf_level_hard: "7 x 7 (hard)",
+    zf_goal_line: "Goal: one line from 1 upwards through every square.",
+    zf_far: "Tap a square next to the end of the line.",
+    zf_order: "Number {n} comes first.",
+    zf_end: "The highest number is the last square of the line.",
+    zf_next: "Draw the line on to number {n}.",
+    zf_fill: "Fill the remaining squares.",
+    zf_progress: "Squares: {n} of {m}",
+    zf_done: "Solved! The line goes through every square.",
+    zf_cell_aria: "Row {r}, column {c}.",
+    zf_cell_number: "Number {n}.",
+    zf_cell_on: "On the line.",
+    zf_hint_next: "Hint: the marked square comes next.",
+    zf_hint_back: "Hint: the line is right up to the marked square.",
+    zf_howto_1: "The line starts at 1.",
+    zf_howto_2: "Tap neighbouring squares to draw it.",
+    zf_howto_3: "Fill every square, numbers in order.",
+    zf_howto_4: "Numbers out of order are refused.",
     game_viererzug: "Four Moves",
     home_viererzug_desc: "Put four stones each on a small 5 x 5 board, then slide them one step at a time: four in a row or in a square wins. Local 2-player or vs. the built-in engine, three levels, hint and undo.",
     viererzug_history_intro: "Put a few stones down, then slide them: a small board game built on a very old pattern.",
@@ -6330,7 +6358,7 @@ const I18n = (function () {
   // The number of games in the collection. Texts write it as {games};
   // tools/seo.js sets this from games-catalog.js (and the copies in the
   // static HTML), so a new game only needs that script run once.
-  const GAME_COUNT = 123;
+  const GAME_COUNT = 124;
 
   // Store apps (task 248): a key "<key>_store", where it exists, replaces
   // "<key>" (texts without the online chess, the website hosting or the

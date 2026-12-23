@@ -731,6 +731,14 @@ all parts back into one log in list order. The last line is exactly
   ziehen" (remembered): one mouse stroke through an easy picture, taps
   still work, a finger (touch events) on 384 x 752 draws dots 1 to 6
   without scrolling the page.
+- `node tests/zahlenfaden-core.js` - no server or browser needed (task 284).
+  100 puzzles per size (`COUNT=n` for more or fewer): exactly one solution
+  with a much larger work limit than the generator, 1 at the start and the
+  highest number at the end, the same seed gives the same puzzle, taps,
+  wrong order and gaps refused, hint, broken saves.
+- `node tests/zahlenfaden-ui.js` - needs the server and Playwright. German
+  page at 360 and 600 px: taps only, cut back, undo, hint, reload, solved
+  with one stats entry, a stroke drawn with the mouse, cells 44 px.
 - `node tests/irrgarten-core.js` - no server or browser needed (task 170).
   All 20 mazes (5 per level, 6 x 6 to 20 x 20): walls match on both sides,
   perfect (n * n - 1 passages, every cell reachable, so exactly one way

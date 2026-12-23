@@ -112,6 +112,7 @@ const STATS_GAME_NAME_KEY = {
   advent: "game_advent",
   gipfelwurf: "game_gipfelwurf",
   zahlenbild: "game_zahlenbild",
+  zahlenfaden: "game_zahlenfaden",
   irrgarten: "game_irrgarten",
   suchbild: "game_suchbild",
   viererzug: "game_viererzug",

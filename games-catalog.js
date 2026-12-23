@@ -1384,6 +1384,17 @@ const GAMES_CATALOG = [
     icon: "<span class=\"game-select-icon-svg\" aria-hidden=\"true\"><svg viewBox=\"0 0 40 40\"><path d=\"M3 35L15 13L21 22L27 9L37 35Z\" fill=\"#fff\" stroke=\"#141413\" stroke-width=\"2.6\" stroke-linejoin=\"round\"/><path d=\"M27 9V2L33 4.5L27 7\" fill=\"#141413\" stroke=\"#141413\" stroke-width=\"1.6\" stroke-linejoin=\"round\"/><circle cx=\"16\" cy=\"29\" r=\"2.2\" fill=\"#141413\"/><circle cx=\"24\" cy=\"29\" r=\"2.2\" fill=\"#141413\"/></svg></span>"
   },
   {
+    slug: "zahlenfaden",
+    category: "puzzles",
+    nameKey: "game_zahlenfaden",
+    nameText: "Number Thread",
+    descKey: "home_zahlenfaden_desc",
+    descText: "Draw one line from number 1 upwards that goes through every square exactly once. A logic puzzle in three sizes, with one solution each, undo and hint.",
+    popular: false,
+    added: "2026-12-24T00:05",
+    icon: "<span class=\"game-select-icon-svg\" aria-hidden=\"true\"><svg viewBox=\"0 0 40 40\"><rect x=\"3\" y=\"3\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#141413\" stroke-width=\"2.2\"/><polyline points=\"11,11 29,11 29,20 11,20 11,29 29,29\" fill=\"none\" stroke=\"#141413\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"11\" cy=\"11\" r=\"4\" fill=\"#141413\"/><circle cx=\"29\" cy=\"29\" r=\"4\" fill=\"#141413\"/></svg></span>"
+  },
+  {
     slug: "zahlenbild",
     category: "puzzles",
     nameKey: "game_zahlenbild",
