@@ -5485,6 +5485,7 @@ const STRINGS = {
     msg_mill_removed: "Mill! A piece was removed.",
     msg_marble_off: "Marble pushed off!",
     msg_t_marble_off_count: "Marble pushed off – {p}: {n} of 6 lost.",
+    msg_t_marble_off_at: "Pushed off at row {r}, position {c} (marked on the board).",
     msg_ttt_hard_hint: "On Hard the computer solves the game completely – a draw is the best you can get.",
     msg_t_random_you_play: "Chance decided: you play {p}, computer level: {l}.",
     msg_t_random_you_play_mark: "Chance decided: you play {s}, computer level: {l}.",

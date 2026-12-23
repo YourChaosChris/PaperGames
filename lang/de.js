@@ -5473,6 +5473,7 @@ STRINGS.de = {
     msg_mill_removed: "Mühle! Ein Stein wurde entfernt.",
     msg_marble_off: "Kugel hinausgeschoben!",
     msg_t_marble_off_count: "Kugel hinausgeschoben – {p}: {n} von 6 verloren.",
+    msg_t_marble_off_at: "Hinausgeschoben bei Reihe {r}, Stelle {c} (auf dem Brett markiert).",
     msg_ttt_hard_hint: "Auf Schwer rechnet der Computer das Spiel vollständig durch – mehr als ein Unentschieden ist nicht zu holen.",
     msg_t_random_you_play: "Der Zufall hat entschieden: du spielst {p}, Computerstufe: {l}.",
     msg_t_random_you_play_mark: "Der Zufall hat entschieden: du spielst {s}, Computerstufe: {l}.",

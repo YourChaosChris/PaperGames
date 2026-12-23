@@ -5393,6 +5393,7 @@ STRINGS.it = {
     msg_mill_removed: "Mulino! Un pezzo è stato rimosso.",
     msg_marble_off: "Biglia spinta fuori!",
     msg_t_marble_off_count: "Biglia spinta fuori – {p}: {n} su 6 perse.",
+    msg_t_marble_off_at: "Spinta fuori alla riga {r}, posizione {c} (segnata sulla scacchiera).",
     msg_ttt_hard_hint: "A livello Difficile il computer calcola tutta la partita – il massimo che puoi ottenere è un pareggio.",
     msg_t_random_you_play: "Ha deciso il caso: giochi con {p}, livello del computer: {l}.",
     msg_t_random_you_play_mark: "Ha deciso il caso: giochi con {s}, livello del computer: {l}.",

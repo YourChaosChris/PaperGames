@@ -5394,6 +5394,7 @@ STRINGS.pl = {
     msg_mill_removed: "Młynek! Usunięto pionek.",
     msg_marble_off: "Kulka wypchnięta!",
     msg_t_marble_off_count: "Kulka wypchnięta – {p}: {n} z 6 straconych.",
+    msg_t_marble_off_at: "Wypchnięta w rzędzie {r}, pozycja {c} (zaznaczone na planszy).",
     msg_ttt_hard_hint: "Na poziomie Trudny komputer oblicza całą grę – najwięcej, co możesz osiągnąć, to remis.",
     msg_t_random_you_play: "Zdecydował los – grasz: {p}, poziom komputera: {l}.",
     msg_t_random_you_play_mark: "Zdecydował los – grasz: {s}, poziom komputera: {l}.",

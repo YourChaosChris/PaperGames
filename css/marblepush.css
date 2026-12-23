@@ -50,6 +50,12 @@
   border-color: var(--accent);
 }
 
+/* Where the last marble was pushed off (task 265): double outline, a shape not a grey. */
+.marblepush-cell-off {
+  outline: 4px double var(--text);
+  outline-offset: 2px;
+}
+
 .marblepush-cell.last-move {
   box-shadow: inset 0 0 0 2px var(--accent);
 }

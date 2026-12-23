@@ -676,6 +676,10 @@ all parts back into one log in list order. The last line is exactly
   and the table under it, scripted rolls, a blocked step, the last roll, the
   draw, the game back after a reload, a whole game against the computer,
   resign, the roll button at least 44 px, 360 and 600 px.
+- `node tests/marblepush-ui.js` - needs the server and Playwright (task 265).
+  Marble Brink: a push-off names row and position in the status line and
+  marks the cell on the board until the next move; the colour choice; no
+  sideways scroll at 360 and 600 px.
 - `node tests/linienwaechter-core.js` - no server or browser needed (task 262).
   Line Guards: the known placement counts (4, 92, 724), the line rule, and
   100 puzzles per size (`PUZZLES=n` for more): connected areas, exactly one

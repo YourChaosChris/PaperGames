@@ -343,6 +343,8 @@ function playMarblePushMove(move) {
   const newCells = MarblePushCore.moveNewCells(move);
   AppStateMarblePush.board = MarblePushCore.applyMove(AppStateMarblePush.board, mover, move);
   AppStateMarblePush.lastMove = { from: move.cells.slice(), to: newCells };
+  // The cell the pushed-off marble stood on (task 265); the board marks it until the next move.
+  if (move.capturedCount > 0) AppStateMarblePush.lastMove.off = move.enemyLine[move.enemyLine.length - 1];
   AppStateMarblePush.selected = [];
   AppStateMarblePush.moveCount++;
   AppStateMarblePush.turn = MarblePushCore.otherColor(mover);
@@ -367,6 +369,8 @@ function playMarblePushMove(move) {
     const victim = MarblePushCore.otherColor(mover);
     const lost = MarblePushCore.PIECES_PER_PLAYER - MarblePushCore.countColor(AppStateMarblePush.board, victim);
     capturedNote = " Marble pushed off – " + colorNameMarblePush(victim) + ": " + lost + " of 6 lost.";
+    const offCell = MarblePushCore.CELLS[AppStateMarblePush.lastMove.off];
+    capturedNote += " Pushed off at row " + (offCell.row + 1) + ", position " + (offCell.col + 1) + " (marked on the board).";
   }
   setStatusMarblePush("board-info", colorNameMarblePush(mover) + " played." + capturedNote + " " + colorNameMarblePush(AppStateMarblePush.turn) + " to move.");
 
@@ -567,6 +571,9 @@ function updateMarblePushBoard() {
     cellEl.classList.toggle("marblepush-cell-push", pushSet.has(i) && !isSelected);
     cellEl.classList.toggle("last-move", !!(AppStateMarblePush.lastMove &&
       (AppStateMarblePush.lastMove.from.indexOf(i) !== -1 || AppStateMarblePush.lastMove.to.indexOf(i) !== -1)));
+
+    const isOff = !!AppStateMarblePush.lastMove && AppStateMarblePush.lastMove.off === i;
+    cellEl.classList.toggle("marblepush-cell-off", isOff);
 
     const c = MarblePushCore.CELLS[i];
     let label = "Row " + (c.row + 1) + ", position " + (c.col + 1);

@@ -5393,6 +5393,7 @@ STRINGS.ja = {
     msg_mill_removed: "ミル!駒を1つ取り除きました。",
     msg_marble_off: "玉を押し出しました!",
     msg_t_marble_off_count: "玉を押し出しました – {p}：6個中{n}個を失いました。",
+    msg_t_marble_off_at: "{r}行目の{c}番目から押し出されました（盤上に印があります）。",
     msg_ttt_hard_hint: "「むずかしい」ではコンピューターがゲームを完全に読み切ります – 引き分けが最善の結果です。",
     msg_t_random_you_play: "抽選の結果、あなたは{p}、コンピューターのレベル: {l}。",
     msg_t_random_you_play_mark: "抽選の結果、あなたは{s}、コンピューターのレベル: {l}。",

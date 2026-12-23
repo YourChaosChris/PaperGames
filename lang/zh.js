@@ -5393,6 +5393,7 @@ STRINGS.zh = {
     msg_mill_removed: "成三!移除了一枚棋子。",
     msg_marble_off: "弹珠被推出!",
     msg_t_marble_off_count: "弹珠被推出——{p}：6颗中已失去{n}颗。",
+    msg_t_marble_off_at: "在第 {r} 行第 {c} 位被推出（棋盘上已标记）。",
     msg_ttt_hard_hint: "在“困难”难度下，电脑会把整局完全算尽——你最多只能打成平局。",
     msg_t_random_you_play: "随机决定：你执{p},电脑难度:{l}。",
     msg_t_random_you_play_mark: "随机决定：你执{s},电脑难度:{l}。",

@@ -5393,6 +5393,7 @@ STRINGS.fr = {
     msg_mill_removed: "Moulin ! Une pièce a été retirée.",
     msg_marble_off: "Bille éjectée !",
     msg_t_marble_off_count: "Bille éjectée – {p} : {n} sur 6 perdues.",
+    msg_t_marble_off_at: "Éjectée à la rangée {r}, position {c} (marquée sur le plateau).",
     msg_ttt_hard_hint: "En Difficile, l'ordinateur calcule toute la partie – le mieux que vous puissiez obtenir est un match nul.",
     msg_t_random_you_play: "Le hasard a décidé : vous jouez {p}, niveau de l'ordinateur : {l}.",
     msg_t_random_you_play_mark: "Le hasard a décidé : vous jouez {s}, niveau de l'ordinateur : {l}.",

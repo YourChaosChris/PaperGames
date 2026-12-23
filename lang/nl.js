@@ -5393,6 +5393,7 @@ STRINGS.nl = {
     msg_mill_removed: "Molen! Er is een stuk weggenomen.",
     msg_marble_off: "Knikker eraf geduwd!",
     msg_t_marble_off_count: "Knikker eraf geduwd – {p}: {n} van 6 verloren.",
+    msg_t_marble_off_at: "Eraf geduwd bij rij {r}, plaats {c} (op het bord aangegeven).",
     msg_ttt_hard_hint: "Op Moeilijk rekent de computer het hele spel door – meer dan gelijkspel zit er niet in.",
     msg_t_random_you_play: "Het toeval heeft beslist: jij speelt {p}, computerniveau: {l}.",
     msg_t_random_you_play_mark: "Het toeval heeft beslist: jij speelt {s}, computerniveau: {l}.",

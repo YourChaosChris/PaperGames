@@ -5393,6 +5393,7 @@ STRINGS.es = {
     msg_mill_removed: "¡Molino! Se ha retirado una pieza.",
     msg_marble_off: "¡Canica expulsada!",
     msg_t_marble_off_count: "Canica expulsada – {p}: {n} de 6 perdidas.",
+    msg_t_marble_off_at: "Expulsada en la fila {r}, posición {c} (marcada en el tablero).",
     msg_ttt_hard_hint: "En Difícil, el ordenador calcula la partida entera – lo máximo que puedes conseguir es un empate.",
     msg_t_random_you_play: "Lo ha decidido el azar: juegas con {p}, nivel del ordenador: {l}.",
     msg_t_random_you_play_mark: "Lo ha decidido el azar: juegas con {s}, nivel del ordenador: {l}.",
