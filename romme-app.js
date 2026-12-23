@@ -170,6 +170,7 @@ function initRommeApp() {
   document.getElementById("romme-choice-low").addEventListener("click", () => onJokerEndRomme("low"));
   document.getElementById("romme-choice-high").addEventListener("click", () => onJokerEndRomme("high"));
   document.getElementById("romme-knock-button").addEventListener("click", onKnockRomme);
+  document.getElementById("romme-hand-switch").addEventListener("click", () => humanMoveRomme({ type: "handRule", on: !AppStateRomme.state.handRule }));
   document.getElementById("romme-sort-button").addEventListener("click", () => {
     setSortRomme(getSortRomme() === "rank" ? "suit" : "rank");
     renderRomme();
@@ -364,6 +365,7 @@ function describeRomme(before, after, move) {
     return you ? "You put the " + cardLabelRomme(ev.card) + " back and draw the " + card + "."
       : who + " puts the " + cardLabelRomme(ev.card) + " back and draws the " + card + ".";
   }
+  if (move.type === "handRule") return after.handRule ? "Hand-Rommé for this round: lay out everything at once only, the penalty points count double." : "Hand-Rommé is off again for this round.";
   if (move.type === "knockGive") return isYouRomme(ev.knocker) ? "You get the card." : playerNameRomme(ev.knocker) + " gets the card.";
   if (move.type === "takeDiscard" && ev.knocked && !isYouRomme(before.turn)) return who + " keeps the card, you do not get it.";
   if (move.type === "confirmOpen" && ev.type === "handOut") {
@@ -798,6 +800,14 @@ function renderRomme() {
     I18n.setAria(discard, "Discard pile " + cardLabelRomme(top));
   } else {
     I18n.setAria(discard, "Discard pile empty");
+  }
+  // Task 266: Hand-Rommé as a switch for this round, until somebody lays out.
+  const handSwitchable = myTurn && RommeCore.canSwitchHand(s);
+  document.getElementById("romme-hand-row").classList.toggle("hidden", !handSwitchable);
+  if (handSwitchable) {
+    const hb = document.getElementById("romme-hand-switch");
+    I18n.setKey(hb, s.handRule ? "romme_hand_switch_off" : "romme_hand_switch_on");
+    hb.setAttribute("aria-pressed", s.handRule ? "true" : "false");
   }
   // Knocking: "Knock on the 7♥" while the human may knock.
   const knockBtn = document.getElementById("romme-knock-button");

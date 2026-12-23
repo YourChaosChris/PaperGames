@@ -17,7 +17,7 @@
 // States are set up directly (AppStateRomme.busy blocks the computer's
 // timer). No page error, nothing scrolls sideways.
 const { chromium } = require("playwright");
-const BASE = process.env.BASE_URL || "http://localhost:8000/";
+const BASE = process.env.BASE_URL || process.argv[2] || "http://localhost:8000/";
 const fails = [];
 const check = (name, ok) => { if (!ok) fails.push(name); };
 
@@ -310,6 +310,41 @@ const overflow = (page) => page.evaluate(() => document.documentElement.scrollWi
     check(w + "263: triangles are back after deselecting", (await takeable()) === 5);
     check(w + "263: message fits the width", await page.evaluate(() => { const b = document.getElementById("board-info").getBoundingClientRect(); return b.left >= 0 && b.right <= innerWidth; }));
     check(w + "263: no sideways scroll", (await overflow(page)) <= 0);
+    // Task 266: Hand-Rommé as a switch in the round (nobody has laid out yet).
+    await setState(page, { players: 2, dealer: 1 }, `
+      s.players[0].hand = [card(7, "S"), card(7, "H"), card(7, "D"), card(2, "C")];
+      s.turn = 0; s.phase = "draw"; s.firstTurn = false;`);
+    const swOn = lang === "de" ? "Hand-Rommé in dieser Runde" : "Hand-Rommé this round";
+    const swOff = lang === "de" ? "Hand-Rommé an – ausschalten" : "Hand-Rommé on – switch off";
+    check(w + "266: switch shown on my turn: " + await text(page, "#romme-hand-switch"), (await visible(page, "#romme-hand-switch")) && (await text(page, "#romme-hand-switch")) === swOn);
+    check(w + "266: switch is at least 44 px high", await page.evaluate(() => document.getElementById("romme-hand-switch").getBoundingClientRect().height >= 44));
+    await page.click("#romme-hand-switch");
+    check(w + "266: switched on, label changes: " + await text(page, "#romme-hand-switch"), (await text(page, "#romme-hand-switch")) === swOff && await page.evaluate(() => AppStateRomme.state.handRule && !AppStateRomme.state.handHouse));
+    check(w + "266: status says so: " + await text(page, "#board-info"), /Hand-Rommé/.test(await text(page, "#board-info")));
+    await page.click("#romme-hand-switch");
+    check(w + "266: switched off again", await page.evaluate(() => !AppStateRomme.state.handRule));
+    // Locked once somebody has laid out; the house rule from the start has no switch.
+    await setState(page, { players: 2, dealer: 1 }, `
+      s.players[0].hand = [card(7, "S"), card(2, "C")]; s.players[1].opened = true;
+      s.turn = 0; s.phase = "play"; s.firstTurn = false;`);
+    check(w + "266: no switch after a first meld of the opponent", !(await visible(page, "#romme-hand-switch")));
+    await setState(page, { players: 2, dealer: 1, handRule: true }, `s.turn = 0; s.phase = "draw"; s.firstTurn = false;`);
+    check(w + "266: no switch with the house rule", !(await visible(page, "#romme-hand-switch")));
+    check(w + "266: no sideways scroll", (await overflow(page)) <= 0);
+    // Task 266: Kirsten's Q♠ case on the page: take it from four queens, lay it out with a queen and a joker.
+    await setState(page, { players: 2, dealer: 1, takeRule: true }, `
+      const queens = C.buildMeld([card(12, "S"), card(12, "H"), card(12, "D"), card(12, "C")]); queens.owner = 1;
+      s.players[0].hand = [card(12, "D"), joker(), card(9, "C")];
+      s.players[0].opened = true; s.players[1].opened = true;
+      s.melds = [queens]; s.turn = 0; s.phase = "play"; s.firstTurn = false;
+      window.__qs = queens.entries.find((e) => e.suit === "S").card.id;`);
+    const qs = await page.evaluate(() => window.__qs);
+    await page.locator("#romme-table button.romme-takeable").first().click();
+    check(w + "266: a queen was taken", await page.evaluate(() => AppStateRomme.state.takenIds.length === 1));
+    const hids = await page.evaluate(() => AppStateRomme.state.players[0].hand.filter((c) => c.joker || c.rank === 12).map((c) => c.id));
+    for (const id of hids) await tapCard(page, id);
+    await page.click("#romme-meld-button");
+    check(w + "266: queen + queen + joker laid out as a new set", await page.evaluate(() => AppStateRomme.state.melds.length === 2 && AppStateRomme.state.takenIds.length === 0));
     await ctx.close();
   }
   await browser.close();

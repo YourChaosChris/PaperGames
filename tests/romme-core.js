@@ -403,6 +403,71 @@ function knockState(extra) {
   t = apply(t, { type: "discard", id: king.id }, "154: discard allowed afterwards");
 }
 
+// ---- Task 266: Hand-Rommé as a switch for one round -------------------------
+{
+  let s = C.createInitialState({ players: 2, dealer: 1, rng: rng(7) });
+  ok(!s.handRule && !s.handHouse && C.canSwitchHand(s), "266: round switch offered at the start");
+  s = apply(s, { type: "handRule", on: true }, "266: switch Hand-Rommé on");
+  ok(s.handRule && !s.handHouse && s.lastEvent.type === "handSwitch", "266: on for this round only");
+  s = apply(s, { type: "handRule", on: false }, "266: switch off again");
+  ok(!s.handRule, "266: off again");
+  s = apply(s, { type: "handRule", on: true }, "266: on");
+  // After a draw the switch is still possible; after a staged meld it is locked.
+  const hand = s.players[s.turn].hand;
+  const mv = (() => { for (let a = 0; a < hand.length; a++) for (let b = a + 1; b < hand.length; b++) for (let c = b + 1; c < hand.length; c++) if (C.buildMeld([hand[a], hand[b], hand[c]])) return [hand[a].id, hand[b].id, hand[c].id]; return null; })();
+  if (mv) {
+    const t = apply(s, { type: "meld", ids: mv }, "266: stage a meld");
+    const r = C.applyMove(t, { type: "handRule", on: false });
+    ok(!r.ok && r.reason === "hand-switch-locked", "266: locked once a meld is staged: " + r.reason);
+  }
+  // A house rule from the start can't be switched off, and the round switch does not carry over.
+  const h = C.createInitialState({ players: 2, dealer: 1, handRule: true, rng: rng(3) });
+  ok(h.handRule && h.handHouse && !C.canSwitchHand(h) && !C.applyMove(h, { type: "handRule", on: false }).ok, "266: house rule can't be switched");
+  const over = Object.assign(C.clone(s), { over: true, winner: 0 });
+  const nx = C.nextRound(over, rng(5));
+  ok(!nx.handRule && !nx.handHouse, "266: the switch does not carry into the next round");
+  const nh = C.nextRound(Object.assign(C.clone(h), { over: true, winner: 0 }), rng(5));
+  ok(nh.handRule && nh.handHouse, "266: the house rule stays for the whole game");
+  // An old game (no handHouse) with Hand-Rommé on: still the house rule.
+  const old = C.clone(h); delete old.handHouse;
+  ok(!C.canSwitchHand(old) && C.nextRound(Object.assign(old, { over: true }), rng(5)).handRule, "266: old save keeps its Hand-Rommé");
+  // Lay out everything after the switch: the penalties count double (computer games below also run with it).
+  for (let g = 0; g < 30; g++) {
+    let st = C.createInitialState({ players: 2, dealer: g % 2, rng: rng(100 + g) });
+    st = C.applyMove(st, { type: "handRule", on: true }).state;
+    let n = 0;
+    while (!st.over && n++ < 3000) {
+      const m = AI.chooseMove(st, 2);
+      const r = C.applyMove(st, m);
+      if (!r.ok) { ok(false, "266: computer move refused in a switched round: " + JSON.stringify(m) + " " + r.reason); break; }
+      st = r.state;
+    }
+    ok(st.over, "266: a switched round ends (game " + g + ")");
+  }
+}
+
+// ---- Task 266: Kirsten's Pik-Dame case ------------------------------------
+{
+  // House rule "take": Q♠ out of a set of four queens, laid out again with
+  // another queen from the hand and a joker from the hand as a new set.
+  const queens = C.buildMeld([card(12, "S"), card(12, "H"), card(12, "D"), card(12, "C")]);
+  queens.owner = 1;
+  const qD = card(12, "D"), jok = { id: 9100, joker: true }, nine = card(9, "C");
+  let s = playState([qD, jok, nine], [queens], { takeRule: true });
+  const qS = queens.entries.find((e) => e.suit === "S").card;
+  s = apply(s, { type: "take", meld: 0, id: qS.id }, "266: take Q♠");
+  s = apply(s, { type: "meld", ids: [qS.id, qD.id, jok.id] }, "266: Q♠ + Q♦ + joker as a new set");
+  ok(!s.takenIds.length && s.melds.length === 2, "266: taken card laid out, three queens stay");
+  apply(s, { type: "discard", id: nine.id }, "266: discard after the new set");
+  // Set of THREE queens plus a joker (four cards): Q♠ may go too, the joker stays with two naturals.
+  const withJ = C.buildMeld([card(12, "S"), card(12, "H"), card(12, "D"), { id: 9101, joker: true }]);
+  withJ.owner = 1;
+  let t = playState([card(12, "C"), { id: 9102, joker: true }, nine], [withJ], { takeRule: true });
+  const q2 = withJ.entries.find((e) => e.suit === "S").card;
+  t = apply(t, { type: "take", meld: 0, id: q2.id }, "266: take Q♠ from queens + joker");
+  t = apply(t, { type: "meld", ids: [q2.id, t.players[0].hand.find((c) => c.rank === 12 && c.suit === "C").id, 9102] }, "266: Q♠ + Q♣ + hand joker");
+}
+
 // ---- Computer games with every option ------------------------------------
 const OPTIONS = [
   {},

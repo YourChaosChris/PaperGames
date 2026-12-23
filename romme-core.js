@@ -329,6 +329,7 @@ const RommeCore = (function () {
       splitRule: !!o.splitRule,
       jokerLayoffRule: !!o.jokerLayoffRule,
       handRule: !!o.handRule,
+      handHouse: !!o.handRule,
       knockRule: !!o.knockRule && n >= 3,
       scores: new Array(n).fill(0),
       round: 0,
@@ -354,6 +355,7 @@ const RommeCore = (function () {
       splitRule: !!base.splitRule,
       jokerLayoffRule: !!base.jokerLayoffRule,
       handRule: !!base.handRule,
+      handHouse: !!base.handHouse,   // Hand-Rommé chosen at the start: the whole game; else a round switch (task 266)
       knockRule: !!base.knockRule && n >= 3,
       scores: base.scores.slice(),
       round: base.round + 1,
@@ -382,8 +384,11 @@ const RommeCore = (function () {
     };
   }
 
+  // A game saved before task 266 has no handHouse: its handRule was the house rule.
+  function handHouseOf(s) { return s.handHouse === undefined ? !!s.handRule : !!s.handHouse; }
+
   function nextRound(s, rng) {
-    return startRound({ n: s.n, threshold: s.threshold, rounds: s.rounds || 1, takeRule: !!s.takeRule, discardRule: !!s.discardRule, splitRule: !!s.splitRule, jokerLayoffRule: !!s.jokerLayoffRule, handRule: !!s.handRule, knockRule: !!s.knockRule, scores: s.scores,
+    return startRound({ n: s.n, threshold: s.threshold, rounds: s.rounds || 1, takeRule: !!s.takeRule, discardRule: !!s.discardRule, splitRule: !!s.splitRule, jokerLayoffRule: !!s.jokerLayoffRule, handRule: handHouseOf(s), handHouse: handHouseOf(s), knockRule: !!s.knockRule, scores: s.scores,
       round: s.round, dealer: (s.dealer + 1) % s.n }, rng);
   }
 
@@ -447,6 +452,17 @@ const RommeCore = (function () {
     const out = [];
     s.melds.forEach((m, mi) => m.entries.forEach((e, ei) => { if (canTakeFrom(m, ei)) out.push({ meld: mi, id: e.card.id }); }));
     return out;
+  }
+
+  // Task 266: may the player to move switch Hand-Rommé for this round? Not
+  // when it is a house rule of the whole game, and only before anybody has
+  // laid out, staged, taken or swapped anything (a drawn card is fine).
+  function canSwitchHand(s) {
+    if (s.over || handHouseOf(s)) return false;
+    if (s.phase !== "draw" && s.phase !== "play") return false;
+    if (s.players.some((p) => p.opened) || s.melds.length || s.pending.length) return false;
+    if ((s.takenIds && s.takenIds.length) || s.pendingJoker !== null || discardCardOpen(s)) return false;
+    return true;
   }
 
   function topDiscard(s) { return s.discard.length ? s.discard[s.discard.length - 1] : null; }
@@ -532,6 +548,15 @@ const RommeCore = (function () {
     const s = clone(state);
     const p = s.turn;
     const pl = s.players[p];
+
+    if (move.type === "handRule") {
+      // Task 266: the player to move switches Hand-Rommé on or off for this
+      // round, as long as nobody has laid out or staged anything.
+      if (!canSwitchHand(s)) return { ok: false, state, reason: "hand-switch-locked" };
+      s.handRule = !!move.on;
+      s.lastEvent = { type: "handSwitch", player: p, on: s.handRule };
+      return { ok: true, state: s };
+    }
 
     if (move.type === "knock") {
       // Knocking: someone other than the player to move knocks on the discard.
@@ -807,7 +832,7 @@ const RommeCore = (function () {
 
   return {
     SUITS, JOKERS, THRESHOLDS, DEFAULT_THRESHOLD, ROUND_CHOICES, MAX_RESHUFFLES, makeDeck, handValue, entryValue, meldValue, buildMeld,
-    extendMeld, jokerEnds, runJokerChoices, endJokers, canKnock, jokerSlotFor, jokerUsable, jokerFitsTable, createInitialState, nextRound, matchResult, canTakeFrom, takeOptions, splitIndex, discardCardOpen, topDiscard, pendingValue,
+    extendMeld, jokerEnds, runJokerChoices, endJokers, canKnock, jokerSlotFor, jokerUsable, jokerFitsTable, createInitialState, nextRound, matchResult, canTakeFrom, takeOptions, canSwitchHand, splitIndex, discardCardOpen, topDiscard, pendingValue,
     applyMove, cardCount, clone
   };
 })();
