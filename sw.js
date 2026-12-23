@@ -2071,7 +2071,7 @@ const FILE_HASHES = {
   "zahlenfaden-rules.html": "f0804b90",
   "zahlenfaden-history.html": "9f9350be",
   "zahlenfaden-core.js": "3f6a7c02",
-  "zahlenfaden-app.js": "33af961b",
+  "zahlenfaden-app.js": "9d130082",
   "irrgarten.html": "72506390",
   "irrgarten-rules.html": "136f8501",
   "irrgarten-history.html": "40cfeaa4",

@@ -156,7 +156,7 @@ function drawZF() {
   if (!s.solved) html += '<circle cx="' + x(end) + '" cy="' + y(end) + '" r="3.6" fill="#fff" stroke="#141413" stroke-width="1.2"/>';
   s.marks.forEach((c, i) => {
     html += '<circle cx="' + x(c) + '" cy="' + y(c) + '" r="3.2" fill="#141413"/>' +
-      '<text x="' + x(c) + '" y="' + (y(c) + 1.5) + '" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="4" fill="#fff">' + (i + 1) + "</text>";
+      '<text transform="scale(0.1)" x="' + x(c) * 10 + '" y="' + (y(c) + 1.5) * 10 + '" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="40" fill="#fff">' + (i + 1) + "</text>";
   });
   const h = AppStateZF.hint;
   if (h && !s.solved) html += '<rect class="zf-hint" x="' + (x(h.cell) - 4.2) + '" y="' + (y(h.cell) - 4.2) + '" width="8.4" height="8.4" fill="none" stroke="#141413" stroke-width="0.9" stroke-dasharray="2 1.2"/>';
