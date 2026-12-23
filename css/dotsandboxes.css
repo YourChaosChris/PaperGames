@@ -105,6 +105,18 @@
   background: repeating-linear-gradient(to bottom, var(--border) 0, var(--border) 6px, transparent 6px, transparent 12px);
 }
 
+/* Preset lines (task 269): thicker, with a white dot in the middle - a shape,
+   so they differ from drawn lines on e-ink as well. */
+.dab-line-preset .dab-line-bar-h {
+  height: 40%;
+  background: radial-gradient(circle at center, #fff 0, #fff 3px, var(--border) 3.5px);
+}
+
+.dab-line-preset .dab-line-bar-v {
+  width: 40%;
+  background: radial-gradient(circle at center, #fff 0, #fff 3px, var(--border) 3.5px);
+}
+
 .dab-line:not(:disabled):hover .dab-line-bar {
   opacity: 0.7;
 }

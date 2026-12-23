@@ -26,6 +26,8 @@ Object.assign(STRINGS.zh, {
     dotsandboxes_history_spread_p1: "在英语国家，这款游戏渐渐被简单地称为「Dots and Boxes」，这也是如今大多数玩家所熟知的名字，尽管其有据可查的历史可以追溯到19世纪卢卡斯的法语记述。",
     dotsandboxes_history_modern_title: "组合博弈论中的严肃课题",
     dotsandboxes_history_modern_p1: "尽管规则简单，点格棋的策略却出人意料地深奥，因而成为组合博弈论中备受青睐的研究案例。数学家埃尔文·伯利坎普与约翰·康威、理查德·盖伊在其里程碑式的著作《Winning Ways for Your Mathematical Plays》中，正式分析了这款游戏的残局，包括「双重交叉策略」(double-cross)与「长链法则」：即熟练的玩家会在一条链的末尾主动牺牲几个方格，以掌握谁将被迫打开下一条链的主动权。",
-    dotsandboxes_history_modern_p2: "伯利坎普后来还写了一整本专门讨论这款游戏的书，《The Dots and Boxes Game: Sophisticated Child's Play》，详细说明了一款简单到孩子一分钟就能学会的游戏，背后竟隐藏着如此深厚的策略。"
+    dotsandboxes_history_modern_p2: "伯利坎普后来还写了一整本专门讨论这款游戏的书，《The Dots and Boxes Game: Sophisticated Child's Play》，详细说明了一款简单到孩子一分钟就能学会的游戏，背后竟隐藏着如此深厚的策略。",
+    dotsandboxes_term_preset: "预设线条（可选）",
+    dotsandboxes_rules_preset: "在“预设线条”中，你可以让棋盘上一开始就有少量或大量线条，每局位置都不同。这些线条画得更粗并带白点，不属于任何人，算作已画的线。没有格子一开始就超过两条边。选“无”就是普通游戏。",
 });
 I18n.markTextLoaded("zh");

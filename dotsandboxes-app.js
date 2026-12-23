@@ -157,7 +157,9 @@ function initDotsAndBoxesApp() {
 
   function startNewGame(mode, humanPlayer, level) {
     AppStateDotsAndBoxes.mode = mode;
-    AppStateDotsAndBoxes.state = DotsAndBoxesCore.createInitialState(chosenDots());
+    const presetSel = document.getElementById("dotsandboxes-preset-inline");
+    const presetLevel = presetSel && DotsAndBoxesCore.PRESET_SHARE[presetSel.value] ? presetSel.value : "";
+    AppStateDotsAndBoxes.state = DotsAndBoxesCore.createInitialState(chosenDots(), presetLevel ? { level: presetLevel, seed: Math.floor(Math.random() * 2147483647) } : null);
     AppStateDotsAndBoxes.humanPlayer = humanPlayer;
     AppStateDotsAndBoxes.aiLevel = level;
     AppStateDotsAndBoxes.gameOver = false;
@@ -238,6 +240,8 @@ function initDotsAndBoxesApp() {
     AppStateDotsAndBoxes.state.dots = DotsAndBoxesCore.dotsOf(savedGame.state);
     const sizeSel = document.getElementById("dotsandboxes-size-inline");
     if (sizeSel) sizeSel.value = String(AppStateDotsAndBoxes.state.dots);
+    const presetSelSaved = document.getElementById("dotsandboxes-preset-inline");
+    if (presetSelSaved) presetSelSaved.value = AppStateDotsAndBoxes.state.preset ? AppStateDotsAndBoxes.state.preset.level : "";
     AppStateDotsAndBoxes.humanPlayer = savedGame.humanPlayer;
     AppStateDotsAndBoxes.aiLevel = savedGame.aiLevel;
     AppStateDotsAndBoxes.moveCount = savedGame.moveCount;
@@ -580,12 +584,13 @@ function updateDotsAndBoxesBoard() {
     // Who drew it, told apart by shape: solid for Player 1, dotted for 2.
     btn.classList.toggle("dab-line-p1", owner === "1");
     btn.classList.toggle("dab-line-p2", owner === "2");
+    btn.classList.toggle("dab-line-preset", owner === "0");
     btn.classList.toggle("dab-line-last", !!lm && lm.type === type && lm.r === r && lm.c === c);
     btn.disabled = !!owner || !canAct;
 
     const orientation = type === "h" ? "Horizontal" : "Vertical";
     let label = orientation + " line, row " + (r + 1) + ", column " + (c + 1);
-    label += owner ? ", drawn by " + playerNameDotsAndBoxes(owner) : ", empty";
+    label += owner === "0" ? ", preset line" : owner ? ", drawn by " + playerNameDotsAndBoxes(owner) : ", empty";
     I18n.setAria(btn, label);
   });
 

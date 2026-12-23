@@ -26,6 +26,8 @@ Object.assign(STRINGS.en, {
     dotsandboxes_history_spread_p1: "In English-speaking countries the game came to be known simply as Dots and Boxes (also Dots and Squares, or Boxes), the name most players today would recognize, even though its documented history stretches back to Lucas's 19th-century French description.",
     dotsandboxes_history_modern_title: "A Serious Subject in Game Theory",
     dotsandboxes_history_modern_p1: "Despite its simplicity, Dots and Boxes turned out to have surprisingly deep strategy, and it became a favorite case study in combinatorial game theory. Mathematician Elwyn Berlekamp - together with John Conway and Richard Guy in their landmark book \"Winning Ways for Your Mathematical Plays\" - formally analyzed the game's endgame, including the \"double-cross strategy\" and the \"long chain rule\": the idea that a skilled player deliberately sacrifices a couple of boxes at the end of a chain to keep control of who is forced to open the next one.",
-    dotsandboxes_history_modern_p2: "Berlekamp later wrote an entire book devoted to the game, \"The Dots and Boxes Game: Sophisticated Child's Play\", laying out just how much strategic depth hides behind a game simple enough for children to learn in a minute."
+    dotsandboxes_history_modern_p2: "Berlekamp later wrote an entire book devoted to the game, \"The Dots and Boxes Game: Sophisticated Child's Play\", laying out just how much strategic depth hides behind a game simple enough for children to learn in a minute.",
+    dotsandboxes_term_preset: "Preset lines (optional)",
+    dotsandboxes_rules_preset: "Under \"Preset lines\" you can start with a few or many lines already on the board, in a new place every game. They are drawn thicker with a white dot, belong to nobody and count as drawn lines. No box starts with more than two sides. With \"None\" the game is the normal one.",
 });
 I18n.markTextLoaded("en");

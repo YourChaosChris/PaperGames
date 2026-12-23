@@ -26,6 +26,8 @@ Object.assign(STRINGS.nl, {
     dotsandboxes_history_spread_p1: "In Engelstalige landen werd het spel simpelweg bekend als „Dots and Boxes”, de naam die de meeste spelers vandaag zouden herkennen, ook al gaat de gedocumenteerde geschiedenis terug tot Lucas' 19e-eeuwse Franse beschrijving.",
     dotsandboxes_history_modern_title: "Een serieus onderwerp in de speltheorie",
     dotsandboxes_history_modern_p1: "Ondanks zijn eenvoud bleek Stippen en Vakjes verrassend diepgaande strategie te bevatten en werd het een geliefde casestudy in de combinatorische speltheorie. Wiskundige Elwyn Berlekamp analyseerde - samen met John Conway en Richard Guy in hun toonaangevende boek „Winning Ways for Your Mathematical Plays” - formeel het eindspel, inclusief de „double-cross-strategie” en de „lange-ketenregel”: het idee dat een ervaren speler aan het einde van een keten bewust een paar vakjes opoffert om de controle te houden over wie de volgende keten moet openen.",
-    dotsandboxes_history_modern_p2: "Berlekamp schreef later een heel boek over het spel, „The Dots and Boxes Game: Sophisticated Child's Play”, waarin hij uiteenzet hoeveel strategische diepgang schuilgaat achter een spel dat eenvoudig genoeg is voor kinderen om in een minuut te leren."
+    dotsandboxes_history_modern_p2: "Berlekamp schreef later een heel boek over het spel, „The Dots and Boxes Game: Sophisticated Child's Play”, waarin hij uiteenzet hoeveel strategische diepgang schuilgaat achter een spel dat eenvoudig genoeg is voor kinderen om in een minuut te leren.",
+    dotsandboxes_term_preset: "Voorgetekende lijnen (optioneel)",
+    dotsandboxes_rules_preset: "Onder „Voorgetekende lijnen” begin je met enkele of veel lijnen die al op het bord staan, elk spel op een andere plek. Ze zijn dikker getekend met een witte stip, horen bij niemand en tellen als getrokken lijnen. Geen vakje begint met meer dan twee zijden. Met „Geen” is het het normale spel.",
 });
 I18n.markTextLoaded("nl");

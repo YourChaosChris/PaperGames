@@ -57,9 +57,26 @@ const DotsAndBoxesCore = (function () {
     return d * (d - 1) * 2;
   }
 
-  function createInitialState(dots) {
+  // Task 269: optional preset lines, "few" or "many" of all lines, drawn at
+  // the start by nobody (owner "0") and placed from a seed (kept in the state
+  // as `preset`, so the board is the same after a reload). Never a box with
+  // more than 2 sides. No preset = the normal game.
+  const PRESET_SHARE = { few: 0.12, many: 0.28 };
+
+  function seededRandom(seed) {
+    let a = seed >>> 0;
+    return function () {
+      a = (a + 0x6D2B79F5) >>> 0;
+      let t = a;
+      t = Math.imul(t ^ (t >>> 15), t | 1);
+      t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+
+  function createInitialState(dots, preset) {
     const d = SIZES.indexOf(dots) !== -1 ? dots : DEFAULT_DOTS;
-    return {
+    const state = {
       dots: d,
       hLines: makeGrid(d, d - 1, null),
       vLines: makeGrid(d - 1, d, null),
@@ -70,9 +87,29 @@ const DotsAndBoxesCore = (function () {
       gameOver: false,
       winner: null
     };
+    if (preset && PRESET_SHARE[preset.level]) {
+      const rnd = seededRandom(preset.seed | 0);
+      const all = [];
+      for (let r = 0; r < d; r++) for (let c = 0; c < d - 1; c++) all.push({ type: "h", r, c });
+      for (let r = 0; r < d - 1; r++) for (let c = 0; c < d; c++) all.push({ type: "v", r, c });
+      for (let i = all.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); const t = all[i]; all[i] = all[j]; all[j] = t; }
+      const want = Math.round(all.length * PRESET_SHARE[preset.level]);
+      for (let i = 0; i < all.length && state.linesDrawn < want; i++) {
+        const m = all[i];
+        if (adjacentBoxes(m, state).some(([br, bc]) => boxSidesDrawn(state, br, bc) >= 2)) continue;
+        if (m.type === "h") state.hLines[m.r][m.c] = "0"; else state.vLines[m.r][m.c] = "0";
+        state.linesDrawn++;
+      }
+      state.preset = { level: preset.level, seed: preset.seed | 0 };
+    }
+    return state;
   }
 
   function cloneState(state) {
+    return Object.assign(cloneBase(state), state.preset ? { preset: { level: state.preset.level, seed: state.preset.seed } } : {});
+  }
+
+  function cloneBase(state) {
     return {
       dots: dotsOf(state),
       hLines: state.hLines.map((row) => row.slice()),
@@ -224,6 +261,7 @@ const DotsAndBoxesCore = (function () {
 
   return {
     SIZES,
+    PRESET_SHARE,
     DEFAULT_DOTS,
     dotsOf,
     totalLines,

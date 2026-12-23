@@ -26,6 +26,8 @@ Object.assign(STRINGS.pl, {
     dotsandboxes_history_spread_p1: "W krajach anglojęzycznych gra stała się znana po prostu jako „Dots and Boxes” - nazwa, którą rozpozna dziś większość graczy, choć jej udokumentowana historia sięga XIX-wiecznego, francuskiego opisu Lucasa.",
     dotsandboxes_history_modern_title: "Poważny temat teorii gier",
     dotsandboxes_history_modern_p1: "Mimo swojej prostoty Kropki i Kwadraciki okazały się mieć zaskakująco głęboką strategię i stały się ulubionym studium przypadku w kombinatorycznej teorii gier. Matematyk Elwyn Berlekamp - wraz z Johnem Conwayem i Richardem Guyem w przełomowej książce „Winning Ways for Your Mathematical Plays” - formalnie przeanalizował końcówkę tej gry, w tym „strategię podwójnego krzyżyka” (double-cross) oraz „regułę długich łańcuchów”: ideę, że doświadczony gracz celowo poświęca kilka kwadracików na końcu łańcucha, aby zachować kontrolę nad tym, kto będzie zmuszony otworzyć kolejny.",
-    dotsandboxes_history_modern_p2: "Berlekamp napisał później całą książkę poświęconą tej grze, „The Dots and Boxes Game: Sophisticated Child's Play”, pokazując, jak wiele strategicznej głębi kryje się za grą na tyle prostą, że dziecko nauczy się jej w minutę."
+    dotsandboxes_history_modern_p2: "Berlekamp napisał później całą książkę poświęconą tej grze, „The Dots and Boxes Game: Sophisticated Child's Play”, pokazując, jak wiele strategicznej głębi kryje się za grą na tyle prostą, że dziecko nauczy się jej w minutę.",
+    dotsandboxes_term_preset: "Linie na starcie (opcjonalnie)",
+    dotsandboxes_rules_preset: "W „Linie na starcie” możesz zacząć z kilkoma lub wieloma liniami już na planszy, za każdym razem w innym miejscu. Są grubsze, z białą kropką, nie należą do nikogo i liczą się jak narysowane linie. Żadne pole nie zaczyna z więcej niż dwoma bokami. Przy „Brak” gra jest zwykła.",
 });
 I18n.markTextLoaded("pl");

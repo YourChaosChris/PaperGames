@@ -110,6 +110,7 @@
 12 wuerfelspur-ui.js
 10 marblepush-ui.js
 6 backgammon-variants.js
+10 dotsandboxes-preset.js
 12 backgammon-variants-ui.js
 2 linienwaechter-core.js
 10 linienwaechter-ui.js

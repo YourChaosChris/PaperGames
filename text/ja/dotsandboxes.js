@@ -26,6 +26,8 @@ Object.assign(STRINGS.ja, {
     dotsandboxes_history_spread_p1: "英語圏では、このゲームは単に「Dots and Boxes」として知られるようになりました。これは今日の多くのプレイヤーが知っている名前ですが、その記録に残る歴史は19世紀のリュカによるフランス語の記述にまでさかのぼります。",
     dotsandboxes_history_modern_title: "ゲーム理論における真剣な研究対象",
     dotsandboxes_history_modern_p1: "そのシンプルさにもかかわらず、点と箱には驚くほど奥深い戦略があることが分かり、組合せゲーム理論のお気に入りの研究対象となりました。数学者エルウィン・バーレカンプは、ジョン・コンウェイやリチャード・ガイとともに執筆した画期的な著作『Winning Ways for Your Mathematical Plays』の中で、この終盤戦を正式に分析し、「ダブルクロス戦略」や「ロングチェーン・ルール」を示しました。これは、熟練したプレイヤーが連鎖の最後でわざといくつかの箱を犠牲にし、次の連鎖を開かざるを得ない相手を決める主導権を保つという考え方です。",
-    dotsandboxes_history_modern_p2: "バーレカンプは後に、このゲームだけを扱った一冊の本『The Dots and Boxes Game: Sophisticated Child's Play』を著し、子どもでも1分で覚えられるほど単純なゲームの裏に、いかに多くの戦略的な奥深さが隠れているかを説明しました。"
+    dotsandboxes_history_modern_p2: "バーレカンプは後に、このゲームだけを扱った一冊の本『The Dots and Boxes Game: Sophisticated Child's Play』を著し、子どもでも1分で覚えられるほど単純なゲームの裏に、いかに多くの戦略的な奥深さが隠れているかを説明しました。",
+    dotsandboxes_term_preset: "最初の線（オプション）",
+    dotsandboxes_rules_preset: "「最初の線」で、盤にあらかじめ引かれた線を少なめか多めにして始められます。位置は毎回変わります。線は太く、白い点が付いていて、誰のものでもなく、引かれた線として数えます。最初から3辺以上そろったマスはありません。「なし」なら通常のゲームです。",
 });
 I18n.markTextLoaded("ja");

@@ -688,6 +688,12 @@ all parts back into one log in list order. The last line is exactly
 - `node tests/backgammon-variants-ui.js` - needs the server and Playwright.
   The "Version" choice, round points, set at 31 / 3, "Next round", reload
   between rounds, the pinned checker, 360 and 600 px.
+- `node tests/dotsandboxes-preset.js [GAMES]` - needs the server and Playwright
+  for the browser part (`BASE_URL`; without it only the core runs). Task 269:
+  the normal game is unchanged, preset lines (few / many) never give a box more
+  than 2 sides, the seed gives the same board, GAMES (default 100) computer
+  games with presets end; in the browser the lines are drawn thicker with a
+  dot, the board is the same after a reload, 360 and 600 px.
 - `node tests/linienwaechter-core.js` - no server or browser needed (task 262).
   Line Guards: the known placement counts (4, 92, 724), the line rule, and
   100 puzzles per size (`PUZZLES=n` for more): connected areas, exactly one
