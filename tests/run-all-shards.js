@@ -93,6 +93,27 @@ check(r.lines.filter((l) => l === "always fails").length === 2, "retry: always.j
 r = runList(["1 ok.js", "1 once.js " + marker + "-alone"], { ALONE_TESTS: "once.js" });
 check(r.code === 0 && r.lines[r.lines.length - 1] === "ALL CHECKS PASS", "alone: run with part 0 should be green (exit " + r.code + ")");
 check(r.lines.includes("=== once.js ===") && r.lines.includes("second ok"), "alone: the part 0 test did not run (with its retry)");
+// PART: one part alone (GitHub Actions), and tools/ci-verify.sh over the
+// result files of all parts.
+const list = path.join(tmp, "list.txt"), res = path.join(tmp, "res");
+fs.mkdirSync(res);
+function verify(parts) {
+  const v = spawnSync("bash", [path.join(root, "tools", "ci-verify.sh"), res], { encoding: "utf8", env: Object.assign({}, process.env, { TEST_LIST: list, PARTS: String(parts) }) });
+  const l = (v.stdout || "").trim().split("\n");
+  return v.status === 0 && l[l.length - 1] === "ALL CHECKS PASS";
+}
+for (const p of ["0", "1", "2"]) {
+  r = runList(["1 ok.js", "1 ok.js x", "1 once.js " + marker + "-part"], { ALONE_TESTS: "once.js", PART: p, RESULT_FILE: path.join(res, "result-" + p + ".txt") });
+  check(r.code === 0 && r.lines[r.lines.length - 1] === "PART " + p + " PASS", "part " + p + ": exit " + r.code + ", last line '" + r.lines[r.lines.length - 1] + "'");
+}
+check(verify(2), "ci-verify: three green parts should pass");
+const one = path.join(res, "result-1.txt"), kept = fs.readFileSync(one, "utf8");
+fs.rmSync(one);
+check(!verify(2), "ci-verify: a missing part must fail");
+fs.writeFileSync(one, kept.replace(/ 0 (\d+)$/m, " 1 $1"));
+check(!verify(2), "ci-verify: a failed test must fail");
+fs.writeFileSync(one, kept + kept);
+check(!verify(2), "ci-verify: a test that ran twice must fail");
 fs.rmSync(tmp, { recursive: true, force: true });
 
 if (bad) { console.log(bad + " problem(s)"); process.exit(1); }

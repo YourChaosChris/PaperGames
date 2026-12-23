@@ -1109,3 +1109,25 @@ change on a real device before shipping it.
   page at 360 and 600 px: a game against the computer by taps, the last
   move named and marked, hint, undo, reload, resign with one stats entry,
   two players on one device, black pieces at the bottom when playing Black.
+
+## Die Testreihe auf GitHub Actions
+
+`.github/workflows/tests.yml` laesst die ganze Reihe auf GitHub laufen: zehn
+Teile nebeneinander, dazu Teil 0 (Zeitmessungen) allein, am Ende der Auftrag
+`result`.
+
+- **Start:** den Stand auf einen Zweig `ci/...` schieben:
+  `git push -f origin HEAD:ci/tests`. Nicht `wip/...`, das startet zusaetzlich
+  den Testdienst am Mac mini. "Run workflow" bzw. `gh workflow run tests`
+  geht erst, wenn die Datei auf `main` liegt. Ein neuer Push auf denselben
+  Zweig bricht den laufenden Lauf ab.
+- **Ergebnis:** `gh run list --workflow tests`, `gh run watch <id>`,
+  `gh run view <id> --log --job <job>`. Gruen ist der Lauf nur, wenn die
+  letzte Zeile von `result` `ALL CHECKS PASS` lautet: jeder Test der Liste
+  lief genau einmal und bestand (`tools/ci-verify.sh`). Dort steht auch die
+  Dauer je Test. Die Protokolle liegen 5 Tage als Artefakt `part-<n>` am Lauf
+  (`gh run download <id>`).
+- **Wiederholen:** `gh run rerun <id> --failed`.
+- **Unterschied zum Mac:** `startup-limits.js` ueberspringt sich ausserhalb
+  des Mac selbst, weil die Grenzwerte dort gemessen sind. Die Startzeiten
+  prueft also nur ein Lauf auf dem Mac.

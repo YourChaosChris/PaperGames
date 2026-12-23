@@ -13,6 +13,12 @@
 # alone after all parallel parts, so the load of the others can't distort
 # their numbers.
 #
+#   SHARDS=10 PART=3 bash tests/run-all.sh   # only part 3 of 10 (0: the timing
+#                                            # tests), used by GitHub Actions
+# With PART, RESULT_FILE=path gets one line "idx file exitcode seconds" per
+# test, and the last line is "PART n PASS" (tools/ci-verify.sh decides about
+# the whole series).
+#
 # Works with bash 3.2 (macOS) and Linux: no wait -n, no mapfile, no
 # associative arrays, no setsid, no ss, no GNU-only options.
 set -uo pipefail
@@ -101,6 +107,12 @@ if [ "${1:-}" = "--plan" ]; then
   exit 0
 fi
 
+PART="${PART:-}"
+if [ -n "$PART" ]; then
+  case "$PART" in *[!0-9]*) echo "PART muss eine Zahl sein: $PART" >&2; exit 64 ;; esac
+  if [ "$PART" -gt "$SHARDS" ]; then echo "PART $PART bei nur $SHARDS Teilen" >&2; exit 64; fi
+fi
+
 # ---- helpers ---------------------------------------------------------------
 WORK="$(mktemp -d "${TMPDIR:-/tmp}/papergames-tests.XXXXXX")"
 SERVER_PIDS=""
@@ -141,7 +153,9 @@ export UPDATE_ONCE_PORT="${UPDATE_ONCE_PORT:-$(free_port $((PORT + 24)))}"
 # Does one part: its own server, then its tests in list order.
 run_shard() {
   local s="$1" port=$((PORT + $1 - 1)) srv i line name args t0 rc
-  if [ "$s" -eq 0 ]; then
+  if [ -n "$PART" ]; then
+    port="$PORT"
+  elif [ "$s" -eq 0 ]; then
     # Part 0 runs alone, after the others, on the port of part 1 once that
     # part's server has really stopped.
     port="$PORT"
@@ -185,7 +199,9 @@ run_shard() {
 
 # ---- start -----------------------------------------------------------------
 s=1
-while [ "$s" -le "$SHARDS" ]; do
+LASTPORT="$SHARDS"
+[ -z "$PART" ] || LASTPORT=1
+while [ "$s" -le "$LASTPORT" ]; do
   if port_busy $((PORT + s - 1)); then
     echo "PORT $((PORT + s - 1)) ist belegt - Abbruch." >&2
     echo "SOME CHECKS FAILED - see above"
@@ -200,20 +216,34 @@ while [ "$s" -le "$SHARDS" ]; do touch "$WORK/shard-$s"; s=$((s + 1)); done
 echo "Testreihe: $TOTAL Tests in $SHARDS Teil(en), Ports $PORT bis $((PORT + SHARDS - 1))"
 echo "Feste Ports: offline-install $OFFLINE_TEST_PORT, offline-update $OFFLINE_UPDATE_PORT, update-banner $BANNER_TEST_PORT, update-once $UPDATE_ONCE_PORT"
 START="$(date +%s)"
-PIDS=""
-s=1
-while [ "$s" -le "$SHARDS" ]; do
-  run_shard "$s" &
-  PIDS="$PIDS $!"
-  s=$((s + 1))
-done
-for p in $PIDS; do wait "$p"; done
-[ -s "$WORK/shard-0" ] && run_shard 0
+if [ -n "$PART" ]; then
+  if [ ! -s "$WORK/shard-$PART" ]; then
+    echo "PART $PART hat keine Tests" >&2
+    echo "SOME CHECKS FAILED - see above"
+    exit 1
+  fi
+  run_shard "$PART"
+else
+  PIDS=""
+  s=1
+  while [ "$s" -le "$SHARDS" ]; do
+    run_shard "$s" &
+    PIDS="$PIDS $!"
+    s=$((s + 1))
+  done
+  for p in $PIDS; do wait "$p"; done
+  [ -s "$WORK/shard-0" ] && run_shard 0
+fi
+[ -z "${RESULT_FILE:-}" ] || : > "$RESULT_FILE"
 
 # ---- merge -----------------------------------------------------------------
 status=0
 i=1
 while [ "$i" -le "$TOTAL" ]; do
+  if [ -n "$PART" ] && ! grep -qx "$i" "$WORK/shard-$PART"; then i=$((i + 1)); continue; fi
+  if [ -n "${RESULT_FILE:-}" ] && [ -f "$WORK/rc-$i" ]; then
+    echo "$i $(numbered_list | awk -v n="$i" '$1 == n { print $3 }') $(cat "$WORK/rc-$i") $(cat "$WORK/sec-$i")" >> "$RESULT_FILE"
+  fi
   if [ -f "$WORK/out-$i" ]; then
     cat "$WORK/out-$i"
     rc="$(cat "$WORK/rc-$i" 2>/dev/null || echo 1)"
@@ -240,7 +270,9 @@ while [ "$i" -le "$TOTAL" ]; do
 done
 [ "$NRETRIED" -eq 0 ] || echo "$NRETRIED Test(s) wiederholt:$RETRIED"
 
-if [ "$status" -eq 0 ]; then
+if [ "$status" -eq 0 ] && [ -n "$PART" ]; then
+  echo "PART $PART PASS"
+elif [ "$status" -eq 0 ]; then
   echo "ALL CHECKS PASS"
 else
   echo "SOME CHECKS FAILED - see above"
