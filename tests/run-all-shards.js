@@ -65,6 +65,11 @@ const src = fs.readFileSync(path.join(root, "tests", "run-all.sh"), "utf8").spli
 [/\bwait -n\b/, /\bmapfile\b/, /\breadarray\b/, /\bdeclare -A\b/, /\bsetsid\b/, /\bss -/, /xargs -r/, /readlink -f/, /sed -i/, /date -d/, /pgrep -f/].forEach((re) => check(!re.test(src), "run-all.sh uses " + re));
 
 
+// The fake runs below set their own options; drop those of the run this test
+// is part of (GitHub Actions gives each job PART and RESULT_FILE).
+delete process.env.PART;
+delete process.env.RESULT_FILE;
+
 // Retry logic with a small fake list: a test that fails once is run once more
 // and named ("WIEDERHOLT: ..." and the summary line before the last line);
 // a test that fails twice keeps the run red; the last line is exactly
