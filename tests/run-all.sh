@@ -23,6 +23,14 @@
 # associative arrays, no setsid, no ss, no GNU-only options.
 set -uo pipefail
 
+# On the Mac mini large builds and test series run one after another: outside
+# CI the script restarts itself through ~/bin/nacheinander, if that exists
+# (it waits for its turn; NACHEINANDER_AKTIV stops a second wait). --plan and
+# the small fake lists of run-all-shards.js never wait.
+if [ -x "$HOME/bin/nacheinander" ] && [ -z "${CI:-}${NACHEINANDER_AKTIV:-}${TEST_LIST:-}" ] && [ "${1:-}" != "--plan" ]; then
+  exec "$HOME/bin/nacheinander" bash "$0" "$@"
+fi
+
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 PORT="${PORT:-8000}"
 LIST="${TEST_LIST:-$ROOT/tests/test-list.txt}"
