@@ -238,12 +238,24 @@ function renderLogKK() {
   });
 }
 
+// Task 270: what the computers did since the last person played, for the status line.
+function computersDidKK() {
+  const s = AppStateKK.state;
+  const recent = [];
+  for (const l of AppStateKK.log) {
+    if (!s.computer[l.player]) break;
+    recent.unshift(l);
+  }
+  return recent.map((l) => (l.moves && l.moves.length ? tKK("kk_last_closed", { name: nameKK(l.player), moves: movesTextKK(l) }) + " " : "") + turnTextKK(l)).join(" ");
+}
+
 function turnStatusKK() {
   const s = AppStateKK.state;
   if (s.computer[s.current]) return I18n.t("ui_status_computer_turn");
   const who = humansKK() === 1 ? I18n.t("ui_status_your_turn") : tKK("dg_turn_of", { name: nameKK(s.current) });
   const hint = s.phase === "roll" ? tKK("kk_roll_hint") : tKK("kk_pick_hint", { n: sumKK(s.dice) });
-  return who + " " + hint;
+  const did = s.phase === "roll" ? computersDidKK() : "";
+  return (did ? did + " " : "") + who + " " + hint;
 }
 
 function renderFlapsKK() {

@@ -694,6 +694,9 @@ all parts back into one log in list order. The last line is exactly
   than 2 sides, the seed gives the same board, GAMES (default 100) computer
   games with presets end; in the browser the lines are drawn thicker with a
   dot, the board is the same after a reload, 360 and 600 px.
+- `node tests/klappenkasten-ui.js` - needs the server and Playwright (task
+  270). One person against one computer: after the computer's turn the status
+  line at the person's roll names what it did; 360 and 600 px.
 - `node tests/linienwaechter-core.js` - no server or browser needed (task 262).
   Line Guards: the known placement counts (4, 92, 724), the line rule, and
   100 puzzles per size (`PUZZLES=n` for more): connected areas, exactly one

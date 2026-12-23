@@ -109,6 +109,7 @@
 2 wuerfelspur-core.js
 12 wuerfelspur-ui.js
 10 marblepush-ui.js
+8 klappenkasten-ui.js
 6 backgammon-variants.js
 10 dotsandboxes-preset.js
 12 backgammon-variants-ui.js
