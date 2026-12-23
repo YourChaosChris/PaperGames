@@ -55,6 +55,8 @@ const stepView = (page) => page.evaluate(() => {
 
 async function startKK(page, players, rounds) {
   await page.evaluate(([p, r]) => {
+    // A result window of the game before would cover the buttons.
+    if (window.ResultModal) window.ResultModal.hide();
     DiceCommon.setMode("ai");
     document.getElementById("kk-players").value = String(p);
     document.getElementById("kk-rounds").value = String(r);
@@ -98,9 +100,10 @@ async function replayChecks(page, w) {
     check(w + "no sideways scroll", v.overflow <= 0);
     await page.click("#kk-next");
   }
-  check(w + "both computers, ending with a stuck roll", players.size === 2 && stuckSeen);
   const end = await stepView(page);
-  check(w + "then it is your turn: " + end.status, !end.step && end.roll && !end.next && /Your turn/.test(end.status) && /Computer 1 closed|Computer 1:/.test(end.status));
+  check(w + "both computers, ending with a stuck roll", end.over || (players.size === 2 && stuckSeen));
+  // A computer that shuts the box ends the whole game; then there is no turn left.
+  check(w + "then it is your turn: " + end.status, !end.step && !end.next && (end.over || (end.roll && /Your turn/.test(end.status) && /Computer 1 closed|Computer 1:/.test(end.status))));
   check(w + "the log has the turns", /Computer/.test(end.log));
   // Skip ends at the same state as Continue.
   await page.evaluate((v) => localStorage.setItem("einkchess_save_klappenkasten", v), saved);
