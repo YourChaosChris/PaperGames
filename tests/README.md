@@ -452,7 +452,7 @@ all parts back into one log in list order. The last line is exactly
   German texts; task 191: at 384 and 800 px cards, buttons and select fields
   are cream too (white on the website by default, white again with high
   contrast).
-- `node tests/move-link.js` - Move link (task 187): for each of the 27
+- `node tests/move-link.js` - Move link (task 187): for each of the 28
   two-player games without chance, a game saved for two players on one device
   becomes a link, opens in an empty browser as the same game with the message
   "It is your turn"; broken, foreign, too long, tampered and computer-mode
@@ -1101,3 +1101,11 @@ change on a real device before shipping it.
 - `node tests/a11y-settings.js` - needs the server and Playwright. Text size 125 % and 150 %, high contrast (black text, 3 px borders), no sideways scroll on any main page at 360 px with 150 % and high contrast, board summary for screen readers in Chess, Checkers, Sudoku, Mill and Four in a Row.
 - `node tests/yut-side.js` - needs the server and Playwright. Yut keeps the side chosen in the menu, also with the Random start setting on.
 - `node tests/linkpairs-new.js` - needs the server and Playwright. Link the Pairs: by default a puzzle from the collection (300 per level); with "New random puzzle" a new puzzle with one solution made on the device, kept over a reload, the choice kept too.
+- `node tests/animalchess-core.js` - no server or browser needed (task 285).
+  All capture rules, water, river jumps (also blocked by a rat), traps,
+  dens, the three draws; 100 computer games (`AI_GAMES=n`) without an
+  illegal move, the hard level beats the easy one, time per move measured.
+- `node tests/animalchess-ui.js` - needs the server and Playwright. German
+  page at 360 and 600 px: a game against the computer by taps, the last
+  move named and marked, hint, undo, reload, resign with one stats entry,
+  two players on one device, black pieces at the bottom when playing Black.

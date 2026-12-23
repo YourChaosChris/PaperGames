@@ -95,7 +95,9 @@
 1 zahlenbild-core.js
 10 zahlenbild-ui.js
 60 zahlenfaden-core.js
+20 animalchess-core.js
 10 zahlenfaden-ui.js
+20 animalchess-ui.js
 55 viererzug-core.js
 12 viererzug-ui.js
 1 zahlenschritt-core.js

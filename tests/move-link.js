@@ -28,7 +28,7 @@ const check = (name, ok) => { if (!ok) { fails.push(name); console.log("FAIL " +
     await ctx.close();
     return l;
   })();
-  check("27 games take part (" + slugs.length + ")", slugs.length === 27);
+  check("28 games take part (" + slugs.length + ")", slugs.length === 28);
   let longest = 0;
 
   for (const slug of slugs) {

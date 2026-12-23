@@ -793,6 +793,17 @@ const GAMES_CATALOG = [
     icon: "<span class=\"game-select-icon-svg\" aria-hidden=\"true\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><path d=\"M37 8 H63 V37 H92 V63 H63 V92 H37 V63 H8 V37 H37 Z\" fill=\"none\" stroke=\"#000\" stroke-width=\"3\"/><path d=\"M50 28 L66 56 L34 56 Z\" fill=\"#fff\" stroke=\"#000\" stroke-width=\"5\" stroke-linejoin=\"round\"/><circle cx=\"38\" cy=\"78\" r=\"7\" fill=\"#111\"/><circle cx=\"62\" cy=\"78\" r=\"7\" fill=\"#111\"/><circle cx=\"20\" cy=\"70\" r=\"6\" fill=\"#111\"/><circle cx=\"80\" cy=\"70\" r=\"6\" fill=\"#111\"/></svg></span>"
   },
   {
+    slug: "animalchess",
+    category: "strategy",
+    nameKey: "game_animalchess",
+    nameText: "Animal Chess",
+    descKey: "home_animalchess_desc",
+    descText: "Eight animals a side race for the other den: the stronger takes the weaker, but the little rat beats the elephant. Two players or against the computer.",
+    popular: false,
+    added: "2026-12-24T00:10",
+    icon: "<span class=\"game-select-icon-svg\" aria-hidden=\"true\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\"><circle cx=\"50\" cy=\"42\" r=\"32\" fill=\"#fff\" stroke=\"#111\" stroke-width=\"5\"/><path d=\"M28 18L30 4L44 12M72 18L70 4L56 12\" fill=\"#111\" stroke=\"#111\" stroke-width=\"4\" stroke-linejoin=\"round\"/><circle cx=\"38\" cy=\"38\" r=\"5\" fill=\"#111\"/><circle cx=\"62\" cy=\"38\" r=\"5\" fill=\"#111\"/><path d=\"M43 54H57L50 61Z\" fill=\"#111\" stroke=\"#111\" stroke-width=\"3\" stroke-linejoin=\"round\"/><path d=\"M8 84q10-9 21 0t21 0t21 0t21 0M8 95q10-9 21 0t21 0t21 0t21 0\" fill=\"none\" stroke=\"#111\" stroke-width=\"4\"/></svg></span>"
+  },
+  {
     slug: "seega",
     category: "strategy",
     nameKey: "game_seega",

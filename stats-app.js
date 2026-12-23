@@ -113,6 +113,7 @@ const STATS_GAME_NAME_KEY = {
   gipfelwurf: "game_gipfelwurf",
   zahlenbild: "game_zahlenbild",
   zahlenfaden: "game_zahlenfaden",
+  animalchess: "game_animalchess",
   irrgarten: "game_irrgarten",
   suchbild: "game_suchbild",
   viererzug: "game_viererzug",

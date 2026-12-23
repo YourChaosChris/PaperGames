@@ -93,6 +93,7 @@
     ["animalsudoku", "game_animalsudoku", "sudoku"],
     ["foxandgeese", "game_foxandgeese", "hunt"],
     ["seega", "game_seega"],
+    ["animalchess", "game_animalchess"],
     ["romme", "game_romme", "rummy"],
     ["oldmaid", "game_oldmaid"],
     ["war", "game_war"],

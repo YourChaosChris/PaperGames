@@ -1,0 +1,82 @@
+/* animalchess: rules used only by the animalchess pages (loaded after base.css). */
+/* Board of 7 x 9 square cells, the row height set in JS. Water has wave
+   lines, traps a crossed ring, dens a house - all black on white, no grey.
+   The square of the chosen animal has a heavy border, squares it can go to
+   a dashed one; the last move is marked by a dotted frame (from) and a
+   double frame (to). */
+.ac-board {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  border: 3px solid var(--border);
+  background: var(--square-light);
+  box-sizing: border-box;
+  direction: ltr;
+}
+
+.ac-cell {
+  position: relative;
+  border: 1px solid var(--border);
+  border-radius: 0;
+  background: var(--square-light) center / 100% 100% no-repeat;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+  min-height: 0;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.ac-water {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M0 9q5-5 10 0t10 0t10 0t10 0M0 20q5-5 10 0t10 0t10 0t10 0M0 31q5-5 10 0t10 0t10 0t10 0' fill='none' stroke='%23141413' stroke-width='1.6'/%3E%3C/svg%3E");
+}
+
+.ac-trap {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='13' fill='none' stroke='%23141413' stroke-width='2' stroke-dasharray='5 4'/%3E%3Cpath d='M14 14L26 26M26 14L14 26' stroke='%23141413' stroke-width='2'/%3E%3C/svg%3E");
+}
+
+.ac-den {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Cpath d='M6 35V17L20 5L34 17V35ZM15 35V24H25V35' fill='none' stroke='%23141413' stroke-width='3' stroke-linejoin='round'/%3E%3C/svg%3E");
+}
+
+.ac-cell .ac-svg {
+  position: absolute;
+  top: 6%;
+  left: 6%;
+  width: 88%;
+  height: 88%;
+  pointer-events: none;
+}
+
+.ac-movable,
+.ac-target,
+.ac-hint-target {
+  outline: 3px dashed var(--border);
+  outline-offset: -5px;
+}
+
+.ac-water.ac-target {
+  background-color: var(--square-light);
+}
+
+.ac-selected,
+.ac-hint-target {
+  outline: 5px solid var(--border);
+  outline-offset: -5px;
+}
+
+.ac-last-from {
+  box-shadow: inset 0 0 0 3px var(--square-light), inset 0 0 0 5px var(--border);
+}
+
+.ac-last-to {
+  box-shadow: inset 0 0 0 3px var(--border), inset 0 0 0 5px var(--square-light), inset 0 0 0 7px var(--border);
+}
+
+.ac-ranks {
+  text-align: center;
+  font-size: 14px;
+  margin: 8px 0 0;
+}

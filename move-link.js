@@ -20,7 +20,7 @@ const MoveLink = (function () {
   const SAVE_PREFIX = "einkchess_save_";
   const MAX_CODE = 12000;          // characters of the code after #zug=
   const VERSION = 1;
-  const SLUGS = ["alquerque", "amazons", "baghchal", "checkers", "chess", "dotsandboxes", "fanorona",
+  const SLUGS = ["alquerque", "amazons", "animalchess", "baghchal", "checkers", "chess", "dotsandboxes", "fanorona",
     "fourinarow", "foxandgeese", "go", "gomoku", "halma", "hex", "hnefatafl", "konane", "mancala",
     "marblepush", "morris", "reversi", "seega", "shogi", "sternhalma", "surakarta", "tablut",
     "tictactoe", "wallmaze", "xiangqi"];

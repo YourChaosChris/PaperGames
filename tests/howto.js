@@ -6,7 +6,7 @@ const fs = require("fs");
 const path = require("path");
 const ROOT = path.join(__dirname, "..");
 const LANGS = ["en", "de", "fr", "es", "it", "nl", "pl", "uk", "ru", "ja", "zh", "ar"];
-const GAMES = { bingo: "bingo", steckwuerfeln: "sw", klappenkasten: "kk", zoowurf: "zw", weidefreunde: "wf", linkpairs: "linkpairs", oldmaid: "oldmaid", snakesladders: "snakesladders", zahlenbild: "zb", zahlenfaden: "zf", irrgarten: "ig", suchbild: "sb" };
+const GAMES = { bingo: "bingo", steckwuerfeln: "sw", klappenkasten: "kk", zoowurf: "zw", weidefreunde: "wf", linkpairs: "linkpairs", oldmaid: "oldmaid", snakesladders: "snakesladders", zahlenbild: "zb", zahlenfaden: "zf", animalchess: "ac", irrgarten: "ig", suchbild: "sb" };
 const files = (l) => (l === "en" ? ["i18n.js"] : ["lang/" + l + ".js"]).map((f) => fs.readFileSync(path.join(ROOT, f), "utf8")).join("\n");
 const text = {};
 LANGS.forEach((l) => { text[l] = files(l); });
