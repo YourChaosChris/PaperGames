@@ -4804,7 +4804,7 @@ const STRINGS = {
     adv_count: "Solved: {n} of 24.",
     adv_line_all_open: "All doors are open for trying out.",
     adv_line_before: "The calendar starts on 1 December.",
-    adv_line_after: "Advent is over: every door is open.",
+    adv_line_after: "The doors stay open: every door can still be solved.",
     adv_line_all_done: "All 24 doors are solved. Well done!",
     adv_line_today: "Door {n} is waiting for you.",
     adv_line_wait: "The next door opens tomorrow.",

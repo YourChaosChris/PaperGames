@@ -96,7 +96,9 @@ const open = (st) => st.map((s, i) => (s === "open" ? i : 0)).filter(Boolean).jo
   const s = A.doorStates(at(2026, 11, 30), [], false);
   check("30 Nov: season before, all closed", A.season(at(2026, 11, 30)) === "before" && s.slice(1).every((x) => x === "closed"));
   check("30 Nov: door 1 closed for the season", A.closedReason(at(2026, 11, 30), [], 1) === "season");
-  check("1 Jan is before too", A.season(at(2027, 1, 1)) === "before");
+  check("task 271: 1 Jan and 31 Jan still after (doors open), 1 Feb before", A.season(at(2027, 1, 1)) === "after" && A.season(at(2027, 1, 31)) === "after" && A.season(at(2027, 2, 1)) === "before");
+  check("task 271: January belongs to the year before", A.adventYear(at(2027, 1, 15)) === 2026 && A.adventYear(at(2026, 12, 26)) === 2026 && A.adventYear(at(2026, 6, 1)) === 2026);
+  check("task 271: 5 Jan every door open, solved ones stay solved", (() => { const st = A.doorStates(at(2027, 1, 5), [3, 4], false); return st.slice(1).every((x, i) => (i === 2 || i === 3 ? x === "solved" : x === "open")); })());
   const d1 = A.doorStates(at(2026, 12, 1), [], false);
   check("1 Dec: only door 1 open " + open(d1), open(d1) === "1");
   const without = A.doorStates(at(2026, 12, 5), [1, 2, 3], false);

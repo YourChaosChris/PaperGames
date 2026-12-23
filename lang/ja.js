@@ -4712,7 +4712,7 @@ STRINGS.ja = {
     adv_count: "解決済み：24個中{n}個。",
     adv_line_all_open: "お試し用にすべての扉が開いています。",
     adv_line_before: "カレンダーは12月1日に始まります。",
-    adv_line_after: "アドベントは終了しました。すべての扉が開いています。",
+    adv_line_after: "ドアは開いたままです。どのドアもまだ解けます。",
     adv_line_all_done: "24個すべての扉を解きました。お見事！",
     adv_line_today: "扉{n}が待っています。",
     adv_line_wait: "次の扉は明日開きます。",

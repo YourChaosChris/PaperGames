@@ -4712,7 +4712,7 @@ STRINGS.nl = {
     adv_count: "Opgelost: {n} van 24.",
     adv_line_all_open: "Alle deurtjes zijn open om te proberen.",
     adv_line_before: "De kalender begint op 1 december.",
-    adv_line_after: "De adventstijd is voorbij: alle deurtjes zijn open.",
+    adv_line_after: "De deurtjes blijven open: elk deurtje kan nog worden opgelost.",
     adv_line_all_done: "Alle 24 deurtjes zijn opgelost. Goed gedaan!",
     adv_line_today: "Deurtje {n} wacht op je.",
     adv_line_wait: "Het volgende deurtje gaat morgen open.",

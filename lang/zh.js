@@ -4712,7 +4712,7 @@ STRINGS.zh = {
     adv_count: "已解开：24扇中的{n}扇。",
     adv_line_all_open: "所有门都已打开，可以试玩。",
     adv_line_before: "日历从12月1日开始。",
-    adv_line_after: "降临节已结束：所有门都已打开。",
+    adv_line_after: "小门保持开启：每扇门都还能继续解。",
     adv_line_all_done: "24扇门全部解开了。做得好！",
     adv_line_today: "第{n}扇门等着你。",
     adv_line_wait: "下一扇门明天开启。",

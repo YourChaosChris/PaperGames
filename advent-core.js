@@ -202,12 +202,20 @@ const AdventCore = (function () {
     return { year: d.getFullYear(), month: d.getMonth() + 1, day: d.getDate() };
   }
 
-  // The season: "before" (January to November), "advent" (1 to 24
-  // December) or "after" (25 to 31 December).
+  // The season: "before" (February to November), "advent" (1 to 24
+  // December) or "after" (25 December to 31 January: every door stays open,
+  // task 271). January still belongs to the calendar of the year before.
   function season(date) {
     const t = dayOf(date);
+    if (t.month === 1) return "after";
     if (t.month < 12) return "before";
     return t.day <= COUNT ? "advent" : "after";
+  }
+
+  // The year a save belongs to: January counts for the December before.
+  function adventYear(date) {
+    const t = dayOf(date);
+    return t.month === 1 ? t.year - 1 : t.year;
   }
 
   // Door states for a date: "solved", "open" or "closed" for doors 1..24
@@ -260,7 +268,7 @@ const AdventCore = (function () {
     return out;
   }
 
-  return { DOORS, COUNT, KINDS, seedOf, mulberry32, puzzle, emptyWork, fitWork, isGiven, pressLight, isSolved, isFull, dayOf, season, doorStates, closedReason, nextDoor, normalizeSave };
+  return { DOORS, COUNT, KINDS, seedOf, mulberry32, puzzle, emptyWork, fitWork, isGiven, pressLight, isSolved, isFull, dayOf, adventYear, season, doorStates, closedReason, nextDoor, normalizeSave };
 })();
 
 if (typeof module !== "undefined" && module.exports) {

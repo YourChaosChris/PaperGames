@@ -4792,7 +4792,7 @@ STRINGS.de = {
     adv_count: "Gelöst: {n} von 24.",
     adv_line_all_open: "Alle Türchen sind zum Ausprobieren offen.",
     adv_line_before: "Der Kalender beginnt am 1. Dezember.",
-    adv_line_after: "Die Adventszeit ist vorbei: Alle Türchen sind offen.",
+    adv_line_after: "Die Türchen bleiben offen: Jedes Türchen lässt sich noch lösen.",
     adv_line_all_done: "Alle 24 Türchen sind gelöst. Gut gemacht!",
     adv_line_today: "Türchen {n} wartet auf dich.",
     adv_line_wait: "Das nächste Türchen öffnet sich morgen.",

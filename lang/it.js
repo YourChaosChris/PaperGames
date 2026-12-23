@@ -4712,7 +4712,7 @@ STRINGS.it = {
     adv_count: "Risolti: {n} su 24.",
     adv_line_all_open: "Tutte le caselle sono aperte per provare.",
     adv_line_before: "Il calendario inizia il 1° dicembre.",
-    adv_line_after: "L'Avvento è finito: tutte le caselle sono aperte.",
+    adv_line_after: "Le porte restano aperte: ogni porta si può ancora risolvere.",
     adv_line_all_done: "Tutte le 24 caselle sono risolte. Ben fatto!",
     adv_line_today: "La casella {n} ti aspetta.",
     adv_line_wait: "La prossima casella si apre domani.",

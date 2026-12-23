@@ -30,7 +30,7 @@ function tAdv(key, values) {
 function nowAdv() { return AppStateAdvent.now || new Date(); }
 
 function loadAdvent() {
-  const year = AdventCore.dayOf(nowAdv()).year;
+  const year = AdventCore.adventYear(nowAdv());
   const raw = typeof GameStorage !== "undefined" ? GameStorage.load(ADVENT_SAVE_KEY) : null;
   AppStateAdvent.save = AdventCore.normalizeSave(raw, year);
   try { AppStateAdvent.allOpen = localStorage.getItem(ADVENT_ALL_KEY) === "1"; } catch (e) { AppStateAdvent.allOpen = false; }

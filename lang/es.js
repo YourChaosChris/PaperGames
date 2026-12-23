@@ -4712,7 +4712,7 @@ STRINGS.es = {
     adv_count: "Resueltos: {n} de 24.",
     adv_line_all_open: "Todas las puertas están abiertas para probar.",
     adv_line_before: "El calendario empieza el 1 de diciembre.",
-    adv_line_after: "El Adviento ha terminado: todas las puertas están abiertas.",
+    adv_line_after: "Las puertas siguen abiertas: todas se pueden resolver aún.",
     adv_line_all_done: "Las 24 puertas están resueltas. ¡Muy bien!",
     adv_line_today: "La puerta {n} te espera.",
     adv_line_wait: "La próxima puerta se abrirá mañana.",

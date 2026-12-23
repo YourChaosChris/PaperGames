@@ -4713,7 +4713,7 @@ STRINGS.pl = {
     adv_count: "Rozwiązane: {n} z 24.",
     adv_line_all_open: "Wszystkie okienka są otwarte na próbę.",
     adv_line_before: "Kalendarz zaczyna się 1 grudnia.",
-    adv_line_after: "Adwent się skończył: wszystkie okienka są otwarte.",
+    adv_line_after: "Drzwiczki pozostają otwarte: każde można jeszcze rozwiązać.",
     adv_line_all_done: "Wszystkie 24 okienka rozwiązane. Brawo!",
     adv_line_today: "Czeka na ciebie okienko {n}.",
     adv_line_wait: "Następne okienko otworzy się jutro.",

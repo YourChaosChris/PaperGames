@@ -4712,7 +4712,7 @@ STRINGS.fr = {
     adv_count: "Résolu : {n} sur 24.",
     adv_line_all_open: "Toutes les portes sont ouvertes pour essayer.",
     adv_line_before: "Le calendrier commence le 1er décembre.",
-    adv_line_after: "L'Avent est terminé : toutes les portes sont ouvertes.",
+    adv_line_after: "Les portes restent ouvertes : chacune peut encore être résolue.",
     adv_line_all_done: "Les 24 portes sont résolues. Bravo !",
     adv_line_today: "La porte {n} t'attend.",
     adv_line_wait: "La prochaine porte s'ouvrira demain.",

@@ -126,7 +126,15 @@ const check = (name, ok) => { if (!ok) fails.push(name); };
   // After 24 December every door is open.
   await setDate(2026, 12, 27);
   d = await doors();
-  check("27 Dec: every door open or solved", d.every((c) => /^adv-(open|solved)/.test(c)) && /vorbei/.test(await info()));
+  check("27 Dec: every door open or solved", d.every((c) => /^adv-(open|solved)/.test(c)) && /Die Türchen bleiben offen/.test(await info()));
+  // Task 271: still so in January (the year before's save), and the doors stay reachable.
+  await setDate(2027, 1, 10);
+  d = await doors();
+  check("10 Jan 2027: every door open or solved, the note stays: " + (await info()), d.every((c) => /^adv-(open|solved)/.test(c)) && /Die Türchen bleiben offen/.test(await info()));
+  check("10 Jan 2027: the save of 2026 is kept", await page.evaluate(() => AppStateAdvent.save.year === 2026));
+  await setDate(2027, 2, 2);
+  d = await doors();
+  check("2 Feb 2027: closed again until December", d.every((c) => /^adv-(closed|solved)/.test(c)));
 
   // Broken and old saves.
   for (const bad of ["garbage{", JSON.stringify({ year: 2025, solved: [1, 2, 3] }), JSON.stringify({ year: 2026, solved: "x", work: 5 })]) {
