@@ -3,9 +3,11 @@
 //
 // One person plays against one to three computers, or 2 to 4 people pass
 // the device around. Roll the dice (large pip-dot dice), tap the flaps that
-// add up to the roll, tap "Close flaps". The computer plays its whole turn
-// at once and the line under the board tells what it did. Nothing is
-// animated; the flaps are black-and-white: open = white with a thick
+// add up to the roll, tap "Close flaps". The computer's turns are then
+// shown one roll at a time (task 283): dice, board, the flaps just closed
+// and a sentence, "Continue" for the next roll or "Skip turn". The turns
+// are already played when the first step shows and are saved with it, so a
+// reload never rolls a die again. Nothing is animated; the flaps are black-and-white: open = white with a thick
 // frame, selected = black, closed = dashed frame and crossed out.
 //
 // Undo takes back the last closing (the state before it, dice included),
@@ -18,9 +20,10 @@ const AppStateKK = {
   state: null,
   undoStack: [],
   selected: [],
-  log: [],      // the last turns that ended, newest first (not saved)
+  log: [],      // the last turns that ended, newest first
   logged: 0,    // state.seq of the newest logged turn
-  moves: []     // what a computer closed so far in its running turn (not saved)
+  moves: [],    // what a computer closed so far in its running turn (not saved)
+  replay: null  // the computers' turns being shown: { steps, at, lead }
 };
 
 function tKK(key, values) {
@@ -43,18 +46,25 @@ function sumKK(list) {
 
 function saveKK() {
   if (typeof GameStorage === "undefined" || !AppStateKK.state) return;
-  if (AppStateKK.state.phase === "over") {
+  if (AppStateKK.state.phase === "over" && !AppStateKK.replay) {
     GameStorage.clear(KLAPPENKASTEN_SAVE_KEY);
     return;
   }
   GameStorage.save(KLAPPENKASTEN_SAVE_KEY, {
     state: AppStateKK.state,
-    undoStack: AppStateKK.undoStack.slice(-50)
+    undoStack: AppStateKK.undoStack.slice(-50),
+    log: AppStateKK.log,
+    replay: AppStateKK.replay
   });
 }
 
-function validStateKK(s) {
-  return !!s && s.game === "klappenkasten" && Array.isArray(s.open) && Array.isArray(s.scores) && Array.isArray(s.computer) && s.phase !== "over";
+// A finished game only comes back while the computer's turn is still shown.
+function validStateKK(s, replay) {
+  return !!s && s.game === "klappenkasten" && Array.isArray(s.open) && Array.isArray(s.scores) && Array.isArray(s.computer) && (s.phase !== "over" || !!replay);
+}
+
+function validReplayKK(r) {
+  return r && Array.isArray(r.steps) && r.steps[r.at] ? r : null;
 }
 
 /*** Game flow ***/
@@ -76,6 +86,7 @@ function startGameKK() {
   AppStateKK.log = [];
   AppStateKK.logged = 0;
   AppStateKK.moves = [];
+  AppStateKK.replay = null;
   setResultKK("");
   DiceCommon.showBoard();
   afterActionKK();
@@ -93,35 +104,73 @@ function noteKK() {
   AppStateKK.log = AppStateKK.log.slice(0, 3);
 }
 
-// The computers play at once until a person is to roll or the game is over.
+// The computers play until a person is to roll or the game is over; every
+// roll is written down as one step to show.
 function runComputersKK() {
+  const steps = [];
   let guard = 0;
   while (AppStateKK.state.phase !== "over" && AppStateKK.state.computer[AppStateKK.state.current] && guard++ < 2000) {
     const before = AppStateKK.state;
     const next = KlappenkastenCore.aiStep(before);
     if (next === before) break;
+    const ended = next.seq !== before.seq;
+    const step = { player: before.current, round: before.round, scores: next.scores };
     if (before.phase === "close") {
       // The flaps this step closed (the turn may have ended with it).
-      const closed = next.seq !== before.seq ? next.last.closed : next.turnClosed;
-      AppStateKK.moves.push({ dice: before.dice.slice(), flaps: closed.slice(before.turnClosed.length) });
+      const closed = ended ? next.last.closed : next.turnClosed;
+      const flaps = closed.slice(before.turnClosed.length);
+      AppStateKK.moves.push({ dice: before.dice.slice(), flaps: flaps });
+      steps.push(Object.assign(step, { dice: before.dice.slice(), hit: flaps, open: next.open.slice(), box: ended }));
+    } else if (ended) {
+      steps.push(Object.assign(step, { dice: next.last.dice.slice(), hit: [], open: before.open.slice(), points: next.last.points }));
     }
     AppStateKK.state = next;
     noteKK();
   }
+  return steps;
 }
 
 function afterActionKK() {
   noteKK();
-  runComputersKK();
-  const s = AppStateKK.state;
-  if (s.phase === "over") finishKK();
+  if (!AppStateKK.replay) {
+    // The turn of a person that has just handed over to the computer.
+    const lead = AppStateKK.log[0] && !AppStateKK.state.computer[AppStateKK.log[0].player] ? AppStateKK.log[0] : null;
+    const steps = runComputersKK();
+    if (steps.length) AppStateKK.replay = { steps: steps, at: 0, lead: lead };
+  }
+  if (AppStateKK.state.phase === "over" && !AppStateKK.replay) finishKK();
   renderKK();
   saveKK();
+  showStepKK();
+}
+
+// Brings dice, board and buttons of the shown step on screen.
+function showStepKK() {
+  if (AppStateKK.replay) document.getElementById("kk-step").scrollIntoView({ block: "start" });
+}
+
+function nextStepKK() {
+  const r = AppStateKK.replay;
+  if (!r) return;
+  if (r.at < r.steps.length - 1) {
+    r.at += 1;
+    renderKK();
+    saveKK();
+    showStepKK();
+    return;
+  }
+  skipKK();
+}
+
+function skipKK() {
+  if (!AppStateKK.replay) return;
+  AppStateKK.replay = null;
+  afterActionKK();
 }
 
 function rollKK(count) {
   const s = AppStateKK.state;
-  if (!s || s.phase !== "roll" || s.computer[s.current]) return;
+  if (!s || AppStateKK.replay || s.phase !== "roll" || s.computer[s.current]) return;
   AppStateKK.selected = [];
   AppStateKK.state = KlappenkastenCore.roll(s, count);
   afterActionKK();
@@ -166,6 +215,7 @@ function undoKK() {
   AppStateKK.selected = [];
   AppStateKK.log = [];
   AppStateKK.moves = [];
+  AppStateKK.replay = null;
   AppStateKK.logged = prev.seq;
   setResultKK("");
   if (window.ResultModal) window.ResultModal.hide();
@@ -258,18 +308,26 @@ function turnStatusKK() {
   return (did ? did + " " : "") + who + " " + hint;
 }
 
-function renderFlapsKK() {
+// What a shown step says: the roll and the flaps, or the roll that did not fit.
+function stepTextKK(step) {
+  if (!step.hit.length) return turnTextKK({ player: step.player, dice: step.dice, points: step.points });
+  const ltr = (list) => "\u2066" + list.join(" + ") + "\u2069";
+  const text = tKK("kk_step_close", { name: nameKK(step.player), dice: ltr(step.dice), flaps: ltr(step.hit) });
+  return step.box ? text + " " + tKK("kk_last_box", { name: nameKK(step.player) }) : text;
+}
+
+function renderFlapsKK(step) {
   const s = AppStateKK.state;
   const wrap = document.getElementById("kk-flaps");
-  const human = !s.computer[s.current] && s.phase === "close";
+  const human = !step && !s.computer[s.current] && s.phase === "close";
   wrap.className = "kk-flaps kk-flaps-" + s.size;
   wrap.innerHTML = "";
   for (let n = 1; n <= s.size; n++) {
-    const isOpen = s.open.indexOf(n) >= 0;
-    const isSel = AppStateKK.selected.indexOf(n) >= 0;
+    const isOpen = (step || s).open.indexOf(n) >= 0;
+    const isSel = !step && AppStateKK.selected.indexOf(n) >= 0;
     const b = document.createElement("button");
     b.type = "button";
-    b.className = "kk-flap" + (isOpen ? "" : " kk-flap-closed") + (isSel ? " kk-flap-selected" : "");
+    b.className = "kk-flap" + (isOpen ? "" : " kk-flap-closed") + (isSel ? " kk-flap-selected" : "") + (step && step.hit.indexOf(n) >= 0 ? " kk-flap-last" : "");
     b.textContent = String(n);
     b.setAttribute("aria-label", tKK(!isOpen ? "kk_flap_closed_aria" : isSel ? "kk_flap_selected_aria" : "kk_flap_aria", { n: n }));
     if (!isOpen) b.disabled = true;
@@ -281,8 +339,8 @@ function renderFlapsKK() {
   }
 }
 
-function renderDiceKK() {
-  const s = AppStateKK.state;
+function renderDiceKK(step) {
+  const s = step || AppStateKK.state;
   const wrap = document.getElementById("kk-dice");
   let html = "";
   s.dice.forEach((d) => { html += DiceCommon.dieSvg(d); });
@@ -293,8 +351,8 @@ function renderDiceKK() {
   total.textContent = s.dice.length ? "= " + sumKK(s.dice) : "";
 }
 
-function renderScoresKK() {
-  const s = AppStateKK.state;
+function renderScoresKK(step) {
+  const s = step ? Object.assign({}, AppStateKK.state, { scores: step.scores }) : AppStateKK.state;
   const totals = KlappenkastenCore.totals(s);
   let head = "<tr><th></th>";
   for (let r = 1; r <= s.rounds; r++) head += "<th>" + r + "</th>";
@@ -311,24 +369,35 @@ function renderScoresKK() {
 function renderKK() {
   const s = AppStateKK.state;
   if (!s) return;
-  const totals = KlappenkastenCore.totals(s);
+  const r = AppStateKK.replay;
+  const step = r ? r.steps[r.at] : null;
+  const totals = KlappenkastenCore.totals(step ? Object.assign({}, s, { scores: step.scores }) : s);
   const over = s.phase === "over";
-  document.getElementById("kk-players-list").innerHTML = DiceCommon.playersHtml(s.computer, s.current, totals.map((t) => tKK("dg_points", { n: t })), over);
-  document.getElementById("kk-round").textContent = tKK("dg_round_of", { n: s.round, m: s.rounds });
-  renderDiceKK();
-  renderFlapsKK();
-  const humanTurn = !over && !s.computer[s.current];
+  document.getElementById("kk-players-list").innerHTML = DiceCommon.playersHtml(s.computer, step ? step.player : s.current, totals.map((t) => tKK("dg_points", { n: t })), over && !step);
+  document.getElementById("kk-round").textContent = tKK("dg_round_of", { n: step ? step.round : s.round, m: s.rounds });
+  renderDiceKK(step);
+  renderFlapsKK(step);
+  const humanTurn = !step && !over && !s.computer[s.current];
   const sel = sumKK(AppStateKK.selected);
   document.getElementById("kk-selected").textContent = humanTurn && s.phase === "close" ? tKK("kk_selected", { n: sel, m: sumKK(s.dice) }) : "";
   document.getElementById("kk-roll2").disabled = !(humanTurn && s.phase === "roll");
+  document.getElementById("kk-roll2").classList.toggle("hidden", !!step);
   const one = document.getElementById("kk-roll1");
   one.classList.toggle("hidden", !(humanTurn && KlappenkastenCore.canOneDie(s)));
   one.disabled = !(humanTurn && s.phase === "roll");
-  document.getElementById("kk-close").disabled = !(humanTurn && s.phase === "close" && AppStateKK.selected.length > 0);
+  const close = document.getElementById("kk-close");
+  close.disabled = !(humanTurn && s.phase === "close" && AppStateKK.selected.length > 0);
+  close.classList.toggle("hidden", !!step);
+  document.getElementById("kk-next").classList.toggle("hidden", !step);
+  document.getElementById("kk-skip").classList.toggle("hidden", !step);
   document.getElementById("undo-btn").disabled = AppStateKK.undoStack.length === 0;
-  renderScoresKK();
-  setStatusKK(over ? "" : turnStatusKK());
-  renderLogKK(over);
+  renderScoresKK(step);
+  const lead = step && r.at === 0 && r.lead ? turnTextKK(r.lead) + " " : "";
+  DiceCommon.setText(document.getElementById("kk-step"), step ? lead + stepTextKK(step) : "");
+  setStatusKK(step ? I18n.t("ui_status_computer_turn") : over ? "" : turnStatusKK());
+  // The list of the last turns would give the shown turn away.
+  if (step) document.getElementById("kk-last").innerHTML = "";
+  else renderLogKK();
 }
 
 /*** Setup ***/
@@ -341,6 +410,8 @@ function initKlappenkastenApp() {
   document.getElementById("kk-roll2").addEventListener("click", () => rollKK(2));
   document.getElementById("kk-roll1").addEventListener("click", () => rollKK(1));
   document.getElementById("kk-close").addEventListener("click", closeFlapsKK);
+  document.getElementById("kk-next").addEventListener("click", nextStepKK);
+  document.getElementById("kk-skip").addEventListener("click", skipKK);
   document.getElementById("undo-btn").addEventListener("click", undoKK);
   const D = (v) => Howto.die(v, 44), F = (n, st) => Howto.tile(n, st, 28);
   const flaps = () => { let h = ""; for (let i = 1; i <= 9; i++) h += F(i, i === 3 || i === 5 ? "shut" : ""); return h; };
@@ -354,12 +425,13 @@ function initKlappenkastenApp() {
     I18n.onChange(() => { if (AppStateKK.state) renderKK(); });
   }
   const saved = typeof GameStorage !== "undefined" ? GameStorage.load(KLAPPENKASTEN_SAVE_KEY) : null;
-  if (saved && validStateKK(saved.state)) {
+  if (saved && validStateKK(saved.state, validReplayKK(saved.replay))) {
     AppStateKK.state = saved.state;
     AppStateKK.undoStack = Array.isArray(saved.undoStack) ? saved.undoStack : [];
     AppStateKK.selected = [];
-    AppStateKK.log = [];
+    AppStateKK.log = Array.isArray(saved.log) ? saved.log : [];
     AppStateKK.moves = [];
+    AppStateKK.replay = validReplayKK(saved.replay);
     AppStateKK.logged = saved.state.seq || 0;
     DiceCommon.showBoard();
     afterActionKK();

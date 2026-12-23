@@ -31,6 +31,24 @@ const view = (page) => page.evaluate(() => {
   };
 });
 
+const stepView = (page) => page.evaluate(() => {
+  const box = (id) => { const e = document.getElementById(id); return e && e.offsetHeight > 0 ? e.getBoundingClientRect() : null; };
+  const r = AppStateSW.replay, st = r ? r.steps[r.at] : null;
+  const nums = (sel) => Array.from(document.querySelectorAll(sel)).map((h) => parseInt(h.textContent, 10));
+  return {
+    step: st,
+    text: (document.getElementById("sw-step") || {}).textContent || "",
+    dice: document.getElementById("sw-dice").getAttribute("aria-label") || "",
+    ringed: nums(".sw-hole-last"), pegged: nums(".sw-hole-pegged"),
+    next: !!box("sw-next"), skip: !!box("sw-skip"), roll: !!box("sw-roll"),
+    heights: [box("sw-next"), box("sw-skip")].map((b) => (b ? b.height : 0)),
+    visible: ["sw-step", "sw-dice", "sw-holes", "sw-next"].map(box).every((b) => b && b.top >= -1 && b.bottom <= innerHeight + 1),
+    log: document.getElementById("sw-last").textContent,
+    state: JSON.stringify(AppStateSW.state),
+    overflow: document.documentElement.scrollWidth - innerWidth
+  };
+});
+
 // Taps the first hole of a legal way (task 234: the way buttons may also
 // name a way whose holes are taken).
 async function tapLegal(page) {
@@ -72,20 +90,38 @@ async function humanTurn(page) {
   check("your last roll stays " + JSON.stringify(a), a.who === "Letzter Wurf: Du" && /Würfel/.test(a.dice) && /^Du: .* nichts passt\./.test(a.status));
   check("then Weiter for computer 1: " + a.status, a.next === "Weiter" && !a.roll && /Computer 1 ist dran: tippe auf Weiter\.$/.test(a.status) && a.cur === 1);
   check("Weiter 44 px (" + a.nextH + ")", a.nextH >= 43.5);
+  // Task 283: the computers' turns one roll at a time.
   await page.click("#sw-next");
   await page.waitForTimeout(50);
-  const b = await view(page);
-  check("computer 1 played its turn: " + b.status, /^Computer 1 hat \d \+ \d(, \d \+ \d)* gewürfelt\./.test(b.status) && b.who === "Letzter Wurf: Computer 1" && b.cur === 2);
-  check("computer 2 waits: " + b.status, b.next === "Weiter" && /Computer 2 ist dran: tippe auf Weiter\.$/.test(b.status));
-  check("no sideways scroll", b.overflow <= 0);
+  const b = await stepView(page);
+  check("computer 1 shows its first roll " + JSON.stringify(b), !!b.step && b.step.player === 1 && b.next && b.skip && !b.roll);
+  const saved = await page.evaluate(() => localStorage.getItem("einkchess_save_steckwuerfeln"));
   await page.reload({ waitUntil: "load" });
   await page.waitForTimeout(600);
-  const c = await view(page);
-  check("reload keeps the shown turn " + JSON.stringify({ c: c.status, b: b.status }), c.status === b.status && c.who === b.who && c.next === "Weiter" && c.seq === b.seq);
-  await page.click("#sw-next");
-  await page.waitForTimeout(50);
+  const c = await stepView(page);
+  check("reload keeps the shown step " + JSON.stringify([b.text, c.text]), c.text === b.text && c.state === b.state && c.next);
+  const players = new Set();
+  let stuck = 0, pegs = 0;
+  for (let n = 0; n < 80; n++) {
+    const v = await stepView(page);
+    if (!v.step) break;
+    players.add(v.step.player);
+    check("step dice " + v.dice, v.dice.indexOf(v.step.dice.join(", ")) >= 0);
+    check("ringed holes are the pegged ones " + JSON.stringify([v.ringed, v.step.hit]), JSON.stringify(v.ringed) === JSON.stringify(v.step.hit));
+    check("pegged holes are filled " + JSON.stringify([v.pegged, v.step.open]), v.pegged.length === 11 - v.step.open.length);
+    if (v.step.kind === "peg") { pegs++; check("sentence: " + v.text, /^Computer \d würfelt .*\d.* und steckt .*\d/.test(v.text)); }
+    if (v.step.kind === "stuck") { stuck++; check("sentence: " + v.text, /^Computer \d: .* nichts passt\. \d+ Punkte/.test(v.text)); }
+    check("dice, board and Weiter visible together", v.visible);
+    check("buttons 44 px " + v.heights, v.heights.every((h) => h >= 43.5));
+    check("the log does not give the turn away", v.log === "");
+    check("no sideways scroll", v.overflow <= 0);
+    await page.click("#sw-next");
+    await page.waitForTimeout(20);
+  }
+  check("both computers showed pegs and a stuck roll (" + pegs + ", " + stuck + ")", players.size === 2 && pegs > 0 && stuck === 2);
   const d = await view(page);
   check("game over waits for Ergebnis " + JSON.stringify(d), d.phase === "over" && d.pending && d.next === "Ergebnis" && /Das Spiel ist aus: tippe auf Ergebnis\.$/.test(d.status) && d.result === "" && d.who === "Letzter Wurf: Computer 2");
+  check("the log names rolls and holes", /Computer 2 hat gesteckt: .*→/.test(await page.evaluate(() => document.getElementById("sw-last").textContent)));
   check("no result window yet", await page.evaluate(() => !Array.from(document.querySelectorAll(".result-modal, #result-modal")).some((m) => m.offsetHeight > 0)));
   check("saved while waiting", await page.evaluate(() => { const v = JSON.parse(localStorage.getItem("einkchess_save_steckwuerfeln") || "null"); return !!v && v.pending === true && v.state.phase === "over"; }));
   await page.reload({ waitUntil: "load" });
@@ -99,6 +135,40 @@ async function humanTurn(page) {
   check("save gone after the result", await page.evaluate(() => localStorage.getItem("einkchess_save_steckwuerfeln") === null));
   await page.evaluate(() => { if (window.ResultModal) window.ResultModal.hide(); });
 
+  // Skip and Continue lead to the same kind of end: your turn or the result.
+  await page.evaluate((v) => localStorage.setItem("einkchess_save_steckwuerfeln", v), saved);
+  await page.reload({ waitUntil: "load" });
+  await page.waitForTimeout(600);
+  await page.click("#sw-skip");
+  const k = await view(page);
+  check("Skip plays to the end " + JSON.stringify(k), k.phase === "over" && k.next === "Ergebnis" && k.who === "Letzter Wurf: Computer 2");
+
+  // Every way to play, three computers: all steps and Skip end at your turn or the result.
+  for (const mode of ["score", "shared"]) {
+    for (const sixes of ["again", "out", "plug"]) {
+      for (const skip of [false, true]) {
+        await page.evaluate(([m, x]) => {
+          DiceCommon.setMode("ai");
+          document.getElementById("sw-players").value = "4";
+          document.getElementById("sw-mode").value = m;
+          document.getElementById("sw-sixes").value = x;
+          document.getElementById("sw-rounds").value = "1";
+          startGameSW();
+        }, [mode, sixes]);
+        let bad = 0, steps = 0;
+        for (let n = 0; n < 400; n++) {
+          const st = await page.evaluate(() => ({ replay: !!AppStateSW.replay, phase: AppStateSW.state.phase, cpu: !!AppStateSW.state.computer[AppStateSW.state.current], pending: AppStateSW.pending, me: !AppStateSW.state.out[0] }));
+          if (st.replay) { steps++; if (!(await stepView(page)).visible) bad++; await page.click(skip ? "#sw-skip" : "#sw-next"); continue; }
+          if (st.phase === "over") break;
+          if (st.cpu) { await page.click("#sw-next"); continue; }
+          if (st.phase === "plug") await tapLegal(page); else await page.click("#sw-roll");
+        }
+        const end = await view(page);
+        check(mode + "/" + sixes + "/" + (skip ? "skip" : "continue") + " ends with the result " + JSON.stringify([steps, bad, end.phase]), end.phase === "over" && end.pending && bad === 0 && steps >= 0);
+      }
+    }
+  }
+
   // Shared board: computer 1 answers your peg at once; its holes have a ring.
   let ringed = false;
   for (let g = 0; g < 6 && !ringed; g++) {
@@ -108,6 +178,9 @@ async function humanTurn(page) {
     if (!(await page.$("#sw-ways button"))) continue;
     await tapLegal(page);
     await page.waitForTimeout(50);
+    const sv = await stepView(page);
+    if (sv.step && sv.step.kind === "peg") check("shared: step with ringed holes " + sv.text, JSON.stringify(sv.ringed) === JSON.stringify(sv.step.hit) && /^Computer würfelt .*\d.* und steckt .*\d/.test(sv.text));
+    if (sv.step) await page.click("#sw-next");
     const r = await page.evaluate(() => ({ last: AppStateSW.state.last, rings: Array.from(document.querySelectorAll(".sw-hole-last")).map((h) => parseInt(h.textContent, 10)), status: document.getElementById("board-info").textContent.trim() }));
     if (r.last && r.last.player === 1 && r.last.kind === "plug") {
       ringed = true;

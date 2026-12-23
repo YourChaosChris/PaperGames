@@ -44,6 +44,15 @@
   outline-offset: 3px;
 }
 
+/* Task 283: the sentence of the shown computer roll. */
+.dg-step:not(:empty) {
+  margin: var(--space-2) 0;
+  padding: var(--space-2);
+  border: 2px solid #141413;
+  border-radius: var(--radius);
+  text-align: center;
+}
+
 .sw-dice-who {
   text-align: center;
   min-height: 1.4em;

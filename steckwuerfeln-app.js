@@ -11,11 +11,12 @@
 //
 // Turns stay readable (task 167): every computer turn waits for "Continue"
 // (#sw-next), except right after a person pegged on the shared board. The
-// dice of the last roll stay on screen ("Last roll: ...") until the person
-// rolls; the status line names every roll of the computer's turn, and on the
-// shared board the holes it pegged get a double ring. When the game is over
-// the last roll stays too and the result only opens with "Result" (the same
-// button). Shown turn and waiting result are saved with the game.
+// turn is then shown one roll at a time (task 283): dice, board, the holes
+// just pegged with a ring and a sentence, "Continue" for the next roll or
+// "Skip turn". The dice of the last roll stay on screen ("Last roll: ...")
+// until the person rolls. When the game is over the last roll stays too and
+// the result only opens with "Result" (the same button). Shown turn and
+// waiting result are saved with the game.
 //
 // Nothing is suggested in advance (task 234): the legal holes are only
 // marked with "Show move suggestions" (move-hints.js) or on level Easy.
@@ -33,10 +34,12 @@ const STECKWUERFELN_SAVE_KEY = "einkchess_save_steckwuerfeln";
 const AppStateSW = {
   state: null,
   undoStack: [],
-  log: [],      // the last events, newest first (not saved)
+  log: [],      // the last events, newest first
   logged: 0,    // state.seq of the newest logged event
   lead: -1,     // state.seq of the event the status line starts with (-1: none)
   turn: null,   // the rolls of the last computer turn: { player, seq, rolls }
+  replay: null,   // the computer turn being shown: { steps, at }
+  moves: [],      // what a computer pegged so far in its running turn (not saved)
   pending: false, // the game is over, the result waits for "Result"
   finished: false // the result has been shown
 };
@@ -70,6 +73,8 @@ function saveSW() {
     undoStack: AppStateSW.undoStack.slice(-50),
     lead: AppStateSW.lead,
     turn: AppStateSW.turn,
+    log: AppStateSW.log,
+    replay: AppStateSW.replay,
     pending: AppStateSW.pending
   });
 }
@@ -104,6 +109,8 @@ function startGameSW() {
   AppStateSW.logged = 0;
   AppStateSW.lead = -1;
   AppStateSW.turn = null;
+  AppStateSW.replay = null;
+  AppStateSW.moves = [];
   AppStateSW.pending = false;
   AppStateSW.finished = false;
   setResultSW("");
@@ -116,7 +123,10 @@ function noteSW() {
   const s = AppStateSW.state;
   if (!s.last || s.seq === AppStateSW.logged) return;
   AppStateSW.logged = s.seq;
-  AppStateSW.log.unshift(JSON.parse(JSON.stringify(s.last)));
+  const entry = JSON.parse(JSON.stringify(s.last));
+  entry.moves = AppStateSW.moves;
+  AppStateSW.moves = [];
+  AppStateSW.log.unshift(entry);
   AppStateSW.log = AppStateSW.log.slice(0, 3);
 }
 
@@ -130,32 +140,48 @@ function humanInSW(s) {
   return s.computer.some((c, i) => !c && !s.out[i]);
 }
 
-// One whole turn of the computer to move; every roll is written down.
+// One whole turn of the computer to move; every roll is written down, and
+// every roll is one step to show.
 function computerTurnSW() {
   const p = AppStateSW.state.current;
   const rolls = [];
+  const steps = [];
   let guard = 0;
   while (waitingSW(AppStateSW.state) && AppStateSW.state.current === p && guard++ < 200) {
     const before = AppStateSW.state;
     const next = SteckwuerfelnCore.aiStep(before);
     if (next === before) break;
     AppStateSW.state = next;
+    const ended = next.seq !== before.seq;
     if (next.phase === "plug" && next.dice.length) rolls.push(next.dice.slice());
-    if (next.seq !== before.seq) {
+    const step = { player: p, round: before.round, scores: next.scores, out: next.out };
+    if (before.phase === "plug") {
+      const hit = before.open.filter((f) => next.open.indexOf(f) < 0 || (ended && next.last.kind === "full"));
+      // On a shared board the turn ends with the peg.
+      const fields = ended && next.last.kind === "plug" ? next.last.fields.slice() : hit;
+      AppStateSW.moves.push({ dice: before.dice.slice(), fields: fields });
+      steps.push(Object.assign(step, { kind: ended && next.last.kind === "full" ? "full" : "peg", dice: before.dice.slice(), hit: fields, open: before.open.filter((f) => fields.indexOf(f) < 0) }));
+    }
+    if (ended) {
       noteSW();
+      const kind = next.last.kind;
       // A roll that ends the turn (or rolls again) never reaches "plug".
-      if (["stuck", "pass", "out", "again"].indexOf(next.last.kind) >= 0) rolls.push(next.last.dice.slice());
-      if (next.last.kind !== "again") break;
+      if (["stuck", "pass", "out", "again"].indexOf(kind) >= 0) {
+        rolls.push(next.last.dice.slice());
+        steps.push(Object.assign(step, { kind: kind, dice: next.last.dice.slice(), hit: [], open: before.open.slice(), points: next.last.points }));
+      }
+      if (kind !== "again") break;
     }
   }
   AppStateSW.turn = { player: p, seq: AppStateSW.state.seq, rolls: rolls };
   AppStateSW.lead = AppStateSW.state.seq;
+  return steps;
 }
 
 // Right after a person pegged on the shared board (or at the start) the
 // next computer plays at once; after any other turn it waits for
 // "Continue", so that the last roll can be read. With no person left the
-// computers play the rest at once.
+// computers play the rest at once, without steps.
 function runComputersSW() {
   const s = AppStateSW.state;
   if (!waitingSW(s)) return;
@@ -164,21 +190,57 @@ function runComputersSW() {
     while (waitingSW(AppStateSW.state) && guard++ < 5000) computerTurnSW();
     return;
   }
-  if (!s.last || (!s.computer[s.last.player] && s.last.kind === "plug")) computerTurnSW();
+  if (!s.last || (!s.computer[s.last.player] && s.last.kind === "plug")) showTurnSW(computerTurnSW());
+}
+
+function showTurnSW(steps) {
+  if (steps.length) AppStateSW.replay = { steps: steps, at: 0 };
 }
 
 function afterActionSW() {
   noteSW();
-  runComputersSW();
+  if (!AppStateSW.replay) runComputersSW();
   // The end waits for "Result" (task 167).
   if (AppStateSW.state.phase === "over" && !AppStateSW.finished) AppStateSW.pending = true;
   renderSW();
   saveSW();
+  showStepSW();
+}
+
+// Brings dice, board and buttons of the shown step on screen.
+function showStepSW() {
+  if (AppStateSW.replay) document.getElementById("sw-step").scrollIntoView({ block: "start" });
+}
+
+// The next step of the shown turn; after the last one the next computer's
+// turn, until a person is to roll.
+function nextStepSW() {
+  const r = AppStateSW.replay;
+  if (r.at < r.steps.length - 1) {
+    r.at += 1;
+    renderSW();
+    saveSW();
+    showStepSW();
+    return;
+  }
+  AppStateSW.replay = null;
+  if (waitingSW(AppStateSW.state) && humanInSW(AppStateSW.state)) showTurnSW(computerTurnSW());
+  afterActionSW();
+}
+
+// Plays every computer turn up to the next person (or the end) at once.
+function skipSW() {
+  if (!AppStateSW.replay) return;
+  AppStateSW.replay = null;
+  let guard = 0;
+  while (waitingSW(AppStateSW.state) && humanInSW(AppStateSW.state) && guard++ < 5000) computerTurnSW();
+  afterActionSW();
 }
 
 function nextSW() {
   const s = AppStateSW.state;
   if (!s) return;
+  if (AppStateSW.replay) { nextStepSW(); return; }
   if (s.phase === "over" && AppStateSW.pending) {
     AppStateSW.pending = false;
     AppStateSW.finished = true;
@@ -188,13 +250,13 @@ function nextSW() {
     return;
   }
   if (!waitingSW(s)) return;
-  computerTurnSW();
+  showTurnSW(computerTurnSW());
   afterActionSW();
 }
 
 function rollSW() {
   const s = AppStateSW.state;
-  if (!s || s.phase !== "roll" || s.computer[s.current]) return;
+  if (!s || AppStateSW.replay || s.phase !== "roll" || s.computer[s.current]) return;
   AppStateSW.lead = -1;
   AppStateSW.state = SteckwuerfelnCore.roll(s);
   // A roll that ends the person's turn stays readable.
@@ -204,7 +266,7 @@ function rollSW() {
 
 function plugSW(fields) {
   const s = AppStateSW.state;
-  if (!s || s.phase !== "plug" || s.computer[s.current]) return;
+  if (!s || AppStateSW.replay || s.phase !== "plug" || s.computer[s.current]) return;
   const next = SteckwuerfelnCore.plug(s, fields);
   if (next === s) return;
   AppStateSW.undoStack.push(JSON.parse(JSON.stringify(s)));
@@ -223,6 +285,8 @@ function undoSW() {
   if (!prev) return;
   AppStateSW.state = prev;
   AppStateSW.log = [];
+  AppStateSW.replay = null;
+  AppStateSW.moves = [];
   AppStateSW.logged = prev.seq;
   AppStateSW.lead = -1;
   AppStateSW.pending = false;
@@ -326,7 +390,7 @@ function wrongSW() {
   setStatusSW(I18n.msg(text));
 }
 
-function renderHolesSW() {
+function renderHolesSW(step) {
   const s = AppStateSW.state;
   const wrap = document.getElementById("sw-holes");
   wrap.innerHTML = "";
@@ -334,13 +398,13 @@ function renderHolesSW() {
   // way pegs the whole way (one hole, or both holes of the single dice),
   // any other says what fits. The legal holes are only marked with move
   // suggestions or on level Easy (task 234).
-  const active = s.phase === "plug" && !s.computer[s.current];
+  const active = !step && s.phase === "plug" && !s.computer[s.current];
   const ways = active ? SteckwuerfelnCore.choices(s) : [];
   const marked = active && hintsSW();
   // The holes a computer has just pegged on the shared board (task 167).
-  const fresh = s.last && s.last.kind === "plug" && s.computer[s.last.player] && AppStateSW.lead === s.seq ? s.last.fields : [];
+  const fresh = step ? step.hit : s.last && s.last.kind === "plug" && s.computer[s.last.player] && AppStateSW.lead === s.seq ? s.last.fields : [];
   SteckwuerfelnCore.FIELDS.forEach((n) => {
-    const free = s.open.indexOf(n) >= 0;
+    const free = (step || s).open.indexOf(n) >= 0;
     const way = free ? ways.filter((w) => w.indexOf(n) >= 0)[0] : null;
     const tappable = active && free;
     const hole = document.createElement(tappable ? "button" : "span");
@@ -367,8 +431,8 @@ function shownDiceSW() {
   return { dice: [], who: -1 };
 }
 
-function renderDiceSW() {
-  const shown = shownDiceSW();
+function renderDiceSW(step) {
+  const shown = step ? { dice: step.dice, who: -1 } : shownDiceSW();
   const wrap = document.getElementById("sw-dice");
   let html = "";
   shown.dice.forEach((d) => { html += DiceCommon.dieSvg(d); });
@@ -377,6 +441,15 @@ function renderDiceSW() {
   wrap.setAttribute("aria-label", shown.dice.length ? tSW("dg_dice_aria", { dice: shown.dice.join(", ") }) : tSW("dg_dice_none"));
   document.getElementById("sw-total").textContent = shown.dice.length ? "= " + sumSW(shown.dice) : "";
   DiceCommon.setText(document.getElementById("sw-dice-who"), shown.who >= 0 ? tSW("sw_dice_last", { name: nameSW(shown.who) }) : "");
+}
+
+// What a shown step says: the roll and the holes, or the roll that did not fit.
+function stepTextSW(step) {
+  const l = { kind: step.kind, player: step.player, dice: step.dice, points: step.points };
+  if (step.kind !== "peg" && step.kind !== "full") return eventTextSW(l);
+  const ltr = (list) => "\u2066" + list.join(" + ") + "\u2069";
+  const text = tSW("sw_step_plug", { name: nameSW(step.player), dice: ltr(step.dice), fields: ltr(step.hit) });
+  return step.kind === "full" ? text + " " + eventTextSW(l) : text;
 }
 
 // The status line for the turn that has just ended (task 167): all rolls of
@@ -396,7 +469,7 @@ function renderWaysSW() {
   const s = AppStateSW.state;
   const wrap = document.getElementById("sw-ways");
   wrap.innerHTML = "";
-  if (s.phase !== "plug" || s.computer[s.current]) return;
+  if (AppStateSW.replay || s.phase !== "plug" || s.computer[s.current]) return;
   // Without move suggestions the buttons name the ways of the roll, also
   // one whose holes are taken (task 234); such a tap says what fits.
   const legal = SteckwuerfelnCore.choices(s);
@@ -411,8 +484,8 @@ function renderWaysSW() {
   });
 }
 
-function renderScoresSW() {
-  const s = AppStateSW.state;
+function renderScoresSW(step) {
+  const s = step ? Object.assign({}, AppStateSW.state, { scores: step.scores }) : AppStateSW.state;
   const table = document.getElementById("sw-scores");
   if (s.mode !== "score") { table.innerHTML = ""; table.classList.add("hidden"); return; }
   table.classList.remove("hidden");
@@ -432,37 +505,54 @@ function renderScoresSW() {
 function renderLogSW() {
   const wrap = document.getElementById("sw-last");
   wrap.innerHTML = "";
-  AppStateSW.log.forEach((l) => {
+  const s = AppStateSW.state;
+  const line = (text) => {
     const p = document.createElement("div");
-    p.textContent = eventTextSW(l);
+    p.textContent = text;
     wrap.appendChild(p);
+  };
+  AppStateSW.log.forEach((l) => {
+    const moves = s.computer[l.player] && l.moves ? l.moves : [];
+    // "3 + 5 > 8 · 2 + 4 > 2 + 4": the dice and the holes pegged with them.
+    if (moves.length) line(tSW("sw_last_rolls", { name: nameSW(l.player), moves: "\u2066" + moves.map((m) => m.dice.join(" + ") + " \u2192 " + m.fields.join(" + ")).join(" \u00b7 ") + "\u2069" }));
+    if (!(moves.length && l.kind === "plug")) line(eventTextSW(l));
   });
 }
 
 function renderSW() {
   const s = AppStateSW.state;
   if (!s) return;
-  const over = s.phase === "over";
+  const step = AppStateSW.replay ? AppStateSW.replay.steps[AppStateSW.replay.at] : null;
+  const over = !step && s.phase === "over";
+  const view = step ? Object.assign({}, s, { scores: step.scores, out: step.out }) : s;
   const extra = s.mode === "score"
-    ? SteckwuerfelnCore.totals(s).map((t) => tSW("dg_points", { n: t }))
-    : s.out.map((o) => (o ? tSW("sw_out_tag") : ""));
-  document.getElementById("sw-players-list").innerHTML = DiceCommon.playersHtml(s.computer, s.current, extra, over);
-  document.getElementById("sw-round").textContent = s.mode === "score" ? tSW("dg_round_of", { n: s.round, m: s.rounds }) : "";
-  renderDiceSW();
-  renderHolesSW();
+    ? SteckwuerfelnCore.totals(view).map((t) => tSW("dg_points", { n: t }))
+    : view.out.map((o) => (o ? tSW("sw_out_tag") : ""));
+  document.getElementById("sw-players-list").innerHTML = DiceCommon.playersHtml(s.computer, step ? step.player : s.current, extra, over);
+  document.getElementById("sw-round").textContent = s.mode === "score" ? tSW("dg_round_of", { n: step ? step.round : s.round, m: s.rounds }) : "";
+  renderDiceSW(step);
+  renderHolesSW(step);
   renderWaysSW();
-  const humanTurn = !over && !s.computer[s.current];
+  const humanTurn = !step && !over && !s.computer[s.current];
   const roll = document.getElementById("sw-roll");
   roll.disabled = !(humanTurn && s.phase === "roll");
   // "Continue" (a computer waits) or "Result" (task 167) instead of the roll button.
-  const waiting = waitingSW(s) && humanInSW(s);
+  const waiting = !step && waitingSW(s) && humanInSW(s);
   const result = over && AppStateSW.pending;
   const next = document.getElementById("sw-next");
-  roll.classList.toggle("hidden", waiting || result);
-  next.classList.toggle("hidden", !(waiting || result));
+  roll.classList.toggle("hidden", !!step || waiting || result);
+  next.classList.toggle("hidden", !(step || waiting || result));
+  document.getElementById("sw-skip").classList.toggle("hidden", !step);
   I18n.setKey(next, result ? "sw_result" : "sw_next");
   document.getElementById("undo-btn").disabled = AppStateSW.undoStack.length === 0;
-  renderScoresSW();
+  renderScoresSW(step);
+  DiceCommon.setText(document.getElementById("sw-step"), step ? stepTextSW(step) : "");
+  if (step) {
+    // The list of the last events would give the shown turn away.
+    document.getElementById("sw-last").innerHTML = "";
+    setStatusSW(I18n.t("ui_status_computer_turn"));
+    return;
+  }
   renderLogSW();
   const lead = leadTextSW();
   let tail = "";
@@ -486,6 +576,7 @@ function initSteckwuerfelnApp() {
   document.getElementById("start-sw-game").addEventListener("click", startGameSW);
   document.getElementById("sw-roll").addEventListener("click", rollSW);
   document.getElementById("sw-next").addEventListener("click", nextSW);
+  document.getElementById("sw-skip").addEventListener("click", skipSW);
   document.getElementById("undo-btn").addEventListener("click", undoSW);
   updateSetupSW();
   const D = (v) => Howto.die(v, 44), P = (n, st) => Howto.tile(n, st, 36);
@@ -500,10 +591,13 @@ function initSteckwuerfelnApp() {
   }
   if (typeof MoveHints !== "undefined") MoveHints.onChange(() => { if (AppStateSW.state) renderSW(); });
   const saved = typeof GameStorage !== "undefined" ? GameStorage.load(STECKWUERFELN_SAVE_KEY) : null;
+  const replay = saved && saved.replay && Array.isArray(saved.replay.steps) && saved.replay.steps[saved.replay.at] ? saved.replay : null;
   if (saved && validStateSW(saved.state, saved.pending)) {
     AppStateSW.state = saved.state;
     AppStateSW.undoStack = Array.isArray(saved.undoStack) ? saved.undoStack : [];
-    AppStateSW.log = [];
+    AppStateSW.log = Array.isArray(saved.log) ? saved.log : [];
+    AppStateSW.replay = replay;
+    AppStateSW.moves = [];
     AppStateSW.logged = saved.state.seq || 0;
     // Saves from before task 167 have no shown turn: nothing waits to be read.
     AppStateSW.lead = typeof saved.lead === "number" ? saved.lead : -1;

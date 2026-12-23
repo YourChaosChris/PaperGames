@@ -41,6 +41,20 @@
   opacity: 1;
 }
 
+/* Task 283: the flaps a computer has just closed, and its sentence. */
+.kk-flap-last {
+  outline: 4px solid #141413;
+  outline-offset: 2px;
+}
+
+.dg-step:not(:empty) {
+  margin: var(--space-2) 0;
+  padding: var(--space-2);
+  border: 2px solid #141413;
+  border-radius: var(--radius);
+  text-align: center;
+}
+
 /* What the computers did, above the board so it is seen first. */
 .kk-last:not(:empty) {
   margin: var(--space-2) 0;
