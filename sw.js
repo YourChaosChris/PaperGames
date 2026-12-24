@@ -1329,7 +1329,7 @@ const FILE_HASHES = {
   "css/baghchal.css": "d7c7348a",
   "css/bingo.css": "aff48d85",
   "css/blackjack.css": "a5449f1c",
-  "css/blockers.css": "33b63302",
+  "css/blockers.css": "d2efd8b4",
   "css/bridge.css": "5d597124",
   "css/bullsandcows.css": "38f3da3e",
   "css/cake.css": "224af1a2",

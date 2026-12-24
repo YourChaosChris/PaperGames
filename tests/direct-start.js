@@ -22,6 +22,12 @@ const slugs = fs.readdirSync(ROOT).filter((f) => /-rules\.html$/.test(f))
     const page = await context.newPage();
     try {
       await page.goto(BASE + slug + ".html?lang=de", { waitUntil: "load" });
+      // Old names (abalone.html ...) forward to the new page, and a slow
+      // machine draws the board late: wait for it, then check as before.
+      await page.waitForFunction(() => {
+        const bc = document.getElementById("board-container");
+        return document.readyState === "complete" && !!bc && bc.querySelectorAll("*").length > 3;
+      }, null, { timeout: 15000 }).catch(() => {});
       await page.waitForTimeout(1200);
       const r = await page.evaluate(() => {
         const vis = (el) => { if (!el) return false; const b = el.getBoundingClientRect(); const s = getComputedStyle(el); return b.width > 0 && b.height > 0 && s.visibility !== "hidden" && s.display !== "none"; };
