@@ -13,6 +13,12 @@
 
 const RELEASE_NOTES = [
   {
+    version: "v328",
+    date: "2026-12-25",
+    key: "release_v328",
+    text: "Card backs (in the settings) and the letters motif for Pairs are now there for everyone."
+  },
+  {
     version: "v327",
     date: "2026-12-24",
     key: "release_v327",

@@ -1375,7 +1375,7 @@ margin: var(--space-2) 0;
 
 @media (max-width: 600px) {
   .game-page .user-panel {
-      flex-wrap: nowrap;
+      flex-wrap: wrap; /* large text or wide fonts: a second row, not sideways */
       justify-content: flex-start;
     }
     .game-page .game-switch {
@@ -1551,6 +1551,13 @@ margin: var(--space-2) 0;
   font-size: 2rem;
   font-weight: 800;
   vertical-align: middle;
+}
+
+/* The one-word name must fit at 360 px with 150 % text and a wide font. */
+@media (max-width: 400px) {
+  .home-hero h1 {
+    font-size: 1.7rem;
+  }
 }
 
 .home-tagline {
@@ -3649,6 +3656,11 @@ button.concan-meld {
   margin: 0;
 }
 
+/* One line also with wide fonts (Verdana, DejaVu). */
+.home-hero-short .offline-status {
+  font-size: 0.8rem;
+}
+
 .home-hero-short .home-hero-actions > * {
   margin-top: var(--space-2);
 }
@@ -4511,6 +4523,7 @@ button.concan-meld {
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-wrap: wrap; /* large text or wide fonts */
   margin: 0.3rem 0;
 }
 
@@ -4760,4 +4773,49 @@ button.concan-meld {
   border: 2px solid #141413;
   border-radius: var(--radius);
   text-align: center;
+}
+
+/* Card backs to choose in the settings (CardBacks in high-contrast.js),
+   for every game that draws a hidden card with one of these classes. */
+:root[data-pg-back="dots"] .pc-card-back,
+:root[data-pg-back="dots"] .klondike-card-back,
+:root[data-pg-back="dots"] .spider-card-back,
+:root[data-pg-back="dots"] .pyramidsolitaire-card-back,
+:root[data-pg-back="dots"] .maumau-stock,
+:root[data-pg-back="dots"] .pairs-card-down {
+  background: radial-gradient(circle, var(--border) 1.6px, #fff 2.2px) 0 0 / 8px 8px;
+}
+
+:root[data-pg-back="check"] .pc-card-back,
+:root[data-pg-back="check"] .klondike-card-back,
+:root[data-pg-back="check"] .spider-card-back,
+:root[data-pg-back="check"] .pyramidsolitaire-card-back,
+:root[data-pg-back="check"] .maumau-stock,
+:root[data-pg-back="check"] .pairs-card-down {
+  background:
+    repeating-linear-gradient(45deg, transparent, transparent 5px, var(--border) 5px, var(--border) 6px),
+    repeating-linear-gradient(-45deg, #fff, #fff 5px, var(--border) 5px, var(--border) 6px);
+}
+
+:root[data-pg-back="waves"] .pc-card-back,
+:root[data-pg-back="waves"] .klondike-card-back,
+:root[data-pg-back="waves"] .spider-card-back,
+:root[data-pg-back="waves"] .pyramidsolitaire-card-back,
+:root[data-pg-back="waves"] .maumau-stock,
+:root[data-pg-back="waves"] .pairs-card-down {
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='8'%3E%3Cpath d='M0 4 Q4 0 8 4 T16 4' fill='none' stroke='%23111' stroke-width='1.4'/%3E%3C/svg%3E") 0 0 / 16px 8px #fff;
+}
+
+.card-back-select {
+  min-height: 44px;
+  max-width: 100%;
+  margin: 0.3rem 0.5rem 0.3rem 0;
+}
+
+.card-back-sample {
+  display: inline-block;
+  vertical-align: middle;
+  width: 44px;
+  height: 62px;
+  border: 2px solid var(--border);
 }

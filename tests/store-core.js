@@ -51,7 +51,6 @@ async function main() {
   check("web supporter false", web.store.isSupporter() === false);
   check("web buy unavailable", JSON.stringify(await web.store.buy("supporter")) === JSON.stringify({ ok: false, reason: "unavailable" }));
   check("web restore empty", (await web.store.restore()).length === 0);
-  check("web card back lines", web.store.cardBack() === "lines");
 
   const expected = [["tip_small", 1.99], ["tip_medium", 4.99], ["tip_large", 9.99]];
   check("product ids and prices", JSON.stringify(web.store.PRODUCTS.map((p) => [p.id, p.price])) === JSON.stringify(expected));
@@ -64,12 +63,9 @@ async function main() {
   const session = storage();
   const sim = scenario({ store: 1, simulate: 1, sessionStorage: session });
   check("simulated tip succeeds", (await sim.store.buy("tip_medium")).ok === true);
-  check("any tip unlocks the extras", sim.store.isSupporter() === true);
+  check("any tip unlocks the badge", sim.store.isSupporter() === true);
   check("the former pack is no longer sold", (await sim.store.buy("supporter")).ok === false);
-  sim.store.setCardBack("dots");
-  check("supporter selects dots", sim.store.cardBack() === "dots");
-  sim.store.setCardBack("nonsense");
-  check("invalid back preserves dots", sim.store.cardBack() === "dots");
+  check("purchases sell no extras", !("setCardBack" in sim.store) && !("PairsLetters" in sim.store));
 
   const restored = scenario({ store: 1, simulate: 1, sessionStorage: session });
   check("restore starts without local supporter", restored.store.isSupporter() === false);
@@ -90,13 +86,9 @@ async function main() {
   check("waiting purchase is pending and unlocks nothing", pend.reason === "pending" && waiting.store.isSupporter() === false);
   const old = scenario({ store: 1, localStorage: storage({ papergames_store_supporter: "1" }) });
   await old.store.restore();
-  check("whoever had the pack keeps everything", old.store.isSupporter() === true);
+  check("whoever had the pack keeps the badge", old.store.isSupporter() === true);
   const refunded = scenario({ store: 1, localStorage: storage({ papergames_store_supporter: "0" }) });
   check("a refunded purchase does not count", refunded.store.isSupporter() === false);
-
-  const nonSupporter = scenario({ store: 1 });
-  nonSupporter.store.setCardBack("waves");
-  check("non-supporter cannot set back", nonSupporter.store.cardBack() === "lines");
 
   const prices = await sim.store.prices();
   check("all prices are non-empty strings", ["tip_small", "tip_medium", "tip_large"].every((id) => typeof prices[id] === "string" && prices[id].length > 0));

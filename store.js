@@ -9,10 +9,9 @@
 // purchase button and no hint and stays exactly as before.
 //
 // The products: three tips, each bought once. Whichever amount is given
-// unlocks the same extras for good: more card backs, a letters motif for
-// Pairs and a badge on the stats page. Nobody needs them to play; no game,
-// level, hint or feature is ever locked. "supporter" is the former pack: no
-// longer sold, but whoever has it keeps everything.
+// unlocks only the supporter badge on the stats page, for good. Card backs,
+// the letters motif and everything else are free for everyone. "supporter"
+// is the former pack: no longer sold, whoever has it keeps the badge.
 //
 // At most one calm hint, on the home page only (never during a game): after
 // 20 finished games, then at the earliest 30 days and another 20 games
@@ -24,15 +23,13 @@ const PGStore = (function () {
     { id: "tip_medium", kind: "tip", price: 4.99, key: "support_tip_medium" },
     { id: "tip_large", kind: "tip", price: 9.99, key: "support_tip_large" }
   ];
-  // Owning any of these unlocks the extras.
+  // Owning any of these unlocks the badge.
   const UNLOCKS = ["tip_small", "tip_medium", "tip_large", "supporter"];
   const KEY_SUPPORTER = "papergames_store_supporter";
   const KEY_FINISHED = "papergames_store_finished";
   const KEY_HINT = "papergames_store_hint_at";
-  const KEY_BACK = "papergames_store_card_back";
   const HINT_AFTER = 20;
   const HINT_PAUSE_MS = 30 * 24 * 60 * 60 * 1000;
-  const BACKS = ["lines", "dots", "check", "waves"];
   // Games that are not in the store apps yet (task 248): their distance to
   // a commercial game is not `ok` yet (RECHTSCHECK point 11, task 247). The
   // one list for the apps: home page, game menu, links and direct calls.
@@ -115,7 +112,7 @@ const PGStore = (function () {
   }
 
   // Asks the store for earlier purchases. An empty answer never takes the
-  // extras away again (a refund is handled by the app itself).
+  // badge away again (a refund is handled by the app itself).
   function restore() {
     const b = bridge();
     if (!enabled() || !b) return Promise.resolve([]);
@@ -137,52 +134,6 @@ const PGStore = (function () {
   function noteFinished() {
     if (!enabled()) return;
     set(KEY_FINISHED, (parseInt(get(KEY_FINISHED), 10) || 0) + 1);
-  }
-
-  function cardBack() {
-    const v = get(KEY_BACK);
-    return isSupporter() && BACKS.indexOf(v) !== -1 ? v : "lines";
-  }
-
-  function setCardBack(v) {
-    if (!isSupporter() || BACKS.indexOf(v) === -1) return;
-    set(KEY_BACK, v === "lines" ? null : v);
-    applyCardBack();
-  }
-
-  function applyCardBack() {
-    if (typeof document === "undefined") return;
-    const root = document.documentElement;
-    if (!root) return;
-    const v = cardBack();
-    if (v === "lines") root.removeAttribute("data-pg-back");
-    else root.setAttribute("data-pg-back", v);
-  }
-
-  // ---- Pairs: the letters motif (18 capital letters) ----
-  const LETTERS = "ABCDEFGHJKLMNPRSTU".split("");
-  const PairsLetters = {
-    NAMES: LETTERS.map((c) => c.toLowerCase()),
-    LABELS: LETTERS.reduce((o, c) => { o[c.toLowerCase()] = c; return o; }, {}),
-    svg(n) {
-      const c = LETTERS[n % LETTERS.length];
-      return '<svg class="pairs-symbol" viewBox="0 0 40 40" aria-hidden="true" focusable="false">' +
-        '<text x="20" y="31" text-anchor="middle" font-family="Georgia, \'Times New Roman\', serif" font-size="30" font-weight="bold" fill="#141413">' + c + "</text></svg>";
-    }
-  };
-
-  function addPairsMotif() {
-    if (typeof PAIRS_MOTIFS === "undefined" || !isSupporter()) return;
-    window.PairsLetters = PairsLetters;
-    PAIRS_MOTIFS.letters = { lib: "PairsLetters", labels: null };
-    const select = document.getElementById("pairs-motif");
-    if (select && !select.querySelector('option[value="letters"]')) {
-      const opt = document.createElement("option");
-      opt.value = "letters";
-      if (window.I18n) I18n.setKey(opt, "pairs_motif_letters");
-      else opt.textContent = "Letters";
-      select.appendChild(opt);
-    }
   }
 
   // ---- small DOM helpers ----
@@ -301,15 +252,11 @@ const PGStore = (function () {
     prices().then((pr) => {
       root.appendChild(el("h2", {}, "support_tips_title"));
       root.appendChild(el("p", {}, "support_pack_desc"));
-      const list = el("ul", { "class": "store-extras" });
-      ["support_extra_backs", "support_extra_pairs", "support_extra_badge"].forEach((k) => list.appendChild(el("li", {}, k)));
-      root.appendChild(list);
       const tips = el("div", { "class": "store-buttons" });
       PRODUCTS.forEach((p) => tips.appendChild(buyButton(p, pr[p.id])));
       root.appendChild(tips);
       if (isSupporter()) {
         root.appendChild(el("p", { id: "support-owned", "class": "store-owned" }, "support_owned"));
-        root.appendChild(renderExtras());
       }
       const restoreRow = el("p", {});
       const rb = el("button", { type: "button", "class": "secondary store-restore" }, "support_restore");
@@ -327,24 +274,6 @@ const PGStore = (function () {
       root.appendChild(status);
       if (statusKey) say(statusKey);
     });
-  }
-
-  function renderExtras() {
-    const box = el("div", { id: "store-extras-settings", "class": "store-extras-settings" });
-    box.appendChild(el("h3", {}, "support_extras_title"));
-    const label = el("label", { "for": "store-card-back" }, "support_card_back_label");
-    const select = el("select", { id: "store-card-back" });
-    BACKS.forEach((v) => {
-      const o = el("option", { value: v }, "support_back_" + v);
-      select.appendChild(o);
-    });
-    select.value = cardBack();
-    select.addEventListener("change", () => setCardBack(select.value));
-    const sample = el("div", { "class": "store-back-sample pc-card pc-card-back", "aria-hidden": "true" });
-    box.appendChild(label);
-    box.appendChild(select);
-    box.appendChild(sample);
-    return box;
   }
 
   function loadCss() {
@@ -436,7 +365,6 @@ const PGStore = (function () {
     hideGames();
     watchNames();
     wrapStats();
-    addPairsMotif();
     decorateLinks();
     const support = document.getElementById("support-store");
     if (support) renderSupport(support);
@@ -449,15 +377,14 @@ const PGStore = (function () {
     document.documentElement.classList.add("pg-store");
     // A hidden game's page leaves before anything is drawn.
     if (isHidden(pageSlug())) location.replace("index.html");
-    applyCardBack();
     if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
     else init();
   }
 
   return {
-    PRODUCTS, HINT_AFTER, HINT_PAUSE_MS, BACKS, HIDDEN_GAMES, HIDDEN_PAGES, APP_NAME, isHidden,
+    PRODUCTS, HINT_AFTER, HINT_PAUSE_MS, HIDDEN_GAMES, HIDDEN_PAGES, APP_NAME, isHidden,
     enabled, isSupporter, prices, buy, restore, hintDue, noteFinished,
-    cardBack, setCardBack, decorateSettings, PairsLetters
+    decorateSettings
   };
 })();
 

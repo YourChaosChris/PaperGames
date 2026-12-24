@@ -125,6 +125,13 @@ const SettingsMenu = (function () {
     refresh();
   }
 
+  function wireCardBack(overlay) {
+    const select = overlay.querySelector("#settings-card-back");
+    if (!select || typeof CardBacks === "undefined") return;
+    select.value = CardBacks.get();
+    select.addEventListener("change", () => CardBacks.set(select.value));
+  }
+
   function wireRandomStart(overlay) {
     if (typeof RandomStart === "undefined") return;
     const group = overlay.querySelector("#settings-random-start-group");
@@ -319,6 +326,16 @@ const SettingsMenu = (function () {
             '<button type="button" class="secondary" data-random="1" data-i18n="settings_random_start_random">Random</button>' +
           '</div>' +
         '</section>' +
+        '<section class="settings-section">' +
+          '<label for="settings-card-back" data-i18n="support_card_back_label">Card back</label> ' +
+          '<select id="settings-card-back" class="card-back-select">' +
+            '<option value="lines" data-i18n="support_back_lines">Diagonal lines (standard)</option>' +
+            '<option value="dots" data-i18n="support_back_dots">Dots</option>' +
+            '<option value="check" data-i18n="support_back_check">Diamonds</option>' +
+            '<option value="waves" data-i18n="support_back_waves">Waves</option>' +
+          '</select>' +
+          '<span class="card-back-sample pc-card pc-card-back" aria-hidden="true"></span>' +
+        '</section>' +
         // Which version is running (answered by sw.js, the single place it
         // is kept) and a way to fetch the latest one from any page.
         '<section class="settings-section settings-version-section">' +
@@ -352,6 +369,7 @@ const SettingsMenu = (function () {
     wireAiPacing(overlay);
     wireRandomStart(overlay);
     wireUpdate(overlay);
+    wireCardBack(overlay);
     // Store apps only (task 241): a "Support" link; store.js decides.
     if (window.PGStore && typeof PGStore.decorateSettings === "function") PGStore.decorateSettings(overlay);
 

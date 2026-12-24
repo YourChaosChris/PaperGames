@@ -66,12 +66,26 @@ const PAIRS_ANIMAL_NAMES = {
   elephant: "Elephant", butterfly: "Butterfly", bee: "Bee", lion: "Lion", giraffe: "Giraffe", sheep: "Sheep"
 };
 
+// The letters motif (18 capital letters).
+const PAIRS_LETTERS = "ABCDEFGHJKLMNPRSTU".split("");
+const PairsLetters = {
+  NAMES: PAIRS_LETTERS.map((c) => c.toLowerCase()),
+  LABELS: PAIRS_LETTERS.reduce((o, c) => { o[c.toLowerCase()] = c; return o; }, {}),
+  svg(n) {
+    const c = PAIRS_LETTERS[n % PAIRS_LETTERS.length];
+    return '<svg class="pairs-symbol" viewBox="0 0 40 40" aria-hidden="true" focusable="false">' +
+      '<text x="20" y="31" text-anchor="middle" font-family="Georgia, \'Times New Roman\', serif" font-size="30" font-weight="bold" fill="#141413">' + c + "</text></svg>";
+  }
+};
+if (typeof window !== "undefined") window.PairsLetters = PairsLetters;
+
 // Picture sets besides the shapes: module (global name), its English
 // screen-reader names.
 const PAIRS_MOTIFS = {
   animals: { lib: "PairsAnimals", labels: PAIRS_ANIMAL_NAMES },
   food: { lib: "PairsFood", labels: null },
-  vehicles: { lib: "PairsVehicles", labels: null }
+  vehicles: { lib: "PairsVehicles", labels: null },
+  letters: { lib: "PairsLetters", labels: null }
 };
 
 function pairsMotifValue(v) {
@@ -101,7 +115,7 @@ function pairsFaceLabel(n) {
 
 const AppStatePairs = {
   opponent: "two",          // "solo" | "two" | "ai"
-  motif: "shapes",          // "shapes" | "animals" | "food" | "vehicles"
+  motif: "shapes",          // "shapes" | "animals" | "food" | "vehicles" | "letters"
   aiLevel: 2,
   humanPlayer: "1",         // vs the computer
   state: null,

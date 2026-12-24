@@ -1,15 +1,15 @@
 #!/usr/bin/env node
 // Tips and supporter pack (task 241), German pages.
 // Website (no window.PAPERGAMES_STORE): no purchase button, no hint, no
-// support link from the footer, the support page only says it is in the apps.
+// support link, no word about tips on any page; card backs (settings menu)
+// and the letters motif in Pairs are there for everyone.
 // Store build (PAPERGAMES_STORE = 1, purchases simulated): footer and
 // settings link to support.html; the about page hides the outside donation
 // link; the hint shows on the home page after 20 finished games exactly
 // once, never on a game page, can be closed and comes back only 30 days and
-// 20 games later; tips only thank, the supporter pack unlocks the extras
-// (card backs, letters motif in Pairs, badge on the stats page), restore
-// brings them back; a non-supporter has none of them and every game,
-// level and hint button stays. No horizontal scrolling at 360 and 600 px.
+// 20 games later; a tip unlocks only the badge on the stats page, restore
+// brings it back; card backs and letters motif work without any purchase.
+// No horizontal scrolling at 360 and 600 px.
 const { chromium } = require("playwright");
 const argBase = process.argv.indexOf("--base");
 const BASE = (argBase > 0 && process.argv[argBase + 1]) || process.env.BASE_URL || "http://localhost:8000/";
@@ -35,17 +35,45 @@ const check = (name, ok) => { checks++; if (!ok) fails.push(name); };
   const overflow = (page) => page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
   const record = (page, n) => page.evaluate((k) => { for (let i = 0; i < k; i++) GameStats.record("tictactoe", "draw"); }, n);
 
+  // Card backs and letters motif: free, on the web and in the apps.
+  async function freeExtras(page, where) {
+    await go(page, "war.html");
+    await page.evaluate(() => SettingsMenu.show());
+    await page.selectOption("#settings-card-back", "dots");
+    await go(page, "war.html");
+    const back = await page.evaluate(() => {
+      const el = document.querySelector(".pc-card-back");
+      return { attr: document.documentElement.getAttribute("data-pg-back"), bg: el ? getComputedStyle(el).backgroundImage : "none" };
+    });
+    check(where + ": card back dots in War " + JSON.stringify(back), back.attr === "dots" && /radial-gradient/.test(back.bg));
+    check(where + ": no horizontal scrolling in War", (await overflow(page)) <= 0);
+    await go(page, "pairs.html");
+    const motifs = await page.evaluate(() => Array.from(document.querySelectorAll("#pairs-motif option")).map((o) => o.value + ":" + o.textContent));
+    check(where + ": letters motif offered " + motifs, motifs.some((m) => m === "letters:Buchstaben"));
+    await page.evaluate(() => { const p = document.getElementById("settings-panel"); if (p) p.classList.remove("hidden"); });
+    await page.selectOption("#pairs-motif", "letters");
+    await page.click("#start-pairs-game");
+    await page.waitForTimeout(300);
+    await page.evaluate(() => { const c = document.querySelector("#board-container .pairs-card"); if (c) c.click(); });
+    await page.waitForTimeout(300);
+    const letter = await page.evaluate(() => ({ motif: AppStatePairs.motif, text: Array.from(document.querySelectorAll("#board-container .pairs-card svg.pairs-symbol text")).map((t) => t.textContent).join("") }));
+    check(where + ": pairs shows letters " + JSON.stringify(letter), letter.motif === "letters" && /^[A-Z]+$/.test(letter.text));
+    await go(page, "pairs.html");
+    check(where + ": letters motif survives a reload", await page.evaluate(() => AppStatePairs.motif === "letters"));
+  }
+
   // ---- Website ----
   {
     const { ctx, page } = await context(false);
-    for (const file of ["index.html", "war.html", "stats.html", "about.html", "support.html"]) {
+    for (const file of ["index.html", "war.html", "stats.html", "about.html", "support.html", "calm.html", "datenschutz.html", "pairs.html"]) {
       await go(page, file);
       const web = await page.evaluate(() => ({
         store: typeof window.PGStore, scripts: Array.from(document.scripts).filter((s) => /store/.test(s.src)).length,
         buy: document.querySelectorAll(".store-buy, .store-restore, #store-hint, #store-badge").length,
-        link: document.querySelectorAll('a[href="support.html"]').length
+        link: document.querySelectorAll('a[href="support.html"]').length,
+        words: (document.body.innerText.match(/Trinkgeld|Unterstützer-Plakette|Unterstützerpaket/g) || []).length
       }));
-      check("web " + file + ": no store code, button, hint or support link " + JSON.stringify(web), web.store === "undefined" && web.scripts === 0 && web.buy === 0 && web.link === 0);
+      check("web " + file + ": no store code, button, hint or support link " + JSON.stringify(web), web.store === "undefined" && web.scripts === 0 && web.buy === 0 && web.link === 0 && web.words === 0);
     }
     await go(page, "tictactoe.html");
     await record(page, 25);
@@ -53,9 +81,10 @@ const check = (name, ok) => { checks++; if (!ok) fails.push(name); };
     check("web: no hint after 25 games", (await count(page, "#store-hint")) === 0);
     await go(page, "support.html");
     const note = await page.evaluate(() => { const n = document.getElementById("support-web-note"); return n && !n.classList.contains("hidden") ? n.textContent : ""; });
-    check("web support page: only the note " + note, /nur in den Apps/.test(note) && (await count(page, "#support-store button")) === 0);
+    check("web support page: only the note " + note, /einfach kostenlos/.test(note) && !/Apps/.test(note) && (await count(page, "#support-store button")) === 0);
     await go(page, "about.html");
     check("web about page keeps its donation link", (await count(page, ".about-donate:not(.hidden) .btn-donate")) === 1);
+    await freeExtras(page, "web");
     await ctx.close();
   }
 
@@ -73,10 +102,8 @@ const check = (name, ok) => { checks++; if (!ok) fails.push(name); };
   await go(page, "datenschutz.html");
   check("store build hides website-only parts (PayPal note)", await page.evaluate(() => Array.from(document.querySelectorAll(".web-only")).every((e) => getComputedStyle(e).display === "none")));
 
-  // Not a supporter: games, levels and hints untouched, extras locked.
-  await go(page, "pairs.html");
-  const pairs = await page.evaluate(() => Array.from(document.querySelectorAll("#pairs-motif option")).map((o) => o.value));
-  check("pairs without the pack: no letters motif " + pairs, pairs.indexOf("letters") === -1 && pairs.length === 4);
+  // Not a supporter: games, levels, hints and extras are all there.
+  await freeExtras(page, "app without purchase");
   for (const file of ["sudoku.html", "chess.html", "minesweeper.html"]) {
     await go(page, file);
     const st = await page.evaluate(() => ({
@@ -113,7 +140,7 @@ const check = (name, ok) => { checks++; if (!ok) fails.push(name); };
   await go(page, "index.html");
   check("hint again after 30 days and 20 more games", (await count(page, "#store-hint")) === 1);
 
-  // Support page: three tips, the pack with its extras, restore.
+  // Support page: three tips, the badge, restore.
   for (const w of [360, 600]) {
     await page.setViewportSize({ width: w, height: 900 });
     await go(page, "support.html");
@@ -121,49 +148,23 @@ const check = (name, ok) => { checks++; if (!ok) fails.push(name); };
       tips: document.querySelectorAll('.store-buy[data-product^="tip_"]').length,
       pack: document.querySelectorAll('.store-buy[data-product="supporter"]').length,
       restore: document.querySelectorAll(".store-restore").length,
-      extras: document.querySelectorAll(".store-extras li").length,
       small: Array.from(document.querySelectorAll(".store-buy, .store-restore")).filter((b) => b.getBoundingClientRect().height < 44).length,
       web: !document.getElementById("support-web-note") || document.getElementById("support-web-note").classList.contains("hidden"),
       text: document.getElementById("support-store").textContent
     }));
-    check("support page " + w + " px " + JSON.stringify(Object.assign({}, sp, { text: undefined })), sp.tips === 3 && sp.pack === 0 && sp.restore === 1 && sp.extras === 3 && sp.small === 0 && sp.web);
-    check("support page in German with prices", /Kleines Trinkgeld/.test(sp.text) && /1,99/.test(sp.text) && /schaltet dieselben Extras/.test(sp.text) && !/Quillwild/.test(sp.text));
+    check("support page " + w + " px " + JSON.stringify(Object.assign({}, sp, { text: undefined })), sp.tips === 3 && sp.pack === 0 && sp.restore === 1 && sp.small === 0 && sp.web);
+    check("support page in German with prices", /Kleines Trinkgeld/.test(sp.text) && /1,99/.test(sp.text) && /schaltet nur die Unterstützer-Plakette/.test(sp.text) && !/Quillwild/.test(sp.text));
     check("support page no horizontal scrolling at " + w, (await overflow(page)) <= 0);
     if (SHOTS) await page.screenshot({ path: SHOTS + "/support-" + w + ".png", fullPage: true });
   }
   await page.setViewportSize({ width: 360, height: 740 });
   await page.click('.store-buy[data-product="tip_small"]');
   await page.waitForTimeout(400);
-  const afterTip = await page.evaluate(() => ({ status: document.getElementById("support-status").textContent, supporter: PGStore.isSupporter(), owned: !!document.getElementById("support-owned"), select: !!document.getElementById("store-card-back") }));
-  check("smallest tip unlocks the extras " + JSON.stringify(afterTip), afterTip.status === "Danke!" && afterTip.supporter && afterTip.owned && afterTip.select);
-  await page.selectOption("#store-card-back", "dots");
+  const afterTip = await page.evaluate(() => ({ status: document.getElementById("support-status").textContent, supporter: PGStore.isSupporter(), owned: !!document.getElementById("support-owned") }));
+  check("smallest tip unlocks the badge " + JSON.stringify(afterTip), afterTip.status === "Danke!" && afterTip.supporter && afterTip.owned);
   if (SHOTS) await page.screenshot({ path: SHOTS + "/support-owned-360.png", fullPage: true });
 
-  // The extras in the games.
-  await go(page, "war.html");
-  await page.waitForTimeout(300);
-  const back = await page.evaluate(() => {
-    const el = document.querySelector(".pc-card-back");
-    return { attr: document.documentElement.getAttribute("data-pg-back"), bg: el ? getComputedStyle(el).backgroundImage : "none" };
-  });
-  check("card back dots in War " + JSON.stringify(back), back.attr === "dots" && /radial-gradient/.test(back.bg));
-  if (SHOTS) await page.screenshot({ path: SHOTS + "/war-dots-360.png" });
   await page.setViewportSize({ width: 600, height: 900 });
-  await go(page, "pairs.html");
-  const motifs = await page.evaluate(() => Array.from(document.querySelectorAll("#pairs-motif option")).map((o) => o.value + ":" + o.textContent));
-  check("pairs with the pack: letters motif " + motifs, motifs.some((m) => m === "letters:Buchstaben"));
-  await page.evaluate(() => { const p = document.getElementById("settings-panel"); if (p) p.classList.remove("hidden"); });
-  await page.selectOption("#pairs-motif", "letters");
-  await page.click("#start-pairs-game");
-  await page.waitForTimeout(300);
-  await page.evaluate(() => { const c = document.querySelector("#board-container .pairs-card"); if (c) c.click(); });
-  await page.waitForTimeout(300);
-  const letter = await page.evaluate(() => ({ motif: AppStatePairs.motif, text: Array.from(document.querySelectorAll("#board-container .pairs-card svg.pairs-symbol text")).map((t) => t.textContent).join("") }));
-  check("pairs shows letters " + JSON.stringify(letter), letter.motif === "letters" && /^[A-Z]+$/.test(letter.text));
-  check("pairs no horizontal scrolling at 600", (await overflow(page)) <= 0);
-  if (SHOTS) await page.screenshot({ path: SHOTS + "/pairs-letters-600.png" });
-  await go(page, "pairs.html");
-  check("letters motif survives a reload", await page.evaluate(() => AppStatePairs.motif === "letters"));
   await go(page, "stats.html");
   check("badge on the stats page", /Unterstützer/.test(await page.evaluate(() => (document.getElementById("store-badge") || {}).textContent || "")));
   await page.evaluate(() => localStorage.setItem("papergames_store_hint_at", "1"));

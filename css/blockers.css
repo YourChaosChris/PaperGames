@@ -57,6 +57,7 @@
 }
 
 .bl-house {
+  min-height: 28px;
   color: inherit;
   font: inherit;
   font-size: 0.9rem;

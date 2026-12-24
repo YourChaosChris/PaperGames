@@ -101,6 +101,38 @@ const Theme = (function () {
 
 if (typeof window !== "undefined") window.Theme = Theme;
 
+// Card backs, free for everyone; chosen in the settings menu. The storage key
+// keeps its old name so a choice made earlier stays.
+const CardBacks = (function () {
+  const KEY = "papergames_store_card_back";
+  const LIST = ["lines", "dots", "check", "waves"];
+
+  function get() {
+    let v = null;
+    try { v = window.localStorage.getItem(KEY); } catch (e) { /* blocked */ }
+    return LIST.indexOf(v) !== -1 ? v : "lines";
+  }
+
+  function apply() {
+    const root = typeof document !== "undefined" && document.documentElement;
+    if (!root) return;
+    const v = get();
+    if (v === "lines") root.removeAttribute("data-pg-back");
+    else root.setAttribute("data-pg-back", v);
+  }
+
+  function set(v) {
+    if (LIST.indexOf(v) === -1) return;
+    try { window.localStorage.setItem(KEY, v); } catch (e) { /* blocked */ }
+    apply();
+  }
+
+  apply();
+  return { LIST: LIST, get: get, set: set };
+})();
+
+if (typeof window !== "undefined") window.CardBacks = CardBacks;
+
 // Store apps (task 241): the app build sets window.PAPERGAMES_STORE = 1
 // before the page loads; only then is the purchase code loaded (store.js
 // with its placeholder connection store-bridge.js). The website never sets
