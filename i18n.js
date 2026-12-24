@@ -6464,27 +6464,10 @@ const I18n = (function () {
       if (key.indexOf("msg_") !== 0 || typeof v !== "string") return;
       if (/_pl$/.test(key)) return;
       if (key.indexOf("msg_t_") === 0) {
-        const names = [];
-        const pattern = v.replace(/[.*+?^$()|[\]\\]/g, "\\$&").replace(/\{(\w+)\}/g, (m, n) => {
-          names.push(n);
-          return MSG_PLACEHOLDER[n.charAt(0)] || "(.+?)";
-        });
-        // The fixed text between the placeholders: a sentence that lacks
-        // it can't match, so msgSentence() skips the regular expression
-        // (built on first use). With over 700 templates this check is what
-        // keeps the 81 Sudoku cell labels from costing a second at start-up
-        // on a slow e-reader.
-        const pieces = v.split(/\{\w+\}/);
-        templates.push({
-          key: key,
-          re: null,
-          source: "^" + pattern + "$",
-          head: pieces[0],
-          tail: pieces.length > 1 ? pieces[pieces.length - 1] : "",
-          longest: pieces.reduce((a, b) => (b.length > a.length ? b : a), ""),
-          names: names,
-          weight: v.replace(/\{\w+\}/g, "").length
-        });
+        // Only the length of the fixed text now; the rest is prepared on
+        // first use (prepareMsgTemplate), with over 800 templates most are
+        // never looked at and preparing them all slowed every page start.
+        templates.push({ key: key, text: v, source: null, re: null, weight: v.replace(/\{\w+\}/g, "").length });
       } else if (!exact[v]) {
         exact[v] = key;
       }
@@ -6497,6 +6480,23 @@ const I18n = (function () {
     // before the more general "{p} rolled {n}.".
     templates.sort((a, b) => b.weight - a.weight);
     return { exact: exact, templates: templates };
+  }
+
+  function prepareMsgTemplate(tpl) {
+    const v = tpl.text;
+    const names = [];
+    const pattern = v.replace(/[.*+?^$()|[\]\\]/g, "\\$&").replace(/\{(\w+)\}/g, (m, n) => {
+      names.push(n);
+      return MSG_PLACEHOLDER[n.charAt(0)] || "(.+?)";
+    });
+    // The fixed text between the placeholders: a sentence that lacks
+    // it can't match, so msgSentence() skips the regular expression.
+    const pieces = v.split(/\{\w+\}/);
+    tpl.source = "^" + pattern + "$";
+    tpl.head = pieces[0];
+    tpl.tail = pieces.length > 1 ? pieces[pieces.length - 1] : "";
+    tpl.longest = pieces.reduce((a, b) => (b.length > a.length ? b : a), "");
+    tpl.names = names;
   }
 
   function msgExact(s, l) {
@@ -6543,8 +6543,17 @@ const I18n = (function () {
   function msgSentenceUncached(s, l) {
     const direct = msgExact(s, l);
     if (direct !== null) return direct;
-    for (let i = 0; i < msgIndex.templates.length; i++) {
+    // Templates are sorted by the length of their fixed text, longest
+    // first: skip all whose fixed text alone is longer than the sentence.
+    let from = 0;
+    let to = msgIndex.templates.length;
+    while (from < to) {
+      const mid = (from + to) >> 1;
+      if (msgIndex.templates[mid].weight > s.length) from = mid + 1; else to = mid;
+    }
+    for (let i = from; i < msgIndex.templates.length; i++) {
       const tpl = msgIndex.templates[i];
+      if (tpl.source === null) prepareMsgTemplate(tpl);
       if (s.indexOf(tpl.longest) === -1 || s.slice(0, tpl.head.length) !== tpl.head ||
           s.slice(s.length - tpl.tail.length) !== tpl.tail) continue;
       if (!tpl.re) tpl.re = new RegExp(tpl.source);

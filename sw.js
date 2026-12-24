@@ -1438,7 +1438,7 @@ const FILE_HASHES = {
   "css/war.css": "11165c26",
   "css/xiangqi.css": "39d4517b",
   "css/yatzy.css": "ab958e8f",
-  "i18n.js": "a3bc4125",
+  "i18n.js": "7114bf4e",
   "big-board.js": "e4968dce",
   "lang/de.js": "66c74d56",
   "lang/fr.js": "05ac1f6b",
