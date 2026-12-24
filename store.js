@@ -8,10 +8,11 @@
 // store-bridge.js. The website on GitHub Pages never sets it, so it shows no
 // purchase button and no hint and stays exactly as before.
 //
-// The products: three tips (they only say thank you) and the supporter pack
-// (bought once). The pack holds extras nobody needs to play: more card
-// backs, a letters motif for Pairs and a badge on the stats page. No game,
-// level, hint or feature is ever locked.
+// The products: three tips, each bought once. Whichever amount is given
+// unlocks the same extras for good: more card backs, a letters motif for
+// Pairs and a badge on the stats page. Nobody needs them to play; no game,
+// level, hint or feature is ever locked. "supporter" is the former pack: no
+// longer sold, but whoever has it keeps everything.
 //
 // At most one calm hint, on the home page only (never during a game): after
 // 20 finished games, then at the earliest 30 days and another 20 games
@@ -21,10 +22,10 @@ const PGStore = (function () {
   const PRODUCTS = [
     { id: "tip_small", kind: "tip", price: 1.99, key: "support_tip_small" },
     { id: "tip_medium", kind: "tip", price: 4.99, key: "support_tip_medium" },
-    { id: "tip_large", kind: "tip", price: 9.99, key: "support_tip_large" },
-    // Placeholder price; the real one comes from the store.
-    { id: "supporter", kind: "pack", price: 4.99, key: "support_pack_buy" }
+    { id: "tip_large", kind: "tip", price: 9.99, key: "support_tip_large" }
   ];
+  // Owning any of these unlocks the extras.
+  const UNLOCKS = ["tip_small", "tip_medium", "tip_large", "supporter"];
   const KEY_SUPPORTER = "papergames_store_supporter";
   const KEY_FINISHED = "papergames_store_finished";
   const KEY_HINT = "papergames_store_hint_at";
@@ -108,19 +109,19 @@ const PGStore = (function () {
     if (!enabled() || !b || !product(id)) return Promise.resolve({ ok: false, reason: "unavailable" });
     return Promise.resolve(b.buy(id)).then((r) => {
       if (!r || !r.ok) return { ok: false, reason: (r && r.reason) || "failed" };
-      if (id === "supporter") set(KEY_SUPPORTER, "1");
+      set(KEY_SUPPORTER, "1");
       return { ok: true };
     }).catch(() => ({ ok: false, reason: "failed" }));
   }
 
-  // Asks the store for earlier purchases. A missing supporter pack in the
-  // answer never takes the extras away again.
+  // Asks the store for earlier purchases. An empty answer never takes the
+  // extras away again (a refund is handled by the app itself).
   function restore() {
     const b = bridge();
     if (!enabled() || !b) return Promise.resolve([]);
     return Promise.resolve(b.restore()).then((list) => {
-      const owned = Array.isArray(list) ? list.filter((id) => product(id)) : [];
-      if (owned.indexOf("supporter") !== -1) set(KEY_SUPPORTER, "1");
+      const owned = Array.isArray(list) ? list.filter((id) => UNLOCKS.indexOf(id) !== -1) : [];
+      if (owned.length) set(KEY_SUPPORTER, "1");
       return owned;
     }).catch(() => []);
   }
@@ -286,8 +287,9 @@ const PGStore = (function () {
         buy(p.id).then((r) => {
           b.disabled = false;
           if (r.ok) {
-            say("support_thanks");
-            if (p.id === "supporter") renderSupport(root, "support_thanks");
+            renderSupport(root, "support_thanks");
+          } else if (r.reason === "pending") {
+            say("support_pending");
           } else if (r.reason !== "cancelled") {
             say(r.reason === "unavailable" ? "support_unavailable" : "support_failed");
           }
@@ -298,22 +300,16 @@ const PGStore = (function () {
 
     prices().then((pr) => {
       root.appendChild(el("h2", {}, "support_tips_title"));
-      const tips = el("div", { "class": "store-buttons" });
-      PRODUCTS.filter((p) => p.kind === "tip").forEach((p) => tips.appendChild(buyButton(p, pr[p.id])));
-      root.appendChild(tips);
-
-      root.appendChild(el("h2", {}, "support_pack_title"));
       root.appendChild(el("p", {}, "support_pack_desc"));
       const list = el("ul", { "class": "store-extras" });
       ["support_extra_backs", "support_extra_pairs", "support_extra_badge"].forEach((k) => list.appendChild(el("li", {}, k)));
       root.appendChild(list);
+      const tips = el("div", { "class": "store-buttons" });
+      PRODUCTS.forEach((p) => tips.appendChild(buyButton(p, pr[p.id])));
+      root.appendChild(tips);
       if (isSupporter()) {
         root.appendChild(el("p", { id: "support-owned", "class": "store-owned" }, "support_owned"));
         root.appendChild(renderExtras());
-      } else {
-        const packRow = el("div", { "class": "store-buttons" });
-        packRow.appendChild(buyButton(product("supporter"), pr.supporter));
-        root.appendChild(packRow);
       }
       const restoreRow = el("p", {});
       const rb = el("button", { type: "button", "class": "secondary store-restore" }, "support_restore");

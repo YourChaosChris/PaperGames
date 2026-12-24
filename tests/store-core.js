@@ -53,7 +53,7 @@ async function main() {
   check("web restore empty", (await web.store.restore()).length === 0);
   check("web card back lines", web.store.cardBack() === "lines");
 
-  const expected = [["tip_small", 1.99], ["tip_medium", 4.99], ["tip_large", 9.99], ["supporter", 4.99]];
+  const expected = [["tip_small", 1.99], ["tip_medium", 4.99], ["tip_large", 9.99]];
   check("product ids and prices", JSON.stringify(web.store.PRODUCTS.map((p) => [p.id, p.price])) === JSON.stringify(expected));
 
   const plain = scenario({ store: 1 });
@@ -64,9 +64,8 @@ async function main() {
   const session = storage();
   const sim = scenario({ store: 1, simulate: 1, sessionStorage: session });
   check("simulated tip succeeds", (await sim.store.buy("tip_medium")).ok === true);
-  check("tip does not grant supporter", sim.store.isSupporter() === false);
-  check("simulated supporter succeeds", (await sim.store.buy("supporter")).ok === true);
-  check("supporter granted", sim.store.isSupporter() === true);
+  check("any tip unlocks the extras", sim.store.isSupporter() === true);
+  check("the former pack is no longer sold", (await sim.store.buy("supporter")).ok === false);
   sim.store.setCardBack("dots");
   check("supporter selects dots", sim.store.cardBack() === "dots");
   sim.store.setCardBack("nonsense");
@@ -75,15 +74,32 @@ async function main() {
   const restored = scenario({ store: 1, simulate: 1, sessionStorage: session });
   check("restore starts without local supporter", restored.store.isSupporter() === false);
   const restoredList = await restored.store.restore();
-  check("restore returns supporter", restoredList.indexOf("supporter") !== -1);
+  check("restore returns the tip", restoredList.indexOf("tip_medium") !== -1);
   check("restore grants supporter", restored.store.isSupporter() === true);
+
+  for (const id of ["tip_small", "tip_medium", "tip_large"]) {
+    const shared = storage();
+    const buyer = scenario({ store: 1, simulate: 1, sessionStorage: shared });
+    check(id + ": buying unlocks", (await buyer.store.buy(id)).ok === true && buyer.store.isSupporter());
+    const fresh = scenario({ store: 1, simulate: 1, sessionStorage: shared });
+    await fresh.store.restore();
+    check(id + ": restore unlocks on a fresh install", fresh.store.isSupporter() === true);
+  }
+  const waiting = scenario({ store: 1, simulate: 2 });
+  const pend = await waiting.store.buy("tip_small");
+  check("waiting purchase is pending and unlocks nothing", pend.reason === "pending" && waiting.store.isSupporter() === false);
+  const old = scenario({ store: 1, localStorage: storage({ papergames_store_supporter: "1" }) });
+  await old.store.restore();
+  check("whoever had the pack keeps everything", old.store.isSupporter() === true);
+  const refunded = scenario({ store: 1, localStorage: storage({ papergames_store_supporter: "0" }) });
+  check("a refunded purchase does not count", refunded.store.isSupporter() === false);
 
   const nonSupporter = scenario({ store: 1 });
   nonSupporter.store.setCardBack("waves");
   check("non-supporter cannot set back", nonSupporter.store.cardBack() === "lines");
 
   const prices = await sim.store.prices();
-  check("all prices are non-empty strings", ["tip_small", "tip_medium", "tip_large", "supporter"].every((id) => typeof prices[id] === "string" && prices[id].length > 0));
+  check("all prices are non-empty strings", ["tip_small", "tip_medium", "tip_large"].every((id) => typeof prices[id] === "string" && prices[id].length > 0));
 
   const pause = sim.store.HINT_PAUSE_MS;
   const now = 100 * pause;

@@ -126,20 +126,16 @@ const check = (name, ok) => { checks++; if (!ok) fails.push(name); };
       web: !document.getElementById("support-web-note") || document.getElementById("support-web-note").classList.contains("hidden"),
       text: document.getElementById("support-store").textContent
     }));
-    check("support page " + w + " px " + JSON.stringify(Object.assign({}, sp, { text: undefined })), sp.tips === 3 && sp.pack === 1 && sp.restore === 1 && sp.extras === 3 && sp.small === 0 && sp.web);
-    check("support page in German with prices", /Kleines Trinkgeld/.test(sp.text) && /1,99/.test(sp.text) && /Unterstützer-Paket kaufen/.test(sp.text) && !/Quillwild/.test(sp.text));
+    check("support page " + w + " px " + JSON.stringify(Object.assign({}, sp, { text: undefined })), sp.tips === 3 && sp.pack === 0 && sp.restore === 1 && sp.extras === 3 && sp.small === 0 && sp.web);
+    check("support page in German with prices", /Kleines Trinkgeld/.test(sp.text) && /1,99/.test(sp.text) && /schaltet dieselben Extras/.test(sp.text) && !/Quillwild/.test(sp.text));
     check("support page no horizontal scrolling at " + w, (await overflow(page)) <= 0);
     if (SHOTS) await page.screenshot({ path: SHOTS + "/support-" + w + ".png", fullPage: true });
   }
   await page.setViewportSize({ width: 360, height: 740 });
   await page.click('.store-buy[data-product="tip_small"]');
-  await page.waitForTimeout(200);
-  const afterTip = await page.evaluate(() => ({ status: document.getElementById("support-status").textContent, supporter: PGStore.isSupporter() }));
-  check("tip: Danke, still no pack " + JSON.stringify(afterTip), afterTip.status === "Danke!" && !afterTip.supporter);
-  await page.click('.store-buy[data-product="supporter"]');
-  await page.waitForTimeout(300);
-  const afterPack = await page.evaluate(() => ({ supporter: PGStore.isSupporter(), owned: !!document.getElementById("support-owned"), select: !!document.getElementById("store-card-back"), packBtn: document.querySelectorAll('.store-buy[data-product="supporter"]').length }));
-  check("pack bought: extras section " + JSON.stringify(afterPack), afterPack.supporter && afterPack.owned && afterPack.select && afterPack.packBtn === 0);
+  await page.waitForTimeout(400);
+  const afterTip = await page.evaluate(() => ({ status: document.getElementById("support-status").textContent, supporter: PGStore.isSupporter(), owned: !!document.getElementById("support-owned"), select: !!document.getElementById("store-card-back") }));
+  check("smallest tip unlocks the extras " + JSON.stringify(afterTip), afterTip.status === "Danke!" && afterTip.supporter && afterTip.owned && afterTip.select);
   await page.selectOption("#store-card-back", "dots");
   if (SHOTS) await page.screenshot({ path: SHOTS + "/support-owned-360.png", fullPage: true });
 
