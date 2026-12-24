@@ -94,7 +94,8 @@
   font-weight: 700;
   font-size: 0.85rem;
   text-align: center;
-  white-space: nowrap;
+  overflow: hidden; /* large text and wide fonts: never wider than the column */
+  overflow-wrap: break-word;
 }
 
 .gw-legend {

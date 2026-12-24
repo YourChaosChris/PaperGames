@@ -1375,7 +1375,7 @@ margin: var(--space-2) 0;
 
 @media (max-width: 600px) {
   .game-page .user-panel {
-      flex-wrap: nowrap;
+      flex-wrap: wrap; /* large text or wide fonts: a second row, not sideways */
       justify-content: flex-start;
     }
     .game-page .game-switch {
@@ -1551,6 +1551,13 @@ margin: var(--space-2) 0;
   font-size: 2rem;
   font-weight: 800;
   vertical-align: middle;
+}
+
+/* The one-word name must fit at 360 px with 150 % text and a wide font. */
+@media (max-width: 400px) {
+  .home-hero h1 {
+    font-size: 1.7rem;
+  }
 }
 
 .home-tagline {
@@ -3649,6 +3656,11 @@ button.concan-meld {
   margin: 0;
 }
 
+/* One line also with wide fonts (Verdana, DejaVu). */
+.home-hero-short .offline-status {
+  font-size: 0.8rem;
+}
+
 .home-hero-short .home-hero-actions > * {
   margin-top: var(--space-2);
 }
@@ -4511,6 +4523,7 @@ button.concan-meld {
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-wrap: wrap; /* large text or wide fonts */
   margin: 0.3rem 0;
 }
 
