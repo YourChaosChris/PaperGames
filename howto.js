@@ -52,13 +52,20 @@ const Howto = (function () {
     return '<svg class="howto-svg" viewBox="0 0 40 40" width="' + s + '" height="' + s + '" aria-hidden="true" focusable="false">' + b + "</svg>";
   }
 
-  function row(pics, key) {
-    return '<li class="howto-item"><span class="howto-pics" aria-hidden="true">' + pics + '</span><span class="howto-text">' + text(key) + "</span></li>";
+  // A step has either a translation key or its own sentences per language (t).
+  function sentence(step) {
+    if (!step.t) return text(step.key);
+    const lang = window.I18n && I18n.getLang ? I18n.getLang() : "en";
+    return step.t[lang] || step.t.en;
+  }
+
+  function row(pics, line) {
+    return '<li class="howto-item"><span class="howto-pics" aria-hidden="true">' + pics + '</span><span class="howto-text">' + line + "</span></li>";
   }
 
   function listHtml(steps) {
     let h = '<ol class="howto-list">';
-    steps.forEach(function (s) { h += row(typeof s.pics === "function" ? s.pics() : s.pics, s.key); });
+    steps.forEach(function (s) { h += row(typeof s.pics === "function" ? s.pics() : s.pics, sentence(s)); });
     return h + "</ol>";
   }
 
@@ -77,6 +84,7 @@ const Howto = (function () {
     const panel = document.createElement("div");
     panel.className = "howto";
     panel.id = "howto";
+    panel.howtoSteps = opts.steps; // read by tests/howto-files.js
     panel.innerHTML = '<h2 class="howto-title"></h2><div class="howto-body"></div>';
     container.insertBefore(panel, container.firstChild);
     container.insertBefore(bar, container.firstChild);
@@ -102,9 +110,14 @@ const Howto = (function () {
     });
     // The first roll (or draw) on this device hides the explanation.
     const handle = { show: show, markSeen: function () { mark(); show(false); }, render: render };
+    const done = function () { if (!seen()) handle.markSeen(); };
     (opts.actions || []).forEach(function (id) {
       const el = document.getElementById(id);
-      if (el) el.addEventListener("click", function () { if (!seen()) handle.markSeen(); });
+      if (el) el.addEventListener("click", done);
+    });
+    // Without a list of controls, the first tap below the explanation hides it.
+    if (!opts.actions) container.addEventListener("click", function (e) {
+      if (!bar.contains(e.target) && !panel.contains(e.target) && e.target.closest("button, [id$='-board'] *")) done();
     });
     render();
     show(!seen());
