@@ -12,6 +12,7 @@
 1 ui-status.js
 1 howto.js
 19 howto-ui.js
+40 howto-files.js
 1 undo.js
 1 game-frame.js
 1 search-keywords.js

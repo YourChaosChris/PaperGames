@@ -1,0 +1,11 @@
+/* howto/pegsolitaire.js: three-step picture explanation. */
+(function () {
+  const T = Howto.tile, A = Howto.arrow, S = Howto.sign, G = Howto.grid;
+  document.addEventListener("DOMContentLoaded", function () {
+    Howto.init({ slug: "pegsolitaire", steps: [
+      { pics: T("●")+T("●")+T("○"), t: { en: 'Jump pegs until only one remains.', de: 'Springe mit den Stiften, bis nur einer übrig ist.', fr: 'Saute les pions jusqu’à ce qu’il n’en reste qu’un.', es: 'Salta las fichas hasta que quede solo una.', it: 'Salta con le pedine finché ne resta una sola.', nl: 'Spring met pinnen tot er nog één over is.', pl: 'Przeskakuj pionkami, aż zostanie tylko jeden.', uk: 'Перестрибуй фішками, доки не залишиться одна.', ru: 'Перепрыгивай фишками, пока не останется одна.', ja: 'ペグを跳び越して、最後の1つだけ残します。', zh: '跳过棋子，直到只剩一枚。', ar: 'اقفز بالقطع حتى تبقى قطعة واحدة.' } },
+      { pics: T("●")+T("●")+T("○")+A()+T("○")+T("○")+T("●"), t: { en: 'Tap a peg, then tap a legal empty hole two spaces away to jump.', de: 'Tippe einen Stift an, dann ein erlaubtes leeres Loch zwei Felder weiter.', fr: 'Touche un pion, puis un trou vide autorisé deux cases plus loin.', es: 'Toca una ficha y luego un hueco vacío válido a dos casillas.', it: 'Tocca una pedina, poi una buca vuota valida a due caselle.', nl: 'Tik een pin aan en tik dan op een leeg gat twee vakjes verder.', pl: 'Dotknij pionka, a potem dozwolonego pustego dołka dwa pola dalej.', uk: 'Торкнися фішки, потім дозволеної порожньої лунки за дві клітинки.', ru: 'Нажми фишку, затем допустимую пустую лунку через две клетки.', ja: 'ペグをタップし、2マス先の合法な空き穴をタップして跳びます。', zh: '点选棋子，再点两格外合法的空孔来跳跃。', ar: 'اضغط قطعة ثم اضغط حفرة فارغة قانونية تبعد خانتين.' } },
+      { pics: T("●")+T("","shut")+T("○")+A()+T("○")+T("○")+T("●"), t: { en: 'The peg you jump over is taken off the board.', de: 'Der übersprungene Stift kommt vom Brett.', fr: 'Le pion sauté est retiré du plateau.', es: 'La ficha saltada se retira del tablero.', it: 'Il piolo saltato viene tolto dal piano.', nl: 'De pin waar je overheen springt, gaat van het bord.', pl: 'Przeskoczony pionek znika z planszy.', uk: 'Фішка, через яку ти перестрибнув, зникає з дошки.', ru: 'Фишка, через которую прыгнули, снимается с доски.', ja: '飛び越したペグは盤から取り除きます。', zh: '被跳过的棋子从棋盘上拿走。', ar: 'تُزال القطعة التي قفزت فوقها من اللوح.' } }
+    ] });
+  });
+})();
