@@ -12,6 +12,7 @@
 // them from games-catalog.js (`added`) and names them itself.
 
 const RELEASE_NOTES = [
+  { version: "v330", date: "2026-12-27", key: "release_v330", text: "New: a colour look, switched on under Settings, Display. Paper stays the default. Arabic text is easier to read on iPhones." },
   {
     version: "v329",
     date: "2026-12-26",

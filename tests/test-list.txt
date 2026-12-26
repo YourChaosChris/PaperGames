@@ -187,3 +187,4 @@
 1 store-core.js
 22 store-ui.js
 18 store-app.js
+20 color-look.js

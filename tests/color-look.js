@@ -43,6 +43,7 @@ const PAGES = ["checkers", "chess", "sudoku", "klondike", "pegsolitaire", "rever
   p = await open("checkers", 360, { papergames_look: "color" }, "dark");
   i = await info(p);
   check("dark follows the system", /theme-dark/.test(i.cls) && i.bg === "rgb(25, 26, 23)");
+  check("dark: picker arrow is light", await p.evaluate(() => getComputedStyle(document.querySelector(".game-select")).backgroundImage.indexOf("eeeee6") !== -1));
   await p.emulateMedia({ colorScheme: "light" });
   await p.waitForTimeout(100);
   check("back to light without reload", !/theme-dark/.test((await info(p)).cls));

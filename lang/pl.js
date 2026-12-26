@@ -746,6 +746,7 @@ STRINGS.pl = {
     release_v327: "Skrzynka z klapkami i kości z kołeczkami: tura komputera przebiega teraz rzut po rzucie; dotknij Dalej albo pomiń turę.",
     release_v328: "Rewersy kart (w ustawieniach) i motyw z literami w grze w pary są teraz dostępne dla wszystkich.",
     release_v329: "Dwie gry mają nowe nazwy: Pasjans czterech pól i Krzyżówka sumowa. Zapisane gry zostają zachowane.",
+    release_v330: "Nowość: kolorowy wygląd, włączany w Ustawieniach, Wygląd. Papier pozostaje domyślny. Tekst arabski wyświetla się poprawnie na iPhone’ach.",
     release_v326: "Backgammon: wersje Tawla 31 i Mahbousa. Kropki i kratki: opcjonalne linie na starcie. Remik: Hand-Rommé można włączyć na jedno rozdanie. Marble Brink: wypchnięta kulka jest zaznaczona. Dice Drift: krok w bok. Klappenkasten podaje, co zagrał komputer. Drzwiczki adwentowe pozostają otwarte do 31 stycznia.",
     release_v318: "Łamigłówkowy kalendarz adwentowy: okienka znów się otwierają na starszych czytnikach, takich jak Tolino.",
     release_v317: "Aplikacje CalmGames nie pokazują już komunikatu offline ze strony i są gotowe na Androida.",

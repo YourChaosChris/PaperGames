@@ -811,6 +811,7 @@ STRINGS.de = {
     release_v327: "Klappenkasten und Steckwürfeln: Der Zug des Computers läuft jetzt Wurf für Wurf; tippe auf Weiter oder überspringe den Zug.",
     release_v328: "Kartenrückseiten (in den Einstellungen) und das Buchstaben-Motiv bei Paare gibt es jetzt für alle.",
     release_v329: "Zwei Spiele heißen jetzt anders: Vier-Felder-Patience und Kreuzsummen. Spielstände bleiben erhalten.",
+    release_v330: "Neu: eine Farbdarstellung, einzuschalten unter Einstellungen, Darstellung. Papier bleibt Standard. Arabische Schrift wird auf iPhones richtig angezeigt.",
     release_v326: "Backgammon: die Versionen Tawla 31 und Mahbousa. Käsekästchen: wahlweise vorgegebene Linien. Rommé: Hand-Rommé lässt sich für eine Runde einschalten. Kugelschub: die hinausgeschobene Kugel wird markiert. Würfelspur: Schritt zur Seite. Klappenkasten nennt, was der Computer gespielt hat. Die Adventstürchen bleiben bis 31. Januar offen.",
     release_v318: "Rätsel-Adventskalender: Die Türchen öffnen sich wieder auf älteren E-Readern wie dem Tolino.",
     release_v317: "Die CalmGames-Apps zeigen den Offline-Hinweis der Website nicht mehr und sind für Android vorbereitet.",
