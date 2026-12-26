@@ -1,0 +1,13 @@
+/* picture explanation */
+(function () {
+  document.addEventListener("DOMContentLoaded", function () {
+    Howto.init({ slug: "doppelkopf", steps: [
+      // picture: Re party takes 121 card points
+      { pics: Howto.tile("121","",32)+Howto.tile("","mark",30), t: { en: "Win with your party by taking at least 121 card points.", de: "Gewinne mit deiner Partei, indem ihr mindestens 121 Kartenpunkte holt.", fr: "Gagne avec ton camp en prenant au moins 121 points de cartes.", es: "Gana con tu bando al conseguir al menos 121 puntos de cartas.", it: "Vinci con la tua squadra facendo almeno 121 punti delle carte.", nl: "Win met jouw partij door minstens 121 kaartpunten te halen.", pl: "Wygraj ze swoją stroną, zdobywając co najmniej 121 punktów kart.", uk: "Виграй зі своєю стороною, набравши щонайменше 121 очко карт.", ru: "Победи со своей стороной, набрав не менее 121 очка карт.", ja: "味方と合わせてカード点121点以上を取ろう。", zh: "与你的队伍拿到至少121张牌分。", ar: "اربح مع فريقك بجمع 121 نقطة ورق على الأقل。" } },
+      // picture: lead 9♣; tap a card in hand to follow
+      { pics: Howto.card("9♣")+Howto.arrow()+Howto.card("A♣"), t: { en: "Tap a card to play it to the trick.", de: "Tippe eine Karte an, um sie in den Stich zu spielen.", fr: "Touche une carte pour la jouer dans la levée.", es: "Toca una carta para jugarla en la baza.", it: "Tocca una carta per giocarla nella presa.", nl: "Tik een kaart aan om die in de slag te spelen.", pl: "Dotknij karty, by zagrać ją do lewy.", uk: "Натисни карту, щоб зіграти її у взятку.", ru: "Нажми карту, чтобы сыграть её во взятку.", ja: "カードをタップしてトリックに出します。", zh: "点按一张牌，将它打进这一墩。", ar: "اضغط ورقة لتلعبها في اللمة。" } },
+      // picture: lead ♥; hand has ♥ and trump ♦Q, follow ♥
+      { pics: Howto.card("A♥")+Howto.arrow()+Howto.card("9♥")+Howto.tile("","mark",30)+Howto.card("Q♦")+Howto.tile("","shut",30), t: { en: "Follow the led suit if you can; trumps count as their own suit.", de: "Bediene die ausgespielte Farbe, wenn du kannst; Trumpf ist eine eigene Farbe.", fr: "Suis la couleur menée si tu peux ; l’atout est une couleur à part.", es: "Asiste al palo jugado si puedes; el triunfo cuenta como palo propio.", it: "Segui il seme giocato se puoi; le briscole sono un seme a parte.", nl: "Bekend de uitgekomen soort als dat kan; troef is een eigen soort.", pl: "Dokładaj do koloru, jeśli możesz; atut to osobny kolor.", uk: "Мусиш ходити в масть, якщо можеш; козир — окрема масть.", ru: "Следуй масти, если можешь; козырь считается отдельной мастью.", ja: "出せるならリードスートに従います。切り札は独立したスート扱いです。", zh: "有同花色就必须跟牌；主牌算作独立花色。", ar: "اتبع الفئة التي بدأت بها إن استطعت؛ والورق الرابح فئة مستقلة。" } }
+    ] });
+  });
+})();

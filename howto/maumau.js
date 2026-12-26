@@ -1,0 +1,13 @@
+/* picture explanation */
+(function () {
+  document.addEventListener("DOMContentLoaded", function () {
+    Howto.init({ slug: "maumau", steps: [
+      // picture: hand empty; discard pile topped by 9♥
+      { pics: Howto.card("9♥")+Howto.arrow()+Howto.tile("","mark",30), t: { en: "Be the first to play all your cards.", de: "Werde als Erste:r alle deine Karten los.", fr: "Sois le premier à poser toutes tes cartes.", es: "Sé quien primero se quede sin cartas.", it: "Sbarazzati per primo di tutte le tue carte.", nl: "Raak als eerste al je kaarten kwijt.", pl: "Jako pierwszy pozbądź się wszystkich kart.", uk: "Першим позбудься всіх карт.", ru: "Сбрось все карты первым.", ja: "最初に手札をなくそう。", zh: "先出完手里的牌。", ar: "تخلّص من كل أوراقك أولًا。" } },
+      // picture: discard 9♥; hand contains 9♣
+      { pics: Howto.card("9♣")+Howto.arrow()+Howto.card("9♥"), t: { en: "Tap a card matching the pile’s suit or rank; tap the stock to draw.", de: "Tippe eine Karte mit passender Farbe oder Zahl an; tippe zum Ziehen auf den Stapel.", fr: "Joue une carte de même couleur ou valeur ; touche la pioche pour piocher.", es: "Toca una carta del mismo palo o valor; toca el mazo para robar.", it: "Tocca una carta dello stesso seme o valore; tocca il mazzo per pescare.", nl: "Tik een kaart van dezelfde soort of waarde; tik op de stapel om te pakken.", pl: "Zagraj kartę w tym samym kolorze lub o tej samej wartości; dobierz ze stosu.", uk: "Зіграйте карту тієї самої масті або рангу; натисни на колоду, щоб добрати.", ru: "Играй карту той же масти или ранга; нажми колоду, чтобы взять карту.", ja: "同じスートか数字のカードをタップ。山札をタップすると引けます。", zh: "点按同花色或同点数的牌；点按牌堆抽牌。", ar: "العب ورقة من الفئة أو الرتبة نفسها؛ اضغط الرزمة للسحب。" } },
+      // picture: J♠ atop discard; suit choice shown as ♥
+      { pics: Howto.card("J♠")+Howto.arrow()+Howto.sign("♥"), t: { en: "A Jack fits on any card and lets you choose the next suit.", de: "Ein Bube passt auf jede Karte und lässt dich die nächste Farbe wählen.", fr: "Un valet va sur toute carte et te laisse choisir la couleur suivante.", es: "La J vale sobre cualquier carta y te deja elegir el palo siguiente.", it: "Il Jack va su ogni carta e ti fa scegliere il seme successivo.", nl: "Een boer mag op elke kaart en laat je de volgende soort kiezen.", pl: "Walet pasuje na każdą kartę i pozwala wybrać kolor.", uk: "Валет можна покласти на будь-яку карту й вибрати масть.", ru: "Валет подходит к любой карте и позволяет выбрать следующую масть.", ja: "Jは何にでも出せて、次のスートを選べます。", zh: "J可以接任何牌，并让你选择下一种花色。", ar: "يمكن لعب الولد على أي ورقة ويتيح لك اختيار الفئة التالية。" } }
+    ] });
+  });
+})();

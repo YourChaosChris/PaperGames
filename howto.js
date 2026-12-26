@@ -59,6 +59,20 @@ const Howto = (function () {
     return step.t[lang] || step.t.en;
   }
 
+  // A playing card such as "10♥"; "" is a face-down card. Black suits are
+  // filled, red ones drawn as an outline.
+  function card(name) {
+    const rank = name.slice(0, -1), suit = name.slice(-1);
+    let b = '<rect x="1.5" y="1.5" width="31" height="43" rx="4" fill="#fff" stroke="' + INK + '" stroke-width="2"/>';
+    if (!name) b += '<path d="M7 7L27 39M27 7L7 39" stroke="' + INK + '" stroke-width="1.5"/>';
+    else {
+      const red = suit === "♥" || suit === "♦";
+      b += '<text x="5" y="15" font-family="sans-serif" font-size="12" font-weight="700" fill="' + INK + '">' + rank + "</text>" +
+        '<text x="17" y="36" text-anchor="middle" font-size="19" fill="' + (red ? "#fff" : INK) + '"' + (red ? ' stroke="' + INK + '" stroke-width="1.2"' : "") + ">" + suit + "\uFE0E</text>";
+    }
+    return '<svg class="howto-svg" viewBox="0 0 34 46" width="34" height="46" aria-hidden="true" focusable="false">' + b + "</svg>";
+  }
+
   function row(pics, line) {
     return '<li class="howto-item"><span class="howto-pics" aria-hidden="true">' + pics + '</span><span class="howto-text">' + line + "</span></li>";
   }
@@ -184,5 +198,5 @@ const Howto = (function () {
     return svg(w * c + 3, h * c + 3, b);
   }
 
-  return { init: init, die: die, arrow: arrow, sign: sign, tile: tile, box: box, ladder: ladder, snake: snake, grid: grid };
+  return { init: init, die: die, arrow: arrow, sign: sign, tile: tile, box: box, ladder: ladder, snake: snake, grid: grid, card: card };
 })();
