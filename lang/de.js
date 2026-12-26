@@ -302,6 +302,7 @@ STRINGS.de = {
     home_play_button: "▶ Spiel wählen",
     home_surprise_button: "Überrasch mich",
     home_advent: "Rätsel-Adventskalender: Türchen {n} ist offen",
+    home_daily_title: 'Rätsel des Tages',
     home_languages: "Verfügbar in 12 Sprachen",
     home_play_desc: "Lokal zu zweit, gegen die eingebaute KI, oder online via Lichess.",
     home_play_desc_store: "Lokal zu zweit oder gegen die eingebaute Engine.",

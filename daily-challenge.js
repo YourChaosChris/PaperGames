@@ -72,6 +72,16 @@ const DailyChallenge = (function () {
 
 if (typeof window !== "undefined") {
   window.DailyChallenge = DailyChallenge;
+  // Home links opt in through ?daily=1. Leave a saved game untouched;
+  // the page's ordinary Daily Challenge button remains available to the player.
+  document.addEventListener("DOMContentLoaded", function () {
+    if (!/[?&]daily=1(?:&|$)/.test(window.location.search)) return;
+    const slug = window.location.pathname.split("/").pop().replace(/\.html$/, "");
+    const saveSlug = slug === "twenty48" ? "2048" : slug;
+    const button = document.querySelector('[id^="daily-"][id$="-button"]');
+    if (!button || typeof GameStorage === "undefined" || GameStorage.load("einkchess_save_" + saveSlug)) return;
+    window.setTimeout(() => button.click(), 0);
+  });
 }
 if (typeof module !== "undefined" && module.exports) {
   module.exports = DailyChallenge;

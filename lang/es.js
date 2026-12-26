@@ -297,6 +297,7 @@ STRINGS.es = {
     home_play_button: "▶ Elige un juego",
     home_surprise_button: "Sorpréndeme",
     home_advent: "Calendario de Adviento de acertijos: la puerta {n} está abierta",
+    home_daily_title: 'Acertijo del día',
     home_languages: "Disponible en 12 idiomas",
     home_play_desc: "A 2 jugadores en local, contra el motor integrado, u online a través de Lichess.",
     home_play_desc_store: "Local para 2 jugadores o contra el motor integrado.",

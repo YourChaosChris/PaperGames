@@ -297,6 +297,7 @@ STRINGS.it = {
     home_play_button: "▶ Scegli un gioco",
     home_surprise_button: "Sorprendimi",
     home_advent: "Calendario dell'Avvento degli enigmi: la porta {n} è aperta",
+    home_daily_title: 'Enigma del giorno',
     home_languages: "Disponibile in 12 lingue",
     home_play_desc: "In locale a 2 giocatori, contro il motore integrato, oppure online tramite Lichess.",
     home_play_desc_store: "Locale per 2 giocatori o contro il motore integrato.",

@@ -297,6 +297,7 @@ STRINGS.fr = {
     home_play_button: "▶ Choisir un jeu",
     home_surprise_button: "Surprends-moi",
     home_advent: "Calendrier de l'Avent des énigmes : la case {n} est ouverte",
+    home_daily_title: 'Énigme du jour',
     home_languages: "Disponible en 12 langues",
     home_play_desc: "En local à deux, contre le moteur intégré, ou en ligne via Lichess.",
     home_play_desc_store: "En local à deux ou contre le moteur intégré.",

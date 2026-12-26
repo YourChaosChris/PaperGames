@@ -36,6 +36,7 @@ const AppStateKlondike = {
   hint: null,     // a hint from KlondikeCore.hintMove, or null
   selected: null, // { type: "column", col, index } | { type: "waste" } | null
   gameOver: false,
+  statsRecorded: false,
   moveCount: 0,
   undoStack: []
 };
@@ -46,7 +47,8 @@ function saveKlondikeGame() {
   if (typeof GameStorage === "undefined") return;
   GameStorage.save(KLONDIKE_SAVE_KEY, {
     state: AppStateKlondike.state,
-    moveCount: AppStateKlondike.moveCount
+    moveCount: AppStateKlondike.moveCount,
+    statsRecorded: AppStateKlondike.statsRecorded
   });
 }
 
@@ -117,6 +119,7 @@ function initKlondikeApp() {
     AppStateKlondike.state = KlondikeCore.createInitialState();
     AppStateKlondike.selected = null;
     AppStateKlondike.gameOver = false;
+    AppStateKlondike.statsRecorded = false;
     AppStateKlondike.moveCount = 0;
     resetUndoStackKlondike();
     setGameResultKlondike("");
@@ -139,6 +142,7 @@ function initKlondikeApp() {
   if (savedGame && savedGame.state) {
     AppStateKlondike.state = savedGame.state;
     AppStateKlondike.moveCount = savedGame.moveCount;
+    AppStateKlondike.statsRecorded = !!savedGame.statsRecorded;
     AppStateKlondike.selected = null;
     AppStateKlondike.gameOver = false;
     resetUndoStackKlondike();
@@ -307,6 +311,10 @@ function finishKlondikeAction() {
 
   if (KlondikeCore.isWon(AppStateKlondike.state)) {
     AppStateKlondike.gameOver = true;
+    if (!AppStateKlondike.statsRecorded && typeof GameStats !== "undefined") {
+      AppStateKlondike.statsRecorded = true;
+      GameStats.record("klondike", "win");
+    }
     announceGameResultKlondike(t18nKlondike("klondike_win_title"), t18nKlondike("klondike_win_message"));
     updateGameLabelsKlondike();
   } else {

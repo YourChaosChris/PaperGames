@@ -297,6 +297,7 @@ STRINGS.ja = {
     home_play_button: "▶ ゲームを選ぶ",
     home_surprise_button: "おまかせ",
     home_advent: "なぞなぞアドベントカレンダー：{n}日目の扉が開いています",
+    home_daily_title: '今日のパズル',
     home_languages: "12言語対応",
     home_play_desc: "ローカルでの2人対戦、内蔵エンジンとの対戦、またはLichessを通じたオンライン対戦。",
     home_play_desc_store: "ローカル2人プレイまたは組み込みエンジンとの対戦。",

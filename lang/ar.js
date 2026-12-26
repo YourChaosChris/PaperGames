@@ -302,6 +302,7 @@ STRINGS.ar = {
     home_play_button: "▶ اختر لعبة",
     home_surprise_button: "فاجئني",
     home_advent: "تقويم المجيء للألغاز: الباب {n} مفتوح",
+    home_daily_title: 'لغز اليوم',
     home_languages: "متوفرة بـ 12 لغة",
     home_play_desc: "لاعبان على الجهاز نفسه، أو ضد المحرك المدمج، أو عبر الإنترنت على Lichess.",
     home_play_desc_store: "محلي للاعبين اثنين أو ضد المحرك المدمج.",

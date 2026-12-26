@@ -183,6 +183,7 @@
 4 morris-twelve.js
 8 variants-213-ui.js
 29 update-once.js
+30 daily-home.js
 14 kindle-confirm.js
 9 grid-lines.js
 1 store-core.js

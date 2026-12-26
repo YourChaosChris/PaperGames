@@ -297,6 +297,7 @@ STRINGS.zh = {
     home_play_button: "▶ 选择游戏",
     home_surprise_button: "惊喜一下",
     home_advent: "谜题降临节日历：第 {n} 扇门已打开",
+    home_daily_title: '每日谜题',
     home_languages: "支持12种语言",
     home_play_desc: "本地双人对战、挑战内置引擎，或通过 Lichess 在线对局。",
     home_play_desc_store: "本地双人对战或对抗内置引擎。",

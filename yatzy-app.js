@@ -13,7 +13,8 @@
 
 const AppStateYatzy = {
   state: null,
-  bestScore: 0
+  bestScore: 0,
+  statsRecorded: false
 };
 
 const YATZY_SAVE_KEY = "einkchess_save_yatzy";
@@ -21,7 +22,7 @@ const YATZY_BEST_KEY = "einkchess_best_yatzy";
 
 function saveYatzyGame() {
   if (typeof GameStorage === "undefined") return;
-  GameStorage.save(YATZY_SAVE_KEY, { state: AppStateYatzy.state });
+  GameStorage.save(YATZY_SAVE_KEY, { state: AppStateYatzy.state, statsRecorded: AppStateYatzy.statsRecorded });
 }
 
 function clearSavedYatzyGame() {
@@ -128,6 +129,7 @@ function initYatzyApp() {
 
   function startNewGameYatzy() {
     AppStateYatzy.state = YatzyCore.createInitialState();
+    AppStateYatzy.statsRecorded = false;
     setGameResultYatzy("");
     showBoardSectionYatzy();
     buildYatzyDiceDOM();
@@ -151,6 +153,7 @@ function initYatzyApp() {
   const savedGame = typeof GameStorage !== "undefined" ? GameStorage.load(YATZY_SAVE_KEY) : null;
   if (savedGame && savedGame.state) {
     AppStateYatzy.state = savedGame.state;
+    AppStateYatzy.statsRecorded = !!savedGame.statsRecorded;
     setGameResultYatzy("");
     showBoardSectionYatzy();
     buildYatzyDiceDOM();
@@ -189,6 +192,10 @@ function chooseYatzyCategory(categoryId) {
   AppStateYatzy.state = next;
 
   if (next.gameOver) {
+    if (!AppStateYatzy.statsRecorded && typeof GameStats !== "undefined") {
+      AppStateYatzy.statsRecorded = true;
+      GameStats.record("yatzy", "win");
+    }
     const totals = YatzyCore.computeTotals(next.scores);
     if (totals.grandTotal > AppStateYatzy.bestScore) {
       AppStateYatzy.bestScore = totals.grandTotal;

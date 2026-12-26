@@ -297,6 +297,7 @@ STRINGS.nl = {
     home_play_button: "▶ Kies een spel",
     home_surprise_button: "Verras me",
     home_advent: "Puzzel-adventskalender: vakje {n} is open",
+    home_daily_title: 'Puzzel van de dag',
     home_languages: "Beschikbaar in 12 talen",
     home_play_desc: "Lokaal met z'n tweeën, tegen de ingebouwde engine, of online via Lichess.",
     home_play_desc_store: "Lokaal voor 2 spelers of tegen de ingebouwde engine.",

@@ -40,6 +40,7 @@ const AppStateSpider = {
   hint: null,
   selected: null, // { type: "column", col, index } | null
   gameOver: false,
+  statsRecorded: false,
   moveCount: 0,
   undoStack: []
 };
@@ -50,7 +51,8 @@ function saveSpiderGame() {
   if (typeof GameStorage === "undefined") return;
   GameStorage.save(SPIDER_SAVE_KEY, {
     state: AppStateSpider.state,
-    moveCount: AppStateSpider.moveCount
+    moveCount: AppStateSpider.moveCount,
+    statsRecorded: AppStateSpider.statsRecorded
   });
 }
 
@@ -123,6 +125,7 @@ function initSpiderApp() {
     AppStateSpider.state = SpiderSolitaireCore.createInitialState(suitCount);
     AppStateSpider.selected = null;
     AppStateSpider.gameOver = false;
+    AppStateSpider.statsRecorded = false;
     AppStateSpider.moveCount = 0;
     resetUndoStackSpider();
     setGameResultSpider("");
@@ -148,6 +151,7 @@ function initSpiderApp() {
   if (savedGame && savedGame.state) {
     AppStateSpider.state = savedGame.state;
     AppStateSpider.moveCount = savedGame.moveCount;
+    AppStateSpider.statsRecorded = !!savedGame.statsRecorded;
     AppStateSpider.selected = null;
     AppStateSpider.gameOver = false;
     resetUndoStackSpider();
@@ -238,6 +242,10 @@ function finishSpiderAction(completedSuits) {
 
   if (SpiderSolitaireCore.isWon(AppStateSpider.state)) {
     AppStateSpider.gameOver = true;
+    if (!AppStateSpider.statsRecorded && typeof GameStats !== "undefined") {
+      AppStateSpider.statsRecorded = true;
+      GameStats.record("spidersolitaire", "win");
+    }
     announceGameResultSpider(t18nSpider("spidersolitaire_win_title"), t18nSpider("spidersolitaire_win_message"));
     updateGameLabelsSpider();
   } else if (completedSuits && completedSuits.length) {

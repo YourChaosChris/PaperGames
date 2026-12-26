@@ -148,8 +148,22 @@
     if (on) link.textContent = t("home_advent").split("{n}").join(String(AdventCore.dayOf().day));
   }
 
+  const DAILY_GAMES = ["sudoku", "kakuro", "slitherlink", "twenty48", "nonogram", "killersudoku", "calcudoku", "noneighbors", "hashi", "skyscrapers", "minesweeper", "lightswitch", "cratepusher", "bullsandcows", "futoshiki", "linienwaechter"];
+
+  function renderDailyGames() {
+    const box = document.getElementById("daily-game-links");
+    if (!box) return;
+    box.innerHTML = DAILY_GAMES.map((slug) => {
+      const game = catalogEntry(slug);
+      if (!game) return "";
+      return '<a href="' + slug + '.html?daily=1" data-i18n="' + game.nameKey + '">' + game.nameText + '</a>';
+    }).join("");
+    GamesRender.translateInto(box);
+  }
+
   function renderAll() {
     renderAdvent();
+    renderDailyGames();
     renderContinuePlaying();
     renderFavorites();
     renderCategories();

@@ -301,6 +301,7 @@ STRINGS.pl = {
     home_play_button: "▶ Wybierz grę",
     home_surprise_button: "Zaskocz mnie",
     home_advent: "Kalendarz adwentowy z łamigłówkami: okienko {n} jest otwarte",
+    home_daily_title: 'Zagadka dnia',
     home_languages: "Dostępne w 12 językach",
     home_play_desc: "Lokalnie dla 2 graczy, z wbudowanym silnikiem albo online przez Lichess.",
     home_play_desc_store: "Lokalnie dla 2 graczy lub przeciwko wbudowanemu silnikowi.",

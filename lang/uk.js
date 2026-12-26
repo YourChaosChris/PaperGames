@@ -297,6 +297,7 @@ STRINGS.uk = {
     home_play_button: "▶ Обрати гру",
     home_surprise_button: "Здивуй мене",
     home_advent: "Адвент-календар головоломок: віконце {n} відчинене",
+    home_daily_title: 'Головоломка дня',
     home_languages: "Доступно 12 мовами",
     home_play_desc: "Локально удвох, проти вбудованого рушія або онлайн через Lichess.",
     home_play_desc_store: "Локально для 2 гравців або проти вбудованого рушія.",

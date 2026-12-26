@@ -314,6 +314,7 @@ const STRINGS = {
     home_play_button: "▶ Choose a game",
     home_surprise_button: "Surprise me",
     home_advent: "Puzzle Advent calendar: door {n} is open",
+    home_daily_title: 'Puzzle of the day',
     home_languages: "Available in 12 languages",
     home_play_desc: "Local 2-player, vs. the built-in engine, or online via Lichess.",
     home_play_desc_store: "Local 2-player or against the built-in engine.",

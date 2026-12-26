@@ -3690,6 +3690,31 @@ button.concan-meld {
   overflow-wrap: anywhere;
 }
 
+.daily-game-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.daily-game-links a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 11px;
+  box-sizing: border-box;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  color: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.daily-game-links a:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 2px;
+}
+
 .game-compact-grid {
   grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
 }

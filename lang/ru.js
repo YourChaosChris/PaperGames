@@ -297,6 +297,7 @@ STRINGS.ru = {
     home_play_button: "▶ Выбрать игру",
     home_surprise_button: "Удиви меня",
     home_advent: "Адвент-календарь головоломок: окошко {n} открыто",
+    home_daily_title: 'Загадка дня',
     home_languages: "Доступно на 12 языках",
     home_play_desc: "Локально вдвоём, против встроенного движка или онлайн через Lichess.",
     home_play_desc_store: "Локально для 2 игроков или против встроенного движка.",
