@@ -2047,7 +2047,7 @@ const FILE_HASHES = {
   "howto/rings.js": "27126ff8",
   "howto/rechengitter.js": "7c331777",
   "howto/pentomino.js": "0a249696",
-  "howto/patternrow.js": "7b0b335b",
+  "howto/patternrow.js": "796a75f9",
   "howto/oddone.js": "a1a49c23",
   "howto/matches.js": "4d560783",
   "howto/loosen.js": "4cbd7439",
