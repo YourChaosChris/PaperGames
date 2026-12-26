@@ -16,10 +16,11 @@ const FontSizeToggle = (function () {
   function getLevel() {
     try {
       const saved = window.localStorage ? window.localStorage.getItem(KEY) : null;
-      return LEVELS.indexOf(saved) !== -1 ? saved : "normal";
-    } catch (e) {
-      return "normal";
-    }
+      if (LEVELS.indexOf(saved) !== -1) return saved;
+    } catch (e) { /* storage blocked */ }
+    // The apps may set the start value from the device's text size (task 279).
+    const start = window.PAPERGAMES_DEFAULT_TEXTSIZE;
+    return LEVELS.indexOf(start) !== -1 ? start : "normal";
   }
 
   // The button that used to live here now lives in the unified Settings

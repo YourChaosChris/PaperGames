@@ -1798,7 +1798,7 @@ const FILE_HASHES = {
   "board-summary.js": "507275a5",
   "confirm-actions.js": "c2fd7773",
   "browser-compat.js": "2da050fd",
-  "font-size-toggle.js": "123aa25b",
+  "font-size-toggle.js": "7c442b1e",
   "high-contrast.js": "3247df3c",
   "store.js": "ddb43492",
   "store-bridge.js": "4cd50440",

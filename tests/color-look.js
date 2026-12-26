@@ -72,6 +72,17 @@ const PAGES = ["checkers", "chess", "sudoku", "klondike", "pegsolitaire", "rever
     await c.close();
   }
 
+  // Text size: the app can give the start value from the device setting; a saved choice wins.
+  for (const [saved, want] of [[null, "text-size-large"], ["normal", ""]]) {
+    const c = await browser.newContext({ serviceWorkers: "block" });
+    await c.addInitScript((v) => { window.PAPERGAMES_DEFAULT_TEXTSIZE = "large"; if (v) localStorage.setItem("einkchess_text_size", v); }, saved);
+    const page = await c.newPage();
+    await page.goto(BASE + "checkers.html", { waitUntil: "load" });
+    const cls = (await info(page)).cls;
+    check("app text size, saved " + saved, want ? cls.indexOf(want) !== -1 : !/text-size-/.test(cls));
+    await c.close();
+  }
+
   // Zahlenfaden: numbers are black on white squares with a frame, no black discs.
   p = await open("zahlenfaden", 360);
   await p.waitForTimeout(300);
