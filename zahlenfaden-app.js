@@ -153,10 +153,10 @@ function drawZF() {
   const pts = s.path.map((c) => x(c) + "," + y(c)).join(" ");
   if (s.path.length > 1) html += '<polyline points="' + pts + '" fill="none" stroke="#141413" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/>';
   const end = s.path[s.path.length - 1];
-  if (!s.solved) html += '<circle cx="' + x(end) + '" cy="' + y(end) + '" r="3.6" fill="#fff" stroke="#141413" stroke-width="1.2"/>';
+  if (!s.solved) html += '<circle cx="' + x(end) + '" cy="' + y(end) + '" r="' + (s.marks.indexOf(end) >= 0 ? 4.6 : 3.6) + '" fill="#fff" stroke="#141413" stroke-width="1.2"/>';
   s.marks.forEach((c, i) => {
-    html += '<circle cx="' + x(c) + '" cy="' + y(c) + '" r="3.2" fill="#141413"/>' +
-      '<text transform="scale(0.1)" x="' + x(c) * 10 + '" y="' + (y(c) + 1.5) * 10 + '" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="40" fill="#fff">' + (i + 1) + "</text>";
+    html += '<rect class="zf-mark" x="' + (x(c) - 3) + '" y="' + (y(c) - 3) + '" width="6" height="6" fill="#fff" stroke="#141413" stroke-width="0.8"/>' +
+      '<text transform="scale(0.1)" x="' + x(c) * 10 + '" y="' + (y(c) + 1.5) * 10 + '" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="40" fill="#141413">' + (i + 1) + "</text>";
   });
   const h = AppStateZF.hint;
   if (h && !s.solved) html += '<rect class="zf-hint" x="' + (x(h.cell) - 4.2) + '" y="' + (y(h.cell) - 4.2) + '" width="8.4" height="8.4" fill="none" stroke="#141413" stroke-width="0.9" stroke-dasharray="2 1.2"/>';
@@ -259,7 +259,7 @@ function initZahlenfadenApp() {
     grid.addEventListener("touchcancel", dragEndZF);
   }
   const box = (x, y, on) => '<rect x="' + x + '" y="' + y + '" width="18" height="18" fill="' + (on ? "#141413" : "#fff") + '" stroke="#141413" stroke-width="2"/>';
-  const dot = (x, y, n) => '<circle cx="' + x + '" cy="' + y + '" r="7" fill="#141413"/><text x="' + x + '" y="' + (y + 3.5) + '" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="10" fill="#fff">' + n + "</text>";
+  const dot = (x, y, n) => '<rect x="' + (x - 6.5) + '" y="' + (y - 6.5) + '" width="13" height="13" fill="#fff" stroke="#141413" stroke-width="2"/><text x="' + x + '" y="' + (y + 3.5) + '" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="10" fill="#141413">' + n + "</text>";
   const grid4 = box(10, 10) + box(30, 10) + box(10, 30) + box(30, 30);
   const svg = '<svg class="howto-svg" viewBox="0 0 60 60" width="60" height="60" aria-hidden="true" focusable="false">';
   const line = (pts) => '<polyline points="' + pts + '" fill="none" stroke="#141413" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>';

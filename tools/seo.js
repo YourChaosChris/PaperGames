@@ -111,7 +111,7 @@ const CSP = "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval'
 
 // Colour look (task 278): set the classes before the first paint, so a page
 // never flashes paper first. high-contrast.js (Theme) keeps them up to date.
-const LOOK_SCRIPT = 'try{if(localStorage.getItem("papergames_look")==="color"&&localStorage.getItem("einkchess_high_contrast")!=="1"){' +
+const LOOK_SCRIPT = 'try{if((localStorage.getItem("papergames_look")||window.PAPERGAMES_DEFAULT_LOOK)==="color"&&localStorage.getItem("einkchess_high_contrast")!=="1"){' +
   'var r=document.documentElement;r.className+=" theme-color"+(matchMedia("(prefers-color-scheme: dark)").matches?" theme-dark":"")}}catch(e){}';
 
 function headBlock(file, langs) {

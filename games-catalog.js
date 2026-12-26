@@ -1403,7 +1403,7 @@ const GAMES_CATALOG = [
     descText: "Draw one line from number 1 upwards that goes through every square exactly once. A logic puzzle in three sizes, with one solution each, undo and hint.",
     popular: false,
     added: "2026-12-24T00:05",
-    icon: "<span class=\"game-select-icon-svg\" aria-hidden=\"true\"><svg viewBox=\"0 0 40 40\"><rect x=\"3\" y=\"3\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#141413\" stroke-width=\"2.2\"/><polyline points=\"11,11 29,11 29,20 11,20 11,29 29,29\" fill=\"none\" stroke=\"#141413\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><circle cx=\"11\" cy=\"11\" r=\"4\" fill=\"#141413\"/><circle cx=\"29\" cy=\"29\" r=\"4\" fill=\"#141413\"/></svg></span>"
+    icon: "<span class=\"game-select-icon-svg\" aria-hidden=\"true\"><svg viewBox=\"0 0 40 40\"><rect x=\"3\" y=\"3\" width=\"34\" height=\"34\" fill=\"#fff\" stroke=\"#141413\" stroke-width=\"2.2\"/><polyline points=\"11,11 29,11 29,20 11,20 11,29 29,29\" fill=\"none\" stroke=\"#141413\" stroke-width=\"3\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><rect x=\"6\" y=\"6\" width=\"11\" height=\"11\" fill=\"#fff\" stroke=\"#141413\" stroke-width=\"1.8\"/><text x=\"11.5\" y=\"14.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-weight=\"700\" font-size=\"9\" fill=\"#141413\">1</text><rect x=\"23\" y=\"23\" width=\"11\" height=\"11\" fill=\"#fff\" stroke=\"#141413\" stroke-width=\"1.8\"/><text x=\"28.5\" y=\"31.7\" text-anchor=\"middle\" font-family=\"sans-serif\" font-weight=\"700\" font-size=\"9\" fill=\"#141413\">2</text></svg></span>"
   },
   {
     slug: "zahlenbild",

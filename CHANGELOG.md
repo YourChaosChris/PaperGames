@@ -6,6 +6,7 @@ Neueste zuerst. Eine Zeile je Änderung: was sich für den Nutzer oder die Entwi
 ## v330 (2026-12-27)
 
 - Neu: Farbdarstellung für alle Spiele, unter Einstellungen > Darstellung (Papier oder Farbe); hell und dunkel folgt dem Gerät. Papier bleibt Standard und unverändert.
+- Geändert: Zahlenfaden zeigt die Zahlen schwarz in weißen Quadraten mit Rahmen (Brett, Symbol, Bildanleitung).
 - Geändert: Datenschutzseite der Apps (iCloud, Plakette, keine nachgeladenen Spieldateien).
 - Behoben: Arabische Schrift erschien auf iPhones als Kästchen; blasser Pfeil der Spielauswahl im Dunkeln.
 

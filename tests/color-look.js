@@ -62,6 +62,26 @@ const PAGES = ["checkers", "chess", "sudoku", "klondike", "pegsolitaire", "rever
   check("reduced motion: no transitions", await p.evaluate(() => getComputedStyle(document.querySelector("button")).transitionDuration.split(",").every((d) => parseFloat(d) === 0)));
   await p.context().close();
 
+  // The app can set the start value; a saved choice always wins (task 279).
+  for (const [saved, want] of [[null, true], ["paper", false]]) {
+    const c = await browser.newContext({ serviceWorkers: "block" });
+    await c.addInitScript((v) => { window.PAPERGAMES_DEFAULT_LOOK = "color"; if (v) localStorage.setItem("papergames_look", v); }, saved);
+    const page = await c.newPage();
+    await page.goto(BASE + "checkers.html", { waitUntil: "load" });
+    check("app start value, saved " + saved, /theme-color/.test((await info(page)).cls) === want);
+    await c.close();
+  }
+
+  // Zahlenfaden: numbers are black on white squares with a frame, no black discs.
+  p = await open("zahlenfaden", 360);
+  await p.waitForTimeout(300);
+  const marks = await p.evaluate(() => ({ discs: document.querySelectorAll('#zf-lines circle[fill="#141413"]').length,
+    boxes: document.querySelectorAll('#zf-lines rect.zf-mark[fill="#fff"]').length,
+    ink: [...document.querySelectorAll("#zf-lines text")].every((t) => t.getAttribute("fill") === "#141413"),
+    howto: document.querySelectorAll('.howto circle[fill="#141413"]').length }));
+  check("zahlenfaden: white squares " + JSON.stringify(marks), marks.boxes > 1 && marks.discs === 0 && marks.ink && marks.howto === 0);
+  await p.context().close();
+
   for (const file of PAGES) {
     for (const width of [360, 600]) {
       for (const scheme of ["light", "dark"]) {

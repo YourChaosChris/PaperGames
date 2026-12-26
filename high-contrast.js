@@ -91,7 +91,11 @@ const Theme = (function () {
   const dark = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
 
   function getLook() {
-    try { return window.localStorage.getItem(LOOK_KEY) === "color" ? "color" : "paper"; } catch (e) { return "paper"; }
+    let v = null;
+    try { v = window.localStorage.getItem(LOOK_KEY); } catch (e) { /* blocked */ }
+    if (v === "color" || v === "paper") return v;
+    // The apps may set the start value (task 279); the website stays on paper.
+    return window.PAPERGAMES_DEFAULT_LOOK === "color" ? "color" : "paper";
   }
 
   function apply() {
