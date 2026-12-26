@@ -23,6 +23,12 @@
   --shadow: 0 0 0 1px #000;
   --font-main: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 }
+/* Arabic: in iOS WebKit, system-ui and -apple-system can draw Arabic as wide
+   "missing glyph" boxes that push the page sideways (seen with iOS 26.3). */
+:root:lang(ar) {
+  --font-main: "Segoe UI", sans-serif;
+}
+
 
 * {
   box-sizing: border-box;
