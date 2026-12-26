@@ -4119,6 +4119,7 @@ STRINGS.nl = {
     zf_level_easy: "5 x 5 (makkelijk)",
     zf_level_medium: "6 x 6 (gemiddeld)",
     zf_level_hard: "7 x 7 (moeilijk)",
+    zf_level_expert: "8 x 8 (zeer moeilijk)",
     zf_goal_line: "Doel: één lijn vanaf 1 door alle vakjes.",
     zf_far: "Tik op een vakje naast het einde van de lijn.",
     zf_order: "Eerst komt getal {n}.",

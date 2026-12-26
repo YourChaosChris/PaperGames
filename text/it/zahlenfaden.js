@@ -14,7 +14,7 @@ Object.assign(STRINGS.it, {
     zf_term_goal: "Lo scopo",
     zf_rules_goal: "L'enigma è risolto quando la linea ha visitato ogni casella esattamente una volta. Ogni enigma ha una sola soluzione.",
     zf_term_sizes: "Misure",
-    zf_rules_sizes: "5 x 5, 6 x 6 e 7 x 7 caselle. I nuovi enigmi nascono sul dispositivo; non c'è limite di tempo.",
+    zf_rules_sizes: "5 x 5, 6 x 6, 7 x 7 e 8 x 8 caselle. I nuovi enigmi nascono sul dispositivo; non c'è limite di tempo.",
     zf_term_help: "Suggerimento",
     zf_rules_help: "Il suggerimento segna la casella successiva. Se la linea è sbagliata, segna l'ultima casella ancora giusta.",
     zf_history_title: "Storia di Filo dei numeri",

@@ -4119,6 +4119,7 @@ STRINGS.fr = {
     zf_level_easy: "5 x 5 (facile)",
     zf_level_medium: "6 x 6 (moyen)",
     zf_level_hard: "7 x 7 (difficile)",
+    zf_level_expert: "8 x 8 (très difficile)",
     zf_goal_line: "But : une ligne à partir de 1 qui passe par toutes les cases.",
     zf_far: "Touchez une case voisine de l'extrémité de la ligne.",
     zf_order: "Le nombre {n} vient d'abord.",

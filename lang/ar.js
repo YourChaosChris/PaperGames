@@ -3873,6 +3873,7 @@ STRINGS.ar = {
     zf_level_easy: "5 x 5 (سهل)",
     zf_level_medium: "6 x 6 (متوسط)",
     zf_level_hard: "7 x 7 (صعب)",
+    zf_level_expert: "8 x 8 (صعب جدًا)",
     zf_goal_line: "الهدف: خط واحد من 1 يمرّ بكل الخانات.",
     zf_far: "المس خانة بجانب نهاية الخط.",
     zf_order: "الرقم {n} أولًا.",

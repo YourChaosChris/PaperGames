@@ -4119,6 +4119,7 @@ STRINGS.ja = {
     zf_level_easy: "5 x 5（やさしい）",
     zf_level_medium: "6 x 6（ふつう）",
     zf_level_hard: "7 x 7（むずかしい）",
+    zf_level_expert: "8 x 8（とても難しい）",
     zf_goal_line: "目標：1から順に、全マスを通る一本の線。",
     zf_far: "線の先のとなりのマスをタップしてください。",
     zf_order: "先に数字{n}を通ります。",

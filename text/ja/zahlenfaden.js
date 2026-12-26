@@ -14,7 +14,7 @@ Object.assign(STRINGS.ja, {
     zf_term_goal: "目標",
     zf_rules_goal: "すべてのマスを一度だけ通れば解けたことになります。答えは一つだけです。",
     zf_term_sizes: "大きさ",
-    zf_rules_sizes: "5 x 5、6 x 6、7 x 7のマス。新しい問題は端末で作られ、時間制限はありません。",
+    zf_rules_sizes: "5 x 5、6 x 6、7 x 7、8 x 8のマス。新しい問題は端末で作られ、時間制限はありません。",
     zf_term_help: "ヒント",
     zf_rules_help: "ヒントは次のマスに印を付けます。線が間違っていれば、正しい最後のマスに印を付けます。",
     zf_history_title: "数の糸の歴史",

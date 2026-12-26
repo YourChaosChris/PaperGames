@@ -14,7 +14,7 @@ Object.assign(STRINGS.fr, {
     zf_term_goal: "Le but",
     zf_rules_goal: "L'énigme est résolue quand la ligne a visité chaque case exactement une fois. Chaque énigme n'a qu'une solution.",
     zf_term_sizes: "Tailles",
-    zf_rules_sizes: "5 x 5, 6 x 6 et 7 x 7 cases. Les nouvelles énigmes sont créées sur l'appareil ; il n'y a pas de limite de temps.",
+    zf_rules_sizes: "5 x 5, 6 x 6, 7 x 7 et 8 x 8 cases. Les nouvelles énigmes sont créées sur l'appareil ; il n'y a pas de limite de temps.",
     zf_term_help: "Indice",
     zf_rules_help: "L'indice marque la case suivante. Si la ligne s'est égarée, il marque la dernière case encore juste.",
     zf_history_title: "Histoire du Fil des nombres",

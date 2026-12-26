@@ -32,7 +32,7 @@ const tap = (page, cell) => page.click('#zf-grid .zf-cell[data-cell="' + cell + 
     page.on("pageerror", (e) => errors.push(e.message));
     await page.goto(BASE + "zahlenfaden.html?lang=de", { waitUntil: "load" });
     await page.waitForTimeout(500);
-    for (const level of ["hard", "easy"]) {
+    for (const level of ["expert", "hard", "easy"]) {
       await page.evaluate((l) => { document.getElementById("zf-level").value = l; startZF(); }, level);
       const v = await view(page);
       check(w + level + " board " + JSON.stringify([v.cells, v.n]), v.cells === v.n * v.n && v.path.length === 1);

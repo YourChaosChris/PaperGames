@@ -4211,6 +4211,7 @@ const STRINGS = {
     zf_level_easy: "5 x 5 (easy)",
     zf_level_medium: "6 x 6 (medium)",
     zf_level_hard: "7 x 7 (hard)",
+    zf_level_expert: "8 x 8 (very hard)",
     zf_goal_line: "Goal: one line from 1 upwards through every square.",
     zf_far: "Tap a square next to the end of the line.",
     zf_order: "Number {n} comes first.",

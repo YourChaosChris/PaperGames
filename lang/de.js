@@ -4199,6 +4199,7 @@ STRINGS.de = {
     zf_level_easy: "5 x 5 (leicht)",
     zf_level_medium: "6 x 6 (mittel)",
     zf_level_hard: "7 x 7 (schwer)",
+    zf_level_expert: "8 x 8 (sehr schwer)",
     zf_goal_line: "Ziel: eine Linie ab 1 aufwärts durch alle Felder.",
     zf_far: "Tippe ein Feld neben dem Ende der Linie an.",
     zf_order: "Erst kommt die Zahl {n}.",

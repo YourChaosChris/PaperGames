@@ -14,7 +14,7 @@ Object.assign(STRINGS.de, {
     zf_term_goal: "Das Ziel",
     zf_rules_goal: "Das Rätsel ist gelöst, wenn die Linie jedes Feld genau einmal besucht hat. Jedes Rätsel hat nur eine Lösung.",
     zf_term_sizes: "Größen",
-    zf_rules_sizes: "5 x 5, 6 x 6 und 7 x 7 Felder. Neue Rätsel entstehen auf dem Gerät; es gibt kein Zeitlimit.",
+    zf_rules_sizes: "5 x 5, 6 x 6, 7 x 7 und 8 x 8 Felder. Neue Rätsel entstehen auf dem Gerät; es gibt kein Zeitlimit.",
     zf_term_help: "Tipp",
     zf_rules_help: "Der Tipp markiert das nächste Feld. Ist die Linie falsch, markiert er das letzte Feld, bis zu dem sie stimmt.",
     zf_history_title: "Die Geschichte von Zahlenfaden",

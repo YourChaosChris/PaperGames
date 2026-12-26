@@ -4119,6 +4119,7 @@ STRINGS.es = {
     zf_level_easy: "5 x 5 (fácil)",
     zf_level_medium: "6 x 6 (medio)",
     zf_level_hard: "7 x 7 (difícil)",
+    zf_level_expert: "8 x 8 (muy difícil)",
     zf_goal_line: "Meta: una línea desde 1 que pase por todas las casillas.",
     zf_far: "Toca una casilla junto al final de la línea.",
     zf_order: "Primero va el número {n}.",

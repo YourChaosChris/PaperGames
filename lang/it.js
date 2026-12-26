@@ -4119,6 +4119,7 @@ STRINGS.it = {
     zf_level_easy: "5 x 5 (facile)",
     zf_level_medium: "6 x 6 (medio)",
     zf_level_hard: "7 x 7 (difficile)",
+    zf_level_expert: "8 x 8 (molto difficile)",
     zf_goal_line: "Scopo: una linea da 1 attraverso tutte le caselle.",
     zf_far: "Tocca una casella accanto alla fine della linea.",
     zf_order: "Prima viene il numero {n}.",

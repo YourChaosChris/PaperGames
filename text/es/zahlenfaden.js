@@ -14,7 +14,7 @@ Object.assign(STRINGS.es, {
     zf_term_goal: "La meta",
     zf_rules_goal: "El acertijo está resuelto cuando la línea ha visitado cada casilla exactamente una vez. Cada acertijo tiene una sola solución.",
     zf_term_sizes: "Tamaños",
-    zf_rules_sizes: "5 x 5, 6 x 6 y 7 x 7 casillas. Los acertijos nuevos se crean en el dispositivo; no hay límite de tiempo.",
+    zf_rules_sizes: "5 x 5, 6 x 6, 7 x 7 y 8 x 8 casillas. Los acertijos nuevos se crean en el dispositivo; no hay límite de tiempo.",
     zf_term_help: "Pista",
     zf_rules_help: "La pista marca la casilla siguiente. Si la línea se ha desviado, marca la última casilla que aún es correcta.",
     zf_history_title: "Historia de Hilo numérico",

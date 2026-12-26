@@ -14,7 +14,7 @@ Object.assign(STRINGS.en, {
     zf_term_goal: "The goal",
     zf_rules_goal: "The puzzle is solved when the line has visited every square exactly once. Each puzzle has only one solution.",
     zf_term_sizes: "Sizes",
-    zf_rules_sizes: "5 x 5, 6 x 6 and 7 x 7 squares. New puzzles are generated on the device; there is no time limit.",
+    zf_rules_sizes: "5 x 5, 6 x 6, 7 x 7 and 8 x 8 squares. New puzzles are generated on the device; there is no time limit.",
     zf_term_help: "Hint",
     zf_rules_help: "The hint marks the next square. If the line has gone wrong, it marks the last square that is still right.",
     zf_history_title: "The History of Number Thread",

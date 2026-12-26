@@ -4120,6 +4120,7 @@ STRINGS.pl = {
     zf_level_easy: "5 x 5 (łatwy)",
     zf_level_medium: "6 x 6 (średni)",
     zf_level_hard: "7 x 7 (trudny)",
+    zf_level_expert: "8 x 8 (bardzo trudny)",
     zf_goal_line: "Cel: jedna linia od 1 przez wszystkie pola.",
     zf_far: "Stuknij pole obok końca linii.",
     zf_order: "Najpierw liczba {n}.",

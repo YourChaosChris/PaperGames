@@ -4119,6 +4119,7 @@ STRINGS.ru = {
     zf_level_easy: "5 x 5 (легко)",
     zf_level_medium: "6 x 6 (средне)",
     zf_level_hard: "7 x 7 (сложно)",
+    zf_level_expert: "8 x 8 (очень сложный)",
     zf_goal_line: "Цель: одна линия от 1 через все клетки.",
     zf_far: "Коснитесь клетки рядом с концом линии.",
     zf_order: "Сначала число {n}.",

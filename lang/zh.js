@@ -4119,6 +4119,7 @@ STRINGS.zh = {
     zf_level_easy: "5 x 5（简单）",
     zf_level_medium: "6 x 6（中等）",
     zf_level_hard: "7 x 7（困难）",
+    zf_level_expert: "8 x 8（很难）",
     zf_goal_line: "目标：从1开始，用一条线经过所有格子。",
     zf_far: "请点击线末端旁边的格子。",
     zf_order: "先经过数字{n}。",

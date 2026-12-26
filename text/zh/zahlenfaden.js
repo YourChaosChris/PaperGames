@@ -14,7 +14,7 @@ Object.assign(STRINGS.zh, {
     zf_term_goal: "目标",
     zf_rules_goal: "线恰好经过每个格子一次即为解开。每题只有一个答案。",
     zf_term_sizes: "大小",
-    zf_rules_sizes: "5 x 5、6 x 6 和 7 x 7 格。新题在设备上生成，没有时间限制。",
+    zf_rules_sizes: "5 x 5、6 x 6、7 x 7 和 8 x 8 格。新题在设备上生成，没有时间限制。",
     zf_term_help: "提示",
     zf_rules_help: "提示会标出下一个格子。如果线走错了，会标出最后一个仍正确的格子。",
     zf_history_title: "数字丝线的历史",

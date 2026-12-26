@@ -14,7 +14,7 @@ Object.assign(STRINGS.pl, {
     zf_term_goal: "Cel",
     zf_rules_goal: "Łamigłówka jest rozwiązana, gdy linia odwiedziła każde pole dokładnie raz. Każda łamigłówka ma tylko jedno rozwiązanie.",
     zf_term_sizes: "Rozmiary",
-    zf_rules_sizes: "Pola 5 x 5, 6 x 6 i 7 x 7. Nowe łamigłówki powstają na urządzeniu; nie ma limitu czasu.",
+    zf_rules_sizes: "Pola 5 x 5, 6 x 6, 7 x 7 i 8 x 8. Nowe łamigłówki powstają na urządzeniu; nie ma limitu czasu.",
     zf_term_help: "Podpowiedź",
     zf_rules_help: "Podpowiedź zaznacza następne pole. Jeśli linia zeszła na złą drogę, zaznacza ostatnie poprawne pole.",
     zf_history_title: "Historia Nitki liczb",

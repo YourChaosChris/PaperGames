@@ -9,6 +9,7 @@ const fails = [];
 const check = (name, ok) => { if (!ok) { fails.push(name); console.log("FAIL " + name); } };
 const COUNT = Number(process.env.COUNT) || 100;
 
+check("four sizes, the old three unchanged", JSON.stringify(Z.SIZES) === JSON.stringify({ easy: 5, medium: 6, hard: 7, expert: 8 }));
 for (const level of Z.LEVELS) {
   let marks = 0, slowest = 0;
   for (let seed = 1; seed <= COUNT; seed++) {

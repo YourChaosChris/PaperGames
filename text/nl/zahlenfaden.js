@@ -14,7 +14,7 @@ Object.assign(STRINGS.nl, {
     zf_term_goal: "Het doel",
     zf_rules_goal: "De puzzel is opgelost als de lijn elk vakje precies één keer heeft bezocht. Elke puzzel heeft maar één oplossing.",
     zf_term_sizes: "Groottes",
-    zf_rules_sizes: "5 x 5, 6 x 6 en 7 x 7 vakjes. Nieuwe puzzels worden op het apparaat gemaakt; er is geen tijdslimiet.",
+    zf_rules_sizes: "5 x 5, 6 x 6, 7 x 7 en 8 x 8 vakjes. Nieuwe puzzels worden op het apparaat gemaakt; er is geen tijdslimiet.",
     zf_term_help: "Hint",
     zf_rules_help: "De hint markeert het volgende vakje. Is de lijn fout gegaan, dan markeert hij het laatste vakje dat nog klopt.",
     zf_history_title: "De geschiedenis van Getallendraad",

@@ -9,10 +9,10 @@
 // one solution. No walls: a puzzle that needs more help gets more numbers.
 
 const ZahlenfadenCore = (() => {
-  const SIZES = { easy: 5, medium: 6, hard: 7 };
-  const LEVELS = ["easy", "medium", "hard"];
+  const SIZES = { easy: 5, medium: 6, hard: 7, expert: 8 };
+  const LEVELS = ["easy", "medium", "hard", "expert"];
   // Fewest numbers left on the board (more numbers, easier).
-  const MIN_MARKS = { easy: 9, medium: 9, hard: 10 };
+  const MIN_MARKS = { easy: 9, medium: 9, hard: 10, expert: 12 };
   // Work limit of one uniqueness test: a test that runs into it counts as
   // "not unique", so the number stays (keeps slow devices fast).
   const NODE_LIMIT = 20000;
