@@ -66,7 +66,7 @@ STRINGS.pl = {
     seo_desc_games_race: "Tryktrak, chińczyk, królewska gra z Ur i inne gry kościane na czytniki, za darmo, offline i bez reklam.",
     catpage_intro_puzzles: "Łamigłówki do rozwiązywania w pojedynkę, we własnym tempie.",
     seo_title_games_puzzles: "Łamigłówki – PaperGames",
-    seo_desc_games_puzzles: "Sudoku, nonogramy, saper, kakuro i wiele innych łamigłówek na czytniki, za darmo, offline i bez reklam.",
+    seo_desc_games_puzzles: "Sudoku, nonogramy, saper, krzyżówki sumowe i wiele innych łamigłówek na czytniki, za darmo, offline i bez reklam.",
     catpage_intro_cards: "Gry karciane",
     seo_title_games_cards: 'Gry karciane' + " – PaperGames",
     seo_desc_games_cards: "Gry karciane i pasjansy na czytniki, za darmo, offline i bez reklam.",
@@ -743,6 +743,7 @@ STRINGS.pl = {
     release_v325: "Bezpieczeństwo: każda strona ma teraz politykę bezpieczeństwa treści; połączenie jest możliwe tylko z serwerem szachowym.",
     release_v327: "Skrzynka z klapkami i kości z kołeczkami: tura komputera przebiega teraz rzut po rzucie; dotknij Dalej albo pomiń turę.",
     release_v328: "Rewersy kart (w ustawieniach) i motyw z literami w grze w pary są teraz dostępne dla wszystkich.",
+    release_v329: "Dwie gry mają nowe nazwy: Pasjans czterech pól i Krzyżówka sumowa. Zapisane gry zostają zachowane.",
     release_v326: "Backgammon: wersje Tawla 31 i Mahbousa. Kropki i kratki: opcjonalne linie na starcie. Remik: Hand-Rommé można włączyć na jedno rozdanie. Marble Brink: wypchnięta kulka jest zaznaczona. Dice Drift: krok w bok. Klappenkasten podaje, co zagrał komputer. Drzwiczki adwentowe pozostają otwarte do 31 stycznia.",
     release_v318: "Łamigłówkowy kalendarz adwentowy: okienka znów się otwierają na starszych czytnikach, takich jak Tolino.",
     release_v317: "Aplikacje CalmGames nie pokazują już komunikatu offline ze strony i są gotowe na Androida.",
@@ -1368,7 +1369,7 @@ STRINGS.pl = {
     home_2048_desc: "Przesuwaj i łącz ponumerowane kafelki, by osiągnąć 2048, zanim plansza się zapełni. Graj dalej potem, by jeszcze bardziej podbić swój najlepszy wynik.",
     game_mahjong_solitaire: "Mahjong Solitaire",
     home_mahjong_solitaire_desc: "Oczyść warstwowy układ kafelków, dopasowując identyczne pary. Każde rozdanie jest generowane tak, by zawsze mieć rozwiązanie.",
-    game_freecell: "FreeCell",
+    game_freecell: "Pasjans czterech pól",
     home_freecell_desc: "Klasyczny pasjans, w którym niemal każde rozdanie można wygrać odpowiednimi ruchami. Pełne superruchy i zbieranie do fundamentów jednym kliknięciem.",
     freecell_new_game: "Nowa gra",
     freecell_collect: "Zbierz do fundamentów",
@@ -1455,7 +1456,7 @@ STRINGS.pl = {
 
 
     bullsandcows_history_intro: "Czysto logiczna gra w łamanie kodu, bez rywala do przechytrzenia, która zaczęła się jako zgadywanka na papierze, a potem stała się ulubionym tematem informatyków badających, jak sprawnie znaleźć ukrytą odpowiedź.",
-    game_kakuro: "Kakuro",
+    game_kakuro: "Zadanie „Krzyżówka sumowa”",
     home_kakuro_desc: "Wypełnij białe pola cyframi 1-9 tak, aby każdy ciąg sumował się dokładnie do podanej wskazówki, bez powtarzania cyfry w obrębie jednego ciągu. Generowane na bieżąco, w trzech poziomach trudności.",
 
     kakuro_new_game: "Nowa łamigłówka",
@@ -1806,7 +1807,7 @@ STRINGS.pl = {
     game_killersudoku: "Killer Sudoku",
     home_killersudoku_desc: "Sudoku prawie bez podanych cyfr: przerywane klatki pokazują sumy, a w klatce żadna cyfra się nie powtarza. Trzy poziomy, jedno rozwiązanie.",
     killersudoku_board_label: "Plansza Killer Sudoku",
-    killersudoku_history_intro: "Sudoku spotyka sumy z Kakuro: wariant, który zamienia podane cyfry na rachunki.",
+    killersudoku_history_intro: "Sudoku spotyka sumy z zadania „Krzyżówka sumowa”: wariant, który zamienia podane cyfry na rachunki.",
     msg_t_cage: "klatka {s}",
     msg_t_block_cells: "blok z {n} pól",
     msg_t_lw_area: "obszar {n}",
@@ -1824,11 +1825,11 @@ STRINGS.pl = {
     slitherlink_win_title: "Rozwiązane!",
     slitherlink_win_message: "Pętla ukończona! Świetna robota.",
     slitherlink_edges_drawn: " narysowanych krawędzi",
-    slitherlink_history_intro: "W przeciwieństwie do Kakuro czy Sudoku - obu łamigłówek, które powstały gdzie indziej i dopiero później trafiły przez Japonię - Slitherlink jest od początku własnym wynalazkiem Nikoli, bez wcześniejszego zachodniego oryginału, do którego można by go odnieść.",
+    slitherlink_history_intro: "W przeciwieństwie do zadania „Krzyżówka sumowa” czy Sudoku - obu łamigłówek, które powstały gdzie indziej i dopiero później trafiły przez Japonię - Slitherlink jest od początku własnym wynalazkiem Nikoli, bez wcześniejszego zachodniego oryginału, do którego można by go odnieść.",
 
 
 
-    kakuro_history_intro: "Podobnie jak Sudoku, Kakuro zaczęło życie w amerykańskim magazynie z łamigłówkami pod inną nazwą i dopiero dekady później stało się powszechnie znane po drugiej stronie Pacyfiku.",
+    kakuro_history_intro: "Podobnie jak Sudoku, zadanie „Krzyżówka sumowa” zaczęło życie w amerykańskim magazynie z łamigłówkami pod inną nazwą i dopiero dekady później stało się powszechnie znane po drugiej stronie Pacyfiku.",
     game_skyscrapers: "Skyscrapers",
     home_skyscrapers_desc: "Wypełnij planszę NxN wysokościami budynków od 1 do N tak, aby każdy wiersz i każda kolumna zawierały każdą wysokość dokładnie raz, zgodnie z ponumerowanymi wskazówkami wokół brzegu, które podają, ile budynków widać z danej strony. Generowane na świeżo, w trzech poziomach trudności.",
 
@@ -5307,7 +5308,7 @@ STRINGS.pl = {
     pyramidsolitaire_aria_empty: "pusty",
     pyramidsolitaire_aria_covered: "zakryta",
     pyramidsolitaire_aria_tap_redeal: "dotknij, aby rozdać stos odrzuconych kart na nowo",
-    pyramidsolitaire_history_intro: "Pasjans zbudowany wokół mechaniki zupełnie innej niż w Klondike, FreeCell czy Pająku: zamiast budować sekwencje, oczyszczasz planszę, parując karty, których suma wynosi 13.",
+    pyramidsolitaire_history_intro: "Pasjans zbudowany wokół mechaniki zupełnie innej niż w Klondike, Pasjansie czterech pól czy Pająku: zamiast budować sekwencje, oczyszczasz planszę, parując karty, których suma wynosi 13.",
     game_spidersolitaire: "Pasjans Pająk",
     home_spidersolitaire_desc: "Dwie talie, dziesięć kolumn tableau, brak fundamentów - buduj ciągi tego samego koloru od Króla do Asa, aby je usuwać. Wybierz 1, 2 lub 4 kolory, by rozdanie było łatwiejsze lub trudniejsze.",
     spidersolitaire_new_game: "Nowa gra",

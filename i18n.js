@@ -78,7 +78,7 @@ const STRINGS = {
     seo_desc_games_race: "Backgammon, ludo, the Royal Game of Ur and more dice games for e-readers, free, offline and without ads.",
     catpage_intro_puzzles: "Puzzles to solve on your own, at your own pace.",
     seo_title_games_puzzles: "Puzzles – PaperGames",
-    seo_desc_games_puzzles: "Sudoku, nonograms, minesweeper, kakuro and many more puzzles for e-readers, free, offline and without ads.",
+    seo_desc_games_puzzles: "Sudoku, nonograms, minesweeper, cross sums and many more puzzles for e-readers, free, offline and without ads.",
     catpage_intro_cards: "Card games",
     seo_title_games_cards: 'Card games' + " – PaperGames",
     seo_desc_games_cards: "Cards, solitaire and more card games for e-readers, free, offline and without ads.",
@@ -820,6 +820,7 @@ const STRINGS = {
     release_v325: "Security: every page now carries a content security policy; only the chess server may be contacted.",
     release_v327: "Flap Box and Peg Dice: the computer's turn now runs roll by roll; tap Continue, or skip the turn.",
     release_v328: "Card backs (in the settings) and the letters motif for Pairs are now there for everyone.",
+    release_v329: "Two games have new names: Four Cells Patience and Cross Sums. Saved games are kept.",
     release_v326: "Backgammon: the versions Tawla 31 and Mahbousa. Dots and Boxes: optional preset lines. Rummy: Hand-Rommé can be switched on for one round. Marble Brink: the marble pushed off is marked. Dice Drift: sideways step. Flap Box names what the computer did. The Advent doors stay open until 31 January.",
     release_v318: "Puzzle Advent calendar: the doors open again on older e-readers such as the Tolino.",
     release_v317: "The CalmGames apps no longer show the website's offline notice and are ready for Android.",
@@ -1456,7 +1457,7 @@ const STRINGS = {
     home_2048_desc: "Slide and merge numbered tiles to reach 2048 before the board fills up. Keep playing afterward to push your best score even higher.",
     game_mahjong_solitaire: "Mahjong Solitaire",
     home_mahjong_solitaire_desc: "Clear the layered tile layout by matching identical pairs. Every deal is generated to always have a solution.",
-    game_freecell: "FreeCell",
+    game_freecell: "Four Cells Patience",
     home_freecell_desc: "The classic card solitaire where nearly every deal can be won with the right moves. Full supermoves and a one-click collect to the foundations.",
 
     freecell_new_game: "New game",
@@ -1546,7 +1547,7 @@ const STRINGS = {
 
 
     bullsandcows_history_intro: "A code-breaking game of pure logic, with no rival player to outwit, that began as a pencil-and-paper guessing game and went on to become a favorite subject for computer scientists studying how to search for a hidden answer efficiently.",
-    game_kakuro: "Kakuro",
+    game_kakuro: "Cross Sums",
     home_kakuro_desc: "Fill white cells with digits 1-9 so every run sums to its clue, with no digit repeated within a run. Freshly generated, in three difficulty levels.",
 
     kakuro_new_game: "New puzzle",
@@ -1897,7 +1898,7 @@ const STRINGS = {
     game_killersudoku: "Killer Sudoku",
     home_killersudoku_desc: "Sudoku with almost no givens: dashed cages show sums, and no digit repeats inside a cage. Three difficulty levels, unique solution.",
     killersudoku_board_label: "Killer Sudoku board",
-    killersudoku_history_intro: "Sudoku meets the sums of Kakuro: a variant that trades given digits for arithmetic.",
+    killersudoku_history_intro: "Sudoku meets the sums of Cross Sums: a variant that trades given digits for arithmetic.",
     msg_t_cage: "cage {s}",
     msg_t_block_cells: "block of {n} cells",
     msg_t_lw_area: "area {n}",
@@ -1915,11 +1916,11 @@ const STRINGS = {
     slitherlink_win_title: "Solved!",
     slitherlink_win_message: "Loop complete! Well done.",
     slitherlink_edges_drawn: " edges drawn",
-    slitherlink_history_intro: "Unlike Kakuro or Sudoku - both puzzles that started life elsewhere and only later passed through Japan - Slitherlink is a home-grown Nikoli invention from the start, with no earlier Western original to trace back to.",
+    slitherlink_history_intro: "Unlike Cross Sums or Sudoku - both puzzles that started life elsewhere and only later passed through Japan - Slitherlink is a home-grown Nikoli invention from the start, with no earlier Western original to trace back to.",
 
 
 
-    kakuro_history_intro: "Like Sudoku, Kakuro started life in an American puzzle magazine under a different name, and only became a household word decades later on the other side of the Pacific.",
+    kakuro_history_intro: "Like Sudoku, this puzzle started life in an American puzzle magazine under a different name, and only became a household word decades later on the other side of the Pacific.",
     game_skyscrapers: "Skyscrapers",
     home_skyscrapers_desc: "Fill an NxN grid with building heights 1-N so every row and column has each height once, matching how many are visible from the numbered clues around the edge. Freshly generated, in three difficulty levels.",
 
@@ -5398,7 +5399,7 @@ const STRINGS = {
     pyramidsolitaire_aria_empty: "empty",
     pyramidsolitaire_aria_covered: "covered",
     pyramidsolitaire_aria_tap_redeal: "tap to redeal the waste pile",
-    pyramidsolitaire_history_intro: "A patience game built around a completely different mechanic from Klondike, FreeCell, or Spider: instead of building sequences, you clear the board by pairing cards that add up to 13.",
+    pyramidsolitaire_history_intro: "A patience game built around a completely different mechanic from Klondike, Four Cells Patience, or Spider: instead of building sequences, you clear the board by pairing cards that add up to 13.",
     game_spidersolitaire: "Spider Solitaire",
     home_spidersolitaire_desc: "Two decks, ten tableau columns, no foundations - build same-suit King-to-Ace runs to clear them. Choose 1, 2, or 4 suits for an easier or harder deal.",
     spidersolitaire_new_game: "New game",

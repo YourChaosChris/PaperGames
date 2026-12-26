@@ -734,6 +734,7 @@ STRINGS.zh = {
     release_v325: "安全：每个页面现在都带有内容安全策略，只允许连接国际象棋服务器。",
     release_v327: "翻板盒与插钉骰子：电脑的回合现在一次一次掷骰显示；点“继续”，或跳过这一回合。",
     release_v328: "纸牌背面（在设置中）和配对游戏的字母图案现在人人可用。",
+    release_v329: "两款游戏有了新名称：四格接龙和交叉和数。已保存的游戏会保留。",
     release_v326: "双陆棋：新增 Tawla 31 与 Mahbousa 版本。点格棋：可选预设线条。拉米：可为单局打开一次亮完。Marble Brink：被推出的弹珠会做标记。Dice Drift：向侧面走一步。Klappenkasten 会说明电脑的走法。降临节小门开放到 1 月 31 日。",
     release_v318: "谜题降临节日历：在 Tolino 等较旧的电子阅读器上，小门又能打开了。",
     release_v317: "CalmGames 应用不再显示网站的离线提示，并已为 Android 做好准备。",
@@ -1359,7 +1360,7 @@ STRINGS.zh = {
     home_2048_desc: "滑动并合并互不相邻，在棋盘填满之前凑出 2048。达成之后仍可继续游戏，把最高分数再往上推。",
     game_mahjong_solitaire: "麻将接龙",
     home_mahjong_solitaire_desc: "通过配对相同的图案，清空层层叠叠的牌型。每一局都保证有解。",
-    game_freecell: "空当接龙",
+    game_freecell: "四格接龙",
     home_freecell_desc: "经典的纸牌接龙游戏，只要走法得当，几乎每一局都能获胜。支持完整的连续移牌，以及一键收牌到基础堆。",
     freecell_new_game: "新局",
     freecell_collect: "收牌到基础堆",
@@ -1454,7 +1455,7 @@ STRINGS.zh = {
 
 
     bullsandcows_history_intro: "这是一款纯逻辑的解码游戏，没有需要智胜的对手。它起源于纸笔猜谜游戏，后来成为研究如何高效寻找隐藏答案的计算机科学家最喜爱的课题。",
-    game_kakuro: "卡库罗",
+    game_kakuro: "交叉和数",
     home_kakuro_desc: "在白色格子中填入1到9的数字，使每个数字条的总和恰好等于其提示数，且同一数字条内不能重复数字。每次都会重新生成谜题，共有三个难度等级。",
 
     kakuro_new_game: "新谜题",
@@ -1805,7 +1806,7 @@ STRINGS.zh = {
     game_killersudoku: "杀手数独",
     home_killersudoku_desc: "几乎没有提示数字的数独：虚线笼子显示和，笼子里的数字不能重复。三个难度，唯一解。",
     killersudoku_board_label: "杀手数独棋盘",
-    killersudoku_history_intro: "数独遇上数和（Kakuro）的加法：一种用计算代替提示数字的变体。",
+    killersudoku_history_intro: "数独遇上交叉和数的加法：一种用计算代替提示数字的变体。",
     msg_t_cage: "笼子 {s}",
     msg_t_block_cells: "{n}格方块",
     msg_t_lw_area: "区域{n}",
@@ -1823,11 +1824,11 @@ STRINGS.zh = {
     slitherlink_win_title: "已解出!",
     slitherlink_win_message: "回路已完成!做得好。",
     slitherlink_edges_drawn: " 条边已画出",
-    slitherlink_history_intro: "与卡库罗或数独不同——这两种谜题都诞生于别处，后来才经由日本传播开来——斯利瑟林克从一开始就是Nikoli自己的原创发明，没有更早的西方原型可以追溯。",
+    slitherlink_history_intro: "与交叉和数或数独不同——这两种谜题都诞生于别处，后来才经由日本传播开来——斯利瑟林克从一开始就是Nikoli自己的原创发明，没有更早的西方原型可以追溯。",
 
 
 
-    kakuro_history_intro: "和数独一样，卡库罗最初也诞生于美国的一本谜题杂志，当时用的是另一个名字，直到几十年后才在太平洋另一端广为人知。",
+    kakuro_history_intro: "和数独一样，交叉和数最初也诞生于美国的一本谜题杂志，当时用的是另一个名字，直到几十年后才在太平洋另一端广为人知。",
     game_skyscrapers: "摩天大楼",
     home_skyscrapers_desc: "在NxN网格中填入1到N的建筑高度，使每行每列都恰好包含每个高度一次，并与网格边缘编号提示所指出的从该方向可见的建筑数量相符。每次都全新生成，共有三个难度等级。",
 
@@ -5306,7 +5307,7 @@ STRINGS.zh = {
     pyramidsolitaire_aria_empty: "空",
     pyramidsolitaire_aria_covered: "被压住",
     pyramidsolitaire_aria_tap_redeal: "点击可将弃牌堆重新洗回发牌堆",
-    pyramidsolitaire_history_intro: "这是一款玩法机制与克朗代克、空当接龙或蜘蛛纸牌完全不同的接龙游戏:它不是靠构建序列，而是通过配对出和为13的牌来清空牌局。",
+    pyramidsolitaire_history_intro: "这是一款玩法机制与克朗代克、四格接龙或蜘蛛纸牌完全不同的接龙游戏:它不是靠构建序列，而是通过配对出和为13的牌来清空牌局。",
     game_spidersolitaire: "空当蜘蛛纸牌",
     home_spidersolitaire_desc: "两副牌，十列牌桌，没有基础堆——把同花色的国王到A的顺子建好后就能清除。可选择1、2或4种花色，调整发牌难度。",
     spidersolitaire_new_game: "开始新游戏",

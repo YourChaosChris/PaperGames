@@ -66,7 +66,7 @@ STRINGS.es = {
     seo_desc_games_race: "Backgammon, parchís, el juego real de Ur y más juegos de dados para lectores electrónicos, gratis, sin conexión y sin anuncios.",
     catpage_intro_puzzles: "Rompecabezas para resolver solo, a tu ritmo.",
     seo_title_games_puzzles: "Rompecabezas – PaperGames",
-    seo_desc_games_puzzles: "Sudoku, nonogramas, buscaminas, kakuro y muchos más rompecabezas para lectores electrónicos, gratis, sin conexión y sin anuncios.",
+    seo_desc_games_puzzles: "Sudoku, nonogramas, buscaminas, sumas cruzadas y muchos más rompecabezas para lectores electrónicos, gratis, sin conexión y sin anuncios.",
     catpage_intro_cards: "Juegos de cartas",
     seo_title_games_cards: 'Juegos de cartas' + " – PaperGames",
     seo_desc_games_cards: "Juegos de cartas y solitarios para lectores electrónicos, gratis, sin conexión y sin anuncios.",
@@ -734,6 +734,7 @@ STRINGS.es = {
     release_v325: "Seguridad: cada página incluye ahora una política de seguridad de contenido; solo se permite conectar con el servidor de ajedrez.",
     release_v327: "Caja de fichas y dados de clavijas: el turno del ordenador avanza ahora tirada a tirada; toca Continuar o salta el turno.",
     release_v328: "Los reversos de cartas (en los ajustes) y el motivo de letras de Parejas están ahora disponibles para todos.",
+    release_v329: "Dos juegos tienen nuevos nombres: Solitario de cuatro celdas y Sumas cruzadas. Las partidas guardadas se conservan.",
     release_v326: "Backgammon: las versiones Tawla 31 y Mahbousa. Puntos y cajas: líneas iniciales opcionales. Rummy: el Hand-Rommé se puede activar para una ronda. Marble Brink: se marca la canica expulsada. Dice Drift: paso lateral. Klappenkasten nombra lo que jugó el ordenador. Las puertas del Adviento siguen abiertas hasta el 31 de enero.",
     release_v318: "Calendario de Adviento de acertijos: las puertas vuelven a abrirse en lectores electrónicos antiguos como el Tolino.",
     release_v317: "Las apps de CalmGames ya no muestran el aviso sin conexión de la web y están preparadas para Android.",
@@ -1359,7 +1360,7 @@ STRINGS.es = {
     home_2048_desc: "Desliza y fusiona fichas numeradas para llegar a 2048 antes de que el tablero se llene. Sigue jugando después para llevar tu mejor puntuación aún más alto.",
     game_mahjong_solitaire: "Mahjong Solitaire",
     home_mahjong_solitaire_desc: "Despeja la disposición de fichas en capas emparejando parejas idénticas. Cada reparto se genera para tener siempre una solución.",
-    game_freecell: "FreeCell",
+    game_freecell: "Solitario de cuatro celdas",
     home_freecell_desc: "El clásico solitario de cartas donde casi cualquier reparto se puede ganar con las jugadas correctas. Supermovimientos completos y recogida a las fundaciones con un solo clic.",
     freecell_new_game: "Nueva partida",
     freecell_collect: "Recoger a las fundaciones",
@@ -1454,7 +1455,7 @@ STRINGS.es = {
 
 
     bullsandcows_history_intro: "Un juego de descifrar códigos de pura lógica, sin rival al que superar, que nació como juego de adivinanzas con lápiz y papel y se convirtió en un tema favorito de los informáticos que estudian cómo encontrar una respuesta oculta de forma eficiente.",
-    game_kakuro: "Kakuro",
+    game_kakuro: "Sumas cruzadas",
     home_kakuro_desc: "Rellena las casillas blancas con dígitos del 1 al 9 para que cada serie sume exactamente su pista, sin repetir ningún dígito dentro de una misma serie. Generado al momento, en tres niveles de dificultad.",
 
     kakuro_new_game: "Nuevo puzle",
@@ -1805,7 +1806,7 @@ STRINGS.es = {
     game_killersudoku: "Sudoku Killer",
     home_killersudoku_desc: "Sudoku casi sin cifras dadas: jaulas punteadas muestran sumas y ninguna cifra se repite dentro de una jaula. Tres niveles, solución única.",
     killersudoku_board_label: "Tablero de Sudoku Killer",
-    killersudoku_history_intro: "El Sudoku se encuentra con las sumas del Kakuro: una variante que cambia cifras dadas por aritmética.",
+    killersudoku_history_intro: "El Sudoku se encuentra con las sumas del juego Sumas cruzadas: una variante que cambia cifras dadas por aritmética.",
     msg_t_cage: "jaula {s}",
     msg_t_block_cells: "bloque de {n} casillas",
     msg_t_lw_area: "área {n}",
@@ -1823,11 +1824,11 @@ STRINGS.es = {
     slitherlink_win_title: "¡Resuelto!",
     slitherlink_win_message: "¡Bucle completo! Bien hecho.",
     slitherlink_edges_drawn: " lados dibujados",
-    slitherlink_history_intro: "A diferencia del Kakuro o el Sudoku - ambos puzles que nacieron en otro lugar y solo después pasaron por Japón - el Slitherlink es, desde el principio, una invención propia de Nikoli, sin ningún original occidental anterior del que proceda.",
+    slitherlink_history_intro: "A diferencia del juego Sumas cruzadas o el Sudoku - ambos puzles que nacieron en otro lugar y solo después pasaron por Japón - el Slitherlink es, desde el principio, una invención propia de Nikoli, sin ningún original occidental anterior del que proceda.",
 
 
 
-    kakuro_history_intro: "Igual que el Sudoku, el Kakuro nació en una revista de pasatiempos estadounidense con otro nombre, y solo se convirtió en algo popular décadas después, al otro lado del Pacífico.",
+    kakuro_history_intro: "Igual que el Sudoku, el juego Sumas cruzadas nació en una revista de pasatiempos estadounidense con otro nombre, y solo se convirtió en algo popular décadas después, al otro lado del Pacífico.",
     game_skyscrapers: "Skyscrapers",
     home_skyscrapers_desc: "Rellena una cuadrícula NxN con alturas de edificios del 1 al N para que cada fila y columna contenga cada altura una sola vez, de acuerdo con las pistas numeradas alrededor del borde que indican cuántos edificios se ven desde ese lado. Generado al momento, en tres niveles de dificultad.",
 
@@ -5306,7 +5307,7 @@ STRINGS.es = {
     pyramidsolitaire_aria_empty: "vacío",
     pyramidsolitaire_aria_covered: "cubierta",
     pyramidsolitaire_aria_tap_redeal: "toca para rebarajar el descarte",
-    pyramidsolitaire_history_intro: "Un juego de solitario construido sobre una mecánica completamente distinta a la del Klondike, el FreeCell o el Spider: en lugar de construir secuencias, despejas el tablero emparejando cartas que suman 13.",
+    pyramidsolitaire_history_intro: "Un juego de solitario construido sobre una mecánica completamente distinta a la del Klondike, el juego Solitario de cuatro celdas o el Spider: en lugar de construir secuencias, despejas el tablero emparejando cartas que suman 13.",
     game_spidersolitaire: "Solitario Spider",
     home_spidersolitaire_desc: "Dos barajas, diez columnas de tablero, sin fundaciones - forma escaleras del mismo palo de Rey a As para eliminarlas. Elige 1, 2 o 4 palos para un reparto más fácil o más difícil.",
     spidersolitaire_new_game: "Nueva partida",

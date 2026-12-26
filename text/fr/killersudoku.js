@@ -21,7 +21,7 @@ Object.assign(STRINGS.fr, {
     killersudoku_rules_win: "La grille est résolue dès que chaque case est remplie et qu'aucune ligne, colonne, aucun bloc ni aucune cage n'enfreint une règle.",
     killersudoku_history_title: "L'histoire du Sudoku Killer",
     killersudoku_history_origins_title: "Des sommes sur une grille de Sudoku",
-    killersudoku_history_origins_p1: "Des grilles qui combinent les règles du Sudoku et des sommes de cages paraissaient déjà au Japon dans les années 1990, où les jeux de sommes comme le Kakuro étaient populaires. L'idée s'est largement répandue en 2005, quand des journaux britanniques ont publié de telles grilles sous le nom de Killer Sudoku pendant l'engouement mondial pour le Sudoku.",
+    killersudoku_history_origins_p1: "Des grilles qui combinent les règles du Sudoku et des sommes de cages paraissaient déjà au Japon dans les années 1990, où les jeux de sommes comme le jeu Sommes croisées étaient populaires. L'idée s'est largement répandue en 2005, quand des journaux britanniques ont publié de telles grilles sous le nom de Killer Sudoku pendant l'engouement mondial pour le Sudoku.",
     killersudoku_history_origins_p2: "Le nom est descriptif, ce n'est pas une marque : « killer » promettait simplement un défi plus rude qu'un Sudoku ordinaire, puisqu'il n'y a que peu ou pas de chiffres pour commencer.",
     killersudoku_history_names_title: "Comment les grilles sont créées ici",
     killersudoku_history_names_p1: "Chaque Sudoku Killer commence par une grille de Sudoku entièrement résolue et générée à l'instant, puis découpée en cages voisines sans chiffre répété dans une cage.",

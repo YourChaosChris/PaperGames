@@ -344,7 +344,7 @@ const GAMES_CATALOG = [
     category: "puzzles",
     family: "patience",
     nameKey: "game_freecell",
-    nameText: "FreeCell",
+    nameText: "Four Cells Patience",
     descKey: "home_freecell_desc",
     descText: "The classic card solitaire where nearly every deal can be won with the right moves. Full supermoves and a one-click collect to the foundations.",
     popular: false,
@@ -437,7 +437,7 @@ const GAMES_CATALOG = [
     category: "puzzles",
     family: "math",
     nameKey: "game_kakuro",
-    nameText: "Kakuro",
+    nameText: "Cross Sums",
     descKey: "home_kakuro_desc",
     descText: "Fill white cells with digits 1-9 so every run sums to its clue, with no digit repeated within a run. Freshly generated, in three difficulty levels.",
     popular: false,
@@ -1546,12 +1546,18 @@ const SEARCH_TERMS = {
 };
 const CARD_GAMES = new Set(["durak", "doppelkopf", "trix", "romme", "skat", "bridge", "poker", "canasta", "klondike", "freecell", "spidersolitaire", "maumau", "schwimmen", "cardduel", "cardtactics", "pairs", "war", "oldmaid", "concan", "blackjack", "schafkopf", "pyramidsolitaire"]);
 const SOLITAIRE_GAMES = new Set(["klondike", "freecell", "spidersolitaire", "pyramidsolitaire", "pegsolitaire"]);
+// Former names (task 287): still found by the search, shown nowhere.
+const OLD_NAMES = {
+  freecell: ["freecell", "free cell", "フリーセル", "空当接龙", "свободная ячейка", "вільна комірка"],
+  kakuro: ["kakuro", "какуро", "卡库罗", "كاكورو"]
+};
 const MORE_POPULAR = new Set(["go", "sudoku", "ludo", "yatzy", "mahjong", "klondike", "poker", "pairs"]);
 GAMES_CATALOG.forEach((game) => {
   if (MORE_POPULAR.has(game.slug)) game.popular = true;
   game.keywords = [];
   if (CARD_GAMES.has(game.slug)) game.keywords.push(...SEARCH_TERMS.cards);
   if (SOLITAIRE_GAMES.has(game.slug)) game.keywords.push(...SEARCH_TERMS.solitaire);
+  if (OLD_NAMES[game.slug]) game.keywords.push(...OLD_NAMES[game.slug]);
   if (game.category === "race" || game.slug === "yatzy") game.keywords.push(...SEARCH_TERMS.dice);
   if (game.kids === true) game.keywords.push(...SEARCH_TERMS.kids);
   if (/two players|local 2-player|two-player/i.test(game.descText)) game.keywords.push(...SEARCH_TERMS.two);

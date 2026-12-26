@@ -66,7 +66,7 @@ STRINGS.it = {
     seo_desc_games_race: "Backgammon, il gioco reale di Ur e altri giochi di dadi per e-reader, gratis, offline e senza pubblicità.",
     catpage_intro_puzzles: "Rompicapi da risolvere da soli, con calma.",
     seo_title_games_puzzles: "Rompicapi – PaperGames",
-    seo_desc_games_puzzles: "Sudoku, nonogrammi, campo minato, kakuro e tanti altri rompicapi per e-reader, gratis, offline e senza pubblicità.",
+    seo_desc_games_puzzles: "Sudoku, nonogrammi, campo minato, somme incrociate e tanti altri rompicapi per e-reader, gratis, offline e senza pubblicità.",
     catpage_intro_cards: "Giochi di carte",
     seo_title_games_cards: 'Giochi di carte' + " – PaperGames",
     seo_desc_games_cards: "Giochi di carte e solitari per e-reader, gratis, offline e senza pubblicità.",
@@ -734,6 +734,7 @@ STRINGS.it = {
     release_v325: "Sicurezza: ogni pagina ha ora una politica di sicurezza dei contenuti; ci si può collegare solo al server di scacchi.",
     release_v327: "Scatola delle tessere e dadi a pioli: il turno del computer ora procede lancio per lancio; tocca Continua o salta il turno.",
     release_v328: "I dorsi delle carte (nelle impostazioni) e il motivo a lettere di Coppie ora sono disponibili per tutti.",
+    release_v329: "Due giochi hanno nuovi nomi: Solitario a quattro celle e Somme incrociate. Le partite salvate restano.",
     release_v326: "Backgammon: le versioni Tawla 31 e Mahbousa. Punti e quadrati: linee iniziali facoltative. Ramino: l'Hand-Rommé si può attivare per una mano. Marble Brink: la biglia spinta fuori è segnata. Dice Drift: passo laterale. Klappenkasten dice cosa ha giocato il computer. Le porte dell'Avvento restano aperte fino al 31 gennaio.",
     release_v318: "Calendario dell’Avvento dei rompicapi: le caselle si aprono di nuovo sui lettori e-book più vecchi come il Tolino.",
     release_v317: "Le app CalmGames non mostrano più l’avviso offline del sito e sono pronte per Android.",
@@ -1359,7 +1360,7 @@ STRINGS.it = {
     home_2048_desc: "Fai scorrere e fondi tessere numerate per raggiungere 2048 prima che il tavoliere si riempia. Continua a giocare dopo per spingere ancora più in alto il tuo miglior punteggio.",
     game_mahjong_solitaire: "Mahjong Solitario",
     home_mahjong_solitaire_desc: "Sgombera la disposizione a strati di tessere abbinando coppie identiche. Ogni distribuzione è generata per avere sempre una soluzione.",
-    game_freecell: "FreeCell",
+    game_freecell: "Il Solitario a quattro celle",
     home_freecell_desc: "Il classico solitario di carte in cui quasi ogni distribuzione può essere vinta con le mosse giuste. Supermosse complete e raccolta alle fondazioni con un clic.",
     freecell_new_game: "Nuova partita",
     freecell_collect: "Raccogli alle fondazioni",
@@ -1454,7 +1455,7 @@ STRINGS.it = {
 
 
     bullsandcows_history_intro: "Un gioco di decifrazione di pura logica, senza avversari da battere, nato come gioco di indovinelli con carta e penna e diventato un tema prediletto degli informatici che studiano come trovare in modo efficiente una risposta nascosta.",
-    game_kakuro: "Kakuro",
+    game_kakuro: "Somme incrociate",
     home_kakuro_desc: "Riempi le caselle bianche con cifre da 1 a 9 in modo che ogni serie sommi esattamente al proprio indizio, senza ripetere cifre nella stessa serie. Generato al momento, in tre livelli di difficoltà.",
 
     kakuro_new_game: "Nuovo schema",
@@ -1805,7 +1806,7 @@ STRINGS.it = {
     game_killersudoku: "Killer Sudoku",
     home_killersudoku_desc: "Un Sudoku quasi senza cifre date: gabbie tratteggiate mostrano delle somme e nessuna cifra si ripete in una gabbia. Tre livelli, soluzione unica.",
     killersudoku_board_label: "Griglia di Killer Sudoku",
-    killersudoku_history_intro: "Il Sudoku incontra le somme del Kakuro: una variante che scambia le cifre date con l'aritmetica.",
+    killersudoku_history_intro: "Il Sudoku incontra le somme del gioco Somme incrociate: una variante che scambia le cifre date con l'aritmetica.",
     msg_t_cage: "gabbia {s}",
     msg_t_block_cells: "blocco di {n} caselle",
     msg_t_lw_area: "area {n}",
@@ -1823,11 +1824,11 @@ STRINGS.it = {
     slitherlink_win_title: "Risolto!",
     slitherlink_win_message: "Anello completato! Ben fatto.",
     slitherlink_edges_drawn: " lati tracciati",
-    slitherlink_history_intro: "A differenza di Kakuro o Sudoku - entrambi puzzle nati altrove e passati per il Giappone solo in seguito - Slitherlink è un'invenzione di Nikoli fin dall'inizio, senza un precedente originale occidentale a cui risalire.",
+    slitherlink_history_intro: "A differenza di Somme incrociate o Sudoku - entrambi puzzle nati altrove e passati per il Giappone solo in seguito - Slitherlink è un'invenzione di Nikoli fin dall'inizio, senza un precedente originale occidentale a cui risalire.",
 
 
 
-    kakuro_history_intro: "Come il Sudoku, anche il Kakuro è nato su una rivista di enigmistica americana con un altro nome, e solo decenni dopo è diventato familiare dall'altra parte del Pacifico.",
+    kakuro_history_intro: "Come il Sudoku, anche il gioco Somme incrociate è nato su una rivista di enigmistica americana con un altro nome, e solo decenni dopo è diventato familiare dall'altra parte del Pacifico.",
     game_skyscrapers: "Skyscrapers",
     home_skyscrapers_desc: "Riempi una griglia NxN con altezze di edifici da 1 a N in modo che ogni riga e colonna contenga ogni altezza una sola volta, in accordo con gli indizi numerati intorno al bordo che indicano quanti edifici sono visibili da quel lato. Generato al momento, in tre livelli di difficoltà.",
 
@@ -5306,7 +5307,7 @@ STRINGS.it = {
     pyramidsolitaire_aria_empty: "vuoto",
     pyramidsolitaire_aria_covered: "coperta",
     pyramidsolitaire_aria_tap_redeal: "tocca per rimescolare gli scarti",
-    pyramidsolitaire_history_intro: "Un gioco di pazienza costruito attorno a una meccanica completamente diversa da Klondike, FreeCell o Spider: invece di costruire sequenze, liberi il tabellone abbinando carte la cui somma fa 13.",
+    pyramidsolitaire_history_intro: "Un gioco di pazienza costruito attorno a una meccanica completamente diversa da Klondike, Solitario a quattro celle o Spider: invece di costruire sequenze, liberi il tabellone abbinando carte la cui somma fa 13.",
     game_spidersolitaire: "Spider Solitario",
     home_spidersolitaire_desc: "Due mazzi, dieci colonne di tableau, nessuna fondazione - costruisci scale dello stesso seme da Re ad Asso per rimuoverle. Scegli 1, 2 o 4 semi per una mano più facile o più difficile.",
     spidersolitaire_new_game: "Nuova partita",

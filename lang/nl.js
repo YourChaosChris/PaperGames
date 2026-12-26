@@ -66,7 +66,7 @@ STRINGS.nl = {
     seo_desc_games_race: "Backgammon, ludo, het koninklijke spel van Ur en meer dobbelspellen voor e-readers, gratis, offline en zonder reclame.",
     catpage_intro_puzzles: "Puzzels om alleen op te lossen, in je eigen tempo.",
     seo_title_games_puzzles: "Puzzels – PaperGames",
-    seo_desc_games_puzzles: "Sudoku, nonogrammen, mijnenveger, kakuro en nog veel meer puzzels voor e-readers, gratis, offline en zonder reclame.",
+    seo_desc_games_puzzles: "Sudoku, nonogrammen, mijnenveger, kruissommen en nog veel meer puzzels voor e-readers, gratis, offline en zonder reclame.",
     catpage_intro_cards: "Kaartspellen",
     seo_title_games_cards: 'Kaartspellen' + " – PaperGames",
     seo_desc_games_cards: "Kaartspellen en patience voor e-readers, gratis, offline en zonder reclame.",
@@ -618,6 +618,7 @@ STRINGS.nl = {
     release_v325: "Beveiliging: elke pagina heeft nu een contentbeveiligingsbeleid; alleen verbinding met de schaakserver is toegestaan.",
     release_v327: "Klappenkist en pindobbelen: de beurt van de computer gaat nu worp voor worp; tik op Verder of sla de beurt over.",
     release_v328: "Kaartachterkanten (in de instellingen) en het lettermotief bij Paren zijn nu voor iedereen beschikbaar.",
+    release_v329: "Twee spellen hebben nieuwe namen: Patience met vier vakken en Kruissommen. Opgeslagen spellen blijven bewaard.",
     release_v326: "Backgammon: de versies Tawla 31 en Mahbousa. Stippen en vakjes: optioneel voorgetekende lijnen. Rummy: Hand-Rommé kan voor één ronde worden aangezet. Marble Brink: de eraf geduwde knikker wordt aangegeven. Dice Drift: stap opzij. Klappenkasten noemt wat de computer deed. De adventsdeurtjes blijven open tot 31 januari.",
     release_v318: "Puzzel-adventskalender: de deurtjes gaan weer open op oudere e-readers zoals de Tolino.",
     release_v317: "De CalmGames-apps tonen de offlinemelding van de website niet meer en zijn klaar voor Android.",
@@ -1243,7 +1244,7 @@ STRINGS.nl = {
     home_2048_desc: "Schuif en voeg genummerde tegels samen om 2048 te bereiken voordat het bord vol raakt. Speel daarna door om je beste score nog verder omhoog te drijven.",
     game_mahjong_solitaire: "Mahjong Solitaire",
     home_mahjong_solitaire_desc: "Ruim de gelaagde tegelindeling op door identieke paren te matchen. Elke indeling wordt zo gegenereerd dat er altijd een oplossing is.",
-    game_freecell: "FreeCell",
+    game_freecell: "Patience met vier vakken",
     home_freecell_desc: "Het klassieke kaartsolitaire waarbij bijna elke ronde met de juiste zetten te winnen is. Met volledige supermoves en met één klik verzamelen op de basen.",
     freecell_new_game: "Nieuw spel",
     freecell_collect: "Verzamelen op basen",
@@ -1454,7 +1455,7 @@ STRINGS.nl = {
 
 
     bullsandcows_history_intro: "Een codekraakspel van pure logica, zonder tegenstander om te verslaan, dat begon als raadspel met pen en papier en uitgroeide tot een geliefd onderwerp van informatici die onderzoeken hoe je een verborgen antwoord zo slim mogelijk vindt.",
-    game_kakuro: "Kakuro",
+    game_kakuro: "Kruissommen",
     home_kakuro_desc: "Vul witte vakjes met cijfers 1-9 zodat elke reeks precies optelt tot de gegeven som, zonder een cijfer binnen dezelfde reeks te herhalen. Vers gegenereerd, in drie moeilijkheidsgraden.",
 
     kakuro_new_game: "Nieuwe puzzel",
@@ -1805,7 +1806,7 @@ STRINGS.nl = {
     game_killersudoku: "Killer Sudoku",
     home_killersudoku_desc: "Sudoku bijna zonder gegeven cijfers: gestippelde kooien tonen sommen, en binnen een kooi komt geen cijfer twee keer voor. Drie niveaus, unieke oplossing.",
     killersudoku_board_label: "Killer Sudoku-bord",
-    killersudoku_history_intro: "Sudoku ontmoet de sommen van Kakuro: een variant die gegeven cijfers ruilt voor rekenwerk.",
+    killersudoku_history_intro: "Sudoku ontmoet de sommen van Kruissommen: een variant die gegeven cijfers ruilt voor rekenwerk.",
     msg_t_cage: "kooi {s}",
     msg_t_block_cells: "blok van {n} vakjes",
     msg_t_lw_area: "gebied {n}",
@@ -1823,11 +1824,11 @@ STRINGS.nl = {
     slitherlink_win_title: "Opgelost!",
     slitherlink_win_message: "Lus voltooid! Goed gedaan.",
     slitherlink_edges_drawn: " lijnstukken getekend",
-    slitherlink_history_intro: "Anders dan Kakuro of Sudoku - beide puzzels die elders ontstonden en pas later via Japan liepen - is Slitherlink vanaf het begin een eigen uitvinding van Nikoli, zonder eerder westers origineel om op terug te voeren.",
+    slitherlink_history_intro: "Anders dan Kruissommen of Sudoku - beide puzzels die elders ontstonden en pas later via Japan liepen - is Slitherlink vanaf het begin een eigen uitvinding van Nikoli, zonder eerder westers origineel om op terug te voeren.",
 
 
 
-    kakuro_history_intro: "Net als Sudoku begon Kakuro in een Amerikaans puzzeltijdschrift onder een andere naam, en werd het pas decennia later, aan de andere kant van de Stille Oceaan, een begrip.",
+    kakuro_history_intro: "Net als Sudoku begon Kruissommen in een Amerikaans puzzeltijdschrift onder een andere naam, en werd het pas decennia later, aan de andere kant van de Stille Oceaan, een begrip.",
     game_skyscrapers: "Skyscrapers",
     home_skyscrapers_desc: "Vul een NxN-rooster met gebouwhoogtes van 1 tot N zodat elke rij en kolom elke hoogte precies één keer bevat, passend bij de genummerde aanwijzingen rond de rand die aangeven hoeveel gebouwen vanaf die kant zichtbaar zijn. Vers gegenereerd, in drie moeilijkheidsgraden.",
 
@@ -5306,7 +5307,7 @@ STRINGS.nl = {
     pyramidsolitaire_aria_empty: "leeg",
     pyramidsolitaire_aria_covered: "bedekt",
     pyramidsolitaire_aria_tap_redeal: "tik om de aflegstapel opnieuw te verdelen",
-    pyramidsolitaire_history_intro: "Een patience-spel gebouwd rond een compleet ander mechanisme dan Klondike, FreeCell of Spider: in plaats van reeksen op te bouwen, ruim je het bord op door kaarten te combineren die samen 13 zijn.",
+    pyramidsolitaire_history_intro: "Een patience-spel gebouwd rond een compleet ander mechanisme dan Klondike, Patience met vier vakken of Spider: in plaats van reeksen op te bouwen, ruim je het bord op door kaarten te combineren die samen 13 zijn.",
     game_spidersolitaire: "Spider Solitaire",
     home_spidersolitaire_desc: "Twee kaartspellen, tien tableaukolommen, geen basissen - bouw reeksen van dezelfde kleur van Heer tot Aas om ze te verwijderen. Kies 1, 2 of 4 kleuren voor een makkelijkere of moeilijkere deling.",
     spidersolitaire_new_game: "Nieuw spel",

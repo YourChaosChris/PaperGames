@@ -21,7 +21,7 @@ Object.assign(STRINGS.es, {
     killersudoku_rules_win: "El puzle está resuelto en cuanto todas las casillas están llenas y ninguna fila, columna, caja ni jaula incumple una regla.",
     killersudoku_history_title: "La historia del Sudoku Killer",
     killersudoku_history_origins_title: "Sumas sobre una cuadrícula de Sudoku",
-    killersudoku_history_origins_p1: "Puzles que combinan las reglas del Sudoku con sumas de jaulas ya se publicaban en Japón en los años noventa, donde los pasatiempos de sumas como el Kakuro eran populares. La idea se extendió en 2005, cuando periódicos británicos empezaron a publicarlos con el nombre de Killer Sudoku durante la fiebre mundial del Sudoku.",
+    killersudoku_history_origins_p1: "Puzles que combinan las reglas del Sudoku con sumas de jaulas ya se publicaban en Japón en los años noventa, donde los pasatiempos de sumas como el juego Sumas cruzadas eran populares. La idea se extendió en 2005, cuando periódicos británicos empezaron a publicarlos con el nombre de Killer Sudoku durante la fiebre mundial del Sudoku.",
     killersudoku_history_origins_p2: "El nombre es descriptivo, no una marca: «killer» simplemente prometía un reto más duro que un Sudoku corriente, ya que hay pocas cifras, o ninguna, para empezar.",
     killersudoku_history_names_title: "Cómo se crean aquí los puzles",
     killersudoku_history_names_p1: "Cada Sudoku Killer empieza como una cuadrícula de Sudoku recién generada y completamente resuelta, que luego se divide en jaulas contiguas sin cifras repetidas en ninguna jaula.",

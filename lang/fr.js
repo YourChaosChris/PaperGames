@@ -66,7 +66,7 @@ STRINGS.fr = {
     seo_desc_games_race: "Backgammon, petits chevaux, le jeu royal d’Ur et d’autres jeux de dés pour liseuses, gratuits, hors ligne et sans publicité.",
     catpage_intro_puzzles: "Des casse-tête à résoudre seul, à ton rythme.",
     seo_title_games_puzzles: "Casse-tête – PaperGames",
-    seo_desc_games_puzzles: "Sudoku, nonogrammes, démineur, kakuro et bien d’autres casse-tête pour liseuses, gratuits, hors ligne et sans publicité.",
+    seo_desc_games_puzzles: "Sudoku, nonogrammes, démineur, sommes croisées et bien d’autres casse-tête pour liseuses, gratuits, hors ligne et sans publicité.",
     catpage_intro_cards: "Jeux de cartes",
     seo_title_games_cards: 'Jeux de cartes' + " – PaperGames",
     seo_desc_games_cards: "Jeux de cartes et patience pour liseuses, gratuits, hors ligne et sans publicité.",
@@ -734,6 +734,7 @@ STRINGS.fr = {
     release_v325: "Sécurité : chaque page porte désormais une politique de sécurité du contenu ; seule la connexion au serveur d'échecs est permise.",
     release_v327: "Boîte à volets et dés à chevilles : le tour de l'ordinateur se déroule maintenant lancer par lancer ; touche Continuer ou passe le tour.",
     release_v328: "Les dos de cartes (dans les réglages) et le motif à lettres des paires sont maintenant disponibles pour tous.",
+    release_v329: "Deux jeux ont de nouveaux noms : Patience aux quatre cases et Sommes croisées. Les parties sauvegardées sont conservées.",
     release_v326: "Backgammon : les versions Tawla 31 et Mahbousa. Jeu des points et des cases : lignes de départ en option. Rami : le Hand-Rommé peut être activé pour une manche. Marble Brink : la bille éjectée est marquée. Dice Drift : pas de côté. Klappenkasten nomme ce que l'ordinateur a joué. Les portes de l'Avent restent ouvertes jusqu'au 31 janvier.",
     release_v318: "Calendrier de l’Avent à énigmes : les portes s’ouvrent à nouveau sur les liseuses plus anciennes comme la Tolino.",
     release_v317: "Les applis CalmGames n’affichent plus l’avis hors ligne du site et sont prêtes pour Android.",
@@ -1359,7 +1360,7 @@ STRINGS.fr = {
     home_2048_desc: "Faites glisser et fusionnez des tuiles numérotées pour atteindre 2048 avant que le plateau ne se remplisse. Continuez à jouer ensuite pour pousser votre meilleur score encore plus haut.",
     game_mahjong_solitaire: "Mahjong solitaire",
     home_mahjong_solitaire_desc: "Nettoie la disposition en couches de tuiles en associant des paires identiques. Chaque donne est générée pour toujours avoir une solution.",
-    game_freecell: "FreeCell",
+    game_freecell: "Patience aux quatre cases",
     home_freecell_desc: "Le classique solitaire de cartes où presque chaque donne peut être gagnée avec les bons coups. Supermouvements complets et collecte en un clic vers les fondations.",
     freecell_new_game: "Nouvelle partie",
     freecell_collect: "Collecter vers les fondations",
@@ -1454,7 +1455,7 @@ STRINGS.fr = {
 
 
     bullsandcows_history_intro: "Un jeu de déchiffrage de code de pure logique, sans adversaire à déjouer, né comme jeu de devinettes sur papier et devenu un sujet favori des informaticiens qui étudient comment trouver efficacement une réponse cachée.",
-    game_kakuro: "Kakuro",
+    game_kakuro: "Sommes croisées",
     home_kakuro_desc: "Remplissez les cases blanches avec des chiffres de 1 à 9 pour que chaque série atteigne exactement sa somme indiquée, sans répéter de chiffre dans une même série. Généré à la volée, en trois niveaux de difficulté.",
 
     kakuro_new_game: "Nouvelle grille",
@@ -1805,7 +1806,7 @@ STRINGS.fr = {
     game_killersudoku: "Sudoku Killer",
     home_killersudoku_desc: "Un Sudoku presque sans chiffres donnés : des cages en pointillés indiquent des sommes, et aucun chiffre ne se répète dans une cage. Trois niveaux, solution unique.",
     killersudoku_board_label: "Grille de Sudoku Killer",
-    killersudoku_history_intro: "Le Sudoku rencontre les sommes du Kakuro : une variante qui remplace les chiffres donnés par du calcul.",
+    killersudoku_history_intro: "Le Sudoku rencontre les sommes du jeu Sommes croisées : une variante qui remplace les chiffres donnés par du calcul.",
     msg_t_cage: "cage {s}",
     msg_t_block_cells: "bloc de {n} cases",
     msg_t_lw_area: "zone {n}",
@@ -1823,11 +1824,11 @@ STRINGS.fr = {
     slitherlink_win_title: "Résolu !",
     slitherlink_win_message: "Boucle terminée ! Bravo.",
     slitherlink_edges_drawn: " segments tracés",
-    slitherlink_history_intro: "Contrairement au Kakuro ou au Sudoku - deux puzzles nés ailleurs et seulement passés par le Japon plus tard - le Slitherlink est une invention maison de Nikoli depuis le départ, sans original occidental antérieur auquel le rattacher.",
+    slitherlink_history_intro: "Contrairement au jeu Sommes croisées ou au Sudoku - deux puzzles nés ailleurs et seulement passés par le Japon plus tard - le Slitherlink est une invention maison de Nikoli depuis le départ, sans original occidental antérieur auquel le rattacher.",
 
 
 
-    kakuro_history_intro: "Comme le Sudoku, le Kakuro est né dans un magazine de jeux américain sous un autre nom, et n'est devenu incontournable que des décennies plus tard, de l'autre côté du Pacifique.",
+    kakuro_history_intro: "Comme le Sudoku, le jeu Sommes croisées est né dans un magazine de jeux américain sous un autre nom, et n'est devenu incontournable que des décennies plus tard, de l'autre côté du Pacifique.",
     game_skyscrapers: "Skyscrapers",
     home_skyscrapers_desc: "Remplissez une grille NxN avec des hauteurs de bâtiments de 1 à N pour que chaque ligne et chaque colonne contienne chaque hauteur une seule fois, en accord avec les indices numérotés autour de la grille qui indiquent combien de bâtiments sont visibles depuis ce côté. Générée fraîchement, en trois niveaux de difficulté.",
 
@@ -5306,7 +5307,7 @@ STRINGS.fr = {
     pyramidsolitaire_aria_empty: "vide",
     pyramidsolitaire_aria_covered: "couverte",
     pyramidsolitaire_aria_tap_redeal: "toucher pour redistribuer le talon",
-    pyramidsolitaire_history_intro: "Un jeu de patience construit autour d'une mécanique totalement différente de celle du Klondike, du FreeCell ou du Spider : au lieu de construire des séquences, vous dégagez le plateau en associant des cartes dont la somme fait 13.",
+    pyramidsolitaire_history_intro: "Un jeu de patience construit autour d'une mécanique totalement différente de celle du Klondike, du jeu Patience aux quatre cases ou du Spider : au lieu de construire des séquences, vous dégagez le plateau en associant des cartes dont la somme fait 13.",
     game_spidersolitaire: "Spider Solitaire",
     home_spidersolitaire_desc: "Deux jeux de cartes, dix colonnes de tableau, aucune fondation - construisez des suites Roi-à-As de même couleur pour les retirer. Choisissez 1, 2 ou 4 couleurs pour une donne plus facile ou plus difficile.",
     spidersolitaire_new_game: "Nouvelle partie",

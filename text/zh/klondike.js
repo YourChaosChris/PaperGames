@@ -15,7 +15,7 @@ Object.assign(STRINGS.zh, {
     klondike_rules_stock: "点击发牌堆，可以把最上面的一张牌翻到弃牌堆上，每次一张。发牌堆抽空之后，再次点击会把整个弃牌堆重新洗回发牌堆，让你可以再抽一轮——PaperGames 不限制你可以重新洗牌的次数。",
     klondike_rules_end_title: "结束一局游戏",
     klondike_term_win: "获胜",
-    klondike_rules_win: "四个基础堆全部集齐、从 A 到 K 的那一刻即为获胜。并不是每一次洗牌都能赢——与空当接龙（FreeCell）不同，克朗代克的牌局有可能在中途真正变得无解，因为一开始每列只能看到最上面的一张牌。",
+    klondike_rules_win: "四个基础堆全部集齐、从 A 到 K 的那一刻即为获胜。并不是每一次洗牌都能赢——与四格接龙不同，克朗代克的牌局有可能在中途真正变得无解，因为一开始每列只能看到最上面的一张牌。",
     klondike_history_title: "克朗代克的历史",
     klondike_history_origins_title: "也许来自淘金热的名字",
     klondike_history_origins_p1: "克朗代克属于一个庞大的单人\"耐心牌\"（patience）家族，这类纸牌游戏在 19 世纪流传于欧洲和北美，大多只需要一副标准扑克牌和一块平整的桌面。如今玩的这套具体规则——七列层叠的牌堆、按花色从 A 建到 K 的四个基础堆、供反复抽取的发牌堆和弃牌堆——最早见于 20 世纪初的纸牌游戏书籍，此后曾有过多种不同的名称。",
@@ -24,6 +24,6 @@ Object.assign(STRINGS.zh, {
     klondike_history_spread_p1: "克朗代克如今压倒性的知名度，与其说源自 19 世纪牌桌上的起源，不如说来自一款非常具体的软件：1990 年，微软在 Windows 3.0 中附带了一个简单命名为\"接龙\"（Solitaire）的版本——据说部分原因是想借此温和地教会新一代 Windows 用户如何用鼠标点击和拖放。",
     klondike_history_spread_p2: "这一招几乎起到了过头的效果：短短几年内，Windows 版接龙就被认为是全世界使用最广泛的软件之一，几乎装在每一台预装 Windows 的电脑上，不管机主是否真打算打开哪款游戏来玩。它重新定义了\"接龙\"这个词，对数百万从未以这个名字玩过一局实体纸牌的人来说都是如此。",
     klondike_history_modern_title: "本站的这个版本",
-    klondike_history_modern_p1: "PaperGames 采用经典的单张抽牌规则，且不限制重新洗牌的次数，就像本站的空当接龙（FreeCell）一样，选择了摩擦更小的规则版本——每局都是真正全新的洗牌，而不是固定编号的一套牌局，也不限制你可以把发牌堆再过几遍。"
+    klondike_history_modern_p1: "PaperGames 采用经典的单张抽牌规则，且不限制重新洗牌的次数，就像本站的四格接龙一样，选择了摩擦更小的规则版本——每局都是真正全新的洗牌，而不是固定编号的一套牌局，也不限制你可以把发牌堆再过几遍。"
 });
 I18n.markTextLoaded("zh");

@@ -11,6 +11,7 @@ const checks = [
   ["Karten", ["klondike", "freecell", "durak"]], ["cards", ["klondike", "freecell", "durak"]],
   ["Kinder", catalog.filter((g) => g.kids === true).map((g) => g.slug)], ["kids", catalog.filter((g) => g.kids === true).map((g) => g.slug)],
   ["Wuerfel", ["yatzy", "ludo"]], ["Würfel", ["yatzy", "ludo"]], ["wuerfel", ["yatzy", "ludo"]], ["dice", ["yatzy", "ludo"]],
+  ["FreeCell", ["freecell"]], ["free cell", ["freecell"]], ["Kakuro", ["kakuro"]],
   ["solitaire", ["klondike", "freecell", "spidersolitaire"]]
 ];
 let count = 0;

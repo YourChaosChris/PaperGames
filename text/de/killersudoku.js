@@ -21,7 +21,7 @@ Object.assign(STRINGS.de, {
     killersudoku_rules_win: "Das Rätsel ist gelöst, sobald jedes Feld ausgefüllt ist und keine Zeile, Spalte, kein Block und kein Käfig gegen eine Regel verstößt.",
     killersudoku_history_title: "Die Geschichte des Killer-Sudoku",
     killersudoku_history_origins_title: "Summen auf einem Sudoku-Gitter",
-    killersudoku_history_origins_p1: "Rätsel, die die Sudoku-Regeln mit Käfigsummen verbinden, erschienen schon in den 1990er-Jahren in Japan, wo Summenrätsel wie Kakuro beliebt waren. Weit verbreitet wurde die Idee 2005, als britische Zeitungen solche Rätsel während des weltweiten Sudoku-Booms unter dem Namen Killer Sudoku druckten.",
+    killersudoku_history_origins_p1: "Rätsel, die die Sudoku-Regeln mit Käfigsummen verbinden, erschienen schon in den 1990er-Jahren in Japan, wo Summenrätsel wie Kreuzsummen beliebt waren. Weit verbreitet wurde die Idee 2005, als britische Zeitungen solche Rätsel während des weltweiten Sudoku-Booms unter dem Namen Killer Sudoku druckten.",
     killersudoku_history_origins_p2: "Der Name ist beschreibend, keine Marke: „Killer“ versprach einfach eine schwerere Aufgabe als ein gewöhnliches Sudoku, weil es kaum oder gar keine Ziffern zum Anfangen gibt.",
     killersudoku_history_names_title: "Wie die Rätsel hier entstehen",
     killersudoku_history_names_p1: "Jedes Killer-Sudoku hier beginnt als frisch erzeugtes, vollständig gelöstes Sudoku-Gitter, das dann in zusammenhängende Käfige zerlegt wird, in denen sich keine Ziffer wiederholt.",

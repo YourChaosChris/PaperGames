@@ -21,7 +21,7 @@ Object.assign(STRINGS.nl, {
     killersudoku_rules_win: "De puzzel is opgelost zodra elk vakje gevuld is en geen rij, kolom, blok of kooi een regel breekt.",
     killersudoku_history_title: "De geschiedenis van Killer Sudoku",
     killersudoku_history_origins_title: "Sommen op een Sudoku-rooster",
-    killersudoku_history_origins_p1: "Puzzels die de Sudoku-regels combineren met kooisommen verschenen al in de jaren negentig in Japan, waar sompuzzels zoals Kakuro populair waren. Het idee werd breed bekend in 2005, toen Britse kranten zulke puzzels tijdens de wereldwijde Sudoku-rage onder de naam Killer Sudoku gingen plaatsen.",
+    killersudoku_history_origins_p1: "Puzzels die de Sudoku-regels combineren met kooisommen verschenen al in de jaren negentig in Japan, waar sompuzzels zoals Kruissommen populair waren. Het idee werd breed bekend in 2005, toen Britse kranten zulke puzzels tijdens de wereldwijde Sudoku-rage onder de naam Killer Sudoku gingen plaatsen.",
     killersudoku_history_origins_p2: "De naam is beschrijvend, geen merk: 'killer' beloofde gewoon een zwaardere uitdaging dan een gewone Sudoku, omdat er weinig of geen cijfers zijn om mee te beginnen.",
     killersudoku_history_names_title: "Hoe de puzzels hier ontstaan",
     killersudoku_history_names_p1: "Elke Killer Sudoku begint als een vers gemaakt, volledig opgelost Sudoku-rooster, dat daarna in aaneengesloten kooien wordt verdeeld zonder herhaald cijfer in een kooi.",

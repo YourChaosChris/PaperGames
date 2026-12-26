@@ -21,7 +21,7 @@ Object.assign(STRINGS.it, {
     killersudoku_rules_win: "Il rompicapo è risolto appena ogni casella è piena e nessuna riga, colonna, riquadro o gabbia viola una regola.",
     killersudoku_history_title: "La storia del Killer Sudoku",
     killersudoku_history_origins_title: "Somme su una griglia di Sudoku",
-    killersudoku_history_origins_p1: "Rompicapi che uniscono le regole del Sudoku a somme di gabbie venivano già pubblicati in Giappone negli anni Novanta, dove i giochi di somme come il Kakuro erano popolari. L'idea si diffuse ampiamente nel 2005, quando giornali britannici iniziarono a pubblicarli con il nome Killer Sudoku durante la mania mondiale del Sudoku.",
+    killersudoku_history_origins_p1: "Rompicapi che uniscono le regole del Sudoku a somme di gabbie venivano già pubblicati in Giappone negli anni Novanta, dove i giochi di somme come il gioco Somme incrociate erano popolari. L'idea si diffuse ampiamente nel 2005, quando giornali britannici iniziarono a pubblicarli con il nome Killer Sudoku durante la mania mondiale del Sudoku.",
     killersudoku_history_origins_p2: "Il nome è descrittivo, non un marchio: «killer» prometteva semplicemente una sfida più dura di un Sudoku normale, dato che ci sono poche o nessuna cifra da cui partire.",
     killersudoku_history_names_title: "Come nascono qui i rompicapi",
     killersudoku_history_names_p1: "Ogni Killer Sudoku parte da una griglia di Sudoku appena generata e completamente risolta, che viene poi divisa in gabbie adiacenti senza cifre ripetute in nessuna gabbia.",

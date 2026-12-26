@@ -21,7 +21,7 @@ Object.assign(STRINGS.pl, {
     killersudoku_rules_win: "Łamigłówka jest rozwiązana, gdy każde pole jest wypełnione i żaden wiersz, kolumna, blok ani klatka nie łamie zasad.",
     killersudoku_history_title: "Historia Killer Sudoku",
     killersudoku_history_origins_title: "Sumy na diagramie Sudoku",
-    killersudoku_history_origins_p1: "Łamigłówki łączące zasady Sudoku z sumami klatek ukazywały się w Japonii już w latach 90., gdzie popularne były łamigłówki z sumami, takie jak Kakuro. Pomysł rozpowszechnił się w 2005 roku, kiedy brytyjskie gazety zaczęły je drukować pod nazwą Killer Sudoku w czasie światowej mody na Sudoku.",
+    killersudoku_history_origins_p1: "Łamigłówki łączące zasady Sudoku z sumami klatek ukazywały się w Japonii już w latach 90., gdzie popularne były łamigłówki z sumami, takie jak zadanie „Krzyżówka sumowa”. Pomysł rozpowszechnił się w 2005 roku, kiedy brytyjskie gazety zaczęły je drukować pod nazwą Killer Sudoku w czasie światowej mody na Sudoku.",
     killersudoku_history_origins_p2: "Nazwa jest opisowa, a nie handlowa: „killer” obiecywał po prostu trudniejsze wyzwanie niż zwykłe Sudoku, bo na start jest mało cyfr albo nie ma ich wcale.",
     killersudoku_history_names_title: "Jak powstają tutaj łamigłówki",
     killersudoku_history_names_p1: "Każde Killer Sudoku zaczyna się od świeżo utworzonego, całkowicie rozwiązanego diagramu Sudoku, który jest potem dzielony na spójne klatki bez powtórzonej cyfry w żadnej z nich.",

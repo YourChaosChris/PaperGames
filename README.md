@@ -40,7 +40,7 @@ no internet connection at all.
 - Yatzy
 - Light Switch
 - Mahjong Solitaire
-- FreeCell
+- Four Cells Patience
 - Card Tactics
 - Hnefatafl
 - Wall Maze
@@ -50,7 +50,7 @@ no internet connection at all.
 - Dots and Boxes
 - Klondike
 - Amazons
-- Kakuro
+- Cross Sums
 - Fanorona
 - Chinese Checkers
 - Spider Solitaire

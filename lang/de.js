@@ -66,7 +66,7 @@ STRINGS.de = {
     seo_desc_games_race: "Backgammon, Ludo, das Königliche Spiel von Ur und weitere Würfelspiele für E-Reader, kostenlos, offline und ohne Werbung.",
     catpage_intro_puzzles: "Rätsel zum Lösen allein, in deinem eigenen Tempo.",
     seo_title_games_puzzles: "Rätsel – PaperGames",
-    seo_desc_games_puzzles: "Sudoku, Nonogramme, Minensucher, Kakuro und viele weitere Rätsel für E-Reader, kostenlos, offline und ohne Werbung.",
+    seo_desc_games_puzzles: "Sudoku, Nonogramme, Minensucher, Kreuzsummen und viele weitere Rätsel für E-Reader, kostenlos, offline und ohne Werbung.",
     catpage_intro_cards: "Kartenspiele",
     seo_title_games_cards: 'Kartenspiele' + " – PaperGames",
     seo_desc_games_cards: "Kartenspiele, Solitär und mehr für E-Reader, kostenlos, offline und ohne Werbung.",
@@ -808,6 +808,7 @@ STRINGS.de = {
     release_v325: "Sicherheit: Jede Seite trägt jetzt eine Inhaltssicherheitsrichtlinie; verbunden wird nur mit dem Schachserver.",
     release_v327: "Klappenkasten und Steckwürfeln: Der Zug des Computers läuft jetzt Wurf für Wurf; tippe auf Weiter oder überspringe den Zug.",
     release_v328: "Kartenrückseiten (in den Einstellungen) und das Buchstaben-Motiv bei Paare gibt es jetzt für alle.",
+    release_v329: "Zwei Spiele heißen jetzt anders: Vier-Felder-Patience und Kreuzsummen. Spielstände bleiben erhalten.",
     release_v326: "Backgammon: die Versionen Tawla 31 und Mahbousa. Käsekästchen: wahlweise vorgegebene Linien. Rommé: Hand-Rommé lässt sich für eine Runde einschalten. Kugelschub: die hinausgeschobene Kugel wird markiert. Würfelspur: Schritt zur Seite. Klappenkasten nennt, was der Computer gespielt hat. Die Adventstürchen bleiben bis 31. Januar offen.",
     release_v318: "Rätsel-Adventskalender: Die Türchen öffnen sich wieder auf älteren E-Readern wie dem Tolino.",
     release_v317: "Die CalmGames-Apps zeigen den Offline-Hinweis der Website nicht mehr und sind für Android vorbereitet.",
@@ -1444,7 +1445,7 @@ STRINGS.de = {
     home_2048_desc: "Schiebe und verschmelze nummerierte Kacheln, um 2048 zu erreichen, bevor das Brett voll ist. Danach weiterspielen, um den Bestwert noch weiter zu treiben.",
     game_mahjong_solitaire: "Mahjong Solitaire",
     home_mahjong_solitaire_desc: "Räume das gestapelte Steine-Layout ab, indem du gleiche Paare findest. Jedes Blatt wird so erzeugt, dass immer eine Lösung existiert.",
-    game_freecell: "FreeCell",
+    game_freecell: "Vier-Felder-Patience",
     home_freecell_desc: "Der klassische Karten-Solitär, bei dem sich fast jede Runde mit den richtigen Zügen gewinnen lässt. Mit vollen Mehrfachzügen und Sammeln auf die Basen per Klick.",
 
     freecell_new_game: "Neues Spiel",
@@ -1534,7 +1535,7 @@ STRINGS.de = {
 
 
     bullsandcows_history_intro: "Ein reines Logikspiel zum Knacken eines Codes, ganz ohne Gegenspieler, das als Rätselspiel mit Papier und Stift begann und später zum Lieblingsthema von Informatikern wurde, die untersuchen, wie man eine verborgene Antwort möglichst geschickt findet.",
-    game_kakuro: "Kakuro",
+    game_kakuro: "Kreuzsummen",
     home_kakuro_desc: "Fülle weiße Felder mit den Ziffern 1-9, sodass jede Zahlenreihe ihre Summenvorgabe ergibt und keine Ziffer innerhalb einer Reihe doppelt vorkommt. Frisch generiert, in drei Schwierigkeitsstufen.",
 
     kakuro_new_game: "Neues Rätsel",
@@ -1885,7 +1886,7 @@ STRINGS.de = {
     game_killersudoku: "Killer-Sudoku",
     home_killersudoku_desc: "Sudoku fast ohne Vorgaben: Gestrichelte Käfige zeigen Summen, und innerhalb eines Käfigs wiederholt sich keine Ziffer. Drei Schwierigkeitsstufen, eindeutige Lösung.",
     killersudoku_board_label: "Killer-Sudoku-Spielfeld",
-    killersudoku_history_intro: "Sudoku trifft die Summen des Kakuro: eine Variante, die vorgegebene Ziffern gegen Rechnen tauscht.",
+    killersudoku_history_intro: "Sudoku trifft die Summen der Kreuzsummen: eine Variante, die vorgegebene Ziffern gegen Rechnen tauscht.",
     msg_t_cage: "Käfig {s}",
     msg_t_block_cells: "Block aus {n} Feldern",
     msg_t_lw_area: "Gebiet {n}",
@@ -1903,11 +1904,11 @@ STRINGS.de = {
     slitherlink_win_title: "Gelöst!",
     slitherlink_win_message: "Schleife vollständig! Gut gemacht.",
     slitherlink_edges_drawn: " Kanten gezeichnet",
-    slitherlink_history_intro: "Anders als Kakuro oder Sudoku - beides Rätsel, die anderswo entstanden und erst später über Japan liefen - ist Slitherlink von Anfang an eine hausgemachte Erfindung von Nikoli, ohne ein früheres westliches Original, auf das man zurückverfolgen könnte.",
+    slitherlink_history_intro: "Anders als Kreuzsummen oder Sudoku - beides Rätsel, die anderswo entstanden und erst später über Japan liefen - ist Slitherlink von Anfang an eine hausgemachte Erfindung von Nikoli, ohne ein früheres westliches Original, auf das man zurückverfolgen könnte.",
 
 
 
-    kakuro_history_intro: "Wie Sudoku begann auch Kakuro in einer amerikanischen Rätselzeitschrift unter einem anderen Namen und wurde erst Jahrzehnte später auf der anderen Seite des Pazifiks zu einem festen Begriff.",
+    kakuro_history_intro: "Wie Sudoku begann auch dieses Rätsel in einer amerikanischen Rätselzeitschrift unter einem anderen Namen und wurde erst Jahrzehnte später auf der anderen Seite des Pazifiks zu einem festen Begriff.",
     game_skyscrapers: "Skyscrapers",
     home_skyscrapers_desc: "Fülle ein NxN-Gitter mit Gebäudehöhen von 1 bis N, sodass jede Zeile und Spalte jede Höhe genau einmal enthält - passend zu den Zahlen an den Rändern, die angeben, wie viele Gebäude von dort aus sichtbar sind. Frisch generiert, in drei Schwierigkeitsstufen.",
 
@@ -5386,7 +5387,7 @@ STRINGS.de = {
     pyramidsolitaire_aria_empty: "leer",
     pyramidsolitaire_aria_covered: "verdeckt",
     pyramidsolitaire_aria_tap_redeal: "antippen, um den Ablagestapel neu zu verteilen",
-    pyramidsolitaire_history_intro: "Ein Patience-Spiel mit einer völlig anderen Mechanik als Klondike, FreeCell oder Spider: Statt Folgen aufzubauen, räumst du das Feld, indem du Karten paarst, die zusammen 13 ergeben.",
+    pyramidsolitaire_history_intro: "Ein Patience-Spiel mit einer völlig anderen Mechanik als Klondike, Vier-Felder-Patience oder Spider: Statt Folgen aufzubauen, räumst du das Feld, indem du Karten paarst, die zusammen 13 ergeben.",
     game_spidersolitaire: "Spider Solitaire",
     home_spidersolitaire_desc: "Zwei Kartenspiele, zehn Tableau-Spalten, keine Ablagestapel – baue gleichfarbige König-bis-Ass-Folgen, um sie zu entfernen. Wähle 1, 2 oder 4 Farben für ein leichteres oder schwereres Spiel.",
     spidersolitaire_new_game: "Neues Spiel",

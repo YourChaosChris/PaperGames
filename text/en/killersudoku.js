@@ -21,7 +21,7 @@ Object.assign(STRINGS.en, {
     killersudoku_rules_win: "The puzzle is solved the moment every cell is filled and no row, column, box or cage breaks a rule.",
     killersudoku_history_title: "The History of Killer Sudoku",
     killersudoku_history_origins_title: "Sums on a Sudoku Grid",
-    killersudoku_history_origins_p1: "Puzzles that combine Sudoku's rules with cage sums were already printed in Japan in the 1990s, where sum puzzles such as Kakuro were popular. The idea spread widely in 2005, when British newspapers began running such puzzles under the name Killer Sudoku during the worldwide Sudoku boom.",
+    killersudoku_history_origins_p1: "Puzzles that combine Sudoku's rules with cage sums were already printed in Japan in the 1990s, where sum puzzles such as Cross Sums were popular. The idea spread widely in 2005, when British newspapers began running such puzzles under the name Killer Sudoku during the worldwide Sudoku boom.",
     killersudoku_history_origins_p2: "The name is descriptive, not a brand: 'killer' simply promised a harder challenge than an ordinary Sudoku, since there are few or no digits to start from.",
     killersudoku_history_names_title: "How the Puzzles Here Are Made",
     killersudoku_history_names_p1: "Every Killer Sudoku here starts as a freshly generated, completely solved Sudoku grid, which is then cut into connected cages without a repeated digit in any cage.",

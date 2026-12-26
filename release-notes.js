@@ -13,6 +13,12 @@
 
 const RELEASE_NOTES = [
   {
+    version: "v329",
+    date: "2026-12-26",
+    key: "release_v329",
+    text: "Two games have new names: Four Cells Patience and Cross Sums. Saved games are kept."
+  },
+  {
     version: "v328",
     date: "2026-12-25",
     key: "release_v328",
