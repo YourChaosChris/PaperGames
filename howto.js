@@ -146,6 +146,17 @@ const Howto = (function () {
   // A small board of cells. rows: strings, one character per cell ("." =
   // empty, any other character is written in the cell); lines: lists of
   // [row, col] cells joined by a thick line through their centres.
+  // Characters a grid draws as a shape (in a 20 x 20 cell) instead of a letter in a circle.
+  const SHAPES = {
+    "●": '<circle cx="10" cy="10" r="6" fill="#141413"/>',
+    "○": '<circle cx="10" cy="10" r="5" fill="none" stroke="#141413" stroke-width="2"/>',
+    "▲": '<path d="M10 3L17 16H3Z" fill="#141413"/>',
+    "■": '<rect x="4" y="4" width="12" height="12" fill="#141413"/>',
+    "★": '<path d="M10 2l2.4 5.3 5.6.6-4.2 3.9 1.2 5.7-5-3-5 3 1.2-5.7L2 7.9l5.6-.6Z" fill="#141413"/>',
+    "█": '<rect width="20" height="20" fill="#141413"/>',
+    "▣": '<rect x="3" y="3" width="14" height="14" fill="none" stroke="#141413" stroke-width="2"/><rect x="7" y="7" width="6" height="6" fill="#141413"/>'
+  };
+
   function grid(rows, lines, cellSize) {
     const c = cellSize || 26;
     const h = rows.length, w = rows[0].length;
@@ -163,6 +174,7 @@ const Howto = (function () {
       for (let k = 0; k < w; k++) {
         const ch = rows[r][k];
         if (ch === ".") continue;
+        if (SHAPES[ch]) { b += '<g transform="translate(' + (k * c + 1.5) + " " + (r * c + 1.5) + ") scale(" + (c / 20) + ')">' + SHAPES[ch] + "</g>"; continue; }
         b += '<circle cx="' + (k * c + c / 2 + 1.5) + '" cy="' + (r * c + c / 2 + 1.5) + '" r="' + (c * 0.36) + '" fill="#fff" stroke="' + INK + '" stroke-width="2"/>' +
           '<text x="' + (k * c + c / 2 + 1.5) + '" y="' + (r * c + c / 2 + 1.5 + c * 0.2) + '" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="' + Math.round(c * 0.5) + '" fill="' + INK + '">' + ch + "</text>";
       }
