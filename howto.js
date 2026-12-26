@@ -175,6 +175,7 @@ const Howto = (function () {
       for (let k = 0; k < w; k++) {
         const ch = rows[r][k];
         if (ch === ".") continue;
+        if ("♔♕♖♗♘♙♚♛♜♝♞♟".indexOf(ch) !== -1) { b += '<text x="' + (k * c + c / 2 + 1.5) + '" y="' + (r * c + c * 0.82 + 1.5) + '" text-anchor="middle" font-size="' + Math.round(c * 0.9) + '" fill="' + INK + '">' + ch + "\uFE0E</text>"; continue; }
         if (SHAPES[ch]) { b += '<g transform="translate(' + (k * c + 1.5) + " " + (r * c + 1.5) + ") scale(" + (c / 20) + ')">' + SHAPES[ch] + "</g>"; continue; }
         b += '<circle cx="' + (k * c + c / 2 + 1.5) + '" cy="' + (r * c + c / 2 + 1.5) + '" r="' + (c * 0.36) + '" fill="#fff" stroke="' + INK + '" stroke-width="2"/>' +
           '<text x="' + (k * c + c / 2 + 1.5) + '" y="' + (r * c + c / 2 + 1.5 + c * 0.2) + '" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="' + Math.round(c * 0.5) + '" fill="' + INK + '">' + ch + "</text>";

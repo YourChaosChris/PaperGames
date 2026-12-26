@@ -1,0 +1,11 @@
+/* senet picture explanation. */
+(function () {
+  const G = Howto.grid, A = Howto.arrow, D = Howto.die;
+  document.addEventListener("DOMContentLoaded", function () {
+    Howto.init({ slug: "senet", steps: [
+      { pics: G(["...●●"],[],20)+Howto.arrow()+Howto.tile("","mark",30), t: {en: 'Bear off all five pieces first.', de: 'Trage zuerst alle fünf Steine aus.', fr: 'Sors tes cinq pions avant l’autre.', es: 'Saca tus cinco fichas primero.', it: 'Togli per primo tutti e cinque i pezzi.', nl: 'Speel als eerste alle vijf stenen uit.', pl: 'Jako pierwszy zdejmij wszystkie pięć pionków.', uk: 'Першим виведи всі п’ять фішок.', ru: 'Первым выведи все пять фишек.', ja: '5個すべてを先に盤外へ出します。', zh: '先把五枚棋子全部移出。', ar: 'أخرج القطع الخمس أولًا.'} },
+      { pics: Howto.sign("2")+G(["●...."],[],22)+Howto.arrow()+G(["..●.."],[],22), t: {en: 'Tap Throw sticks, then tap one of your pieces.', de: 'Tippe auf Stäbchen werfen und dann auf einen Stein.', fr: 'Touche Lancer les bâtons, puis un de tes pions.', es: 'Toca Lanzar palos y luego una ficha tuya.', it: 'Tocca Lancia bastoncini, poi un tuo pezzo.', nl: 'Tik op Stokjes gooien en daarna op je steen.', pl: 'Stuknij Rzuć patyczkami, potem swój pionek.', uk: 'Натисни «Кинути палички», потім свою фішку.', ru: 'Нажми «Бросить палочки», затем свою фишку.', ja: '「棒を投げる」を押し、自分の駒をタップします。', zh: '点“掷签”，再点自己的棋子。', ar: 'اضغط «ارمِ العصي» ثم قطعتك.'} },
+      { pics: G(["..●."],[],22)+Howto.sign("2")+Howto.tile("","mark",30)+Howto.sign("3")+Howto.tile("","shut",30), t: {en: 'You must land exactly on the last square to bear off; you cannot overshoot.', de: 'Nur mit genauer Zahl verlässt du das letzte Feld; Überziehen geht nicht.', fr: 'Il faut tomber juste sur la fin pour sortir ; dépasser est interdit.', es: 'Debes caer justo al final para salir; no puedes pasarte.', it: 'Devi arrivare esattamente alla fine per uscire; non puoi superare.', nl: 'Je moet precies op het einde landen; overschieten mag niet.', pl: 'Musisz trafić dokładnie na koniec, by wyjść; nie wolno przekroczyć.', uk: 'Щоб вийти, треба точно стати на останнє поле; переліт заборонений.', ru: 'Чтобы выйти, нужно попасть точно на конец; перебор запрещён.', ja: '盤外へ出るには最後にぴったり止まり、超えてはいけません。', zh: '必须正好走到终点才能移出，不能走过头。', ar: 'يجب أن تصل إلى النهاية تمامًا للخروج؛ لا تتجاوزها.'} }
+    ] });
+  });
+})();
