@@ -82,3 +82,7 @@
   border: 2px solid var(--accent);
   border-radius: 50%;
 }
+
+/* Colour look, dark (task 278): these keep their white background, so their
+   text stays dark. */
+:root.theme-dark .gomoku-stone-white { color: #24251f; }

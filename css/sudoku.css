@@ -61,3 +61,14 @@
   box-sizing: border-box;
   font-weight: 700;
 }
+
+/* Colour look (task 278): thin inner lines, strong 3x3 lines, own digits in
+   the accent colour. */
+:root.theme-color .sudoku-cell { background-color: var(--surface); border-color: var(--hairline); color: var(--accent); }
+:root.theme-color .sudoku-cell.sudoku-box-left { border-left-color: var(--border); }
+:root.theme-color .sudoku-cell.sudoku-box-right { border-right-color: var(--border); }
+:root.theme-color .sudoku-cell.sudoku-box-top { border-top-color: var(--border); }
+:root.theme-color .sudoku-cell.sudoku-box-bottom { border-bottom-color: var(--border); }
+:root.theme-color .sudoku-cell-given { background-color: var(--bg-alt); color: var(--text); }
+:root.theme-color .sudoku-cell.selected,
+:root.theme-color .sudoku-cell.hint-cell { background-color: var(--square-selected); color: #24251f; }

@@ -176,6 +176,29 @@ const SettingsMenu = (function () {
     });
   }
 
+  // Paper or colour (task 278); the cream choice only counts on paper.
+  function wireLook(overlay) {
+    if (typeof Theme === "undefined" || !Theme.getLook) return;
+    const buttons = Array.prototype.slice.call(overlay.querySelectorAll("#settings-look-group button[data-look]"));
+    function refresh() {
+      const current = Theme.getLook();
+      buttons.forEach((btn) => {
+        const active = btn.getAttribute("data-look") === current;
+        btn.classList.toggle("active", active);
+        btn.setAttribute("aria-pressed", active ? "true" : "false");
+      });
+      const paperOnly = overlay.querySelector("#settings-paper-only");
+      if (paperOnly) paperOnly.hidden = current === "color";
+    }
+    buttons.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        Theme.setLook(btn.getAttribute("data-look"));
+        refresh();
+      });
+    });
+    refresh();
+  }
+
   function wireTheme(overlay) {
     if (typeof Theme === "undefined") return;
     const group = overlay.querySelector("#settings-theme-group");
@@ -286,10 +309,17 @@ const SettingsMenu = (function () {
             '<span data-i18n="high_contrast_toggle">High contrast</span>' +
           '</label>' +
           (typeof Theme !== "undefined"
-            ? '<h3 class="settings-subheading" data-i18n="settings_section_theme">Background</h3>' +
+            ? '<h3 class="settings-subheading" data-i18n="settings_section_look">Display</h3>' +
+              '<div class="settings-segmented" id="settings-look-group" role="group">' +
+                '<button type="button" class="secondary" data-look="paper" data-i18n="settings_look_paper">Paper</button>' +
+                '<button type="button" class="secondary" data-look="color" data-i18n="settings_look_color">Colour</button>' +
+              '</div>' +
+              '<div id="settings-paper-only">' +
+              '<h3 class="settings-subheading" data-i18n="settings_section_theme">Background</h3>' +
               '<div class="settings-segmented" id="settings-theme-group" role="group">' +
                 '<button type="button" class="secondary" data-theme="white" data-i18n="settings_theme_white">White</button>' +
                 '<button type="button" class="secondary" data-theme="cream" data-i18n="settings_theme_cream">Cream</button>' +
+              '</div>' +
               '</div>'
             : '') +
           // Every page that loads this menu also loads density.js; the
@@ -363,6 +393,7 @@ const SettingsMenu = (function () {
 
     wireTextSize(overlay);
     wireHighContrast(overlay);
+    wireLook(overlay);
     wireTheme(overlay);
     wireMoveHints(overlay);
     wireDensity(overlay);

@@ -25,3 +25,7 @@
   border-width: 5px;
   padding: 0;
 }
+
+/* Colour look, dark (task 278): these keep their white background, so their
+   text stays dark. */
+:root.theme-dark .kq-cell { color: #24251f; }

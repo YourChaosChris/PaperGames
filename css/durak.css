@@ -65,3 +65,6 @@
   display: inline-block;
   margin: 0.3rem 0 0;
 }
+
+/* Colour look, dark (task 278). */
+:root.theme-dark .durak-trump-symbol { background-color: #fffefa; color: #24251f; border-radius: 4px; }

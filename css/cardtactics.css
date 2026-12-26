@@ -187,3 +187,11 @@
   line-height: 1.25;
   letter-spacing: 0.05em;
 }
+
+/* Colour look, dark (task 278): these keep their white background, so their
+   text stays dark. */
+:root.theme-dark .cardtactics-piece-white,
+:root.theme-dark .cardtactics-icon-piece-white { color: #24251f; }
+
+/* Colour look, dark (task 278). */
+:root.theme-dark .cardtactics-card { background-color: #fffefa; color: #24251f; }

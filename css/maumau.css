@@ -212,3 +212,6 @@
   font-weight: 400;
   text-decoration: underline;
 }
+
+/* Colour look, dark (task 278). */
+:root.theme-dark .maumau-card { color: #24251f; }

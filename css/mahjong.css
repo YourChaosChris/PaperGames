@@ -74,3 +74,7 @@
   outline: 4px dashed var(--text);
   outline-offset: 1px;
 }
+
+/* Colour look, dark (task 278): these keep their white background, so their
+   text stays dark. */
+:root.theme-dark .mahjong-tile { color: #24251f; }

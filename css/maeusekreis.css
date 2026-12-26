@@ -121,3 +121,9 @@
   outline: 5px double #141413;
   outline-offset: 2px;
 }
+
+/* Colour look, dark (task 278): these keep their white background, so their
+   text stays dark. */
+:root.theme-dark #maeusekreis-board,
+:root.theme-dark .mk-dot,
+:root.theme-dark .mk-point.mk-target { color: #24251f; }

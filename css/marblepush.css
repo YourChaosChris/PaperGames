@@ -144,3 +144,8 @@
 .marblepush-cell-movable.last-move {
   box-shadow: inset 0 0 0 2px var(--accent), 0 0 0 3px #fff, 0 0 0 6px var(--text);
 }
+
+/* Colour look, dark (task 278): these keep their white background, so their
+   text stays dark. */
+:root.theme-dark .marblepush-piece-white,
+:root.theme-dark .marblepush-icon-disc-white { color: #24251f; }

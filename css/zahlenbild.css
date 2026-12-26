@@ -56,3 +56,7 @@
   font-weight: 700;
   text-align: center;
 }
+
+/* Colour look, dark (task 278): these keep their white background, so their
+   text stays dark. */
+:root.theme-dark .zb-board { color: #24251f; }

@@ -4825,3 +4825,166 @@ button.concan-meld {
   height: 62px;
   border: 2px solid var(--border);
 }
+
+/* Colour look (task 278). Every rule needs .theme-color (set by Theme in
+   high-contrast.js), so the paper look stays exactly as it is. */
+:root.theme-color {
+  --bg: #f3f1ea;
+  --bg-alt: #e8e5db;
+  --surface: #fffefa;
+  --border: #55564d;
+  --hairline: #b9b9ad;
+  --text: #24251f;
+  --muted: #55564d;
+  --accent: #2c5970;
+  --primary: #2c5970;
+  --primary-text: #ffffff;
+  --square-light: #eee9da;
+  --square-dark: #a3b8a1;
+  --square-selected: #e6c97a;
+  --shadow: 0 2px 8px rgba(36, 37, 31, 0.1);
+  --radius: 8px;
+  --border-width: 1px;
+  color-scheme: light;
+}
+
+:root.theme-color.theme-dark {
+  --bg: #191a17;
+  --bg-alt: #2f312b;
+  --surface: #252621;
+  --border: #9a9c8f;
+  --hairline: #55574d;
+  --text: #eeeee6;
+  --muted: #b9baad;
+  --accent: #9ac8e2;
+  --primary: #9ac8e2;
+  --primary-text: #10222c;
+  --square-light: #3a3c35;
+  --square-dark: #2f312b;
+  --square-selected: #6b5a26;
+  --shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
+  color-scheme: dark;
+}
+
+/* Game boards stay light in the dark look, like playing cards: the pieces are
+   drawn in black and white. Number grids with their own dark rules (Sudoku)
+   are left out. */
+:root.theme-color.theme-dark :is([id$="-board"]:not(#sudoku-board), #board, .howto, [class*="howto-pic"], .cake-pick, .gw-legend-pic) {
+  --square-light: #cfcbbb;
+  --square-dark: #87a087;
+  --square-selected: #e6c97a;
+  --bg: #f3f1ea;
+  --bg-alt: #e8e5db;
+  --surface: #fffefa;
+  --border: #55564d;
+  --hairline: #b9b9ad;
+  --text: #24251f;
+  --muted: #55564d;
+  --accent: #2c5970;
+  --primary: #2c5970;
+  --primary-text: #ffffff;
+  color: var(--text);
+  background-color: var(--surface);
+  color-scheme: light;
+}
+
+:root.theme-color .card,
+:root.theme-color select,
+:root.theme-color input:not([type="checkbox"]):not([type="radio"]),
+:root.theme-color textarea,
+:root.theme-color dialog {
+  background-color: var(--surface);
+  border-color: var(--hairline);
+  border-radius: var(--radius);
+  color: var(--text);
+}
+
+:root.theme-color .card { box-shadow: var(--shadow); }
+
+/* Only the buttons of the frame: board cells and cards are buttons too and
+   keep their own look. */
+:root.theme-color button.primary:not(.square),
+:root.theme-color button.secondary:not(.square),
+:root.theme-color button.mode-btn,
+:root.theme-color .game-page .game-home-link {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background-color: var(--surface);
+  color: var(--text);
+}
+
+:root.theme-color button.primary:not(.square),
+:root.theme-color a.primary,
+:root.theme-color button.active-mode,
+:root.theme-color .settings-segmented button.active,
+:root.theme-color .ai-color-btn.active,
+:root.theme-color .site-nav-link.active-mode {
+  background-color: var(--primary);
+  border-color: var(--primary);
+  color: var(--primary-text);
+}
+
+:root.theme-color button[data-i18n="undo_button"]:disabled {
+  color: var(--muted);
+  border-color: var(--hairline);
+}
+
+:root.theme-color select { min-height: 44px; }
+
+/* "Rules" is a link styled as a button: centre its label (tablet). */
+:root.theme-color .game-page #rules-link-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.2;
+}
+
+:root.theme-color .square::before,
+:root.theme-color .square::after { color: #24251f; }
+
+:root.theme-color :focus-visible { outline-color: var(--accent); }
+
+/* Playing cards stay light; hearts and diamonds are filled and red. */
+:root.theme-color .pc-card {
+  background-color: #fffefa;
+  border-color: #6b6c62;
+  border-radius: 6px;
+  color: #24251f;
+}
+
+:root.theme-color .pc-card-back {
+  background: repeating-linear-gradient(45deg, #2c5970, #2c5970 5px, #3a6b83 5px, #3a6b83 10px);
+  border-color: #e8e5db;
+}
+
+:root.theme-color .card-suit[aria-label="♥"],
+:root.theme-color .card-suit[aria-label="♦"] { color: #b3261e; }
+
+:root.theme-color .card-suit[aria-label="♥"] path,
+:root.theme-color .card-suit[aria-label="♦"] path { fill: currentColor; }
+
+@media (prefers-reduced-motion: no-preference) {
+  :root.theme-color button,
+  :root.theme-color select {
+    transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root.theme-color * { transition: none !important; }
+}
+
+/* Cards of the patience games, drawn like the other playing cards. */
+:root.theme-color .klondike-card,
+:root.theme-color .klondike-cell { background-color: #fffefa; border-color: #6b6c62; border-radius: 6px; color: #24251f; }
+:root.theme-color .klondike-card-back { background: repeating-linear-gradient(45deg, #2c5970, #2c5970 5px, #3a6b83 5px, #3a6b83 10px); border-color: #e8e5db; }
+:root.theme-color .klondike-card-selected { outline-color: #c8912a; }
+
+/* Colour look, dark (task 278): these keep their white background, so their
+   text stays dark. */
+:root.theme-dark .go-stone-white,
+:root.theme-dark .card-new::after,
+:root.theme-dark .howto-card { color: #24251f; }
+
+:root.theme-dark .kq-option { background-color: #fffefa; color: #24251f; }
+:root.theme-color .pc-count { color: var(--text); }

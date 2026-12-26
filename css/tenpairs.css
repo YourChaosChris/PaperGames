@@ -58,3 +58,6 @@
 .tp-actions button {
   margin: 0.15rem;
 }
+
+/* Colour look, dark (task 278). */
+:root.theme-dark .tp-cell { color: #24251f; }

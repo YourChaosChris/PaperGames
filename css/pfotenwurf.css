@@ -159,3 +159,8 @@
 .ty-review-dice .ty-die {
   margin: 0 1px;
 }
+
+/* Colour look, dark (task 278): these keep their white background, so their
+   text stays dark. */
+:root.theme-dark .ty-die-btn,
+:root.theme-dark .ty-review { color: #24251f; }

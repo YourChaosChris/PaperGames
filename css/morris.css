@@ -120,3 +120,8 @@
   background: #fdfdfd;
   border: 2px solid var(--border);
 }
+
+/* Colour look, dark (task 278): these keep their white background, so their
+   text stays dark. */
+:root.theme-dark .morris-piece-white,
+:root.theme-dark .morris-icon-disc-white { color: #24251f; }

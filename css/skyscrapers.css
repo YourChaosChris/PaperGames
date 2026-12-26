@@ -152,3 +152,7 @@
       outline-offset: 0 !important;
     }
   }
+
+/* Colour look, dark (task 278): these keep their white background, so their
+   text stays dark. */
+:root.theme-dark .skyscrapers-numpad-btn { color: #24251f; }

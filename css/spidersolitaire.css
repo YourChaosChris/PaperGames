@@ -136,3 +136,8 @@ max-width: 900px;
   outline: 3px dashed var(--text);
   outline-offset: -3px;
 }
+
+/* Colour look, dark (task 278): these keep their white background, so their
+   text stays dark. */
+:root.theme-dark .spider-cell,
+:root.theme-dark .spider-card { color: #24251f; }

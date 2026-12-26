@@ -138,3 +138,6 @@
 .bullsandcows-score-zero {
   opacity: 0.45;
 }
+
+/* Colour look, dark (task 278). */
+:root.theme-dark .bullsandcows-slot { background-color: #fffefa; color: #24251f; }

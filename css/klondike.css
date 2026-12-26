@@ -147,3 +147,8 @@ max-width: 900px;
   box-shadow: 2px 0 0 #fff, -2px 0 0 #fff, 0 2px 0 #fff, 2px 2px 0 #fff, -2px 2px 0 #fff,
     6px 0 0 var(--text), -6px 0 0 var(--text), 0 6px 0 var(--text), 6px 6px 0 var(--text), -6px 6px 0 var(--text);
 }
+
+/* Colour look, dark (task 278): these keep their white background, so their
+   text stays dark. */
+:root.theme-dark .klondike-cell,
+:root.theme-dark .klondike-card { color: #24251f; }

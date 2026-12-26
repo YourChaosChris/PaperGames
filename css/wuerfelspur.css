@@ -113,3 +113,7 @@
   font-size: 2.2em;
   line-height: 1;
 }
+
+/* Colour look, dark (task 278): these keep their white background, so their
+   text stays dark. */
+:root.theme-dark #wuerfelspur-board { color: #24251f; }

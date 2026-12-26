@@ -37,3 +37,7 @@
   margin-top: 0.5rem;
   text-align: center;
 }
+
+/* Colour look, dark (task 278): these keep their white background, so their
+   text stays dark. */
+:root.theme-dark .yut-board { color: #24251f; }

@@ -174,3 +174,9 @@ button.zw-slot-tap {
 .zw-review-paw svg {
   margin: 0 2px;
 }
+
+/* Colour look, dark (task 278): these keep their white background, so their
+   text stays dark. */
+:root.theme-dark .zw-card-big,
+:root.theme-dark .zw-slot,
+:root.theme-dark .zw-review { color: #24251f; }

@@ -26,6 +26,8 @@ const HighContrast = (function () {
   // whether the user ever opens Settings.
   function apply(enabled) {
     document.documentElement.classList.toggle("high-contrast", enabled);
+    // High contrast wins over the colour look (task 278).
+    if (window.Theme) window.Theme.apply();
   }
 
   function setEnabled(enabled) {
@@ -82,12 +84,35 @@ const Theme = (function () {
     return isApp() ? "cream" : "white";
   }
 
+  // Look (task 278): "paper" (black and white, the default) or "color".
+  // Light or dark in colour follows the device. High contrast wins, and the
+  // cream background belongs to paper.
+  const LOOK_KEY = "papergames_look";
+  const dark = window.matchMedia ? window.matchMedia("(prefers-color-scheme: dark)") : null;
+
+  function getLook() {
+    try { return window.localStorage.getItem(LOOK_KEY) === "color" ? "color" : "paper"; } catch (e) { return "paper"; }
+  }
+
   function apply() {
     const root = document.documentElement;
     if (!root) return;
+    let contrast = false;
+    try { contrast = window.localStorage.getItem("einkchess_high_contrast") === "1"; } catch (e) { /* ignore */ }
+    const color = getLook() === "color" && !contrast;
     root.classList.toggle("app-ios", isApp());
-    root.classList.toggle("theme-cream", get() === "cream");
+    root.classList.toggle("theme-color", color);
+    root.classList.toggle("theme-dark", color && !!dark && dark.matches);
+    root.classList.toggle("theme-cream", !color && get() === "cream");
   }
+
+  function setLook(v) {
+    if (v !== "paper" && v !== "color") return;
+    try { window.localStorage.setItem(LOOK_KEY, v); } catch (e) { /* not remembered */ }
+    apply();
+  }
+
+  if (dark && dark.addEventListener) dark.addEventListener("change", apply);
 
   function set(v) {
     if (v !== "cream" && v !== "white") return;
@@ -96,7 +121,7 @@ const Theme = (function () {
   }
 
   apply();
-  return { isApp: isApp, get: get, set: set };
+  return { isApp: isApp, get: get, set: set, getLook: getLook, setLook: setLook, apply: apply };
 })();
 
 if (typeof window !== "undefined") window.Theme = Theme;

@@ -38,3 +38,7 @@
   width: 100%;
   height: 100%;
 }
+
+/* Colour look, dark (task 278): these keep their white background, so their
+   text stays dark. */
+:root.theme-dark .sb-board { color: #24251f; }
