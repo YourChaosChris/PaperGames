@@ -81,6 +81,7 @@ function startGameWF() {
   const mode = DiceCommon.activeMode();
   const n = parseInt(document.getElementById("wf-players").value, 10) || 2;
   AppStateWF.state = WeidefreundeCore.newGame({ players: n, computer: DiceCommon.seats(mode, n) });
+  AppStateWF.state.level = document.getElementById("wf-level").value;
   AppStateWF.log = [];
   AppStateWF.logged = 0;
   setResultWF("");
@@ -271,8 +272,11 @@ function renderWF() {
 
 function initWeidefreundeApp() {
   DiceCommon.wireMenu();
-  document.getElementById("mode-ai").addEventListener("click", () => DiceCommon.setMode("ai"));
-  document.getElementById("mode-offline").addEventListener("click", () => DiceCommon.setMode("hotseat"));
+  // the level only matters against the computer
+  const showLevelWF = () => document.getElementById("wf-level-wrap").classList.toggle("hidden", DiceCommon.activeMode() === "hotseat");
+  document.getElementById("mode-ai").addEventListener("click", () => { DiceCommon.setMode("ai"); showLevelWF(); });
+  document.getElementById("mode-offline").addEventListener("click", () => { DiceCommon.setMode("hotseat"); showLevelWF(); });
+  showLevelWF();
   document.getElementById("start-wf-game").addEventListener("click", startGameWF);
   document.getElementById("wf-roll").addEventListener("click", rollWF);
   howtoWF = Howto.init({

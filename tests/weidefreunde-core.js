@@ -110,6 +110,23 @@ const share = strong / total;
 check("strategy beats random choices (" + (share * 100).toFixed(1) + " %)", share > 0.52);
 lines.push("strategy against random choices: " + strong + " of " + total + " games won (" + (share * 100).toFixed(1) + " %)");
 
+// Levels (task 282): "beginner" picks at random, "medium" half the time,
+// no level or "normal" keeps the strategy.
+{
+  const at = (level, r) => {
+    const s = Object.assign(C.newGame({ players: 2, computer: [true, true] }), { phase: "swap", level: level, yard: ["cow", "sheep", "pig"] });
+    return JSON.stringify(C.aiStep(s, () => r).yard) === JSON.stringify(C.aiStep(s, () => r, { dumb: true }).yard);
+  };
+  const strategy = (level, r) => {
+    const s = Object.assign(C.newGame({ players: 2, computer: [true, true] }), { phase: "swap", level: level, yard: ["cow", "sheep", "pig"] });
+    return JSON.stringify(C.aiStep(s, () => r)) === JSON.stringify(C.swap(s, C.chooseSwap(s)));
+  };
+  if (!at("beginner", 0.9)) fails.push("beginner does not pick at random");
+  if (!at("medium", 0.2)) fails.push("medium never picks at random");
+  if (!strategy("medium", 0.8)) fails.push("medium never uses the strategy");
+  if (!strategy("normal", 0.9) || !strategy(undefined, 0.9)) fails.push("normal changed");
+}
+
 if (fails.length) {
   console.log(fails.slice(0, 30).join("\n"));
   console.log("=== WEIDEFREUNDE CORE: " + fails.length + " failure(s) ===");

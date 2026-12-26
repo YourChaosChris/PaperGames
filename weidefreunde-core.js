@@ -221,7 +221,8 @@ const WeidefreundeCore = (() => {
   // One action of the computer. opts.dumb: choose at random (used by the
   // tests to show that the strategy is better).
   function aiStep(s, rng, opts) {
-    const dumb = !!(opts && opts.dumb);
+    // s.level: "beginner" picks at random, "medium" every other time or so.
+    const dumb = !!(opts && opts.dumb) || s.level === "beginner" || (s.level === "medium" && s.phase !== "roll" && (rng || Math.random)() < 0.5);
     if (s.phase === "roll") return roll(s, rng);
     if (s.phase === "pick") {
       if (dumb) {
