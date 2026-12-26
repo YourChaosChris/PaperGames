@@ -4241,6 +4241,10 @@ button.concan-meld {
   max-width: none;
   margin: 1px 2px;
 }
+/* One line per step: several pictures shrink together (task 280). */
+.howto-fit .howto-pics { display: flex; flex-wrap: nowrap; justify-content: center; align-items: center; gap: 4px; }
+.howto-fit .howto-pics > svg { min-width: 0; flex: 0 1 auto; height: auto; }
+.howto-fit .howto-pics > .howto-sign { flex: none; }
 
 .howto-sign {
   margin: 0 4px;

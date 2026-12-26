@@ -85,6 +85,7 @@ const Howto = (function () {
     panel.className = "howto";
     panel.id = "howto";
     panel.howtoSteps = opts.steps; // read by tests/howto-files.js
+    if (opts.steps[0] && opts.steps[0].t) panel.classList.add("howto-fit");
     panel.innerHTML = '<h2 class="howto-title"></h2><div class="howto-body"></div>';
     container.insertBefore(panel, container.firstChild);
     container.insertBefore(bar, container.firstChild);

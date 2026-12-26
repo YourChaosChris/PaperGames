@@ -1,0 +1,11 @@
+/* howto/catplaces.js: three-step picture explanation. */
+(function () {
+  const G = Howto.grid;
+  document.addEventListener("DOMContentLoaded", function () {
+    Howto.init({ slug: "catplaces", steps: [
+      { pics: G(["●..","...","..●"]), t: { en: 'Place one cat in every row, column and room.', de: 'Setze eine Katze in jede Zeile, Spalte und jeden Raum.', fr: 'Place un chat dans chaque ligne, colonne et région.', es: 'Pon un gato en cada fila, columna y región.', it: 'Metti un gatto in ogni riga, colonna e regione.', nl: 'Zet één kat in elke rij, kolom en kamer.', pl: 'Umieść kota w każdym wierszu, kolumnie i obszarze.', uk: 'Постав кота в кожен рядок, стовпець і область.', ru: 'Поставь кота в каждую строку, колонку и область.', ja: '各行、列、部屋に猫を1匹ずつ置きます。', zh: '每行、每列和每个区域放一只猫。', ar: 'ضع قطة واحدة في كل صف وعمود ومنطقة.' } },
+      { pics: G([".●.","...","..." ]), t: { en: 'Tap an empty cell to place a cat; tap it again to remove it.', de: 'Tippe ein leeres Feld für eine Katze an; nochmal tippen nimmt sie weg.', fr: 'Touche une case vide pour poser un chat, retouche-la pour l’enlever.', es: 'Toca una casilla vacía para poner un gato; tócala otra vez para quitarlo.', it: 'Tocca una casella vuota per mettere un gatto; ritocca per toglierlo.', nl: 'Tik een leeg vak voor een kat; tik opnieuw om hem weg te halen.', pl: 'Dotknij pustego pola, by postawić kota; ponów, by go usunąć.', uk: 'Торкнись порожньої клітинки, щоб поставити кота; ще раз — прибрати.', ru: 'Нажми пустую клетку, чтобы поставить кота; повторно — убрать.', ja: '空きマスをタップして猫を置き、もう一度で外します。', zh: '点空格放猫，再点一次移除。', ar: 'اضغط خانة فارغة لوضع قطة، واضغطها ثانية لإزالتها.' } },
+      { pics: G([".●..","...●","●...","..●."]), t: { en: 'Cats cannot touch, even diagonally.', de: 'Katzen dürfen sich auch nicht diagonal berühren.', fr: 'Les chats ne peuvent pas se toucher, même en diagonale.', es: 'Los gatos no pueden tocarse, ni siquiera en diagonal.', it: 'I gatti non possono toccarsi, nemmeno in diagonale.', nl: 'Katten mogen elkaar ook diagonaal niet raken.', pl: 'Koty nie mogą się stykać, także po przekątnej.', uk: 'Коти не можуть торкатися, навіть по діагоналі.', ru: 'Кошки не могут касаться, даже по диагонали.', ja: '猫同士は斜めでも隣り合えません。', zh: '猫不能相邻，包括斜对角。', ar: 'لا يجوز أن تتلامس القطط، حتى قطريًا.' } }
+    ] });
+  });
+})();
