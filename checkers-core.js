@@ -27,6 +27,8 @@
 //          capture a king; the player must take the most pieces, with
 //          equal numbers the most kings.
 // Every function that needs the rules takes them as its last argument;
+//   "int" - International draughts (task 282): the Brazilian rules on a
+//          10 x 10 board with 20 pieces each.
 // anything not listed (including a missing value, so old saves) is "en".
 // Mirrors the separation of concerns in go-core.js/chess-core.js - rules
 // only, no DOM/UI.
@@ -41,16 +43,18 @@
 const CheckersCore = (function () {
   const SIZE = 8;
 
-  function createInitialBoard() {
+  // The other functions take the size from the board itself.
+  function createInitialBoard(rules) {
+    const n = rules === "int" ? 10 : SIZE;
     const board = [];
-    for (let r = 0; r < SIZE; r++) board.push(new Array(SIZE).fill(null));
-    for (let r = 0; r < 3; r++) {
-      for (let c = 0; c < SIZE; c++) {
+    for (let r = 0; r < n; r++) board.push(new Array(n).fill(null));
+    for (let r = 0; r < n / 2 - 1; r++) {
+      for (let c = 0; c < n; c++) {
         if ((r + c) % 2 === 1) board[r][c] = "b";
       }
     }
-    for (let r = 5; r < 8; r++) {
-      for (let c = 0; c < SIZE; c++) {
+    for (let r = n / 2 + 1; r < n; r++) {
+      for (let c = 0; c < n; c++) {
         if ((r + c) % 2 === 1) board[r][c] = "w";
       }
     }
@@ -61,8 +65,8 @@ const CheckersCore = (function () {
     return board.map((row) => row.slice());
   }
 
-  function inBounds(r, c) {
-    return r >= 0 && r < SIZE && c >= 0 && c < SIZE;
+  function inBounds(r, c, n = SIZE) {
+    return r >= 0 && r < n && c >= 0 && c < n;
   }
 
   function colorOf(piece) {
@@ -78,8 +82,8 @@ const CheckersCore = (function () {
     return color === "b" ? "w" : "b";
   }
 
-  function promotionRow(color) {
-    return color === "b" ? SIZE - 1 : 0;
+  function promotionRow(color, n = SIZE) {
+    return color === "b" ? n - 1 : 0;
   }
 
   function forwardDirs(color) {
@@ -89,7 +93,7 @@ const CheckersCore = (function () {
 
   const ALL_DIAGONALS = [[1, -1], [1, 1], [-1, -1], [-1, 1]];
 
-  const RULES = ["en", "de", "it", "br", "ru", "es"];
+  const RULES = ["en", "de", "it", "br", "ru", "es", "int"];
 
   function normalizeRules(rules) {
     return RULES.indexOf(rules) !== -1 ? rules : "en";
@@ -97,12 +101,12 @@ const CheckersCore = (function () {
 
   // German, Brazilian, Russian and Spanish rules have flying kings.
   function isFlyingRules(rules) {
-    return rules === "de" || rules === "br" || rules === "ru" || rules === "es";
+    return rules === "de" || rules === "br" || rules === "ru" || rules === "es" || rules === "int";
   }
 
   // Men capture backward too (German, Brazilian, Russian), not in Spanish.
   function menCaptureBackward(rules) {
-    return rules === "de" || rules === "br" || rules === "ru";
+    return rules === "de" || rules === "br" || rules === "ru" || rules === "int";
   }
 
   function keysToCoords(keySet) {
@@ -130,7 +134,7 @@ const CheckersCore = (function () {
       const midC = c + dc;
       const landR = r + 2 * dr;
       const landC = c + 2 * dc;
-      if (!inBounds(landR, landC)) continue;
+      if (!inBounds(landR, landC, board.length)) continue;
 
       const midKey = midR + "," + midC;
       if (captured.has(midKey)) continue; // can't jump the same piece twice in one chain
@@ -142,7 +146,7 @@ const CheckersCore = (function () {
 
       const newBoard = cloneBoard(board);
       newBoard[r][c] = null;
-      const willPromote = !king && landR === promotionRow(color);
+      const willPromote = !king && landR === promotionRow(color, board.length);
       newBoard[landR][landC] = encodePiece(color, king || willPromote);
 
       const newCaptured = new Set(captured);
@@ -179,12 +183,12 @@ const CheckersCore = (function () {
       let midR = r + dr;
       let midC = c + dc;
       if (king) {
-        while (inBounds(midR, midC) && board[midR][midC] === null) {
+        while (inBounds(midR, midC, board.length) && board[midR][midC] === null) {
           midR += dr;
           midC += dc;
         }
       }
-      if (!inBounds(midR, midC)) continue;
+      if (!inBounds(midR, midC, board.length)) continue;
       const midPiece = board[midR][midC];
       const midKey = midR + "," + midC;
       // An own piece, or one already taken in this chain, blocks the line.
@@ -193,7 +197,7 @@ const CheckersCore = (function () {
       const landings = [];
       let landR = midR + dr;
       let landC = midC + dc;
-      while (inBounds(landR, landC) && board[landR][landC] === null) {
+      while (inBounds(landR, landC, board.length) && board[landR][landC] === null) {
         landings.push([landR, landC]);
         if (!king) break;
         landR += dr;
@@ -204,7 +208,7 @@ const CheckersCore = (function () {
       const newCaptured = new Set(captured);
       newCaptured.add(midKey);
       const branches = landings.map(([lr, lc]) => {
-        const crownNow = !!midCrown && !king && lr === promotionRow(color);
+        const crownNow = !!midCrown && !king && lr === promotionRow(color, board.length);
         const king2 = king || crownNow;
         const crowned2 = !!crowned || crownNow;
         const newBoard = cloneBoard(board);
@@ -220,7 +224,7 @@ const CheckersCore = (function () {
           results.push({
             to: b.to,
             captured: keysToCoords(newCaptured),
-            promoted: b.crowned || (!b.king && b.to[0] === promotionRow(color))
+            promoted: b.crowned || (!b.king && b.to[0] === promotionRow(color, board.length))
           });
         }
       });
@@ -262,8 +266,8 @@ const CheckersCore = (function () {
     const german = isFlyingRules(rules);
     const captureMoves = [];
     const seen = new Set();
-    for (let r = 0; r < SIZE; r++) {
-      for (let c = 0; c < SIZE; c++) {
+    for (let r = 0; r < board.length; r++) {
+      for (let c = 0; c < board.length; c++) {
         const piece = board[r][c];
         if (!piece || colorOf(piece) !== color) continue;
         const chains = german
@@ -283,14 +287,14 @@ const CheckersCore = (function () {
       }
     }
     if (captureMoves.length) {
-      if (rules === "br" || rules === "it") return mostPieces(board, captureMoves, rules === "it");
+      if (rules === "br" || rules === "int" || rules === "it") return mostPieces(board, captureMoves, rules === "it");
       if (rules === "es") return mostKingsToo(board, mostPieces(board, captureMoves, false));
       return captureMoves;
     }
 
     const simpleMoves = [];
-    for (let r = 0; r < SIZE; r++) {
-      for (let c = 0; c < SIZE; c++) {
+    for (let r = 0; r < board.length; r++) {
+      for (let c = 0; c < board.length; c++) {
         const piece = board[r][c];
         if (!piece || colorOf(piece) !== color) continue;
         const king = isKing(piece);
@@ -298,12 +302,12 @@ const CheckersCore = (function () {
         for (const [dr, dc] of dirs) {
           let nr = r + dr;
           let nc = c + dc;
-          while (inBounds(nr, nc) && board[nr][nc] === null) {
+          while (inBounds(nr, nc, board.length) && board[nr][nc] === null) {
             simpleMoves.push({
               from: [r, c],
               to: [nr, nc],
               captured: [],
-              promoted: !king && nr === promotionRow(color)
+              promoted: !king && nr === promotionRow(color, board.length)
             });
             if (!(german && king)) break; // only a German king flies
             nr += dr;
@@ -330,8 +334,8 @@ const CheckersCore = (function () {
 
   function countPieces(board, color) {
     let count = 0;
-    for (let r = 0; r < SIZE; r++) {
-      for (let c = 0; c < SIZE; c++) {
+    for (let r = 0; r < board.length; r++) {
+      for (let c = 0; c < board.length; c++) {
         if (board[r][c] && colorOf(board[r][c]) === color) count++;
       }
     }

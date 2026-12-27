@@ -29,25 +29,25 @@ const CheckersAi = (function () {
   // Cheap positional terms: reward advancing men toward promotion, and
   // keeping some pieces on the home back row (a well-known checkers
   // heuristic - it denies the opponent's men an easy promotion square).
-  function positionalBonus(piece, r, color) {
+  function positionalBonus(piece, r, color, n) {
     if (CheckersCore.isKing(piece)) return 0;
-    const advancement = color === "b" ? r : (CheckersCore.SIZE - 1 - r);
+    const advancement = color === "b" ? r : (n - 1 - r);
     let bonus = advancement * 2;
-    const homeRow = color === "b" ? 0 : CheckersCore.SIZE - 1;
+    const homeRow = color === "b" ? 0 : n - 1;
     if (r === homeRow) bonus += 5;
     return bonus;
   }
 
   function evaluateFor(color, board, rules) {
     let score = 0; // positive favors black
-    for (let r = 0; r < CheckersCore.SIZE; r++) {
-      for (let c = 0; c < CheckersCore.SIZE; c++) {
+    for (let r = 0; r < board.length; r++) {
+      for (let c = 0; c < board.length; c++) {
         const piece = board[r][c];
         if (!piece) continue;
         const pieceColor = CheckersCore.colorOf(piece);
         const sign = pieceColor === "b" ? 1 : -1;
         score += sign * pieceValue(piece, rules);
-        score += sign * positionalBonus(piece, r, pieceColor);
+        score += sign * positionalBonus(piece, r, pieceColor, board.length);
       }
     }
     return color === "b" ? score : -score;

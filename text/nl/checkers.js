@@ -39,6 +39,7 @@ Object.assign(STRINGS.nl, {
     checkers_rules_es: "Zoals bij de Italiaanse regels zetten en slaan schijven alleen vooruit, maar dammen gaan ver zoals bij de Duitse regels, en een schijf mag een dam slaan. Je moet de meeste stukken slaan; bij een gelijk aantal de meeste dammen.",
     checkers_term_br: "Braziliaanse regels",
     checkers_rules_br: "Als de Duitse regels (vliegende dammen, schijven slaan achterwaarts), maar je moet altijd de meeste stenen slaan. Een dam telt als één steen.",
+    checkers_rules_int: "De Braziliaanse regels op een groter bord: 10 × 10 velden en elk 20 schijven.",
     checkers_term_ru: "Russische regels",
     checkers_rules_ru: "Als de Duitse regels, maar een schijf die tijdens een slagenreeks de overkant bereikt, wordt direct gekroond en gaat verder met slagen als vliegende dam. Je mag vrij kiezen tussen mogelijke slagen.",
     checkers_history_title: "De Geschiedenis van Dammen",

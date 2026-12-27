@@ -6303,6 +6303,7 @@ STRINGS.de = {
     checkers_ruleset_it: "Italienische Regeln",
     checkers_ruleset_es: "Spanische Regeln",
     checkers_ruleset_br: "Brasilianische Regeln",
+    checkers_ruleset_int: "International (10 × 10)",
     checkers_ruleset_ru: "Russische Regeln",
     checkers_ruleset_change_confirm: "Regeln wechseln? Die laufende Partie endet, und eine neue Partie mit den neuen Regeln beginnt.",
     msg_checkers_capture_chain: "Ungültiger Zug: Der Schlagzug geht weiter. Tippe auf das Feld, auf dem er endet, nicht auf ein Feld unterwegs.",

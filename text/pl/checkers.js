@@ -39,6 +39,7 @@ Object.assign(STRINGS.pl, {
     checkers_rules_es: "Jak w zasadach włoskich piony ruszają się i biją tylko do przodu, ale damki są dalekobieżne jak w zasadach niemieckich, a pion może bić damkę. Trzeba bić jak najwięcej bierek; przy równej liczbie jak najwięcej damek.",
     checkers_term_br: "Zasady brazylijskie",
     checkers_rules_br: "Jak zasady niemieckie (damki latające, piony biją do tyłu), ale zawsze musisz bić jak najwięcej bierek. Damka liczy się jako jedna bierka.",
+    checkers_rules_int: "Zasady brazylijskie na większej planszy: 10 × 10 pól i po 20 pionków.",
     checkers_term_ru: "Zasady rosyjskie",
     checkers_rules_ru: "Jak zasady niemieckie, ale pion, który dotrze do ostatniego rzędu podczas bicia, zostaje od razu damką i kontynuuje bicie jako damka latająca. Możesz swobodnie wybierać pomiędzy biciami.",
     checkers_history_title: "Historia warcabów",

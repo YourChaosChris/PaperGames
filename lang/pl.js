@@ -6224,6 +6224,7 @@ STRINGS.pl = {
     checkers_ruleset_it: "Zasady włoskie",
     checkers_ruleset_es: "Zasady hiszpańskie",
     checkers_ruleset_br: "Zasady brazylijskie",
+    checkers_ruleset_int: "Międzynarodowe (10 × 10)",
     checkers_ruleset_ru: "Zasady rosyjskie",
     checkers_ruleset_change_confirm: "Zmienić zasady? Bieżąca partia się zakończy i rozpocznie się nowa, rozgrywana według nowych zasad.",
     msg_checkers_capture_chain: "Nieprawidłowy ruch: bicie trwa dalej. Dotknij pola, na którym się kończy, a nie pola po drodze.",

@@ -39,6 +39,7 @@ Object.assign(STRINGS.en, {
     checkers_rules_es: "As Italian rules, men move and capture forward only, but kings fly as in German rules, and a man may capture a king. You must take the most pieces; with equal numbers, the most kings.",
     checkers_term_br: "Brazilian rules",
     checkers_rules_br: "As German rules (flying kings, men capture backward), but you must always take the most pieces. A king counts as one piece.",
+    checkers_rules_int: "The Brazilian rules on a larger board: 10 × 10 squares and 20 pieces each.",
     checkers_term_ru: "Russian rules",
     checkers_rules_ru: "As German rules, but a man that reaches the far back row during a capture is crowned at once and carries on capturing as a flying king. You may choose freely between captures.",
     checkers_history_title: "The History of Checkers",

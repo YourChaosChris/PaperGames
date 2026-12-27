@@ -5941,6 +5941,7 @@ STRINGS.ar = {
     checkers_ruleset_it: "القواعد الإيطالية",
     checkers_ruleset_es: "القواعد الإسبانية",
     checkers_ruleset_br: "القواعد البرازيلية",
+    checkers_ruleset_int: "الدولية (10 × 10)",
     checkers_ruleset_ru: "القواعد الروسية",
     checkers_ruleset_change_confirm: "هل تريد تغيير القواعد؟ تنتهي اللعبة الحالية وتبدأ لعبة جديدة بالقواعد الجديدة.",
     msg_checkers_capture_chain: "نقلة غير صالحة: الأسر مستمر. المس المربع الذي ينتهي فيه، لا مربعًا في الطريق.",

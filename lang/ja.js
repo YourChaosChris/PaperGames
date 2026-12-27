@@ -6223,6 +6223,7 @@ STRINGS.ja = {
     checkers_ruleset_it: "イタリア・ルール",
     checkers_ruleset_es: "スペイン式ルール",
     checkers_ruleset_br: "ブラジル・ルール",
+    checkers_ruleset_int: "国際ルール（10 × 10）",
     checkers_ruleset_ru: "ロシア・ルール",
     checkers_ruleset_change_confirm: "ルールを変更しますか？現在のゲームは終了し、新しいルールで新しいゲームが始まります。",
     msg_checkers_capture_chain: "無効な手です: 取りはまだ続きます。途中のマスではなく、取りが終わるマスをタップしてください。",

@@ -6223,6 +6223,7 @@ STRINGS.it = {
     checkers_ruleset_it: "Regole italiane",
     checkers_ruleset_es: "Regole spagnole",
     checkers_ruleset_br: "Regole brasiliane",
+    checkers_ruleset_int: "Internazionali (10 × 10)",
     checkers_ruleset_ru: "Regole russe",
     checkers_ruleset_change_confirm: "Cambiare le regole? La partita in corso termina e ne inizia una nuova con le nuove regole.",
     msg_checkers_capture_chain: "Mossa non valida: la presa continua. Tocca la casella dove finisce, non una casella intermedia.",

@@ -194,5 +194,6 @@
 15 reversi-sizes.js
 15 puzzle-hints.js
 15 morris-variants.js
+20 checkers-ten.js
 
 20 daily-more.js

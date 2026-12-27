@@ -6223,6 +6223,7 @@ STRINGS.zh = {
     checkers_ruleset_it: "意大利规则",
     checkers_ruleset_es: "西班牙规则",
     checkers_ruleset_br: "巴西规则",
+    checkers_ruleset_int: "国际规则（10 × 10）",
     checkers_ruleset_ru: "俄罗斯规则",
     checkers_ruleset_change_confirm: "要更改规则吗？当前对局将结束，并按新规则开始一局新游戏。",
     msg_checkers_capture_chain: "无效的走法:吃子还没有结束。请点击吃子结束的格子,而不是途中的格子。",

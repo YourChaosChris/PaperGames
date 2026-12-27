@@ -6223,6 +6223,7 @@ STRINGS.fr = {
     checkers_ruleset_it: "Règles italiennes",
     checkers_ruleset_es: "Règles espagnoles",
     checkers_ruleset_br: "Règles brésiliennes",
+    checkers_ruleset_int: "Internationales (10 × 10)",
     checkers_ruleset_ru: "Règles russes",
     checkers_ruleset_change_confirm: "Changer les règles ? La partie en cours se termine et une nouvelle partie commence avec les nouvelles règles.",
     msg_checkers_capture_chain: "Coup invalide : la prise continue. Touche la case où elle se termine, pas une case en chemin.",

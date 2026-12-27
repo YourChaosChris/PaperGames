@@ -39,6 +39,7 @@ Object.assign(STRINGS.fr, {
     checkers_rules_es: "Comme dans les règles italiennes, les pions avancent et prennent seulement vers l'avant, mais les dames vont loin comme dans les règles allemandes, et un pion peut prendre une dame. Il faut prendre le plus de pièces ; à nombre égal, le plus de dames.",
     checkers_term_br: "Règles brésiliennes",
     checkers_rules_br: "Comme les règles allemandes (dames volantes, les pions capturent vers l'arrière), mais vous devez toujours prendre le plus de pièces. Une dame compte pour une pièce.",
+    checkers_rules_int: "Les règles brésiliennes sur un plus grand damier : 10 × 10 cases et 20 pions chacun.",
     checkers_term_ru: "Règles russes",
     checkers_rules_ru: "Comme les règles allemandes, mais un pion qui atteint la dernière rangée lors d'une capture est couronné immédiatement et continue de capturer en tant que dame volante. Vous pouvez choisir librement entre les captures.",
     checkers_history_title: "L'histoire des dames",

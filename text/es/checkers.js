@@ -39,6 +39,7 @@ Object.assign(STRINGS.es, {
     checkers_rules_es: "Como en las reglas italianas, los peones mueven y capturan solo hacia delante, pero las damas recorren varias casillas como en las reglas alemanas, y un peón puede capturar una dama. Hay que capturar el mayor número de piezas; con el mismo número, el mayor número de damas.",
     checkers_term_br: "Reglas brasileñas",
     checkers_rules_br: "Como las reglas alemanas (reyes voladores, las piezas normales capturan hacia atrás), pero siempre debes tomar la mayor cantidad de piezas. Un rey cuenta como una pieza.",
+    checkers_rules_int: "Las reglas brasileñas en un tablero mayor: 10 × 10 casillas y 20 fichas cada uno.",
     checkers_term_ru: "Reglas rusas",
     checkers_rules_ru: "Como las reglas alemanas, pero una pieza que llega a la última fila durante una captura es coronada de inmediato y continúa capturando como rey volador. Puedes elegir libremente entre las capturas.",
     checkers_history_title: "La historia de las damas",

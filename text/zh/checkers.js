@@ -39,6 +39,7 @@ Object.assign(STRINGS.zh, {
     checkers_rules_es: "与意大利规则一样，普通棋子只能向前走和向前吃，但王棋像德国规则一样可远距离移动，普通棋子也可以吃王棋。必须吃掉最多的棋子；数目相同时，吃掉最多的王棋。",
     checkers_term_br: "巴西规则",
     checkers_rules_br: "类似于德国规则（飞王，兵可向后吃子），但你必须总是吃掉最多的子。王算作一个子。",
+    checkers_rules_int: "在更大的棋盘上使用巴西规则：10 × 10 格，每方 20 子。",
     checkers_term_ru: "俄罗斯规则",
     checkers_rules_ru: "类似于德国规则，但在吃子过程中到达底线的兵会立即升变，并继续以飞王身份吃子。你可以在不同的吃子路线中自由选择。",
     checkers_history_title: "西洋跳棋的历史",

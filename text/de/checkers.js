@@ -39,6 +39,7 @@ Object.assign(STRINGS.de, {
     checkers_rules_es: "Wie bei den italienischen Regeln ziehen und schlagen Steine nur vorwärts, aber Damen ziehen weit wie bei den deutschen Regeln, und ein Stein darf eine Dame schlagen. Du musst die meisten Steine schlagen; bei gleicher Zahl die meisten Damen.",
     checkers_term_br: "Brasilianische Regeln",
     checkers_rules_br: "Wie die deutschen Regeln (weit ziehende Damen, Steine schlagen auch rückwärts), aber es muss immer die größte Zahl an Steinen geschlagen werden. Eine Dame zählt als ein Stein.",
+    checkers_rules_int: "Die brasilianischen Regeln auf einem größeren Brett: 10 × 10 Felder und je 20 Steine.",
     checkers_term_ru: "Russische Regeln",
     checkers_rules_ru: "Wie die deutschen Regeln, aber ein Stein, der beim Schlagen die gegnerische Grundreihe erreicht, wird sofort zur Dame und schlägt als weit ziehende Dame weiter. Zwischen mehreren Schlagzügen darf frei gewählt werden.",
     checkers_history_title: "Die Geschichte von Dame",

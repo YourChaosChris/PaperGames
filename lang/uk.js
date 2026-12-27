@@ -6223,6 +6223,7 @@ STRINGS.uk = {
     checkers_ruleset_it: "Італійські правила",
     checkers_ruleset_es: "Іспанські правила",
     checkers_ruleset_br: "Бразильські правила",
+    checkers_ruleset_int: "Міжнародні (10 × 10)",
     checkers_ruleset_ru: "Російські правила",
     checkers_ruleset_change_confirm: "Змінити правила? Поточна гра завершиться, і почнеться нова гра за новими правилами.",
     msg_checkers_capture_chain: "Недійсний хід: бій триває. Торкнися поля, де він закінчується, а не поля на шляху.",

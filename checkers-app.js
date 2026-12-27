@@ -178,7 +178,7 @@ function initCheckersApp() {
     AppStateCheckers.rules = chosenRules();
     AppStateCheckers.pendingChains = null;
     AppStateCheckers.hint = null;
-    AppStateCheckers.board = CheckersCore.createInitialBoard();
+    AppStateCheckers.board = CheckersCore.createInitialBoard(AppStateCheckers.rules);
     AppStateCheckers.turn = "b";
     AppStateCheckers.selected = null;
     AppStateCheckers.lastMove = null;
@@ -619,8 +619,10 @@ function buildCheckersBoardDOM() {
   // Columns are drawn mirrored (c 7 on the left) so a dark, playable
   // square sits in each player's bottom-left corner as on a real board.
   // Only the display is mirrored - core coordinates and saves are unchanged.
-  for (let r = 7; r >= 0; r--) {
-    for (let c = 7; c >= 0; c--) {
+  const n = AppStateCheckers.board.length;
+  boardEl.dataset.size = n;
+  for (let r = n - 1; r >= 0; r--) {
+    for (let c = n - 1; c >= 0; c--) {
       const square = document.createElement("button");
       square.className = "square checkers-square";
       const isDark = (r + c) % 2 === 1;
@@ -657,7 +659,7 @@ function ensureCheckersSquareAspectRatio() {
   if (!boardEl) return;
   const rect = boardEl.getBoundingClientRect();
   if (!rect || !rect.width) return;
-  const squareSize = rect.width / 8;
+  const squareSize = boardEl.clientWidth / AppStateCheckers.board.length;
   boardEl.querySelectorAll(".checkers-square").forEach((sq) => {
     sq.style.height = squareSize + "px";
   });

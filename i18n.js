@@ -6315,6 +6315,7 @@ const STRINGS = {
     checkers_ruleset_it: "Italian rules",
     checkers_ruleset_es: "Spanish rules",
     checkers_ruleset_br: "Brazilian rules",
+    checkers_ruleset_int: "International (10 × 10)",
     checkers_ruleset_ru: "Russian rules",
     checkers_ruleset_change_confirm: "Change the rules? The current game ends and a new game starts with the new rules.",
     msg_checkers_capture_chain: "Invalid move: this capture goes on. Tap the square where it ends, not a square on the way.",

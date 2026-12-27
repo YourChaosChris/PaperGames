@@ -6223,6 +6223,7 @@ STRINGS.ru = {
     checkers_ruleset_it: "Итальянские правила",
     checkers_ruleset_es: "Испанские правила",
     checkers_ruleset_br: "Бразильские правила",
+    checkers_ruleset_int: "Международные (10 × 10)",
     checkers_ruleset_ru: "Русские правила",
     checkers_ruleset_change_confirm: "Изменить правила? Текущая игра завершится, и начнётся новая игра по новым правилам.",
     msg_checkers_capture_chain: "Недопустимый ход: взятие продолжается. Нажми на поле, где оно заканчивается, а не на поле по пути.",

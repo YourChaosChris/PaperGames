@@ -6223,6 +6223,7 @@ STRINGS.es = {
     checkers_ruleset_it: "Reglas italianas",
     checkers_ruleset_es: "Reglas españolas",
     checkers_ruleset_br: "Reglas brasileñas",
+    checkers_ruleset_int: "Internacionales (10 × 10)",
     checkers_ruleset_ru: "Reglas rusas",
     checkers_ruleset_change_confirm: "¿Cambiar las reglas? La partida actual terminará y empezará una nueva con las reglas nuevas.",
     msg_checkers_capture_chain: "Jugada no válida: la captura continúa. Toca la casilla donde termina, no una casilla intermedia.",

@@ -187,3 +187,8 @@
 :root.theme-dark .checkers-piece-white,
 :root.theme-dark .checkers-piece-black .checkers-king-mark::before,
 :root.theme-dark .checkers-icon-disc-white { color: #24251f; }
+
+/* International draughts (task 282): 10 x 10. */
+#checkers-board[data-size="10"] .checkers-square {
+  width: 10%;
+}

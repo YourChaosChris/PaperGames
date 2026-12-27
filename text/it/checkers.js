@@ -39,6 +39,7 @@ Object.assign(STRINGS.it, {
     checkers_rules_es: "Come nelle regole italiane, le pedine muovono e prendono solo in avanti, ma le dame vanno lontano come nelle regole tedesche, e una pedina può prendere una dama. Bisogna prendere il maggior numero di pezzi; a parità, il maggior numero di dame.",
     checkers_term_br: "Regole brasiliane",
     checkers_rules_br: "Come le regole tedesche (dame volanti, le pedine catturano all'indietro), ma devi sempre prendere più pezzi possibili. Una dama vale come un pezzo.",
+    checkers_rules_int: "Le regole brasiliane su una damiera più grande: 10 × 10 caselle e 20 pedine a testa.",
     checkers_term_ru: "Regole russe",
     checkers_rules_ru: "Come le regole tedesche, ma una pedina che raggiunge l'ultima traversa durante una cattura viene promossa immediatamente e continua a catturare come dama volante. Puoi scegliere liberamente tra le catture.",
     checkers_history_title: "La storia della dama",

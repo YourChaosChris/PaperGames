@@ -6223,6 +6223,7 @@ STRINGS.nl = {
     checkers_ruleset_it: "Italiaanse regels",
     checkers_ruleset_es: "Spaanse regels",
     checkers_ruleset_br: "Braziliaanse regels",
+    checkers_ruleset_int: "Internationaal (10 × 10)",
     checkers_ruleset_ru: "Russische regels",
     checkers_ruleset_change_confirm: "De regels wijzigen? De huidige partij eindigt en er begint een nieuwe partij met de nieuwe regels.",
     msg_checkers_capture_chain: "Ongeldige zet: de slagzet gaat verder. Tik op het veld waar hij eindigt, niet op een veld onderweg.",
