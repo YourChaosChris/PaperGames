@@ -93,6 +93,19 @@ const PAGES = ["checkers", "chess", "sudoku", "klondike", "pegsolitaire", "rever
   check("zahlenfaden: white squares " + JSON.stringify(marks), marks.boxes > 1 && marks.discs === 0 && marks.ink && marks.howto === 0);
   await p.context().close();
 
+  // Dark: the symbols (drawn near-black) and the backgammon trays stay readable.
+  for (const [file, sel] of [["index", ".category-tile svg"], ["games", ".game-select-icon-svg svg"]]) {
+    const pg = await open(file, 360, { papergames_look: "color" }, "dark");
+    await pg.waitForTimeout(300);
+    const f = await pg.evaluate((s) => { const e = document.querySelector(s); return e ? getComputedStyle(e).filter : "missing"; }, sel);
+    check("dark: symbols light on " + file + " " + f, /invert/.test(f));
+    await pg.context().close();
+  }
+  p = await open("backgammon", 360, { papergames_look: "color" }, "dark");
+  const tray = await p.evaluate(() => getComputedStyle(document.querySelector(".bg-tray-slot")).backgroundColor);
+  check("dark: backgammon tray is dark " + tray, tray !== "rgb(255, 255, 255)");
+  await p.context().close();
+
   for (const file of PAGES) {
     for (const width of [360, 600]) {
       for (const scheme of ["light", "dark"]) {

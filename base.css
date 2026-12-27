@@ -5018,6 +5018,10 @@ button.concan-meld {
 :root.theme-dark .kq-option { background-color: #fffefa; color: #24251f; }
 :root.theme-color .pc-count { color: var(--text); }
 
+/* The symbols of the tiles and the game list are drawn near-black with white
+   faces; inverted they keep that contrast on the dark background. */
+:root.theme-color.theme-dark :is(.category-tile > svg, .game-select-icon-svg > svg) { filter: invert(1) hue-rotate(180deg); }
+
 /* The arrow of the game picker is drawn dark; light in the dark look. */
 :root.theme-dark select.game-select {
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath fill='%23eeeee6' d='M1 1l5 5 5-5'/%3E%3C/svg%3E");

@@ -240,4 +240,5 @@ max-width: 760px;
 :root.theme-dark .bg-icon-checker-white { color: #24251f; }
 
 /* Colour look, dark (task 278). */
-:root.theme-dark .bg-tray-slot { color: #24251f; }
+:root.theme-dark .bg-tray-slot { background-color: var(--surface); color: var(--text); }
+:root.theme-dark .bg-tray-slot.bg-tray-movable { background-color: var(--square-dark); }
