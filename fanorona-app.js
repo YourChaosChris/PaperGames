@@ -170,7 +170,8 @@ function initFanoronaApp() {
 
   function startNewGame(mode, humanColor, level) {
     AppStateFanorona.mode = mode;
-    AppStateFanorona.board = FanoronaCore.createInitialBoard();
+    const sizeSelect = document.getElementById("fanorona-size");
+    AppStateFanorona.board = FanoronaCore.createInitialBoard(sizeSelect ? parseInt(sizeSelect.value, 10) : 9);
     AppStateFanorona.turn = "w";
     AppStateFanorona.selected = null;
     AppStateFanorona.chain = null;
@@ -551,9 +552,9 @@ function showBoardSectionFanorona() {
  */
 const FANORONA_UNIT = 100;
 const FANORONA_PAD = 55;
-const FANORONA_TOTAL_W = (FanoronaCore.COLS - 1) * FANORONA_UNIT + FANORONA_PAD * 2;
+let FANORONA_TOTAL_W = (FanoronaCore.COLS - 1) * FANORONA_UNIT + FANORONA_PAD * 2;
 const FANORONA_TOTAL_H = (FanoronaCore.ROWS - 1) * FANORONA_UNIT + FANORONA_PAD * 2;
-const FANORONA_ASPECT = FANORONA_TOTAL_H / FANORONA_TOTAL_W;
+let FANORONA_ASPECT = FANORONA_TOTAL_H / FANORONA_TOTAL_W;
 const FANORONA_POINT_SIZE = 62;
 
 function fanoronaPointX(c) {
@@ -569,9 +570,14 @@ function fanoronaPct(value, total) {
 const SVG_NS = "http://www.w3.org/2000/svg";
 
 function buildFanoronaBoardDOM() {
+  const cols = FanoronaCore.colsOf(AppStateFanorona.board);
+  const neighbors = FanoronaCore.neighborsOf(cols);
+  FANORONA_TOTAL_W = (cols - 1) * FANORONA_UNIT + FANORONA_PAD * 2;
+  FANORONA_ASPECT = FANORONA_TOTAL_H / FANORONA_TOTAL_W;
   const boardEl = document.getElementById("fanorona-board");
   if (!boardEl) return;
   boardEl.innerHTML = "";
+  boardEl.classList.toggle("fanorona-size-5", cols === 5);
 
   const svg = document.createElementNS(SVG_NS, "svg");
   svg.setAttribute("class", "fanorona-lines");
@@ -580,24 +586,24 @@ function buildFanoronaBoardDOM() {
   svg.setAttribute("aria-hidden", "true");
 
   const seenEdges = new Set();
-  for (let i = 0; i < FanoronaCore.TOTAL_POINTS; i++) {
-    FanoronaCore.NEIGHBORS[i].forEach(({ to }) => {
+  for (let i = 0; i < AppStateFanorona.board.length; i++) {
+    neighbors[i].forEach(({ to }) => {
       if (to <= i) return;
       const key = i + "-" + to;
       if (seenEdges.has(key)) return;
       seenEdges.add(key);
       const line = document.createElementNS(SVG_NS, "line");
-      line.setAttribute("x1", fanoronaPointX(FanoronaCore.colOf(i)));
-      line.setAttribute("y1", fanoronaPointY(FanoronaCore.rowOf(i)));
-      line.setAttribute("x2", fanoronaPointX(FanoronaCore.colOf(to)));
-      line.setAttribute("y2", fanoronaPointY(FanoronaCore.rowOf(to)));
+      line.setAttribute("x1", fanoronaPointX(FanoronaCore.colOf(i, cols)));
+      line.setAttribute("y1", fanoronaPointY(FanoronaCore.rowOf(i, cols)));
+      line.setAttribute("x2", fanoronaPointX(FanoronaCore.colOf(to, cols)));
+      line.setAttribute("y2", fanoronaPointY(FanoronaCore.rowOf(to, cols)));
       svg.appendChild(line);
     });
   }
   boardEl.appendChild(svg);
 
-  for (let i = 0; i < FanoronaCore.TOTAL_POINTS; i++) {
-    const r = FanoronaCore.rowOf(i), c = FanoronaCore.colOf(i);
+  for (let i = 0; i < AppStateFanorona.board.length; i++) {
+    const r = FanoronaCore.rowOf(i, cols), c = FanoronaCore.colOf(i, cols);
     const point = document.createElement("button");
     point.type = "button";
     point.className = "fanorona-point";
@@ -690,7 +696,8 @@ function updateFanoronaBoard() {
     pt.classList.toggle("last-move", !!(AppStateFanorona.lastMove &&
       (AppStateFanorona.lastMove.from === i || AppStateFanorona.lastMove.to === i)));
 
-    const r = FanoronaCore.rowOf(i), c = FanoronaCore.colOf(i);
+    const cols = FanoronaCore.colsOf(AppStateFanorona.board);
+    const r = FanoronaCore.rowOf(i, cols), c = FanoronaCore.colOf(i, cols);
     let label = "Row " + (r + 1) + ", column " + (c + 1);
     if (piece) {
       label += ", " + (piece === "b" ? "Black" : "White") + " piece";

@@ -7,6 +7,7 @@ Object.assign(STRINGS.zh, {
     fanorona_rules_basics_title: "基本玩法",
     fanorona_term_board: "棋盘",
     fanorona_rules_board: "棋盘由5x9网格上的45个点组成,通过横线、竖线以及部分斜线相连——斜线的方向逐格交替,因此大约一半的点('强点')与全部8个相邻点相连,其余的点('弱点')则只与横竖方向的邻点相连。每位玩家开局有22枚棋子,占据离自己最近的两行,再加上中间一行的一半(交替排列),棋盘正中央的那一点留空。白方先行。",
+    fanorona_rules_sizes: "也可以选择较小的 5 x 5 棋盘（Fanoron-Dimy）：双方各 12 枚棋子，规则相同。",
     fanorona_term_capture: "吃子",
     fanorona_rules_capture: "沿一条线将棋子滑到相邻的空点。根据移动方向的不同,这一步可以通过接近吃、后退吃,或者(若两者皆可)由你选择其一,吃掉一条直线上的敌方棋子——见下方示例。吃子是强制性的:只要棋盘上任何位置存在可吃的走法,就必须走吃子,而不能走不吃子的普通(paika)走法。",
     fanorona_term_approach: "接近吃",

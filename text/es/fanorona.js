@@ -7,6 +7,7 @@ Object.assign(STRINGS.es, {
     fanorona_rules_basics_title: "La idea básica",
     fanorona_term_board: "El tablero",
     fanorona_rules_board: "45 puntos en una cuadrícula de 5x9, conectados por líneas horizontales, verticales y algunas diagonales - las diagonales alternan de dirección de una celda a otra, así que cerca de la mitad de los puntos ('puntos fuertes') se conectan con sus 8 vecinos, mientras que el resto ('puntos débiles') solo se conectan en horizontal y vertical. Cada jugador empieza con 22 fichas, ocupando sus dos filas más cercanas más la mitad de la fila central en alternancia, dejando vacío el punto central exacto. Las blancas mueven primero.",
+    fanorona_rules_sizes: "También puedes elegir el tablero pequeño de 5 x 5 puntos (Fanoron-Dimy): 12 fichas cada uno, las mismas reglas.",
     fanorona_term_capture: "Capturar",
     fanorona_rules_capture: "Desliza una ficha por una línea hasta un punto vacío adyacente. Según la dirección del movimiento, esto puede capturar una línea recta de fichas enemigas por aproximación, por retirada, o (si ambas son posibles) a tu elección - ver los ejemplos de abajo. Capturar es obligatorio: si hay algún movimiento de captura disponible en cualquier parte del tablero, debes jugarlo en lugar de un movimiento tranquilo (paika).",
     fanorona_term_approach: "Captura por aproximación",

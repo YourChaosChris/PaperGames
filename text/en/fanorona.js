@@ -7,6 +7,7 @@ Object.assign(STRINGS.en, {
     fanorona_rules_basics_title: "The basic idea",
     fanorona_term_board: "The board",
     fanorona_rules_board: "45 points in a 5x9 grid, connected by horizontal, vertical, and some diagonal lines - the diagonals alternate direction from cell to cell, so about half the points ('strong' points) connect to all 8 neighbors while the rest ('weak' points) connect only orthogonally. Each player starts with 22 pieces filling their two nearest rows plus half of the middle row, alternating colors, with the very center point left empty. White moves first.",
+    fanorona_rules_sizes: "You can also choose the smaller 5x5 board (Fanoron-Dimy): 12 pieces each, the same rules.",
     fanorona_term_capture: "Capturing",
     fanorona_rules_capture: "Slide a piece along a line to an adjacent empty point. Depending on the direction you moved, this can capture a straight line of enemy pieces by approach, by withdrawal, or (if both are possible) your choice of either - see the examples below. Capturing is mandatory: if any capturing move is available anywhere on the board, you must play one instead of a quiet (paika) move.",
     fanorona_term_approach: "Capture by approach",

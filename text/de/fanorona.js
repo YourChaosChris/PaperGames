@@ -7,6 +7,7 @@ Object.assign(STRINGS.de, {
     fanorona_rules_basics_title: "Die Grundidee",
     fanorona_term_board: "Das Brett",
     fanorona_rules_board: "45 Punkte in einem 5x9-Gitter, verbunden durch waagerechte, senkrechte und einige diagonale Linien - die Diagonalen wechseln von Feld zu Feld die Richtung, sodass etwa die Hälfte der Punkte ('starke' Punkte) mit allen 8 Nachbarn verbunden sind, während der Rest ('schwache' Punkte) nur orthogonal verbunden ist. Jeder Spieler beginnt mit 22 Steinen, die seine beiden nächsten Reihen sowie die Hälfte der mittleren Reihe im Wechsel füllen; der genaue Mittelpunkt bleibt leer. Weiß beginnt.",
+    fanorona_rules_sizes: "Wählbar ist auch das kleinere Brett mit 5 x 5 Punkten (Fanoron-Dimy): je 12 Steine, gleiche Regeln.",
     fanorona_term_capture: "Schlagen",
     fanorona_rules_capture: "Ziehe einen Stein entlang einer Linie auf einen benachbarten leeren Punkt. Je nach Zugrichtung kannst du dabei eine gerade Linie gegnerischer Steine durch Annäherung, durch Rückzug oder - falls beides möglich ist - nach deiner Wahl schlagen; siehe die Beispiele unten. Schlagen ist Pflicht: Ist irgendwo auf dem Brett ein Schlagzug möglich, musst du ihn statt eines ruhigen (Paika-)Zugs spielen.",
     fanorona_term_approach: "Schlagen durch Annäherung",

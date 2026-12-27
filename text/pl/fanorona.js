@@ -7,6 +7,7 @@ Object.assign(STRINGS.pl, {
     fanorona_rules_basics_title: "Podstawowa idea",
     fanorona_term_board: "Plansza",
     fanorona_rules_board: "45 punktów w siatce 5x9, połączonych liniami poziomymi, pionowymi i niektórymi przekątnymi - przekątne zmieniają kierunek od pola do pola, więc mniej więcej połowa punktów ('mocne' punkty) łączy się ze wszystkimi 8 sąsiadami, a reszta ('słabe' punkty) tylko poziomo i pionowo. Każdy gracz zaczyna z 22 pionkami, wypełniającymi dwa najbliższe mu rzędy oraz na przemian połowę środkowego rzędu, przy czym sam środkowy punkt pozostaje pusty. Białe ruszają pierwsze.",
+    fanorona_rules_sizes: "Można też wybrać mniejszą planszę 5 x 5 punktów (Fanoron-Dimy): po 12 pionków, te same zasady.",
     fanorona_term_capture: "Bicie",
     fanorona_rules_capture: "Przesuń pionek wzdłuż linii na sąsiednie puste pole. W zależności od kierunku ruchu może to zbić prostą linię pionków przeciwnika przez podejście, przez odejście, lub (jeśli oba są możliwe) według wyboru gracza - zobacz przykłady poniżej. Bicie jest obowiązkowe: jeśli gdziekolwiek na planszy dostępne jest bicie, musisz je wykonać zamiast spokojnego ruchu (paika).",
     fanorona_term_approach: "Bicie przez podejście",

@@ -131,3 +131,6 @@
    text stays dark. */
 :root.theme-dark .fanorona-piece-white,
 :root.theme-dark .fanorona-icon-disc-white { color: #24251f; }
+
+/* The square 5 x 5 board would grow too tall at full width. */
+#fanorona-board.fanorona-size-5 { max-width: 480px; margin-left: auto; margin-right: auto; }

@@ -7,6 +7,7 @@ Object.assign(STRINGS.fr, {
     fanorona_rules_basics_title: "L'idée de base",
     fanorona_term_board: "Le plateau",
     fanorona_rules_board: "45 points disposés sur une grille de 5x9, reliés par des lignes horizontales, verticales et quelques diagonales - les diagonales changent de direction d'une case à l'autre, si bien qu'environ la moitié des points ('points forts') sont reliés à leurs 8 voisins, tandis que les autres ('points faibles') ne le sont qu'horizontalement et verticalement. Chaque joueur commence avec 22 pions, occupant ses deux rangées les plus proches ainsi que la moitié de la rangée du milieu en alternance, le point central restant vide. Les Blancs jouent en premier.",
+    fanorona_rules_sizes: "Vous pouvez aussi choisir le petit plateau de 5 x 5 points (Fanoron-Dimy) : 12 pions chacun, mêmes règles.",
     fanorona_term_capture: "Capturer",
     fanorona_rules_capture: "Faites glisser un pion le long d'une ligne vers un point vide adjacent. Selon la direction du déplacement, cela peut capturer une ligne droite de pions ennemis par approche, par retrait, ou (si les deux sont possibles) au choix - voir les exemples ci-dessous. La capture est obligatoire : si un coup de capture est possible quelque part sur le plateau, vous devez le jouer plutôt qu'un coup tranquille (paika).",
     fanorona_term_approach: "Capture par approche",

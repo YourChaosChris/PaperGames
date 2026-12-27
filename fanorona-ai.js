@@ -34,17 +34,18 @@ const FanoronaAi = (function () {
   // orthogonal-only edges) is a reasonable, cheap positional signal once
   // material alone stops discriminating between quiet positions.
   function positionalBonus(i, color, board) {
-    const r = FanoronaCore.rowOf(i), c = FanoronaCore.colOf(i);
-    let bonus = FanoronaCore.NEIGHBORS[i].length; // mobility of this square itself
-    const centerColDist = Math.abs(c - 4);
-    bonus += (4 - centerColDist) * 0.5; // mild pull toward the center column
+    const cols = FanoronaCore.colsOf(board), mid = (cols - 1) / 2;
+    const c = FanoronaCore.colOf(i, cols);
+    let bonus = FanoronaCore.neighborsOf(cols)[i].length; // mobility of this square itself
+    const centerColDist = Math.abs(c - mid);
+    bonus += (mid - centerColDist) * 0.5; // mild pull toward the center column
     return bonus;
   }
 
   function evaluateFor(color, board) {
     const opp = otherColor(color);
     let score = 0;
-    for (let i = 0; i < FanoronaCore.TOTAL_POINTS; i++) {
+    for (let i = 0; i < board.length; i++) {
       const piece = board[i];
       if (!piece) continue;
       const sign = piece === color ? 1 : -1;

@@ -7,6 +7,7 @@ Object.assign(STRINGS.nl, {
     fanorona_rules_basics_title: "Het basisidee",
     fanorona_term_board: "Het bord",
     fanorona_rules_board: "45 punten in een 5x9-raster, verbonden door horizontale, verticale en enkele diagonale lijnen - de diagonalen wisselen van richting van vakje tot vakje, zodat ongeveer de helft van de punten ('sterke' punten) verbonden is met alle 8 buren, terwijl de rest ('zwakke' punten) alleen orthogonaal verbonden is. Elke speler begint met 22 stukken, die zijn twee dichtstbijzijnde rijen vullen plus de helft van de middelste rij afwisselend, waarbij het middelste punt precies leeg blijft. Wit begint.",
+    fanorona_rules_sizes: "Je kunt ook het kleinere bord van 5 x 5 punten kiezen (Fanoron-Dimy): elk 12 stukken, dezelfde regels.",
     fanorona_term_capture: "Slaan",
     fanorona_rules_capture: "Schuif een stuk langs een lijn naar een aangrenzend leeg punt. Afhankelijk van de richting van je zet kan dit een rechte lijn van vijandelijke stukken slaan door nadering, door terugtrekking, of (als beide mogelijk zijn) naar keuze - zie de voorbeelden hieronder. Slaan is verplicht: als er ergens op het bord een slagzet mogelijk is, moet je die spelen in plaats van een rustige (paika-)zet.",
     fanorona_term_approach: "Slaan door nadering",

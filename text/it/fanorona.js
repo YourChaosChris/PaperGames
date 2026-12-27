@@ -7,6 +7,7 @@ Object.assign(STRINGS.it, {
     fanorona_rules_basics_title: "L'idea di base",
     fanorona_term_board: "Il tabellone",
     fanorona_rules_board: "45 punti disposti in una griglia 5x9, collegati da linee orizzontali, verticali e alcune diagonali - le diagonali alternano direzione da una cella all'altra, così che circa metà dei punti ('punti forti') sono collegati a tutti gli 8 vicini, mentre gli altri ('punti deboli') sono collegati solo in orizzontale e verticale. Ogni giocatore inizia con 22 pedine, occupando le due file più vicine a sé più metà della fila centrale in alternanza, lasciando vuoto il punto centrale esatto. Il Bianco muove per primo.",
+    fanorona_rules_sizes: "Puoi scegliere anche il tavoliere piccolo di 5 x 5 punti (Fanoron-Dimy): 12 pedine a testa, stesse regole.",
     fanorona_term_capture: "Catturare",
     fanorona_rules_capture: "Fai scivolare una pedina lungo una linea fino a un punto vuoto adiacente. A seconda della direzione del movimento, questo può catturare una linea retta di pedine nemiche per avvicinamento, per ritirata, oppure (se entrambe sono possibili) a tua scelta - vedi gli esempi sotto. Catturare è obbligatorio: se da qualche parte sul tabellone è disponibile una mossa di cattura, devi giocarla al posto di una mossa tranquilla (paika).",
     fanorona_term_approach: "Cattura per avvicinamento",

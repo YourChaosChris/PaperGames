@@ -1,6 +1,7 @@
 // fanorona-core.js
 // Dependency-free rules engine for Fanorona, the national board game of
-// Madagascar, played on the standard 5x9 "Fanoron-Tsivy" board. Mirrors
+// Madagascar, played on the standard 5x9 "Fanoron-Tsivy" board or the
+// smaller 5x5 "Fanoron-Dimy" (the column count is the board's length / 5). Mirrors
 // the separation of concerns in checkers-core.js/morris-core.js: rules
 // only, no DOM/UI.
 //
@@ -66,17 +67,21 @@ const FanoronaCore = (function () {
   const CENTER = idx(2, 4);
   const PIECES_PER_PLAYER = 22;
 
-  function idx(r, c) {
-    return r * COLS + c;
+  // `cols` is left out for the standard board.
+  function idx(r, c, cols) {
+    return r * (cols || COLS) + c;
   }
-  function rowOf(i) {
-    return Math.floor(i / COLS);
+  function rowOf(i, cols) {
+    return Math.floor(i / (cols || COLS));
   }
-  function colOf(i) {
-    return i % COLS;
+  function colOf(i, cols) {
+    return i % (cols || COLS);
   }
-  function inBounds(r, c) {
-    return r >= 0 && r < ROWS && c >= 0 && c < COLS;
+  function inBounds(r, c, cols) {
+    return r >= 0 && r < ROWS && c >= 0 && c < (cols || COLS);
+  }
+  function colsOf(board) {
+    return board.length / ROWS;
   }
   function isStrong(r, c) {
     return (r + c) % 2 === 0;
@@ -100,27 +105,31 @@ const FanoronaCore = (function () {
   }
 
   // Precomputed per-point neighbour list: [{ to, dir }, ...]. Built once
-  // since the board's connection graph never changes.
-  function buildNeighbors() {
+  // per board width since the connection graph never changes.
+  function buildNeighbors(cols) {
     const table = [];
-    for (let i = 0; i < TOTAL_POINTS; i++) table.push([]);
+    for (let i = 0; i < ROWS * cols; i++) table.push([]);
     for (let r = 0; r < ROWS; r++) {
-      for (let c = 0; c < COLS; c++) {
-        const i = idx(r, c);
+      for (let c = 0; c < cols; c++) {
+        const i = idx(r, c, cols);
         const strong = isStrong(r, c);
         DIRS.forEach((d, dirIndex) => {
           const isDiagonal = dirIndex >= 4;
           if (isDiagonal && !strong) return;
           const nr = r + d.dr, nc = c + d.dc;
-          if (!inBounds(nr, nc)) return;
-          table[i].push({ to: idx(nr, nc), dir: dirIndex });
+          if (!inBounds(nr, nc, cols)) return;
+          table[i].push({ to: idx(nr, nc, cols), dir: dirIndex });
         });
       }
     }
     return table;
   }
 
-  const NEIGHBORS = buildNeighbors();
+  const NEIGHBORS = buildNeighbors(COLS);
+  const NEIGHBOR_TABLES = { [COLS]: NEIGHBORS };
+  function neighborsOf(cols) {
+    return NEIGHBOR_TABLES[cols] || (NEIGHBOR_TABLES[cols] = buildNeighbors(cols));
+  }
 
   function otherColor(color) {
     return color === "b" ? "w" : "b";
@@ -129,22 +138,22 @@ const FanoronaCore = (function () {
   // Black occupies rows 0-1 (top), White rows 3-4 (bottom) - matching
   // the source diagram's convention that White sits nearest the bottom
   // and moves first.
-  function createInitialBoard() {
-    const board = new Array(TOTAL_POINTS).fill(null);
-    for (let c = 0; c < COLS; c++) {
-      board[idx(0, c)] = "b";
-      board[idx(1, c)] = "b";
-      board[idx(3, c)] = "w";
-      board[idx(4, c)] = "w";
+  function createInitialBoard(size) {
+    const cols = size || COLS;
+    const mid = (cols - 1) / 2;
+    const board = new Array(ROWS * cols).fill(null);
+    for (let c = 0; c < cols; c++) {
+      [0, 1].forEach((r) => { board[idx(r, c, cols)] = "b"; });
+      [3, 4].forEach((r) => { board[idx(r, c, cols)] = "w"; });
     }
-    for (let c = 0; c < COLS; c++) {
-      if (c === 4) continue; // dead centre stays empty
-      const nearBlackHalf = c < 4;
+    for (let c = 0; c < cols; c++) {
+      if (c === mid) continue; // dead centre stays empty
+      const nearBlackHalf = c < mid;
       const parityColor = c % 2 === 0 ? "b" : "w"; // even columns start Black-side, odd White-side...
       // ...mirrored (colour-swapped) on the far half, so the whole
       // middle row is symmetric under a 180-degree rotation that also
       // swaps colours - see the file header for the verification.
-      board[idx(2, c)] = nearBlackHalf ? parityColor : otherColor(parityColor);
+      board[idx(2, c, cols)] = nearBlackHalf ? parityColor : otherColor(parityColor);
     }
     return board;
   }
@@ -155,7 +164,7 @@ const FanoronaCore = (function () {
 
   function countPieces(board, color) {
     let n = 0;
-    for (let i = 0; i < TOTAL_POINTS; i++) if (board[i] === color) n++;
+    for (let i = 0; i < board.length; i++) if (board[i] === color) n++;
     return n;
   }
 
@@ -166,9 +175,10 @@ const FanoronaCore = (function () {
   function collectEnemyLine(board, fromR, fromC, dirIndex, enemyColor) {
     const d = DIRS[dirIndex];
     const result = [];
+    const cols = colsOf(board);
     let r = fromR + d.dr, c = fromC + d.dc;
-    while (inBounds(r, c) && board[idx(r, c)] === enemyColor) {
-      result.push(idx(r, c));
+    while (inBounds(r, c, cols) && board[idx(r, c, cols)] === enemyColor) {
+      result.push(idx(r, c, cols));
       r += d.dr;
       c += d.dc;
     }
@@ -183,16 +193,17 @@ const FanoronaCore = (function () {
   // - both types are returned separately when a single slide would
   // qualify as both, since the rules require the player to choose one.
   function getChainContinuations(board, atIndex, color, visited, lastDirIndex) {
-    const r = rowOf(atIndex), c = colOf(atIndex);
+    const cols = colsOf(board);
+    const r = rowOf(atIndex, cols), c = colOf(atIndex, cols);
     const enemy = otherColor(color);
     const results = [];
 
-    NEIGHBORS[atIndex].forEach(({ to, dir }) => {
+    neighborsOf(cols)[atIndex].forEach(({ to, dir }) => {
       if (board[to] !== null) return; // destination must be empty
       if (visited && visited.has(to)) return; // can't land on a point already used this chain
       if (lastDirIndex !== null && lastDirIndex !== undefined && dir === lastDirIndex) return; // no immediate repeat direction
 
-      const toR = rowOf(to), toC = colOf(to);
+      const toR = rowOf(to, cols), toC = colOf(to, cols);
       const approach = collectEnemyLine(board, toR, toC, dir, enemy);
       if (approach.length) {
         results.push({ to, dirIndex: dir, type: "approach", captured: approach });
@@ -216,7 +227,7 @@ const FanoronaCore = (function () {
   // getChainContinuations for extending one further.
   function getLegalMoves(board, color) {
     const captureMoves = [];
-    for (let i = 0; i < TOTAL_POINTS; i++) {
+    for (let i = 0; i < board.length; i++) {
       if (board[i] !== color) continue;
       const options = getChainContinuations(board, i, color, new Set([i]), null);
       options.forEach((opt) => {
@@ -226,9 +237,9 @@ const FanoronaCore = (function () {
     if (captureMoves.length) return captureMoves;
 
     const paikaMoves = [];
-    for (let i = 0; i < TOTAL_POINTS; i++) {
+    for (let i = 0; i < board.length; i++) {
       if (board[i] !== color) continue;
-      NEIGHBORS[i].forEach(({ to }) => {
+      neighborsOf(colsOf(board))[i].forEach(({ to }) => {
         if (board[to] === null) {
           paikaMoves.push({ from: i, to, type: "paika", dirIndex: null, captured: [] });
         }
@@ -307,6 +318,8 @@ const FanoronaCore = (function () {
     PIECES_PER_PLAYER,
     DIRS,
     NEIGHBORS,
+    neighborsOf,
+    colsOf,
     idx,
     rowOf,
     colOf,
