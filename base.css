@@ -2655,6 +2655,11 @@ margin-bottom: 0.5rem;
   display: none !important;
 }
 
+/* Store listings link to datenschutz.html#apps: shown on the website too. */
+#apps:target .store-only {
+  display: block !important;
+}
+
 /* Opt-in high-contrast mode for low-light e-ink reading conditions -
    see high-contrast.js. Overrides the same shared CSS custom
    properties every card, button and board grid line across all 46

@@ -112,6 +112,9 @@ const HIDDEN = [];
     check("website: online button there", await page.evaluate(() => getComputedStyle(document.getElementById("mode-online")).display !== "none"));
     await go(page, "datenschutz.html");
     check("website: hosting and Lichess shown, app section hidden", (await visible(page, '[data-i18n="privacy_hosting_heading"]')) && (await visible(page, '[data-i18n="privacy_lichess_heading"]')) && !(await visible(page, '[data-i18n="privacy_app_heading"]')));
+    // Store listings link to #apps (the privacy address for Apple).
+    await page.goto(BASE + "datenschutz.html?lang=de#apps", { waitUntil: "load" });
+    check("website #apps: app section shown", (await visible(page, '[data-i18n="privacy_app_heading"]')) && (await visible(page, '[data-i18n="privacy_app_icloud"]')));
     await go(page, "calm.html");
     check("website: donation line shown, tip line hidden", (await visible(page, '[data-i18n="calm_point_8"]')) && !(await visible(page, '[data-i18n="calm_store_tip"]')));
     check("website: calm text still names Lichess", /Lichess/.test(await text(page)));
