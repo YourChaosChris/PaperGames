@@ -74,6 +74,8 @@ const HIDDEN = [];
     check("chess rules: no Lichess text", !/Lichess/i.test(await text(page)));
     await go(page, "datenschutz.html");
     const priv = await text(page);
+    check("privacy: website offline paragraph hidden", !(await visible(page, '[data-i18n="privacy_offline_body"]')));
+    check("privacy: no section numbers", await page.evaluate(() => ![...document.querySelectorAll(".content-page h2")].some((h) => /^\s*\d/.test(h.textContent))));
     check("privacy: app section shown", await visible(page, '[data-i18n="privacy_app_heading"]'));
     check("privacy: hosting and Lichess hidden", !(await visible(page, '[data-i18n="privacy_hosting_heading"]')) && !(await visible(page, '[data-i18n="privacy_lichess_heading"]')));
     check("privacy: no PayPal, GitHub or Lichess", !/PayPal|GitHub|Lichess/.test(priv));
