@@ -20,22 +20,21 @@ const ReversiAi = (function () {
   // corner are heavily penalized (playing there usually hands the
   // opponent that corner next), and edges are mildly favored over
   // central squares.
+  // The top left quarter of the 8 x 8 table; a square is looked up by its
+  // distance to the nearest edges, which also fits 6 x 6 and 10 x 10.
   const WEIGHTS = [
-    [120, -20, 20, 5, 5, 20, -20, 120],
-    [-20, -40, -5, -5, -5, -5, -40, -20],
-    [20, -5, 15, 3, 3, 15, -5, 20],
-    [5, -5, 3, 3, 3, 3, -5, 5],
-    [5, -5, 3, 3, 3, 3, -5, 5],
-    [20, -5, 15, 3, 3, 15, -5, 20],
-    [-20, -40, -5, -5, -5, -5, -40, -20],
-    [120, -20, 20, 5, 5, 20, -20, 120]
+    [120, -20, 20, 5],
+    [-20, -40, -5, -5],
+    [20, -5, 15, 3],
+    [5, -5, 3, 3]
   ];
 
   function positionalScore(board, color) {
     let score = 0;
-    for (let r = 0; r < ReversiCore.SIZE; r++) {
-      for (let c = 0; c < ReversiCore.SIZE; c++) {
-        if (board[r][c] === color) score += WEIGHTS[r][c];
+    const n = board.length;
+    for (let r = 0; r < n; r++) {
+      for (let c = 0; c < n; c++) {
+        if (board[r][c] === color) score += WEIGHTS[Math.min(3, r, n - 1 - r)][Math.min(3, c, n - 1 - c)];
       }
     }
     return score;

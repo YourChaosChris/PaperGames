@@ -190,3 +190,4 @@
 22 store-ui.js
 18 store-app.js
 20 color-look.js
+15 reversi-sizes.js

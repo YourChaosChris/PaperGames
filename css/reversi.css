@@ -18,6 +18,10 @@
   border: 1px solid var(--border);
 }
 
+/* 8 x 8 takes the width of .square; the other sizes set their own. */
+#reversi-board[data-size="6"] .reversi-square { width: 16.666%; }
+#reversi-board[data-size="10"] .reversi-square { width: 10%; }
+
 .reversi-square-movable {
   background: linear-gradient(135deg, var(--text) 0, var(--text) 12px, transparent 12px) var(--square-dark);
 }

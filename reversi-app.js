@@ -145,7 +145,7 @@ function initReversiApp() {
 
   function startNewGameReversi(mode, humanColor, level) {
     AppStateReversi.mode = mode;
-    AppStateReversi.board = ReversiCore.createInitialBoard();
+    AppStateReversi.board = ReversiCore.createInitialBoard(chosenSizeReversi());
     AppStateReversi.turn = "b";
     AppStateReversi.humanColor = humanColor;
     AppStateReversi.aiLevel = level;
@@ -389,15 +389,22 @@ function showBoardSectionReversi() {
   if (menuToggle) I18n.setKey(menuToggle, "menu_toggle");
 }
 
+function chosenSizeReversi() {
+  const el = document.getElementById("reversi-size");
+  return el ? parseInt(el.value, 10) : ReversiCore.SIZE;
+}
+
 /*** Board rendering (mirrors checkers-app.js's per-square float-grid approach) ***/
 
 function buildReversiBoardDOM() {
   const boardEl = document.getElementById("reversi-board");
   if (!boardEl) return;
   boardEl.innerHTML = "";
+  const n = AppStateReversi.board.length;
+  boardEl.dataset.size = n;
 
-  for (let r = 0; r < ReversiCore.SIZE; r++) {
-    for (let c = 0; c < ReversiCore.SIZE; c++) {
+  for (let r = 0; r < n; r++) {
+    for (let c = 0; c < n; c++) {
       const square = document.createElement("button");
       square.type = "button";
       square.className = "square reversi-square";
@@ -428,7 +435,7 @@ function ensureReversiSquareAspectRatio() {
   if (!boardEl) return;
   const rect = boardEl.getBoundingClientRect();
   if (!rect || !rect.width) return;
-  const squareSize = rect.width / ReversiCore.SIZE;
+  const squareSize = rect.width / AppStateReversi.board.length;
   boardEl.querySelectorAll(".reversi-square").forEach((sq) => {
     sq.style.height = squareSize + "px";
   });

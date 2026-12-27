@@ -3,7 +3,7 @@
 // separation of concerns in the other <game>-core.js modules: rules
 // only, no DOM/UI.
 //
-// Board: an 8x8 grid, board[row][col] is "b", "w", or null. Black
+// Board: a square grid (8x8 as standard, also 6x6 and 10x10), board[row][col] is "b", "w", or null. Black
 // always moves first. A move places a disc on an empty square that
 // "flanks" - in at least one of the 8 directions - an unbroken line of
 // one or more opponent discs terminated by one of the mover's own
@@ -13,7 +13,8 @@
 // move, the game ends and whoever holds more discs wins.
 
 const ReversiCore = (function () {
-  const SIZE = 8;
+  const SIZE = 8; // the standard; the board's own length counts
+  const SIZES = [6, 8, 10];
   const DIRECTIONS = [
     [-1, -1], [-1, 0], [-1, 1],
     [0, -1], [0, 1],
@@ -24,17 +25,18 @@ const ReversiCore = (function () {
     return color === "b" ? "w" : "b";
   }
 
-  function createInitialBoard() {
-    const board = Array.from({ length: SIZE }, () => new Array(SIZE).fill(null));
-    board[3][3] = "w";
-    board[3][4] = "b";
-    board[4][3] = "b";
-    board[4][4] = "w";
+  function createInitialBoard(size) {
+    const n = SIZES.indexOf(size) === -1 ? SIZE : size, m = n / 2;
+    const board = Array.from({ length: n }, () => new Array(n).fill(null));
+    board[m - 1][m - 1] = "w";
+    board[m - 1][m] = "b";
+    board[m][m - 1] = "b";
+    board[m][m] = "w";
     return board;
   }
 
-  function inBounds(r, c) {
-    return r >= 0 && r < SIZE && c >= 0 && c < SIZE;
+  function inBounds(board, r, c) {
+    return r >= 0 && r < board.length && c >= 0 && c < board.length;
   }
 
   // The squares that would flip if `color` played at (row, col), across
@@ -48,12 +50,12 @@ const ReversiCore = (function () {
       const lineFlips = [];
       let r = row + dr;
       let c = col + dc;
-      while (inBounds(r, c) && board[r][c] === opp) {
+      while (inBounds(board, r, c) && board[r][c] === opp) {
         lineFlips.push([r, c]);
         r += dr;
         c += dc;
       }
-      if (lineFlips.length && inBounds(r, c) && board[r][c] === color) {
+      if (lineFlips.length && inBounds(board, r, c) && board[r][c] === color) {
         allFlips.push.apply(allFlips, lineFlips);
       }
     }
@@ -62,8 +64,8 @@ const ReversiCore = (function () {
 
   function getLegalMoves(board, color) {
     const moves = [];
-    for (let r = 0; r < SIZE; r++) {
-      for (let c = 0; c < SIZE; c++) {
+    for (let r = 0; r < board.length; r++) {
+      for (let c = 0; c < board.length; c++) {
         if (board[r][c]) continue;
         const flips = flipsForMove(board, color, r, c);
         if (flips.length) moves.push({ row: r, col: c, flips });
@@ -81,8 +83,8 @@ const ReversiCore = (function () {
 
   function countDiscs(board, color) {
     let n = 0;
-    for (let r = 0; r < SIZE; r++) {
-      for (let c = 0; c < SIZE; c++) {
+    for (let r = 0; r < board.length; r++) {
+      for (let c = 0; c < board.length; c++) {
         if (board[r][c] === color) n++;
       }
     }
@@ -101,6 +103,7 @@ const ReversiCore = (function () {
 
   return {
     SIZE,
+    SIZES,
     otherColor,
     createInitialBoard,
     flipsForMove,
