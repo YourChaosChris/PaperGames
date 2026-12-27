@@ -148,6 +148,17 @@ const WuerfelspurCore = (function () {
     return free.slice().sort((a, b) => (room(b) - room(a)) || (Math.abs(a.to.x - mid) - Math.abs(b.to.x - mid)) || (a.i - b.i))[0];
   }
 
+  // Computer levels (only matter with two free steps): "beginner" picks at
+  // random, "medium" does so half of the time, "normal" keeps aiPick's rule.
+  // Returns the pick for applyRoll, or undefined for the rule.
+  function computerPick(state, n, level, rnd) {
+    const random = rnd || Math.random;
+    if (level !== "beginner" && !(level === "medium" && random() < 0.5)) return undefined;
+    const free = choices(state, state.turn, n);
+    const c = free[Math.floor(random() * free.length)];
+    return c ? c.i : undefined;
+  }
+
   // The die decides the step. `pick` is the index (in the number's steps) the
   // roller chose; with two free steps and no pick the computer's rule decides.
   // Returns the new state.
@@ -190,7 +201,7 @@ const WuerfelspurCore = (function () {
     return s;
   }
 
-  return { COLS, ROWS, TABLE, CHOICE_TABLE, STARTS, SIZES, DEFAULTS, normOpts, createInitialState, applyRoll, resign, freeFaces, choices, stepsFor, aiPick, target, copy };
+  return { COLS, ROWS, TABLE, CHOICE_TABLE, STARTS, SIZES, DEFAULTS, normOpts, createInitialState, applyRoll, resign, freeFaces, choices, stepsFor, aiPick, computerPick, target, copy };
 })();
 
 if (typeof module !== "undefined") module.exports = WuerfelspurCore;

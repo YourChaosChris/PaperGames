@@ -132,6 +132,9 @@ function renderWuerfelspurSetup() {
   // The side is only a choice against the computer (the next game's mode).
   const vsAi = (A.pendingMode || A.mode) === "offline-ai";
   if (sideRow) sideRow.classList.toggle("hidden", !vsAi);
+  // With fixed steps the computer has nothing to decide.
+  const levelWrap = document.getElementById("ws-level-wrap");
+  if (levelWrap) levelWrap.classList.toggle("hidden", !(vsAi && WsSetup.moves === "choice"));
   const you = document.getElementById("ws-you");
   if (you) {
     const running = A.mode === "offline-ai" && !!A.state && !document.getElementById("board-container").classList.contains("hidden");
@@ -302,7 +305,8 @@ function rollWuerfelspur() {
     showPromptWuerfelspur();
     return;
   }
-  finishRollWuerfelspur(n);
+  const level = document.getElementById("ws-level");
+  finishRollWuerfelspur(n, person ? undefined : WuerfelspurCore.computerPick(A.state, n, level && level.value));
 }
 
 function finishRollWuerfelspur(n, pick) {
