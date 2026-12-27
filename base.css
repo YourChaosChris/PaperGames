@@ -3710,6 +3710,14 @@ button.concan-meld {
   overflow-wrap: anywhere;
 }
 
+.daily-game-links a[hidden] {
+  display: none;
+}
+
+.daily-more {
+  margin-top: var(--space-1);
+}
+
 .daily-game-links a:focus-visible {
   outline: 3px solid currentColor;
   outline-offset: 2px;
@@ -3911,6 +3919,7 @@ button.concan-meld {
   padding-bottom: var(--space-2);
 }
 
+#section-daily h2,
 #section-continue h2,
 #section-favorites h2,
 #section-categories h2 {

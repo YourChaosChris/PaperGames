@@ -150,6 +150,17 @@
 
   const DAILY_GAMES = ["sudoku", "kakuro", "slitherlink", "twenty48", "nonogram", "killersudoku", "calcudoku", "noneighbors", "hashi", "skyscrapers", "minesweeper", "lightswitch", "cratepusher", "bullsandcows", "futoshiki", "linienwaechter"];
 
+  const DAILY_SHOWN = 4; // the rest opens with "Show all"
+  let dailyOpen = false;
+
+  function showDailyGames() {
+    const box = document.getElementById("daily-game-links"), more = document.getElementById("daily-more");
+    if (!box || !more) return;
+    Array.prototype.forEach.call(box.children, function (a, i) { a.hidden = !dailyOpen && i >= DAILY_SHOWN; });
+    more.setAttribute("aria-expanded", dailyOpen ? "true" : "false");
+    I18n.setKey(more, dailyOpen ? "home_daily_less" : "home_daily_all");
+  }
+
   function renderDailyGames() {
     const box = document.getElementById("daily-game-links");
     if (!box) return;
@@ -159,6 +170,7 @@
       return '<a href="' + slug + '.html?daily=1" data-i18n="' + game.nameKey + '">' + game.nameText + '</a>';
     }).join("");
     GamesRender.translateInto(box);
+    showDailyGames();
   }
 
   function renderAll() {
@@ -172,6 +184,8 @@
   function init() {
     if (OLD_ANCHORS[window.location.hash]) { window.location.replace(OLD_ANCHORS[window.location.hash]); return; }
     renderAll();
+    const more = document.getElementById("daily-more");
+    if (more) more.addEventListener("click", function () { dailyOpen = !dailyOpen; showDailyGames(); });
     watchOfflineStatus();
 
     const surpriseBtn = document.getElementById("home-surprise-button");

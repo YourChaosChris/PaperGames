@@ -303,6 +303,8 @@ STRINGS.de = {
     home_surprise_button: "Überrasch mich",
     home_advent: "Rätsel-Adventskalender: Türchen {n} ist offen",
     home_daily_title: 'Rätsel des Tages',
+    home_daily_all: "Alle anzeigen",
+    home_daily_less: "Weniger anzeigen",
     home_languages: "Verfügbar in 12 Sprachen",
     home_play_desc: "Lokal zu zweit, gegen die eingebaute KI, oder online via Lichess.",
     home_play_desc_store: "Lokal zu zweit oder gegen die eingebaute Engine.",
@@ -868,7 +870,7 @@ STRINGS.de = {
     prompt_ok: "OK",
     prompt_cancel: "Abbrechen",
     new_game_confirm_dialog: "Neues Spiel starten? Die aktuelle Partie geht verloren, zählt aber nicht als Niederlage in deiner Statistik.",
-    stats_empty: "Noch keine Partien gegen den Computer gespielt.",
+    stats_empty: "Hier ist noch nichts. Spiel eine Partie, dann erscheinen deine Ergebnisse hier.",
     stats_reset_button: "Statistik zurücksetzen",
     stats_reset_confirm: "Statistik wirklich zurücksetzen? Das kann nicht rückgängig gemacht werden.",
 

@@ -315,6 +315,8 @@ const STRINGS = {
     home_surprise_button: "Surprise me",
     home_advent: "Puzzle Advent calendar: door {n} is open",
     home_daily_title: 'Puzzle of the day',
+    home_daily_all: "Show all",
+    home_daily_less: "Show fewer",
     home_languages: "Available in 12 languages",
     home_play_desc: "Local 2-player, vs. the built-in engine, or online via Lichess.",
     home_play_desc_store: "Local 2-player or against the built-in engine.",
@@ -880,7 +882,7 @@ const STRINGS = {
     prompt_ok: "OK",
     prompt_cancel: "Cancel",
     new_game_confirm_dialog: "Start a new game? Your current game will be lost, but it won't count as a loss in your stats.",
-    stats_empty: "No games played against the computer yet.",
+    stats_empty: "Nothing here yet. Play a game and your results will show up here.",
     stats_reset_button: "Reset stats",
     stats_reset_confirm: "Reset all stats? This cannot be undone.",
 

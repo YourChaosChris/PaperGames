@@ -144,6 +144,7 @@ function renderStats() {
   body.innerHTML = "";
   GameStats.GAMES.forEach((game) => {
     const rec = all[game];
+    if (rec.wins + rec.losses + rec.draws === 0) return; // only games that were played
     const tr = document.createElement("tr");
     const nameTd = document.createElement("td");
     nameTd.textContent = gameDisplayName(game);
