@@ -11,8 +11,8 @@
         it: "Prendi l’ultima pietra per vincere, o evitala a Misère.",
         nl: "Neem de laatste steen om te winnen, of vermijd hem bij Misère.",
         pl: "Weź ostatni kamień, by wygrać, lub uniknij go w Misère.",
-        uk: "Візьми останній камінь, щоб виграти, або уникай його в Misère.",
-        ru: "Возьми последний камень, чтобы выиграть, или избегай его в Misère.",
+        uk: "Візьми останній камінь, щоб виграти, а в мізері — уникай його.",
+        ru: "Возьми последний камень, чтобы выиграть, а в мизере — избегай его.",
         ja: "最後の石を取れば勝ち。Misèreでは最後を避けよう。",
         zh: "拿走最后一颗石子即可获胜；Misère 规则下要避免拿最后一颗。",
         ar: "خذ الحجر الأخير لتفز، أو تجنبه في قاعدة Misère."

@@ -71,6 +71,7 @@ function shapeNameEn(s) {
 }
 
 function setStatusShapeSort(text) {
+  if (AppStateShapeSort.isDaily && text && !String(text).startsWith("Daily Challenge (")) text = "Daily Challenge (" + DailyChallenge.todayKey() + "). " + text;
   const el = document.getElementById("board-info");
   if (el) I18n.setMsg(el, text || "");
 }
@@ -100,10 +101,11 @@ function initShapeSortApp() {
     capSelect.value = String(loadCapPrefShapeSort());
     capSelect.addEventListener("change", () => saveCapPrefShapeSort(ShapeSortCore.capOf(parseInt(capSelect.value, 10))));
   }
+  document.getElementById("daily-shapesort-button").addEventListener("click", () => startNewShapeSort("medium", ShapeSortCore.CAPACITY, true));
   const chosenCap = () => ShapeSortCore.capOf(capSelect ? parseInt(capSelect.value, 10) : ShapeSortCore.CAPACITY);
   document.getElementById("start-shapesort-game").addEventListener("click", () => {
     saveCapPrefShapeSort(chosenCap());
-    startNewShapeSort(levelSelect.value, chosenCap());
+    startNewShapeSort(levelSelect.value, chosenCap(), false);
   });
   const shuffleButton = document.getElementById("shapesort-shuffle");
   shuffleButton.addEventListener("click", () => startNewShapeSort(AppStateShapeSort.level, AppStateShapeSort.cap));
@@ -112,6 +114,7 @@ function initShapeSortApp() {
 
   const saved = typeof GameStorage !== "undefined" ? GameStorage.load(SHAPESORT_SAVE_KEY) : null;
   if (saved && Array.isArray(saved.tubes) && ShapeSortCore.LEVELS[saved.level]) {
+    AppStateShapeSort.isDaily = DailyChallenge.isActive("shapesort");
     const s = AppStateShapeSort;
     s.level = saved.level;
     // Games saved before "Stones per tube" existed have 4.
@@ -134,9 +137,11 @@ function initShapeSortApp() {
   }
 }
 
-function startNewShapeSort(level, cap) {
+function startNewShapeSort(level, cap, isDaily) {
+  AppStateShapeSort.isDaily = !!isDaily;
+  DailyChallenge.markActive("shapesort", !!isDaily);
   const c = ShapeSortCore.capOf(cap);
-  const p = ShapeSortCore.generatePuzzle(level, null, c);
+  const p = ShapeSortCore.generatePuzzle(level, isDaily ? DailyChallenge.makeTodaysRng("shapesort") : null, c);
   const s = AppStateShapeSort;
   s.level = level;
   s.cap = c;

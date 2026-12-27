@@ -47,6 +47,7 @@ function recordMahjongStats(outcome) {
 }
 
 function setStatusMahjong(elementId, text) {
+  if (AppStateMahjong.isDaily && text && !String(text).startsWith("Daily Challenge (")) text = "Daily Challenge (" + DailyChallenge.todayKey() + "). " + text;
   const el = document.getElementById(elementId);
   if (el) I18n.setMsg(el, text || "");
 }
@@ -105,8 +106,10 @@ function initMahjongApp() {
     });
   }
 
-  function startNewGameMahjong() {
-    AppStateMahjong.state = MahjongCore.createInitialState();
+  function startNewGameMahjong(isDaily) {
+    AppStateMahjong.isDaily = !!isDaily;
+  DailyChallenge.markActive("mahjong", !!isDaily);
+    AppStateMahjong.state = MahjongCore.createInitialState(isDaily ? DailyChallenge.makeTodaysRng("mahjong") : undefined);
     AppStateMahjong.selected = null;
     AppStateMahjong.gameOver = false;
     AppStateMahjong.moveCount = 0;
@@ -119,7 +122,8 @@ function initMahjongApp() {
     setStatusMahjong("board-info", "Click a free tile, then click its matching pair.");
   }
 
-  startGameBtn.addEventListener("click", startNewGameMahjong);
+  startGameBtn.addEventListener("click", () => startNewGameMahjong(false));
+  document.getElementById("daily-mahjong-button").addEventListener("click", () => startNewGameMahjong(true));
 
   if (shuffleBtn) {
     shuffleBtn.addEventListener("click", () => {
@@ -136,6 +140,7 @@ function initMahjongApp() {
 
   const savedGame = typeof GameStorage !== "undefined" ? GameStorage.load(MAHJONG_SAVE_KEY) : null;
   if (savedGame && savedGame.state) {
+    AppStateMahjong.isDaily = DailyChallenge.isActive("mahjong");
     AppStateMahjong.state = savedGame.state;
     AppStateMahjong.moveCount = savedGame.moveCount;
     AppStateMahjong.selected = null;

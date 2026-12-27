@@ -33,6 +33,7 @@ function tAw(key) {
 }
 
 function setStatusAw(text) {
+  if (AppStateAw.isDaily && text && !String(text).startsWith("Daily Challenge (")) text = "Daily Challenge (" + DailyChallenge.todayKey() + "). " + text;
   const el = document.getElementById("board-info");
   if (el) I18n.setMsg(el, text || "");
 }
@@ -86,7 +87,8 @@ function initAwApp() {
       I18n.setKey(menuToggle, hidden ? "menu_toggle" : "menu_close");
     });
   }
-  document.getElementById("start-aw-game").addEventListener("click", () => startNewAwGame(levelSel.value, shapeSel.value));
+  document.getElementById("start-aw-game").addEventListener("click", () => startNewAwGame(levelSel.value, shapeSel.value, false));
+  document.getElementById("daily-glidelanes-button").addEventListener("click", () => startNewAwGame("medium", "snail", true));
   document.getElementById("aw-undo").addEventListener("click", undoAw);
   document.getElementById("aw-hint").addEventListener("click", hintAw);
   if (typeof I18n !== "undefined" && typeof I18n.onChange === "function") {
@@ -95,6 +97,7 @@ function initAwApp() {
   const saved = typeof GameStorage !== "undefined" ? GameStorage.load(AW_SAVE_KEY) : null;
   if (saved && saved.puzzle && saved.puzzle.arrows && Array.isArray(saved.present) && saved.present.length === saved.puzzle.arrows.length &&
       (!saved.puzzle.glide || (Array.isArray(saved.pos) && saved.pos.length === saved.puzzle.arrows.length))) {
+    AppStateAw.isDaily = DailyChallenge.isActive("glidelanes");
     AppStateAw.puzzle = saved.puzzle;
     AppStateAw.present = saved.present;
     AppStateAw.pos = saved.puzzle.glide ? saved.pos : null;
@@ -119,8 +122,10 @@ function showBoardAw() {
   renderAw();
 }
 
-function startNewAwGame(level, shape) {
-  startAwPuzzle(ArrowsCore.generatePuzzle(level, undefined, shape));
+function startNewAwGame(level, shape, isDaily) {
+  AppStateAw.isDaily = !!isDaily;
+  DailyChallenge.markActive("glidelanes", !!isDaily);
+  startAwPuzzle(ArrowsCore.generatePuzzle(level, isDaily ? DailyChallenge.makeTodaysRng("glidelanes") : undefined, shape));
 }
 
 function startAwPuzzle(p) {

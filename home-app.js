@@ -148,7 +148,7 @@
     if (on) link.textContent = t("home_advent").split("{n}").join(String(AdventCore.dayOf().day));
   }
 
-  const DAILY_GAMES = ["sudoku", "kakuro", "slitherlink", "twenty48", "nonogram", "killersudoku", "calcudoku", "noneighbors", "hashi", "skyscrapers", "minesweeper", "lightswitch", "cratepusher", "bullsandcows", "futoshiki", "linienwaechter"];
+  const DAILY_GAMES = ["sudoku", "kakuro", "slitherlink", "twenty48", "nonogram", "killersudoku", "calcudoku", "noneighbors", "hashi", "skyscrapers", "minesweeper", "lightswitch", "cratepusher", "bullsandcows", "futoshiki", "linienwaechter", "freecell", "klondike", "spidersolitaire", "pyramidsolitaire", "mahjong", "cake", "animalsudoku", "shapesort", "linkpairs", "tenpairs", "rechengitter", "pentomino", "glidelanes", "rings", "loosen", "slidepuzzle", "zahlenschritt"];
 
   const DAILY_SHOWN = 4; // the rest opens with "Show all"
   let dailyOpen = false;

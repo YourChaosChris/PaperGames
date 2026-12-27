@@ -58,6 +58,7 @@ function clearSavedKlondikeGame() {
 }
 
 function setStatusKlondike(elementId, text) {
+  if (AppStateKlondike.isDaily && text && !String(text).startsWith("Daily Challenge (")) text = "Daily Challenge (" + DailyChallenge.todayKey() + "). " + text;
   const el = document.getElementById(elementId);
   if (el) I18n.setMsg(el, text || "");
 }
@@ -115,8 +116,10 @@ function initKlondikeApp() {
     });
   }
 
-  function startNewGameKlondike() {
-    AppStateKlondike.state = KlondikeCore.createInitialState();
+  function startNewGameKlondike(isDaily) {
+    AppStateKlondike.isDaily = !!isDaily;
+  DailyChallenge.markActive("klondike", !!isDaily);
+    AppStateKlondike.state = KlondikeCore.createInitialState(isDaily ? DailyChallenge.makeTodaysRng("klondike") : undefined);
     AppStateKlondike.selected = null;
     AppStateKlondike.gameOver = false;
     AppStateKlondike.statsRecorded = false;
@@ -127,10 +130,11 @@ function initKlondikeApp() {
     buildKlondikeBoardDOM();
     updateKlondikeBoard();
     updateGameLabelsKlondike();
-    setStatusKlondike("board-info", t18nKlondike("klondike_hint_default"));
+    setStatusKlondike("board-info", (isDaily ? "Daily Challenge (" + DailyChallenge.todayKey() + "). " : "") + t18nKlondike("klondike_hint_default"));
   }
 
-  startGameBtn.addEventListener("click", startNewGameKlondike);
+  startGameBtn.addEventListener("click", () => startNewGameKlondike(false));
+  document.getElementById("daily-klondike-button").addEventListener("click", () => startNewGameKlondike(true));
 
   if (typeof I18n !== "undefined") {
     I18n.onChange(() => {
@@ -140,6 +144,7 @@ function initKlondikeApp() {
 
   const savedGame = typeof GameStorage !== "undefined" ? GameStorage.load(KLONDIKE_SAVE_KEY) : null;
   if (savedGame && savedGame.state) {
+    AppStateKlondike.isDaily = DailyChallenge.isActive("klondike");
     AppStateKlondike.state = savedGame.state;
     AppStateKlondike.moveCount = savedGame.moveCount;
     AppStateKlondike.statsRecorded = !!savedGame.statsRecorded;

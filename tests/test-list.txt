@@ -193,3 +193,5 @@
 20 color-look.js
 15 reversi-sizes.js
 15 puzzle-hints.js
+
+20 daily-more.js

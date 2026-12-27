@@ -35,6 +35,7 @@ function tLr(key) {
 }
 
 function setStatusLr(text) {
+  if (AppStateLr.isDaily && text && !String(text).startsWith("Daily Challenge (")) text = "Daily Challenge (" + DailyChallenge.todayKey() + "). " + text;
   const el = document.getElementById("board-info");
   if (el) I18n.setMsg(el, text || "");
 }
@@ -58,7 +59,8 @@ function initLrApp() {
       I18n.setKey(menuToggle, hidden ? "menu_toggle" : "menu_close");
     });
   }
-  document.getElementById("start-lr-game").addEventListener("click", () => startNewLrGame(levelSel.value));
+  document.getElementById("start-lr-game").addEventListener("click", () => startNewLrGame(levelSel.value, false));
+  document.getElementById("daily-loosen-button").addEventListener("click", () => startNewLrGame("medium", true));
   document.getElementById("lr-left").addEventListener("click", () => turnLr(-1));
   document.getElementById("lr-right").addEventListener("click", () => turnLr(1));
   document.getElementById("lr-undo").addEventListener("click", undoLr);
@@ -68,6 +70,7 @@ function initLrApp() {
   }
   const saved = typeof GameStorage !== "undefined" ? GameStorage.load(LR_SAVE_KEY) : null;
   if (saved && saved.puzzle && Array.isArray(saved.puzzle.cells) && saved.state && Array.isArray(saved.state.gaps) && saved.state.gaps.length === saved.puzzle.cells.length) {
+    AppStateLr.isDaily = DailyChallenge.isActive("loosen");
     AppStateLr.puzzle = saved.puzzle;
     AppStateLr.state = saved.state;
     AppStateLr.history = saved.history || [];
@@ -88,8 +91,10 @@ function showBoardLr() {
   renderLr();
 }
 
-function startNewLrGame(level) {
-  const p = LoosenCore.generatePuzzle(level);
+function startNewLrGame(level, isDaily) {
+  AppStateLr.isDaily = !!isDaily;
+  DailyChallenge.markActive("loosen", !!isDaily);
+  const p = LoosenCore.generatePuzzle(level, isDaily ? DailyChallenge.makeTodaysRng("loosen") : undefined);
   AppStateLr.puzzle = p;
   AppStateLr.state = LoosenCore.startState(p);
   AppStateLr.history = [];

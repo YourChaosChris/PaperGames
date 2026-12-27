@@ -54,6 +54,7 @@ function colorNameZahlenschritt(color) {
 }
 
 function setStatusZahlenschritt(elementId, text) {
+  if (AppStateZahlenschritt.isDaily && text && !String(text).startsWith("Daily Challenge (")) text = "Daily Challenge (" + DailyChallenge.todayKey() + "). " + text;
   if (AppStateZahlenschritt.mode === "offline-ai" && text && /status|info/i.test(String(elementId))) {
     text = UiStatus.rewrite(text, AppStateZahlenschritt);
   }
@@ -143,12 +144,14 @@ function initZahlenschrittApp() {
     return levelInline ? parseInt(levelInline.value, 10) || 2 : 2;
   }
 
-  function startNewGameZahlenschritt(mode) {
+  function startNewGameZahlenschritt(mode, isDaily) {
+    AppStateZahlenschritt.isDaily = !!isDaily;
+  DailyChallenge.markActive("zahlenschritt", !!isDaily);
     const level = currentLevel();
     AppStateZahlenschritt.mode = mode;
     AppStateZahlenschritt.aiLevel = level;
     AppStateZahlenschritt.humanColor = "b";
-    setStateZahlenschritt(ZahlenschrittCore.createInitialState(level));
+    setStateZahlenschritt(ZahlenschrittCore.createInitialState(level, isDaily ? DailyChallenge.makeTodaysRng("zahlenschritt") : undefined));
     setGameResultZahlenschritt("");
     showBoardSectionZahlenschritt();
     updateZahlenschrittBoard();
@@ -163,7 +166,7 @@ function initZahlenschrittApp() {
   modeOffline.addEventListener("click", () => {
     pendingMode = "offline";
     setActiveModeButton("offline");
-    startNewGameZahlenschritt("offline");
+    startNewGameZahlenschritt("offline", false);
   });
 
   modeOfflineAi.addEventListener("click", () => {
@@ -172,10 +175,11 @@ function initZahlenschrittApp() {
     setStatusZahlenschritt("board-info", "");
   });
 
+  document.getElementById("daily-zahlenschritt-button").addEventListener("click", () => startNewGameZahlenschritt("offline", true));
   startGameBtn.addEventListener("click", () => {
     const mode = pendingMode;
     setActiveModeButton(mode);
-    startNewGameZahlenschritt(mode);
+    startNewGameZahlenschritt(mode, false);
     const levelNames = { 1: "Easy", 2: "Medium", 3: "Hard" };
     if (mode === "offline-ai") {
       setStatusZahlenschritt("offline-zahlenschritt-status", "You play Black, computer level: " + (levelNames[currentLevel()] || currentLevel()) + ".");
@@ -187,6 +191,7 @@ function initZahlenschrittApp() {
 
   const saved = typeof GameStorage !== "undefined" ? GameStorage.load(ZAHLENSCHRITT_SAVE_KEY) : null;
   if (saved && isZahlenschrittState(saved.state) && !saved.state.result) {
+    AppStateZahlenschritt.isDaily = DailyChallenge.isActive("zahlenschritt");
     AppStateZahlenschritt.mode = saved.mode === "offline-ai" ? "offline-ai" : "offline";
     pendingMode = AppStateZahlenschritt.mode;
     AppStateZahlenschritt.aiLevel = ZahlenschrittCore.LEVELS[saved.aiLevel] ? saved.aiLevel : saved.state.level;

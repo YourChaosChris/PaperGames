@@ -62,6 +62,7 @@ function clearSavedSpiderGame() {
 }
 
 function setStatusSpider(elementId, text) {
+  if (AppStateSpider.isDaily && text && !String(text).startsWith("Daily Challenge (")) text = "Daily Challenge (" + DailyChallenge.todayKey() + "). " + text;
   const el = document.getElementById(elementId);
   if (el) I18n.setMsg(el, text || "");
 }
@@ -121,8 +122,10 @@ function initSpiderApp() {
     });
   }
 
-  function startNewGameSpider(suitCount) {
-    AppStateSpider.state = SpiderSolitaireCore.createInitialState(suitCount);
+  function startNewGameSpider(suitCount, isDaily) {
+    AppStateSpider.isDaily = !!isDaily;
+  DailyChallenge.markActive("spidersolitaire", !!isDaily);
+    AppStateSpider.state = SpiderSolitaireCore.createInitialState(suitCount, isDaily ? DailyChallenge.makeTodaysRng("spidersolitaire") : undefined);
     AppStateSpider.selected = null;
     AppStateSpider.gameOver = false;
     AppStateSpider.statsRecorded = false;
@@ -136,9 +139,10 @@ function initSpiderApp() {
     setStatusSpider("board-info", t18nSpider("spidersolitaire_hint_default"));
   }
 
+  document.getElementById("daily-spidersolitaire-button").addEventListener("click", () => startNewGameSpider(2, true));
   startGameBtn.addEventListener("click", () => {
     const suitCount = levelInline ? parseInt(levelInline.value, 10) : 2;
-    startNewGameSpider(suitCount);
+    startNewGameSpider(suitCount, false);
   });
 
   if (typeof I18n !== "undefined") {
@@ -149,6 +153,7 @@ function initSpiderApp() {
 
   const savedGame = typeof GameStorage !== "undefined" ? GameStorage.load(SPIDER_SAVE_KEY) : null;
   if (savedGame && savedGame.state) {
+    AppStateSpider.isDaily = DailyChallenge.isActive("spidersolitaire");
     AppStateSpider.state = savedGame.state;
     AppStateSpider.moveCount = savedGame.moveCount;
     AppStateSpider.statsRecorded = !!savedGame.statsRecorded;

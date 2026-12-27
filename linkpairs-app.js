@@ -52,6 +52,7 @@ function linkPairsSymbolName(k) {
 /*** Status and save ***/
 
 function setStatusLinkPairs(text) {
+  if (AppStateLinkPairs.isDaily && text && !String(text).startsWith("Daily Challenge (")) text = "Daily Challenge (" + DailyChallenge.todayKey() + "). " + text;
   const el = document.getElementById("board-info");
   if (el) I18n.setMsg(el, text || "");
 }
@@ -130,7 +131,8 @@ function initLinkPairsApp() {
       try { localStorage.setItem(LINKPAIRS_SOURCE_KEY, sourceSelect.value === "random" ? "random" : "stored"); } catch (e) { /* not kept */ }
     });
   }
-  document.getElementById("start-linkpairs-game").addEventListener("click", () => startNewLinkPairs(levelSelect.value));
+  document.getElementById("start-linkpairs-game").addEventListener("click", () => startNewLinkPairs(levelSelect.value, false));
+  document.getElementById("daily-linkpairs-button").addEventListener("click", () => startNewLinkPairs("medium", true));
   document.getElementById("linkpairs-undo").addEventListener("click", undoLinkPairs);
   document.getElementById("hint-btn").addEventListener("click", hintLinkPairs);
   wireLinkPairsBoard();
@@ -151,6 +153,7 @@ function initLinkPairsApp() {
   // Task 198: a puzzle made on the device is saved as its text.
   let savedText = null;
   if (saved && LinkPairsCore.LEVELS[saved.level] && typeof saved.text === "string") {
+    AppStateLinkPairs.isDaily = DailyChallenge.isActive("linkpairs");
     try { if (LinkPairsCore.decode(saved.level, saved.text)) savedText = saved.text; } catch (e) { savedText = null; }
   }
   if (saved && LinkPairsCore.LEVELS[saved.level] && (savedText || (LinkPairsPuzzles[saved.level] && LinkPairsPuzzles[saved.level][saved.index]))) {
@@ -172,15 +175,17 @@ function initLinkPairsApp() {
   }
 }
 
-function startNewLinkPairs(level) {
+function startNewLinkPairs(level, isDaily) {
+  AppStateLinkPairs.isDaily = !!isDaily;
+  DailyChallenge.markActive("linkpairs", !!isDaily);
   const s = AppStateLinkPairs;
   s.level = LinkPairsCore.LEVELS[level] ? level : "easy";
   // Task 211: the collection (300 fixed puzzles per level) or, by choice,
   // a new puzzle with exactly one solution made on the device (task 198,
   // a few milliseconds). If making one fails, a stored one.
   let made = null;
-  if (linkPairsSource() === "random") {
-    try { made = LinkPairsCore.generatePuzzle(s.level); } catch (e) { made = null; }
+  if (isDaily || linkPairsSource() === "random") {
+    try { made = LinkPairsCore.generatePuzzle(s.level, isDaily ? DailyChallenge.makeTodaysRng("linkpairs") : undefined); } catch (e) { made = null; }
   }
   if (made) {
     s.index = -1;
@@ -188,7 +193,7 @@ function startNewLinkPairs(level) {
     s.puzzle = LinkPairsCore.decode(s.level, s.text);
   } else {
     s.text = null;
-    s.index = pickLinkPairsPuzzle(s.level);
+    s.index = isDaily ? Math.floor(DailyChallenge.makeTodaysRng("linkpairs")() * LinkPairsPuzzles[s.level].length) : pickLinkPairsPuzzle(s.level);
     s.puzzle = LinkPairsCore.decode(s.level, LinkPairsPuzzles[s.level][s.index]);
   }
   s.lines = s.puzzle.ends.map(() => []);

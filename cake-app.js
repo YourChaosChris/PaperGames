@@ -116,9 +116,9 @@ function renderCakeStatus() {
   if (!s) { el.textContent = ""; return; }
   const vars = s.vars ? Object.assign({}, s.vars) : null;
   if (vars && vars.thing !== undefined) vars.THING = CakeCore.thingName(AppStateCake.puzzle, vars.thing, tCake);
-  let text = tCake(s.key, vars);
+  let text = (AppStateCake.isDaily ? "Daily Challenge (" + DailyChallenge.todayKey() + "). " : "") + tCake(s.key, vars);
   if (s.reason && vars && vars.thing !== undefined) text += " " + cakeReasonText(vars.thing, s.reason);
-  el.textContent = text;
+  I18n.setMsg(el, text);
 }
 
 function cakeWinText() {
@@ -157,8 +157,9 @@ function initCakeApp() {
   }
 
   document.getElementById("start-cake-game").addEventListener("click", () => {
-    startNewCakeGame(levelInline ? levelInline.value : "easy");
+    startNewCakeGame(levelInline ? levelInline.value : "easy", false);
   });
+  document.getElementById("daily-cake-button").addEventListener("click", () => startNewCakeGame("medium", true));
   const hintBtn = document.getElementById("hint-btn");
   if (hintBtn) hintBtn.addEventListener("click", hintCake);
 
@@ -180,6 +181,7 @@ function initCakeApp() {
     if (levelInline) levelInline.value = lv;
     startNewCakeGame(lv);
   } else if (saved && saved.puzzle && saved.puzzle.solution) {
+    AppStateCake.isDaily = DailyChallenge.isActive("cake");
     AppStateCake.level = saved.level || "easy";
     AppStateCake.puzzle = saved.puzzle;
     AppStateCake.placed = saved.placed || saved.puzzle.solution.map(() => -1);
@@ -202,8 +204,10 @@ function savedCakePuzzleValid(p) {
   return CakeCore.isCurrent(p);
 }
 
-function startNewCakeGame(level) {
-  const puzzle = CakeCore.generatePuzzle(level);
+function startNewCakeGame(level, isDaily) {
+  AppStateCake.isDaily = !!isDaily;
+  DailyChallenge.markActive("cake", !!isDaily);
+  const puzzle = CakeCore.generatePuzzle(level, isDaily ? DailyChallenge.makeTodaysRng("cake") : undefined);
   if (!puzzle) return;
   const motif = loadCakeMotif();
   if (motif !== "animals") puzzle.motif = motif;

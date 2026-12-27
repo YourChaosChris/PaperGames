@@ -69,6 +69,7 @@ function recordPyramidStats(outcome) {
 }
 
 function setStatusPyramid(elementId, text) {
+  if (AppStatePyramid.isDaily && text && !String(text).startsWith("Daily Challenge (")) text = "Daily Challenge (" + DailyChallenge.todayKey() + "). " + text;
   const el = document.getElementById(elementId);
   if (el) I18n.setMsg(el, text || "");
 }
@@ -126,8 +127,10 @@ function initPyramidApp() {
     });
   }
 
-  function startNewGamePyramid() {
-    AppStatePyramid.state = PyramidSolitaireCore.createInitialState();
+  function startNewGamePyramid(isDaily) {
+    AppStatePyramid.isDaily = !!isDaily;
+  DailyChallenge.markActive("pyramidsolitaire", !!isDaily);
+    AppStatePyramid.state = PyramidSolitaireCore.createInitialState(isDaily ? DailyChallenge.makeTodaysRng("pyramidsolitaire") : undefined);
     AppStatePyramid.selected = null;
     AppStatePyramid.gameOver = false;
     AppStatePyramid.moveCount = 0;
@@ -140,7 +143,8 @@ function initPyramidApp() {
     setStatusPyramid("board-info", t18nPyramid("pyramidsolitaire_hint_default"));
   }
 
-  startGameBtn.addEventListener("click", startNewGamePyramid);
+  startGameBtn.addEventListener("click", () => startNewGamePyramid(false));
+  document.getElementById("daily-pyramidsolitaire-button").addEventListener("click", () => startNewGamePyramid(true));
 
   if (typeof I18n !== "undefined") {
     I18n.onChange(() => {
@@ -150,6 +154,7 @@ function initPyramidApp() {
 
   const savedGame = typeof GameStorage !== "undefined" ? GameStorage.load(PYRAMIDSOLITAIRE_SAVE_KEY) : null;
   if (savedGame && savedGame.state) {
+    AppStatePyramid.isDaily = DailyChallenge.isActive("pyramidsolitaire");
     AppStatePyramid.state = savedGame.state;
     AppStatePyramid.moveCount = savedGame.moveCount;
     AppStatePyramid.selected = null;

@@ -20,7 +20,11 @@ const AppStateTp = {
   recorded: false
 };
 
-function setStatusTp(text) { const el = document.getElementById("board-info"); if (el) I18n.setMsg(el, text || ""); }
+function setStatusTp(text) {
+  if (AppStateTp.isDaily && text && !String(text).startsWith("Daily Challenge (")) text = "Daily Challenge (" + DailyChallenge.todayKey() + "). " + text;
+  const el = document.getElementById("board-info");
+  if (el) I18n.setMsg(el, text || "");
+}
 function setResultTp(text) {
   const el = document.getElementById("game-result");
   if (el) I18n.setMsg(el, text || "");
@@ -46,13 +50,15 @@ function initTenPairsApp() {
   const syncLevel = () => { levelSel.disabled = startSel.value === "classic"; };
   startSel.addEventListener("change", syncLevel);
   syncLevel();
-  document.getElementById("start-tp-game").addEventListener("click", () => startGameTp(startSel.value, parseInt(levelSel.value, 10)));
+  document.getElementById("start-tp-game").addEventListener("click", () => startGameTp(startSel.value, parseInt(levelSel.value, 10), false));
+  document.getElementById("daily-tenpairs-button").addEventListener("click", () => startGameTp("random", 2, true));
   document.getElementById("tp-add").addEventListener("click", onAddTp);
   document.getElementById("tp-undo").addEventListener("click", onUndoTp);
   document.getElementById("tp-hint").addEventListener("click", onHintTp);
   if (typeof I18n !== "undefined" && typeof I18n.onChange === "function") I18n.onChange(() => { if (AppStateTp.state) renderTp(); });
   const saved = typeof GameStorage !== "undefined" ? GameStorage.load(TENPAIRS_SAVE_KEY) : null;
   if (saved && saved.state && Array.isArray(saved.state.cells)) {
+    AppStateTp.isDaily = DailyChallenge.isActive("tenpairs");
     Object.assign(AppStateTp, { state: saved.state, history: saved.history || [], hinted: !!saved.hinted, recorded: !!saved.recorded, selected: -1, hint: null });
     showBoardTp();
     afterChangeTp("");
@@ -68,8 +74,10 @@ function showBoardTp() {
   if (menuToggle) I18n.setKey(menuToggle, "menu_toggle");
 }
 
-function startGameTp(mode, level) {
-  AppStateTp.state = TenPairsCore.newGame(mode, level);
+function startGameTp(mode, level, isDaily) {
+  AppStateTp.isDaily = !!isDaily;
+  DailyChallenge.markActive("tenpairs", !!isDaily);
+  AppStateTp.state = TenPairsCore.newGame(mode, level, isDaily ? DailyChallenge.makeTodaysRng("tenpairs") : undefined);
   Object.assign(AppStateTp, { history: [], selected: -1, hint: null, hinted: false, recorded: false });
   setResultTp("");
   showBoardTp();

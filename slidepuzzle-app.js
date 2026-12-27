@@ -33,9 +33,11 @@ function validStateSP(s) {
     SlidePuzzleCore.isSolvable(s.tiles, s.size);
 }
 
-function startSP() {
-  const size = parseInt(document.getElementById("sp-size").value, 10) || 3;
-  AppStateSP.state = SlidePuzzleCore.newGame(size);
+function startSP(isDaily) {
+  AppStateSP.isDaily = !!isDaily;
+  DailyChallenge.markActive("slidepuzzle", !!isDaily);
+  const size = isDaily ? 3 : (parseInt(document.getElementById("sp-size").value, 10) || 3);
+  AppStateSP.state = SlidePuzzleCore.newGame(size, isDaily ? DailyChallenge.makeTodaysRng("slidepuzzle") : undefined);
   AppStateSP.hint = -1;
   AppStateSP.hints = 0;
   setResultSP("");
@@ -53,13 +55,14 @@ function showBoardSP() {
 }
 
 function setStatusSP(text) {
+  if (AppStateSP.isDaily && text && !String(text).startsWith("Daily Challenge (")) text = "Daily Challenge (" + DailyChallenge.todayKey() + "). " + text;
   const el = document.getElementById("board-info");
-  if (el) { el.removeAttribute("data-i18n"); el.textContent = text || ""; }
+  if (el) { el.removeAttribute("data-i18n"); I18n.setMsg(el, text || ""); }
 }
 
 function setResultSP(text) {
   const el = document.getElementById("game-result");
-  if (el) { el.removeAttribute("data-i18n"); el.textContent = text || ""; }
+  if (el) { el.removeAttribute("data-i18n"); I18n.setMsg(el, text || ""); }
 }
 
 function tapSP(index) {
@@ -140,12 +143,14 @@ function initSlidePuzzleApp() {
       I18n.setKey(toggle, hidden ? "menu_toggle" : "menu_close");
     });
   }
-  document.getElementById("start-sp-puzzle").addEventListener("click", startSP);
+  document.getElementById("start-sp-puzzle").addEventListener("click", () => startSP(false));
+  document.getElementById("daily-slidepuzzle-button").addEventListener("click", () => startSP(true));
   document.getElementById("hint-btn").addEventListener("click", hintSP);
   if (window.I18n && typeof I18n.onChange === "function") I18n.onChange(() => { if (AppStateSP.state) renderSP(); });
   window.addEventListener("resize", () => { if (AppStateSP.state) renderSP(); });
   const saved = typeof GameStorage !== "undefined" ? GameStorage.load(SLIDEPUZZLE_SAVE_KEY) : null;
   if (saved && validStateSP(saved.state)) {
+    AppStateSP.isDaily = DailyChallenge.isActive("slidepuzzle");
     AppStateSP.state = saved.state;
     AppStateSP.hints = saved.hints || 0;
     document.getElementById("sp-size").value = String(saved.state.size);

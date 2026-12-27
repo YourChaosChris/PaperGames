@@ -27,6 +27,7 @@ function tMc(key) {
 }
 
 function setStatusMc(text) {
+  if (AppStateMc.isDaily && text && !String(text).startsWith("Daily Challenge (")) text = "Daily Challenge (" + DailyChallenge.todayKey() + "). " + text;
   const el = document.getElementById("board-info");
   if (el) I18n.setMsg(el, text || "");
 }
@@ -76,13 +77,15 @@ function initMcApp() {
       I18n.setKey(menuToggle, hidden ? "menu_toggle" : "menu_close");
     });
   }
-  document.getElementById("start-mc-game").addEventListener("click", () => startNewMcGame(levelSelect ? levelSelect.value : "easy"));
+  document.getElementById("start-mc-game").addEventListener("click", () => startNewMcGame(levelSelect ? levelSelect.value : "easy", false));
+  document.getElementById("daily-rechengitter-button").addEventListener("click", () => startNewMcGame("medium", true));
   document.getElementById("mc-hint").addEventListener("click", hintMc);
   if (typeof I18n !== "undefined" && typeof I18n.onChange === "function") {
     I18n.onChange(() => { if (AppStateMc.puzzle) renderMc(); });
   }
   const saved = typeof GameStorage !== "undefined" ? GameStorage.load(MC_SAVE_KEY) : null;
   if (saved && saved.puzzle && saved.puzzle.solution) {
+    AppStateMc.isDaily = DailyChallenge.isActive("rechengitter");
     AppStateMc.level = saved.level || "easy";
     AppStateMc.puzzle = saved.puzzle;
     AppStateMc.entries = saved.entries || [0, 0, 0, 0, 0, 0, 0, 0, 0];
@@ -104,8 +107,10 @@ function showBoardMc() {
   renderMc();
 }
 
-function startNewMcGame(level) {
-  const p = MathCrossCore.generatePuzzle(level);
+function startNewMcGame(level, isDaily) {
+  AppStateMc.isDaily = !!isDaily;
+  DailyChallenge.markActive("rechengitter", !!isDaily);
+  const p = MathCrossCore.generatePuzzle(level, isDaily ? DailyChallenge.makeTodaysRng("rechengitter") : undefined);
   if (!p) return;
   AppStateMc.level = level;
   AppStateMc.puzzle = p;

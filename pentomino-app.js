@@ -26,6 +26,7 @@ function tPt(key) {
 }
 
 function setStatusPt(text) {
+  if (AppStatePt.isDaily && text && !String(text).startsWith("Daily Challenge (")) text = "Daily Challenge (" + DailyChallenge.todayKey() + "). " + text;
   const el = document.getElementById("board-info");
   if (el) I18n.setMsg(el, text || "");
 }
@@ -130,10 +131,11 @@ function initPtApp() {
   levelSel.addEventListener("change", updateSize);
   updateSize();
   document.getElementById("start-pt-game").addEventListener("click", () => {
-    startNewPtGame(modeSel.value, levelSel.value, sizeSel ? sizeSel.value : null, numberInput ? numberInput.value : "");
+    startNewPtGame(modeSel.value, levelSel.value, sizeSel ? sizeSel.value : null, numberInput ? numberInput.value : "", false);
     // An empty field means "a random number" next time too.
     if (numberInput) numberInput.value = "";
   });
+  document.getElementById("daily-pentomino-button").addEventListener("click", () => startNewPtGame("free", "medium", "8x5", "", true));
   document.getElementById("pt-rotate").addEventListener("click", () => turnPt(1, false));
   document.getElementById("pt-mirror").addEventListener("click", () => turnPt(0, true));
   document.getElementById("pt-hint").addEventListener("click", hintPt);
@@ -142,6 +144,7 @@ function initPtApp() {
   }
   const saved = typeof GameStorage !== "undefined" ? GameStorage.load(PT_SAVE_KEY) : null;
   if (saved && saved.puzzle && saved.puzzle.rows) {
+    AppStatePt.isDaily = DailyChallenge.isActive("pentomino");
     AppStatePt.puzzle = saved.puzzle;
     AppStatePt.placements = saved.placements || [];
     AppStatePt.hinted = !!saved.hinted;
@@ -163,8 +166,10 @@ function showBoardPt() {
   renderPt();
 }
 
-function startNewPtGame(mode, level, size, number) {
-  const p = PentominoCore.generatePuzzle(mode, level, { size: size, number: number });
+function startNewPtGame(mode, level, size, number, isDaily) {
+  AppStatePt.isDaily = !!isDaily;
+  DailyChallenge.markActive("pentomino", !!isDaily);
+  const p = PentominoCore.generatePuzzle(mode, level, { size: size, number: number }, isDaily ? DailyChallenge.makeTodaysRng("pentomino") : undefined);
   if (!p) return;
   AppStatePt.puzzle = p;
   AppStatePt.placements = [];

@@ -24,6 +24,7 @@ function tRg(key) {
 }
 
 function setStatusRg(text) {
+  if (AppStateRg.isDaily && text && !String(text).startsWith("Daily Challenge (")) text = "Daily Challenge (" + DailyChallenge.todayKey() + "). " + text;
   const el = document.getElementById("board-info");
   if (el) I18n.setMsg(el, text || "");
 }
@@ -47,7 +48,8 @@ function initRgApp() {
       I18n.setKey(menuToggle, hidden ? "menu_toggle" : "menu_close");
     });
   }
-  document.getElementById("start-rg-game").addEventListener("click", () => startNewRgGame(levelSel.value));
+  document.getElementById("start-rg-game").addEventListener("click", () => startNewRgGame(levelSel.value, false));
+  document.getElementById("daily-rings-button").addEventListener("click", () => startNewRgGame("medium", true));
   document.getElementById("rg-undo").addEventListener("click", undoRg);
   document.getElementById("rg-hint").addEventListener("click", hintRg);
   if (typeof I18n !== "undefined" && typeof I18n.onChange === "function") {
@@ -55,6 +57,7 @@ function initRgApp() {
   }
   const saved = typeof GameStorage !== "undefined" ? GameStorage.load(RG_SAVE_KEY) : null;
   if (saved && saved.puzzle && saved.puzzle.rings && Array.isArray(saved.offsets) && saved.offsets.length === saved.puzzle.rings.length) {
+    AppStateRg.isDaily = DailyChallenge.isActive("rings");
     AppStateRg.puzzle = saved.puzzle;
     AppStateRg.offsets = saved.offsets;
     AppStateRg.history = saved.history || [];
@@ -75,8 +78,10 @@ function showBoardRg() {
   renderRg();
 }
 
-function startNewRgGame(level) {
-  const p = RingsCore.generatePuzzle(level);
+function startNewRgGame(level, isDaily) {
+  AppStateRg.isDaily = !!isDaily;
+  DailyChallenge.markActive("rings", !!isDaily);
+  const p = RingsCore.generatePuzzle(level, isDaily ? DailyChallenge.makeTodaysRng("rings") : undefined);
   AppStateRg.puzzle = p;
   AppStateRg.offsets = p.start.slice();
   AppStateRg.history = [];

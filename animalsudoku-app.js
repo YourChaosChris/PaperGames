@@ -58,6 +58,7 @@ function animalSvg(v, cls) {
 }
 
 function setStatusAnimalSudoku(text) {
+  if (AppStateAnimalSudoku.isDaily && text && !String(text).startsWith("Daily Challenge (")) text = "Daily Challenge (" + DailyChallenge.todayKey() + "). " + text;
   const el = document.getElementById("board-info");
   if (el) I18n.setMsg(el, text || "");
 }
@@ -84,14 +85,16 @@ function initAnimalSudokuApp() {
     });
   }
   document.getElementById("start-animalsudoku-game").addEventListener("click", () => {
-    startNewAnimalSudoku(parseInt(sizeSelect.value, 10) === 6 ? 6 : 4, levelSelect.value);
+    startNewAnimalSudoku(parseInt(sizeSelect.value, 10) === 6 ? 6 : 4, levelSelect.value, false);
   });
+  document.getElementById("daily-animalsudoku-button").addEventListener("click", () => startNewAnimalSudoku(4, "medium", true));
   const hintBtn = document.getElementById("hint-btn");
   if (hintBtn) hintBtn.addEventListener("click", hintAnimalSudoku);
   if (window.I18n && typeof I18n.onChange === "function") I18n.onChange(renderAnimalSudokuPalette);
 
   const saved = typeof GameStorage !== "undefined" ? GameStorage.load(ANIMALSUDOKU_SAVE_KEY) : null;
   if (saved && Array.isArray(saved.grid) && Array.isArray(saved.puzzle) && (saved.size === 4 || saved.size === 6)) {
+    AppStateAnimalSudoku.isDaily = DailyChallenge.isActive("animalsudoku");
     const s = AppStateAnimalSudoku;
     s.size = saved.size;
     s.level = saved.level || "easy";
@@ -109,8 +112,10 @@ function initAnimalSudokuApp() {
   }
 }
 
-function startNewAnimalSudoku(size, level) {
-  const p = AnimalSudokuCore.generatePuzzle(size, level);
+function startNewAnimalSudoku(size, level, isDaily) {
+  AppStateAnimalSudoku.isDaily = !!isDaily;
+  DailyChallenge.markActive("animalsudoku", !!isDaily);
+  const p = AnimalSudokuCore.generatePuzzle(size, level, isDaily ? DailyChallenge.makeTodaysRng("animalsudoku") : undefined);
   const s = AppStateAnimalSudoku;
   s.size = p.n;
   s.level = level;

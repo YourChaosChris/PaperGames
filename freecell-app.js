@@ -54,6 +54,7 @@ function recordFreeCellStats(outcome) {
 }
 
 function setStatusFreeCell(elementId, text) {
+  if (AppStateFreeCell.isDaily && text && !String(text).startsWith("Daily Challenge (")) text = "Daily Challenge (" + DailyChallenge.todayKey() + "). " + text;
   const el = document.getElementById(elementId);
   if (el) I18n.setMsg(el, text || "");
 }
@@ -112,8 +113,10 @@ function initFreeCellApp() {
     });
   }
 
-  function startNewGameFreeCell() {
-    AppStateFreeCell.state = FreeCellCore.createInitialState();
+  function startNewGameFreeCell(isDaily) {
+    AppStateFreeCell.isDaily = !!isDaily;
+  DailyChallenge.markActive("freecell", !!isDaily);
+    AppStateFreeCell.state = FreeCellCore.createInitialState(isDaily ? DailyChallenge.makeTodaysRng("freecell") : undefined);
     AppStateFreeCell.selected = null;
     AppStateFreeCell.gameOver = false;
     AppStateFreeCell.moveCount = 0;
@@ -123,10 +126,11 @@ function initFreeCellApp() {
     buildFreeCellBoardDOM();
     updateFreeCellBoard();
     updateGameLabelsFreeCell();
-    setStatusFreeCell("board-info", "Click a card, then click where to move it.");
+    setStatusFreeCell("board-info", (isDaily ? "Daily Challenge (" + DailyChallenge.todayKey() + "). " : "") + "Click a card, then click where to move it.");
   }
 
-  startGameBtn.addEventListener("click", startNewGameFreeCell);
+  startGameBtn.addEventListener("click", () => startNewGameFreeCell(false));
+  document.getElementById("daily-freecell-button").addEventListener("click", () => startNewGameFreeCell(true));
 
   if (collectBtn) {
     collectBtn.addEventListener("click", () => {
@@ -159,6 +163,7 @@ function initFreeCellApp() {
 
   const savedGame = typeof GameStorage !== "undefined" ? GameStorage.load(FREECELL_SAVE_KEY) : null;
   if (savedGame && savedGame.state) {
+    AppStateFreeCell.isDaily = DailyChallenge.isActive("freecell");
     AppStateFreeCell.state = savedGame.state;
     AppStateFreeCell.moveCount = savedGame.moveCount;
     AppStateFreeCell.selected = null;

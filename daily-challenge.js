@@ -2,7 +2,7 @@
 // Shared "puzzle of the day" helper for the generated puzzle games
 // (Sudoku, Kakuro, Slitherlink, 2048, Nonogram, Killer Sudoku, Calcudoku,
 // No Neighbors, Hashi, Skyscrapers, Minesweeper, Lights Out, Crate
-// Pusher, Bulls and Cows). No server involved: a
+// Pusher, Bulls and Cows, and the card, tile, and other logic games). No server involved: a
 // small seeded PRNG (mulberry32 - deterministic, tiny, public domain)
 // takes the place of Math.random() in each game's own generator, seeded
 // from today's UTC date plus the game's own slug, so every player sees
@@ -55,6 +55,19 @@ const DailyChallenge = (function () {
     return hashString(slug + ":" + todayKey());
   }
 
+  function markActive(slug, active) {
+    try {
+      const key = "einkchess_daily_active_" + slug;
+      if (active) localStorage.setItem(key, todayKey());
+      else localStorage.removeItem(key);
+    } catch (e) { /* storage may be unavailable */ }
+  }
+
+  function isActive(slug) {
+    try { return localStorage.getItem("einkchess_daily_active_" + slug) === todayKey(); }
+    catch (e) { return false; }
+  }
+
   function makeTodaysRng(slug) {
     return mulberry32(seedForToday(slug));
   }
@@ -67,7 +80,7 @@ const DailyChallenge = (function () {
     return Math.floor(rng() * poolLength);
   }
 
-  return { todayKey, seedForToday, makeTodaysRng, nonogramIndexForToday, mulberry32 };
+  return { todayKey, seedForToday, makeTodaysRng, nonogramIndexForToday, markActive, isActive, mulberry32 };
 })();
 
 if (typeof window !== "undefined") {

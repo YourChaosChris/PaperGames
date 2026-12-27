@@ -5,7 +5,7 @@ const { chromium } = require("playwright");
 const BASE = process.env.BASE_URL || process.argv[2] || "http://localhost:8000/";
 const fails = [];
 const check = (name, ok) => { if (!ok) { fails.push(name); console.log("FAIL " + name); } };
-const DAILY = ["sudoku", "kakuro", "slitherlink", "twenty48", "nonogram", "killersudoku", "calcudoku", "noneighbors", "hashi", "skyscrapers", "minesweeper", "lightswitch", "cratepusher", "bullsandcows", "futoshiki", "linienwaechter"];
+const DAILY = ["sudoku", "kakuro", "slitherlink", "twenty48", "nonogram", "killersudoku", "calcudoku", "noneighbors", "hashi", "skyscrapers", "minesweeper", "lightswitch", "cratepusher", "bullsandcows", "futoshiki", "linienwaechter", "freecell", "klondike", "spidersolitaire", "pyramidsolitaire", "mahjong", "cake", "animalsudoku", "shapesort", "linkpairs", "tenpairs", "rechengitter", "pentomino", "glidelanes", "rings", "loosen", "slidepuzzle", "zahlenschritt"];
 
 (async () => {
   const browser = await chromium.launch();
