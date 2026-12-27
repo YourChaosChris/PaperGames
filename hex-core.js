@@ -21,6 +21,8 @@
 // the app's business. Old saved games have no swapRule: off.
 
 const HexCore = (function () {
+  // Task 282: 11 x 11 can be chosen too; every function takes the size from
+  // the board itself.
   const SIZE = 9;
 
   // For cell (r, c): the up-neighbors are (r-1, c) and (r-1, c+1),
@@ -37,28 +39,29 @@ const HexCore = (function () {
     return player === "r" ? "b" : "r";
   }
 
-  function inBounds(r, c) {
-    return r >= 0 && r < SIZE && c >= 0 && c < SIZE;
+  function inBounds(r, c, n = SIZE) {
+    return r >= 0 && r < n && c >= 0 && c < n;
   }
 
-  function neighborsOf(r, c) {
+  function neighborsOf(r, c, n = SIZE) {
     const result = [];
     NEIGHBOR_OFFSETS.forEach(([dr, dc]) => {
       const nr = r + dr, nc = c + dc;
-      if (inBounds(nr, nc)) result.push([nr, nc]);
+      if (inBounds(nr, nc, n)) result.push([nr, nc]);
     });
     return result;
   }
 
-  function createInitialBoard() {
+  function createInitialBoard(size) {
+    const n = size === 11 ? 11 : SIZE;
     const board = [];
-    for (let r = 0; r < SIZE; r++) board.push(new Array(SIZE).fill(null));
+    for (let r = 0; r < n; r++) board.push(new Array(n).fill(null));
     return board;
   }
 
   function createInitialState(opts) {
     return {
-      board: createInitialBoard(),
+      board: createInitialBoard(opts && opts.size),
       currentPlayer: "r",
       gameOver: false,
       winner: null,
@@ -79,9 +82,10 @@ const HexCore = (function () {
   }
 
   function stoneCount(state) {
+    const N = state.board.length;
     let n = 0;
-    for (let r = 0; r < SIZE; r++) {
-      for (let c = 0; c < SIZE; c++) if (state.board[r][c]) n++;
+    for (let r = 0; r < N; r++) {
+      for (let c = 0; c < N; c++) if (state.board[r][c]) n++;
     }
     return n;
   }
@@ -102,9 +106,10 @@ const HexCore = (function () {
   // The computer's fixed swap rule: swap when the first stone lies in
   // the middle half of the board (rows and columns 2 to 6 on 9x9).
   function firstStoneCentral(state) {
-    const lo = Math.floor(SIZE / 4), hi = SIZE - 1 - lo;
-    for (let r = 0; r < SIZE; r++) {
-      for (let c = 0; c < SIZE; c++) {
+    const N = state.board.length;
+    const lo = Math.floor(N / 4), hi = N - 1 - lo;
+    for (let r = 0; r < N; r++) {
+      for (let c = 0; c < N; c++) {
         if (state.board[r][c]) return r >= lo && r <= hi && c >= lo && c <= hi;
       }
     }
@@ -112,9 +117,10 @@ const HexCore = (function () {
   }
 
   function getLegalMoves(state) {
+    const N = state.board.length;
     const moves = [];
-    for (let r = 0; r < SIZE; r++) {
-      for (let c = 0; c < SIZE; c++) {
+    for (let r = 0; r < N; r++) {
+      for (let c = 0; c < N; c++) {
         if (!state.board[r][c]) moves.push([r, c]);
       }
     }
@@ -125,23 +131,24 @@ const HexCore = (function () {
   // edge, following only `player`'s own stones, to see whether any
   // reach the opposite edge.
   function checkWin(board, player) {
-    const visited = new Array(SIZE * SIZE).fill(false);
-    const key = (r, c) => r * SIZE + c;
+    const N = board.length;
+    const visited = new Array(N * N).fill(false);
+    const key = (r, c) => r * N + c;
     const stack = [];
     if (player === "r") {
-      for (let c = 0; c < SIZE; c++) {
+      for (let c = 0; c < N; c++) {
         if (board[0][c] === "r") { stack.push([0, c]); visited[key(0, c)] = true; }
       }
     } else {
-      for (let r = 0; r < SIZE; r++) {
+      for (let r = 0; r < N; r++) {
         if (board[r][0] === "b") { stack.push([r, 0]); visited[key(r, 0)] = true; }
       }
     }
     while (stack.length) {
       const [r, c] = stack.pop();
-      if (player === "r" && r === SIZE - 1) return true;
-      if (player === "b" && c === SIZE - 1) return true;
-      neighborsOf(r, c).forEach(([nr, nc]) => {
+      if (player === "r" && r === N - 1) return true;
+      if (player === "b" && c === N - 1) return true;
+      neighborsOf(r, c, N).forEach(([nr, nc]) => {
         if (visited[key(nr, nc)]) return;
         if (board[nr][nc] !== player) return;
         visited[key(nr, nc)] = true;

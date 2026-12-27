@@ -170,3 +170,6 @@ margin: 0.5rem auto 0;
   font-weight: 700;
   text-align: center;
 }
+
+/* 11 x 11 (task 282): the large board keeps cells of about 36 px. */
+.big-board-enabled .hex-board-wrap[data-size="11"] { min-width: 580px; }

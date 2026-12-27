@@ -25,6 +25,6 @@ Object.assign(STRINGS.pl, {
     hex_history_math_p1: "Hex to ulubiony temat teorii gier i topologii ze względu na klarowny, dowodliwy fakt: gra nigdy nie może zakończyć się remisem - konsekwencja tej samej matematyki, która stoi za twierdzeniem Brouwera o punkcie stałym - co oznacza też, że argument \"kradzieży strategii\" dowodzi, iż pierwszy gracz musi mieć zwycięską strategię, choć nikt nie wie, jaka dokładnie jest ta strategia dla większych plansz.",
     hex_history_math_p2: "Całkowite rozwiązanie Hex staje się dramatycznie trudniejsze wraz ze wzrostem planszy: przeszukiwanie komputerowe w pełni rozwiązało wszystkie plansze do 9x9, a na planszy 10x10 tylko niektóre otwarcia, ale standardowy turniejowy rozmiar 11x11 i większe pozostają nierozwiązane, co czyni Hex wciąż aktualnym celem zarówno dla badań nad AI do gier, jak i dla kombinatorycznej teorii gier.",
     hex_history_version_title: "Ta wersja",
-    hex_history_version_p1: "PaperGames rozgrywa się na planszy 9x9 - rozmiarze, który utrzymuje partie wygodnie krótsze, wciąż dając zarówno strategii łączenia, jak i blokowania prawdziwe pole do popisu."
+    hex_history_version_p1: "PaperGames rozgrywa się na planszy 9x9 - rozmiarze, który utrzymuje partie wygodnie krótsze, wciąż dając zarówno strategii łączenia, jak i blokowania prawdziwe pole do popisu. W ustawieniach można też wybrać planszę 11 × 11."
 });
 I18n.markTextLoaded("pl");

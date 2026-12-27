@@ -25,6 +25,6 @@ Object.assign(STRINGS.en, {
     hex_history_math_p1: "Hex is a favorite subject in game theory and topology because of a clean, provable fact: the game can never end in a draw - a consequence of the same mathematics behind the Brouwer fixed-point theorem - which also means a strategy-stealing argument proves the first player must have a winning strategy, even though nobody knows what that strategy actually is for larger boards.",
     hex_history_math_p2: "Solving Hex completely gets dramatically harder as the board grows: computer search has fully solved every board up to 9x9 and only some openings on 10x10, but the standard 11x11 tournament size and larger remain unsolved, making Hex a continuing target for both game-AI research and combinatorial game theory.",
     hex_history_version_title: "This Version",
-    hex_history_version_p1: "PaperGames plays on a 9x9 board, a size that keeps games comfortably shorter while still giving both the connecting and the blocking strategies real room to matter."
+    hex_history_version_p1: "PaperGames plays on a 9x9 board, a size that keeps games comfortably shorter while still giving both the connecting and the blocking strategies real room to matter. An 11 × 11 board can be chosen in the settings."
 });
 I18n.markTextLoaded("en");

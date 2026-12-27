@@ -195,5 +195,6 @@
 15 puzzle-hints.js
 15 morris-variants.js
 20 checkers-ten.js
+20 hex-size.js
 
 20 daily-more.js

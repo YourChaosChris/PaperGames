@@ -232,9 +232,14 @@ function initHexApp() {
   const swapBtn = document.getElementById("hex-swap-btn");
   if (swapBtn) swapBtn.addEventListener("click", onSwapHex);
 
+  function chosenSizeHex() {
+    const el = document.getElementById("hex-size");
+    return el ? parseInt(el.value, 10) : HexCore.SIZE;
+  }
+
   function startNewGame(mode, humanColor, level) {
     AppStateHex.mode = mode;
-    AppStateHex.state = HexCore.createInitialState({ swapRule: swapRuleEl ? swapRuleEl.checked : true });
+    AppStateHex.state = HexCore.createInitialState({ swapRule: swapRuleEl ? swapRuleEl.checked : true, size: chosenSizeHex() });
     AppStateHex.turn = "r";
     AppStateHex.lastMove = null;
     AppStateHex.humanColor = humanColor;
@@ -311,6 +316,8 @@ function initHexApp() {
   if (savedGame && savedGame.state) {
     AppStateHex.mode = savedGame.mode;
     AppStateHex.state = savedGame.state;
+    const sizeEl = document.getElementById("hex-size");
+    if (sizeEl) sizeEl.value = String(savedGame.state.board.length);
     AppStateHex.turn = savedGame.turn;
     AppStateHex.lastMove = savedGame.lastMove;
     AppStateHex.humanColor = savedGame.humanColor;
@@ -439,30 +446,37 @@ function showBoardSectionHex() {
      JS-enforced non-square aspect ratio computed from the geometry
      below. ***/
 
-const HEX_N = HexCore.SIZE;
 const HEX_UNIT = 100;      // one hex's nominal width/height, in arbitrary units
 const HEX_ROW_STEP = HEX_UNIT * 0.75;
 const HEX_COL_SHIFT = HEX_UNIT * 0.5;
-const HEX_TOTAL_W = HEX_N * HEX_UNIT + (HEX_N - 1) * HEX_COL_SHIFT;
-const HEX_TOTAL_H = HEX_UNIT + (HEX_N - 1) * HEX_ROW_STEP;
-const HEX_ASPECT = HEX_TOTAL_H / HEX_TOTAL_W;
+
+// The board is 9 x 9 or 11 x 11 (task 282).
+function hexGeometry() {
+  const n = AppStateHex.state.board.length;
+  const w = n * HEX_UNIT + (n - 1) * HEX_COL_SHIFT;
+  const h = HEX_UNIT + (n - 1) * HEX_ROW_STEP;
+  return { n: n, w: w, h: h };
+}
 
 function buildHexBoardDOM() {
   const boardEl = document.getElementById("hex-board");
   if (!boardEl) return;
   boardEl.innerHTML = "";
 
-  for (let r = 0; r < HEX_N; r++) {
-    for (let c = 0; c < HEX_N; c++) {
+  const g = hexGeometry();
+  boardEl.dataset.size = g.n;
+  if (boardEl.parentElement) boardEl.parentElement.dataset.size = g.n;
+  for (let r = 0; r < g.n; r++) {
+    for (let c = 0; c < g.n; c++) {
       const cell = document.createElement("button");
       cell.type = "button";
       cell.className = "hex-cell";
       const leftUnits = c * HEX_UNIT + r * HEX_COL_SHIFT;
       const topUnits = r * HEX_ROW_STEP;
-      cell.style.left = (leftUnits / HEX_TOTAL_W * 100) + "%";
-      cell.style.top = (topUnits / HEX_TOTAL_H * 100) + "%";
-      cell.style.width = (HEX_UNIT / HEX_TOTAL_W * 100) + "%";
-      cell.style.height = (HEX_UNIT / HEX_TOTAL_H * 100) + "%";
+      cell.style.left = (leftUnits / g.w * 100) + "%";
+      cell.style.top = (topUnits / g.h * 100) + "%";
+      cell.style.width = (HEX_UNIT / g.w * 100) + "%";
+      cell.style.height = (HEX_UNIT / g.h * 100) + "%";
       cell.dataset.row = r;
       cell.dataset.col = c;
 
@@ -499,7 +513,7 @@ function ensureHexBoardAspectRatio() {
   if (!boardEl) return;
   const rect = boardEl.getBoundingClientRect();
   if (!rect || !rect.width) return;
-  boardEl.style.height = (rect.width * HEX_ASPECT) + "px";
+  boardEl.style.height = (rect.width * (hexGeometry().h / hexGeometry().w)) + "px";
 }
 
 function ensureHexResizeHandler() {

@@ -25,6 +25,6 @@ Object.assign(STRINGS.fr, {
     hex_history_math_p1: "Le Hex est un sujet de prédilection en théorie des jeux et en topologie à cause d'un fait net et démontrable : le jeu ne peut jamais se terminer par une nulle - une conséquence des mêmes mathématiques qui sous-tendent le théorème du point fixe de Brouwer - ce qui implique aussi qu'un argument de « vol de stratégie » prouve que le premier joueur doit posséder une stratégie gagnante, même si personne ne sait quelle est réellement cette stratégie pour les grands plateaux.",
     hex_history_math_p2: "Résoudre le Hex complètement devient nettement plus difficile à mesure que le plateau grandit : la recherche informatique a entièrement résolu tous les plateaux jusqu'à 9x9 et seulement certaines ouvertures en 10x10, mais la taille de tournoi standard de 11x11 et au-delà restent non résolues, ce qui fait du Hex une cible continue à la fois pour la recherche en IA de jeu et pour la théorie des jeux combinatoires.",
     hex_history_version_title: "Cette version",
-    hex_history_version_p1: "PaperGames joue sur un plateau de 9x9, une taille qui garde des parties confortablement plus courtes tout en laissant une vraie place aux stratégies de connexion comme de blocage."
+    hex_history_version_p1: "PaperGames joue sur un plateau de 9x9, une taille qui garde des parties confortablement plus courtes tout en laissant une vraie place aux stratégies de connexion comme de blocage. Un plateau de 11 × 11 peut aussi être choisi dans les réglages."
 });
 I18n.markTextLoaded("fr");

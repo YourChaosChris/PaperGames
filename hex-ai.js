@@ -21,12 +21,12 @@
 
 const HexAi = (function () {
   const INF = 1e9;
-  const N = HexCore.SIZE;
 
   // 0-1 BFS (a deque-based shortest path for edge weights of only 0
   // or 1) from a virtual start node representing `player`'s starting
   // edge to a virtual end node representing their goal edge.
   function shortestConnectDistance(board, player) {
+    const N = board.length;
     const total = N * N;
     const START = total, END = total + 1;
     const dist = new Array(total + 2).fill(INF);
@@ -58,7 +58,7 @@ const HexAi = (function () {
         continue;
       } else {
         const r = Math.floor(u / N), c = u % N;
-        neighbors = HexCore.neighborsOf(r, c);
+        neighbors = HexCore.neighborsOf(r, c, N);
         const onGoalEdge = player === "r" ? r === N - 1 : c === N - 1;
         if (onGoalEdge) {
           if (dist[u] < dist[END]) {
