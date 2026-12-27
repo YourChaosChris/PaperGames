@@ -7,6 +7,7 @@ Object.assign(STRINGS.nl, {
     konane_rules_basics_title: "Het basisidee",
     konane_term_board: "Het bord",
     konane_rules_board: "Een 8x8-bord waarop bij aanvang echt elk van de 64 velden bezet is met een steen - anders dan bij westers dammen, dat alleen de donkere velden gebruikt. Stenen wisselen elkaar strikt af in een schaakbordpatroon: Zwart op de ene kleur veld, Wit op de andere.",
+    konane_rules_sizes: "Je kunt ook een bord van 6 x 6 of 10 x 10 kiezen. De regels blijven gelijk: bij de opening wordt een steen uit een hoek of van een van de vier middelste velden genomen.",
     konane_term_moves: "Zetten",
     konane_rules_moves: "Stenen glijden nooit gewoon. De enige zet in Konane is een sprong: een van je stenen springt over een orthogonaal aangrenzende vijandelijke steen (omhoog, omlaag, links of rechts - nooit diagonaal) naar het lege veld direct daarachter, waarbij de overgesprongen steen wordt geslagen.",
     konane_rules_opening_title: "Het openingsritueel met het verwijderen van stenen",

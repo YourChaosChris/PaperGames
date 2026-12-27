@@ -190,7 +190,8 @@ function initKonaneApp() {
 
   function startNewGame(mode, humanColor, level) {
     AppStateKonane.mode = mode;
-    AppStateKonane.board = KonaneCore.createInitialBoard();
+    const sizeSelect = document.getElementById("konane-size");
+    AppStateKonane.board = KonaneCore.createInitialBoard(sizeSelect ? parseInt(sizeSelect.value, 10) : 8);
     AppStateKonane.turn = "b";
     AppStateKonane.phase = "opening-black";
     AppStateKonane.openingBlackCell = null;
@@ -623,8 +624,11 @@ function buildKonaneBoardDOM() {
   if (!boardEl) return;
   boardEl.innerHTML = "";
 
-  for (let r = 7; r >= 0; r--) {
-    for (let c = 0; c < 8; c++) {
+  const n = AppStateKonane.board.length;
+  boardEl.className = "konane-size-" + n;
+
+  for (let r = n - 1; r >= 0; r--) {
+    for (let c = 0; c < n; c++) {
       const square = document.createElement("button");
       square.type = "button";
       square.className = "square konane-square";
@@ -653,7 +657,7 @@ function ensureKonaneSquareAspectRatio() {
   if (!boardEl) return;
   const rect = boardEl.getBoundingClientRect();
   if (!rect || !rect.width) return;
-  const squareSize = rect.width / 8;
+  const squareSize = rect.width / AppStateKonane.board.length;
   boardEl.querySelectorAll(".konane-square").forEach((sq) => {
     sq.style.height = squareSize + "px";
   });

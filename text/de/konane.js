@@ -7,6 +7,7 @@ Object.assign(STRINGS.de, {
     konane_rules_basics_title: "Die Grundidee",
     konane_term_board: "Das Brett",
     konane_rules_board: "Ein 8x8-Brett, auf dem zu Beginn wirklich jedes der 64 Felder mit einem Stein besetzt ist - anders als beim westlichen Damespiel, das nur die dunklen Felder nutzt. Die Steine wechseln sich strikt im Schachbrettmuster ab: Schwarz auf der einen Feldfarbe, Weiß auf der anderen.",
+    konane_rules_sizes: "Wählbar sind auch Bretter mit 6 x 6 oder 10 x 10 Feldern. Die Regeln bleiben gleich: Zu Beginn wird ein Stein aus einer Ecke oder von einem der vier mittleren Felder genommen.",
     konane_term_moves: "Ziehen",
     konane_rules_moves: "Steine gleiten nie einfach. Der einzige Zug in Konane ist ein Sprung: Ein eigener Stein springt über einen orthogonal benachbarten gegnerischen Stein (auf, ab, links oder rechts - nie diagonal) auf das leere Feld direkt dahinter und schlägt dabei den übersprungenen Stein.",
     konane_rules_opening_title: "Das Eröffnungs-Entfernungsritual",

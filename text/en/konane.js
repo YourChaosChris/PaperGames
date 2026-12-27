@@ -7,6 +7,7 @@ Object.assign(STRINGS.en, {
     konane_rules_basics_title: "The basic idea",
     konane_term_board: "The board",
     konane_rules_board: "An 8x8 board, and every single one of its 64 squares starts filled with a stone - unlike Western checkers, which only uses the dark squares. Stones alternate strictly in a checkerboard pattern: Black on one color of square, White on the other.",
+    konane_rules_sizes: "You can also choose a 6 x 6 or 10 x 10 board. The rules stay the same: the opening removes a stone from a corner or one of the four centre squares.",
     konane_term_moves: "Movement",
     konane_rules_moves: "Stones never simply slide. The only move in Konane is a jump: hop one of your stones over an orthogonally adjacent enemy stone (up, down, left or right - never diagonally) into the empty square immediately beyond it, removing the jumped stone.",
     konane_rules_opening_title: "The opening removal ritual",

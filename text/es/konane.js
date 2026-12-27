@@ -7,6 +7,7 @@ Object.assign(STRINGS.es, {
     konane_rules_basics_title: "La idea básica",
     konane_term_board: "El tablero",
     konane_rules_board: "Un tablero de 8x8 en el que, al empezar, cada una de las 64 casillas está ocupada por una ficha - a diferencia de las damas occidentales, que solo usan las casillas oscuras. Las fichas alternan estrictamente en patrón de tablero de ajedrez: Negras en un color de casilla, Blancas en el otro.",
+    konane_rules_sizes: "También puedes elegir un tablero de 6 x 6 o de 10 x 10. Las reglas no cambian: al empezar se retira una piedra de una esquina o de una de las cuatro casillas centrales.",
     konane_term_moves: "Movimiento",
     konane_rules_moves: "Las fichas nunca simplemente se deslizan. El único movimiento en Konane es el salto: una de tus fichas salta sobre una ficha enemiga ortogonalmente adyacente (arriba, abajo, izquierda o derecha - nunca en diagonal) hasta la casilla vacía inmediatamente posterior, capturando la ficha saltada.",
     konane_rules_opening_title: "El ritual de apertura por retirada",

@@ -7,6 +7,7 @@ Object.assign(STRINGS.pl, {
     konane_rules_basics_title: "Podstawowa idea",
     konane_term_board: "Plansza",
     konane_rules_board: "Plansza 8x8, na której na początku dosłownie każde z 64 pól jest zajęte przez pionek - inaczej niż w warcabach zachodnich, które używają tylko ciemnych pól. Pionki są ułożone ściśle na przemian jak szachownica: Czarne na jednym kolorze pola, Białe na drugim.",
+    konane_rules_sizes: "Można też wybrać planszę 6 x 6 lub 10 x 10. Zasady się nie zmieniają: na początku usuwa się kamień z rogu albo z jednego z czterech środkowych pól.",
     konane_term_moves: "Ruch",
     konane_rules_moves: "Pionki nigdy po prostu nie przesuwają się. Jedynym ruchem w Konane jest skok: jeden z twoich pionków przeskakuje przez sąsiedni (w linii prostej) pionek przeciwnika (w górę, w dół, w lewo lub w prawo - nigdy po skosie) na puste pole tuż za nim, zdejmując przeskoczony pionek.",
     konane_rules_opening_title: "Rytuał otwarcia przez zdjęcie pionków",

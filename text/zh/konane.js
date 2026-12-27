@@ -7,6 +7,7 @@ Object.assign(STRINGS.zh, {
     konane_rules_basics_title: "基本理念",
     konane_term_board: "棋盘",
     konane_rules_board: "一个8x8的棋盘,开局时64个格子无一例外全部摆有棋子——这与西方跳棋只使用深色格子不同。棋子严格按棋盘格图案交替排列:黑方占一种颜色的格子,白方占另一种。",
+    konane_rules_sizes: "也可以选择 6 x 6 或 10 x 10 的棋盘。规则不变：开局时从角上或中央四格之一取走一枚棋子。",
     konane_term_moves: "走法",
     konane_rules_moves: "棋子从不做简单的滑动。科纳内棋中唯一的走法是跳吃:让己方一枚棋子越过与之直线相邻(上、下、左或右——绝不是斜向)的敌方棋子,落在其后紧邻的空格上,并吃掉被越过的棋子。",
     konane_rules_opening_title: "开局的移除仪式",

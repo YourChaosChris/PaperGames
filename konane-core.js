@@ -1,6 +1,7 @@
 // konane-core.js
 // Dependency-free rules engine for Konane (Hawaiian checkers / "pebble
-// hopping"), played on an 8x8 board. Mirrors the separation of concerns in
+// hopping"), played on an 8x8 board (also 6x6 and 10x10, the size is the
+// board's length). Mirrors the separation of concerns in
 // checkers-core.js/fanorona-core.js: rules only, no DOM/UI.
 //
 // Board representation: 8x8 array of rows, each cell is one of
@@ -44,17 +45,21 @@ const KonaneCore = (function () {
   // is also, unmodified, the set adjacentRemovalOptions draws its search
   // from (White's own set of legal replies is computed from whichever one
   // Black actually picked, not from this list directly).
-  const CORNER_CELLS = [[0, 0], [0, SIZE - 1], [SIZE - 1, 0], [SIZE - 1, SIZE - 1]];
-  const CENTER_CELLS = [[3, 3], [3, 4], [4, 3], [4, 4]];
+  // Corners and the four center-most squares of a board of this size.
+  function openingCells(n) {
+    const m = n / 2;
+    return [[0, 0], [0, n - 1], [n - 1, 0], [n - 1, n - 1], [m - 1, m - 1], [m - 1, m], [m, m - 1], [m, m]];
+  }
 
   // Orthogonal only - the key difference from checkers' diagonal jumps.
   const DIRS = [[1, 0], [-1, 0], [0, 1], [0, -1]];
 
-  function createInitialBoard() {
+  function createInitialBoard(size) {
+    const n = size || SIZE;
     const board = [];
-    for (let r = 0; r < SIZE; r++) {
+    for (let r = 0; r < n; r++) {
       const row = [];
-      for (let c = 0; c < SIZE; c++) {
+      for (let c = 0; c < n; c++) {
         row.push((r + c) % 2 === 0 ? "b" : "w");
       }
       board.push(row);
@@ -66,8 +71,8 @@ const KonaneCore = (function () {
     return board.map((row) => row.slice());
   }
 
-  function inBounds(r, c) {
-    return r >= 0 && r < SIZE && c >= 0 && c < SIZE;
+  function inBounds(r, c, n) {
+    return r >= 0 && r < (n || SIZE) && c >= 0 && c < (n || SIZE);
   }
 
   function otherColor(color) {
@@ -76,8 +81,8 @@ const KonaneCore = (function () {
 
   function countPieces(board, color) {
     let n = 0;
-    for (let r = 0; r < SIZE; r++) {
-      for (let c = 0; c < SIZE; c++) {
+    for (let r = 0; r < board.length; r++) {
+      for (let c = 0; c < board.length; c++) {
         if (board[r][c] === color) n++;
       }
     }
@@ -93,7 +98,7 @@ const KonaneCore = (function () {
   // Every one of Black's own stones sitting on a corner or center-most
   // square - Black's choice of which one to remove first.
   function openingRemovalOptions(board, color) {
-    const candidates = CORNER_CELLS.concat(CENTER_CELLS);
+    const candidates = openingCells(board.length);
     return candidates.filter(([r, c]) => board[r][c] === color);
   }
 
@@ -104,7 +109,7 @@ const KonaneCore = (function () {
     const options = [];
     DIRS.forEach(([dr, dc]) => {
       const nr = r + dr, nc = c + dc;
-      if (inBounds(nr, nc) && board[nr][nc] === color) options.push([nr, nc]);
+      if (inBounds(nr, nc, board.length) && board[nr][nc] === color) options.push([nr, nc]);
     });
     return options;
   }
@@ -126,7 +131,7 @@ const KonaneCore = (function () {
     DIRS.forEach(([dr, dc]) => {
       const midR = r + dr, midC = c + dc;
       const landR = r + 2 * dr, landC = c + 2 * dc;
-      if (!inBounds(landR, landC)) return;
+      if (!inBounds(landR, landC, board.length)) return;
       if (board[midR][midC] !== enemy) return;
       if (board[landR][landC] !== null) return;
       results.push({ to: [landR, landC], captured: [midR, midC] });
@@ -141,8 +146,8 @@ const KonaneCore = (function () {
   // has no legal move at all and loses.
   function getLegalMoves(board, color) {
     const moves = [];
-    for (let r = 0; r < SIZE; r++) {
-      for (let c = 0; c < SIZE; c++) {
+    for (let r = 0; r < board.length; r++) {
+      for (let c = 0; c < board.length; c++) {
         if (board[r][c] !== color) continue;
         getChainContinuations(board, r, c, color).forEach((opt) => {
           moves.push({ from: [r, c], to: opt.to, captured: [opt.captured] });
@@ -221,8 +226,6 @@ const KonaneCore = (function () {
 
   return {
     SIZE,
-    CORNER_CELLS,
-    CENTER_CELLS,
     DIRS,
     createInitialBoard,
     cloneBoard,

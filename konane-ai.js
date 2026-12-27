@@ -48,20 +48,20 @@ const KonaneAi = (function () {
   // more potential jump directions available over the course of the
   // game, which is the closest Konane analogue to checkers' advancement
   // bonus (Konane has no promotion to reward instead).
-  function positionalBonus(r, c) {
-    return 7 - (Math.abs(r - 3.5) + Math.abs(c - 3.5));
+  function positionalBonus(r, c, n) {
+    return n - 1 - (Math.abs(r - (n - 1) / 2) + Math.abs(c - (n - 1) / 2));
   }
 
   function evaluateFor(color, board) {
     const opp = otherColor(color);
     let score = 0;
-    for (let r = 0; r < KonaneCore.SIZE; r++) {
-      for (let c = 0; c < KonaneCore.SIZE; c++) {
+    for (let r = 0; r < board.length; r++) {
+      for (let c = 0; c < board.length; c++) {
         const piece = board[r][c];
         if (!piece) continue;
         const sign = piece === color ? 1 : -1;
         score += sign * 100;
-        score += sign * positionalBonus(r, c) * 0.5;
+        score += sign * positionalBonus(r, c, board.length) * 0.5;
       }
     }
     // Mobility: how many single jumps are immediately available to each

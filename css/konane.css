@@ -88,3 +88,7 @@
    text stays dark. */
 :root.theme-dark .konane-piece-white,
 :root.theme-dark .konane-icon-disc-white { color: #24251f; }
+
+/* 6 x 6 and 10 x 10 (base.css sizes .square for eight columns). */
+.konane-size-6 .konane-square { width: 16.666%; }
+.konane-size-10 .konane-square { width: 10%; }

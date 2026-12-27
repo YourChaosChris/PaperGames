@@ -7,6 +7,7 @@ Object.assign(STRINGS.fr, {
     konane_rules_basics_title: "L'idée de base",
     konane_term_board: "Le plateau",
     konane_rules_board: "Un plateau de 8x8, dont chacune des 64 cases est occupée par un pion dès le départ - contrairement aux dames occidentales, qui n'utilisent que les cases sombres. Les pions alternent strictement en damier : le Noir sur une couleur de case, le Blanc sur l'autre.",
+    konane_rules_sizes: "Vous pouvez aussi choisir un plateau de 6 x 6 ou de 10 x 10. Les règles restent les mêmes : au début, on retire une pierre dans un coin ou sur l'une des quatre cases centrales.",
     konane_term_moves: "Déplacement",
     konane_rules_moves: "Les pions ne glissent jamais simplement. Le seul coup possible au Konane est le saut : un de vos pions saute par-dessus un pion ennemi orthogonalement adjacent (en haut, en bas, à gauche ou à droite - jamais en diagonale) pour atterrir sur la case vide juste après, capturant le pion sauté.",
     konane_rules_opening_title: "Le rituel d'ouverture par retrait",

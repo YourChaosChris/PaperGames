@@ -198,3 +198,4 @@
 20 hex-size.js
 
 20 daily-more.js
+20 konane-size.js

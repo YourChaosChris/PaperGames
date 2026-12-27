@@ -7,6 +7,7 @@ Object.assign(STRINGS.it, {
     konane_rules_basics_title: "L'idea di base",
     konane_term_board: "La plancia",
     konane_rules_board: "Una plancia 8x8 in cui, all'inizio, ognuna delle 64 caselle è occupata da una pedina - a differenza della dama occidentale, che usa solo le caselle scure. Le pedine si alternano rigorosamente a scacchiera: il Nero su un colore di casella, il Bianco sull'altro.",
+    konane_rules_sizes: "Puoi scegliere anche una scacchiera 6 x 6 o 10 x 10. Le regole restano uguali: all'inizio si toglie una pietra da un angolo o da una delle quattro caselle centrali.",
     konane_term_moves: "Movimento",
     konane_rules_moves: "Le pedine non scivolano mai semplicemente. L'unica mossa in Konane è il salto: una tua pedina salta sopra una pedina nemica ortogonalmente adiacente (su, giù, sinistra o destra - mai in diagonale) fino alla casella vuota subito dopo, catturando la pedina saltata.",
     konane_rules_opening_title: "Il rituale di rimozione d'apertura",
