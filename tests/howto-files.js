@@ -1,7 +1,8 @@
 #!/usr/bin/env node
 // Task 280: every file howto/<slug>.js. The explanation has three steps with
-// pictures and its own sentence in all 12 languages; at 360 px it is open on
-// the first visit, shows the German sentences, causes no sideways scrolling,
+// pictures and its own sentence in all 12 languages. It is closed on the first
+// visit so the board stays on the first screen (tests/board-fit.js); opened by
+// its button at 360 px it shows the German sentences, causes no sideways scrolling,
 // fits on one screen and stays usable in the colour look.
 // usage: node tests/howto-files.js [slug ...]   (BASE_URL of a running server)
 const fs = require("fs");
@@ -31,11 +32,15 @@ const check = (name, ok) => { if (!ok) fails.push(name); };
       await page.click(start);
       await page.waitForTimeout(400);
     }
+    const panelOpen = () => page.evaluate(() => { const h = document.getElementById("howto"); return !!h && !h.classList.contains("hidden") && h.offsetHeight > 0; });
+    check(slug + ": closed on the first visit", !(await panelOpen()));
+    if (await page.isVisible("#howto-toggle")) await page.click("#howto-toggle");
+    check(slug + ": button opens it", await panelOpen());
     const info = await page.evaluate((langs) => {
       const h = document.getElementById("howto");
       if (!h || !h.howtoSteps) return null;
       const o = { steps: h.howtoSteps };
-      return { open: !h.classList.contains("hidden") && h.offsetHeight > 0, steps: h.querySelectorAll(".howto-item").length,
+      return { steps: h.querySelectorAll(".howto-item").length,
         pics: [...h.querySelectorAll(".howto-item")].every((li) => li.querySelector(".howto-pics svg")),
         shown: [...h.querySelectorAll(".howto-text")].map((t) => t.textContent),
         german: o.steps.map((s) => s.t && s.t.de),
@@ -46,7 +51,6 @@ const check = (name, ok) => { if (!ok) fails.push(name); };
     }, LANGS);
     check(slug + ": explanation present", !!info);
     if (info) {
-      check(slug + ": open on the first visit", info.open);
       check(slug + ": three steps with pictures", info.steps === 3 && info.pics);
       check(slug + ": German sentences shown", info.shown.join("|") === info.german.join("|"));
       check(slug + ": missing " + info.missing.join(", "), !info.missing.length);

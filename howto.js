@@ -2,7 +2,8 @@
    simple games. A game calls Howto.init({ slug, steps: [{ pics, key }] })
    with four steps; each step is a row of pictures (inline SVG, black on
    white) and one short sentence. The panel opens by itself until the first
-   game on this device; a button above it shows or hides it again. No
+   game on this device (the guides with their sentences in the step start
+   closed); a button above it shows or hides it again. No
    animation, no sound, no time limit. */
 const Howto = (function () {
   const INK = "#141413";
@@ -112,12 +113,15 @@ const Howto = (function () {
     }
     function show(on) {
       panel.classList.toggle("hidden", !on);
+      if (on) fill(); // a closed panel is not built (start-up time on slow devices)
       btn.setAttribute("data-i18n", on ? keys.hide : keys.show);
       btn.textContent = text(on ? keys.hide : keys.show);
     }
-    function render() {
+    function fill() {
       panel.querySelector(".howto-title").textContent = text(keys.title);
       panel.querySelector(".howto-body").innerHTML = listHtml(opts.steps);
+    }
+    function render() {
       show(!panel.classList.contains("hidden"));
     }
     btn.addEventListener("click", function () {
@@ -134,8 +138,9 @@ const Howto = (function () {
     if (!opts.actions) container.addEventListener("click", function (e) {
       if (!bar.contains(e.target) && !panel.contains(e.target) && e.target.closest("button, [id$='-board'] *")) done();
     });
-    render();
-    show(!seen());
+    // The guides of task 280 (sentences in the step, `t`) start closed, so that
+    // the board stays on the first screen; the button opens them.
+    show(!seen() && !(opts.steps[0] && opts.steps[0].t));
     if (window.I18n && typeof I18n.onChange === "function") I18n.onChange(render);
     return handle;
   }

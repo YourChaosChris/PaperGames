@@ -231,6 +231,7 @@ function checkAppShell() {
     const file = e === "./" ? "index.html" : e.split("?")[0];
     if (!fs.existsSync(path.join(ROOT, file))) { fail("sw.js - APP_SHELL file missing: " + e); bad++; }
   }
+  entries.filter((e) => /^tests\//.test(e)).forEach((e) => { fail("sw.js - APP_SHELL lists a test file: " + e); bad++; });
   if (!bad) ok(`sw.js APP_SHELL: ${entries.length} entries, no duplicates, all files present`);
 }
 

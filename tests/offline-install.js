@@ -285,7 +285,9 @@ async function offlineTexts(context) {
     // 1. chess-rules.html fails all three tries.
     server.failCount["/chess-rules.html"] = 3;
     await page.goto(BASE + "index.html");
-    const paused = await waitForText(page, RE_PAUSED, 120000);
+    // Task 280: 103 more files (howto/) - at 300 ms per request the first
+    // visit needs a little over two minutes.
+    const paused = await waitForText(page, RE_PAUSED, 240000);
     let texts = await page.evaluate(() => window.__offlineTexts);
     check(paused, "step 1: 'Speichern unterbrochen' not shown (last: " + texts[texts.length - 1] + ")");
     check(texts.some((t) => RE_PROGRESS.test(t)), "step 1: no progress line shown");

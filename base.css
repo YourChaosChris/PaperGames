@@ -3696,9 +3696,10 @@ button.concan-meld {
 }
 
 .daily-game-links {
-  display: flex;
+  display: inline-flex;
   flex-wrap: wrap;
   gap: 6px;
+  vertical-align: middle;
 }
 
 .daily-game-links a {
@@ -3719,8 +3720,10 @@ button.concan-meld {
   display: none;
 }
 
+/* Beside the four puzzles while they fit in one line. */
 .daily-more {
-  margin-top: var(--space-1);
+  margin: 0 0 0 6px;
+  vertical-align: middle;
 }
 
 .daily-game-links a:focus-visible {
