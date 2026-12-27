@@ -37,6 +37,7 @@ function save2048Game() {
   GameStorage.save(TWENTY48_SAVE_KEY, {
     state: AppState2048.state,
     moveCount: AppState2048.moveCount,
+    hinted: !!AppState2048.hinted,
     wonAnnounced: AppState2048.wonAnnounced,
     isDaily: AppState2048.isDaily
   });
@@ -64,7 +65,7 @@ function saveBestScore2048(score) {
 
 function record2048Stats(outcome) {
   if (typeof GameStats === "undefined") return;
-  GameStats.record("twenty48", outcome);
+  GameStats.record("twenty48", outcome, { hinted: !!AppState2048.hinted });
 }
 
 function setStatus2048(elementId, text) {
@@ -135,6 +136,7 @@ function initTwenty48App() {
     AppState2048.gameOver = false;
     AppState2048.wonAnnounced = false;
     AppState2048.moveCount = 0;
+    AppState2048.hinted = false;
     resetUndoStack2048();
     setGameResult2048("");
     showBoardSection2048();
@@ -193,6 +195,7 @@ function initTwenty48App() {
   if (savedGame && savedGame.state) {
     AppState2048.state = savedGame.state;
     AppState2048.moveCount = savedGame.moveCount;
+    AppState2048.hinted = !!savedGame.hinted;
     AppState2048.wonAnnounced = savedGame.wonAnnounced;
     AppState2048.isDaily = !!savedGame.isDaily;
     // A seeded RNG closure can't be persisted across a reload, so a
@@ -246,6 +249,15 @@ function applyMove2048(direction) {
     if (!next.won) record2048Stats("loss");
     updateGameLabels2048();
   }
+}
+
+function showHint2048() {
+  if (!AppState2048.state || AppState2048.gameOver) return;
+  const dir = Twenty48Core.suggestMove(AppState2048.state.grid);
+  if (!dir) return;
+  AppState2048.hinted = true;
+  save2048Game();
+  setStatus2048("board-info", I18n.t("twenty48_hint_" + dir));
 }
 
 function undoLastMove() {

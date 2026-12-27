@@ -38,7 +38,7 @@ function clearSavedBullsAndCowsGame() {
 
 function recordBullsAndCowsStats(outcome) {
   if (typeof GameStats === "undefined") return;
-  GameStats.record("bullsandcows", outcome);
+  GameStats.record("bullsandcows", outcome, { hinted: !!AppStateBullsAndCows.state.hinted });
 }
 
 function t18nBullsAndCows(key) {
@@ -151,6 +151,21 @@ function initBullsAndCowsApp() {
 
   if (submitBtn) {
     submitBtn.addEventListener("click", onSubmitGuessBullsAndCows);
+  }
+
+  const hintBtn = document.getElementById("hint-btn");
+  if (hintBtn) {
+    hintBtn.addEventListener("click", () => {
+      const state = AppStateBullsAndCows.state;
+      if (!state || state.gameOver) return;
+      const guess = BullsAndCowsCore.suggestGuess(state);
+      if (!guess) return;
+      state.hinted = true;
+      AppStateBullsAndCows.currentGuess = guess;
+      updateBullsAndCowsGuessRow();
+      saveBullsAndCowsGame();
+      setStatusBullsAndCows("board-info", t18nBullsAndCows("bullsandcows_hint_placed"));
+    });
   }
 
   if (typeof I18n !== "undefined") {

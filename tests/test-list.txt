@@ -192,3 +192,4 @@
 18 store-app.js
 20 color-look.js
 15 reversi-sizes.js
+15 puzzle-hints.js

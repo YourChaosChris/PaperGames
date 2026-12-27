@@ -73,7 +73,8 @@ const BullsAndCowsCore = (function () {
       allowDuplicates: state.allowDuplicates,
       guesses: state.guesses.map((g) => ({ guess: g.guess.slice(), black: g.black, white: g.white })),
       gameOver: state.gameOver,
-      won: state.won
+      won: state.won,
+      hinted: !!state.hinted
     };
   }
 
@@ -132,6 +133,21 @@ const BullsAndCowsCore = (function () {
     return next;
   }
 
+  // The first code that fits every answer so far (the secret is never read).
+  function suggestGuess(state) {
+    const n = SYMBOLS.length;
+    for (let i = 0; i < Math.pow(n, CODE_LENGTH); i++) {
+      const code = [];
+      for (let k = 0, x = i; k < CODE_LENGTH; k++, x = Math.floor(x / n)) code.push(SYMBOLS[x % n]);
+      if (!state.allowDuplicates && code.some((s, k) => code.indexOf(s) !== k)) continue;
+      if (state.guesses.every((g) => {
+        const f = computeFeedback(code, g.guess);
+        return f.black === g.black && f.white === g.white;
+      })) return code;
+    }
+    return null;
+  }
+
   function guessesRemaining(state) {
     return state.maxGuesses - state.guesses.length;
   }
@@ -144,6 +160,7 @@ const BullsAndCowsCore = (function () {
     cloneState,
     computeFeedback,
     submitGuess,
+    suggestGuess,
     guessesRemaining
   };
 })();

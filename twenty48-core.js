@@ -141,7 +141,24 @@ const Twenty48Core = (function () {
     };
   }
 
+  // A simple tip: the legal direction that leaves the most free cells and
+  // keeps the largest tile in a corner. Null when nothing moves.
+  function suggestMove(grid) {
+    let best = null, bestScore = -1;
+    ["down", "left", "right", "up"].forEach((dir) => {
+      const before = { grid: cloneGrid(grid), score: 0, won: false, over: false };
+      const after = move(before, dir, () => 0);
+      if (after === before) return;
+      const g = after.grid, max = Math.max.apply(null, g.map((row) => Math.max.apply(null, row)));
+      const corner = [g[0][0], g[0][SIZE - 1], g[SIZE - 1][0], g[SIZE - 1][SIZE - 1]].indexOf(max) !== -1;
+      const score = emptyCells(g).length * 4 + (corner ? 6 : 0) + Math.log2(1 + after.score);
+      if (score > bestScore) { bestScore = score; best = dir; }
+    });
+    return best;
+  }
+
   return {
+    suggestMove,
     SIZE,
     createEmptyGrid,
     cloneGrid,
