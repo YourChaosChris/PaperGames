@@ -18,3 +18,8 @@
 .sj-goal {
   cursor: pointer;
 }
+
+/* Hint (move-hint.js): an outline does not follow an SVG group, so the
+   field gets a heavy dashed ring. */
+.sj-board .mh-mark { outline: none; }
+.sj-board .mh-mark circle, .sj-board .mh-mark rect { stroke-width: 4; stroke-dasharray: 3 1.5; }

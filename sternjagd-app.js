@@ -438,3 +438,13 @@ function initSternjagdApp() {
 }
 
 document.addEventListener("DOMContentLoaded", initSternjagdApp);
+
+// Task 282: Hint button - marks the field the strongest computer would move to.
+document.addEventListener("DOMContentLoaded", () => {
+  MoveHint.init({
+    button: "sternjagd-hint", board: "sj-board", app: AppStateSJ,
+    canHint: () => !!AppStateSJ.state && AppStateSJ.state.phase === "move" && !AppStateSJ.state.computer[AppStateSJ.state.current],
+    move: () => SternjagdCore.chooseAi(Object.assign({}, AppStateSJ.state, { level: 3 })),
+    marks: (m) => [`[data-node="${m}"]`]
+  });
+});

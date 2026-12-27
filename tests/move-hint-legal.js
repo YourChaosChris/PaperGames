@@ -35,6 +35,8 @@ const LEGAL = {
   shogi: "m.kind === 'move' ? same(ShogiCore.legalMoves(AppStateShogi.state, AppStateShogi.turn), { from: m.from, to: m.to }) : same(ShogiCore.legalDrops(AppStateShogi.state, AppStateShogi.turn), m)",
   konane: "same(KonaneCore.enumerateFullMoves(AppStateKonane.board, AppStateKonane.turn), m)",
   kleeberg: "KleebergCore.destinations(AppStateKB.state).indexOf(m) !== -1",
+  tictactoe: "!AppStateTicTacToe.state.cells[m]",
+  sternjagd: "SternjagdCore.destinations(AppStateSJ.state).indexOf(m) !== -1",
   nim: "same(NimCore.legalMoves(AppStateNim.state.heaps), m)",
   chess: "same(AiEngine.generateLegalMoves(AppState.board, AppState.turn), { from: m.from, to: m.to })",
   // Task 210: Blocked Path, hint for the current roll (move) or the captured block.
@@ -55,11 +57,11 @@ const LEGAL = {
   villains: "VillainsCore.isLegal(AppStateVl.state, m)",
   forestvillage: "ForestVillageCore.isLegal(AppStateFv.state, m)"
 };
-const START = { chess: ["#mode-offline", null], kleeberg: ["#mode-offline", "#start-kb-game"],
+const START = { sternjagd: ["#mode-offline", "#start-sj-game"], chess: ["#mode-offline", null], kleeberg: ["#mode-offline", "#start-kb-game"],
   poker: ["#pk-level", "#start-pk-game"], poch: ["#poch-level", "#start-poch-game"], villains: ["#mode-offline-ai", "#start-villains-game"], forestvillage: ["#mode-offline-ai", "#start-forestvillage-game"],
   romme: ["#mode-offline-ai", "#start-romme-game"], canasta: ["#cn-level", "#start-cn-game"], teufelsieben: ["#ts-mode", "#start-ts-game"], blockers: ["#mode-offline", "#start-bl-game", "document.getElementById('bl-computers').value = '0'; document.getElementById('bl-computers').dispatchEvent(new Event('change'));"] };
 // Dice games: roll first, so there is a move to hint.
-const BEFORE = { blockers: "#bl-roll" };
+const BEFORE = { blockers: "#bl-roll", sternjagd: "#sj-roll" };
 // Poker: a hand can end while the computers act; go on to the next hand.
 const NEXT = { poker: "#pk-next", poch: "#poch-next" };
 

@@ -458,3 +458,12 @@ function updateResignVisibilityTicTacToe() {
 }
 
 document.addEventListener("DOMContentLoaded", initTicTacToeApp);
+
+// Task 282: Hint button - marks the move the hard computer would make.
+document.addEventListener("DOMContentLoaded", () => {
+  MoveHint.init({
+    button: "tictactoe-hint", board: "tictactoe-board", app: AppStateTicTacToe,
+    move: () => TicTacToeAi.chooseMove(AppStateTicTacToe.state, AppStateTicTacToe.state.turn, 3),
+    marks: (m) => [`[data-cell="${m}"]`]
+  });
+});
