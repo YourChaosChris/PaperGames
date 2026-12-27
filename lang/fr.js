@@ -742,6 +742,7 @@ STRINGS.fr = {
     release_v327: "Boîte à volets et dés à chevilles : le tour de l'ordinateur se déroule maintenant lancer par lancer ; touche Continuer ou passe le tour.",
     release_v328: "Les dos de cartes (dans les réglages) et le motif à lettres des paires sont maintenant disponibles pour tous.",
     release_v329: "Deux jeux ont de nouveaux noms : Patience aux quatre cases et Sommes croisées. Les parties sauvegardées sont conservées.",
+    release_v331: "Nouveau : des explications en images pour tous les jeux, plus de puzzles du jour et de boutons d'indice, et d'autres tailles de plateau et règles dans plusieurs jeux. Les statistiques ne montrent que les jeux joués.",
     release_v330: "Nouveau : un affichage en couleur, à activer dans Paramètres, Affichage. Le mode papier reste par défaut. Le texte arabe s’affiche correctement sur iPhone.",
     release_v326: "Backgammon : les versions Tawla 31 et Mahbousa. Jeu des points et des cases : lignes de départ en option. Rami : le Hand-Rommé peut être activé pour une manche. Marble Brink : la bille éjectée est marquée. Dice Drift : pas de côté. Klappenkasten nomme ce que l'ordinateur a joué. Les portes de l'Avent restent ouvertes jusqu'au 31 janvier.",
     release_v318: "Calendrier de l’Avent à énigmes : les portes s’ouvrent à nouveau sur les liseuses plus anciennes comme la Tolino.",

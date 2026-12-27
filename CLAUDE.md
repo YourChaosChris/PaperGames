@@ -169,8 +169,9 @@ ordentlich, aber mit so wenig Claude-Credits wie möglich.
 6. Im Bericht unter „Eigene Entscheidungen“ nennen, was auf dem Mac, bei
    Ollama/Codex und in der Cloud lief.
 
-## Stand (24.12.2026)
+## Stand (28.12.2026)
 
+- v331 (28.12.2026): Aufgaben 277, 280 (Bildanleitung je Spiel unter `howto/<slug>.js`, Pflicht für jedes neue Spiel), 281 (Tagesrätsel auf der Startseite, Statistik nur gespielte Spiele), 282 (Dame 10 × 10, Sechsermühle und „ohne Springen“, Reversi 6/10, Hex 11 × 11, Konane 6/10, Fanorona 5 × 5, Zahlenfaden 8 × 8, Computerstufen Weidefreunde und Würfelspur, mehr Tipp-Knöpfe). `datenschutz.html#apps` zeigt den App-Teil (Adresse für den Store). Neuer Test `tests/all-games-smoke.js` (jedes Spiel starten, antippen, neu laden).
 - v327 (24.12.2026): 283 Klappenkasten und Steckwürfeln zeigen den Computerzug Wurf für Wurf (`replay` im Spielstand). 284 neues Rätsel `zahlenfaden` („Zahlenfaden“). 285 neues Spiel `animalchess` („Tierschach“, Regeln und Abweichungen auf der Regelseite). Beide Spiele im Rechts-Tor `ok`; „Zip“ nie verwenden. Stand: 125 Spiele. Die älteren Zeilen darunter beschreiben frühere Versionen.
 
 - `CACHE_NAME` `papergames-cache-v276`, 110 Spiele.

@@ -828,6 +828,7 @@ const STRINGS = {
     release_v327: "Flap Box and Peg Dice: the computer's turn now runs roll by roll; tap Continue, or skip the turn.",
     release_v328: "Card backs (in the settings) and the letters motif for Pairs are now there for everyone.",
     release_v329: "Two games have new names: Four Cells Patience and Cross Sums. Saved games are kept.",
+    release_v331: "New: picture guides for every game, more daily puzzles and hint buttons, and more board sizes and rules in several games. Statistics now list only games you have played.",
     release_v330: "New: a colour look, switched on under Settings, Display. Paper stays the default. Arabic text is easier to read on iPhones.",
     release_v326: "Backgammon: the versions Tawla 31 and Mahbousa. Dots and Boxes: optional preset lines. Rummy: Hand-Rommé can be switched on for one round. Marble Brink: the marble pushed off is marked. Dice Drift: sideways step. Flap Box names what the computer did. The Advent doors stay open until 31 January.",
     release_v318: "Puzzle Advent calendar: the doors open again on older e-readers such as the Tolino.",

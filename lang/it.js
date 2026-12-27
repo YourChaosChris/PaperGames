@@ -742,6 +742,7 @@ STRINGS.it = {
     release_v327: "Scatola delle tessere e dadi a pioli: il turno del computer ora procede lancio per lancio; tocca Continua o salta il turno.",
     release_v328: "I dorsi delle carte (nelle impostazioni) e il motivo a lettere di Coppie ora sono disponibili per tutti.",
     release_v329: "Due giochi hanno nuovi nomi: Solitario a quattro celle e Somme incrociate. Le partite salvate restano.",
+    release_v331: "Novità: istruzioni illustrate per tutti i giochi, più rompicapi del giorno e tasti suggerimento, e altre dimensioni e regole in diversi giochi. Le statistiche mostrano solo i giochi giocati.",
     release_v330: "Novità: un aspetto a colori, da attivare in Impostazioni, Aspetto. La carta resta predefinita. Il testo arabo si legge correttamente su iPhone.",
     release_v326: "Backgammon: le versioni Tawla 31 e Mahbousa. Punti e quadrati: linee iniziali facoltative. Ramino: l'Hand-Rommé si può attivare per una mano. Marble Brink: la biglia spinta fuori è segnata. Dice Drift: passo laterale. Klappenkasten dice cosa ha giocato il computer. Le porte dell'Avvento restano aperte fino al 31 gennaio.",
     release_v318: "Calendario dell’Avvento dei rompicapi: le caselle si aprono di nuovo sui lettori e-book più vecchi come il Tolino.",
