@@ -1,5 +1,6 @@
 # Testliste fuer run-all.sh: Gewicht (gemessene Sekunden auf GitHub Actions, nur zur Verteilung auf die Teile), Datei, Argumente.
 # Reihenfolge = Reihenfolge der Abschnitte in der Ausgabe. Neuer Test: hier eintragen, sonst laeuft er nicht.
+400 all-games-smoke.js
 13 static-checks.js
 1 split-check.js
 2 run-all-shards.js
