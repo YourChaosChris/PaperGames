@@ -405,6 +405,8 @@ STRINGS.nl = {
     morris_variant_label: "Bord:",
     morris_variant_nine: "Molenspel met 9 stukken",
     morris_variant_twelve: "Molenspel met 12 stukken (met diagonalen)",
+    morris_variant_six: "Molenspel met zes (6 stenen, klein bord)",
+    morris_nofly_label: "Niet springen met drie stenen",
     backgammon_history_intro: "De stamboom van backgammon loopt door bijna elke beschaving die ooit met dobbelstenen heeft gegooid - van het oude Mesopotamië en Rome tot de koffiehuizen van het hedendaagse Midden-Oosten.",
     xiangqi_history_intro: "Chinees schaak deelt diepe wortels met internationaal schaken, maar volgde meer dan duizend jaar lang zijn eigen weg om te worden tot het spel dat vandaag door honderden miljoenen mensen wordt gespeeld.",
     mancala_history_intro: "Mancala is niet één spel maar een hele spelfamilie - een van de oudste spelfamilies op aarde, opgebouwd rond de eenvoudige, universele handeling van zaadjes of stenen tussen kuilen verplaatsen.",

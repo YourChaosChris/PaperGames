@@ -524,6 +524,8 @@ STRINGS.es = {
     morris_variant_label: "Tablero:",
     morris_variant_nine: "Molino de 9 fichas",
     morris_variant_twelve: "Molino de 12 fichas (con diagonales)",
+    morris_variant_six: "Molino de seis (6 fichas, tablero pequeño)",
+    morris_nofly_label: "Sin saltar con tres fichas",
     backgammon_history_intro: "El árbol genealógico del backgammon pasa por casi todas las civilizaciones que han tirado dados, desde la antigua Mesopotamia y Roma hasta los cafés del Oriente Medio actual.",
     xiangqi_history_intro: "El ajedrez chino comparte raíces profundas con el ajedrez internacional, pero siguió su propio camino durante más de mil años hasta convertirse en el juego que practican hoy cientos de millones de personas.",
     mancala_history_intro: "El Mancala no es un solo juego sino toda una familia de ellos, entre las familias de juegos más antiguas del planeta, construida en torno al gesto simple y universal de mover semillas o piedras entre hoyos.",

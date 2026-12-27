@@ -524,6 +524,8 @@ STRINGS.fr = {
     morris_variant_label: "Plateau :",
     morris_variant_nine: "Jeu du moulin à 9 pions",
     morris_variant_twelve: "Jeu du moulin à 12 pions (avec diagonales)",
+    morris_variant_six: "Marelle à six pions (petit plateau)",
+    morris_nofly_label: "Pas de saut avec trois pions",
     backgammon_history_intro: "L'arbre généalogique du backgammon traverse presque toutes les civilisations qui ont lancé des dés - de la Mésopotamie et de la Rome antiques aux cafés du Moyen-Orient d'aujourd'hui.",
     xiangqi_history_intro: "Les échecs chinois partagent des racines profondes avec les échecs internationaux, mais ont suivi leur propre chemin distinct sur plus d'un millénaire pour devenir le jeu que pratiquent aujourd'hui des centaines de millions de personnes.",
     mancala_history_intro: "Le Mancala n'est pas un jeu mais toute une famille de jeux - l'une des plus anciennes familles de jeux sur Terre, construite autour du geste simple et universel de déplacer des graines ou des pierres entre des cases.",

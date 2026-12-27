@@ -33,6 +33,10 @@
 // along a diagonal counts). If the board is full when the last piece has
 // been placed, the game is a draw.
 
+// Task 282: variant "six" (Six Men's Morris) - the outer two squares only
+// (points 0-15), 6 pieces each, no flying. state.noFly switches flying off
+// in the other variants too.
+
 const MorrisCore = (function () {
   const TOTAL_POINTS = 24;
   const PIECES_PER_PLAYER = 9;
@@ -42,32 +46,33 @@ const MorrisCore = (function () {
     return ring * 8 + pos;
   }
 
-  function buildAdjacency(diagonals) {
+  function buildAdjacency(diagonals, rings = 3) {
     const adj = [];
     for (let i = 0; i < TOTAL_POINTS; i++) adj.push([]);
-    for (let ring = 0; ring < 3; ring++) {
+    for (let ring = 0; ring < rings; ring++) {
       for (let pos = 0; pos < 8; pos++) {
         const i = idx(ring, pos);
         adj[i].push(idx(ring, (pos + 1) % 8));
         adj[i].push(idx(ring, (pos + 7) % 8));
         if (pos % 2 === 1 || diagonals) {
           if (ring > 0) adj[i].push(idx(ring - 1, pos));
-          if (ring < 2) adj[i].push(idx(ring + 1, pos));
+          if (ring < rings - 1) adj[i].push(idx(ring + 1, pos));
         }
       }
     }
     return adj;
   }
 
-  function buildMills(diagonals) {
+  function buildMills(diagonals, rings = 3) {
     const mills = [];
-    for (let ring = 0; ring < 3; ring++) {
+    for (let ring = 0; ring < rings; ring++) {
       for (let side = 0; side < 4; side++) {
         const a = side * 2, b = (side * 2 + 1) % 8, c = (side * 2 + 2) % 8;
         mills.push([idx(ring, a), idx(ring, b), idx(ring, c)]);
       }
     }
-    for (let pos = diagonals ? 0 : 1; pos < 8; pos += diagonals ? 1 : 2) {
+    // With two squares the lines between them have only two points.
+    for (let pos = diagonals ? 0 : 1; rings === 3 && pos < 8; pos += diagonals ? 1 : 2) {
       mills.push([idx(0, pos), idx(1, pos), idx(2, pos)]);
     }
     return mills;
@@ -88,24 +93,34 @@ const MorrisCore = (function () {
   const MILLS_TWELVE = buildMills(true);
   const MILLS_BY_POINT_TWELVE = millsByPoint(MILLS_TWELVE);
 
+  const ADJACENCY_SIX = buildAdjacency(false, 2);
+  const MILLS_SIX = buildMills(false, 2);
+  const MILLS_BY_POINT_SIX = millsByPoint(MILLS_SIX);
+
+  function isSix(state) {
+    return !!state && state.variant === "six";
+  }
+  function pointsOf(state) { return isSix(state) ? 16 : TOTAL_POINTS; }
+
   function isTwelve(state) {
     return !!state && state.variant === "twelve";
   }
-  function adjacencyOf(state) { return isTwelve(state) ? ADJACENCY_TWELVE : ADJACENCY; }
-  function millsOf(state) { return isTwelve(state) ? MILLS_TWELVE : MILLS; }
-  function millsByPointOf(state) { return isTwelve(state) ? MILLS_BY_POINT_TWELVE : MILLS_BY_POINT; }
+  function adjacencyOf(state) { return isSix(state) ? ADJACENCY_SIX : isTwelve(state) ? ADJACENCY_TWELVE : ADJACENCY; }
+  function millsOf(state) { return isSix(state) ? MILLS_SIX : isTwelve(state) ? MILLS_TWELVE : MILLS; }
+  function millsByPointOf(state) { return isSix(state) ? MILLS_BY_POINT_SIX : isTwelve(state) ? MILLS_BY_POINT_TWELVE : MILLS_BY_POINT; }
 
   function otherColor(color) {
     return color === "b" ? "w" : "b";
   }
 
-  function createInitialState(variant) {
-    const n = variant === "twelve" ? PIECES_TWELVE : PIECES_PER_PLAYER;
+  function createInitialState(variant, noFly) {
+    const n = variant === "twelve" ? PIECES_TWELVE : variant === "six" ? 6 : PIECES_PER_PLAYER;
     const s = {
       board: new Array(TOTAL_POINTS).fill(null),
       toPlace: { b: n, w: n }
     };
-    if (variant === "twelve") s.variant = "twelve";
+    if (variant === "twelve" || variant === "six") s.variant = variant;
+    if (noFly) s.noFly = true;
     return s;
   }
 
@@ -114,7 +129,8 @@ const MorrisCore = (function () {
       board: state.board.slice(),
       toPlace: { b: state.toPlace.b, w: state.toPlace.w }
     };
-    if (isTwelve(state)) s.variant = "twelve";
+    if (state.variant) s.variant = state.variant;
+    if (state.noFly) s.noFly = true;
     return s;
   }
 
@@ -145,7 +161,8 @@ const MorrisCore = (function () {
 
   function phaseFor(state, color) {
     if (state.toPlace[color] > 0) return "place";
-    return countOnBoard(state.board, color) <= 3 ? "fly" : "move";
+    const flies = !isSix(state) && !state.noFly;
+    return flies && countOnBoard(state.board, color) <= 3 ? "fly" : "move";
   }
 
   // Every legal move for `color`, each a single atomic action:
@@ -154,12 +171,13 @@ const MorrisCore = (function () {
     const phase = phaseFor(state, color);
     const baseMoves = [];
 
+    const points = pointsOf(state);
     if (phase === "place") {
-      for (let i = 0; i < TOTAL_POINTS; i++) {
+      for (let i = 0; i < points; i++) {
         if (!state.board[i]) baseMoves.push({ type: "place", to: i });
       }
     } else {
-      for (let i = 0; i < TOTAL_POINTS; i++) {
+      for (let i = 0; i < points; i++) {
         if (state.board[i] !== color) continue;
         if (phase === "fly") {
           for (let j = 0; j < TOTAL_POINTS; j++) {
@@ -227,6 +245,8 @@ const MorrisCore = (function () {
     MILLS,
     PIECES_TWELVE,
     isTwelve,
+    isSix,
+    pointsOf,
     adjacencyOf,
     millsOf,
     idx,

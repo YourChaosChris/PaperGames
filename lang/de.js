@@ -573,6 +573,8 @@ STRINGS.de = {
     morris_variant_label: "Brett:",
     morris_variant_nine: "Neunermühle (9 Steine)",
     morris_variant_twelve: "Zwölfermühle (12 Steine, Diagonalen)",
+    morris_variant_six: "Sechsermühle (6 Steine, kleines Brett)",
+    morris_nofly_label: "Mit drei Steinen nicht springen",
 
     backgammon_history_intro: "Der Stammbaum von Backgammon verläuft durch fast jede Zivilisation, die je Würfel geworfen hat – vom alten Mesopotamien und Rom bis zu den Kaffeehäusern des heutigen Nahen Ostens.",
 

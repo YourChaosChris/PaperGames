@@ -585,6 +585,8 @@ const STRINGS = {
     morris_variant_label: "Board:",
     morris_variant_nine: "Nine Men's Morris (9 pieces)",
     morris_variant_twelve: "Twelve Men's Morris (12 pieces, diagonals)",
+    morris_variant_six: "Six Men's Morris (6 pieces, small board)",
+    morris_nofly_label: "No jumping with three pieces",
 
     backgammon_history_intro: "Backgammon's family tree runs through nearly every civilization that has rolled dice - from ancient Mesopotamia and Rome to the coffee houses of the modern Middle East.",
 

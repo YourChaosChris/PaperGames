@@ -524,6 +524,8 @@ STRINGS.it = {
     morris_variant_label: "Tavola:",
     morris_variant_nine: "Mulino a 9 pedine",
     morris_variant_twelve: "Mulino a 12 pedine (con diagonali)",
+    morris_variant_six: "Mulino a sei (6 pedine, tavoliere piccolo)",
+    morris_nofly_label: "Senza salto con tre pedine",
     backgammon_history_intro: "L'albero genealogico del Backgammon attraversa quasi ogni civiltà che abbia mai lanciato dei dadi - dall'antica Mesopotamia e Roma ai caffè del Medio Oriente moderno.",
     xiangqi_history_intro: "Gli scacchi cinesi condividono radici profonde con gli scacchi internazionali, ma hanno seguito un percorso distinto per oltre mille anni per diventare il gioco praticato oggi da centinaia di milioni di persone.",
     mancala_history_intro: "Il Mancala non è un solo gioco ma un'intera famiglia di giochi - tra le famiglie di giochi più antiche del mondo, costruita intorno al gesto semplice e universale di spostare semi o pietre tra le buche.",

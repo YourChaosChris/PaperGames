@@ -524,6 +524,8 @@ STRINGS.zh = {
     morris_variant_label: "棋盘：",
     morris_variant_nine: "九子棋（9枚棋子）",
     morris_variant_twelve: "十二子棋（12枚棋子，带对角线）",
+    morris_variant_six: "六子直棋（6子，小棋盘）",
+    morris_nofly_label: "剩三子时不能飞",
     backgammon_history_intro: "西洋双陆棋的家族谱系，几乎贯穿了每一个曾经掷过骰子的文明——从古代美索不达米亚、罗马，一直到现代中东的咖啡馆。",
     xiangqi_history_intro: "象棋与国际象棋有着深厚的共同渊源，却在一千多年的时间里走上了截然不同的道路，最终演变成如今被数以亿计的人们对弈的这款游戏。",
     mancala_history_intro: "曼卡拉不是单独一款游戏，而是一整个游戏家族——地球上最古老的游戏家族之一，都建立在一个简单而普世的动作之上：在坑穴之间移动种子或石子。",

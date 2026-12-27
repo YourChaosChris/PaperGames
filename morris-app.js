@@ -196,7 +196,8 @@ function initMorrisApp() {
     AppStateMorris.mode = mode;
     // Task 213: Nine or Twelve Men's Morris, as chosen in the menu.
     const variantSel = document.getElementById("morris-variant");
-    AppStateMorris.state = MorrisCore.createInitialState(variantSel && variantSel.value === "twelve" ? "twelve" : undefined);
+    const noFly = document.getElementById("morris-nofly");
+    AppStateMorris.state = MorrisCore.createInitialState(variantSel && variantSel.value !== "nine" ? variantSel.value : undefined, noFly && noFly.checked);
     AppStateMorris.turn = "b";
     AppStateMorris.selected = null;
     AppStateMorris.pendingRemoval = null;
@@ -302,7 +303,9 @@ function initMorrisApp() {
     AppStateMorris.gameOver = false;
     AppStateMorris.undoStack = Array.isArray(savedGame.undoStack) ? savedGame.undoStack : [];
     const variantSel = document.getElementById("morris-variant");
-    if (variantSel) variantSel.value = MorrisCore.isTwelve(savedGame.state) ? "twelve" : "nine";
+    if (variantSel) variantSel.value = savedGame.state.variant || "nine";
+    const noFlyBox = document.getElementById("morris-nofly");
+    if (noFlyBox) noFlyBox.checked = !!savedGame.state.noFly;
     renderMoveListMorris();
     setActiveModeButtonMorris(AppStateMorris.mode);
     setGameResultMorris("");
@@ -536,7 +539,7 @@ function buildMorrisBoardDOM() {
   boardEl.appendChild(gridEl);
 
   const seenEdges = new Set();
-  for (let i = 0; i < MorrisCore.TOTAL_POINTS; i++) {
+  for (let i = 0; i < MorrisCore.pointsOf(AppStateMorris.state); i++) {
     for (const j of MorrisCore.adjacencyOf(AppStateMorris.state)[i]) {
       if (j <= i) continue;
       const key = i + "-" + j;
@@ -546,7 +549,7 @@ function buildMorrisBoardDOM() {
     }
   }
 
-  for (let i = 0; i < MorrisCore.TOTAL_POINTS; i++) {
+  for (let i = 0; i < MorrisCore.pointsOf(AppStateMorris.state); i++) {
     const coord = morrisPointCoordByIndex(i);
     const point = document.createElement("button");
     point.type = "button";
@@ -689,7 +692,7 @@ function updateMorrisBoard() {
 function updateGameLabelsMorris() {
   // Task 213: which board this game uses, above the board.
   const label = document.getElementById("game-label");
-  if (label) I18n.setKey(label, MorrisCore.isTwelve(AppStateMorris.state) ? "morris_variant_twelve" : "morris_variant_nine");
+  if (label) I18n.setKey(label, "morris_variant_" + (AppStateMorris.state.variant || "nine"));
   const meta = document.getElementById("game-meta");
   if (meta) {
     const state = AppStateMorris.state;

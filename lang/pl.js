@@ -528,6 +528,8 @@ STRINGS.pl = {
     morris_variant_label: "Plansza:",
     morris_variant_nine: "Młynek na 9 pionów",
     morris_variant_twelve: "Młynek na 12 pionów (z przekątnymi)",
+    morris_variant_six: "Młynek sześcioma (6 pionków, mała plansza)",
+    morris_nofly_label: "Bez skakania przy trzech pionkach",
     backgammon_history_intro: "Drzewo genealogiczne backgammona przechodzi przez niemal każdą cywilizację, która kiedykolwiek rzucała kośćmi - od starożytnej Mezopotamii i Rzymu po kawiarnie współczesnego Bliskiego Wschodu.",
     xiangqi_history_intro: "Chińskie szachy dzielą głębokie korzenie z szachami międzynarodowymi, a mimo to przeszły przez ponad tysiąc lat własną, odrębną drogą, by stać się grą, w którą dziś gra kilkaset milionów ludzi.",
     mancala_history_intro: "Mancala to nie jedna gra, lecz cała ich rodzina - jedna z najstarszych rodzin gier na Ziemi, zbudowana wokół prostej, uniwersalnej czynności przekładania ziaren lub kamyków między dołkami.",
