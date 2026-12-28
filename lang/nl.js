@@ -2340,6 +2340,7 @@ STRINGS.nl = {
     msg_shapesort_shape_moon: "Maan",
     game_linkpairs: "Verbind de paren",
     home_linkpairs_desc: "Verbind elk paar gelijke symbolen met een lijn – lijnen kruisen nooit en elk vakje wordt gebruikt. Cijfers of dieren, 5 x 5 tot 9 x 9, gemaakt voor e-ink; tekenen door te slepen of te tikken.",
+    home_linkpairs_desc_store: "Verbind elk paar gelijke symbolen met een lijn – lijnen kruisen nooit en elk vakje wordt gebruikt. Cijfers of dieren, 5 x 5 tot 9 x 9; tekenen door te slepen of te tikken.",
     linkpairs_new_game: "Nieuwe puzzel",
     linkpairs_level_label: "Niveau",
     linkpairs_level_easy: "Makkelijk (5 x 5)",

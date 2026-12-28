@@ -89,12 +89,12 @@ const HIDDEN = [];
       await go(page, f);
       const body = await text(page);
       check(f + ": no Lichess text", !/Lichess/i.test(body));
-      check(f + ": no PaperGames name (apps say CalmGames)", f === "about.html" ? /CalmGames/.test(body) : !/PaperGames/.test(body.replace(/CalmGames ist die App-Fassung der Website PaperGames\./, "")));
+      check(f + ": no PaperGames name (apps say CalmGames)", f === "about.html" ? /CalmGames/.test(body) : !/PaperGames/.test(body.replace(/CalmGames ist die App-Version von PaperGames\./, "")));
       check(f + ": no Calm.com, no meditation words", !/Calm\.com|meditation|achtsamkeit|mindfulness/i.test(body));
       check(f + ": the name Calm only inside CalmGames", !/\bCalm\b(?!Games)/.test(body));
     }
     await go(page, "about.html");
-    check("about: note on the app version", /CalmGames ist die App-Fassung der Website PaperGames\./.test(await text(page)));
+    check("about: note on the app version", /CalmGames ist die App-Version von PaperGames\./.test(await text(page)));
     check("title says CalmGames", /CalmGames/.test(await page.title()) && !/PaperGames/.test(await page.title()));
     check("store: no request to other servers: " + foreign.slice(0, 5).join(" "), foreign.length === 0);
     await ctx.close();

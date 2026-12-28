@@ -2340,6 +2340,7 @@ STRINGS.fr = {
     msg_shapesort_shape_moon: "Lune",
     game_linkpairs: "Relier les paires",
     home_linkpairs_desc: "Reliez chaque paire de symboles identiques par une ligne – les lignes ne se croisent jamais et chaque case est utilisée. Chiffres ou animaux, de 5 x 5 à 9 x 9, conçu pour l'encre électronique ; on trace en glissant ou en touchant.",
+    home_linkpairs_desc_store: "Reliez chaque paire de symboles identiques par une ligne – les lignes ne se croisent jamais et chaque case est utilisée. Chiffres ou animaux, de 5 x 5 à 9 x 9, on trace en glissant ou en touchant.",
     linkpairs_new_game: "Nouvelle grille",
     linkpairs_level_label: "Niveau",
     linkpairs_level_easy: "Facile (5 x 5)",

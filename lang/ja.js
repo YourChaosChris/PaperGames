@@ -2340,6 +2340,7 @@ STRINGS.ja = {
     msg_shapesort_shape_moon: "月",
     game_linkpairs: "ペアをつなぐ",
     home_linkpairs_desc: "同じ記号のペアを線でつなぎます。線は交差せず、すべてのマスを使います。数字か動物、5×5から9×9まで、電子ペーパー向け。なぞっても、タップしても描けます。",
+    home_linkpairs_desc_store: "同じ記号のペアを線でつなぎます。線は交差せず、すべてのマスを使います。数字か動物、5×5から9×9まで、なぞっても、タップしても描けます。",
     linkpairs_new_game: "新しい問題",
     linkpairs_level_label: "レベル",
     linkpairs_level_easy: "やさしい (5 x 5)",

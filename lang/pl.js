@@ -2341,6 +2341,7 @@ STRINGS.pl = {
     msg_shapesort_shape_moon: "Księżyc",
     game_linkpairs: "Połącz pary",
     home_linkpairs_desc: "Połącz każdą parę jednakowych symboli linią – linie nigdy się nie krzyżują, a każde pole jest wykorzystane. Cyfry albo zwierzęta, od 5 x 5 do 9 x 9, dla e-papieru; rysujesz przeciągając albo stukając.",
+    home_linkpairs_desc_store: "Połącz każdą parę jednakowych symboli linią – linie nigdy się nie krzyżują, a każde pole jest wykorzystane. Cyfry albo zwierzęta, od 5 x 5 do 9 x 9; rysujesz przeciągając albo stukając.",
     linkpairs_new_game: "Nowa łamigłówka",
     linkpairs_level_label: "Poziom",
     linkpairs_level_easy: "Łatwy (5 x 5)",

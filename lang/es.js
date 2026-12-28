@@ -2340,6 +2340,7 @@ STRINGS.es = {
     msg_shapesort_shape_moon: "Luna",
     game_linkpairs: "Unir las parejas",
     home_linkpairs_desc: "Une cada pareja de símbolos iguales con una línea: las líneas nunca se cruzan y se usan todas las casillas. Números o animales, de 5 x 5 a 9 x 9, hecho para tinta electrónica; se dibuja arrastrando o tocando.",
+    home_linkpairs_desc_store: "Une cada pareja de símbolos iguales con una línea: las líneas nunca se cruzan y se usan todas las casillas. Números o animales, de 5 x 5 a 9 x 9, se dibuja arrastrando o tocando.",
     linkpairs_new_game: "Nuevo acertijo",
     linkpairs_level_label: "Nivel",
     linkpairs_level_easy: "Fácil (5 x 5)",

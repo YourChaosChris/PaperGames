@@ -2340,6 +2340,7 @@ STRINGS.zh = {
     msg_shapesort_shape_moon: "月亮",
     game_linkpairs: "连接成对",
     home_linkpairs_desc: "用线把每一对相同的符号连起来——线永不交叉，并且用上每一个格子。数字或动物，5×5 到 9×9，专为电子墨水屏设计；拖动或点按都能画线。",
+    home_linkpairs_desc_store: "用线把每一对相同的符号连起来——线永不交叉，并且用上每一个格子。数字或动物，5×5 到 9×9；拖动或点按都能画线。",
     linkpairs_new_game: "新谜题",
     linkpairs_level_label: "难度",
     linkpairs_level_easy: "简单 (5 x 5)",

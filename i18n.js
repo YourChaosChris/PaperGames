@@ -2433,6 +2433,7 @@ const STRINGS = {
     msg_shapesort_shape_moon: "Moon",
     game_linkpairs: "Link the Pairs",
     home_linkpairs_desc: "Join each pair of equal symbols with a line - lines never cross, and every cell is used. Numbers or animals, 5 x 5 to 9 x 9, made for e-ink; draw by dragging or by tapping.",
+    home_linkpairs_desc_store: "Join each pair of equal symbols with a line - lines never cross, and every cell is used. Numbers or animals, 5 x 5 to 9 x 9; draw by dragging or by tapping.",
     linkpairs_new_game: "New puzzle",
     linkpairs_level_label: "Level",
     linkpairs_level_easy: "Easy (5 x 5)",
