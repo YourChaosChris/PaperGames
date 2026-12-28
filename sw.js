@@ -1997,7 +1997,7 @@ const FILE_HASHES = {
   "skat-history.html": "68f13851",
   "german-cards.js": "513b7688",
   "skat-core.js": "162c3caf",
-  "skat-ai.js": "1bb054e7",
+  "skat-ai.js": "3e885921",
   "skat-app.js": "2ba7dd0b",
   "schafkopf.html": "b2bd122d",
   "schafkopf-rules.html": "76b04631",

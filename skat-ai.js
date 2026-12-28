@@ -120,6 +120,8 @@ const SkatAi = (function () {
       const full = hand;   // matadors count hand + skat
       TYPES.concat(["null"]).forEach((t) => {
         let rating;
+        // Null after taking the skat is worth 23: not allowed above that bid.
+        if (t === "null" && s.bid > 23) return;
         if (t === "null") rating = 1.5 - nullRisk(keep) * 1.2;
         else if (t === "grand") {
           const g = grandRating(keep);

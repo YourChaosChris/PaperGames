@@ -158,6 +158,18 @@ for (let g = 0; g < 1000; g++) {
   stats.maxValue = Math.max(stats.maxValue, s.result.value);
 }
 
+// A bid above the Null value: the computer must never choose Null after taking the skat
+// (announce() would refuse it, the state would be lost and the game would stand still).
+{
+  const hand = [];
+  ["C", "S", "H", "D"].forEach((suit) => [7, 8, 9].forEach((rank) => hand.push({ rank, suit })));
+  [18, 23, 24, 48].forEach((bid) => [1, 2, 3].forEach((level) => {
+    const s = { phase: "announce", declarer: 1, dealer: 0, handGame: false, bid, hands: [[], hand.slice(), []] };
+    const c = A.discardAndGame(s, level, () => 0.5);
+    if (C.announceProblem(s, { type: c.type })) fails.push("bid " + bid + " level " + level + ": computer chooses " + c.type + ", " + C.announceProblem(s, { type: c.type }));
+  }));
+}
+
 console.log(JSON.stringify(stats));
 if (fails.length) {
   console.log(fails.slice(0, 20).join("\n"));
