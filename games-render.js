@@ -47,7 +47,7 @@ const GamesRender = (function () {
       '<div class="game-select-item game-compact" data-slug="' + game.slug + '">' +
       '<button type="button" class="favorite-toggle" data-slug="' + game.slug + '"></button>' +
       '<div class="game-select-title">' + game.icon + ' <span data-i18n="' + game.nameKey + '">' + game.nameText + '</span></div>' +
-      '<a href="' + game.slug + '.html" class="primary small game-compact-play" data-i18n="nav_play">Play</a>' +
+      '<a href="' + game.slug + '.html" class="secondary small game-compact-play" data-i18n="nav_play">Play</a>' +
       '</div>'
     );
   }

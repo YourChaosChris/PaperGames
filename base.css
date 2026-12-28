@@ -1,7 +1,7 @@
 /* PaperGames base styles: shared by every page. Game-specific rules live in css/<game>.css. */
 /* PaperGames – einfache, E‑Ink-freundliche Gestaltung */
 :root {
-  --bg: #f5f5f5;
+  --bg: #fff;
   --bg-alt: #e3e3e3;
   --border: #111;
   --text: #111;
@@ -102,15 +102,20 @@ html.text-size-xlarge .dg-scores td {
 #app {
   max-width: 900px;
   margin: 0 auto;
-  padding: var(--space-1);
+  padding: var(--space-1) var(--space-3);
+}
+
+@media (min-width: 700px) {
+  #app {
+    padding: var(--space-2) var(--space-5);
+  }
 }
 
 .app-header {
   display: flex;
   justify-content: space-between;
 align-items: center;
-  margin-bottom: var(--space-1);
-  border-bottom: var(--border-width) solid var(--border);
+  margin-bottom: var(--space-2);
   padding-bottom: var(--space-1);
 }
 
@@ -223,12 +228,26 @@ a.secondary {
 button.primary,
 a.primary {
   background: var(--accent);
+  border-color: var(--accent);
   color: #fff;
+  border-radius: 1.75rem;
 }
 
+/* Buttons have no box; only the most important action (primary) is filled.
+   Board cells keep their own lines. */
 button.secondary,
-a.secondary {
-  background: var(--bg-alt);
+a.secondary,
+.board-actions button,
+.sudoku-numpad-btn {
+  background: var(--surface);
+  border-color: transparent;
+  font-weight: 500;
+}
+
+button:active,
+a.primary:active,
+a.secondary:active {
+  outline: 2px solid var(--text);
 }
 
 button.small,
@@ -290,7 +309,7 @@ button[data-i18n="undo_button"]:disabled {
   opacity: 1;
   color: #111;
   background: var(--surface);
-  border-color: #111;
+  border-color: transparent;
 }
 
 /* A greyed-out control button (Roll, Discard, ...) also gets its label
@@ -377,20 +396,18 @@ flex-wrap: wrap;
 }
 
 button.active-mode,
-.settings-segmented button.active {
-  background: #000000;
-  color: #ffffff;
-  border-color: #000000;
+button.mode-btn.active-mode {
+  background: var(--surface);
+  color: var(--text);
+  border-color: transparent;
+  border-bottom: 3px solid var(--text);
+  border-radius: 0;
   font-weight: 800;
 }
 
+/* A section: set apart by space, not by a box. */
 .card {
-  background: var(--surface);
-  border: var(--border-width) solid var(--border);
-  border-radius: var(--radius);
-  box-shadow: none;
-  padding: var(--space-3) var(--space-3);
-  margin-bottom: var(--space-2);
+  margin-bottom: 2.25rem;
 }
 
 /* A quick way to skip past 25 games' worth of cards to the category
@@ -1139,12 +1156,12 @@ font-size: 1.2rem;
 .lang-select,
 .game-select {
   font-family: inherit;
-  font-weight: 700;
+  font-weight: 500;
   font-size: 0.7rem;
   padding: var(--space-1) var(--space-5) var(--space-1) var(--space-2);
   border-radius: var(--radius);
-  border: var(--border-width) solid var(--border);
-  background: var(--bg-alt) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath fill='%23111' d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 0.5rem center;
+  border: var(--border-width) solid transparent;
+  background: var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath fill='%23111' d='M1 1l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 0.5rem center;
   background-size: 0.6rem;
   color: var(--text);
   cursor: pointer;
@@ -1221,7 +1238,7 @@ margin: var(--space-2) 0;
 .site-nav-link {
   display: inline-block;
   padding: var(--space-2) var(--space-3);
-  border: var(--border-width) solid var(--border);
+  border: var(--border-width) solid transparent;
   border-radius: var(--radius);
   font-size: 0.9rem;
   font-weight: 700;
@@ -1232,8 +1249,12 @@ margin: var(--space-2) 0;
 }
 
 .site-nav-link.active-mode {
-  background: var(--accent);
-  color: #fff;
+  background: var(--surface);
+  color: var(--text);
+  border-color: transparent;
+  border-bottom: 3px solid var(--text);
+  border-radius: 0;
+  font-weight: 800;
 }
 
 @media (max-width: 800px) {
@@ -1361,7 +1382,7 @@ margin: var(--space-2) 0;
   justify-content: center;
   min-height: 44px;
   padding: 0 12px;
-  border: 2px solid #000;
+  border: 2px solid transparent;
   border-radius: 0;
   color: #000;
   background: var(--surface);
@@ -1537,8 +1558,8 @@ margin: var(--space-2) 0;
 
 /* Home page */
 .home-hero {
-  text-align: center;
-  padding: var(--space-4);
+  text-align: left;
+  padding: var(--space-4) 0;
 }
 
 /* Icon and heading share one line, so the hero leaves room for the
@@ -1568,7 +1589,7 @@ margin: var(--space-2) 0;
 
 .home-tagline {
   color: var(--muted);
-  font-weight: 700;
+  font-weight: 400;
   margin: 0 0 var(--space-3);
 }
 
@@ -1639,7 +1660,8 @@ margin: var(--space-2) 0;
 .offline-status {
   min-height: 1.5em;
   margin: var(--space-1) 0 0;
-  font-weight: 700;
+  font-weight: 400;
+  font-size: 0.85rem;
   color: var(--text);
 }
 
@@ -1654,7 +1676,7 @@ margin: var(--space-2) 0;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
 }
 
 /* Flexbox `gap` fallback: margin-based spacing instead, since some E-Ink browsers (Tolino confirmed) don't support `gap` on a flex container and render items with zero space between them. */
@@ -1777,9 +1799,8 @@ margin: var(--space-2) 0;
 
 /* Home page: game selection, Chess and Go shown with equal weight */
 .game-select-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: var(--space-2);
+  display: flex;
+  flex-wrap: wrap;
   margin: var(--space-2) 0;
 }
 
@@ -1792,20 +1813,59 @@ margin: var(--space-2) 0;
   margin: 0;
 }
 
+/* Lists: picture, name and star, one line each, two side by side. */
 .game-select-item {
   position: relative;
-  background: var(--surface);
-  border: var(--border-width) solid var(--border);
-  border-radius: var(--radius);
-  padding: var(--space-3);
+  box-sizing: border-box;
+  width: 50%;
   padding-right: 3.5rem;
   display: flex;
   flex-direction: column;
+  justify-content: center;
 }
 
 [dir="rtl"] .game-select-item {
-  padding-right: var(--space-3);
+  padding-right: 0;
   padding-left: 3.5rem;
+}
+
+@media (max-width: 420px) {
+  .game-select-item {
+    width: 100%;
+  }
+}
+
+/* The description stays in the page for the search and search engines;
+   it is read on the rules page. */
+.game-select-grid .game-select-desc,
+.game-select-grid .game-select-family,
+.game-select-grid .game-select-actions,
+[data-i18n="all_games_intro"] {
+  display: none;
+}
+
+.game-select-grid .game-select-title {
+  display: flex;
+  align-items: center;
+  min-height: 4rem;
+  margin: 0;
+  font-weight: 500;
+}
+
+.game-select-grid .game-select-icon-svg,
+.game-select-grid .game-select-icon-svg svg {
+  width: 2.5rem;
+  height: 2.5rem;
+  flex: none;
+}
+
+.game-select-grid .game-select-icon-svg {
+  margin-right: var(--space-3);
+}
+
+[dir="rtl"] .game-select-grid .game-select-icon-svg {
+  margin-right: 0;
+  margin-left: var(--space-3);
 }
 
 /* Favorite star toggle: filled vs. outline glyph (★/☆) rather
@@ -1813,7 +1873,8 @@ margin: var(--space-2) 0;
    the card's own top-right corner rather than taking up layout space. */
 .favorite-toggle {
   position: absolute;
-  top: 0.4rem;
+  top: 50%;
+  margin-top: -22px;
   right: 0.4rem;
   width: 44px;
   height: 44px;
@@ -1947,19 +2008,25 @@ margin: var(--space-2) 0;
   flex: 1 1 220px;
   padding: var(--space-2) var(--space-2);
   font-size: 0.95rem;
-  border: var(--border-width) solid var(--border);
-  border-radius: var(--radius);
+  border: 0;
+  border-bottom: 2px solid var(--text);
+  border-radius: 0;
   background: var(--surface);
   color: var(--text);
   box-sizing: border-box;
   min-height: 44px;
 }
 
+.games-search-input::placeholder {
+  color: #333;
+  opacity: 1;
+}
+
 .games-sort-select {
   min-height: 44px;
   padding: var(--space-2) var(--space-2);
   font-size: 0.95rem;
-  border: var(--border-width) solid var(--border);
+  border: var(--border-width) solid transparent;
   border-radius: var(--radius);
   background: var(--surface);
   color: var(--text);
@@ -2291,11 +2358,11 @@ max-width: 540px;
 .sudoku-numpad-btn {
   width: 44px;
   height: 44px;
-  border: var(--border-width) solid var(--border);
+  border: var(--border-width) solid transparent;
   border-radius: var(--radius);
   background: var(--surface);
-  font-size: 1.1rem;
-  font-weight: 700;
+  font-size: 1.6rem;
+  font-weight: 500;
   cursor: pointer;
   box-sizing: border-box;
 }
@@ -2811,9 +2878,11 @@ margin-bottom: 0.5rem;
 }
 
 .settings-segmented button.active {
-  background: #000000;
-  color: #ffffff;
-  border-color: #000000;
+  background: var(--surface);
+  color: var(--text);
+  border-color: transparent;
+  border-bottom: 3px solid var(--text);
+  border-radius: 0;
   font-weight: 800;
 }
 
@@ -3708,11 +3777,9 @@ button.concan-meld {
   min-height: 44px;
   padding: 8px 11px;
   box-sizing: border-box;
-  border: 1px solid currentColor;
-  border-radius: 6px;
   color: inherit;
-  font-weight: 600;
-  text-decoration: none;
+  font-weight: 500;
+  text-decoration: underline;
   overflow-wrap: anywhere;
 }
 
@@ -3831,34 +3898,48 @@ button.concan-meld {
   margin: var(--space-2) 0 0;
 }
 
+
+
+
+
+/* Categories: symbol, name and number, two side by side, no boxes. */
 .category-tile {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  width: 23.5%;
-  min-height: 5.5rem;
-  margin: 0 2% var(--space-2) 0;
-  padding: var(--space-2) var(--space-1);
-  border: var(--border-width) solid var(--border);
-  border-radius: var(--radius);
-  background: var(--surface);
+  display: block;
+  position: relative;
+  box-sizing: border-box;
+  width: 50%;
+  min-height: 3.75rem;
+  padding: 0.5rem 0.5rem 0.5rem 3.25rem;
   color: var(--text);
-  text-align: center;
   text-decoration: none;
-  line-height: 1.2;
+  text-align: left;
+  line-height: 1.3;
 }
 
-.category-tile:nth-child(4n) {
-  margin-right: 0;
+.category-tile > :first-child {
+  position: absolute;
+  left: 0;
+  top: 0.75rem;
+}
+
+[dir="rtl"] .category-tile {
+  padding-left: 0.5rem;
+  padding-right: 3.25rem;
+  text-align: right;
+}
+
+[dir="rtl"] .category-tile > :first-child {
+  left: auto;
+  right: 0;
+}
+
+.category-tile-name,
+.category-tile-count {
+  display: block;
 }
 
 .category-tile-name {
-  font-weight: 700;
-  font-size: 0.85rem;
-  margin-top: var(--space-1);
-  /* Long words ("Strategiespiele") break at a syllable with a hyphen (the
-     page has lang set), not anywhere; break-word only as a last resort. */
+  font-weight: 500;
   -webkit-hyphens: auto;
   hyphens: auto;
   overflow-wrap: break-word;
@@ -3866,6 +3947,7 @@ button.concan-meld {
 
 .category-tile-count {
   font-size: 0.8rem;
+  font-weight: 400;
 }
 
 .about-back-top {
@@ -3900,18 +3982,6 @@ button.concan-meld {
 }
 
 @media (max-width: 520px) {
-  .category-tile {
-      width: 49%;
-    }
-    .category-tile:nth-child(2n) {
-      margin-right: 0;
-    }
-    .category-tile:nth-child(4n) {
-      margin-right: 0;
-    }
-    .category-tile:nth-child(odd) {
-      margin-right: 2%;
-    }
     .pager-btn {
       min-width: 5rem;
       padding: var(--space-2);
@@ -3944,51 +4014,10 @@ button.concan-meld {
   margin: 0;
 }
 
-.category-tile {
-  min-height: 4.6rem;
-}
 
-/* The tile grid uses physical margins; mirror their spacing for Arabic. */
-[dir="rtl"] .category-tile {
-  margin-right: 0;
-  margin-left: 2%;
-}
 
-[dir="rtl"] .category-tile:nth-child(4n) {
-  margin-left: 0;
-}
 
-@media (max-width: 520px) {
-  [dir="rtl"] .category-tile:nth-child(2n) {
-      margin-left: 0;
-    }
-    [dir="rtl"] .category-tile:nth-child(4n) {
-      margin-left: 0;
-    }
-    [dir="rtl"] .category-tile:nth-child(odd) {
-      margin-left: 2%;
-    }
-  }
 
-@media (min-width: 521px) {
-  /* Nine tiles: five per row on wider screens, so the home page still fits
-     one screen (the narrow two-column layout below 521 px is unchanged). */
-  .category-tile {
-      width: 18.4%;
-    }
-    .category-tile:nth-child(4n) {
-      margin-right: 2%;
-    }
-    .category-tile:nth-child(5n) {
-      margin-right: 0;
-    }
-    [dir="rtl"] .category-tile:nth-child(4n) {
-      margin-left: 2%;
-    }
-    [dir="rtl"] .category-tile:nth-child(5n) {
-      margin-left: 0;
-    }
-  }
 
 .pager-btn {
   white-space: nowrap;
@@ -4945,7 +4974,6 @@ button.concan-meld {
   color: var(--text);
 }
 
-:root.theme-color .card { box-shadow: var(--shadow); }
 
 /* Only the buttons of the frame: board cells and cards are buttons too and
    keep their own look. */
@@ -4953,7 +4981,7 @@ button.concan-meld {
 :root.theme-color button.secondary:not(.square),
 :root.theme-color button.mode-btn,
 :root.theme-color .game-page .game-home-link {
-  border: 1px solid var(--border);
+  border: 1px solid transparent;
   border-radius: var(--radius);
   background-color: var(--surface);
   color: var(--text);
@@ -4961,10 +4989,7 @@ button.concan-meld {
 
 :root.theme-color button.primary:not(.square),
 :root.theme-color a.primary,
-:root.theme-color button.active-mode,
-:root.theme-color .settings-segmented button.active,
-:root.theme-color .ai-color-btn.active,
-:root.theme-color .site-nav-link.active-mode {
+:root.theme-color .ai-color-btn.active {
   background-color: var(--primary);
   border-color: var(--primary);
   color: var(--primary-text);
