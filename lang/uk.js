@@ -41,7 +41,7 @@ STRINGS.uk = {
     support_hint_text: "Подобається PaperGames? Якщо хочеш, можеш підтримати гру чайовими. Усі ігри залишаються безкоштовними.",
     support_hint_more: "Дізнатися більше",
     support_hint_close: "Закрити",
-    home_categories_title: "Ігри за категоріями",
+    home_categories_title: "Добірки",
     home_cat_count: "Ігор: {n}",
     home_favorites_all: "Усі улюблені ({n})",
     home_history_link: "Звідки походять ігри?",

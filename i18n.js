@@ -53,7 +53,7 @@ const STRINGS = {
     support_hint_text: "Enjoying PaperGames? If you like, you can support it with a tip. All games stay free.",
     support_hint_more: "Learn more",
     support_hint_close: "Close",
-    home_categories_title: "Games by category",
+    home_categories_title: "Collections",
     home_cat_count: "{n} games",
     home_favorites_all: "All favorites ({n})",
     home_history_link: "Where do the games come from?",

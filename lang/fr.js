@@ -41,7 +41,7 @@ STRINGS.fr = {
     support_hint_text: "Tu aimes PaperGames ? Si tu veux, tu peux le soutenir avec un pourboire. Tous les jeux restent gratuits.",
     support_hint_more: "En savoir plus",
     support_hint_close: "Fermer",
-    home_categories_title: "Jeux par catégorie",
+    home_categories_title: "Collections",
     home_cat_count: "{n} jeux",
     home_favorites_all: "Tous les favoris ({n})",
     home_history_link: "D’où viennent les jeux ?",

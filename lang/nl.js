@@ -41,7 +41,7 @@ STRINGS.nl = {
     support_hint_text: "Vind je PaperGames leuk? Als je wilt, kun je het steunen met een fooi. Alle spellen blijven gratis.",
     support_hint_more: "Meer informatie",
     support_hint_close: "Sluiten",
-    home_categories_title: "Spellen per categorie",
+    home_categories_title: "Verzamelingen",
     home_cat_count: "{n} spellen",
     home_favorites_all: "Alle favorieten ({n})",
     home_history_link: "Waar komen de spellen vandaan?",

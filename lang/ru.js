@@ -41,7 +41,7 @@ STRINGS.ru = {
     support_hint_text: "Нравится PaperGames? Если хочешь, можешь поддержать игру чаевыми. Все игры остаются бесплатными.",
     support_hint_more: "Подробнее",
     support_hint_close: "Закрыть",
-    home_categories_title: "Игры по категориям",
+    home_categories_title: "Подборки",
     home_cat_count: "Игр: {n}",
     home_favorites_all: "Все избранные ({n})",
     home_history_link: "Откуда пришли игры?",

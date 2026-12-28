@@ -41,7 +41,7 @@ STRINGS.it = {
     support_hint_text: "Ti piace PaperGames? Se vuoi, puoi sostenerlo con una mancia. Tutti i giochi restano gratuiti.",
     support_hint_more: "Scopri di più",
     support_hint_close: "Chiudi",
-    home_categories_title: "Giochi per categoria",
+    home_categories_title: "Raccolte",
     home_cat_count: "{n} giochi",
     home_favorites_all: "Tutti i preferiti ({n})",
     home_history_link: "Da dove vengono i giochi?",

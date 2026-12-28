@@ -42,7 +42,7 @@ STRINGS.ar = {
     support_hint_text: "هل تستمتع بـ PaperGames؟ إن أردت، يمكنك دعمه بإكرامية. تبقى جميع الألعاب مجانية.",
     support_hint_more: "اعرف المزيد",
     support_hint_close: "إغلاق",
-    home_categories_title: "الألعاب حسب الفئة",
+    home_categories_title: "المجموعات",
     home_cat_count: "الألعاب: {n}",
     home_favorites_all: "كل المفضلة ({n})",
     home_history_link: "من أين جاءت الألعاب؟",

@@ -41,7 +41,7 @@ STRINGS.zh = {
     support_hint_text: "喜欢 PaperGames 吗？如果你愿意，可以打赏支持。所有游戏始终免费。",
     support_hint_more: "了解更多",
     support_hint_close: "关闭",
-    home_categories_title: "按类别浏览游戏",
+    home_categories_title: "合集",
     home_cat_count: "{n} 款游戏",
     home_favorites_all: "全部收藏（{n}）",
     home_history_link: "这些游戏从哪里来？",

@@ -41,7 +41,7 @@ STRINGS.de = {
     support_hint_text: "Gefällt dir PaperGames? Wenn du magst, kannst du es mit einem Trinkgeld unterstützen. Alle Spiele bleiben kostenlos.",
     support_hint_more: "Mehr erfahren",
     support_hint_close: "Schließen",
-    home_categories_title: "Spiele nach Kategorie",
+    home_categories_title: "Sammlungen",
     home_cat_count: "{n} Spiele",
     home_favorites_all: "Alle Favoriten ({n})",
     home_history_link: "Woher kommen die Spiele?",

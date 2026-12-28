@@ -41,7 +41,7 @@ STRINGS.pl = {
     support_hint_text: "Podoba ci się PaperGames? Jeśli chcesz, możesz wesprzeć je napiwkiem. Wszystkie gry pozostają darmowe.",
     support_hint_more: "Dowiedz się więcej",
     support_hint_close: "Zamknij",
-    home_categories_title: "Gry według kategorii",
+    home_categories_title: "Kolekcje",
     home_cat_count: "Gier: {n}",
     home_favorites_all: "Wszystkie ulubione ({n})",
     home_history_link: "Skąd pochodzą gry?",

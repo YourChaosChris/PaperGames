@@ -41,7 +41,7 @@ STRINGS.ja = {
     support_hint_text: "PaperGamesを楽しんでいますか？よろしければチップで応援できます。すべてのゲームは無料のままです。",
     support_hint_more: "詳しく見る",
     support_hint_close: "閉じる",
-    home_categories_title: "カテゴリー別のゲーム",
+    home_categories_title: "コレクション",
     home_cat_count: "{n}個のゲーム",
     home_favorites_all: "お気に入りをすべて見る（{n}）",
     home_history_link: "ゲームはどこから来たの？",
