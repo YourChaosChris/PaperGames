@@ -7113,32 +7113,24 @@ if (typeof window !== "undefined") {
 if (typeof document !== "undefined") {
   document.addEventListener("DOMContentLoaded", function () {
     if (!window.PAPERGAMES_APP) return;
+    // Pages the apps do not ship (tools/sync-web.js of the iOS app).
+    var notShipped = /^(guide|devices|press)\.html([?#]|$)/;
+    function removeLink(link) {
+      if (!notShipped.test((link.getAttribute("href") || "").split("/").pop())) return;
+      var parent = link.parentNode;
+      link.remove();
+      if (parent && /^(P|LI)$/.test(parent.tagName) && !parent.textContent.trim() && !parent.querySelector("a, img, button")) parent.remove();
+    }
     function removeWebLinks(root) {
-      var links = (root || document).querySelectorAll('a[href]');
-      for (var i = 0; i < links.length; i++) {
-        var target = (links[i].getAttribute("href") || "").split(/[?#]/)[0].split("/").pop();
-        if (target !== "guide.html" && target !== "devices.html" && target !== "press.html") continue;
-        var parent = links[i].parentNode;
-        links[i].remove();
-        if (parent && /^(P|LI)$/.test(parent.tagName) && !parent.textContent.trim() && !parent.querySelector("a, img, button")) parent.remove();
-      }
+      if (root.matches && root.matches("a[href]")) removeLink(root);
+      var links = root.querySelectorAll("a[href]");
+      for (var i = 0; i < links.length; i++) removeLink(links[i]);
     }
     removeWebLinks(document);
     // Some page scripts add footer/menu links after DOMContentLoaded.
     new MutationObserver(function (records) {
       records.forEach(function (record) {
-        record.addedNodes.forEach(function (node) {
-          if (node.nodeType !== 1) return;
-          if (node.matches && node.matches('a[href]')) {
-            var href = (node.getAttribute("href") || "").split(/[?#]/)[0].split("/").pop();
-            if (href === "guide.html" || href === "devices.html" || href === "press.html") {
-              var parent = node.parentNode;
-              node.remove();
-              if (parent && /^(P|LI)$/.test(parent.tagName) && !parent.textContent.trim() && !parent.querySelector("a, img, button")) parent.remove();
-            }
-          }
-          removeWebLinks(node);
-        });
+        record.addedNodes.forEach(function (node) { if (node.nodeType === 1) removeWebLinks(node); });
       });
     }).observe(document.documentElement, { childList: true, subtree: true });
     var list = document.querySelectorAll('[data-i18n="footer_quillwild"], [data-i18n="nav_devices"]');
