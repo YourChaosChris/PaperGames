@@ -629,6 +629,7 @@ STRINGS.nl = {
     release_v327: "Klappenkist en pindobbelen: de beurt van de computer gaat nu worp voor worp; tik op Verder of sla de beurt over.",
     release_v328: "Kaartachterkanten (in de instellingen) en het lettermotief bij Paren zijn nu voor iedereen beschikbaar.",
     release_v329: "Twee spellen hebben nieuwe namen: Patience met vier vakken en Kruissommen. Opgeslagen spellen blijven bewaard.",
+    release_v332: "Luchtigere pagina's: geen kaders, spellenlijsten in twee kolommen per soort en zelden gebruikte knoppen onder Meer. De Skat-computer loopt niet meer vast.",
     release_v331: "Nieuw: uitleg in plaatjes voor alle spellen, meer dagpuzzels en tipknoppen, en meer bordformaten en regels in verschillende spellen. De statistiek toont alleen gespeelde spellen.",
     release_v330: "Nieuw: een kleurenweergave, aan te zetten via Instellingen, Weergave. Papier blijft de standaard. Arabische tekst wordt op iPhones goed getoond.",
     release_v326: "Backgammon: de versies Tawla 31 en Mahbousa. Stippen en vakjes: optioneel voorgetekende lijnen. Rummy: Hand-Rommé kan voor één ronde worden aangezet. Marble Brink: de eraf geduwde knikker wordt aangegeven. Dice Drift: stap opzij. Klappenkasten noemt wat de computer deed. De adventsdeurtjes blijven open tot 31 januari.",

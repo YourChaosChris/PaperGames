@@ -748,6 +748,7 @@ STRINGS.es = {
     release_v327: "Caja de fichas y dados de clavijas: el turno del ordenador avanza ahora tirada a tirada; toca Continuar o salta el turno.",
     release_v328: "Los reversos de cartas (en los ajustes) y el motivo de letras de Parejas están ahora disponibles para todos.",
     release_v329: "Dos juegos tienen nuevos nombres: Solitario de cuatro celdas y Sumas cruzadas. Las partidas guardadas se conservan.",
+    release_v332: "Páginas más despejadas: sin recuadros, listas de juegos en dos columnas por tipo y botones poco usados en Más. El ordenador de Skat ya no se atasca.",
     release_v331: "Novedades: instrucciones con dibujos para todos los juegos, más rompecabezas del día y botones de pista, y más tamaños de tablero y reglas en varios juegos. Las estadísticas solo muestran los juegos jugados.",
     release_v330: "Novedad: apariencia en color, se activa en Ajustes, Apariencia. El modo papel sigue siendo el predeterminado. El árabe se ve correctamente en iPhone.",
     release_v326: "Backgammon: las versiones Tawla 31 y Mahbousa. Puntos y cajas: líneas iniciales opcionales. Rummy: el Hand-Rommé se puede activar para una ronda. Marble Brink: se marca la canica expulsada. Dice Drift: paso lateral. Klappenkasten nombra lo que jugó el ordenador. Las puertas del Adviento siguen abiertas hasta el 31 de enero.",

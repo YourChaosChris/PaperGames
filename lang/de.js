@@ -823,6 +823,7 @@ STRINGS.de = {
     release_v327: "Klappenkasten und Steckwürfeln: Der Zug des Computers läuft jetzt Wurf für Wurf; tippe auf Weiter oder überspringe den Zug.",
     release_v328: "Kartenrückseiten (in den Einstellungen) und das Buchstaben-Motiv bei Paare gibt es jetzt für alle.",
     release_v329: "Zwei Spiele heißen jetzt anders: Vier-Felder-Patience und Kreuzsummen. Spielstände bleiben erhalten.",
+    release_v332: "Luftigere Seiten: keine Kästen, Spielelisten in zwei Spalten nach Art, seltene Knöpfe unter Mehr. Der Skat-Computer bleibt nicht mehr hängen.",
     release_v331: "Neu: Bildanleitungen für alle Spiele, mehr Tagesrätsel und Tipp-Knöpfe sowie weitere Brettgrößen und Regeln in mehreren Spielen. Die Statistik zeigt nur noch gespielte Spiele.",
     release_v330: "Neu: eine Farbdarstellung, einzuschalten unter Einstellungen, Darstellung. Papier bleibt Standard. Arabische Schrift wird auf iPhones richtig angezeigt.",
     release_v326: "Backgammon: die Versionen Tawla 31 und Mahbousa. Käsekästchen: wahlweise vorgegebene Linien. Rommé: Hand-Rommé lässt sich für eine Runde einschalten. Kugelschub: die hinausgeschobene Kugel wird markiert. Würfelspur: Schritt zur Seite. Klappenkasten nennt, was der Computer gespielt hat. Die Adventstürchen bleiben bis 31. Januar offen.",
