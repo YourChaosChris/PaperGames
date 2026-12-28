@@ -73,7 +73,17 @@ const GameCategories = (function () {
   }
 
   // One page of a list: { items, page, pages } (page clamped to 1..pages).
+  // The groups of "All Games", the same in the website and the apps: every game once, in the
+  // most fitting one. The category pages keep their own content.
+  const GROUPS = ["cards", "strategy", "race", "puzzles", "party"];
+  function groupOf(g) {
+    if (g.keywords && g.keywords.indexOf("cards") !== -1) return "cards";
+    return g.slug === "adventurebook" ? "puzzles" : g.category;
+  }
+
   function pageOf(list, page) {
+    // The apps scroll through one list; pages are for e-readers in a browser.
+    if (typeof window !== "undefined" && window.PAPERGAMES_APP) return { items: list, page: 1, pages: 1 };
     const pages = Math.max(1, Math.ceil(list.length / PER_PAGE));
     const p = Math.min(Math.max(1, page || 1), pages);
     return { items: list.slice((p - 1) * PER_PAGE, p * PER_PAGE), page: p, pages };
@@ -95,7 +105,7 @@ const GameCategories = (function () {
       btn(page + 1, "pager_next", "pager-next");
   }
 
-  return { PER_PAGE, NEW_DAYS, NEW_MAX, PAGES, FAVORITES, ICONS, games, pageFromUrl, pageOf, pagerHTML };
+  return { PER_PAGE, NEW_DAYS, NEW_MAX, PAGES, FAVORITES, ICONS, GROUPS, groupOf, games, pageFromUrl, pageOf, pagerHTML };
 })();
 
 window.GameCategories = GameCategories;

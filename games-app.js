@@ -10,10 +10,10 @@
 // category's own page.
 
 (function () {
-  const state = { query: "", sort: "alpha", category: "all", family: "all", page: 1 };
-  const CATEGORY_PAGES = { strategy: 1, race: 1, puzzles: 1, party: 1, kids: 1 };
-  const CATEGORY_ORDER = ["strategy", "race", "puzzles", "party"];
+  const state = { query: "", sort: "type", category: "all", family: "all", page: 1 };
+  const CATEGORY_PAGES = { cards: 1, strategy: 1, race: 1, puzzles: 1, party: 1, kids: 1 };
   const CATEGORY_LABEL_KEY = {
+    cards: "home_section_cards",
     strategy: "home_section_strategy",
     race: "home_section_race",
     puzzles: "home_section_puzzles",
@@ -42,7 +42,7 @@
   // on top of its category.
   function matchesCategory(game) {
     if (state.category === "kids") return game.kids === true;
-    return state.category === "all" || game.category === state.category;
+    return state.category === "all" || GameCategories.groupOf(game) === state.category;
   }
 
   // Family (games-catalog.js `family`): a filter of its own. Picking a
@@ -96,11 +96,11 @@
       // The pages cut through the groups; each page shows the headings of
       // the groups it has games of.
       let ordered = [];
-      CATEGORY_ORDER.forEach((cat) => { ordered = ordered.concat(filtered.filter((g) => g.category === cat).sort(byDisplayName)); });
+      GameCategories.GROUPS.forEach((cat) => { ordered = ordered.concat(filtered.filter((g) => GameCategories.groupOf(g) === cat).sort(byDisplayName)); });
       view = GameCategories.pageOf(ordered, state.page);
       let html = "";
-      CATEGORY_ORDER.forEach((cat) => {
-        const group = view.items.filter((g) => g.category === cat);
+      GameCategories.GROUPS.forEach((cat) => {
+        const group = view.items.filter((g) => GameCategories.groupOf(g) === cat);
         if (!group.length) return;
         html += '<h3 class="games-group-title" data-i18n="' + CATEGORY_LABEL_KEY[cat] + '"></h3>';
         html += '<div class="game-select-grid">' + group.map(GamesRender.buildGameCardHTML).join("") + "</div>";
@@ -174,6 +174,7 @@
       });
     }
     if (sortSelect) {
+      sortSelect.value = state.sort;
       // games.html?sort=newest (the home page's "All new games" link).
       const wanted = new URLSearchParams(window.location.search).get("sort");
       if (wanted && sortSelect.querySelector('option[value="' + wanted + '"]')) {
