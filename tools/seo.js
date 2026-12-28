@@ -126,6 +126,13 @@ function headBlock(file, langs) {
     "  <script>" + LOOK_SCRIPT + "</script>"];
   langs.forEach((l) => lines.push('  <link rel="alternate" hreflang="' + l + '" href="' + url + "?lang=" + l + '">'));
   lines.push('  <link rel="alternate" hreflang="x-default" href="' + url + '">');
+  // With the policy tag in the head, Chromium no longer fetches the scripts at
+  // the end of the page ahead of time and compiles them late on the main thread
+  // (chess start 540 ms instead of 400 ms). Preloading them restores that; the
+  // policy itself stays as strict.
+  const page = fs.readFileSync(path.join(ROOT, file), "utf8");
+  const scripts = [...page.matchAll(/<script src="([^"]+)"[^>]*><\/script>/g)].map((m) => m[1]);
+  [...new Set(scripts)].forEach((src) => lines.push('  <link rel="preload" as="script" href="' + src + '">'));
   lines.push("  <!-- /seo -->");
   return lines.join("\n");
 }

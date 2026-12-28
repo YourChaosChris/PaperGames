@@ -21,7 +21,10 @@ async function overflow(page) {
 (async () => {
   const browser = await chromium.launch();
   const stats = { pawTaps: 0, panels: 0, chosen: 0, games: 0, ownFirst: 0 };
-  for (const run of [{ width: 600, height: 800, players: "2" }, { width: 360, height: 640, players: "3" }]) {
+  const runs = [{ width: 600, height: 800, players: "2" }, { width: 360, height: 640, players: "3" }];
+  // The dice are random: two games without a paw choice happen, so play further rounds then.
+  for (let i = 0; i < 8 && (i < runs.length || !stats.pawTaps || !stats.chosen); i++) {
+    const run = runs[i % runs.length];
     const vp = { width: run.width, height: run.height };
     const ctx = await browser.newContext({ viewport: vp, serviceWorkers: "block" });
     const page = await ctx.newPage();
@@ -127,8 +130,8 @@ async function overflow(page) {
   }
   await browser.close();
   console.log("paw taps " + stats.pawTaps + ", panels " + stats.panels + " (own roll first " + stats.ownFirst + "), new cards chosen " + stats.chosen);
-  if (!stats.pawTaps) fails.push("no paw choice came up in two full games");
-  if (!stats.chosen) fails.push("no open card was chosen in two full games");
+  if (!stats.pawTaps) fails.push("no paw choice came up in eight full games");
+  if (!stats.chosen) fails.push("no open card was chosen in eight full games");
   if (fails.length) {
     fails.slice(0, 30).forEach((f) => console.log("FAIL " + f));
     console.log("=== ZOOWURF UI: " + fails.length + " failure(s) ===");
