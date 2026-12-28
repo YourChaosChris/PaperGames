@@ -185,6 +185,11 @@ padding: 0.25rem 0.5rem;
   stroke-linejoin: round;
 }
 
+/* In the hand only turned: the shift of .shogi-piece-w is for pieces on the board. */
+.shogi-hand-piece.shogi-piece-w {
+  transform: rotate(180deg);
+}
+
 .shogi-hand-piece.shogi-piece-w .shogi-hand-piece-label {
   transform: rotate(180deg);
 }

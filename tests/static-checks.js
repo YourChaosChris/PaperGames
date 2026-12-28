@@ -303,7 +303,28 @@ function checkBrandParagraphs() {
   if (failures === before) ok("brand names only in their name paragraph: " + BRAND_PARAGRAPHS.map((b) => b.slug).join(", "));
 }
 
+// A stray closing tag once ended <main> before the board (zahlenbild.html), and a
+// transform meant for board pieces moved White's pieces in the Shogi hand.
+function checkBoardInMain() {
+  const before = failures;
+  for (const f of fs.readdirSync(ROOT).filter((n) => n.endsWith(".html"))) {
+    const html = fs.readFileSync(path.join(ROOT, f), "utf8");
+    const board = html.indexOf('id="board-section"');
+    if (board < 0) continue;
+    const end = html.indexOf("</main>");
+    if (end >= 0 && board > end) fail(f + ": #board-section after </main>");
+    for (const tag of ["section", "div", "main"]) {
+      const open = (html.match(new RegExp("<" + tag + "[\\s>]", "g")) || []).length;
+      const close = (html.match(new RegExp("</" + tag + ">", "g")) || []).length;
+      if (open !== close) fail(f + ": " + open + " <" + tag + "> but " + close + " </" + tag + ">");
+    }
+  }
+  if (!/\.shogi-hand-piece\.shogi-piece-w\s*\{\s*transform:\s*rotate\(180deg\);/.test(fs.readFileSync(path.join(ROOT, "css/shogi.css"), "utf8"))) fail("shogi: hand pieces of White must not be shifted like board pieces");
+  if (failures === before) ok("every board sits inside <main>, tags balanced; Shogi hand pieces only turned");
+}
+
 checkJsSyntax();
+checkBoardInMain();
 checkBrandParagraphs();
 checkAppShell();
 checkFileHashes();
