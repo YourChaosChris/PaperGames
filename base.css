@@ -4968,7 +4968,6 @@ button.concan-meld {
   color-scheme: light;
 }
 
-:root.theme-color .card,
 :root.theme-color select,
 :root.theme-color input:not([type="checkbox"]):not([type="radio"]),
 :root.theme-color textarea,
@@ -5085,4 +5084,186 @@ button.concan-meld {
     order: 4;
     flex: 1 0 100%;
   }
+}
+
+/* One left edge for everything: the text starts where the headings start,
+   the tap area may reach further out. */
+.card.home-hero,
+.card.home-hero-short {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+.home-hero-actions > * {
+  margin-left: 0;
+  margin-right: var(--space-4);
+}
+
+[dir="rtl"] .home-hero-actions > * {
+  margin-right: 0;
+  margin-left: var(--space-4);
+}
+
+[dir="rtl"] .home-hero {
+  text-align: right;
+}
+
+.site-nav {
+  margin-left: -10px;
+  margin-right: -10px;
+}
+
+.daily-game-links {
+  margin-left: -11px;
+  margin-right: -11px;
+}
+
+#board-section > #board-container,
+[dir="rtl"] #board-section > #board-container {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.game-page .game-home-link {
+  min-width: 44px;
+  padding: 0 12px;
+  margin-left: -14px;
+  margin-right: 0;
+  justify-content: flex-start;
+}
+
+[dir="rtl"] .game-page .game-home-link {
+  margin-left: 0;
+  margin-right: -14px;
+}
+
+.game-switch-icon {
+  flex: none;
+}
+
+/* Buttons under the board: one baseline, spread over the width. */
+.board-actions {
+  justify-content: space-between;
+  align-items: center;
+  margin-left: -10px;
+  margin-right: -10px;
+}
+
+.board-actions > button,
+.board-actions > a,
+[dir="rtl"] .board-actions > button,
+[dir="rtl"] .board-actions > a {
+  min-height: 44px;
+  margin: 0 0 var(--space-2);
+  padding: 0 10px;
+}
+
+/* The digits in one row, as wide as the grid. */
+.sudoku-numpad {
+  flex-wrap: nowrap;
+}
+
+.sudoku-numpad > .sudoku-numpad-btn {
+  flex: 1 1 0%;
+  width: auto;
+  min-width: 0;
+  height: 44px;
+  margin: 0;
+  padding: 0;
+}
+
+html.text-size-xlarge .sudoku-numpad {
+  flex-wrap: wrap;
+}
+
+html.text-size-xlarge .sudoku-numpad > .sudoku-numpad-btn {
+  flex: 0 0 20%;
+}
+
+/* "How does this work?" stands at the end of the hint line. */
+.hint-line {
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.hint-line > #board-info {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin-right: 0;
+}
+
+.hint-line > .howto-bar {
+  flex: 0 0 auto;
+  max-width: 50%;
+  margin: 0 -10px 0 var(--space-2);
+}
+
+[dir="rtl"] .hint-line > .howto-bar {
+  margin: 0 var(--space-2) 0 -10px;
+}
+
+[dir="rtl"] #board-info {
+  margin-right: 0;
+}
+
+/* The digits read 1 to 9 in every language, like the grid. */
+.sudoku-numpad {
+  direction: ltr;
+}
+
+/* All games: search and "Filter" in one row; label and field stay together. */
+.games-toolbar > .games-search-input {
+  flex: 1 1 10rem;
+  padding-left: 0;
+}
+
+.games-filter-panel {
+  flex: 1 0 100%;
+}
+
+.games-field {
+  display: inline-block;
+  white-space: nowrap;
+  margin-right: var(--space-4);
+}
+
+[dir="rtl"] .games-field {
+  margin-right: 0;
+  margin-left: var(--space-4);
+}
+
+.games-field select {
+  padding-left: var(--space-1);
+  max-width: 55vw;
+}
+
+.games-kind {
+  display: none;
+  margin: 0 0 var(--space-2);
+}
+
+@media (max-width: 600px) {
+  #games-category-chips {
+    display: none;
+  }
+  .games-kind {
+    display: block;
+  }
+}
+
+/* Colour view: the same, no white boxes behind menu entries and plain buttons. */
+:root.theme-color .site-nav-link,
+:root.theme-color .site-nav-link.active-mode,
+:root.theme-color button.secondary:not(.square),
+:root.theme-color button.mode-btn,
+:root.theme-color .game-page .game-home-link,
+:root.theme-color a.secondary {
+  background-color: transparent;
+}
+
+:root.theme-color .site-nav-link.active-mode,
+:root.theme-color button.active-mode {
+  border-bottom-color: var(--text);
+  border-radius: 0;
 }

@@ -170,7 +170,7 @@ const report = [];
   const hits = CAT.filter((g) => /s/i.test(g.nameText)).length;
   check((await page.$eval("#games-pager", (p) => (p.querySelector(".pager-now") || { textContent: "1" }).textContent)).indexOf("Seite 1") === 0 || hits <= 12, "a search does not start on page 1");
   await page.fill("#games-search", "");
-  await page.click('#games-category-chips .mode-btn[data-category="puzzles"]');
+  await page.selectOption("#games-kind", "puzzles"); // narrow screen: one select instead of the chips
   const puz = [];
   for (let k = 0; k < 10; k++) {
     puz.push(...(await slugs("#games-grid")));

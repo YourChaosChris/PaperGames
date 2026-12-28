@@ -85,6 +85,7 @@ Object.keys(STRINGS).forEach((lang) => {
     await page.goto(BASE_URL + "games.html");
     const options = await page.$$eval("#games-family option", (o) => o.map((x) => x.value));
     if (options.length !== F.length + 1) fails.push("family filter has " + options.length + " options, expected " + (F.length + 1));
+    await page.click("#games-filter");
     for (const f of F) {
       await page.selectOption("#games-family", f);
       const shown = (await page.$$eval("#games-grid .game-select-item", (els) => els.map((e) => e.getAttribute("data-slug")))).sort();
@@ -98,7 +99,7 @@ Object.keys(STRINGS).forEach((lang) => {
     const viaUrl = (await page.$$eval("#games-grid .game-select-item", (els) => els.map((e) => e.getAttribute("data-slug")))).sort();
     if (JSON.stringify(viaUrl) !== JSON.stringify(members.sudoku.slice().sort())) fails.push("games.html?family=sudoku shows " + viaUrl.join(", "));
     // Picking a category chip shows all families again.
-    await page.click('#games-category-chips .mode-btn[data-category="puzzles"]');
+    await page.selectOption("#games-kind", "puzzles"); // narrow screen: one select instead of the chips
     if ((await page.$eval("#games-family", (s) => s.value)) !== "all") fails.push("category chip did not reset the family filter");
 
     for (const g of G) {

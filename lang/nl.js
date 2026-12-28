@@ -1355,6 +1355,8 @@ STRINGS.nl = {
     all_games_intro: "Alle spellen van PaperGames op één plek. Zoek op naam, sorteer alfabetisch of op type, en tik op de ster om een spel aan je favorieten op de startpagina toe te voegen.",
     all_games_search_placeholder: "Spellen zoeken…",
     all_games_category_all: "Alle",
+    games_filter_button: "Filter",
+    games_kind_label: "Soort:",
     all_games_sort_label: "Sorteren op:",
     all_games_sort_alpha: "Alfabetisch",
     all_games_sort_type: "Type",

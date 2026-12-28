@@ -84,15 +84,35 @@
 
       <div class="games-toolbar">
         <input type="search" id="games-search" class="games-search-input" data-i18n-attr="placeholder:all_games_search_placeholder" placeholder="Search games…" aria-label="Search games" data-i18n-aria="Search games">
-        <label for="games-sort" class="games-sort-label" data-i18n="all_games_sort_label">Sort by:</label>
-        <select id="games-sort" class="games-sort-select" aria-label="Sort games">
-          <option value="alpha" data-i18n="all_games_sort_alpha">Alphabetical</option>
-          <option value="type" data-i18n="all_games_sort_type">Type</option>
-          <option value="newest" data-i18n="games_sort_newest">Newest first</option>
-        </select>
-        <label for="games-family" class="games-sort-label" data-i18n="family_label">Family:</label>
-        <select id="games-family" class="games-sort-select"></select>
+        <button type="button" id="games-filter" class="secondary" aria-expanded="false" aria-controls="games-filter-panel" data-i18n="games_filter_button">Filter</button>
+        <div id="games-filter-panel" class="games-filter-panel hidden">
+          <span class="games-field">
+            <label for="games-sort" class="games-sort-label" data-i18n="all_games_sort_label">Sort by:</label>
+            <select id="games-sort" class="games-sort-select" aria-label="Sort games">
+              <option value="alpha" data-i18n="all_games_sort_alpha">Alphabetical</option>
+              <option value="type" data-i18n="all_games_sort_type">Type</option>
+              <option value="newest" data-i18n="games_sort_newest">Newest first</option>
+            </select>
+          </span>
+          <span class="games-field">
+            <label for="games-family" class="games-sort-label" data-i18n="family_label">Family:</label>
+            <select id="games-family" class="games-sort-select"></select>
+          </span>
+        </div>
       </div>
+
+      <p class="games-kind games-field">
+        <label for="games-kind" class="games-sort-label" data-i18n="games_kind_label">Kind:</label>
+        <select id="games-kind" class="games-sort-select">
+          <option value="all" data-i18n="all_games_category_all">All</option>
+          <option value="cards" data-i18n="home_section_cards">Card Games</option>
+          <option value="strategy" data-i18n="home_section_strategy">Strategy Games</option>
+          <option value="race" data-i18n="home_section_race">Dice &amp; Race Games</option>
+          <option value="puzzles" data-i18n="home_section_puzzles">Solo Puzzles</option>
+          <option value="party" data-i18n="home_section_party">Party &amp; Word Games</option>
+          <option value="kids" data-i18n="home_section_kids">Children's Games</option>
+        </select>
+      </p>
 
       <div id="games-category-chips" class="mode-buttons" role="group" aria-label="Filter by category">
         <button type="button" class="mode-btn secondary active-mode" data-category="all" data-i18n="all_games_category_all" aria-pressed="true">All</button>

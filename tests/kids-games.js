@@ -135,6 +135,7 @@ async function noSideScroll(page, name) {
   await page.click('#games-category-chips .mode-btn[data-category="kids"]');
   await checkLinks("games.html chip", await allCards(page, "#games-grid"));
   await page.click('#games-category-chips .mode-btn[data-category="kids"]');
+  await page.click("#games-filter");
   await page.selectOption("#games-sort", "type");
   same("games.html chip, sort by type", (await allCards(page, "#games-grid")).map((c) => c.slug).sort(), AGREED);
   await page.click('#games-category-chips .mode-btn[data-category="kids"]');

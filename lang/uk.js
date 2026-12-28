@@ -395,6 +395,8 @@ STRINGS.uk = {
     all_games_intro: "Усі ігри PaperGames в одному місці. Шукайте за назвою, сортуйте за алфавітом або типом і торкніться зірочки, щоб додати гру до улюблених на головній сторінці.",
     all_games_search_placeholder: "Пошук ігор…",
     all_games_category_all: "Усі",
+    games_filter_button: "Фільтр",
+    games_kind_label: "Вид:",
     all_games_sort_label: "Сортувати за:",
     all_games_sort_alpha: "Алфавітом",
     all_games_sort_type: "Типом",

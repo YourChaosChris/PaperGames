@@ -86,7 +86,7 @@ const Howto = (function () {
 
   function init(opts) {
     const container = document.getElementById("board-container");
-    if (!container || container.querySelector(".howto-bar")) return;
+    if (!container || document.querySelector(".howto-bar")) return;
     const keys = opts.keys || { title: "howto_title", show: "howto_show", hide: "howto_hide" };
     const seenKey = opts.seenKey || "papergames_howto_seen_" + opts.slug;
     const bar = document.createElement("div");
@@ -103,7 +103,15 @@ const Howto = (function () {
     if (opts.steps[0] && opts.steps[0].t) panel.classList.add("howto-fit");
     panel.innerHTML = '<h2 class="howto-title"></h2><div class="howto-body"></div>';
     container.insertBefore(panel, container.firstChild);
-    container.insertBefore(bar, container.firstChild);
+    // In the line of the hint, at its end; without one, above the board.
+    const info = document.getElementById("board-info");
+    if (info) {
+      const line = document.createElement("div");
+      line.className = "hint-line";
+      info.parentNode.insertBefore(line, info);
+      line.appendChild(info);
+      line.appendChild(bar);
+    } else container.insertBefore(bar, container.firstChild);
 
     function seen() {
       try { return !!(window.localStorage && window.localStorage.getItem(seenKey)); } catch (e) { return false; }

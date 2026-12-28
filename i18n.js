@@ -412,6 +412,8 @@ const STRINGS = {
     all_games_intro: "Every game in PaperGames, in one place. Search by name, sort alphabetically or by type, and tap the star to add a game to your Favorites on the home page.",
     all_games_search_placeholder: "Search games…",
     all_games_category_all: "All",
+    games_filter_button: "Filter",
+    games_kind_label: "Kind:",
     all_games_sort_label: "Sort by:",
     all_games_sort_alpha: "Alphabetical",
     all_games_sort_type: "Type",

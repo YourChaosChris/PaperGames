@@ -64,6 +64,8 @@
     state.category = cat;
     const chips = document.getElementById("games-category-chips");
     if (!chips) return;
+    const kind = document.getElementById("games-kind");
+    if (kind) kind.value = cat;
     chips.querySelectorAll(".mode-btn").forEach((b) => {
       const active = b.getAttribute("data-category") === cat;
       b.classList.toggle("active-mode", active);
@@ -164,6 +166,31 @@
     }
     const searchInput = document.getElementById("games-search");
     const sortSelect = document.getElementById("games-sort");
+    // Sort and family sit behind "Filter"; on narrow screens the kinds are one select.
+    // The apps bring their own filter button, so they get the plain toolbar.
+    const filterButton = document.getElementById("games-filter");
+    const filterPanel = document.getElementById("games-filter-panel");
+    const kindSelect = document.getElementById("games-kind");
+    if (window.PAPERGAMES_APP) {
+      if (filterPanel) {
+        const bar = filterPanel.parentElement;
+        filterPanel.querySelectorAll("label, select").forEach((el) => bar.appendChild(el));
+        filterPanel.remove();
+      }
+      if (filterButton) filterButton.remove();
+      if (kindSelect) kindSelect.parentElement.remove();
+    } else if (filterButton && filterPanel) {
+      const show = (open) => {
+        filterPanel.classList.toggle("hidden", !open);
+        filterButton.setAttribute("aria-expanded", String(open));
+      };
+      filterButton.addEventListener("click", () => show(filterPanel.classList.contains("hidden")));
+      if (/[?&](sort|family)=/.test(window.location.search)) show(true);
+      if (kindSelect) kindSelect.addEventListener("change", () => {
+        const chip = document.querySelector('#games-category-chips .mode-btn[data-category="' + kindSelect.value + '"]');
+        if (chip) chip.click();
+      });
+    }
     const categoryChips = document.getElementById("games-category-chips");
     const familySelect = document.getElementById("games-family");
 

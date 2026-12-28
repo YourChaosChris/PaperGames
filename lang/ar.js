@@ -400,6 +400,8 @@ STRINGS.ar = {
     all_games_intro: "كل ألعاب PaperGames في مكان واحد. ابحث بالاسم، ورتّب أبجديًا أو حسب النوع، واضغط على النجمة لإضافة لعبة إلى مفضلتك في الصفحة الرئيسية.",
     all_games_search_placeholder: "ابحث عن لعبة…",
     all_games_category_all: "الكل",
+    games_filter_button: "تصفية",
+    games_kind_label: "النوع:",
     all_games_sort_label: "الترتيب حسب:",
     all_games_sort_alpha: "أبجديًا",
     all_games_sort_type: "النوع",

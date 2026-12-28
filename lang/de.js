@@ -400,6 +400,8 @@ STRINGS.de = {
     all_games_intro: "Alle Spiele von PaperGames an einem Ort. Suche nach Namen, sortiere alphabetisch oder nach Typ, und tippe auf den Stern, um ein Spiel zu deinen Favoriten auf der Startseite hinzuzufügen.",
     all_games_search_placeholder: "Spiele suchen…",
     all_games_category_all: "Alle",
+    games_filter_button: "Filter",
+    games_kind_label: "Art:",
     all_games_sort_label: "Sortieren nach:",
     all_games_sort_alpha: "Alphabetisch",
     all_games_sort_type: "Typ",

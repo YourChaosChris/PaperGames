@@ -395,6 +395,8 @@ STRINGS.it = {
     all_games_intro: "Tutti i giochi di PaperGames in un unico posto. Cerca per nome, ordina alfabeticamente o per tipo, e tocca la stella per aggiungere un gioco ai tuoi preferiti nella home page.",
     all_games_search_placeholder: "Cerca giochi…",
     all_games_category_all: "Tutti",
+    games_filter_button: "Filtra",
+    games_kind_label: "Tipo:",
     all_games_sort_label: "Ordina per:",
     all_games_sort_alpha: "Alfabetico",
     all_games_sort_type: "Tipo",

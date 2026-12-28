@@ -1355,6 +1355,8 @@ STRINGS.ja = {
     all_games_intro: "PaperGamesのすべてのゲームを一か所に。名前で検索し、アルファベット順またはタイプ別に並べ替え、星をタップしてホームページのお気に入りに追加できます。",
     all_games_search_placeholder: "ゲームを検索…",
     all_games_category_all: "すべて",
+    games_filter_button: "絞り込み",
+    games_kind_label: "種類:",
     all_games_sort_label: "並べ替え:",
     all_games_sort_alpha: "アルファベット順",
     all_games_sort_type: "タイプ",

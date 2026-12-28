@@ -395,6 +395,8 @@ STRINGS.ru = {
     all_games_intro: "Все игры PaperGames в одном месте. Ищите по названию, сортируйте по алфавиту или типу и нажмите на звёздочку, чтобы добавить игру в избранное на главной странице.",
     all_games_search_placeholder: "Поиск игр…",
     all_games_category_all: "Все",
+    games_filter_button: "Фильтр",
+    games_kind_label: "Вид:",
     all_games_sort_label: "Сортировать по:",
     all_games_sort_alpha: "Алфавиту",
     all_games_sort_type: "Типу",

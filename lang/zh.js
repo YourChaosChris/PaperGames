@@ -395,6 +395,8 @@ STRINGS.zh = {
     all_games_intro: "PaperGames的所有游戏都在这里。按名称搜索，按字母顺序或类型排序，点击星标即可将游戏添加到主页的收藏夹。",
     all_games_search_placeholder: "搜索游戏…",
     all_games_category_all: "全部",
+    games_filter_button: "筛选",
+    games_kind_label: "类型：",
     all_games_sort_label: "排序方式：",
     all_games_sort_alpha: "按字母顺序",
     all_games_sort_type: "按类型",
