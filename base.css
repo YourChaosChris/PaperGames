@@ -4916,8 +4916,8 @@ button.concan-meld {
   --hairline: #b9b9ad;
   --text: #24251f;
   --muted: #55564d;
-  --accent: #2c5970;
-  --primary: #2c5970;
+  --accent: #42685b;
+  --primary: #42685b;
   --primary-text: #ffffff;
   --square-light: #eee9da;
   --square-dark: #a3b8a1;
@@ -4936,9 +4936,9 @@ button.concan-meld {
   --hairline: #55574d;
   --text: #eeeee6;
   --muted: #b9baad;
-  --accent: #9ac8e2;
-  --primary: #9ac8e2;
-  --primary-text: #10222c;
+  --accent: #a9c7b1;
+  --primary: #2f4a3f;
+  --primary-text: #edf0eb;
   --square-light: #3a3c35;
   --square-dark: #2f312b;
   --square-selected: #6b5a26;
@@ -5266,4 +5266,61 @@ html.text-size-xlarge .sudoku-numpad > .sudoku-numpad-btn {
 :root.theme-color button.active-mode {
   border-bottom-color: var(--text);
   border-radius: 0;
+}
+
+/* Colour view as in the apps: round primary button, round search and kind fields. */
+:root.theme-color button.primary,
+:root.theme-color a.primary,
+:root.theme-color .home-hero-actions button.primary,
+:root.theme-color #app button.primary {
+  border-radius: 999px !important;
+}
+
+:root.theme-color input.games-search-input,
+:root.theme-color .games-kind select,
+:root.theme-color .games-filter-panel select {
+  min-height: 48px;
+  padding: 0 20px;
+  border: 1px solid transparent !important;
+  border-radius: 999px !important;
+  background-color: var(--surface);
+}
+
+/* The last indented texts move to the common left edge. */
+#daily-more.daily-more {
+  margin-left: 0;
+  margin-right: 0;
+  padding-left: 0;
+  padding-right: 0;
+}
+
+#games-category-chips {
+  margin-left: -14px;
+  margin-right: -14px;
+}
+
+#games-filter {
+  margin-left: 0;
+  padding-left: 0;
+}
+
+[dir="rtl"] #games-filter {
+  margin-right: 0;
+  padding-left: var(--space-3);
+  padding-right: 0;
+}
+
+.settings-segmented button {
+  white-space: nowrap;
+  padding-left: var(--space-1);
+  padding-right: var(--space-1);
+}
+
+/* Each size stays in one line; the row wraps as a whole. */
+.settings-segmented {
+  flex-wrap: wrap;
+}
+
+.settings-segmented button {
+  flex: 1 0 auto;
 }
