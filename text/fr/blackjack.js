@@ -29,6 +29,7 @@ Object.assign(STRINGS.fr, {
     bj_history_us_title: "Blackjack",
     bj_history_us_p1: "Aux États-Unis, une forme américaine du vingt-et-un est devenue un jeu à part entière et a pris le nom de blackjack vers 1899. L'histoire souvent racontée d'une prime pour un as avec un valet noir est un mythe selon l'historien Thierry Depaulis. Traditionnellement, un blackjack paie 3 contre 2, et en cas d'égalité la mise est rendue.",
     bj_history_modern_title: "Le Blackjack sur PaperGames",
-    bj_history_modern_p1: "PaperGames joue uniquement avec des jetons : ce ne sont que des points du jeu, qu'on ne peut échanger contre rien. La banque suit toujours la même règle fixe, les cartes sont mélangées à chaque manche et vos points sont toujours affichés – les cartes se distinguent par des symboles pleins et creux, pour que le jeu fonctionne sur l'encre électronique en noir et blanc."
+    bj_history_modern_p1: "PaperGames joue uniquement avec des jetons : ce ne sont que des points du jeu, qu'on ne peut échanger contre rien. La banque suit toujours la même règle fixe, les cartes sont mélangées à chaque manche et vos points sont toujours affichés – les cartes se distinguent par des symboles pleins et creux, pour que le jeu fonctionne sur l'encre électronique en noir et blanc.",
+    bj_history_modern_p1_store: "PaperGames joue uniquement avec des jetons : ce ne sont que des points du jeu, qu'on ne peut échanger contre rien. La banque suit toujours la même règle fixe, les cartes sont mélangées à chaque manche et vos points sont toujours affichés – les cartes se distinguent par des symboles pleins et creux,."
 });
 I18n.markTextLoaded("fr");

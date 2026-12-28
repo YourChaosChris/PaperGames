@@ -29,6 +29,7 @@ Object.assign(STRINGS.nl, {
     futoshiki_history_spread_title: "Van Japan naar de kranten",
     futoshiki_history_spread_p1: "Zoals veel getallenpuzzels van deze soort werd hij eerst in Japan bekend. In het kielzog van de Sudoku-hype halverwege de jaren 2000 begonnen kranten en puzzelbladen elders hem ook af te drukken.",
     futoshiki_history_modern_title: "Op PaperGames",
-    futoshiki_history_modern_p1: "Elke puzzel hier wordt op je apparaat gemaakt en gecontroleerd op precies één oplossing die zonder gokken te bereiken is. De tekens worden als kleine driehoekjes getekend in plaats van als getypte tekens, zodat ze op een e-ink-scherm groot en duidelijk blijven."
+    futoshiki_history_modern_p1: "Elke puzzel hier wordt op je apparaat gemaakt en gecontroleerd op precies één oplossing die zonder gokken te bereiken is. De tekens worden als kleine driehoekjes getekend in plaats van als getypte tekens, zodat ze op een e-ink-scherm groot en duidelijk blijven.",
+    futoshiki_history_modern_p1_store: "Elke puzzel hier wordt op je apparaat gemaakt en gecontroleerd op precies één oplossing die zonder gokken te bereiken is.."
 });
 I18n.markTextLoaded("nl");

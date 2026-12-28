@@ -36,6 +36,7 @@ Object.assign(STRINGS.es, {
     maumau_rules_win: "El primer jugador que juega su última carta gana.",
     maumau_term_mau: "Decir «Mau»",
     maumau_rules_mau: "En la mesa, a quien le queda una sola carta tiene que decir «Mau» o recibe una penalización. Aquí el juego lo dice por ti y lo muestra, y no hay penalización - en una pantalla de tinta electrónica lenta solo causaría frustración, no diversión.",
+    maumau_rules_mau_store: "En la mesa, a quien le queda una sola carta tiene que decir «Mau» o recibe una penalización. Aquí el juego lo dice por ti y lo muestra, y no hay penalización - lenta solo causaría frustración, no diversión.",
     maumau_rules_screen_title: "Jugar en la pantalla",
     maumau_term_screen: "Montones y mano",
     maumau_rules_screen: "Toca el mazo para robar. Toca una carta de tu mano para jugarla; las cartas que no se pueden jugar ahora quedan un poco más abajo con un borde discontinuo. El palo pedido con una Jota se muestra junto al descarte mientras siga vigente. Con varias personas en un mismo dispositivo, cada mano se tapa entre turnos.",

@@ -24,6 +24,7 @@ Object.assign(STRINGS.it, {
     shapesort_history_origins_p1: "I rompicapi in cui si spostano pezzi tra contenitori secondo regole fisse sono antichi. Nella torre di Hanoi, pubblicata nel 1883 dal matematico francese Édouard Lucas, i dischi passano uno alla volta tra tre pioli, mai uno più grande su uno più piccolo.",
     shapesort_history_sort_title: "Ordinare per tipo",
     shapesort_history_sort_p1: "Negli ultimi anni sono comparsi molti rompicapi in cui pezzi mescolati si spostano tra contenitori finché ognuno ne contiene un solo tipo, per lo più come giochi per il telefono e quasi sempre con i colori. Su uno schermo a inchiostro elettronico in bianco e nero i colori non funzionano, perciò PaperGames ordina forme.",
+    shapesort_history_sort_p1_store: "Negli ultimi anni sono comparsi molti rompicapi in cui pezzi mescolati si spostano tra contenitori finché ognuno ne contiene un solo tipo, per lo più come giochi e quasi sempre con i colori. PaperGames ordina forme.",
     shapesort_history_modern_title: "Come PaperGames crea ogni rompicapo",
     shapesort_history_modern_p1: "Ogni rompicapo viene distribuito a caso. Poi un risolutore cerca un modo per ordinarlo del tutto; si usa solo una distribuzione per cui ne trova uno, e nessuna provetta è già completa all'inizio. Lo stesso risolutore dà i suggerimenti."
 });

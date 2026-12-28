@@ -29,6 +29,7 @@ Object.assign(STRINGS.es, {
     bj_history_us_title: "Blackjack",
     bj_history_us_p1: "En Estados Unidos, una forma estadounidense del veintiuno se convirtió en un juego propio y recibió el nombre de blackjack hacia 1899. La historia, muy repetida, de una prima por un as con una jota negra es un mito según el historiador Thierry Depaulis. Tradicionalmente, un blackjack paga 3 a 2 y, si hay empate, se devuelve la apuesta.",
     bj_history_modern_title: "El Blackjack en PaperGames",
-    bj_history_modern_p1: "PaperGames juega solo con fichas: son simplemente puntos del juego y no se pueden cambiar por nada. La banca sigue siempre la misma regla fija, las cartas se barajan de nuevo en cada ronda y tus puntos se muestran siempre; las cartas se distinguen por símbolos rellenos y huecos, para que el juego funcione en tinta electrónica en blanco y negro."
+    bj_history_modern_p1: "PaperGames juega solo con fichas: son simplemente puntos del juego y no se pueden cambiar por nada. La banca sigue siempre la misma regla fija, las cartas se barajan de nuevo en cada ronda y tus puntos se muestran siempre; las cartas se distinguen por símbolos rellenos y huecos, para que el juego funcione en tinta electrónica en blanco y negro.",
+    bj_history_modern_p1_store: "PaperGames juega solo con fichas: son simplemente puntos del juego y no se pueden cambiar por nada. La banca sigue siempre la misma regla fija, las cartas se barajan de nuevo en cada ronda y tus puntos se muestran siempre; las cartas se distinguen por símbolos rellenos y huecos."
 });
 I18n.markTextLoaded("es");

@@ -27,6 +27,7 @@ Object.assign(STRINGS.nl, {
     ab_history_screen_title: "Kamers op het scherm",
     ab_history_screen_p1: "Rond 1980 namen computerspellen het idee over: voor elk spel nieuwe kamers, een held die sterker wordt en beurten die wachten tot je beslist. Zulke spellen zijn nog steeds geliefd, omdat geen avontuur hetzelfde is.",
     ab_history_here_title: "Het Avonturenboek in PaperGames",
-    ab_history_here_p1: "Het Avonturenboek brengt dit rustig naar de e-reader: geen tijdsdruk, elke worp als som, drie plekken met eigen kamers, vijanden en schatten, en een gezinsvriendelijke toon – verslagen vijanden geven op en rennen weg. Alle namen en teksten zijn eigen."
+    ab_history_here_p1: "Het Avonturenboek brengt dit rustig naar de e-reader: geen tijdsdruk, elke worp als som, drie plekken met eigen kamers, vijanden en schatten, en een gezinsvriendelijke toon – verslagen vijanden geven op en rennen weg. Alle namen en teksten zijn eigen.",
+    ab_history_here_p1_store: ". Alle namen en teksten zijn eigen."
 });
 I18n.markTextLoaded("nl");

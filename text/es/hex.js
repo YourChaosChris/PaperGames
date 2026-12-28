@@ -7,6 +7,7 @@ Object.assign(STRINGS.es, {
     hex_rules_basics_title: "La idea básica",
     hex_term_setup: "La preparación",
     hex_rules_setup: "El tablero es un rombo de casillas hexagonales. Las Negras (piedras rellenas) tienen los bordes de arriba y abajo; las Blancas (piedras de contorno), los de izquierda y derecha. Empiezan las Negras. Los tableros de Hex impresos suelen usar rojo y azul; PaperGames juega con negro y blanco, porque una pantalla de tinta electrónica no muestra colores.",
+    hex_rules_setup_store: "El tablero es un rombo de casillas hexagonales. Las Negras (piedras rellenas) tienen los bordes de arriba y abajo; las Blancas (piedras de contorno), los de izquierda y derecha. Empiezan las Negras. Los tableros de Hex impresos suelen usar rojo y azul; PaperGames juega con negro y blanco,.",
     hex_term_moving: "Hacer un turno",
     hex_rules_moving: "En tu turno, coloca una piedra de tu propio color en cualquier celda vacía; no hay capturas y las piedras nunca se mueven una vez colocadas.",
     hex_term_swap: "La regla de intercambio",

@@ -30,6 +30,7 @@ Object.assign(STRINGS.pl, {
     pairs_history_recall_title: "Gra w zapamiętywanie",
     pairs_history_recall_p1: "Nazwę Pelmanism wywodzi się zwykle od Pelman Institute w Londynie, który na początku XX wieku sprzedawał kursy mające ćwiczyć umysł i zdolność przypominania sobie.",
     pairs_history_modern_title: "W PaperGames",
-    pairs_history_modern_p1: "Na czytniku karty nigdy nie odwracają się same: wolny ekran nie powinien decydować o tym, co zobaczysz. 18 obrazków na kartach to proste czarno-białe kształty, które różnią się obrysem, a nie odcieniem."
+    pairs_history_modern_p1: "Na czytniku karty nigdy nie odwracają się same: wolny ekran nie powinien decydować o tym, co zobaczysz. 18 obrazków na kartach to proste czarno-białe kształty, które różnią się obrysem, a nie odcieniem.",
+    pairs_history_modern_p1_store: ". 18 obrazków na kartach to proste czarno-białe kształty, które różnią się obrysem, a nie odcieniem."
 });
 I18n.markTextLoaded("pl");

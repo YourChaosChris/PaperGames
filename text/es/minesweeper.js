@@ -11,6 +11,7 @@ Object.assign(STRINGS.es, {
     minesweeper_rules_numbers: "Revelar una casilla segura muestra un número: cuántas minas se esconden en sus ocho casillas vecinas. Una casilla en blanco significa cero, y revelarla abre automáticamente toda el área en blanco conectada.",
     minesweeper_term_flags: "Marcar con banderas",
     minesweeper_rules_flags: "Marca con una bandera una casilla que creas que esconde una mina, usando el modo bandera (para pantallas táctiles) o un clic derecho (en un navegador de escritorio); las casillas marcadas no se pueden revelar por accidente. Hacer clic en un número ya revelado cuyas casillas marcadas coinciden con su cuenta revela de golpe el resto de sus vecinas, igual que un clic central en el juego de escritorio clásico, pero una bandera mal colocada todavía puede costarte la partida de esta forma.",
+    minesweeper_rules_flags_store: "Marca con una bandera una casilla que creas que esconde una mina, usando el modo bandera o un clic derecho; las casillas marcadas no se pueden revelar por accidente. Hacer clic en un número ya revelado cuyas casillas marcadas coinciden con su cuenta revela de golpe el resto de sus vecinas, pero una bandera mal colocada todavía puede costarte la partida de esta forma.",
     minesweeper_rules_end_title: "Cómo termina una partida",
     minesweeper_term_win: "Victoria",
     minesweeper_rules_win: "Revela todas las casillas que no sean una mina y habrás despejado el tablero.",

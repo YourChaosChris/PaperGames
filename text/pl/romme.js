@@ -55,6 +55,7 @@ Object.assign(STRINGS.pl, {
     romme_history_origins_title: "Rodzina remika",
     romme_history_origins_p1: "Rommé należy do rodziny remika: gier karcianych, w których zbiera się grupy i sekwensy i wykłada je na stół. Historycy gier karcianych zaliczają meksykańską grę Conquian do najstarszych gier tego typu; w PaperGames jest jako Concan.",
     romme_history_modern_title: "W PaperGames",
-    romme_history_modern_p1: "PaperGames gra w niemiecką wersję z dwiema taliami i sześcioma jokerami dla 2–4 osób. Ręka jest ułożona w dwóch rzędach, żeby każda karta była w pełni czytelna także na małym ekranie czytnika."
+    romme_history_modern_p1: "PaperGames gra w niemiecką wersję z dwiema taliami i sześcioma jokerami dla 2–4 osób. Ręka jest ułożona w dwóch rzędach, żeby każda karta była w pełni czytelna także na małym ekranie czytnika.",
+    romme_history_modern_p1_store: "PaperGames gra w niemiecką wersję z dwiema taliami i sześcioma jokerami dla 2–4 osób.."
 });
 I18n.markTextLoaded("pl");

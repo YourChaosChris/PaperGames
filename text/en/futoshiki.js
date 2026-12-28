@@ -29,6 +29,7 @@ Object.assign(STRINGS.en, {
     futoshiki_history_spread_title: "From Japan to the Newspapers",
     futoshiki_history_spread_p1: "Like many number puzzles of its kind, it became known in Japan first. In the wake of the Sudoku boom of the mid-2000s, newspapers and puzzle magazines elsewhere began to print it as well.",
     futoshiki_history_modern_title: "On PaperGames",
-    futoshiki_history_modern_p1: "Every puzzle here is generated on your device and checked to have exactly one solution that can be reached without guessing. The signs are drawn as small triangles rather than typed characters, so they stay large and clear on an e-ink screen."
+    futoshiki_history_modern_p1: "Every puzzle here is generated on your device and checked to have exactly one solution that can be reached without guessing. The signs are drawn as small triangles rather than typed characters, so they stay large and clear on an e-ink screen.",
+    futoshiki_history_modern_p1_store: "Every puzzle here is generated on your device and checked to have exactly one solution that can be reached without guessing. The signs are drawn as small triangles rather than typed characters, so they stay large and clear."
 });
 I18n.markTextLoaded("en");

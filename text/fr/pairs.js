@@ -30,6 +30,7 @@ Object.assign(STRINGS.fr, {
     pairs_history_recall_title: "Un jeu de souvenirs",
     pairs_history_recall_p1: "Le nom Pelmanism est généralement rattaché au Pelman Institute de Londres, qui vendait au début du XXe siècle des cours censés entraîner l'esprit et la faculté de se souvenir.",
     pairs_history_modern_title: "Sur PaperGames",
-    pairs_history_modern_p1: "Sur une liseuse, les cartes ne se retournent jamais d'elles-mêmes : un écran lent ne doit pas décider de ce que vous pouvez voir. Les 18 faces de cartes sont de simples formes en noir et blanc qui diffèrent par leur contour, et non par leur teinte."
+    pairs_history_modern_p1: "Sur une liseuse, les cartes ne se retournent jamais d'elles-mêmes : un écran lent ne doit pas décider de ce que vous pouvez voir. Les 18 faces de cartes sont de simples formes en noir et blanc qui diffèrent par leur contour, et non par leur teinte.",
+    pairs_history_modern_p1_store: ". Les 18 faces de cartes sont de simples formes en noir et blanc qui diffèrent par leur contour, et non par leur teinte."
 });
 I18n.markTextLoaded("fr");

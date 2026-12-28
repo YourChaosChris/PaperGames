@@ -23,6 +23,7 @@ Object.assign(STRINGS.es, {
     zf_history_path_title: "Números a lo largo del camino",
     zf_history_path_p1: "En los años 2000, revistas y periódicos publicaron muchas cuadrículas en las que números consecutivos forman un camino. En los últimos años se hizo popular en internet una variante con solo unos pocos números, donde se dibuja la línea.",
     zf_history_here_title: "Esta versión",
-    zf_history_here_p1: "Hilo numérico es nuestra propia versión, con acertijos propios creados en el dispositivo a partir de un valor aleatorio. No hay muros, reloj ni racha diaria, y las páginas están dibujadas para pantallas de tinta electrónica."
+    zf_history_here_p1: "Hilo numérico es nuestra propia versión, con acertijos propios creados en el dispositivo a partir de un valor aleatorio. No hay muros, reloj ni racha diaria, y las páginas están dibujadas para pantallas de tinta electrónica.",
+    zf_history_here_p1_store: "Hilo numérico es nuestra propia versión, con acertijos propios creados a partir de un valor aleatorio. No hay muros, reloj ni racha diaria."
 });
 I18n.markTextLoaded("es");

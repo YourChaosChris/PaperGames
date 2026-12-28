@@ -55,6 +55,7 @@ Object.assign(STRINGS.zh, {
     romme_history_origins_title: "拉米牌家族",
     romme_history_origins_p1: "Rommé 属于拉米牌家族：玩家收集同点组和顺子并摊到桌上的纸牌游戏。纸牌游戏史学者把墨西哥游戏 Conquian 列为这类游戏中最古老的之一；PaperGames 上以 Concan 收录。",
     romme_history_modern_title: "在 PaperGames 上",
-    romme_history_modern_p1: "PaperGames 进行德式版本，用两副牌和六张王牌，供2至4人玩。手牌分两行排列，即使在小小的电子阅读器屏幕上，每张牌也能完整看清。"
+    romme_history_modern_p1: "PaperGames 进行德式版本，用两副牌和六张王牌，供2至4人玩。手牌分两行排列，即使在小小的电子阅读器屏幕上，每张牌也能完整看清。",
+    romme_history_modern_p1_store: "PaperGames 进行德式版本，用两副牌和六张王牌，供2至4人玩。手牌分两行排列，每张牌也能完整看清。"
 });
 I18n.markTextLoaded("zh");

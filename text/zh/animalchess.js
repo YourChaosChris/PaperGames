@@ -34,6 +34,7 @@ Object.assign(STRINGS.zh, {
     animalchess_history_age_p1: "没有人能确定。常见的说法是大约1900年前后。有人认为它源自更早的中国棋类，但没有明确证据。",
     animalchess_history_modern_title: "在 PaperGames",
     animalchess_history_modern_p1: "PaperGames 用黑白两色画了自己的动物，便于在墨水屏上辨认，并在每个棋子上标出等级。",
+    animalchess_history_modern_p1_store: "。",
     animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html"
 });
 I18n.markTextLoaded("zh");

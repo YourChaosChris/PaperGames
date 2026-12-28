@@ -29,6 +29,7 @@ Object.assign(STRINGS.pl, {
     bj_history_us_title: "Blackjack",
     bj_history_us_p1: "W Stanach Zjednoczonych amerykańska odmiana oczka stała się osobną grą i około 1899 roku otrzymała nazwę blackjack. Często powtarzana historia o premii za asa z czarnym waletem jest według historyka Thierry'ego Depaulisa mitem. Tradycyjnie blackjack wypłaca 3 do 2, a przy równej liczbie punktów stawka wraca do gracza.",
     bj_history_modern_title: "Blackjack w PaperGames",
-    bj_history_modern_p1: "PaperGames gra tylko na żetony: to po prostu punkty w grze, których nie można na nic wymienić. Bank zawsze trzyma się tej samej stałej zasady, karty są tasowane od nowa w każdej rundzie, a twoje punkty są zawsze widoczne – karty różnią się pełnymi i pustymi symbolami, aby gra działała na czarno-białym e-papierze."
+    bj_history_modern_p1: "PaperGames gra tylko na żetony: to po prostu punkty w grze, których nie można na nic wymienić. Bank zawsze trzyma się tej samej stałej zasady, karty są tasowane od nowa w każdej rundzie, a twoje punkty są zawsze widoczne – karty różnią się pełnymi i pustymi symbolami, aby gra działała na czarno-białym e-papierze.",
+    bj_history_modern_p1_store: "PaperGames gra tylko na żetony: to po prostu punkty w grze, których nie można na nic wymienić. Bank zawsze trzyma się tej samej stałej zasady, karty są tasowane od nowa w każdej rundzie, a twoje punkty są zawsze widoczne – karty różnią się pełnymi i pustymi symbolami."
 });
 I18n.markTextLoaded("pl");

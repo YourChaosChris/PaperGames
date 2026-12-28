@@ -11,6 +11,7 @@ Object.assign(STRINGS.de, {
     minesweeper_rules_numbers: "Ein aufgedecktes sicheres Feld zeigt eine Zahl: wie viele Minen sich in seinen acht Nachbarfeldern verstecken. Ein leeres Feld bedeutet null, und beim Aufdecken öffnet sich automatisch der gesamte zusammenhängende leere Bereich.",
     minesweeper_term_flags: "Flaggen setzen",
     minesweeper_rules_flags: "Ein Feld, das vermutlich eine Mine versteckt, mit einer Flagge markieren – über den Flaggen-Modus (für Touchscreens) oder einen Rechtsklick (im Desktop-Browser). Geflaggte Felder können nicht versehentlich aufgedeckt werden. Ein Klick auf eine bereits aufgedeckte Zahl, deren geflaggte Nachbarn mit ihrer Zahl übereinstimmen, deckt alle übrigen Nachbarn auf einmal auf – genau wie ein Mittelklick im klassischen Desktop-Spiel –, aber eine falsch gesetzte Flagge kann dabei trotzdem die Partie kosten.",
+    minesweeper_rules_flags_store: "Ein Feld, das vermutlich eine Mine versteckt, mit einer Flagge markieren – über den Flaggen-Modus oder einen Rechtsklick. Geflaggte Felder können nicht versehentlich aufgedeckt werden. Ein Klick auf eine bereits aufgedeckte Zahl, deren geflaggte Nachbarn mit ihrer Zahl übereinstimmen, deckt alle übrigen Nachbarn auf einmal auf – genau wie ein Mittelklick im klassischen Spiel –, aber eine falsch gesetzte Flagge kann dabei trotzdem die Partie kosten.",
     minesweeper_rules_end_title: "Wie eine Partie endet",
     minesweeper_term_win: "Gewinnen",
     minesweeper_rules_win: "Alle Felder aufdecken, die keine Mine sind – dann ist das Feld geräumt.",

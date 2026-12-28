@@ -24,6 +24,7 @@ Object.assign(STRINGS.zh, {
     shapesort_history_origins_p1: "按固定规则在容器之间移动物件的谜题由来已久。法国数学家爱德华·卢卡斯在1883年发表的汉诺塔中，圆盘要一个一个地在三根柱子之间移动，大圆盘永远不能放在小圆盘上。",
     shapesort_history_sort_title: "按种类分开",
     shapesort_history_sort_p1: "近年来出现了许多这样的谜题：把混在一起的物件在容器之间移动，直到每个容器里只有一种——大多是手机游戏，而且几乎都用颜色。黑白电子墨水屏上颜色行不通，所以PaperGames改用形状来分类。",
+    shapesort_history_sort_p1_store: "近年来出现了许多这样的谜题：把混在一起的物件在容器之间移动，直到每个容器里只有一种——大多是手机游戏，而且几乎都用颜色。。",
     shapesort_history_modern_title: "PaperGames如何生成每道题",
     shapesort_history_modern_p1: "这里的每道题都是随机发出的。然后由求解程序寻找把它完全分好类的方法；只有找到方法的发牌才会被采用，而且开始时没有已经完成的试管。提示也由同一个求解程序给出。"
 });

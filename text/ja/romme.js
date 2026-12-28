@@ -55,6 +55,7 @@ Object.assign(STRINGS.ja, {
     romme_history_origins_title: "ラミーの仲間",
     romme_history_origins_p1: "Rommé はラミーの仲間です。セットとランを集めて場に出すカードゲームの一群で、カードゲームの歴史家はメキシコのゲーム「コンキアン」をこの種の最も古いゲームのひとつに数えています。PaperGames ではコンカンとして収録しています。",
     romme_history_modern_title: "PaperGames では",
-    romme_history_modern_p1: "PaperGames では、2〜4人向けに2組のトランプとジョーカー6枚のドイツ版を遊びます。手札は2列に並べ、小さな電子書籍リーダーの画面でもすべてのカードが完全に読めるようにしています。"
+    romme_history_modern_p1: "PaperGames では、2〜4人向けに2組のトランプとジョーカー6枚のドイツ版を遊びます。手札は2列に並べ、小さな電子書籍リーダーの画面でもすべてのカードが完全に読めるようにしています。",
+    romme_history_modern_p1_store: "PaperGames では、2〜4人向けに2組のトランプとジョーカー6枚のドイツ版を遊びます。。"
 });
 I18n.markTextLoaded("ja");

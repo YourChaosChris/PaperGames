@@ -34,6 +34,7 @@ Object.assign(STRINGS.nl, {
     animalchess_history_age_p1: "Niemand weet het zeker. Vaak wordt gezegd dat het van rond 1900 is. Sommigen denken dat het uit oudere Chinese bordspellen is ontstaan, maar daar is geen duidelijk bewijs voor.",
     animalchess_history_modern_title: "Op PaperGames",
     animalchess_history_modern_p1: "PaperGames tekent eigen dieren in zwart-wit, zodat het spel op een e-inkscherm leesbaar is, en zet de rang op elk stuk.",
+    animalchess_history_modern_p1_store: "PaperGames tekent eigen dieren in zwart-wit, zodat het spel leesbaar is, en zet de rang op elk stuk.",
     animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html"
 });
 I18n.markTextLoaded("nl");

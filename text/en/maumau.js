@@ -36,6 +36,7 @@ Object.assign(STRINGS.en, {
     maumau_rules_win: "The first player to play their last card wins.",
     maumau_term_mau: "Calling \"Mau\"",
     maumau_rules_mau: "At the table, a player down to their last card has to call \"Mau\" or take a penalty. Here the game calls it for you and shows it, and there is no penalty - on a slow e-ink screen it would only cause frustration, not fun.",
+    maumau_rules_mau_store: "At the table, a player down to their last card has to call \"Mau\" or take a penalty. Here the game calls it for you and shows it, and there is no penalty - it would only cause frustration, not fun.",
     maumau_rules_screen_title: "Playing on the screen",
     maumau_term_screen: "Piles and hand",
     maumau_rules_screen: "Tap the stock to draw. Tap a card in your hand to play it; cards that can't be played right now sit a little lower with a dashed border. The suit asked for with a Jack is shown next to the discard pile for as long as it applies. With several people on one device, each hand is covered between turns.",

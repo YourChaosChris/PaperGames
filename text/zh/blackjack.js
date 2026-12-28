@@ -29,6 +29,7 @@ Object.assign(STRINGS.zh, {
     bj_history_us_title: "二十一点",
     bj_history_us_p1: "在美国，二十一的一种美式玩法发展成独立的游戏，约在1899年得名blackjack。常被讲述的“A配黑色J有奖金”的故事，据历史学家蒂埃里·德波利斯所说是一个传说。传统上二十一点按3比2赔付，点数相同时退还下注。",
     bj_history_modern_title: "PaperGames中的二十一点",
-    bj_history_modern_p1: "PaperGames只用筹码玩：筹码只是游戏中的分数，不能兑换任何东西。庄家始终遵守同一条固定规则，每局都重新洗牌，你的点数始终显示；纸牌用实心和空心花色符号区分，让游戏在黑白电子墨水屏上也能玩。"
+    bj_history_modern_p1: "PaperGames只用筹码玩：筹码只是游戏中的分数，不能兑换任何东西。庄家始终遵守同一条固定规则，每局都重新洗牌，你的点数始终显示；纸牌用实心和空心花色符号区分，让游戏在黑白电子墨水屏上也能玩。",
+    bj_history_modern_p1_store: "PaperGames只用筹码玩：筹码只是游戏中的分数，不能兑换任何东西。。"
 });
 I18n.markTextLoaded("zh");

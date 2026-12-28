@@ -24,6 +24,7 @@ Object.assign(STRINGS.pl, {
     shapesort_history_origins_p1: "Łamigłówki, w których elementy przesuwa się między pojemnikami według stałych zasad, są stare. W wieżach Hanoi, opublikowanych w 1883 roku przez francuskiego matematyka Édouarda Lucasa, krążki wędrują pojedynczo między trzema prętami, nigdy większy na mniejszy.",
     shapesort_history_sort_title: "Sortowanie według rodzaju",
     shapesort_history_sort_p1: "W ostatnich latach pojawiło się wiele łamigłówek, w których wymieszane elementy przesuwa się między pojemnikami, aż w każdym zostanie jeden rodzaj - głównie jako gry na telefon i prawie zawsze z kolorami. Na czarno-białym ekranie e-papieru kolory nie działają, dlatego PaperGames sortuje kształty.",
+    shapesort_history_sort_p1_store: "W ostatnich latach pojawiło się wiele łamigłówek, w których wymieszane elementy przesuwa się między pojemnikami, aż w każdym zostanie jeden rodzaj - głównie jako gry na telefon i prawie zawsze z kolorami.",
     shapesort_history_modern_title: "Jak PaperGames tworzy każdą łamigłówkę",
     shapesort_history_modern_p1: "Każda łamigłówka jest rozdawana losowo. Następnie program rozwiązujący szuka sposobu, by ją całkowicie posortować; używane jest tylko rozdanie, dla którego go znajdzie, i żadna probówka nie jest na początku gotowa. Ten sam program daje podpowiedzi."
 });

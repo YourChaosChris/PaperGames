@@ -23,6 +23,7 @@ Object.assign(STRINGS.it, {
     sl_history_england_title: "Verso l'Inghilterra",
     sl_history_england_p1: "Il gioco arrivò nel Regno Unito negli anni 1890. La più antica versione inglese conosciuta, di F. H. Ayres, fu registrata nell'ottobre 1892. In seguito fu venduto anche negli Stati Uniti, dal 1943 con un altro nome.",
     sl_history_modern_title: "Scale e serpenti su PaperGames",
-    sl_history_modern_p1: "PaperGames usa due tabelloni propri, con una propria disposizione di scale e serpenti, tra cui uno piccolo da 50 caselle per i bambini. Le pedine si distinguono per la forma invece che per il colore, così il gioco funziona sull'e-ink in bianco e nero, e le mosse sono descritte nella riga di stato invece di essere animate."
+    sl_history_modern_p1: "PaperGames usa due tabelloni propri, con una propria disposizione di scale e serpenti, tra cui uno piccolo da 50 caselle per i bambini. Le pedine si distinguono per la forma invece che per il colore, così il gioco funziona sull'e-ink in bianco e nero, e le mosse sono descritte nella riga di stato invece di essere animate.",
+    sl_history_modern_p1_store: "PaperGames usa due tabelloni propri, con una propria disposizione di scale e serpenti, tra cui uno piccolo da 50 caselle per i bambini.."
 });
 I18n.markTextLoaded("it");

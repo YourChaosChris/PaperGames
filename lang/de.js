@@ -86,7 +86,9 @@ STRINGS.de = {
     home_tagline_app: "{games} klassische Brett-, Karten- und Rätselspiele, offline.",
     home_guide_devices_link: "So kommt PaperGames auf deinen Reader",
     home_intro: "Eine kleine, unabhängige Sammlung klassischer Brett-, Strategie- und Knobelspiele, gebaut für E-Ink-Displays wie Tolino, Boox und PocketBook: hoher Kontrast, keine Animationen, und funktioniert nach dem ersten Öffnen auch ohne Internetverbindung weiter.",
+    home_intro_store: "Eine kleine Sammlung klassischer Brett-, Strategie- und Knobelspiele: hoher Kontrast, keine Ablenkungen und ohne Internetverbindung nutzbar.",
     home_pitch: "Keine Werbung, kein Konto, und über dich wird nichts mitgeschrieben. Einmal geladen, läuft alles auch ohne Internet weiter. Der Computer spielt nie von allein weiter: Du kannst jederzeit aufhören und Stunden später genau dort weitermachen. Der Quellcode ist offen.",
+    home_pitch_store: "Keine Werbung, kein Konto, und über dich wird nichts mitgeschrieben. Alles läuft auch ohne Internet. Der Computer spielt nie von allein weiter: Du kannst jederzeit aufhören und Stunden später genau dort weitermachen. Der Quellcode ist offen.",
     home_pitch_link: "Was hier anders ist",
     quickrules_button: "Kurzregel",
     quickrules_go: "Los",
@@ -602,6 +604,7 @@ STRINGS.de = {
     nonogram_history_intro: "Ein Logikrätsel, das in Japan etwa zur selben Zeit zweimal unabhängig voneinander erfunden wurde – benannt nach einer seiner beiden Erfinderinnen und Erfinder.",
 
     twenty48_history_intro: "Ein Spiel, das fast vollständig aus den Ideen anderer Spiele besteht, an einem Wochenende entstand und von mehr Menschen kopiert wurde als vielleicht jedes Browserspiel zuvor.",
+    twenty48_history_intro_store: "Ein Spiel, das fast vollständig aus den Ideen anderer Spiele besteht, an einem Wochenende entstand und von mehr Menschen kopiert wurde als vielleicht jedes andere zuvor.",
 
     mahjong_history_intro: "Ein Einzelspieler-Zuordnungsspiel, benannt nach einem völlig anderen Vierspielerspiel, dessen Optik es sich leiht, mit dem es aber ansonsten fast nichts gemein hat.",
 
@@ -657,14 +660,17 @@ STRINGS.de = {
     guide_update_button: "Jetzt aktualisieren erzwingen",
     guide_update_done: "Zwischenspeicher gelöscht. Lädt neu…",
 
-    about_intro: "Ich habe nach einem einfachen Schachspiel für meinen eReader gesucht — gefunden habe ich nur andere, die auch suchten, statt zu spielen. Also habe ich mein eigenes gebaut. So ist PaperGames entstanden, und ich freue mich, es mit allen zu teilen. Mittlerweile ist daraus eine kleine Sammlung E-Ink-freundlicher Brettspiele geworden, weitere sind geplant.",
 
-    store_about_note: "CalmGames ist die App-Fassung der Website PaperGames.",
+    about_intro: "Ich habe nach einem einfachen Schachspiel für meinen eReader gesucht — gefunden habe ich nur andere, die auch suchten, statt zu spielen. Also habe ich mein eigenes gebaut. So ist PaperGames entstanden, und ich freue mich, es mit allen zu teilen. Mittlerweile ist daraus eine kleine Sammlung E-Ink-freundlicher Brettspiele geworden, weitere sind geplant.",
+    about_intro_store: "Ich habe nach einem einfachen Schachspiel gesucht — gefunden habe ich nur andere, die auch suchten, statt zu spielen. Also habe ich mein eigenes gebaut. So ist PaperGames entstanden, und ich freue mich, es mit allen zu teilen. Mittlerweile ist daraus eine kleine Sammlung ruhiger Brettspiele geworden, weitere sind geplant.",
+
+    store_about_note: "CalmGames ist die App-Version von PaperGames.",
     about_donate_intro: "Wenn dir PaperGames gefällt oder du Ideen für Verbesserungen hast, kannst du hier Feedback schicken und das Projekt unterstützen:",
     about_donate_button: "Spendier mir einen Kaffee",
     about_qr_text: "Oder scanne diesen QR-Code, um die Spendenseite auf dem Handy zu öffnen:",
     about_credits: "Schachfiguren („cburnett“) von Colin M.L. Burnett, verwendet unter der BSD-Lizenz (drei Klauseln; der volle Text steht in der Datei NOTICE). Shogi-Schriftzeichen: Umrisse aus der Schrift „Yuji Syuku“ (Copyright 2021 The Yuji Project Authors), unter der SIL Open Font License 1.1: https://openfontlicense.org",
     about_license: "Diese Website und ihr Quellcode stehen unter der PolyForm Noncommercial License 1.0.0 (Lizenztext in der Datei LICENSE). Bestandteile anderer Urheber, etwa der Schachfigurensatz und die Schrift der Shogi-Zeichen, behalten ihre eigenen Lizenzen; sie sind in der Datei NOTICE aufgeführt.",
+    about_license_store: "CalmGames und ihr Quellcode stehen unter der PolyForm Noncommercial License 1.0.0 (Lizenztext in der Datei LICENSE). Bestandteile anderer Urheber, etwa der Schachfigurensatz und die Schrift der Shogi-Zeichen, behalten ihre eigenen Lizenzen; sie sind in der Datei NOTICE aufgeführt.",
     impressum_info_heading: "Angaben gemäß § 5 DDG",
     impressum_country: "Deutschland",
     impressum_phone_label: "Telefon:",
@@ -2377,6 +2383,7 @@ STRINGS.de = {
     msg_animalsudoku_given_word: "vorgegeben",
     game_shapesort: "Formen sortieren",
     home_shapesort_desc: "Ein ruhiges Sortierrätsel: Verschiebe die Steine zwischen den Röhren, bis in jeder Röhre nur noch eine Form liegt. 4 bis 10 Steine pro Röhre. Formen statt Farben, darum gut auf Schwarz-Weiß-E-Ink; Zurücknehmen so oft du willst.",
+    home_shapesort_desc_store: "Ein ruhiges Sortierrätsel: Verschiebe die Steine zwischen den Röhren, bis in jeder Röhre nur noch eine Form liegt. 4 bis 10 Steine pro Röhre. Formen statt Farben; Zurücknehmen so oft du willst.",
     shapesort_new_game: "Neues Rätsel",
     shapesort_shuffle: "Neu mischen",
     shapesort_level_label: "Stufe",

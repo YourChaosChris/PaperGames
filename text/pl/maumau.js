@@ -36,6 +36,7 @@ Object.assign(STRINGS.pl, {
     maumau_rules_win: "Wygrywa pierwszy gracz, który zagra swoją ostatnią kartę.",
     maumau_term_mau: "Mówienie „Mau”",
     maumau_rules_mau: "Przy stole gracz, któremu została jedna karta, musi powiedzieć „Mau”, inaczej dostaje karę. Tutaj gra mówi to za ciebie i to pokazuje, bez kary - na wolnym ekranie e-ink przynosiłoby to tylko frustrację, a nie zabawę.",
+    maumau_rules_mau_store: "Przy stole gracz, któremu została jedna karta, musi powiedzieć „Mau”, inaczej dostaje karę..",
     maumau_rules_screen_title: "Gra na ekranie",
     maumau_term_screen: "Stosy i ręka",
     maumau_rules_screen: "Dotknij stosu, aby dobrać. Dotknij karty na ręce, aby ją zagrać; karty, których nie można teraz zagrać, leżą nieco niżej z przerywaną ramką. Kolor żądany waletem jest widoczny obok stosu odrzuconych, dopóki obowiązuje. Przy kilku osobach na jednym urządzeniu każda ręka jest zakrywana między ruchami.",

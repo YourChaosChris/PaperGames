@@ -29,6 +29,7 @@ Object.assign(STRINGS.fr, {
     futoshiki_history_spread_title: "Du Japon aux journaux",
     futoshiki_history_spread_p1: "Comme beaucoup de casse-tête numériques de ce genre, il s'est d'abord fait connaître au Japon. Dans le sillage de l'engouement pour le Sudoku au milieu des années 2000, des journaux et des magazines de jeux d'autres pays ont commencé à le publier aussi.",
     futoshiki_history_modern_title: "Sur PaperGames",
-    futoshiki_history_modern_p1: "Chaque grille est générée ici sur votre appareil et vérifiée pour avoir exactement une solution accessible sans deviner. Les signes sont dessinés sous forme de petits triangles plutôt que tapés comme caractères, pour rester grands et nets sur un écran à encre électronique."
+    futoshiki_history_modern_p1: "Chaque grille est générée ici sur votre appareil et vérifiée pour avoir exactement une solution accessible sans deviner. Les signes sont dessinés sous forme de petits triangles plutôt que tapés comme caractères, pour rester grands et nets sur un écran à encre électronique.",
+    futoshiki_history_modern_p1_store: "Chaque grille est générée ici et vérifiée pour avoir exactement une solution accessible sans deviner. Les signes sont dessinés sous forme de petits triangles plutôt que tapés comme caractères, pour rester grands et nets."
 });
 I18n.markTextLoaded("fr");

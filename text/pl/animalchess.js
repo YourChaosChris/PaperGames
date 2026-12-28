@@ -34,6 +34,7 @@ Object.assign(STRINGS.pl, {
     animalchess_history_age_p1: "Nikt nie wie na pewno. Często mówi się, że pochodzi z okolic 1900 roku. Niektórzy sądzą, że wyrosła ze starszych chińskich gier planszowych, ale brak na to jasnych dowodów.",
     animalchess_history_modern_title: "Na PaperGames",
     animalchess_history_modern_p1: "PaperGames rysuje własne zwierzęta w czerni i bieli, aby grę dało się czytać na ekranie e-ink, i umieszcza rangę na każdym pionku.",
+    animalchess_history_modern_p1_store: ".",
     animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html"
 });
 I18n.markTextLoaded("pl");

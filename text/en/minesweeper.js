@@ -11,6 +11,7 @@ Object.assign(STRINGS.en, {
     minesweeper_rules_numbers: "Revealing a safe cell shows a number: how many mines are hiding in its eight neighboring cells. A blank cell means zero, and revealing it automatically opens up every connected blank area for you.",
     minesweeper_term_flags: "Flagging",
     minesweeper_rules_flags: "Mark a cell you believe hides a mine with a flag, using Flag mode (for touchscreens) or a right-click (on a desktop browser) - flagged cells can't be accidentally revealed. Clicking an already-revealed number whose flagged neighbors match its count reveals the rest of its neighbors at once, exactly like a middle-click in the classic desktop game - but a wrongly placed flag can still cost you the game this way.",
+    minesweeper_rules_flags_store: "Mark a cell you believe hides a mine with a flag, using Flag mode or a right-click - flagged cells can't be accidentally revealed. Clicking an already-revealed number whose flagged neighbors match its count reveals the rest of its neighbors at once, exactly like a middle-click in the classic game - but a wrongly placed flag can still cost you the game this way.",
     minesweeper_rules_end_title: "How a game ends",
     minesweeper_term_win: "Winning",
     minesweeper_rules_win: "Reveal every cell that isn't a mine and you've cleared the board.",

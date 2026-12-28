@@ -24,6 +24,7 @@ Object.assign(STRINGS.de, {
     shapesort_history_origins_p1: "Rätsel, in denen Teile nach festen Regeln zwischen Behältern verschoben werden, sind alt. Bei den Türmen von Hanoi, 1883 vom französischen Mathematiker Édouard Lucas veröffentlicht, wandern Scheiben einzeln zwischen drei Stäben, nie eine größere auf eine kleinere.",
     shapesort_history_sort_title: "Sortieren nach Art",
     shapesort_history_sort_p1: "In den letzten Jahren sind viele Rätsel erschienen, in denen gemischte Teile zwischen Behältern verschoben werden, bis jeder nur noch eine Sorte enthält – meist als Spiele fürs Handy und fast immer mit Farben. Auf einem Schwarz-Weiß-E-Ink-Bildschirm gehen Farben nicht, darum sortiert PaperGames Formen.",
+    shapesort_history_sort_p1_store: "In den letzten Jahren sind viele Rätsel erschienen, in denen gemischte Teile zwischen Behältern verschoben werden, bis jeder nur noch eine Sorte enthält – meist als Spiele fürs Handy und fast immer mit Farben. Darum sortiert PaperGames Formen.",
     shapesort_history_modern_title: "Wie PaperGames jedes Rätsel baut",
     shapesort_history_modern_p1: "Jedes Rätsel hier wird zufällig ausgeteilt. Ein Löser sucht dann einen Weg, es vollständig zu sortieren; nur ein Rätsel, für das er einen findet, wird verwendet, und keine Röhre ist am Anfang schon fertig. Derselbe Löser gibt die Tipps."
 });

@@ -29,6 +29,7 @@ Object.assign(STRINGS.en, {
     bj_history_us_title: "Blackjack",
     bj_history_us_p1: "In the United States an American form of twenty-one developed into a game of its own and was named blackjack around 1899. The often-told story of a bonus for an Ace with a black Jack is a myth according to the historian Thierry Depaulis. Traditionally, a blackjack pays 3 to 2, and if the points are equal the bet is returned.",
     bj_history_modern_title: "Blackjack at PaperGames",
-    bj_history_modern_p1: "PaperGames plays with chips only: they are simply points in the game and cannot be exchanged for anything. The bank always follows the same fixed rule, the cards are shuffled anew for every round, and your points are always shown - the cards are told apart by filled and hollow suit symbols, so the game works on black-and-white e-ink."
+    bj_history_modern_p1: "PaperGames plays with chips only: they are simply points in the game and cannot be exchanged for anything. The bank always follows the same fixed rule, the cards are shuffled anew for every round, and your points are always shown - the cards are told apart by filled and hollow suit symbols, so the game works on black-and-white e-ink.",
+    bj_history_modern_p1_store: "PaperGames plays with chips only: they are simply points in the game and cannot be exchanged for anything. The bank always follows the same fixed rule, the cards are shuffled anew for every round, and your points are always shown; the cards are told apart by filled and hollow suit symbols."
 });
 I18n.markTextLoaded("en");

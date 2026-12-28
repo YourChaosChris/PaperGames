@@ -27,6 +27,7 @@ Object.assign(STRINGS.pl, {
     ab_history_screen_title: "Komnaty na ekranie",
     ab_history_screen_p1: "Około 1980 roku gry komputerowe przejęły ten pomysł: nowe komnaty w każdej grze, bohater, który staje się silniejszy, i tury czekające na twoją decyzję. Takie gry są popularne do dziś, bo żadna przygoda nie jest taka sama.",
     ab_history_here_title: "Księga przygód w PaperGames",
-    ab_history_here_p1: "Księga przygód łączy to w spokojnej formie na czytnik: bez presji czasu, każdy rzut pokazany jako rachunek, trzy miejsca z własnymi komnatami, wrogami i skarbami oraz rodzinny ton – pokonani wrogowie poddają się i uciekają. Wszystkie nazwy i teksty są własne."
+    ab_history_here_p1: "Księga przygód łączy to w spokojnej formie na czytnik: bez presji czasu, każdy rzut pokazany jako rachunek, trzy miejsca z własnymi komnatami, wrogami i skarbami oraz rodzinny ton – pokonani wrogowie poddają się i uciekają. Wszystkie nazwy i teksty są własne.",
+    ab_history_here_p1_store: ". Wszystkie nazwy i teksty są własne."
 });
 I18n.markTextLoaded("pl");

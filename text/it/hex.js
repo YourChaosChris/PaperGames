@@ -7,6 +7,7 @@ Object.assign(STRINGS.it, {
     hex_rules_basics_title: "L'idea di base",
     hex_term_setup: "L'allestimento",
     hex_rules_setup: "La tavola è un rombo di caselle esagonali. Il Nero (pietre piene) ha i bordi in alto e in basso, il Bianco (pietre contornate) quelli a sinistra e a destra. Comincia il Nero. Le tavole di Hex stampate usano spesso il rosso e il blu; PaperGames gioca con il nero e il bianco, perché uno schermo a inchiostro elettronico non mostra colori.",
+    hex_rules_setup_store: "La tavola è un rombo di caselle esagonali. Il Nero (pietre piene) ha i bordi in alto e in basso, il Bianco (pietre contornate) quelli a sinistra e a destra. Comincia il Nero. Le tavole di Hex stampate usano spesso il rosso e il blu; PaperGames gioca con il nero e il bianco,.",
     hex_term_moving: "Fare un turno",
     hex_rules_moving: "Al tuo turno, piazza una pietra del tuo colore su una cella vuota qualsiasi - non ci sono catture e le pietre non si muovono mai una volta piazzate.",
     hex_term_swap: "La regola dello scambio",

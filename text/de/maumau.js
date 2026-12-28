@@ -36,6 +36,7 @@ Object.assign(STRINGS.de, {
     maumau_rules_win: "Wer als Erstes seine letzte Karte ablegt, gewinnt.",
     maumau_term_mau: "„Mau“ sagen",
     maumau_rules_mau: "Am Tisch muss, wer nur noch eine Karte hat, „Mau“ sagen, sonst gibt es eine Strafe. Hier sagt das Spiel es für dich an und zeigt es, und es gibt keine Strafe – auf einem langsamen E-Ink-Bildschirm brächte das nur Frust, keinen Spaß.",
+    maumau_rules_mau_store: "Am Tisch muss, wer nur noch eine Karte hat, „Mau“ sagen, sonst gibt es eine Strafe. Hier sagt das Spiel es für dich an und zeigt es, und es gibt keine Strafe – das brächte nur Frust, keinen Spaß.",
     maumau_rules_screen_title: "Spielen auf dem Bildschirm",
     maumau_term_screen: "Stapel und Hand",
     maumau_rules_screen: "Tippe auf den Stapel, um zu ziehen. Tippe eine Karte in deiner Hand an, um sie zu legen; Karten, die gerade nicht passen, liegen etwas tiefer und haben einen gestrichelten Rand. Die mit einem Buben gewünschte Farbe steht neben dem Ablagestapel, solange sie gilt. Spielen mehrere Personen an einem Gerät, wird jede Hand zwischen den Zügen verdeckt.",

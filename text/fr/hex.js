@@ -7,6 +7,7 @@ Object.assign(STRINGS.fr, {
     hex_rules_basics_title: "L'idée de base",
     hex_term_setup: "La mise en place",
     hex_rules_setup: "Le plateau est un losange de cases hexagonales. Noir (pierres pleines) possède les bords du haut et du bas, Blanc (pierres contour) ceux de gauche et de droite. Noir commence. Les plateaux de Hex imprimés utilisent souvent le rouge et le bleu ; PaperGames joue en noir et blanc, car un écran à encre électronique n’affiche pas de couleurs.",
+    hex_rules_setup_store: "Le plateau est un losange de cases hexagonales. Noir (pierres pleines) possède les bords du haut et du bas, Blanc (pierres contour) ceux de gauche et de droite. Noir commence. Les plateaux de Hex imprimés utilisent souvent le rouge et le bleu ; PaperGames joue en noir et blanc,.",
     hex_term_moving: "Jouer un tour",
     hex_rules_moving: "À votre tour, posez une pierre de votre couleur sur n'importe quelle case vide - il n'y a pas de capture et les pierres ne bougent jamais une fois posées.",
     hex_term_swap: "La règle du changement",

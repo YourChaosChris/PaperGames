@@ -55,6 +55,7 @@ Object.assign(STRINGS.nl, {
     romme_history_origins_title: "De rummyfamilie",
     romme_history_origins_p1: "Rommé hoort bij de rummyfamilie: kaartspellen waarin je sets en reeksen verzamelt en uitlegt. Kaartspelhistorici rekenen het Mexicaanse Conquian tot de oudste spellen van deze soort; op PaperGames staat het als Concan.",
     romme_history_modern_title: "Op PaperGames",
-    romme_history_modern_p1: "PaperGames speelt de Duitse versie met twee spellen en zes jokers voor 2 tot 4 spelers. De hand ligt in twee rijen, zodat elke kaart ook op een klein e-readerscherm volledig leesbaar blijft."
+    romme_history_modern_p1: "PaperGames speelt de Duitse versie met twee spellen en zes jokers voor 2 tot 4 spelers. De hand ligt in twee rijen, zodat elke kaart ook op een klein e-readerscherm volledig leesbaar blijft.",
+    romme_history_modern_p1_store: "PaperGames speelt de Duitse versie met twee spellen en zes jokers voor 2 tot 4 spelers. De hand ligt in twee rijen, zodat elke kaart ook op een klein scherm volledig leesbaar blijft."
 });
 I18n.markTextLoaded("nl");

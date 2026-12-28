@@ -23,6 +23,7 @@ Object.assign(STRINGS.nl, {
     sl_history_england_title: "Naar Engeland",
     sl_history_england_p1: "In de jaren 1890 kwam het spel naar het Verenigd Koninkrijk. De oudst bekende Engelse uitgave, van F. H. Ayres, werd in oktober 1892 geregistreerd. Later werd het ook in de Verenigde Staten verkocht, vanaf 1943 onder een andere naam.",
     sl_history_modern_title: "Slangen en ladders bij PaperGames",
-    sl_history_modern_p1: "PaperGames gebruikt twee eigen borden met een eigen indeling van ladders en slangen, waaronder een klein bord met 50 vakjes voor kleine kinderen. De pionnen verschillen in vorm in plaats van kleur, zodat het spel werkt op zwart-wit e-ink, en de zetten worden in de statusregel beschreven in plaats van geanimeerd."
+    sl_history_modern_p1: "PaperGames gebruikt twee eigen borden met een eigen indeling van ladders en slangen, waaronder een klein bord met 50 vakjes voor kleine kinderen. De pionnen verschillen in vorm in plaats van kleur, zodat het spel werkt op zwart-wit e-ink, en de zetten worden in de statusregel beschreven in plaats van geanimeerd.",
+    sl_history_modern_p1_store: "PaperGames gebruikt twee eigen borden met een eigen indeling van ladders en slangen, waaronder een klein bord met 50 vakjes voor kleine kinderen.."
 });
 I18n.markTextLoaded("nl");

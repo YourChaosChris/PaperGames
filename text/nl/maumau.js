@@ -36,6 +36,7 @@ Object.assign(STRINGS.nl, {
     maumau_rules_win: "De eerste speler die zijn laatste kaart speelt, wint.",
     maumau_term_mau: "'Mau' roepen",
     maumau_rules_mau: "Aan tafel moet wie nog één kaart heeft 'Mau' roepen, anders volgt er straf. Hier roept het spel het voor je en laat het zien, en er is geen straf - op een traag e-inkscherm zou dat alleen frustratie geven, geen plezier.",
+    maumau_rules_mau_store: "Aan tafel moet wie nog één kaart heeft 'Mau' roepen, anders volgt er straf. Hier roept het spel het voor je en laat het zien, en er is geen straf.",
     maumau_rules_screen_title: "Spelen op het scherm",
     maumau_term_screen: "Stapels en hand",
     maumau_rules_screen: "Tik op de stapel om te pakken. Tik op een kaart in je hand om hem te spelen; kaarten die nu niet gespeeld kunnen worden, liggen iets lager met een gestippelde rand. De met een boer gevraagde kleur staat naast de aflegstapel zolang die geldt. Met meerdere mensen op één apparaat wordt elke hand tussen de beurten afgedekt.",

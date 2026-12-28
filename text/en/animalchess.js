@@ -34,6 +34,7 @@ Object.assign(STRINGS.en, {
     animalchess_history_age_title: "How old is it?",
     animalchess_history_age_p1: "Nobody knows for certain. It is often said to date from around 1900. Some writers think it grew out of older Chinese board games, but there is no clear proof.",
     animalchess_history_modern_title: "On PaperGames",
-    animalchess_history_modern_p1: "PaperGames draws its own animals in black and white, so the game can be read on an e-ink screen, and puts the rank on every piece."
+    animalchess_history_modern_p1: "PaperGames draws its own animals in black and white, so the game can be read on an e-ink screen, and puts the rank on every piece.",
+    animalchess_history_modern_p1_store: "PaperGames draws its own animals in black and white and puts the rank on every piece."
 });
 I18n.markTextLoaded("en");

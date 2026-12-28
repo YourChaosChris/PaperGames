@@ -23,6 +23,7 @@ Object.assign(STRINGS.zh, {
     zf_history_path_title: "路径上的数字",
     zf_history_path_p1: "2000年代，谜题杂志和报纸刊登了许多连续数字连成一条路径的网格。近年网上流行一种只给少量数字、由玩家画线的变体。",
     zf_history_here_title: "本版本",
-    zf_history_here_p1: "数字丝线是我们自己的版本，题目在设备上由随机初始值生成。没有墙、没有时钟、没有每日连续记录，页面为电子墨水屏绘制。"
+    zf_history_here_p1: "数字丝线是我们自己的版本，题目在设备上由随机初始值生成。没有墙、没有时钟、没有每日连续记录，页面为电子墨水屏绘制。",
+    zf_history_here_p1_store: "数字丝线是我们自己的版本，题目在设备上由随机初始值生成。。"
 });
 I18n.markTextLoaded("zh");

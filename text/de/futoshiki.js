@@ -29,6 +29,7 @@ Object.assign(STRINGS.de, {
     futoshiki_history_spread_title: "Von Japan in die Zeitungen",
     futoshiki_history_spread_p1: "Wie viele Zahlenrätsel dieser Art wurde es zuerst in Japan bekannt. Im Zuge des Sudoku-Booms Mitte der 2000er-Jahre begannen auch anderswo Zeitungen und Rätselhefte, es abzudrucken.",
     futoshiki_history_modern_title: "Bei PaperGames",
-    futoshiki_history_modern_p1: "Jedes Rätsel hier wird auf deinem Gerät erzeugt und darauf geprüft, dass es genau eine Lösung hat, die sich ohne Raten erreichen lässt. Die Zeichen werden als kleine Dreiecke gezeichnet statt als getippte Schriftzeichen, damit sie auf einem E-Ink-Bildschirm groß und deutlich bleiben."
+    futoshiki_history_modern_p1: "Jedes Rätsel hier wird auf deinem Gerät erzeugt und darauf geprüft, dass es genau eine Lösung hat, die sich ohne Raten erreichen lässt. Die Zeichen werden als kleine Dreiecke gezeichnet statt als getippte Schriftzeichen, damit sie auf einem E-Ink-Bildschirm groß und deutlich bleiben.",
+    futoshiki_history_modern_p1_store: "Jedes Rätsel hier wird auf deinem Gerät erzeugt und darauf geprüft, dass es genau eine Lösung hat, die sich ohne Raten erreichen lässt. Die Zeichen werden als kleine Dreiecke gezeichnet statt als getippte Schriftzeichen, damit sie groß und deutlich bleiben."
 });
 I18n.markTextLoaded("de");

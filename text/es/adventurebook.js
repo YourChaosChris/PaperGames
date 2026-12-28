@@ -27,6 +27,7 @@ Object.assign(STRINGS.es, {
     ab_history_screen_title: "Salas en la pantalla",
     ab_history_screen_p1: "Hacia 1980, los videojuegos retomaron la idea: salas nuevas en cada partida, un héroe que se hace más fuerte y turnos que esperan a que decidas. Estos juegos siguen siendo populares porque ninguna aventura es igual a otra.",
     ab_history_here_title: "El Libro de aventuras en PaperGames",
-    ab_history_here_p1: "El Libro de aventuras lo reúne de forma tranquila para el lector electrónico: sin prisa, cada tirada mostrada como cuenta, tres lugares con salas, enemigos y tesoros propios, y un tono familiar: los enemigos vencidos se rinden y huyen. Todos los nombres y textos son propios."
+    ab_history_here_p1: "El Libro de aventuras lo reúne de forma tranquila para el lector electrónico: sin prisa, cada tirada mostrada como cuenta, tres lugares con salas, enemigos y tesoros propios, y un tono familiar: los enemigos vencidos se rinden y huyen. Todos los nombres y textos son propios.",
+    ab_history_here_p1_store: "El Libro de aventuras lo reúne de forma tranquila: sin prisa, cada tirada mostrada como cuenta, tres lugares con salas, enemigos y tesoros propios, y un tono familiar: los enemigos vencidos se rinden y huyen. Todos los nombres y textos son propios."
 });
 I18n.markTextLoaded("es");

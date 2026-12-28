@@ -29,6 +29,7 @@ Object.assign(STRINGS.it, {
     futoshiki_history_spread_title: "Dal Giappone ai giornali",
     futoshiki_history_spread_p1: "Come molti rompicapi numerici del suo genere, si è fatto conoscere prima in Giappone. Sull'onda del boom del Sudoku a metà degli anni 2000, giornali e riviste di enigmistica di altri paesi hanno cominciato a pubblicarlo anche loro.",
     futoshiki_history_modern_title: "Su PaperGames",
-    futoshiki_history_modern_p1: "Ogni rompicapo qui viene generato sul tuo dispositivo e controllato perché abbia esattamente una soluzione raggiungibile senza tirare a indovinare. I segni sono disegnati come piccoli triangoli invece che come caratteri digitati, così restano grandi e nitidi su uno schermo e-ink."
+    futoshiki_history_modern_p1: "Ogni rompicapo qui viene generato sul tuo dispositivo e controllato perché abbia esattamente una soluzione raggiungibile senza tirare a indovinare. I segni sono disegnati come piccoli triangoli invece che come caratteri digitati, così restano grandi e nitidi su uno schermo e-ink.",
+    futoshiki_history_modern_p1_store: "Ogni rompicapo qui viene generato sul tuo dispositivo e controllato perché abbia esattamente una soluzione raggiungibile senza tirare a indovinare.."
 });
 I18n.markTextLoaded("it");

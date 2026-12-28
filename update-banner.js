@@ -46,7 +46,11 @@
   function whatsNew(seen, version, notes, catalog, now) {
     let newN = vnum(version);
     if (isNaN(newN)) newN = Infinity;
-    const known = notes.filter((e) => vnum(e.version) <= newN).sort((a, b) => vnum(b.version) - vnum(a.version));
+    // Older website release notes can surface again when someone upgrades
+    // from a very old app version. Keep those notes on PaperGames only.
+    const appWebNotes = new Set(["release_v257", "release_v258", "release_v259", "release_v276", "release_v299", "release_v300", "release_v310", "release_v317", "release_v318"]);
+    const known = notes.filter((e) => vnum(e.version) <= newN &&
+      !(window.PAPERGAMES_APP && appWebNotes.has(e.key))).sort((a, b) => vnum(b.version) - vnum(a.version));
     const oldN = seen ? vnum(seen.version) : NaN;
     let games, list;
     if (!isNaN(oldN) && Array.isArray(seen.games)) {

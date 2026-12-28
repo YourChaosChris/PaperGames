@@ -21,6 +21,7 @@ Object.assign(STRINGS.zh, {
     viererzug_history_modern_title: "5 x 5 上的四枚棋子",
     viererzug_history_modern_p1: "20 世纪，这种模式被用到一块很小的棋盘上：1945 年美国出现了一款商品游戏，双方各四枚棋子，在 5 x 5 的棋盘上，四子连成一行或组成方块者获胜。后来木制游戏用自己的规则采用了同样的想法。原理本身，即少量棋子一步一步移动直到组成某种形状，不属于任何人。",
     viererzug_history_here_title: "这里的四步棋",
-    viererzug_history_here_p1: "PaperGames 用这条古老的原理做了一款有自己名字的游戏。棋盘小到任何电子书阅读器都放得下，对局不需要计时，电脑有三个难度。"
+    viererzug_history_here_p1: "PaperGames 用这条古老的原理做了一款有自己名字的游戏。棋盘小到任何电子书阅读器都放得下，对局不需要计时，电脑有三个难度。",
+    viererzug_history_here_p1_store: "PaperGames 用这条古老的原理做了一款有自己名字的游戏。。"
 });
 I18n.markTextLoaded("zh");

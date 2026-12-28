@@ -36,6 +36,7 @@ Object.assign(STRINGS.zh, {
     maumau_rules_win: "最先出完最后一张牌的玩家获胜。",
     maumau_term_mau: "喊“Mau”",
     maumau_rules_mau: "在牌桌上，只剩最后一张牌的人必须喊“Mau”，否则要受罚。这里由游戏替你喊出并显示，而且没有惩罚——在反应缓慢的电子墨水屏上，惩罚只会带来烦恼，而不是乐趣。",
+    maumau_rules_mau_store: "在牌桌上，只剩最后一张牌的人必须喊“Mau”，否则要受罚。。",
     maumau_rules_screen_title: "屏幕操作",
     maumau_term_screen: "牌堆和手牌",
     maumau_rules_screen: "点牌堆摸牌。点手中的一张牌把它出掉；暂时不能出的牌会稍微靠下，并带虚线边框。用 J 指定的花色在有效期间显示在弃牌堆旁边。多人共用一台设备时，每手牌在轮次之间会被遮住。",

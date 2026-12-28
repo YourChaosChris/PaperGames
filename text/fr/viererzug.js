@@ -21,6 +21,7 @@ Object.assign(STRINGS.fr, {
     viererzug_history_modern_title: "Quatre pions sur 5 x 5",
     viererzug_history_modern_p1: "Au XXe siècle, ce schéma a été appliqué à un très petit plateau : un jeu du commerce avec quatre pions chacun sur un plateau 5 x 5, où une ligne ou un carré de quatre gagne, est paru aux États-Unis en 1945. Plus tard, des jeux en bois ont repris la même idée avec leurs propres règles. Le principe lui-même, quelques pions qui glissent pas à pas jusqu'à former une figure, n'appartient à personne.",
     viererzug_history_here_title: "Quatre Pas ici",
-    viererzug_history_here_p1: "PaperGames utilise ce vieux principe pour son propre jeu, avec son propre nom. Le plateau est assez petit pour toute liseuse, une partie n'a pas besoin de chronomètre, et l'ordinateur joue à trois niveaux."
+    viererzug_history_here_p1: "PaperGames utilise ce vieux principe pour son propre jeu, avec son propre nom. Le plateau est assez petit pour toute liseuse, une partie n'a pas besoin de chronomètre, et l'ordinateur joue à trois niveaux.",
+    viererzug_history_here_p1_store: "PaperGames utilise ce vieux principe pour son propre jeu, avec son propre nom.."
 });
 I18n.markTextLoaded("fr");

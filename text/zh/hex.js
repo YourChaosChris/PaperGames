@@ -7,6 +7,7 @@ Object.assign(STRINGS.zh, {
     hex_rules_basics_title: "基本玩法",
     hex_term_setup: "初始设置",
     hex_rules_setup: "棋盘是由六边形格子组成的菱形。黑方（实心棋子）拥有上下两边，白方（空心棋子）拥有左右两边。黑方先走。印刷的海克斯棋盘常用红色和蓝色；PaperGames用黑白两色，因为电子墨水屏不显示颜色。",
+    hex_rules_setup_store: "棋盘是由六边形格子组成的菱形。黑方（实心棋子）拥有上下两边，白方（空心棋子）拥有左右两边。黑方先走。。",
     hex_term_moving: "走一步棋",
     hex_rules_moving: "轮到你时，在任意一个空格上放置一枚己方颜色的棋子——没有吃子这回事，棋子一旦放下便不再移动。",
     hex_term_swap: "交换规则",

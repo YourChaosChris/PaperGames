@@ -24,6 +24,7 @@ Object.assign(STRINGS.nl, {
     shapesort_history_origins_p1: "Puzzels waarin stukken volgens vaste regels tussen houders worden verschoven, zijn oud. Bij de torens van Hanoi, in 1883 gepubliceerd door de Franse wiskundige Édouard Lucas, gaan schijven één voor één tussen drie pinnen, nooit een grotere op een kleinere.",
     shapesort_history_sort_title: "Sorteren naar soort",
     shapesort_history_sort_p1: "De laatste jaren zijn er veel puzzels verschenen waarin gemengde stukken tussen bakjes worden verschoven tot elk bakje nog maar één soort bevat - meestal als spelletjes voor de telefoon en bijna altijd met kleuren. Op een zwart-wit e-ink-scherm werken kleuren niet, daarom sorteert PaperGames vormen.",
+    shapesort_history_sort_p1_store: "De laatste jaren zijn er veel puzzels verschenen waarin gemengde stukken tussen bakjes worden verschoven tot elk bakje nog maar één soort bevat - meestal als spelletjes voor de telefoon en bijna altijd met kleuren..",
     shapesort_history_modern_title: "Hoe PaperGames elke puzzel maakt",
     shapesort_history_modern_p1: "Elke puzzel hier wordt willekeurig uitgedeeld. Een oplosser zoekt dan een manier om hem helemaal te sorteren; alleen een puzzel waarvoor hij er een vindt, wordt gebruikt, en geen buis is aan het begin al klaar. Dezelfde oplosser geeft de tips."
 });

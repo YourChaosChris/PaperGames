@@ -27,6 +27,7 @@ Object.assign(STRINGS.de, {
     ab_history_screen_title: "Räume auf dem Bildschirm",
     ab_history_screen_p1: "Um 1980 griffen Computerspiele die Idee auf: für jedes Spiel neue Räume, eine Figur, die stärker wird, und Züge, die warten, bis man sich entschieden hat. Solche Spiele sind bis heute beliebt, weil kein Abenteuer dem anderen gleicht.",
     ab_history_here_title: "Das Abenteuerbuch in PaperGames",
-    ab_history_here_p1: "Das Abenteuerbuch bringt das in ruhiger Form auf den E-Reader: kein Zeitdruck, jeder Wurf als Rechnung, drei Orte mit eigenen Räumen, Gegnern und Schätzen und ein familienfreundlicher Ton – besiegte Gegner geben auf und laufen davon. Alle Namen und Texte sind eigene."
+    ab_history_here_p1: "Das Abenteuerbuch bringt das in ruhiger Form auf den E-Reader: kein Zeitdruck, jeder Wurf als Rechnung, drei Orte mit eigenen Räumen, Gegnern und Schätzen und ein familienfreundlicher Ton – besiegte Gegner geben auf und laufen davon. Alle Namen und Texte sind eigene.",
+    ab_history_here_p1_store: "Das Abenteuerbuch bringt das in ruhiger Form zusammen: kein Zeitdruck, jeder Wurf als Rechnung, drei Orte mit eigenen Räumen, Gegnern und Schätzen und ein familienfreundlicher Ton – besiegte Gegner geben auf und laufen davon. Alle Namen und Texte sind eigene."
 });
 I18n.markTextLoaded("de");

@@ -29,6 +29,7 @@ Object.assign(STRINGS.pl, {
     futoshiki_history_spread_title: "Z Japonii do gazet",
     futoshiki_history_spread_p1: "Jak wiele łamigłówek liczbowych tego rodzaju, najpierw zyskała popularność w Japonii. W ślad za boomem na Sudoku w połowie pierwszej dekady XXI wieku zaczęły ją drukować także gazety i czasopisma z łamigłówkami w innych krajach.",
     futoshiki_history_modern_title: "W PaperGames",
-    futoshiki_history_modern_p1: "Każda łamigłówka jest tu generowana na twoim urządzeniu i sprawdzana, czy ma dokładnie jedno rozwiązanie osiągalne bez zgadywania. Znaki są rysowane jako małe trójkąty, a nie wpisywane jako znaki tekstowe, dzięki czemu na ekranie e-ink pozostają duże i wyraźne."
+    futoshiki_history_modern_p1: "Każda łamigłówka jest tu generowana na twoim urządzeniu i sprawdzana, czy ma dokładnie jedno rozwiązanie osiągalne bez zgadywania. Znaki są rysowane jako małe trójkąty, a nie wpisywane jako znaki tekstowe, dzięki czemu na ekranie e-ink pozostają duże i wyraźne.",
+    futoshiki_history_modern_p1_store: "Każda łamigłówka jest tu generowana na twoim urządzeniu i sprawdzana, czy ma dokładnie jedno rozwiązanie osiągalne bez zgadywania.."
 });
 I18n.markTextLoaded("pl");

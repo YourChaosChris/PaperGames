@@ -21,6 +21,7 @@ Object.assign(STRINGS.en, {
     viererzug_history_modern_title: "Four stones on 5 x 5",
     viererzug_history_modern_p1: "In the 20th century the pattern was applied to a very small board: a commercial game with four stones each on a 5 x 5 board, where a row or a square of four wins, appeared in the United States in 1945. Later wooden games used the same idea with their own rules. The principle itself, a few stones that slide one step until they form a shape, belongs to nobody.",
     viererzug_history_here_title: "Four Moves here",
-    viererzug_history_here_p1: "PaperGames uses this old principle for its own game with its own name. The board is small enough for any e-reader, a game needs no clock, and the computer plays on three levels."
+    viererzug_history_here_p1: "PaperGames uses this old principle for its own game with its own name. The board is small enough for any e-reader, a game needs no clock, and the computer plays on three levels.",
+    viererzug_history_here_p1_store: "PaperGames uses this old principle for its own game with its own name. A game needs no clock, and the computer plays on three levels."
 });
 I18n.markTextLoaded("en");

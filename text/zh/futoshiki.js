@@ -29,6 +29,7 @@ Object.assign(STRINGS.zh, {
     futoshiki_history_spread_title: "从日本走进报纸",
     futoshiki_history_spread_p1: "和许多同类数字谜题一样，它最先在日本为人所知。在2000年代中期的数独热潮之后，其他地方的报纸和谜题杂志也开始刊登它。",
     futoshiki_history_modern_title: "在PaperGames上",
-    futoshiki_history_modern_p1: "这里的每道题都在你的设备上生成，并经过检查，确保只有唯一解，而且无需猜测就能解出。符号画成小三角形，而不是输入的字符，这样在电子墨水屏上也能保持又大又清晰。"
+    futoshiki_history_modern_p1: "这里的每道题都在你的设备上生成，并经过检查，确保只有唯一解，而且无需猜测就能解出。符号画成小三角形，而不是输入的字符，这样在电子墨水屏上也能保持又大又清晰。",
+    futoshiki_history_modern_p1_store: "这里的每道题都在你的设备上生成，并经过检查，确保只有唯一解，而且无需猜测就能解出。。"
 });
 I18n.markTextLoaded("zh");

@@ -30,6 +30,7 @@ Object.assign(STRINGS.zh, {
     pairs_history_recall_title: "考验记性的游戏",
     pairs_history_recall_p1: "Pelmanism 这个名称通常追溯到伦敦的佩尔曼学院（Pelman Institute），该机构在 20 世纪初出售旨在训练头脑和回想能力的课程。",
     pairs_history_modern_title: "在 PaperGames 上",
-    pairs_history_modern_p1: "在电子阅读器上，牌永远不会自己翻回去：慢速屏幕不应决定你能看到什么。18 种牌面都是简单的黑白图形，区别在于轮廓，而不在于深浅。"
+    pairs_history_modern_p1: "在电子阅读器上，牌永远不会自己翻回去：慢速屏幕不应决定你能看到什么。18 种牌面都是简单的黑白图形，区别在于轮廓，而不在于深浅。",
+    pairs_history_modern_p1_store: "牌永远不会自己翻回去：慢速屏幕不应决定你能看到什么。18 种牌面都是简单的黑白图形，区别在于轮廓，而不在于深浅。"
 });
 I18n.markTextLoaded("zh");

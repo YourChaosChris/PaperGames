@@ -7,6 +7,7 @@ Object.assign(STRINGS.de, {
     hex_rules_basics_title: "Die Grundidee",
     hex_term_setup: "Der Aufbau",
     hex_rules_setup: "Das Brett ist eine Raute aus sechseckigen Feldern. Schwarz (gefüllte Steine) gehören die obere und untere Kante, Weiß (umrandete Steine) die linke und rechte Kante. Schwarz zieht zuerst. Gedruckte Hex-Bretter nutzen oft Rot und Blau; PaperGames spielt mit Schwarz und Weiß, weil ein E-Ink-Bildschirm keine Farben zeigt.",
+    hex_rules_setup_store: "Das Brett ist eine Raute aus sechseckigen Feldern. Schwarz (gefüllte Steine) gehören die obere und untere Kante, Weiß (umrandete Steine) die linke und rechte Kante. Schwarz zieht zuerst. Gedruckte Hex-Bretter nutzen oft Rot und Blau; PaperGames spielt mit Schwarz und Weiß.",
     hex_term_moving: "Einen Zug ausführen",
     hex_rules_moving: "Am Zug platzierst du einen Stein deiner eigenen Farbe auf ein beliebiges leeres Feld – es wird nicht geschlagen, und einmal gesetzte Steine bewegen sich nie wieder.",
     hex_term_swap: "Die Tauschregel",

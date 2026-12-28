@@ -7,6 +7,7 @@ Object.assign(STRINGS.en, {
     hex_rules_basics_title: "The basic idea",
     hex_term_setup: "The setup",
     hex_rules_setup: "The board is a rhombus of hexagonal cells. Black (filled stones) owns the top and bottom edges, White (outlined stones) owns the left and right edges. Black moves first. Printed Hex boards often use red and blue; PaperGames plays with black and white, because an e-ink screen shows no colours.",
+    hex_rules_setup_store: "The board is a rhombus of hexagonal cells. Black (filled stones) owns the top and bottom edges, White (outlined stones) owns the left and right edges. Black moves first. Printed Hex boards often use red and blue; PaperGames plays with black and white.",
     hex_term_moving: "Taking a turn",
     hex_rules_moving: "On your turn, place one stone of your own color on any empty cell - there's no capturing and stones never move once placed.",
     hex_term_swap: "The swap rule",

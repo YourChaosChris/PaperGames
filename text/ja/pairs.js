@@ -30,6 +30,7 @@ Object.assign(STRINGS.ja, {
     pairs_history_recall_title: "思い出す力を試すゲーム",
     pairs_history_recall_p1: "Pelmanismという名前は、ふつうロンドンのペルマン研究所（Pelman Institute）にさかのぼるとされます。この研究所は20世紀初めに、頭脳と思い出す力を鍛えるための講座を販売していました。",
     pairs_history_modern_title: "PaperGamesでは",
-    pairs_history_modern_p1: "電子書籍リーダーでは、カードが勝手に裏返ることはありません。表示の遅い画面に、何が見えるかを決めさせるべきではないからです。18種類のカードの絵柄は、濃淡ではなく輪郭で区別できるシンプルな白黒の図形です。"
+    pairs_history_modern_p1: "電子書籍リーダーでは、カードが勝手に裏返ることはありません。表示の遅い画面に、何が見えるかを決めさせるべきではないからです。18種類のカードの絵柄は、濃淡ではなく輪郭で区別できるシンプルな白黒の図形です。",
+    pairs_history_modern_p1_store: "。表示の遅い画面に、何が見えるかを決めさせるべきではないからです。18種類のカードの絵柄は、濃淡ではなく輪郭で区別できるシンプルな白黒の図形です。"
 });
 I18n.markTextLoaded("ja");

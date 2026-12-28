@@ -29,6 +29,7 @@ Object.assign(STRINGS.ja, {
     futoshiki_history_spread_title: "日本から新聞へ",
     futoshiki_history_spread_p1: "この種の多くの数字パズルと同じく、まず日本で知られるようになりました。2000年代半ばのナンプレブームを受けて、ほかの国々の新聞やパズル雑誌にも掲載されるようになりました。",
     futoshiki_history_modern_title: "PaperGamesでは",
-    futoshiki_history_modern_p1: "ここでの問題はすべてお使いの端末上で作られ、当てずっぽうなしでたどり着ける答えがちょうど1通りであることを確認しています。記号は入力した文字ではなく小さな三角形として描かれるので、電子ペーパーの画面でも大きくはっきり見えます。"
+    futoshiki_history_modern_p1: "ここでの問題はすべてお使いの端末上で作られ、当てずっぽうなしでたどり着ける答えがちょうど1通りであることを確認しています。記号は入力した文字ではなく小さな三角形として描かれるので、電子ペーパーの画面でも大きくはっきり見えます。",
+    futoshiki_history_modern_p1_store: "ここでの問題はすべてお使いの端末上で作られ、当てずっぽうなしでたどり着ける答えがちょうど1通りであることを確認しています。。"
 });
 I18n.markTextLoaded("ja");

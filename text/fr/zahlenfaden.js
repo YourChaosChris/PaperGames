@@ -23,6 +23,7 @@ Object.assign(STRINGS.fr, {
     zf_history_path_title: "Des nombres le long du chemin",
     zf_history_path_p1: "Dans les années 2000, des magazines et des journaux ont publié de nombreuses grilles où des nombres consécutifs forment un chemin. Ces dernières années, une variante avec seulement quelques nombres, où l'on trace la ligne, est devenue populaire en ligne.",
     zf_history_here_title: "Cette version",
-    zf_history_here_p1: "Fil des nombres est notre propre version, avec ses propres énigmes créées sur l'appareil à partir d'une valeur aléatoire. Pas de murs, pas d'horloge ni de série quotidienne, et les pages sont dessinées pour les écrans e-ink."
+    zf_history_here_p1: "Fil des nombres est notre propre version, avec ses propres énigmes créées sur l'appareil à partir d'une valeur aléatoire. Pas de murs, pas d'horloge ni de série quotidienne, et les pages sont dessinées pour les écrans e-ink.",
+    zf_history_here_p1_store: "Fil des nombres est notre propre version, avec ses propres énigmes créées sur l'appareil à partir d'une valeur aléatoire.."
 });
 I18n.markTextLoaded("fr");

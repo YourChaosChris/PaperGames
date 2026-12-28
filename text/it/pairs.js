@@ -30,6 +30,7 @@ Object.assign(STRINGS.it, {
     pairs_history_recall_title: "Un gioco del ricordo",
     pairs_history_recall_p1: "Il nome Pelmanism viene di solito ricondotto al Pelman Institute di Londra, che all'inizio del XX secolo vendeva corsi pensati per allenare la mente e la capacità di ricordare.",
     pairs_history_modern_title: "Su PaperGames",
-    pairs_history_modern_p1: "Su un e-reader le carte non si rigirano mai da sole: uno schermo lento non deve decidere cosa riesci a vedere. Le 18 facce delle carte sono semplici forme in bianco e nero che si distinguono per il contorno, non per la tonalità."
+    pairs_history_modern_p1: "Su un e-reader le carte non si rigirano mai da sole: uno schermo lento non deve decidere cosa riesci a vedere. Le 18 facce delle carte sono semplici forme in bianco e nero che si distinguono per il contorno, non per la tonalità.",
+    pairs_history_modern_p1_store: ". Le 18 facce delle carte sono semplici forme in bianco e nero che si distinguono per il contorno, non per la tonalità."
 });
 I18n.markTextLoaded("it");

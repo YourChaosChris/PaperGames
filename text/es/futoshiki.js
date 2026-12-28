@@ -29,6 +29,7 @@ Object.assign(STRINGS.es, {
     futoshiki_history_spread_title: "De Japón a los periódicos",
     futoshiki_history_spread_p1: "Como muchos puzles numéricos de su tipo, se dio a conocer primero en Japón. A raíz del auge del Sudoku a mediados de la década de 2000, periódicos y revistas de pasatiempos de otros lugares empezaron a publicarlo también.",
     futoshiki_history_modern_title: "En PaperGames",
-    futoshiki_history_modern_p1: "Cada puzle se genera aquí en tu dispositivo y se comprueba que tenga exactamente una solución a la que se llega sin adivinar. Los signos se dibujan como pequeños triángulos en lugar de caracteres escritos, para que se vean grandes y claros en una pantalla de tinta electrónica."
+    futoshiki_history_modern_p1: "Cada puzle se genera aquí en tu dispositivo y se comprueba que tenga exactamente una solución a la que se llega sin adivinar. Los signos se dibujan como pequeños triángulos en lugar de caracteres escritos, para que se vean grandes y claros en una pantalla de tinta electrónica.",
+    futoshiki_history_modern_p1_store: "Cada puzle se genera aquí y se comprueba que tenga exactamente una solución a la que se llega sin adivinar. Los signos se dibujan como pequeños triángulos en lugar de caracteres escritos, para que se vean grandes y claros."
 });
 I18n.markTextLoaded("es");

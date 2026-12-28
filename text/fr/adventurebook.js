@@ -27,6 +27,7 @@ Object.assign(STRINGS.fr, {
     ab_history_screen_title: "Des salles à l’écran",
     ab_history_screen_p1: "Vers 1980, des jeux vidéo ont repris l’idée : de nouvelles salles à chaque partie, un héros qui devient plus fort et des tours qui attendent ta décision. Ces jeux restent populaires, car aucune aventure ne ressemble à une autre.",
     ab_history_here_title: "Le Livre d’aventure dans PaperGames",
-    ab_history_here_p1: "Le Livre d’aventure réunit tout cela sous une forme calme pour la liseuse : pas de pression du temps, chaque lancer affiché en calcul, trois lieux avec leurs salles, ennemis et trésors, et un ton familial – les ennemis vaincus abandonnent et s’enfuient. Tous les noms et textes sont originaux."
+    ab_history_here_p1: "Le Livre d’aventure réunit tout cela sous une forme calme pour la liseuse : pas de pression du temps, chaque lancer affiché en calcul, trois lieux avec leurs salles, ennemis et trésors, et un ton familial – les ennemis vaincus abandonnent et s’enfuient. Tous les noms et textes sont originaux.",
+    ab_history_here_p1_store: ". Tous les noms et textes sont originaux."
 });
 I18n.markTextLoaded("fr");

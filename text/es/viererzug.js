@@ -21,6 +21,7 @@ Object.assign(STRINGS.es, {
     viererzug_history_modern_title: "Cuatro fichas en 5 x 5",
     viererzug_history_modern_p1: "En el siglo XX el patrón se aplicó a un tablero muy pequeño: en 1945 apareció en Estados Unidos un juego comercial con cuatro fichas cada uno en un tablero de 5 x 5, en el que gana una línea o un cuadrado de cuatro. Más tarde, juegos de madera usaron la misma idea con reglas propias. El principio en sí, pocas fichas que se deslizan paso a paso hasta formar una figura, no pertenece a nadie.",
     viererzug_history_here_title: "Cuatro Pasos aquí",
-    viererzug_history_here_p1: "PaperGames usa este viejo principio para un juego propio con nombre propio. El tablero es lo bastante pequeño para cualquier lector electrónico, la partida no necesita reloj y el ordenador juega en tres niveles."
+    viererzug_history_here_p1: "PaperGames usa este viejo principio para un juego propio con nombre propio. El tablero es lo bastante pequeño para cualquier lector electrónico, la partida no necesita reloj y el ordenador juega en tres niveles.",
+    viererzug_history_here_p1_store: "PaperGames usa este viejo principio para un juego propio con nombre propio. El tablero es lo bastante pequeño, la partida no necesita reloj y el ordenador juega en tres niveles."
 });
 I18n.markTextLoaded("es");

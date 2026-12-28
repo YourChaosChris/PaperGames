@@ -23,6 +23,7 @@ Object.assign(STRINGS.nl, {
     zf_history_path_title: "Getallen langs het pad",
     zf_history_path_p1: "In de jaren 2000 drukten puzzelbladen en kranten veel rasters waarin opeenvolgende getallen een pad vormen. De laatste jaren is online een variant populair geworden met slechts enkele getallen, waarbij je zelf de lijn trekt.",
     zf_history_here_title: "Deze versie",
-    zf_history_here_p1: "Getallendraad is onze eigen versie, met eigen puzzels die het apparaat uit een willekeurige startwaarde maakt. Geen muren, geen klok en geen dagreeks, en de pagina's zijn getekend voor e-inkschermen."
+    zf_history_here_p1: "Getallendraad is onze eigen versie, met eigen puzzels die het apparaat uit een willekeurige startwaarde maakt. Geen muren, geen klok en geen dagreeks, en de pagina's zijn getekend voor e-inkschermen.",
+    zf_history_here_p1_store: "Getallendraad is onze eigen versie, met eigen puzzels die het apparaat uit een willekeurige startwaarde maakt. Geen muren, geen klok en geen dagreeks,."
 });
 I18n.markTextLoaded("nl");

@@ -23,6 +23,7 @@ Object.assign(STRINGS.es, {
     sl_history_england_title: "Hacia Inglaterra",
     sl_history_england_p1: "El juego llegó al Reino Unido en la década de 1890. La versión inglesa más antigua conocida, de F. H. Ayres, se registró en octubre de 1892. Más tarde también se vendió en Estados Unidos, desde 1943 con otro nombre.",
     sl_history_modern_title: "Serpientes y escaleras en PaperGames",
-    sl_history_modern_p1: "PaperGames usa dos tableros propios, con su propia distribución de escaleras y serpientes, entre ellos uno pequeño de 50 casillas para niños pequeños. Las fichas se distinguen por la forma y no por el color, para que el juego funcione en tinta electrónica en blanco y negro, y los movimientos se describen en la línea de estado en lugar de animarse."
+    sl_history_modern_p1: "PaperGames usa dos tableros propios, con su propia distribución de escaleras y serpientes, entre ellos uno pequeño de 50 casillas para niños pequeños. Las fichas se distinguen por la forma y no por el color, para que el juego funcione en tinta electrónica en blanco y negro, y los movimientos se describen en la línea de estado en lugar de animarse.",
+    sl_history_modern_p1_store: "PaperGames usa dos tableros propios, con su propia distribución de escaleras y serpientes, entre ellos uno pequeño de 50 casillas para niños pequeños. Las fichas se distinguen por la forma y no por el color, y los movimientos se describen en la línea de estado en lugar de animarse."
 });
 I18n.markTextLoaded("es");

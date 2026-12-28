@@ -29,6 +29,7 @@ Object.assign(STRINGS.nl, {
     bj_history_us_title: "Blackjack",
     bj_history_us_p1: "In de Verenigde Staten groeide een Amerikaanse vorm van eenentwintig uit tot een eigen spel en kreeg rond 1899 de naam blackjack. Het vaak vertelde verhaal over een bonus voor een aas met een zwarte boer is volgens de historicus Thierry Depaulis een mythe. Traditioneel betaalt een blackjack 3 tegen 2, en bij gelijke punten krijg je je inzet terug.",
     bj_history_modern_title: "Blackjack bij PaperGames",
-    bj_history_modern_p1: "PaperGames speelt alleen met fiches: het zijn gewoon punten in het spel, die je nergens voor kunt inwisselen. De bank houdt zich altijd aan dezelfde vaste regel, de kaarten worden elke ronde opnieuw geschud en je punten staan er altijd bij – de kaarten verschillen door gevulde en holle symbolen, zodat het spel werkt op zwart-wit e-ink."
+    bj_history_modern_p1: "PaperGames speelt alleen met fiches: het zijn gewoon punten in het spel, die je nergens voor kunt inwisselen. De bank houdt zich altijd aan dezelfde vaste regel, de kaarten worden elke ronde opnieuw geschud en je punten staan er altijd bij – de kaarten verschillen door gevulde en holle symbolen, zodat het spel werkt op zwart-wit e-ink.",
+    bj_history_modern_p1_store: "PaperGames speelt alleen met fiches: het zijn gewoon punten in het spel, die je nergens voor kunt inwisselen.."
 });
 I18n.markTextLoaded("nl");

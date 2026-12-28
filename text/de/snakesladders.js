@@ -23,6 +23,7 @@ Object.assign(STRINGS.de, {
     sl_history_england_title: "Nach England",
     sl_history_england_p1: "In den 1890er-Jahren kam das Spiel nach Großbritannien. Die älteste bekannte englische Ausgabe, von F. H. Ayres, wurde im Oktober 1892 eingetragen. Später wurde es auch in den USA verkauft, ab 1943 unter anderem Namen.",
     sl_history_modern_title: "Das Leiterspiel bei PaperGames",
-    sl_history_modern_p1: "PaperGames verwendet zwei eigene Pläne mit eigener Anordnung der Leitern und Schlangen, darunter einen kleinen mit 50 Feldern für kleine Kinder. Die Figuren unterscheiden sich durch die Form statt durch die Farbe, damit das Spiel auf Schwarz-Weiß-E-Ink funktioniert, und die Züge stehen in der Statuszeile, statt animiert zu werden."
+    sl_history_modern_p1: "PaperGames verwendet zwei eigene Pläne mit eigener Anordnung der Leitern und Schlangen, darunter einen kleinen mit 50 Feldern für kleine Kinder. Die Figuren unterscheiden sich durch die Form statt durch die Farbe, damit das Spiel auf Schwarz-Weiß-E-Ink funktioniert, und die Züge stehen in der Statuszeile, statt animiert zu werden.",
+    sl_history_modern_p1_store: "PaperGames verwendet zwei eigene Pläne mit eigener Anordnung der Leitern und Schlangen, darunter einen kleinen mit 50 Feldern für kleine Kinder. Die Figuren unterscheiden sich durch die Form statt durch die Farbe, und die Züge stehen in der Statuszeile, statt animiert zu werden."
 });
 I18n.markTextLoaded("de");

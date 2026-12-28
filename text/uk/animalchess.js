@@ -34,6 +34,7 @@ Object.assign(STRINGS.uk, {
     animalchess_history_age_p1: "Ніхто не знає напевно. Часто кажуть, що вона з'явилася близько 1900 року. Дехто вважає, що вона виросла зі старіших китайських настільних ігор, але явних доказів немає.",
     animalchess_history_modern_title: "На PaperGames",
     animalchess_history_modern_p1: "PaperGames малює власних звірів у чорно-білому, щоб гру було видно на e-ink екрані, і ставить ранг на кожну фішку.",
+    animalchess_history_modern_p1_store: ".",
     animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html"
 });
 I18n.markTextLoaded("uk");

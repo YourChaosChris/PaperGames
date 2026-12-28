@@ -11,6 +11,7 @@ Object.assign(STRINGS.fr, {
     minesweeper_rules_numbers: "Révéler une case sûre affiche un chiffre : le nombre de mines cachées parmi ses huit cases voisines. Une case vide signifie zéro, et la révéler ouvre automatiquement toute la zone vide connectée.",
     minesweeper_term_flags: "Poser des drapeaux",
     minesweeper_rules_flags: "Marquez d'un drapeau une case que vous pensez minée, en utilisant le mode drapeau (pour les écrans tactiles) ou un clic droit (sur un navigateur de bureau) - les cases marquées ne peuvent pas être révélées par accident. Cliquer sur un chiffre déjà révélé dont les drapeaux voisins correspondent à son compte révèle d'un coup le reste de ses voisines, exactement comme le clic du milieu dans le jeu de bureau classique - mais un drapeau mal placé peut encore vous faire perdre la partie de cette façon.",
+    minesweeper_rules_flags_store: ". Cliquer sur un chiffre déjà révélé dont les drapeaux voisins correspondent à son compte révèle d'un coup le reste de ses voisines, exactement comme le clic du milieu dans le jeu de bureau classique - mais un drapeau mal placé peut encore vous faire perdre la partie de cette façon.",
     minesweeper_rules_end_title: "Comment une partie se termine",
     minesweeper_term_win: "Victoire",
     minesweeper_rules_win: "Révélez toutes les cases qui ne sont pas des mines et vous avez déminé le plateau.",

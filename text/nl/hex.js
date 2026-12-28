@@ -7,6 +7,7 @@ Object.assign(STRINGS.nl, {
     hex_rules_basics_title: "Het basisidee",
     hex_term_setup: "De opstelling",
     hex_rules_setup: "Het bord is een ruit van zeshoekige velden. Zwart (gevulde stenen) heeft de boven- en onderrand, Wit (omlijnde stenen) de linker- en rechterrand. Zwart begint. Gedrukte Hex-borden gebruiken vaak rood en blauw; PaperGames speelt met zwart en wit, omdat een e-inkscherm geen kleuren toont.",
+    hex_rules_setup_store: "Het bord is een ruit van zeshoekige velden. Zwart (gevulde stenen) heeft de boven- en onderrand, Wit (omlijnde stenen) de linker- en rechterrand. Zwart begint. Gedrukte Hex-borden gebruiken vaak rood en blauw; PaperGames speelt met zwart en wit,.",
     hex_term_moving: "Een beurt nemen",
     hex_rules_moving: "Op je beurt plaats je één steen van je eigen kleur op een willekeurig leeg vakje - er wordt niet geslagen en eenmaal geplaatste stenen bewegen nooit meer.",
     hex_term_swap: "De ruilregel",

@@ -7,6 +7,7 @@ Object.assign(STRINGS.pl, {
     hex_rules_basics_title: "Podstawowa idea",
     hex_term_setup: "Ustawienie startowe",
     hex_rules_setup: "Plansza to romb z sześciokątnych pól. Czarne (pełne kamienie) mają krawędź górną i dolną, Białe (obrysowane kamienie) lewą i prawą. Zaczynają Czarne. Drukowane plansze do Hex często mają kolory czerwony i niebieski; PaperGames gra czernią i bielą, bo ekran e-papieru nie pokazuje kolorów.",
+    hex_rules_setup_store: "Plansza to romb z sześciokątnych pól. Czarne (pełne kamienie) mają krawędź górną i dolną, Białe (obrysowane kamienie) lewą i prawą. Zaczynają Czarne. Drukowane plansze do Hex często mają kolory czerwony i niebieski; PaperGames gra czernią i bielą,.",
     hex_term_moving: "Wykonywanie ruchu",
     hex_rules_moving: "W swojej turze postaw jeden kamień swojego koloru na dowolnym pustym polu - nie ma bicia, a kamienie po postawieniu nigdy się nie ruszają.",
     hex_term_swap: "Zasada zamiany",

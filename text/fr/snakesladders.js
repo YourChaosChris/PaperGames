@@ -23,6 +23,7 @@ Object.assign(STRINGS.fr, {
     sl_history_england_title: "Vers l'Angleterre",
     sl_history_england_p1: "Le jeu est arrivé au Royaume-Uni dans les années 1890. La plus ancienne version anglaise connue, de F. H. Ayres, a été enregistrée en octobre 1892. Plus tard, il a aussi été vendu aux États-Unis, à partir de 1943 sous un autre nom.",
     sl_history_modern_title: "Serpents et échelles chez PaperGames",
-    sl_history_modern_p1: "PaperGames utilise deux plateaux qui lui sont propres, avec sa propre disposition d'échelles et de serpents, dont un petit de 50 cases pour les jeunes enfants. Les pions se distinguent par la forme plutôt que par la couleur, pour que le jeu fonctionne sur l'encre électronique en noir et blanc, et les déplacements sont décrits dans la ligne d'état au lieu d'être animés."
+    sl_history_modern_p1: "PaperGames utilise deux plateaux qui lui sont propres, avec sa propre disposition d'échelles et de serpents, dont un petit de 50 cases pour les jeunes enfants. Les pions se distinguent par la forme plutôt que par la couleur, pour que le jeu fonctionne sur l'encre électronique en noir et blanc, et les déplacements sont décrits dans la ligne d'état au lieu d'être animés.",
+    sl_history_modern_p1_store: "PaperGames utilise deux plateaux qui lui sont propres, avec sa propre disposition d'échelles et de serpents, dont un petit de 50 cases pour les jeunes enfants. Les pions se distinguent par la forme plutôt que par la couleur,, et les déplacements sont décrits dans la ligne d'état au lieu d'être animés."
 });
 I18n.markTextLoaded("fr");

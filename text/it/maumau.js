@@ -36,6 +36,7 @@ Object.assign(STRINGS.it, {
     maumau_rules_win: "Il primo giocatore che gioca la sua ultima carta vince.",
     maumau_term_mau: "Dire «Mau»",
     maumau_rules_mau: "Al tavolo, chi resta con una sola carta deve dire «Mau», altrimenti riceve una penalità. Qui lo dice il gioco per te e lo mostra, e non c'è nessuna penalità - su un lento schermo a inchiostro elettronico causerebbe solo frustrazione, non divertimento.",
+    maumau_rules_mau_store: "Al tavolo, chi resta con una sola carta deve dire «Mau», altrimenti riceve una penalità. Qui lo dice il gioco per te e lo mostra, e non c'è nessuna penalità -.",
     maumau_rules_screen_title: "Giocare sullo schermo",
     maumau_term_screen: "Pile e mano",
     maumau_rules_screen: "Tocca il mazzo per pescare. Tocca una carta della tua mano per giocarla; le carte che ora non si possono giocare stanno un po' più in basso con un bordo tratteggiato. Il seme chiesto con un Fante è mostrato accanto agli scarti finché vale. Con più persone sullo stesso dispositivo, ogni mano viene coperta tra un turno e l'altro.",

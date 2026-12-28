@@ -23,6 +23,7 @@ Object.assign(STRINGS.en, {
     sl_history_england_title: "To England",
     sl_history_england_p1: "The game was brought to the United Kingdom in the 1890s. The earliest known English version, by F. H. Ayres, was registered in October 1892. Later it was also sold in the United States, from 1943 under a different name.",
     sl_history_modern_title: "Snakes and Ladders at PaperGames",
-    sl_history_modern_p1: "PaperGames uses two boards of its own, with its own arrangement of ladders and snakes, and a small board with 50 fields for little children. Tokens differ by shape rather than colour, so the game works on black-and-white e-ink, and the moves are named in the status line instead of being animated."
+    sl_history_modern_p1: "PaperGames uses two boards of its own, with its own arrangement of ladders and snakes, and a small board with 50 fields for little children. Tokens differ by shape rather than colour, so the game works on black-and-white e-ink, and the moves are named in the status line instead of being animated.",
+    sl_history_modern_p1_store: "PaperGames uses two boards of its own, with its own arrangement of ladders and snakes, and a small board with 50 fields for little children. Tokens differ by shape rather than colour, and the moves are named in the status line instead of being animated."
 });
 I18n.markTextLoaded("en");

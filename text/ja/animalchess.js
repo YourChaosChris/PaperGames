@@ -34,6 +34,7 @@ Object.assign(STRINGS.ja, {
     animalchess_history_age_p1: "確かなことは分かりません。1900年ごろのものとよく言われます。古い中国の盤上遊戯から生まれたと考える人もいますが、はっきりした証拠はありません。",
     animalchess_history_modern_title: "PaperGamesでは",
     animalchess_history_modern_p1: "PaperGamesは電子ペーパーで読めるように独自の動物を白黒で描き、すべての駒に順位を表示しています。",
+    animalchess_history_modern_p1_store: "。",
     animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html"
 });
 I18n.markTextLoaded("ja");

@@ -11,6 +11,7 @@ Object.assign(STRINGS.nl, {
     minesweeper_rules_numbers: "Een veilig vakje onthullen laat een cijfer zien: hoeveel mijnen zich in de acht aangrenzende vakjes verstoppen. Een leeg vakje betekent nul, en het onthullen ervan opent automatisch het hele aaneengesloten lege gebied voor je.",
     minesweeper_term_flags: "Vlaggen zetten",
     minesweeper_rules_flags: "Markeer een vakje waarvan je vermoedt dat er een mijn onder zit met een vlag, via de vlagmodus (voor touchscreens) of een rechtermuisklik (in een desktopbrowser) - vlagvakjes kunnen niet per ongeluk onthuld worden. Klikken op een al onthuld cijfer waarvan het aantal vlaggen ernaast overeenkomt, onthult in één keer de rest van de buren, precies zoals een middelste-muisknopklik in het klassieke desktopspel - maar een verkeerd geplaatste vlag kan je op deze manier alsnog het spel kosten.",
+    minesweeper_rules_flags_store: "Markeer een vakje waarvan je vermoedt dat er een mijn onder zit met een vlag, via de vlagmodus (voor touchscreens) of een rechtermuisklik (in een computer) - vlagvakjes kunnen niet per ongeluk onthuld worden. Klikken op een al onthuld cijfer waarvan het aantal vlaggen ernaast overeenkomt, onthult in één keer de rest van de buren, precies zoals een middelste-muisknopklik in het klassieke desktopspel - maar een verkeerd geplaatste vlag kan je op deze manier alsnog het spel kosten.",
     minesweeper_rules_end_title: "Hoe een partij eindigt",
     minesweeper_term_win: "Winnen",
     minesweeper_rules_win: "Onthul elk vakje dat geen mijn is en je hebt het bord vrijgemaakt.",

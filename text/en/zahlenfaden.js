@@ -23,6 +23,7 @@ Object.assign(STRINGS.en, {
     zf_history_path_title: "Numbers along the path",
     zf_history_path_p1: "In the 2000s puzzle magazines and newspapers printed many grids in which consecutive numbers form one path. In recent years a variant became popular online in which only a few numbers are given and the solver draws the line.",
     zf_history_here_title: "This version",
-    zf_history_here_p1: "Number Thread is our own version with its own puzzles, made on the device from a random start value. There are no walls, no clock and no daily streak, and the pages are drawn for e-ink screens."
+    zf_history_here_p1: "Number Thread is our own version with its own puzzles, made on the device from a random start value. There are no walls, no clock and no daily streak, and the pages are drawn for e-ink screens.",
+    zf_history_here_p1_store: "Number Thread is our own version with its own puzzles, made from a random start value. There are no walls, no clock and no daily streak."
 });
 I18n.markTextLoaded("en");

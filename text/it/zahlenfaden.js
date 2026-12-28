@@ -23,6 +23,7 @@ Object.assign(STRINGS.it, {
     zf_history_path_title: "Numeri lungo il percorso",
     zf_history_path_p1: "Negli anni 2000 riviste e giornali hanno pubblicato molte griglie in cui numeri consecutivi formano un percorso. Negli ultimi anni è diventata popolare in rete una variante con pochi numeri, in cui si traccia la linea.",
     zf_history_here_title: "Questa versione",
-    zf_history_here_p1: "Filo dei numeri è la nostra versione, con enigmi propri creati sul dispositivo da un valore casuale. Non ci sono muri, orologi né serie giornaliere, e le pagine sono disegnate per schermi e-ink."
+    zf_history_here_p1: "Filo dei numeri è la nostra versione, con enigmi propri creati sul dispositivo da un valore casuale. Non ci sono muri, orologi né serie giornaliere, e le pagine sono disegnate per schermi e-ink.",
+    zf_history_here_p1_store: "Filo dei numeri è la nostra versione, con enigmi propri creati sul dispositivo da un valore casuale.."
 });
 I18n.markTextLoaded("it");

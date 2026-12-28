@@ -21,6 +21,7 @@ Object.assign(STRINGS.zh, {
     df_history_print_title: "印刷品中",
     df_history_print_p1: "找不同谜题在报纸、儿童杂志和谜题书中很常见。最早的一个在何时何地出现，没能在可靠的资料中查到；网上给出的年代互相矛盾。",
     df_history_here_title: "在PaperGames中",
-    df_history_here_p1: "这里的画每局都用十二种简单图案重新组合，所以每局都不重复。用花纹代替灰色，让每处不同在电子墨水屏上都清晰可见。"
+    df_history_here_p1: "这里的画每局都用十二种简单图案重新组合，所以每局都不重复。用花纹代替灰色，让每处不同在电子墨水屏上都清晰可见。",
+    df_history_here_p1_store: "这里的画每局都用十二种简单图案重新组合，所以每局都不重复。。"
 });
 I18n.markTextLoaded("zh");

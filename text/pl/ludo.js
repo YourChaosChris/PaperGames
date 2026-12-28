@@ -15,6 +15,7 @@ Object.assign(STRINGS.pl, {
     ludo_rules_extra_turn: "Wyrzucenie 6 daje dodatkowy rzut zaraz po ruchu (lub nawet gdy nie było legalnego ruchu). Trzy szóstki z rzędu odbierają jednak turę bez ruchu, żeby passa szczęścia nie trwała w nieskończoność.",
     ludo_term_shapes: "Kolory i kształty",
     ludo_rules_shapes: "Na ekranie e-ink cztery kolory wyglądają prawie tak samo, dlatego każdy kolor ma też własny kształt: czerwony to wypełnione koło, zielony puste koło, żółty wypełniony trójkąt, a niebieski pusty kwadrat. Kształt pojawia się wszędzie - na pionkach, na pionkach czekających w bazie i przy liczniku mety nad planszą. Czarny klin w rogu pola albo gruba podwójna ramka wokół czekającego pionka oznacza pionek, który może się ruszyć przy bieżącym rzucie.",
+    ludo_rules_shapes_store: ". Kształt pojawia się wszędzie - na pionkach, na pionkach czekających w bazie i przy liczniku mety nad planszą. Czarny klin w rogu pola albo gruba podwójna ramka wokół czekającego pionka oznacza pionek, który może się ruszyć przy bieżącym rzucie.",
     ludo_term_six_board: "Plansza dla 6 graczy",
     ludo_rules_six_board: "Po wybraniu planszy „6 graczy” gra toczy się na planszy z sześcioma ramionami: od 2 do 6 kolorów, każdy z własnym ramieniem, polem startowym i kolumną mety. Trasa ma 78 pól (13 na ramię); wszystkie zasady pozostają takie same. Dwa dodatkowe kolory to fioletowy, pełny romb, i pomarańczowy, pełna gwiazda.",
     ludo_rules_capture_title: "Bicie i bezpieczne pola",

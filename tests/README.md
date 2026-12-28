@@ -1131,3 +1131,5 @@ Teile nebeneinander, dazu Teil 0 (Zeitmessungen) allein, am Ende der Auftrag
 - **Unterschied zum Mac:** `startup-limits.js` ueberspringt sich ausserhalb
   des Mac selbst, weil die Grenzwerte dort gemessen sind. Die Startzeiten
   prueft also nur ein Lauf auf dem Mac.
+
+- `app-leftovers.js`: Store-Apps: auf keiner Seite, in keiner Sprache Web-Reste (E-Reader, Browser ...) oder Links auf nicht mitgelieferte Seiten (`--list` zeigt alle Treffer).

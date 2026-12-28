@@ -55,6 +55,7 @@ Object.assign(STRINGS.it, {
     romme_history_origins_title: "La famiglia del ramino",
     romme_history_origins_p1: "Il Rommé appartiene alla famiglia del ramino: giochi di carte in cui si raccolgono tris e scale e si calano sul tavolo. Gli storici dei giochi di carte contano il gioco messicano Conquian tra i più antichi di questo tipo; su PaperGames si trova come Concan.",
     romme_history_modern_title: "Su PaperGames",
-    romme_history_modern_p1: "PaperGames gioca la versione tedesca con due mazzi e sei jolly per 2-4 giocatori. La mano è disposta su due file, così ogni carta resta del tutto leggibile anche su un piccolo schermo di e-reader."
+    romme_history_modern_p1: "PaperGames gioca la versione tedesca con due mazzi e sei jolly per 2-4 giocatori. La mano è disposta su due file, così ogni carta resta del tutto leggibile anche su un piccolo schermo di e-reader.",
+    romme_history_modern_p1_store: "PaperGames gioca la versione tedesca con due mazzi e sei jolly per 2-4 giocatori.."
 });
 I18n.markTextLoaded("it");

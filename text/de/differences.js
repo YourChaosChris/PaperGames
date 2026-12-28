@@ -21,6 +21,7 @@ Object.assign(STRINGS.de, {
     df_history_print_title: "Gedruckt",
     df_history_print_p1: "Suchbilder mit Unterschieden kennt man aus Zeitungen, Kinderzeitschriften und Rätselheften. Wann und wo das erste erschien, ließ sich in verlässlichen Quellen nicht finden; die Jahresangaben im Netz widersprechen sich.",
     df_history_here_title: "Bei PaperGames",
-    df_history_here_p1: "Die Bilder werden hier für jedes Spiel neu aus zwölf einfachen Zeichnungen zusammengesetzt, kein Spiel wiederholt sich. Muster statt Grautönen halten jeden Unterschied auf einem E-Ink-Bildschirm deutlich."
+    df_history_here_p1: "Die Bilder werden hier für jedes Spiel neu aus zwölf einfachen Zeichnungen zusammengesetzt, kein Spiel wiederholt sich. Muster statt Grautönen halten jeden Unterschied auf einem E-Ink-Bildschirm deutlich.",
+    df_history_here_p1_store: "Die Bilder werden hier für jedes Spiel neu aus zwölf einfachen Zeichnungen zusammengesetzt, kein Spiel wiederholt sich. Muster statt Grautönen halten jeden Unterschied deutlich."
 });
 I18n.markTextLoaded("de");

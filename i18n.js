@@ -98,7 +98,9 @@ const STRINGS = {
     home_tagline_app: "{games} classic board, card and puzzle games, offline.",
     home_guide_devices_link: "How to get PaperGames onto your reader",
     home_intro: "A small, dependency-free collection of classic board, strategy, and puzzle games made for E-Ink displays like Tolino, Boox and PocketBook: high contrast, no animations, and it keeps working with no internet connection once you've opened it.",
+    home_intro_store: "A small collection of classic board, strategy and puzzle games: high contrast, no distractions, and it works without an internet connection.",
     home_pitch: "No ads, no account, and nothing about you is recorded. Once it has loaded, everything keeps working without internet. The computer never plays on by itself: stop whenever you like and carry on hours later, exactly where you left off. The source code is open.",
+    home_pitch_store: "No ads, no account, and nothing about you is recorded. Everything works without internet. The computer never plays on by itself: stop whenever you like and carry on hours later, exactly where you left off. The source code is open.",
     home_pitch_link: "What makes this different",
     quickrules_button: "Quick rules",
     quickrules_go: "Let's go",
@@ -614,6 +616,7 @@ const STRINGS = {
     nonogram_history_intro: "A logic puzzle invented twice in Japan at about the same time, independently of each other - and named after one of its two inventors.",
 
     twenty48_history_intro: "A game built almost entirely out of other games' ideas, made in a weekend, and cloned by more people than perhaps any browser game before it.",
+    twenty48_history_intro_store: "A game built almost entirely out of other games' ideas, made in a weekend, and cloned by more people than perhaps any game before it.",
 
     mahjong_history_intro: "A single-player tile-matching game named after, and visually borrowing from, a completely different four-player game it has almost nothing else in common with.",
 
@@ -669,14 +672,17 @@ const STRINGS = {
     guide_update_button: "Force update now",
     guide_update_done: "Cache cleared. Reloading…",
 
-    about_intro: "I searched for a simple chess game for my eReader — but all I found were people searching, not playing. So I built my own. That’s how PaperGames was born, and I’m happy to share it with everyone. It has since grown into a small collection of E-Ink-friendly board games, with more planned.",
 
-    store_about_note: "CalmGames is the app version of the PaperGames website.",
+    about_intro: "I searched for a simple chess game for my eReader — but all I found were people searching, not playing. So I built my own. That’s how PaperGames was born, and I’m happy to share it with everyone. It has since grown into a small collection of E-Ink-friendly board games, with more planned.",
+    about_intro_store: "I searched for a simple chess game — but all I found were people searching, not playing. So I built my own. That’s how PaperGames was born, and I’m happy to share it with everyone. It has since grown into a small collection of calm board games, with more planned.",
+
+    store_about_note: "CalmGames is the app version of PaperGames.",
     about_donate_intro: "If you enjoy PaperGames or have ideas for improvements, you can send feedback and support the project here:",
     about_donate_button: "Buy me a coffee",
     about_qr_text: "Or scan this QR code to open the donation page on your phone:",
     about_credits: "Chess piece set (“cburnett”) by Colin M.L. Burnett, used under the BSD license (three clauses; the full text is in the file NOTICE). Shogi piece kanji: glyph outlines from the font “Yuji Syuku” (Copyright 2021 The Yuji Project Authors), under the SIL Open Font License 1.1: https://openfontlicense.org",
     about_license: "This website and its source code are licensed under the PolyForm Noncommercial License 1.0.0 (license text in the file LICENSE). Parts by other authors, such as the chess piece set and the font of the Shogi kanji, keep their own licenses; they are listed in the file NOTICE.",
+    about_license_store: "CalmGames and its source code are licensed under the PolyForm Noncommercial License 1.0.0 (license text in the file LICENSE). Parts by other authors, such as the chess piece set and the font of the Shogi kanji, keep their own licenses; they are listed in the file NOTICE.",
     impressum_info_heading: "Information pursuant to Section 5 DDG (German Digital Services Act)",
     impressum_country: "Germany",
     impressum_phone_label: "Phone:",
@@ -684,6 +690,7 @@ const STRINGS = {
     impressum_responsible_heading: "Responsible for content pursuant to Section 18(2) MStV (German Interstate Media Treaty)",
     impressum_responsible_body: "Christopher Müller, address as above",
     impressum_vat_notice: "No VAT is shown on this site pursuant to Section 19 UStG (German small business regulation).",
+    impressum_vat_notice_store: "No VAT is shown pursuant to Section 19 UStG (German small business regulation).",
     impressum_disclaimer_heading: "Disclaimer",
     impressum_liability_links_heading: "Liability for links",
     impressum_liability_links_body: "This website contains links to external third-party websites, in particular lichess.org and paypal.com, over whose content we have no influence. We therefore cannot accept any liability for this external content. The respective provider or operator of a linked page is always responsible for its content. The linked pages were checked for possible legal violations at the time of linking. No unlawful content was identifiable at that time. However, permanent monitoring of the content of linked pages is not reasonable without concrete evidence of a legal violation. If we become aware of any legal violations, we will remove such links immediately.",
@@ -2389,6 +2396,7 @@ const STRINGS = {
     msg_animalsudoku_given_word: "given",
     game_shapesort: "Shape Sort",
     home_shapesort_desc: "A calm sorting puzzle: move the stones between tubes until every tube holds one shape only. 4 to 10 stones per tube. Shapes instead of colours, so it reads on black-and-white e-ink; undo as often as you like.",
+    home_shapesort_desc_store: "A calm sorting puzzle: move the stones between tubes until every tube holds one shape only. 4 to 10 stones per tube. Shapes instead of colours; undo as often as you like.",
     shapesort_new_game: "New puzzle",
     shapesort_shuffle: "Shuffle",
     shapesort_level_label: "Level",
@@ -7104,9 +7112,35 @@ if (typeof window !== "undefined") {
 if (typeof document !== "undefined") {
   document.addEventListener("DOMContentLoaded", function () {
     if (!window.PAPERGAMES_APP) return;
-    var list = document.querySelectorAll('[data-i18n="footer_quillwild"], [data-i18n="nav_devices"]');
-    for (var i = 0; i < list.length; i++) {
-      if (list[i].tagName === "A") list[i].parentNode.removeChild(list[i]);
+    function removeWebLinks(root) {
+      var links = (root || document).querySelectorAll('a[href]');
+      for (var i = 0; i < links.length; i++) {
+        var target = (links[i].getAttribute("href") || "").split(/[?#]/)[0].split("/").pop();
+        if (target !== "guide.html" && target !== "devices.html" && target !== "press.html") continue;
+        var parent = links[i].parentNode;
+        links[i].remove();
+        if (parent && /^(P|LI)$/.test(parent.tagName) && !parent.textContent.trim() && !parent.querySelector("a, img, button")) parent.remove();
+      }
     }
+    removeWebLinks(document);
+    // Some page scripts add footer/menu links after DOMContentLoaded.
+    new MutationObserver(function (records) {
+      records.forEach(function (record) {
+        record.addedNodes.forEach(function (node) {
+          if (node.nodeType !== 1) return;
+          if (node.matches && node.matches('a[href]')) {
+            var href = (node.getAttribute("href") || "").split(/[?#]/)[0].split("/").pop();
+            if (href === "guide.html" || href === "devices.html" || href === "press.html") {
+              var parent = node.parentNode;
+              node.remove();
+              if (parent && /^(P|LI)$/.test(parent.tagName) && !parent.textContent.trim() && !parent.querySelector("a, img, button")) parent.remove();
+            }
+          }
+          removeWebLinks(node);
+        });
+      });
+    }).observe(document.documentElement, { childList: true, subtree: true });
+    var list = document.querySelectorAll('[data-i18n="footer_quillwild"], [data-i18n="nav_devices"]');
+    for (var i = 0; i < list.length; i++) if (list[i].tagName === "A") list[i].remove();
   });
 }

@@ -30,6 +30,7 @@ Object.assign(STRINGS.nl, {
     pairs_history_recall_title: "Een spel van onthouden",
     pairs_history_recall_p1: "De naam Pelmanism wordt meestal teruggevoerd op het Pelman Institute in Londen, dat begin 20e eeuw cursussen verkocht om de geest en het vermogen om te onthouden te trainen.",
     pairs_history_modern_title: "Op PaperGames",
-    pairs_history_modern_p1: "Op een e-reader draaien de kaarten nooit vanzelf terug: een traag scherm mag niet bepalen wat je te zien krijgt. De 18 kaartafbeeldingen zijn eenvoudige zwart-witte vormen die verschillen in omtrek, niet in tint."
+    pairs_history_modern_p1: "Op een e-reader draaien de kaarten nooit vanzelf terug: een traag scherm mag niet bepalen wat je te zien krijgt. De 18 kaartafbeeldingen zijn eenvoudige zwart-witte vormen die verschillen in omtrek, niet in tint.",
+    pairs_history_modern_p1_store: ". De 18 kaartafbeeldingen zijn eenvoudige zwart-witte vormen die verschillen in omtrek, niet in tint."
 });
 I18n.markTextLoaded("nl");

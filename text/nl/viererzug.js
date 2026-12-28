@@ -21,6 +21,7 @@ Object.assign(STRINGS.nl, {
     viererzug_history_modern_title: "Vier stenen op 5 x 5",
     viererzug_history_modern_p1: "In de 20e eeuw werd het patroon op een heel klein bord toegepast: in 1945 verscheen in de Verenigde Staten een winkelspel met elk vier stenen op een bord van 5 x 5, waarbij een rij of een vierkant van vier wint. Later gebruikten houten spellen hetzelfde idee met eigen regels. Het principe zelf, een paar stenen die stap voor stap schuiven tot ze een figuur vormen, is van niemand.",
     viererzug_history_here_title: "Vier Stappen hier",
-    viererzug_history_here_p1: "PaperGames gebruikt dit oude principe voor een eigen spel met een eigen naam. Het bord is klein genoeg voor elke e-reader, een partij heeft geen klok nodig en de computer speelt op drie niveaus."
+    viererzug_history_here_p1: "PaperGames gebruikt dit oude principe voor een eigen spel met een eigen naam. Het bord is klein genoeg voor elke e-reader, een partij heeft geen klok nodig en de computer speelt op drie niveaus.",
+    viererzug_history_here_p1_store: "PaperGames gebruikt dit oude principe voor een eigen spel met een eigen naam.."
 });
 I18n.markTextLoaded("nl");

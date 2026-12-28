@@ -55,6 +55,7 @@ Object.assign(STRINGS.fr, {
     romme_history_origins_title: "La famille du rami",
     romme_history_origins_p1: "Le Rommé appartient à la famille du rami : des jeux de cartes où l'on réunit des brelans et des suites pour les poser. Les historiens des jeux de cartes comptent le jeu mexicain Conquian parmi les plus anciens de ce type ; PaperGames le propose sous le nom de Concan.",
     romme_history_modern_title: "Sur PaperGames",
-    romme_history_modern_p1: "PaperGames joue la version allemande à deux jeux et six jokers pour 2 à 4 joueurs. La main est disposée sur deux rangées pour que chaque carte reste entièrement lisible sur un petit écran de liseuse."
+    romme_history_modern_p1: "PaperGames joue la version allemande à deux jeux et six jokers pour 2 à 4 joueurs. La main est disposée sur deux rangées pour que chaque carte reste entièrement lisible sur un petit écran de liseuse.",
+    romme_history_modern_p1_store: "PaperGames joue la version allemande à deux jeux et six jokers pour 2 à 4 joueurs.."
 });
 I18n.markTextLoaded("fr");

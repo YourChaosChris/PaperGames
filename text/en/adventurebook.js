@@ -27,6 +27,7 @@ Object.assign(STRINGS.en, {
     ab_history_screen_title: "Rooms on the screen",
     ab_history_screen_p1: "Around 1980, computer games took up the idea: a new set of rooms for every game, a hero who grows stronger, and turns that wait until you decide. Such games are still popular today because no two adventures are the same.",
     ab_history_here_title: "The Adventure Book in PaperGames",
-    ab_history_here_p1: "The Adventure Book brings this together in a calm form for e-ink: no time pressure, every throw shown as a sum, three places with their own rooms, enemies and treasures, and a family-friendly tone – defeated enemies give up and run away. All names and texts are its own."
+    ab_history_here_p1: "The Adventure Book brings this together in a calm form for e-ink: no time pressure, every throw shown as a sum, three places with their own rooms, enemies and treasures, and a family-friendly tone – defeated enemies give up and run away. All names and texts are its own.",
+    ab_history_here_p1_store: "The Adventure Book brings this together in a calm form: no time pressure, every throw shown as a sum, three places with their own rooms, enemies and treasures, and a family-friendly tone – defeated enemies give up and run away. All names and texts are its own."
 });
 I18n.markTextLoaded("en");

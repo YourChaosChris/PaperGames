@@ -24,6 +24,7 @@ Object.assign(STRINGS.fr, {
     shapesort_history_origins_p1: "Les casse-têtes où l'on déplace des pièces entre des supports selon des règles fixes sont anciens. Dans la tour de Hanoï, publiée en 1883 par le mathématicien français Édouard Lucas, des disques passent un par un entre trois tiges, jamais un grand sur un plus petit.",
     shapesort_history_sort_title: "Trier par sorte",
     shapesort_history_sort_p1: "Ces dernières années sont apparus de nombreux casse-têtes où l'on déplace des pièces mélangées entre des récipients jusqu'à ce que chacun n'en contienne qu'une sorte - surtout comme jeux pour téléphone et presque toujours avec des couleurs. Sur un écran à encre électronique noir et blanc, les couleurs ne fonctionnent pas : PaperGames trie donc des formes.",
+    shapesort_history_sort_p1_store: "Ces dernières années sont apparus de nombreux casse-têtes où l'on déplace des pièces mélangées entre des récipients jusqu'à ce que chacun n'en contienne qu'une sorte - surtout comme jeux et presque toujours avec des couleurs. PaperGames trie donc des formes.",
     shapesort_history_modern_title: "Comment PaperGames crée chaque casse-tête",
     shapesort_history_modern_p1: "Chaque casse-tête est distribué au hasard. Un solveur cherche ensuite une façon de tout trier ; seule une donne pour laquelle il en trouve une est utilisée, et aucun tube n'est déjà terminé au départ. Le même solveur donne les indices."
 });

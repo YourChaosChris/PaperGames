@@ -55,6 +55,7 @@ Object.assign(STRINGS.en, {
     romme_history_origins_title: "The rummy family",
     romme_history_origins_p1: "Rommé belongs to the rummy family: card games in which players collect sets and runs and lay them out. Card game historians count the Mexican game Conquian among the oldest games of this type; PaperGames has it as Concan.",
     romme_history_modern_title: "On PaperGames",
-    romme_history_modern_p1: "PaperGames plays the German version with two packs and six jokers for 2 to 4 players. The hand is laid out in two rows so that every card stays fully readable on a small e-reader screen."
+    romme_history_modern_p1: "PaperGames plays the German version with two packs and six jokers for 2 to 4 players. The hand is laid out in two rows so that every card stays fully readable on a small e-reader screen.",
+    romme_history_modern_p1_store: "PaperGames plays the German version with two packs and six jokers for 2 to 4 players. The hand is laid out in two rows so that every card stays fully readable."
 });
 I18n.markTextLoaded("en");

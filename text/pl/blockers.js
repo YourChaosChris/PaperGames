@@ -28,6 +28,7 @@ Object.assign(STRINGS.pl, {
     bl_history_origins_p1: "Gry wyścigowe, w których pionki posuwają się po rzucie kostką po trasie do celu, należą do najstarszych gier planszowych; Królewska gra z Ur to najstarsza gra, której zasady się zachowały. Odsyłanie i blokowanie to również stare pomysły: w pachisi pionek, który stanie na pionku przeciwnika, odsyła go na start, a w backgammonie mur pionków na kolejnych polach, zwany prime, zatrzymuje za sobą pionki przeciwnika.",
     bl_history_modern_title: "Zablokowana droga w PaperGames",
     bl_history_modern_p1: "W PaperGames w Zablokowaną drogę gra się na sieci ścieżek z 49 polami i metą na górze, z sześcioma klockami i do sześciu graczy. Trafiony klocek nie jest usuwany, lecz stawiany na nowo, więc droga do mety ciągle się zmienia. Domy wchodzą na planszę przez pola jednakowo oddalone od mety, a pionki różnią się kształtem, a nie kolorem, aby gra działała na czarno-białym e-papierze.",
+    bl_history_modern_p1_store: "W PaperGames w Zablokowaną drogę gra się na sieci ścieżek z 49 polami i metą na górze, z sześcioma klockami i do sześciu graczy. Trafiony klocek nie jest usuwany, lecz stawiany na nowo, więc droga do mety ciągle się zmienia. Domy wchodzą na planszę przez pola jednakowo oddalone od mety, a pionki różnią się kształtem, a nie kolorem.",
     bl_history_quick_p: "Szybka plansza to własna, mniejsza plansza PaperGames do krótszych partii; pola odpoczynku, na których pionka nie można odesłać, zastępują tam bezpieczną dolną połowę.",
 });
 I18n.markTextLoaded("pl");

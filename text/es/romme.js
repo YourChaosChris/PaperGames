@@ -55,6 +55,7 @@ Object.assign(STRINGS.es, {
     romme_history_origins_title: "La familia del rummy",
     romme_history_origins_p1: "El Rommé pertenece a la familia del rummy: juegos de cartas en los que se reúnen tríos y escaleras y se bajan a la mesa. Los historiadores de los juegos de cartas cuentan el juego mexicano Conquián entre los más antiguos de este tipo; PaperGames lo ofrece como Concan.",
     romme_history_modern_title: "En PaperGames",
-    romme_history_modern_p1: "PaperGames juega la versión alemana con dos barajas y seis comodines para 2 a 4 jugadores. La mano se muestra en dos filas para que cada carta se lea por completo en una pequeña pantalla de lector electrónico."
+    romme_history_modern_p1: "PaperGames juega la versión alemana con dos barajas y seis comodines para 2 a 4 jugadores. La mano se muestra en dos filas para que cada carta se lea por completo en una pequeña pantalla de lector electrónico.",
+    romme_history_modern_p1_store: "PaperGames juega la versión alemana con dos barajas y seis comodines para 2 a 4 jugadores. La mano se muestra en dos filas para que cada carta se lea por completo."
 });
 I18n.markTextLoaded("es");

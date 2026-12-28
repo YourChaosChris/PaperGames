@@ -55,6 +55,7 @@ Object.assign(STRINGS.de, {
     romme_history_origins_title: "Die Rommé-Familie",
     romme_history_origins_p1: "Rommé gehört zur Familie der Rommé-Spiele: Kartenspiele, in denen man Sätze und Folgen sammelt und auslegt. Kartenspielhistoriker zählen das mexikanische Conquian zu den ältesten Spielen dieser Art; auf PaperGames gibt es es als Concan.",
     romme_history_modern_title: "Auf PaperGames",
-    romme_history_modern_p1: "PaperGames spielt die deutsche Fassung mit zwei Blatt und sechs Jokern für 2 bis 4 Personen. Die Hand liegt in zwei Reihen, damit jede Karte auch auf einem kleinen E-Reader vollständig lesbar bleibt."
+    romme_history_modern_p1: "PaperGames spielt die deutsche Fassung mit zwei Blatt und sechs Jokern für 2 bis 4 Personen. Die Hand liegt in zwei Reihen, damit jede Karte auch auf einem kleinen E-Reader vollständig lesbar bleibt.",
+    romme_history_modern_p1_store: "PaperGames spielt die deutsche Fassung mit zwei Blatt und sechs Jokern für 2 bis 4 Personen. Die Hand liegt in zwei Reihen, damit jede Karte vollständig lesbar bleibt."
 });
 I18n.markTextLoaded("de");

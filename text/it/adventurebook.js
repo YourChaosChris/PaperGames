@@ -27,6 +27,7 @@ Object.assign(STRINGS.it, {
     ab_history_screen_title: "Stanze sullo schermo",
     ab_history_screen_p1: "Intorno al 1980 i videogiochi ripresero l’idea: stanze nuove a ogni partita, un eroe che diventa più forte e turni che aspettano la tua decisione. Questi giochi sono ancora amati perché nessuna avventura è uguale a un’altra.",
     ab_history_here_title: "Il Libro d’avventura in PaperGames",
-    ab_history_here_p1: "Il Libro d’avventura porta tutto questo in forma tranquilla sull’e-reader: nessuna fretta, ogni lancio mostrato come calcolo, tre luoghi con stanze, nemici e tesori propri e un tono adatto alle famiglie – i nemici sconfitti si arrendono e scappano. Tutti i nomi e i testi sono originali."
+    ab_history_here_p1: "Il Libro d’avventura porta tutto questo in forma tranquilla sull’e-reader: nessuna fretta, ogni lancio mostrato come calcolo, tre luoghi con stanze, nemici e tesori propri e un tono adatto alle famiglie – i nemici sconfitti si arrendono e scappano. Tutti i nomi e i testi sono originali.",
+    ab_history_here_p1_store: ". Tutti i nomi e i testi sono originali."
 });
 I18n.markTextLoaded("it");

@@ -36,6 +36,7 @@ Object.assign(STRINGS.fr, {
     maumau_rules_win: "Le premier joueur à poser sa dernière carte gagne.",
     maumau_term_mau: "Annoncer « Mau »",
     maumau_rules_mau: "À table, un joueur à qui il ne reste qu'une carte doit annoncer « Mau », sous peine de pénalité. Ici, le jeu l'annonce pour vous et l'affiche, sans pénalité - sur un écran à encre électronique lent, cela ne causerait que de la frustration, pas du plaisir.",
+    maumau_rules_mau_store: "À table, un joueur à qui il ne reste qu'une carte doit annoncer « Mau », sous peine de pénalité. Ici, le jeu l'annonce pour vous et l'affiche, sans pénalité - lent, cela ne causerait que de la frustration, pas du plaisir.",
     maumau_rules_screen_title: "Jouer à l'écran",
     maumau_term_screen: "Piles et main",
     maumau_rules_screen: "Touchez la pioche pour piocher. Touchez une carte de votre main pour la poser ; les cartes qu'on ne peut pas jouer pour l'instant sont un peu plus bas, avec un bord en pointillés. La couleur demandée avec un Valet s'affiche à côté de la défausse tant qu'elle s'applique. À plusieurs sur un même appareil, chaque main est masquée entre les tours.",
