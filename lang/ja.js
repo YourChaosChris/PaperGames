@@ -5356,6 +5356,7 @@ STRINGS.ja = {
     spidersolitaire_history_intro: "所属する多くの仲間のゲームと同じく、正確な誕生の記録がない2組使いのペイシェンスゲームですが、その現代的な知名度は、クロンダイクを誰もが知る名前にしたのと同じ会社に由来します。",
     undo_button: "元に戻す",
     resign_button: "投了",
+    more_actions_button: "その他",
     offer_draw_button: "引き分けを提案",
     chess_mode_offline: "オフライン",
     chess_mode_two_player: "2人で1台の端末",

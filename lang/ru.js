@@ -5356,6 +5356,7 @@ STRINGS.ru = {
     spidersolitaire_history_intro: "Пасьянс на две колоды без точного свидетельства о рождении, как и большинство игр семейства, к которому он принадлежит, - но чья современная слава восходит к той же компании, что сделала Klondike именем нарицательным.",
     undo_button: "Отменить",
     resign_button: "Сдаться",
+    more_actions_button: "Ещё",
     offer_draw_button: "Предложить ничью",
     chess_mode_offline: "Офлайн",
     chess_mode_two_player: "Два игрока, одно устройство",

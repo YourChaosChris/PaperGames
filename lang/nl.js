@@ -5356,6 +5356,7 @@ STRINGS.nl = {
     spidersolitaire_history_intro: "Een patience-spel met twee kaartspellen zonder precieze geboorteakte, zoals de meeste spellen uit de familie waartoe het behoort - maar waarvan de moderne roem teruggaat op hetzelfde bedrijf dat Klondike een huishoudelijke naam maakte.",
     undo_button: "Ongedaan maken",
     resign_button: "Opgeven",
+    more_actions_button: "Meer",
     offer_draw_button: "Remise aanbieden",
     chess_mode_offline: "Offline",
     chess_mode_two_player: "Twee spelers, één apparaat",

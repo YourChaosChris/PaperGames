@@ -258,3 +258,33 @@
 
   document.addEventListener("DOMContentLoaded", init);
 })();
+
+// Rare actions (give up, offer a draw, move list, print) sit behind "More", in
+// the same order as in the apps: New, Undo, Hint, More. The apps have their own bar.
+function initMoreActions() {
+  if (window.PAPERGAMES_APP) return;
+  document.querySelectorAll('button[data-i18n="undo_button"]').forEach((undo) => {
+    const hint = undo.parentElement.querySelector(':scope > button[data-i18n="hint_button"]');
+    if (hint && hint.compareDocumentPosition(undo) & Node.DOCUMENT_POSITION_FOLLOWING) hint.parentElement.insertBefore(undo, hint);
+  });
+  const rare = Array.from(document.querySelectorAll('[data-i18n="resign_button"], [data-i18n="offer_draw_button"], [data-i18n="toggle_moves_button"], [data-i18n="print_puzzle_button"]'))
+    .filter((b) => b.tagName === "BUTTON" && !b.closest("#settings-panel, dialog, [id$='-modal']"));
+  const boxes = [];
+  rare.forEach((b) => { b.classList.add("rare-action"); if (boxes.indexOf(b.parentElement) === -1) boxes.push(b.parentElement); });
+  boxes.forEach((box) => {
+    const more = document.createElement("button");
+    more.type = "button";
+    more.className = "secondary small more-actions";
+    more.setAttribute("aria-expanded", "false");
+    more.setAttribute("data-i18n", "more_actions_button");
+    more.textContent = window.I18n ? I18n.t("more_actions_button") : "More";
+    const own = rare.filter((b) => b.parentElement === box);
+    const update = () => more.classList.toggle("hidden", own.every((b) => b.classList.contains("hidden")));
+    more.addEventListener("click", () => more.setAttribute("aria-expanded", String(box.classList.toggle("show-rare"))));
+    own.forEach((b) => new MutationObserver(update).observe(b, { attributes: true, attributeFilter: ["class"] }));
+    box.insertBefore(more, own[0]);
+    update();
+  });
+}
+if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", initMoreActions);
+else initMoreActions();

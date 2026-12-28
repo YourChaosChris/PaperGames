@@ -84,6 +84,7 @@ async function confirmYes(page) {
     await page.waitForTimeout(500);
     v = await view(page);
     check(w + "reload restores the game", v.mode === "offline-ai" && JSON.stringify(v.board) === JSON.stringify(played) && v.pieces === 16);
+    await page.click(".more-actions");
     await page.click("#resign-button");
     await confirmYes(page);
     v = await view(page);

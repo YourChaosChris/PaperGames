@@ -5356,6 +5356,7 @@ STRINGS.it = {
     spidersolitaire_history_intro: "Un gioco di pazienza a due mazzi senza un certificato di nascita preciso, come la maggior parte della famiglia a cui appartiene - ma la cui fama moderna risale alla stessa azienda che rese il Klondike un nome familiare.",
     undo_button: "Annulla",
     resign_button: "Abbandona",
+    more_actions_button: "Altro",
     offer_draw_button: "Proponi patta",
     chess_mode_offline: "Offline",
     chess_mode_two_player: "Due giocatori, un dispositivo",

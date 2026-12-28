@@ -5449,6 +5449,7 @@ const STRINGS = {
     spidersolitaire_history_intro: "A two-deck patience game with no exact birth certificate, like most of the family it belongs to - but one whose modern fame traces back to the very same company that made Klondike a household name.",
     undo_button: "Undo",
     resign_button: "Resign",
+    more_actions_button: "More",
     offer_draw_button: "Offer draw",
     chess_mode_offline: "Offline",
     chess_mode_two_player: "Two players, one device",

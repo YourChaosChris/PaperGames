@@ -135,6 +135,7 @@ const check = (name, ok) => { if (!ok) { fails.push(name); console.log("FAIL " +
   // Resign against the computer: the person loses.
   await page.evaluate(() => { document.getElementById("mode-offline-ai").click(); document.getElementById("start-wuerfelspur-game").click(); });
   await page.waitForTimeout(200);
+  await page.click(".more-actions");
   await page.click("#resign-button");
   check("resign: a loss", await page.evaluate(() => AppStateWuerfelspur.gameOver && /resignation/.test(document.getElementById("game-result").textContent) && window.__wsRec[window.__wsRec.length - 1] === "wuerfelspur:loss"));
   await closeModal();

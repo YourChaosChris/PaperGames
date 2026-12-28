@@ -5356,6 +5356,7 @@ STRINGS.zh = {
     spidersolitaire_history_intro: "和它所属的大多数纸牌游戏一样，这是一款没有确切“出生证明”的双副牌纸牌游戏——但它现代的知名度，可以追溯到那家让克朗代克家喻户晓的同一家公司。",
     undo_button: "撤销",
     resign_button: "认输",
+    more_actions_button: "更多",
     offer_draw_button: "提议和棋",
     chess_mode_offline: "离线",
     chess_mode_two_player: "两人共用一台设备",

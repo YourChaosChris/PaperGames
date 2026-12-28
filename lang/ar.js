@@ -5101,6 +5101,7 @@ STRINGS.ar = {
     spidersolitaire_history_intro: "لعبة صبر بمجموعتي أوراق بلا شهادة ميلاد دقيقة، كمعظم العائلة التي تنتمي إليها - لكن شهرتها الحديثة تعود إلى الشركة نفسها التي جعلت كلوندايك اسمًا مألوفًا في كل بيت.",
     undo_button: "تراجع",
     resign_button: "استسلم",
+    more_actions_button: "المزيد",
     offer_draw_button: "اعرض التعادل",
     chess_mode_offline: "دون اتصال",
     chess_mode_two_player: "لاعبان على جهاز واحد",

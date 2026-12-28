@@ -142,6 +142,7 @@ const pt = (i) => `#maeusekreis-board [data-point="${i}"]`;
   // Resign against the computer: the person loses.
   await page.evaluate(() => { document.getElementById("mode-offline-ai").click(); document.getElementById("start-maeusekreis-game").click(); });
   await page.waitForTimeout(200);
+  await page.click(".more-actions");
   await page.click("#resign-button");
   check("resign ends the game, a loss", await page.evaluate(() => AppStateMaeusekreis.gameOver && /resignation/.test(document.getElementById("game-result").textContent) && window.__mkRec[window.__mkRec.length - 1] === "maeusekreis:loss"));
   await page.evaluate(() => { const m = document.querySelector("#result-modal-overlay button"); if (m) m.click(); });

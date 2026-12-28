@@ -5357,6 +5357,7 @@ STRINGS.pl = {
     spidersolitaire_history_intro: "Pasjans na dwie talie bez dokładnej metryki urodzenia, jak większość gier z rodziny, do której należy - ale którego współczesna sława sięga tej samej firmy, która uczyniła Klondike'a nazwą znaną w każdym domu.",
     undo_button: "Cofnij",
     resign_button: "Poddaj się",
+    more_actions_button: "Więcej",
     offer_draw_button: "Zaproponuj remis",
     chess_mode_offline: "Offline",
     chess_mode_two_player: "Dwóch graczy, jedno urządzenie",

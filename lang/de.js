@@ -5437,6 +5437,7 @@ STRINGS.de = {
     spidersolitaire_history_intro: "Ein Patience-Spiel mit zwei Kartenspielen ohne genaue Geburtsurkunde, wie die meisten Spiele seiner Familie - dessen moderne Berühmtheit aber auf dieselbe Firma zurückgeht, die auch Klondike zu einem Haushaltsnamen machte.",
     undo_button: "Rückgängig",
     resign_button: "Aufgeben",
+    more_actions_button: "Mehr",
     offer_draw_button: "Remis anbieten",
     chess_mode_offline: "Offline",
     chess_mode_two_player: "Zu zweit an einem Gerät",

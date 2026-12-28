@@ -5356,6 +5356,7 @@ STRINGS.fr = {
     spidersolitaire_history_intro: "Un jeu de patience à deux jeux de cartes sans acte de naissance précis, comme la plupart de la famille à laquelle il appartient - mais dont la célébrité moderne remonte à la même entreprise qui a rendu le Klondike célèbre partout.",
     undo_button: "Annuler",
     resign_button: "Abandonner",
+    more_actions_button: "Plus",
     offer_draw_button: "Proposer nulle",
     chess_mode_offline: "Hors ligne",
     chess_mode_two_player: "Deux joueurs, un appareil",

@@ -5356,6 +5356,7 @@ STRINGS.es = {
     spidersolitaire_history_intro: "Un juego de solitario con dos barajas sin una partida de nacimiento exacta, como la mayoría de la familia a la que pertenece - pero cuya fama moderna se remonta a la misma empresa que hizo del Klondike un nombre familiar.",
     undo_button: "Deshacer",
     resign_button: "Rendirse",
+    more_actions_button: "Más",
     offer_draw_button: "Ofrecer tablas",
     chess_mode_offline: "Sin conexión",
     chess_mode_two_player: "Dos jugadores, un dispositivo",

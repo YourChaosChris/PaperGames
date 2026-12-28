@@ -112,6 +112,7 @@ for (const f of fs.readdirSync(ROOT).filter((n) => n.endsWith(".html"))) {
     const resign = "#resign-button";
     const over = () => page.evaluate(() => AppStateCheckers.gameOver === true);
     check("Kindle resign: game running", !(await over()));
+    await page.click(".more-actions");
     await page.click(resign);
     await page.waitForSelector(panel);
     check("Kindle resign: waits for the answer", !(await over()));
