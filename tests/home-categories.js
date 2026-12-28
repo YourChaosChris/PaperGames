@@ -178,7 +178,10 @@ const report = [];
     if (!next) break;
     await next.click();
   }
-  check(JSON.stringify(puz.sort()) === JSON.stringify(WANT.puzzles.map((g) => g.slug).sort()), "games.html puzzles chip over all pages: " + puz.length + " games");
+  // The chips of games.html are the groups shared with the apps: card games have their own,
+  // the adventure book counts as a puzzle (game-categories.js).
+  const group = CAT.filter((g) => (g.category === "puzzles" && !(g.keywords || []).includes("cards")) || g.slug === "adventurebook");
+  check(JSON.stringify(puz.sort()) === JSON.stringify(group.map((g) => g.slug).sort()), "games.html puzzles chip over all pages: " + puz.length + " games");
   report.push("games.html: " + CAT.length + " games on " + Math.ceil(CAT.length / 12) + " pages, each once");
   await wide("games.html");
 

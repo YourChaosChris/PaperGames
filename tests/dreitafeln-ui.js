@@ -101,7 +101,7 @@ const check = (name, ok) => { if (!ok) { fails.push(name); console.log("FAIL " +
     await page.setViewportSize({ width: width, height: 800 });
     await page.waitForTimeout(150);
     const sz = await page.evaluate(() => {
-      const small = Array.from(document.querySelectorAll(".dt-cell, .dt-card, #board-actions button:not(.hidden)")).filter((c) => { const r = c.getBoundingClientRect(); return r.width < 44 || r.height < 44; });
+      const small = Array.from(document.querySelectorAll(".dt-cell, .dt-card, #board-actions button:not(.hidden)")).filter((c) => c.getClientRects().length).filter((c) => { const r = c.getBoundingClientRect(); return r.width < 44 || r.height < 44; });
       return { small: small.length, scroll: document.documentElement.scrollWidth - innerWidth };
     });
     check("width " + width + ": all at least 44 px, no sideways scroll " + JSON.stringify(sz), sz.small === 0 && sz.scroll <= 0);

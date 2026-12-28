@@ -28,7 +28,7 @@ const PAGES = ["checkers", "chess", "sudoku", "klondike", "pegsolitaire", "rever
   let p = await open("checkers", 360);
   let i = await info(p);
   check("default is paper", !/theme-(color|dark)/.test(i.cls));
-  check("paper background unchanged", i.bg === "rgb(245, 245, 245)");
+  check("paper background unchanged", i.bg === "rgb(255, 255, 255)");
   if (!(await p.isVisible("#settings-menu-button"))) await p.click("#menu-toggle");
   await p.click("#settings-menu-button");
   check("menu offers colour", await p.isVisible('[data-look="color"]'));

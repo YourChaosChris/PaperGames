@@ -49,7 +49,8 @@
   function isGameInProgress() {
     const btn = document.getElementById("resign-button");
     if (!btn) return false;
-    return !btn.classList.contains("hidden") && btn.offsetParent !== null;
+    // The button may sit behind "More": judge its row, not the button itself.
+    return !btn.classList.contains("hidden") && !!btn.parentElement && btn.parentElement.offsetParent !== null;
   }
 
   document.addEventListener("click", function (e) {

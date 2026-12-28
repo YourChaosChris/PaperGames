@@ -97,7 +97,8 @@ const lum = (rgb) => {
       const ctx = await browser.newContext({ viewport: { width, height: 900 } });
       const p = await open("ludo.html?lang=en", ctx);
       const surf = () => p.evaluate(() => {
-        const c = (s) => { const e = document.querySelector(s); return e ? getComputedStyle(e).backgroundColor : "none"; };
+        // A section has no box of its own any more: what counts is the colour behind it.
+        const c = (s) => { let e = document.querySelector(s); if (!e) return "none"; while (e.parentElement && getComputedStyle(e).backgroundColor === "rgba(0, 0, 0, 0)") e = e.parentElement; return getComputedStyle(e).backgroundColor; };
         return { card: c(".card"), button: c(".game-home-link"), select: c(".field-row select"), modal: c(".settings-modal") };
       });
       const white = await surf();
@@ -106,7 +107,7 @@ const lum = (rgb) => {
       await p.reload();
       await p.waitForTimeout(400);
       const cream = await surf();
-      check(width + " px cream: card, button and select are cream (" + JSON.stringify(cream) + ")", cream.card === CREAM_SURFACE && cream.button === CREAM_SURFACE && cream.select === CREAM_SURFACE);
+      check(width + " px cream: card, button and select are cream (" + JSON.stringify(cream) + ")", cream.card === await p.evaluate(() => getComputedStyle(document.body).backgroundColor) && cream.card !== "rgb(255, 255, 255)" && cream.button === CREAM_SURFACE && cream.select === CREAM_SURFACE);
       const ratio = (lum(CREAM_SURFACE) + 0.05) / (lum(await p.evaluate(() => getComputedStyle(document.body).color)) + 0.05);
       check(width + " px cream: contrast on cards >= 7 (" + ratio.toFixed(1) + ")", ratio >= 7);
       await p.evaluate(() => document.documentElement.classList.add("high-contrast"));

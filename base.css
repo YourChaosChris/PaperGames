@@ -407,7 +407,7 @@ button.mode-btn.active-mode {
 
 /* A section: set apart by space, not by a box. */
 .card {
-  margin-bottom: 2.25rem;
+  margin-bottom: 1.5rem;
 }
 
 /* A quick way to skip past 25 games' worth of cards to the category
@@ -3929,6 +3929,13 @@ button.concan-meld {
 [dir="rtl"] .category-tile > :first-child {
   left: auto;
   right: 0;
+}
+
+@media (min-width: 500px) {
+  /* Three side by side, so the start page stays short on an e-reader. */
+  .category-tile {
+    width: 33.33%;
+  }
 }
 
 .category-tile-name,
