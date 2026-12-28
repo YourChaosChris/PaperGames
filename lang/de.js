@@ -670,7 +670,7 @@ STRINGS.de = {
     about_qr_text: "Oder scanne diesen QR-Code, um die Spendenseite auf dem Handy zu öffnen:",
     about_credits: "Schachfiguren („cburnett“) von Colin M.L. Burnett, verwendet unter der BSD-Lizenz (drei Klauseln; der volle Text steht in der Datei NOTICE). Shogi-Schriftzeichen: Umrisse aus der Schrift „Yuji Syuku“ (Copyright 2021 The Yuji Project Authors), unter der SIL Open Font License 1.1: https://openfontlicense.org",
     about_license: "Diese Website und ihr Quellcode stehen unter der PolyForm Noncommercial License 1.0.0 (Lizenztext in der Datei LICENSE). Bestandteile anderer Urheber, etwa der Schachfigurensatz und die Schrift der Shogi-Zeichen, behalten ihre eigenen Lizenzen; sie sind in der Datei NOTICE aufgeführt.",
-    about_license_store: "CalmGames und ihr Quellcode stehen unter der PolyForm Noncommercial License 1.0.0 (Lizenztext in der Datei LICENSE). Bestandteile anderer Urheber, etwa der Schachfigurensatz und die Schrift der Shogi-Zeichen, behalten ihre eigenen Lizenzen; sie sind in der Datei NOTICE aufgeführt.",
+    about_license_store: "CalmGames und sein Quellcode stehen unter der PolyForm Noncommercial License 1.0.0 (Lizenztext in der Datei LICENSE). Bestandteile anderer Urheber, etwa der Schachfigurensatz und die Schrift der Shogi-Zeichen, behalten ihre eigenen Lizenzen; sie sind in der Datei NOTICE aufgeführt.",
     impressum_info_heading: "Angaben gemäß § 5 DDG",
     impressum_country: "Deutschland",
     impressum_phone_label: "Telefon:",
