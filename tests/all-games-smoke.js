@@ -109,7 +109,12 @@ function fail(slug, check, detail) {
       }, null, { timeout: 15000 }).then(() => true, () => false);
       if (!found) fail(slug, "tap enabled board element", "no clickable board element found");
       else {
-        try { await page.locator("[data-smoke-tap]").click({ timeout: 5000 }); }
+        // A real tap at the centre: a horizontal SVG line has no height, so
+        // locator.click() would call it invisible although a finger hits it.
+        try {
+          const p = await page.locator("[data-smoke-tap]").evaluate((e) => { e.scrollIntoView({ block: "center" }); const r = e.getBoundingClientRect(); return { x: r.x + r.width / 2, y: r.y + r.height / 2 }; });
+          await page.mouse.click(p.x, p.y);
+        }
         catch (e) { fail(slug, "tap enabled board element", e.message); }
       }
       checkErrors("tap");
