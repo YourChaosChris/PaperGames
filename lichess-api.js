@@ -58,10 +58,7 @@ const LichessApi = (function () {
 
     const resp = await fetch("https://lichess.org/api/board/seek", {
       method: "POST",
-      headers: {
-        ...authHeaders(),
-        "Content-Type": "application/x-www-form-urlencoded"
-      },
+      headers: Object.assign({}, authHeaders(), { "Content-Type": "application/x-www-form-urlencoded" }),
       body: params
     });
 
@@ -111,10 +108,7 @@ const LichessApi = (function () {
 
     const resp = await fetch("https://lichess.org/api/challenge/ai", {
       method: "POST",
-      headers: {
-        ...authHeaders(),
-        "Content-Type": "application/x-www-form-urlencoded"
-      },
+      headers: Object.assign({}, authHeaders(), { "Content-Type": "application/x-www-form-urlencoded" }),
       body: params
     });
 
@@ -128,10 +122,7 @@ const LichessApi = (function () {
 
   async function getNowPlayingList() {
     const resp = await fetch("https://lichess.org/api/account/playing?nb=10", {
-      headers: {
-        ...authHeaders(),
-        "Accept": "application/json"
-      }
+      headers: Object.assign({}, authHeaders(), { "Accept": "application/json" })
     });
     if (!resp.ok) {
       throw new Error("Error at /api/account/playing: " + resp.status);

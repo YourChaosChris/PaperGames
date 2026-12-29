@@ -3,6 +3,8 @@
 400 all-games-smoke.js
 13 static-checks.js
 1 timeline.js
+40 reader-layout.js
+30 tolino.js
 1 card-letters.js
 1 split-check.js
 2 run-all-shards.js

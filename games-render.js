@@ -41,13 +41,12 @@ const GamesRender = (function () {
     );
   }
 
-  // The short entry on the home page: symbol, name, "Play" and the star.
+  // The short entry on the home page: symbol, name and the star; the line opens the game.
   function buildCompactCardHTML(game) {
     return (
       '<div class="game-select-item game-compact" data-slug="' + game.slug + '">' +
       '<button type="button" class="favorite-toggle" data-slug="' + game.slug + '"></button>' +
-      '<div class="game-select-title">' + game.icon + ' <span data-i18n="' + game.nameKey + '">' + game.nameText + '</span></div>' +
-      '<a href="' + game.slug + '.html" class="secondary small game-compact-play" data-i18n="nav_play">Play</a>' +
+      '<a class="game-compact-link" href="' + game.slug + '.html"><div class="game-select-title">' + game.icon + ' <span data-i18n="' + game.nameKey + '">' + game.nameText + '</span></div></a>' +
       '</div>'
     );
   }

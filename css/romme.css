@@ -21,7 +21,7 @@
 
 .romme-owner-name {
   display: block;
-  font-size: 0.85rem;
+  font-size: 0.875rem;
   font-weight: 700;
   margin-bottom: 0.2rem;
 }
@@ -37,7 +37,7 @@
 /* Settings: a short note under the "take cards" house rule (task 154). */
 .romme-rule-note {
   flex: 0 0 100%;
-  font-size: 0.85rem;
+  font-size: 0.875rem;
 }
 
 .romme-hand {
@@ -49,7 +49,7 @@
 .romme-player-status {
   display: block;
   margin: 0;
-  font-size: 0.85rem;
+  font-size: 0.875rem;
 }
 
 [dir="rtl"] .romme-player-status {

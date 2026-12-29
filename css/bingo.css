@@ -2,6 +2,7 @@
 /* Bingo */
 .bingo-controls {
   display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr));
   gap: 0.65rem;
   margin-top: 0.75rem;
@@ -128,6 +129,7 @@
    side, numbers 0.8rem (about 13 px) on 3 x 3 and 5 x 5. */
 .bingo-cpu-cards {
   display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9.5rem, 1fr));
   grid-template-columns: repeat(auto-fill, minmax(min(100%, 9.5rem), 1fr));
   gap: 0.5rem;
   max-width: 24rem;

@@ -3,7 +3,7 @@
 // hidden when there are none), "My Favorites" (at most 6, then a link to
 // games-favorites.html; a short hint while there are none) and a row of
 // category tiles with their number of games (game-categories.js). Game
-// entries here are compact: symbol, name, "Play" and the star - rules and
+// entries here are compact: symbol, name and the star - rules and
 // history are on the category pages and in the games.
 //
 // Old links into the long home page (#section-popular, #section-new,
