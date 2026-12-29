@@ -1476,9 +1476,14 @@ margin: var(--space-2) 0;
 .tl-jump a { display: inline-block; box-sizing: border-box; min-height: 44px; line-height: 42px; padding: 0 var(--space-3); margin: 0 var(--space-2) var(--space-2) 0; border: 1px solid var(--text); border-radius: 22px; color: var(--text); text-decoration: none; }
 .tl-epoch { font-size: 1.15rem; margin: var(--space-4) 0 var(--space-2); }
 
-.tl-head { display: flex; align-items: center; margin-bottom: var(--space-1); }
+/* The picture stands in its own column, left of kind, date, name and sentence. */
+.history-timeline-item[data-slug] { padding-left: 44px; }
+.tl-head { display: block; margin-bottom: var(--space-1); }
+.tl-head .game-select-icon-svg { position: absolute; left: 0; top: var(--space-3); width: 32px; height: 32px; margin: 0; }
 .tl-head .game-select-icon-svg svg { width: 32px; height: 32px; display: block; }
-.tl-kind { margin: 0 var(--space-2); font-size: 0.8rem; color: var(--muted); }
+.tl-kind { font-size: 0.8rem; color: var(--muted); }
+[dir="rtl"] .history-timeline-item[data-slug] { padding-left: 0; padding-right: 44px; }
+[dir="rtl"] .tl-head .game-select-icon-svg { left: auto; right: 0; }
 
 .history-timeline-era { font-size: 0.85rem; font-weight: 700; margin-bottom: var(--space-1); }
 .history-timeline-title { font-size: 1.05rem; margin: 0; }
