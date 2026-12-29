@@ -3,7 +3,7 @@
 //   - a joker tapped onto a run with room at both ends asks "Unten anlegen
 //     (als 3♥)" / "Oben anlegen (als 7♥)"; below, then the 2 of hearts
 //     empties the hand;
-//   - task 214: Q♥, K♥ and a joker laid out as a new run ask "Joker als J♥"
+//   - task 214: Q♥, K♥ and a joker laid out as a new run ask "Joker als B♥"
 //     / "Joker als A♥"; both answers are reachable;
 //   - knocking: the "Klopfen auf …" button shows only when the human is
 //     not next; after knocking the computer decides; when it gives the
@@ -132,7 +132,7 @@ const overflow = (page) => page.evaluate(() => document.documentElement.scrollWi
       check(w + "214: both buttons shown", (await visible(page, "#romme-choice-low")) && (await visible(page, "#romme-choice-high")));
       check(w + "214: add/split buttons hidden", !(await visible(page, "#romme-choice-extend")) && !(await visible(page, "#romme-choice-split")));
       const l214 = await text(page, "#romme-choice-low"), h214 = await text(page, "#romme-choice-high");
-      check(w + "214: labels Joker als J / A: " + l214 + " / " + h214, /^Joker als J♥/.test(l214.trim()) && /^Joker als A♥/.test(h214.trim()));
+      check(w + "214: labels Joker als B / A: " + l214 + " / " + h214, /^Joker als B♥/.test(l214.trim()) && /^Joker als A♥/.test(h214.trim()));
       check(w + "214: question in German", (await text(page, "#board-info")).includes("Der Joker kann an beiden Enden"));
       check(w + "214: nothing laid out before the answer", (await page.evaluate(() => AppStateRomme.state.melds.length)) === 0);
       check(w + "214: no sideways scroll with the choice", (await overflow(page)) <= 0);
