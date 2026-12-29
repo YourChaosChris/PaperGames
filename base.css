@@ -1445,53 +1445,58 @@ margin: var(--space-2) 0;
 }
 
 .history-timeline {
-  margin: 0;
-  padding: 0;
+  margin: 0 0 var(--space-4);
+  padding: 0 0 0 var(--space-4);
   list-style: none;
+  border-left: 2px solid var(--text);
 }
 
 .history-timeline-item {
-  padding: var(--space-4) 0;
-  border-top: var(--border-width) solid var(--border);
+  position: relative;
+  padding: var(--space-3) 0;
 }
 
-.history-timeline-item:first-child {
-  border-top: none;
-  padding-top: 0;
+/* The dot on the line. */
+.history-timeline-item::before {
+  content: "";
+  position: absolute;
+  left: calc(-1 * var(--space-4) - 7px);
+  top: calc(var(--space-3) + 4px);
+  width: 8px;
+  height: 8px;
+  border: 2px solid var(--text);
+  border-radius: 50%;
+  background: var(--surface);
 }
 
-.history-timeline-era {
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.02em;
-  text-transform: uppercase;
-  color: var(--muted);
-  margin-bottom: var(--space-1);
-}
+[dir="rtl"] .history-timeline { padding: 0 var(--space-4) 0 0; border-left: 0; border-right: 2px solid var(--text); }
+[dir="rtl"] .history-timeline-item::before { left: auto; right: calc(-1 * var(--space-4) - 7px); }
 
-.history-timeline-title {
-  font-size: 1.05rem;
-  margin: 0 0 var(--space-1);
-}
+.tl-jump { display: flex; flex-wrap: wrap; margin: 0 0 var(--space-3); }
+.tl-jump a { display: inline-block; box-sizing: border-box; min-height: 44px; line-height: 42px; padding: 0 var(--space-3); margin: 0 var(--space-2) var(--space-2) 0; border: 1px solid var(--text); border-radius: 22px; color: var(--text); text-decoration: none; }
+.tl-epoch { font-size: 1.15rem; margin: var(--space-4) 0 var(--space-2); }
 
-.history-timeline-title a {
-  color: var(--text);
-  text-decoration: none;
-}
+.tl-head { display: flex; align-items: center; margin-bottom: var(--space-1); }
+.tl-head .game-select-icon-svg svg { width: 32px; height: 32px; display: block; }
+.tl-kind { margin: 0 var(--space-2); font-size: 0.8rem; color: var(--muted); }
 
-.history-timeline-title a:hover {
-  text-decoration: underline;
-}
+.history-timeline-era { font-size: 0.85rem; font-weight: 700; margin-bottom: var(--space-1); }
+.history-timeline-title { font-size: 1.05rem; margin: 0; }
+.history-timeline-title a { display: inline-block; min-height: 44px; line-height: 44px; color: var(--text); }
+.history-timeline-desc { margin: 0; color: var(--text); }
+.tl-from { margin: var(--space-1) 0 0; font-size: 0.85rem; color: var(--muted); }
 
-.history-timeline-desc {
-  margin: 0 0 var(--space-2);
-  color: var(--text);
-}
-
-.history-timeline-link {
-  font-size: 0.85rem;
-  font-weight: 700;
-}
+/* Colour view: one colour per kind, always together with its symbol and word. */
+:root.theme-color .tl-strategy .tl-kind, :root.theme-color .tl-strategy::before { color: #2f5d8a; border-color: #2f5d8a; }
+:root.theme-color .tl-cards .tl-kind, :root.theme-color .tl-cards::before { color: #9c2f2a; border-color: #9c2f2a; }
+:root.theme-color .tl-puzzles .tl-kind, :root.theme-color .tl-puzzles::before { color: #42685b; border-color: #42685b; }
+:root.theme-color .tl-race .tl-kind, :root.theme-color .tl-race::before { color: #8a5a14; border-color: #8a5a14; }
+:root.theme-color .tl-party .tl-kind, :root.theme-color .tl-party::before { color: #6b4a86; border-color: #6b4a86; }
+:root.theme-color.theme-dark .tl-strategy .tl-kind, :root.theme-color.theme-dark .tl-strategy::before { color: #9cc3ea; border-color: #9cc3ea; }
+:root.theme-color.theme-dark .tl-cards .tl-kind, :root.theme-color.theme-dark .tl-cards::before { color: #f0a29c; border-color: #f0a29c; }
+:root.theme-color.theme-dark .tl-puzzles .tl-kind, :root.theme-color.theme-dark .tl-puzzles::before { color: #9fd0bd; border-color: #9fd0bd; }
+:root.theme-color.theme-dark .tl-race .tl-kind, :root.theme-color.theme-dark .tl-race::before { color: #e6bd7a; border-color: #e6bd7a; }
+:root.theme-color.theme-dark .tl-party .tl-kind, :root.theme-color.theme-dark .tl-party::before { color: #cdb0e6; border-color: #cdb0e6; }
 
 .site-footer {
   display: flex;

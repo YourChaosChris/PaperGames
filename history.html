@@ -32,6 +32,9 @@
   <link rel="preload" as="script" href="offline-status.js">
   <link rel="preload" as="script" href="density.js">
   <link rel="preload" as="script" href="settings-menu.js">
+  <link rel="preload" as="script" href="games-catalog.js">
+  <link rel="preload" as="script" href="timeline-data.js">
+  <link rel="preload" as="script" href="history-timeline.js">
   <link rel="preload" as="script" href="sw-register.js">
   <link rel="preload" as="script" href="update-banner.js">
   <!-- /seo -->
@@ -76,753 +79,698 @@
       <p data-i18n="history_intro">Every game in this collection has its own story - some over five thousand years old, some barely a decade. Read through them here, in roughly the order each game first appeared, or jump straight to any one's full history page.</p>
       <p class="history-intro-note" data-i18n="history_dates_note">Dates for the oldest games are approximate - their exact origins are often lost to history or debated by historians.</p>
 
+      <p class="history-intro-note" data-i18n="tl_scale">The gaps on the line are not to scale.</p>
+
+      <nav class="tl-jump" aria-label="Timeline">
+        <a href="#tl-ancient" data-i18n="tl_epoch_ancient">Antiquity</a>
+        <a href="#tl-middle" data-i18n="tl_epoch_middle">Middle Ages</a>
+        <a href="#tl-early" data-i18n="tl_epoch_early">1500 to 1799</a>
+        <a href="#tl-c19" data-i18n="tl_epoch_c19">19th century</a>
+        <a href="#tl-c20a" data-i18n="tl_epoch_c20a">1900 to 1969</a>
+        <a href="#tl-c20b" data-i18n="tl_epoch_c20b">1970 to 1999</a>
+        <a href="#tl-now" data-i18n="tl_epoch_now">Since 2000</a>
+        <a href="#tl-unknown" data-i18n="tl_epoch_unknown">Age unknown</a>
+        <a href="#tl-own" data-i18n="tl_epoch_own">PaperGames' own games</a>
+      </nav>
+      <h2 class="tl-epoch" id="tl-ancient" data-i18n="tl_epoch_ancient">Antiquity</h2>
       <ol class="history-timeline">
-      <li class="history-timeline-item">
+      <li class="history-timeline-item" data-slug="senet" data-year="-3100" data-kind="about">
         <div class="history-timeline-era">c. 3100 BCE</div>
-        <h2 class="history-timeline-title"><a href="bingo-history.html" data-i18n="bingo_history_linktitle">The story of Bingo</a></h2>
-        <p class="history-timeline-desc" data-i18n="bingo_history_teaser">Bingo grew from number-drawing and lottery games in Europe.</p>
-        <a href="bingo-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history →</a>
-        <h2 class="history-timeline-title"><a href="senet-history.html" data-i18n="game_senet">Senet</a></h2>
+        <h3 class="history-timeline-title"><a class="tl-link" href="senet-history.html" data-i18n="game_senet">Senet</a></h3>
         <p class="history-timeline-desc" data-i18n="senet_history_intro">One of the oldest board games ever found - and one whose exact rules have been lost for thousands of years.</p>
-        <a href="senet-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
+      <li class="history-timeline-item" data-slug="ur" data-year="-2600" data-kind="about">
         <div class="history-timeline-era">c. 2600 BCE</div>
-        <h2 class="history-timeline-title"><a href="ur-history.html" data-i18n="game_ur">Ur</a></h2>
+        <h3 class="history-timeline-title"><a class="tl-link" href="ur-history.html" data-i18n="game_ur">Ur</a></h3>
         <p class="history-timeline-desc" data-i18n="ur_history_intro">At roughly 4,600 years old, the Royal Game of Ur is one of the oldest board games ever discovered - and, thanks to a piece of detective work spanning two millennia, one of the few ancient games we can still play by rules reconstructed from an ancient written source.</p>
-        <a href="ur-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">antiquity (patterns), 16th century (hedges)</div>
-        <h2 class="history-timeline-title"><a href="irrgarten-history.html" data-i18n="game_irrgarten">Maze</a></h2>
-        <p class="history-timeline-desc" data-i18n="ig_history_intro">Mazes are among the oldest puzzles: drawn on walls and floors, planted as hedges, printed in puzzle books.</p>
-        <a href="irrgarten-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
+      <li class="history-timeline-item" data-slug="morris" data-year="-1400" data-kind="about">
         <div class="history-timeline-era">c. 1400 BCE</div>
-        <h2 class="history-timeline-title"><a href="morris-history.html" data-i18n="game_morris">Morris</a></h2>
+        <h3 class="history-timeline-title"><a class="tl-link" href="morris-history.html" data-i18n="game_morris">Morris</a></h3>
         <p class="history-timeline-desc" data-i18n="morris_history_intro">Few games have been carved into as many different surfaces across as many centuries as Nine Men's Morris - from Egyptian temple roofs to English cathedral cloisters.</p>
-        <a href="morris-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">c. 4th century BCE</div>
-        <h2 class="history-timeline-title"><a href="go-history.html" data-i18n="game_go">Go</a></h2>
+      <li class="history-timeline-item" data-slug="irrgarten" data-year="-1000" data-kind="antiquity">
+        <div class="history-timeline-era">antiquity</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="irrgarten-history.html" data-i18n="game_irrgarten">Maze</a></h3>
+        <p class="history-timeline-desc" data-i18n="ig_history_intro">Mazes are among the oldest puzzles: drawn on walls and floors, planted as hedges, printed in puzzle books.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="go" data-year="-350" data-kind="century" data-value="-4">
+        <div class="history-timeline-era">4th century BCE</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="go-history.html" data-i18n="game_go">Go</a></h3>
         <p class="history-timeline-desc" data-i18n="go_history_intro">Go is one of the oldest board games still played in its original form - a game of territory and stones with roots that likely reach back over 2,500 years in China.</p>
-        <a href="go-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">c. 1st century BCE (Rome)</div>
-        <h2 class="history-timeline-title"><a href="tictactoe-history.html" data-i18n="game_tictactoe">Tic-Tac-Toe</a></h2>
+      <li class="history-timeline-item" data-slug="tictactoe" data-year="-50" data-kind="century" data-value="-1">
+        <div class="history-timeline-era">1st century BCE</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="tictactoe-history.html" data-i18n="game_tictactoe">Tic-Tac-Toe</a></h3>
         <p class="history-timeline-desc" data-i18n="tictactoe_history_intro">Probably the best-known pencil-and-paper game of all - with roots in ancient Rome and a place in the history of computers.</p>
-        <a href="tictactoe-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">c. 1st century BCE (three in a row), own game</div>
-        <h2 class="history-timeline-title"><a href="dreitafeln-history.html" data-i18n="game_dreitafeln">Three Grids</a></h2>
-        <p class="history-timeline-desc" data-i18n="dreitafeln_history_intro">The old three-in-a-row game on three boards, with number cards that decide where you may play.</p>
-        <a href="dreitafeln-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">Iron Age, c. 400 CE</div>
-        <h2 class="history-timeline-title"><a href="hnefatafl-history.html" data-i18n="game_hnefatafl">Hnefatafl (Viking Chess)</a></h2>
+      <li class="history-timeline-item" data-slug="hnefatafl" data-year="400" data-kind="about">
+        <div class="history-timeline-era">c. 400</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="hnefatafl-history.html" data-i18n="game_hnefatafl">Hnefatafl (Viking Chess)</a></h3>
         <p class="history-timeline-desc" data-i18n="hnefatafl_history_intro">One of the oldest board game families in Northern Europe, played across the Viking world for centuries before chess ever arrived there.</p>
-        <a href="hnefatafl-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1732 CE (documented)</div>
-        <h2 class="history-timeline-title"><a href="tablut-history.html" data-i18n="game_tablut">Tablut</a></h2>
-        <p class="history-timeline-desc" data-i18n="tablut_history_intro">The best-documented member of the entire Tafl family, thanks to one 18th-century naturalist's notebook.</p>
-        <a href="tablut-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1st millennium CE (debated)</div>
-        <h2 class="history-timeline-title"><a href="mancala-history.html" data-i18n="game_mancala">Mancala</a></h2>
+      </ol>
+      <h2 class="tl-epoch" id="tl-middle" data-i18n="tl_epoch_middle">Middle Ages</h2>
+      <ol class="history-timeline">
+      <li class="history-timeline-item" data-slug="mancala" data-year="500" data-kind="millennium" data-value="1">
+        <div class="history-timeline-era">1st millennium CE</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="mancala-history.html" data-i18n="game_mancala">Mancala</a></h3>
         <p class="history-timeline-desc" data-i18n="mancala_history_intro">Mancala isn't one game but an entire family of them - among the oldest game families on Earth, built around the simple, universal act of moving seeds or stones between pits.</p>
-        <a href="mancala-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">traditional, exact origin undated</div>
-        <h2 class="history-timeline-title"><a href="baghchal-history.html" data-i18n="game_baghchal">Bagh-Chal</a></h2>
-        <p class="history-timeline-desc" data-i18n="baghchal_history_intro">Nepal's most iconic traditional board game: tigers hunting goats across a lattice of lines, with roots far older than any written record of the rules.</p>
-        <a href="baghchal-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">traditional, exact origin undated</div>
-        <h2 class="history-timeline-title"><a href="surakarta-history.html" data-i18n="game_surakarta">Surakarta</a></h2>
-        <p class="history-timeline-desc" data-i18n="surakarta_history_intro">A traditional Indonesian board game named after the very city on Java where it is believed to have originated.</p>
-        <a href="surakarta-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">traditional, pre-contact Hawaii</div>
-        <h2 class="history-timeline-title"><a href="konane-history.html" data-i18n="game_konane">Konane</a></h2>
-        <p class="history-timeline-desc" data-i18n="konane_history_intro">A traditional Native Hawaiian game of stones and strategy, carved directly into the land it was played on.</p>
-        <a href="konane-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">traditional, exact origin undated</div>
-        <h2 class="history-timeline-title"><a href="klappenkasten-history.html" data-i18n="game_klappenkasten">Klappenkasten</a></h2>
-        <p class="history-timeline-desc" data-i18n="kk_history_intro">A traditional dice game with a row of numbered flaps, played in pubs and on ships - where and when exactly it began is not certain.</p>
-        <a href="klappenkasten-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">traditional, exact origin undated</div>
-        <h2 class="history-timeline-title"><a href="steckwuerfeln-history.html" data-i18n="game_steckwuerfeln">Steckwürfeln</a></h2>
-        <p class="history-timeline-desc" data-i18n="sw_history_intro">A small traditional dice game on a board with numbered holes and pegs - simple, old and still sold as a wooden pocket game.</p>
-        <a href="steckwuerfeln-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">traditional, exact origin undated</div>
-        <h2 class="history-timeline-title"><a href="sternjagd-history.html" data-i18n="game_sternjagd">Sternjagd</a></h2>
-        <p class="history-timeline-desc" data-i18n="sj_history_intro">Chase games with a die are traditional in many cultures; this version has its own board with arrows.</p>
-        <a href="sternjagd-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">three in a row: ancient idea; this game: own invention</div>
-        <h2 class="history-timeline-title"><a href="kleeberg-history.html" data-i18n="game_kleeberg">Kleeberg</a></h2>
-        <p class="history-timeline-desc" data-i18n="kb_history_intro">Kleeberg is a new game with its own rules; it builds on the old idea of getting three in a row.</p>
-        <a href="kleeberg-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">c. 6th century CE</div>
-        <h2 class="history-timeline-title"><a href="chess-history.html" data-i18n="game_chess">Chess</a></h2>
+      <li class="history-timeline-item" data-slug="chess" data-year="550" data-kind="century" data-value="6">
+        <div class="history-timeline-era">6th century</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="chess-history.html" data-i18n="game_chess">Chess</a></h3>
         <p class="history-timeline-desc" data-i18n="chess_history_intro">From an ancient Indian war game to the world's most studied board game - chess has crossed continents and centuries to become what it is today.</p>
-        <a href="chess-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">c. 10th century CE</div>
-        <h2 class="history-timeline-title"><a href="xiangqi-history.html" data-i18n="game_xiangqi_short">Xiangqi</a></h2>
+      <li class="history-timeline-item" data-slug="xiangqi" data-year="950" data-kind="century" data-value="10">
+        <div class="history-timeline-era">10th century</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="xiangqi-history.html" data-i18n="game_xiangqi_short">Xiangqi</a></h3>
         <p class="history-timeline-desc" data-i18n="xiangqi_history_intro">Chinese chess shares deep roots with international chess, yet took its own distinct path over more than a thousand years to become the game played by hundreds of millions today.</p>
-        <a href="xiangqi-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">c. 12th century CE</div>
-        <h2 class="history-timeline-title"><a href="checkers-history.html" data-i18n="game_checkers">Checkers</a></h2>
-        <p class="history-timeline-desc" data-i18n="checkers_history_intro">Checkers (draughts) is a game of simple rules and deep strategy, born from combining an ancient board with a newer way of capturing.</p>
-        <a href="checkers-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1283 (Libro de los juegos)</div>
-        <h2 class="history-timeline-title"><a href="alquerque-history.html" data-i18n="game_alquerque">Alquerque</a></h2>
-        <p class="history-timeline-desc" data-i18n="alquerque_history_intro">A small jumping game on a board of lines, written down in 13th-century Spain - and the ancestor of checkers.</p>
-        <a href="alquerque-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">c. 14th century (England)</div>
-        <h2 class="history-timeline-title"><a href="foxandgeese-history.html" data-i18n="game_foxandgeese">Fox and Geese</a></h2>
-        <p class="history-timeline-desc" data-i18n="foxandgeese_history_intro">A hunt game from medieval Europe: one fox, a flock of geese and a cross-shaped board.</p>
-        <a href="foxandgeese-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">15th century (first recorded)</div>
-        <h2 class="history-timeline-title"><a href="poch-history.html" data-i18n="game_poch">Poch</a></h2>
-        <p class="history-timeline-desc" data-i18n="poch_history_intro">Poch is at least five hundred years old: a card game with 32 cards and chips on a board with nine pools, often named among the forerunners of Poker.</p>
-        <a href="poch-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1467 (Alberti's cipher disk), own game</div>
-        <h2 class="history-timeline-title"><a href="rings-history.html" data-i18n="game_rings">Turn the Rings</a></h2>
-        <p class="history-timeline-desc" data-i18n="rg_history_intro">Rings with signs that are turned against each other are old: Leon Battista Alberti described a cipher disk of two turning rings in 1467. The puzzle here is made for PaperGames.</p>
-        <a href="rings-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">c. 1500 (Chinese rings), flat version new</div>
-        <h2 class="history-timeline-title"><a href="loosen-history.html" data-i18n="game_loosen">Loosen the Rings</a></h2>
-        <p class="history-timeline-desc" data-i18n="lr_history_intro">Ring puzzles are old - the Chinese rings were described around 1500; this flat version with gaps is new.</p>
-        <a href="loosen-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">c. 13th century CE (China)</div>
-        <h2 class="history-timeline-title"><a href="domino-history.html" data-i18n="game_domino">Domino</a></h2>
-        <p class="history-timeline-desc" data-i18n="domino_history_intro">Small tiles with pips, known in China for many centuries and in Europe since the 18th century - though how the two traditions are connected is still an open question.</p>
-        <a href="domino-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">16th century CE</div>
-        <h2 class="history-timeline-title"><a href="shogi-history.html" data-i18n="game_shogi">Shogi</a></h2>
+      <li class="history-timeline-item" data-slug="shogi" data-year="1000" data-kind="about">
+        <div class="history-timeline-era">c. 1000</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="shogi-history.html" data-i18n="game_shogi">Shogi</a></h3>
         <p class="history-timeline-desc" data-i18n="shogi_history_intro">Japan's take on the chess family, and the only major variant where a captured piece doesn't leave the game - it joins the side that captured it.</p>
-        <a href="shogi-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">c. 16th-17th century CE</div>
-        <h2 class="history-timeline-title"><a href="fanorona-history.html" data-i18n="game_fanorona">Fanorona</a></h2>
+      <li class="history-timeline-item" data-slug="checkers" data-year="1150" data-kind="century" data-value="12">
+        <div class="history-timeline-era">12th century</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="checkers-history.html" data-i18n="game_checkers">Checkers</a></h3>
+        <p class="history-timeline-desc" data-i18n="checkers_history_intro">Checkers (draughts) is a game of simple rules and deep strategy, born from combining an ancient board with a newer way of capturing.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="domino" data-year="1250" data-kind="century" data-value="13">
+        <div class="history-timeline-era">13th century</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="domino-history.html" data-i18n="game_domino">Domino</a></h3>
+        <p class="history-timeline-desc" data-i18n="domino_history_intro">Small tiles with pips, known in China for many centuries and in Europe since the 18th century - though how the two traditions are connected is still an open question.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="alquerque" data-year="1283" data-kind="year">
+        <div class="history-timeline-era">1283</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="alquerque-history.html" data-i18n="game_alquerque">Alquerque</a></h3>
+        <p class="history-timeline-desc" data-i18n="alquerque_history_intro">A small jumping game on a board of lines, written down in 13th-century Spain - and the ancestor of checkers.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="foxandgeese" data-year="1350" data-kind="century" data-value="14">
+        <div class="history-timeline-era">14th century</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="foxandgeese-history.html" data-i18n="game_foxandgeese">Fox and Geese</a></h3>
+        <p class="history-timeline-desc" data-i18n="foxandgeese_history_intro">A hunt game from medieval Europe: one fox, a flock of geese and a cross-shaped board.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="poch" data-year="1450" data-kind="century" data-value="15">
+        <div class="history-timeline-era">15th century</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="poch-history.html" data-i18n="game_poch">Poch</a></h3>
+        <p class="history-timeline-desc" data-i18n="poch_history_intro">Poch is at least five hundred years old: a card game with 32 cards and chips on a board with nine pools, often named among the forerunners of Poker.</p>
+      </li>
+      </ol>
+      <h2 class="tl-epoch" id="tl-early" data-i18n="tl_epoch_early">1500 to 1799</h2>
+      <ol class="history-timeline">
+      <li class="history-timeline-item" data-slug="bingo" data-year="1530" data-kind="about">
+        <div class="history-timeline-era">c. 1530</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="bingo-history.html" data-i18n="bingo_history_linktitle">The story of Bingo</a></h3>
+        <p class="history-timeline-desc" data-i18n="bingo_history_teaser">Bingo grew from number-drawing and lottery games in Europe.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="fanorona" data-year="1550" data-kind="century" data-value="16">
+        <div class="history-timeline-era">16th century</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="fanorona-history.html" data-i18n="game_fanorona">Fanorona</a></h3>
         <p class="history-timeline-desc" data-i18n="fanorona_history_intro">The national board game of Madagascar, and a source of real cultural pride and legend.</p>
-        <a href="fanorona-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">17th century CE (name)</div>
-        <h2 class="history-timeline-title"><a href="backgammon-history.html" data-i18n="game_backgammon">Backgammon</a></h2>
+      <li class="history-timeline-item" data-slug="backgammon" data-year="1650" data-kind="century" data-value="17">
+        <div class="history-timeline-era">17th century</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="backgammon-history.html" data-i18n="game_backgammon">Backgammon</a></h3>
         <p class="history-timeline-desc" data-i18n="backgammon_history_intro">Backgammon's family tree runs through nearly every civilization that has rolled dice - from ancient Mesopotamia and Rome to the coffee houses of the modern Middle East.</p>
-        <a href="backgammon-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
+      <li class="history-timeline-item" data-slug="pegsolitaire" data-year="1697" data-kind="year">
         <div class="history-timeline-era">1697</div>
-        <h2 class="history-timeline-title"><a href="pegsolitaire-history.html" data-i18n="game_peg_solitaire">Peg Solitaire</a></h2>
+        <h3 class="history-timeline-title"><a class="tl-link" href="pegsolitaire-history.html" data-i18n="game_peg_solitaire">Peg Solitaire</a></h3>
         <p class="history-timeline-desc" data-i18n="pegsolitaire_history_intro">A single-player puzzle old enough to have its own origin legend, and the subject of one of the more surprising results in recreational mathematics.</p>
-        <a href="pegsolitaire-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">18th century; 1899 (USA)</div>
-        <h2 class="history-timeline-title"><a href="blackjack-history.html" data-i18n="game_blackjack">Blackjack</a></h2>
+      <li class="history-timeline-item" data-slug="tablut" data-year="1732" data-kind="year">
+        <div class="history-timeline-era">1732</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="tablut-history.html" data-i18n="game_tablut">Tablut</a></h3>
+        <p class="history-timeline-desc" data-i18n="tablut_history_intro">The best-documented member of the entire Tafl family, thanks to one 18th-century naturalist's notebook.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="blackjack" data-year="1750" data-kind="century" data-value="18">
+        <div class="history-timeline-era">18th century</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="blackjack-history.html" data-i18n="game_blackjack">Blackjack</a></h3>
         <p class="history-timeline-desc" data-i18n="bj_history_intro">Games of reaching 21 are old: the first written mention is in a book by Miguel de Cervantes, and around 1899 the American form was named blackjack.</p>
-        <a href="blackjack-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1782 (first mention); Bavaria 1849</div>
-        <h2 class="history-timeline-title"><a href="schafkopf-history.html" data-i18n="game_schafkopf">Schafkopf</a></h2>
+      <li class="history-timeline-item" data-slug="schafkopf" data-year="1782" data-kind="year">
+        <div class="history-timeline-era">1782</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="schafkopf-history.html" data-i18n="game_schafkopf">Schafkopf</a></h3>
         <p class="history-timeline-desc" data-i18n="sf_history_intro">Schafkopf is first mentioned in 1782 in Saxony; the first game clearly from Bavaria is recorded for 1849.</p>
-        <a href="schafkopf-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">early 19th century (USA)</div>
-        <h2 class="history-timeline-title"><a href="poker-history.html" data-i18n="game_poker">Poker</a></h2>
-        <p class="history-timeline-desc" data-i18n="pk_history_intro">Poker spread in the American South in the early 19th century; Texas Hold&#x27;em, with two cards of your own and five shared ones, is traditionally dated to the early 20th century.</p>
-        <a href="poker-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">c. 1810-1813 (Altenburg)</div>
-        <h2 class="history-timeline-title"><a href="skat-history.html" data-i18n="game_skat">Skat</a></h2>
+      </ol>
+      <h2 class="tl-epoch" id="tl-c19" data-i18n="tl_epoch_c19">19th century</h2>
+      <ol class="history-timeline">
+      <li class="history-timeline-item" data-slug="skat" data-year="1810" data-kind="about">
+        <div class="history-timeline-era">c. 1810</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="skat-history.html" data-i18n="game_skat">Skat</a></h3>
         <p class="history-timeline-desc" data-i18n="sk_history_intro">Skat was created around 1810 to 1813 in Altenburg in Thuringia; the German Skat Association, founded in 1899, has its seat there.</p>
-        <a href="skat-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1813 (oldest surviving book)</div>
-        <h2 class="history-timeline-title"><a href="tangram-history.html" data-i18n="game_tangram">Tangram</a></h2>
+      <li class="history-timeline-item" data-slug="tangram" data-year="1813" data-kind="year">
+        <div class="history-timeline-era">1813</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="tangram-history.html" data-i18n="game_tangram">Tangram</a></h3>
         <p class="history-timeline-desc" data-i18n="tg_history_intro">Seven pieces cut from a square: the puzzle comes from China, where the oldest surviving book about it was printed in 1813; from 1817 it became a craze in Europe.</p>
-        <a href="tangram-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1836 (described by E. W. Lane)</div>
-        <h2 class="history-timeline-title"><a href="seega-history.html" data-i18n="game_seega">Seega</a></h2>
-        <p class="history-timeline-desc" data-i18n="seega_history_intro">A game from Egypt, described in 1836: place your stones two at a time, then trap the enemy between two of your own.</p>
-        <a href="seega-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
+      <li class="history-timeline-item" data-slug="poker" data-year="1820" data-kind="early" data-value="19">
+        <div class="history-timeline-era">early 19th century</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="poker-history.html" data-i18n="game_poker">Poker</a></h3>
+        <p class="history-timeline-desc" data-i18n="pk_history_intro">Poker spread in the American South in the early 19th century; Texas Hold&#x27;em, with two cards of your own and five shared ones, is traditionally dated to the early 20th century.</p>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">19th century (Mexico)</div>
-        <h2 class="history-timeline-title"><a href="concan-history.html" data-i18n="game_concan">Concan</a></h2>
-        <p class="history-timeline-desc" data-i18n="concan_history_intro">An old Mexican game often named as the forerunner of rummy and gin rummy.</p>
-        <a href="concan-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">19th century (Russia)</div>
-        <h2 class="history-timeline-title"><a href="durak-history.html" data-i18n="game_durak">Durak</a></h2>
-        <p class="history-timeline-desc" data-i18n="durak_history_intro">The best-known card game of Russia, where losing gives you a nickname until the next game.</p>
-        <a href="durak-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1821 (Germany)</div>
-        <h2 class="history-timeline-title"><a href="oldmaid-history.html" data-i18n="game_oldmaid">Old Maid</a></h2>
+      <li class="history-timeline-item" data-slug="oldmaid" data-year="1821" data-kind="year">
+        <div class="history-timeline-era">1821</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="oldmaid-history.html" data-i18n="game_oldmaid">Old Maid</a></h3>
         <p class="history-timeline-desc" data-i18n="oldmaid_history_intro">The rules of the German card game Black Peter were written down as early as 1821.</p>
-        <a href="oldmaid-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1833 (Germany)</div>
-        <h2 class="history-timeline-title"><a href="war-history.html" data-i18n="game_war">War</a></h2>
+      <li class="history-timeline-item" data-slug="war" data-year="1833" data-kind="year">
+        <div class="history-timeline-era">1833</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="war-history.html" data-i18n="game_war">War</a></h3>
         <p class="history-timeline-desc" data-i18n="war_history_intro">German variants of the card game War are mentioned as early as 1833.</p>
-        <a href="war-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">19th century (Germany)</div>
-        <h2 class="history-timeline-title"><a href="doppelkopf-history.html" data-i18n="game_doppelkopf">Doppelkopf</a></h2>
+      <li class="history-timeline-item" data-slug="seega" data-year="1836" data-kind="year">
+        <div class="history-timeline-era">1836</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="seega-history.html" data-i18n="game_seega">Seega</a></h3>
+        <p class="history-timeline-desc" data-i18n="seega_history_intro">A game from Egypt, described in 1836: place your stones two at a time, then trap the enemy between two of your own.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="concan" data-year="1850" data-kind="century" data-value="19">
+        <div class="history-timeline-era">19th century</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="concan-history.html" data-i18n="game_concan">Concan</a></h3>
+        <p class="history-timeline-desc" data-i18n="concan_history_intro">An old Mexican game often named as the forerunner of rummy and gin rummy.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="durak" data-year="1851" data-kind="century" data-value="19">
+        <div class="history-timeline-era">19th century</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="durak-history.html" data-i18n="game_durak">Durak</a></h3>
+        <p class="history-timeline-desc" data-i18n="durak_history_intro">The best-known card game of Russia, where losing gives you a nickname until the next game.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="doppelkopf" data-year="1852" data-kind="century" data-value="19">
+        <div class="history-timeline-era">19th century</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="doppelkopf-history.html" data-i18n="game_doppelkopf">Doppelkopf</a></h3>
         <p class="history-timeline-desc" data-i18n="doppelkopf_history_intro">A game played with a doubled pack, in which you often have to find out during play who your partner is.</p>
-        <a href="doppelkopf-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
+      <li class="history-timeline-item" data-slug="klondike" data-year="1853" data-kind="century" data-value="19">
         <div class="history-timeline-era">19th century</div>
-        <h2 class="history-timeline-title"><a href="klondike-history.html" data-i18n="game_klondike">Klondike</a></h2>
+        <h3 class="history-timeline-title"><a class="tl-link" href="klondike-history.html" data-i18n="game_klondike">Klondike</a></h3>
         <p class="history-timeline-desc" data-i18n="klondike_history_intro">The single most iconically named, most widely played patience game there is - so ubiquitous that for a couple of generations of computer users, "Solitaire" meant this one specific game.</p>
-        <a href="klondike-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1848 (eight queens), own puzzle</div>
-        <h2 class="history-timeline-title"><a href="linienwaechter-history.html" data-i18n="game_linienwaechter">Line Guards</a></h2>
-        <p class="history-timeline-desc" data-i18n="linienwaechter_history_intro">The old eight queens puzzle from the chessboard, with areas added.</p>
-        <a href="linienwaechter-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1880 (15 puzzle); arrow version recent</div>
-        <h2 class="history-timeline-title"><a href="glidelanes-history.html" data-i18n="game_glidelanes">Glide Lanes</a></h2>
-        <p class="history-timeline-desc" data-i18n="aw_history_intro">Pieces that may slide only one way are relatives of the sliding puzzles that became a craze in 1880; the version with arrows is a young puzzle.</p>
-        <a href="glidelanes-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1880s</div>
-        <h2 class="history-timeline-title"><a href="dotsandboxes-history.html" data-i18n="game_dotsandboxes">Dots and Boxes</a></h2>
-        <p class="history-timeline-desc" data-i18n="dotsandboxes_history_intro">A pencil-and-paper game more than a century old, and a genuine subject of serious mathematical study.</p>
-        <a href="dotsandboxes-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1883</div>
-        <h2 class="history-timeline-title"><a href="reversi-history.html" data-i18n="game_reversi">Reversi</a></h2>
-        <p class="history-timeline-desc" data-i18n="reversi_history_intro">A Victorian parlor game that came back almost a century later in Japan, under a new name and with a fixed start.</p>
-        <a href="reversi-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1883 (Tower of Hanoi)</div>
-        <h2 class="history-timeline-title"><a href="shapesort-history.html" data-i18n="game_shapesort">Shape Sort</a></h2>
-        <p class="history-timeline-desc" data-i18n="shapesort_history_intro">Moving pieces between holders by fixed rules is an old idea in puzzles - the Tower of Hanoi did it in 1883.</p>
-        <a href="shapesort-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1883-1884</div>
-        <h2 class="history-timeline-title"><a href="halma-history.html" data-i18n="game_halma">Halma</a></h2>
-        <p class="history-timeline-desc" data-i18n="halma_history_intro">An American reworking of an older English game, popular for well over a century as a simple race that's easy to learn but still rewards careful planning.</p>
-        <a href="halma-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1886 (Biritch); contract bridge 1925</div>
-        <h2 class="history-timeline-title"><a href="bridge-history.html" data-i18n="game_bridge">Bridge</a></h2>
-        <p class="history-timeline-desc" data-i18n="br_history_intro">Bridge comes from whist; the first known rules (&quot;Biritch, or Russian Whist&quot;) date from 1886, contract bridge from 1925.</p>
-        <a href="bridge-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">ancient India; England 1892</div>
-        <h2 class="history-timeline-title"><a href="snakesladders-history.html" data-i18n="game_snakesladders">Snakes and Ladders</a></h2>
-        <p class="history-timeline-desc" data-i18n="sl_history_intro">Snakes and Ladders comes from a family of Indian dice board games and reached England in the 1890s.</p>
-        <a href="snakesladders-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">modern variant of Ludo</div>
-        <h2 class="history-timeline-title"><a href="arrowludo-history.html" data-i18n="game_arrowludo">Arrow Ludo</a></h2>
-        <p class="history-timeline-desc" data-i18n="arrowludo_history_intro">Ludo with a shortcut across the middle, built on the old race game Pachisi.</p>
-        <a href="arrowludo-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">traditional Korean folk game</div>
-        <h2 class="history-timeline-title"><a href="yut-history.html" data-i18n="game_yut">Yut</a></h2>
-        <p class="history-timeline-desc" data-i18n="yut_history_intro">Yut Nori is a traditional Korean folk game with four sticks, played above all at the Lunar New Year.</p>
-        <a href="yut-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1892 (Germany); name 1928 (USA)</div>
-        <h2 class="history-timeline-title"><a href="sternhalma-history.html" data-i18n="game_sternhalma">Chinese Checkers</a></h2>
-        <p class="history-timeline-desc" data-i18n="sternhalma_history_intro">A star-board descendant of the older game Halma, marketed under an exotic name that has nothing to do with where it was actually invented.</p>
-        <a href="sternhalma-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1893 (Professor Hoffmann)</div>
-        <h2 class="history-timeline-title"><a href="matches-history.html" data-i18n="game_matches">Matchstick Puzzles</a></h2>
-        <p class="history-timeline-desc" data-i18n="mt_history_intro">Matches became an everyday thing in the 19th century and soon a puzzle material: Professor Hoffmann's book Puzzles Old and New (1893) already has a chapter of puzzles with matches.</p>
-        <a href="matches-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1896 (England)</div>
-        <h2 class="history-timeline-title"><a href="ludo-history.html" data-i18n="game_ludo">Ludo</a></h2>
-        <p class="history-timeline-desc" data-i18n="ludo_history_intro">A modern, mass-produced descendant of one of India's oldest board games.</p>
-        <a href="ludo-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1897</div>
-        <h2 class="history-timeline-title"><a href="linkpairs-history.html" data-i18n="game_linkpairs">Link the Pairs</a></h2>
-        <p class="history-timeline-desc" data-i18n="linkpairs_history_intro">Joining pairs with lines that may not cross is an old puzzle idea - Sam Loyd printed a form of it in 1897.</p>
-        <a href="linkpairs-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">traditional, undated</div>
-        <h2 class="history-timeline-title"><a href="schwimmen-history.html" data-i18n="game_schwimmen">Thirty-One</a></h2>
-        <p class="history-timeline-desc" data-i18n="schwimmen_history_intro">A quick pub and family game with many names, in which three cards and one suit decide everything.</p>
-        <a href="schwimmen-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">traditional, undated</div>
-        <h2 class="history-timeline-title"><a href="categories-history.html" data-i18n="game_categories">Categories</a></h2>
-        <p class="history-timeline-desc" data-i18n="categories_history_intro">A word game played with nothing but paper and pens, known under a different name in almost every country - and with an origin nobody wrote down.</p>
-        <a href="categories-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">traditional, undated</div>
-        <h2 class="history-timeline-title"><a href="maumau-history.html" data-i18n="game_maumau">Mau Mau</a></h2>
-        <p class="history-timeline-desc" data-i18n="maumau_history_intro">A card game for the whole family, played in countless house-rule versions - and like many folk games, nobody knows who invented it.</p>
-        <a href="maumau-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">exact date undocumented</div>
-        <h2 class="history-timeline-title"><a href="romme-history.html" data-i18n="game_romme">Rummy (Rommé)</a></h2>
-        <p class="history-timeline-desc" data-i18n="romme_history_intro">The rummy that Germany plays with two packs and jokers - one of the many games in which players collect sets and runs.</p>
-        <a href="romme-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">undocumented (school exercise books)</div>
-        <h2 class="history-timeline-title"><a href="tenpairs-history.html" data-i18n="game_tenpairs">Pairs to Ten</a></h2>
-        <p class="history-timeline-desc" data-i18n="tp_history_intro">A pen-and-paper puzzle from school exercise books; where it comes from is not documented.</p>
-        <a href="tenpairs-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1970s (role-playing games), own game</div>
-        <h2 class="history-timeline-title"><a href="adventurebook-history.html" data-i18n="game_adventurebook">Adventure Book</a></h2>
-        <p class="history-timeline-desc" data-i18n="ab_history_intro">A role-playing game for one, with dice, values and rooms to explore – a kind of game that goes back to the tabletop role-playing games and adventure books of the 1970s.</p>
-        <a href="adventurebook-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">around 2000 (worker placement), own game</div>
-        <h2 class="history-timeline-title"><a href="forestvillage-history.html" data-i18n="game_forestvillage">Forest Village</a></h2>
-        <p class="history-timeline-desc" data-i18n="fv_history_intro">A village-building game with worker placement and a growing row of cards – two ideas that became popular in board games around the year 2000.</p>
-        <a href="forestvillage-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1812/1815 (Grimms' tales), own game</div>
-        <h2 class="history-timeline-title"><a href="villains-history.html" data-i18n="game_villains">Fairy-Tale Villains</a></h2>
-        <p class="history-timeline-desc" data-i18n="vl_history_intro">A game in which everyone plays a villain from the Grimms' fairy tales – figures that have been in the Children's and Household Tales since 1812.</p>
-        <a href="villains-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1993 (first collectible card game), fixed decks</div>
-        <h2 class="history-timeline-title"><a href="cardduel-history.html" data-i18n="game_cardduel">Card Duel</a></h2>
-        <p class="history-timeline-desc" data-i18n="cd_history_intro">A card game in which two players fight with creatures and spells – a young kind of game that goes back to the 1990s.</p>
-        <a href="cardduel-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">undocumented (newspapers, children's magazines)</div>
-        <h2 class="history-timeline-title"><a href="differences-history.html" data-i18n="game_differences">Spot the Difference</a></h2>
-        <p class="history-timeline-desc" data-i18n="df_history_intro">A puzzle known from newspapers, children's magazines and puzzle books; when and where it first appeared is not reliably documented.</p>
-        <a href="differences-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">modern (puzzle books, school workbooks)</div>
-        <h2 class="history-timeline-title"><a href="rechengitter-history.html" data-i18n="game_rechengitter">Calculation Grid</a></h2>
-        <p class="history-timeline-desc" data-i18n="mc_history_intro">A number puzzle of calculations in rows and columns, related to the ancient magic square of the numbers 1 to 9.</p>
-        <a href="rechengitter-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">modern (school workbooks and thinking tests), own game</div>
-        <h2 class="history-timeline-title"><a href="oddone-history.html" data-i18n="game_oddone">Find the Misfit</a></h2>
-        <p class="history-timeline-desc" data-i18n="oddone_history_intro">Finding the one that does not fit is a classic exercise in school books and thinking tests - it trains sorting things by their features.</p>
-        <a href="oddone-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">modern (picture dice and collecting games), own game</div>
-        <h2 class="history-timeline-title"><a href="weidefreunde-history.html" data-i18n="game_weidefreunde">Pasture Friends</a></h2>
-        <p class="history-timeline-desc" data-i18n="weidefreunde_history_intro">Games with pictures instead of numbers and cards to collect are among the first games small children play - this one combines both.</p>
-        <a href="weidefreunde-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">modern (dice and picture games), own game</div>
-        <h2 class="history-timeline-title"><a href="zoowurf-history.html" data-i18n="game_zoowurf">Zoo Toss</a></h2>
-        <p class="history-timeline-desc" data-i18n="zoowurf_history_intro">Rolling dice and matching pictures are among the first games small children play - this one combines both with a set of zoo animals.</p>
-        <a href="zoowurf-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1938 (Yacht), own game</div>
-        <h2 class="history-timeline-title"><a href="pfotenwurf-history.html" data-i18n="game_pfotenwurf">Critter Roll</a></h2>
-        <p class="history-timeline-desc" data-i18n="pfotenwurf_history_intro">Rolling five dice up to three times and choosing where to score is an old dice game idea - here with animals instead of numbers.</p>
-        <a href="pfotenwurf-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">c. 18th century (silhouettes), own game</div>
-        <h2 class="history-timeline-title"><a href="shadowmatch-history.html" data-i18n="game_shadowmatch">Whose Shadow Is It?</a></h2>
-        <p class="history-timeline-desc" data-i18n="shadowmatch_history_intro">Shadows have been traced, cut out and played with for centuries - matching a shadow to its object is a small exercise in looking closely.</p>
-        <a href="shadowmatch-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">modern (school workbooks and intelligence tests), own game</div>
-        <h2 class="history-timeline-title"><a href="patternrow-history.html" data-i18n="game_patternrow">Continue the Pattern</a></h2>
-        <p class="history-timeline-desc" data-i18n="patternrow_history_intro">Rows of repeating signs are as old as pottery and weaving - and continuing them is a favourite task in school books and tests.</p>
-        <a href="patternrow-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1907 (Dudeney), named 1953 (Golomb)</div>
-        <h2 class="history-timeline-title"><a href="pentomino-history.html" data-i18n="game_pentomino">Pentomino Puzzle</a></h2>
-        <p class="history-timeline-desc" data-i18n="pt_history_intro">Twelve pieces of five squares each: a puzzle published by Henry Dudeney in 1907, named "pentominoes" by Solomon Golomb in 1953.</p>
-        <a href="pentomino-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">early 20th century (as Pelmanism)</div>
-        <h2 class="history-timeline-title"><a href="pairs-history.html" data-i18n="game_pairs">Pairs</a></h2>
-        <p class="history-timeline-desc" data-i18n="pairs_history_intro">A game that needs no rule book at all: turn over two cards and remember where everything was.</p>
-        <a href="pairs-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">early 20th century</div>
-        <h2 class="history-timeline-title"><a href="gomoku-history.html" data-i18n="game_gomoku">Gomoku (Five in a Row)</a></h2>
-        <p class="history-timeline-desc" data-i18n="gomoku_history_intro">A simple line-them-up game whose very simplicity forced competitive players to change its rules.</p>
-        <a href="gomoku-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">20th century (Middle East)</div>
-        <h2 class="history-timeline-title"><a href="trix-history.html" data-i18n="game_trix">Trix</a></h2>
-        <p class="history-timeline-desc" data-i18n="trix_history_intro">A modern classic of the coffee houses and family evenings of the Middle East, in which every player gets to rule a kingdom.</p>
-        <a href="trix-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1880</div>
-        <h2 class="history-timeline-title"><a href="slidepuzzle-history.html" data-i18n="game_slidepuzzle">Sliding Puzzle</a></h2>
-        <p class="history-timeline-desc" data-i18n="slidepuzzle_history_intro">A box of numbered tiles and one empty place: in 1880 the sliding puzzle was a craze in the United States.</p>
-        <a href="slidepuzzle-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1883</div>
-        <h2 class="history-timeline-title"><a href="hanoi-history.html" data-i18n="game_hanoi">Tower of Hanoi</a></h2>
-        <p class="history-timeline-desc" data-i18n="hanoi_history_intro">A puzzle from 1883 that came with an invented legend - and a neat rule for the fewest moves.</p>
-        <a href="hanoi-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
+      <li class="history-timeline-item" data-slug="zahlenbild" data-year="1854" data-kind="century" data-value="19">
         <div class="history-timeline-era">19th century</div>
-        <h2 class="history-timeline-title"><a href="zahlenbild-history.html" data-i18n="game_zahlenbild">Dot Picture</a></h2>
+        <h3 class="history-timeline-title"><a class="tl-link" href="zahlenbild-history.html" data-i18n="game_zahlenbild">Dot Picture</a></h3>
         <p class="history-timeline-desc" data-i18n="zb_history_intro">Joining numbered dots to make a picture is an old puzzle form from children's books and puzzle pages.</p>
-        <a href="zahlenbild-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1857 (Hamilton)</div>
-        <h2 class="history-timeline-title"><a href="zahlenfaden-history.html" data-i18n="game_zahlenfaden">Number Thread</a></h2>
-        <p class="history-timeline-desc" data-i18n="zf_history_intro">Paths through a grid are an old puzzle idea: one line, every square once, numbers as signposts.</p>
-        <a href="zahlenfaden-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
+      <li class="history-timeline-item" data-slug="slidepuzzle" data-year="1880" data-kind="year">
+        <div class="history-timeline-era">1880</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="slidepuzzle-history.html" data-i18n="game_slidepuzzle">Sliding Puzzle</a></h3>
+        <p class="history-timeline-desc" data-i18n="slidepuzzle_history_intro">A box of numbered tiles and one empty place: in 1880 the sliding puzzle was a craze in the United States.</p>
       </li>
-      <li class="history-timeline-item">
+      <li class="history-timeline-item" data-slug="dotsandboxes" data-year="1881" data-kind="decade" data-value="1880">
+        <div class="history-timeline-era">1880s</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="dotsandboxes-history.html" data-i18n="game_dotsandboxes">Dots and Boxes</a></h3>
+        <p class="history-timeline-desc" data-i18n="dotsandboxes_history_intro">A pencil-and-paper game more than a century old, and a genuine subject of serious mathematical study.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="reversi" data-year="1882" data-kind="decade" data-value="1880">
+        <div class="history-timeline-era">1880s</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="reversi-history.html" data-i18n="game_reversi">Reversi</a></h3>
+        <p class="history-timeline-desc" data-i18n="reversi_history_intro">A Victorian parlor game that came back almost a century later in Japan, under a new name and with a fixed start.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="hanoi" data-year="1883" data-kind="year">
+        <div class="history-timeline-era">1883</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="hanoi-history.html" data-i18n="game_hanoi">Tower of Hanoi</a></h3>
+        <p class="history-timeline-desc" data-i18n="hanoi_history_intro">A puzzle from 1883 that came with an invented legend - and a neat rule for the fewest moves.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="halma" data-year="1883" data-kind="year">
+        <div class="history-timeline-era">1883</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="halma-history.html" data-i18n="game_halma">Halma</a></h3>
+        <p class="history-timeline-desc" data-i18n="halma_history_intro">An American reworking of an older English game, popular for well over a century as a simple race that's easy to learn but still rewards careful planning.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="bridge" data-year="1886" data-kind="year">
+        <div class="history-timeline-era">1886</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="bridge-history.html" data-i18n="game_bridge">Bridge</a></h3>
+        <p class="history-timeline-desc" data-i18n="br_history_intro">Bridge comes from whist; the first known rules (&quot;Biritch, or Russian Whist&quot;) date from 1886, contract bridge from 1925.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="sternhalma" data-year="1892" data-kind="year">
+        <div class="history-timeline-era">1892</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="sternhalma-history.html" data-i18n="game_sternhalma">Chinese Checkers</a></h3>
+        <p class="history-timeline-desc" data-i18n="sternhalma_history_intro">A star-board descendant of the older game Halma, marketed under an exotic name that has nothing to do with where it was actually invented.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="matches" data-year="1893" data-kind="year">
+        <div class="history-timeline-era">1893</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="matches-history.html" data-i18n="game_matches">Matchstick Puzzles</a></h3>
+        <p class="history-timeline-desc" data-i18n="mt_history_intro">Matches became an everyday thing in the 19th century and soon a puzzle material: Professor Hoffmann's book Puzzles Old and New (1893) already has a chapter of puzzles with matches.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="ludo" data-year="1896" data-kind="year">
+        <div class="history-timeline-era">1896</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="ludo-history.html" data-i18n="game_ludo">Ludo</a></h3>
+        <p class="history-timeline-desc" data-i18n="ludo_history_intro">A modern, mass-produced descendant of one of India's oldest board games.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="linkpairs" data-year="1897" data-kind="year">
+        <div class="history-timeline-era">1897</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="linkpairs-history.html" data-i18n="game_linkpairs">Link the Pairs</a></h3>
+        <p class="history-timeline-desc" data-i18n="linkpairs_history_intro">Joining pairs with lines that may not cross is an old puzzle idea - Sam Loyd printed a form of it in 1897.</p>
+      </li>
+      </ol>
+      <h2 class="tl-epoch" id="tl-c20a" data-i18n="tl_epoch_c20a">1900 to 1969</h2>
+      <ol class="history-timeline">
+      <li class="history-timeline-item" data-slug="animalchess" data-year="1900" data-kind="about">
         <div class="history-timeline-era">c. 1900</div>
-        <h2 class="history-timeline-title"><a href="animalchess-history.html" data-i18n="game_animalchess">Animal Chess</a></h2>
+        <h3 class="history-timeline-title"><a class="tl-link" href="animalchess-history.html" data-i18n="game_animalchess">Animal Chess</a></h3>
         <p class="history-timeline-desc" data-i18n="animalchess_history_intro">A Chinese family game, Dou Shou Qi: eight animals, two rivers, and the race into the other den.</p>
-        <a href="animalchess-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1901 (Bouton)</div>
-        <h2 class="history-timeline-title"><a href="nim-history.html" data-i18n="game_nim">Nim</a></h2>
+      <li class="history-timeline-item" data-slug="nim" data-year="1901" data-kind="year">
+        <div class="history-timeline-era">1901</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="nim-history.html" data-i18n="game_nim">Nim</a></h3>
         <p class="history-timeline-desc" data-i18n="nim_history_intro">A game of taking stones that Charles L. Bouton named and solved in 1901.</p>
-        <a href="nim-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">20th century</div>
-        <h2 class="history-timeline-title"><a href="suchbild-history.html" data-i18n="game_suchbild">Hidden Odd Ones</a></h2>
-        <p class="history-timeline-desc" data-i18n="sb_history_intro">Finding the one thing that is different in a crowd is an old puzzle from children's pages and a well-known test of attention.</p>
-        <a href="suchbild-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
+      <li class="history-timeline-item" data-slug="pentomino" data-year="1907" data-kind="year">
+        <div class="history-timeline-era">1907</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="pentomino-history.html" data-i18n="game_pentomino">Pentomino Puzzle</a></h3>
+        <p class="history-timeline-desc" data-i18n="pt_history_intro">Twelve pieces of five squares each: a puzzle published by Henry Dudeney in 1907, named "pentominoes" by Solomon Golomb in 1953.</p>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">c. 1939 (Montevideo; date disputed)</div>
-        <h2 class="history-timeline-title"><a href="canasta-history.html" data-i18n="game_canasta">Canasta</a></h2>
-        <p class="history-timeline-desc" data-i18n="cn_history_intro">Canasta comes from Montevideo, Uruguay; it is usually dated to 1939, though some sources give a later year. It came to New York in 1949.</p>
-        <a href="canasta-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
+      <li class="history-timeline-item" data-slug="pairs" data-year="1910" data-kind="early" data-value="20">
+        <div class="history-timeline-era">early 20th century</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="pairs-history.html" data-i18n="game_pairs">Pairs</a></h3>
+        <p class="history-timeline-desc" data-i18n="pairs_history_intro">A game that needs no rule book at all: turn over two cards and remember where everything was.</p>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1942</div>
-        <h2 class="history-timeline-title"><a href="hex-history.html" data-i18n="game_hex">Hex</a></h2>
-        <p class="history-timeline-desc" data-i18n="hex_history_intro">A rare case of the same simple, elegant game being invented twice - according to the usual account independently - by two people who'd go on to become well known for entirely different reasons.</p>
-        <a href="hex-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
+      <li class="history-timeline-item" data-slug="gomoku" data-year="1911" data-kind="early" data-value="20">
+        <div class="history-timeline-era">early 20th century</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="gomoku-history.html" data-i18n="game_gomoku">Gomoku (Five in a Row)</a></h3>
+        <p class="history-timeline-desc" data-i18n="gomoku_history_intro">A simple line-them-up game whose very simplicity forced competitive players to change its rules.</p>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1945 (the principle), own game</div>
-        <h2 class="history-timeline-title"><a href="viererzug-history.html" data-i18n="game_viererzug">Four Moves</a></h2>
-        <p class="history-timeline-desc" data-i18n="viererzug_history_intro">Put a few stones down, then slide them: a small board game built on a very old pattern.</p>
-        <a href="viererzug-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">Children's paper game, own game</div>
-        <h2 class="history-timeline-title"><a href="zahlenschritt-history.html" data-i18n="game_zahlenschritt">Step Numbers</a></h2>
-        <p class="history-timeline-desc" data-i18n="zahlenschritt_history_intro">A paper game that children made up themselves: numbers, a pack of cards and neighbours.</p>
-        <a href="zahlenschritt-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1950 (as Cross Sums)</div>
-        <h2 class="history-timeline-title"><a href="kakuro-history.html" data-i18n="game_kakuro">Cross Sums</a></h2>
-        <p class="history-timeline-desc" data-i18n="kakuro_history_intro">Like Sudoku, Cross Sums started life in an American puzzle magazine under a different name, and only became a household word decades later on the other side of the Pacific.</p>
-        <a href="kakuro-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1956 (as Yahtzee)</div>
-        <h2 class="history-timeline-title"><a href="yatzy-history.html" data-i18n="game_yatzy">Yatzy</a></h2>
-        <p class="history-timeline-desc" data-i18n="yatzy_history_intro">A dice game whose scoring categories - pairs, three and four of a kind, a full house, a straight - read like a hand of poker, because that's exactly where they came from.</p>
-        <a href="yatzy-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1962 (Zebra puzzle)</div>
-        <h2 class="history-timeline-title"><a href="cake-history.html" data-i18n="game_cake">Who Took the Cake?</a></h2>
-        <p class="history-timeline-desc" data-i18n="cake_history_intro">Logic puzzles in which a small case is solved by reasoning alone are much older than computers.</p>
-        <a href="cake-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">Nikoli, exact date undocumented</div>
-        <h2 class="history-timeline-title"><a href="hashi-history.html" data-i18n="game_hashi">Hashiwokakero</a></h2>
-        <p class="history-timeline-desc" data-i18n="hashi_history_intro">A pure counting-and-connectivity puzzle from the same Japanese publisher that turned Sudoku into a global phenomenon, with a name and a flavor that both trace back to the idea of connecting things with bridges.</p>
-        <a href="hashi-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">exact date undocumented</div>
-        <h2 class="history-timeline-title"><a href="skyscrapers-history.html" data-i18n="game_skyscrapers">Skyscrapers</a></h2>
-        <p class="history-timeline-desc" data-i18n="skyscrapers_history_intro">Skyscrapers belongs to the same family of Latin-square puzzles Sudoku comes from, but adds a distinctive twist that gives it its name: a line-of-sight rule read in from just outside the grid.</p>
-        <a href="skyscrapers-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1967 (Milton Bradley edition)</div>
-        <h2 class="history-timeline-title"><a href="admiralsgrid-history.html" data-i18n="game_admiralsgrid">Admiral's Grid</a></h2>
-        <p class="history-timeline-desc" data-i18n="admiralsgrid_history_intro">A pencil-and-paper guessing game turned world-famous plastic-and-pegs classic - and, here, a generic version of it under a different name.</p>
-        <a href="admiralsgrid-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">before 1970</div>
-        <h2 class="history-timeline-title"><a href="bullsandcows-history.html" data-i18n="game_bullsandcows">Bulls and Cows</a></h2>
-        <p class="history-timeline-desc" data-i18n="bullsandcows_history_intro">A code-breaking game of pure logic, with no rival player to outwit, that began as a pencil-and-paper guessing game and went on to become a favorite subject for computer scientists studying how to search for a hidden answer efficiently.</p>
-        <a href="bullsandcows-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">before 1970 (the guessing game), own puzzle</div>
-        <h2 class="history-timeline-title"><a href="zahlenschloss-history.html" data-i18n="game_zahlenschloss">Lock Logic</a></h2>
-        <p class="history-timeline-desc" data-i18n="zahlenschloss_history_intro">From an old guessing game with numbers to a puzzle in which nothing is guessed.</p>
-        <a href="zahlenschloss-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1960s (pencil games on dot paper), own game</div>
-        <h2 class="history-timeline-title"><a href="wuerfelspur-history.html" data-i18n="game_wuerfelspur">Dice Drift</a></h2>
-        <p class="history-timeline-desc" data-i18n="wuerfelspur_history_intro">A pencil-and-paper race on a sheet of dots, where a die decides every step.</p>
-        <a href="wuerfelspur-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1974</div>
-        <h2 class="history-timeline-title"><a href="fourinarow-history.html" data-i18n="game_four_in_a_row">Four in a Row</a></h2>
-        <p class="history-timeline-desc" data-i18n="fourinarow_history_intro">A simple gravity-powered idea that turned into a worldwide classic.</p>
-        <a href="fourinarow-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1978</div>
-        <h2 class="history-timeline-title"><a href="freecell-history.html" data-i18n="game_freecell">Four Cells Patience</a></h2>
-        <p class="history-timeline-desc" data-i18n="freecell_history_intro">A century-old card game family whose most famous variant, unusually, is famous largely because of a very specific piece of 1990s software.</p>
-        <a href="freecell-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1978 (chases on points and lines), own game</div>
-        <h2 class="history-timeline-title"><a href="maeusekreis-history.html" data-i18n="game_maeusekreis">Mouse Ring</a></h2>
-        <p class="history-timeline-desc" data-i18n="maeusekreis_history_intro">A small chasing game on a circle, in the tradition of old hunt games and of a mathematical puzzle.</p>
-        <a href="maeusekreis-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1979</div>
-        <h2 class="history-timeline-title"><a href="sudoku-history.html" data-i18n="game_sudoku">Sudoku</a></h2>
-        <p class="history-timeline-desc" data-i18n="sudoku_history_intro">Unlike every other game in this collection, Sudoku has no ancient pedigree at all - the puzzle in its modern form only dates from 1979.</p>
-        <a href="sudoku-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1979 (as Number Place)</div>
-        <h2 class="history-timeline-title"><a href="animalsudoku-history.html" data-i18n="game_animalsudoku">Animal Sudoku</a></h2>
-        <p class="history-timeline-desc" data-i18n="animalsudoku_history_intro">Picture Sudoku on small grids is a children&#x27;s version of the number puzzle that became popular around the world in the mid-2000s.</p>
-        <a href="animalsudoku-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1981 (the pushing principle)</div>
-        <h2 class="history-timeline-title"><a href="cratepusher-history.html" data-i18n="game_cratepusher">Crate Pusher</a></h2>
-        <p class="history-timeline-desc" data-i18n="cratepusher_history_intro">A puzzle about pushing crates in a storeroom, and why it has a different name here.</p>
-        <a href="cratepusher-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1986</div>
-        <h2 class="history-timeline-title"><a href="mahjong-history.html" data-i18n="game_mahjong_solitaire">Mahjong Solitaire</a></h2>
-        <p class="history-timeline-desc" data-i18n="mahjong_history_intro">A single-player tile-matching game named after, and visually borrowing from, a completely different four-player game it has almost nothing else in common with.</p>
-        <a href="mahjong-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1987</div>
-        <h2 class="history-timeline-title"><a href="nonogram-history.html" data-i18n="game_nonograms">Nonograms</a></h2>
-        <p class="history-timeline-desc" data-i18n="nonogram_history_intro">A logic puzzle invented twice in Japan at about the same time, independently of each other - and named after one of its two inventors.</p>
-        <a href="nonogram-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">late 20th century</div>
-        <h2 class="history-timeline-title"><a href="marblepush-history.html" data-i18n="game_marblepush">Marble Brink</a></h2>
-        <p class="history-timeline-desc" data-i18n="marblepush_history_intro">A pushing game for two on a hexagonal board, in which the only way to capture is to shove the opponent's marbles over the edge.</p>
-        <a href="marblepush-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1988</div>
-        <h2 class="history-timeline-title"><a href="amazons-history.html" data-i18n="game_amazons">Amazons</a></h2>
-        <p class="history-timeline-desc" data-i18n="amazons_history_intro">The Game of the Amazons is a modern abstract strategy game about carving up territory by permanently blocking off the board, one square at a time.</p>
-        <a href="amazons-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1989</div>
-        <h2 class="history-timeline-title"><a href="minesweeper-history.html" data-i18n="game_minesweeper">Minesweeper</a></h2>
-        <p class="history-timeline-desc" data-i18n="minesweeper_history_intro">A puzzle whose defining rule - a completely safe first move - only became standard once computers, rather than a printed page, could generate a fresh board on demand.</p>
-        <a href="minesweeper-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1989 (Nikoli)</div>
-        <h2 class="history-timeline-title"><a href="slitherlink-history.html" data-i18n="game_slitherlink">Slitherlink</a></h2>
-        <p class="history-timeline-desc" data-i18n="slitherlink_history_intro">Unlike Cross Sums or Sudoku - both puzzles that started life elsewhere and only later passed through Japan - Slitherlink is a home-grown Nikoli invention from the start, with no earlier Western original to trace back to.</p>
-        <a href="slitherlink-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1990s (Japan)</div>
-        <h2 class="history-timeline-title"><a href="killersudoku-history.html" data-i18n="game_killersudoku">Killer Sudoku</a></h2>
-        <p class="history-timeline-desc" data-i18n="killersudoku_history_intro">Sudoku meets the sums of Cross Sums: a variant that trades given digits for arithmetic.</p>
-        <a href="killersudoku-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1995</div>
-        <h2 class="history-timeline-title"><a href="lightswitch-history.html" data-i18n="game_lightswitch">Light Switch</a></h2>
-        <p class="history-timeline-desc" data-i18n="lightswitch_history_intro">A 1990s handheld electronic puzzle that turned out to hide a genuinely elegant piece of mathematics underneath its simple button grid.</p>
-        <a href="lightswitch-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1997</div>
-        <h2 class="history-timeline-title"><a href="wallmaze-history.html" data-i18n="game_wall_maze">Wall Maze</a></h2>
-        <p class="history-timeline-desc" data-i18n="wallmaze_history_intro">Wall Maze is a modern abstract strategy game that turns a simple race across a grid into a genuine battle of tactics, just by adding a handful of walls.</p>
-        <a href="wallmaze-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">1998 (Windows)</div>
-        <h2 class="history-timeline-title"><a href="spidersolitaire-history.html" data-i18n="game_spidersolitaire">Spider Solitaire</a></h2>
+      <li class="history-timeline-item" data-slug="spidersolitaire" data-year="1920" data-kind="early" data-value="20">
+        <div class="history-timeline-era">early 20th century</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="spidersolitaire-history.html" data-i18n="game_spidersolitaire">Spider Solitaire</a></h3>
         <p class="history-timeline-desc" data-i18n="spidersolitaire_history_intro">A two-deck patience game with no exact birth certificate, like most of the family it belongs to - but one whose modern fame traces back to the very same company that made Klondike a household name.</p>
-        <a href="spidersolitaire-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">2001 (Japan)</div>
-        <h2 class="history-timeline-title"><a href="noneighbors-history.html" data-i18n="game_numberblocks">No Neighbors</a></h2>
+      <li class="history-timeline-item" data-slug="admiralsgrid" data-year="1930" data-kind="decade" data-value="1930">
+        <div class="history-timeline-era">1930s</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="admiralsgrid-history.html" data-i18n="game_admiralsgrid">Admiral's Grid</a></h3>
+        <p class="history-timeline-desc" data-i18n="admiralsgrid_history_intro">A pencil-and-paper guessing game turned world-famous plastic-and-pegs classic - and, here, a generic version of it under a different name.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="canasta" data-year="1939" data-kind="about">
+        <div class="history-timeline-era">c. 1939</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="canasta-history.html" data-i18n="game_canasta">Canasta</a></h3>
+        <p class="history-timeline-desc" data-i18n="cn_history_intro">Canasta comes from Montevideo, Uruguay; it is usually dated to 1939, though some sources give a later year. It came to New York in 1949.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="hex" data-year="1942" data-kind="year">
+        <div class="history-timeline-era">1942</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="hex-history.html" data-i18n="game_hex">Hex</a></h3>
+        <p class="history-timeline-desc" data-i18n="hex_history_intro">A rare case of the same simple, elegant game being invented twice - according to the usual account independently - by two people who'd go on to become well known for entirely different reasons.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="kakuro" data-year="1950" data-kind="year">
+        <div class="history-timeline-era">1950</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="kakuro-history.html" data-i18n="game_kakuro">Cross Sums</a></h3>
+        <p class="history-timeline-desc" data-i18n="kakuro_history_intro">Like Sudoku, Cross Sums started life in an American puzzle magazine under a different name, and only became a household word decades later on the other side of the Pacific.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="trix" data-year="1951" data-kind="century" data-value="20">
+        <div class="history-timeline-era">20th century</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="trix-history.html" data-i18n="game_trix">Trix</a></h3>
+        <p class="history-timeline-desc" data-i18n="trix_history_intro">A modern classic of the coffee houses and family evenings of the Middle East, in which every player gets to rule a kingdom.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="suchbild" data-year="1952" data-kind="century" data-value="20">
+        <div class="history-timeline-era">20th century</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="suchbild-history.html" data-i18n="game_suchbild">Hidden Odd Ones</a></h3>
+        <p class="history-timeline-desc" data-i18n="sb_history_intro">Finding the one thing that is different in a crowd is an old puzzle from children's pages and a well-known test of attention.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="yatzy" data-year="1956" data-kind="year">
+        <div class="history-timeline-era">1956</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="yatzy-history.html" data-i18n="game_yatzy">Yatzy</a></h3>
+        <p class="history-timeline-desc" data-i18n="yatzy_history_intro">A dice game whose scoring categories - pairs, three and four of a kind, a full house, a straight - read like a hand of poker, because that's exactly where they came from.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="bullsandcows" data-year="1969" data-kind="before" data-value="1970">
+        <div class="history-timeline-era">before 1970</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="bullsandcows-history.html" data-i18n="game_bullsandcows">Bulls and Cows</a></h3>
+        <p class="history-timeline-desc" data-i18n="bullsandcows_history_intro">A code-breaking game of pure logic, with no rival player to outwit, that began as a pencil-and-paper guessing game and went on to become a favorite subject for computer scientists studying how to search for a hidden answer efficiently.</p>
+      </li>
+      </ol>
+      <h2 class="tl-epoch" id="tl-c20b" data-i18n="tl_epoch_c20b">1970 to 1999</h2>
+      <ol class="history-timeline">
+      <li class="history-timeline-item" data-slug="fourinarow" data-year="1974" data-kind="year">
+        <div class="history-timeline-era">1974</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="fourinarow-history.html" data-i18n="game_four_in_a_row">Four in a Row</a></h3>
+        <p class="history-timeline-desc" data-i18n="fourinarow_history_intro">A simple gravity-powered idea that turned into a worldwide classic.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="freecell" data-year="1978" data-kind="year">
+        <div class="history-timeline-era">1978</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="freecell-history.html" data-i18n="game_freecell">Four Cells Patience</a></h3>
+        <p class="history-timeline-desc" data-i18n="freecell_history_intro">A century-old card game family whose most famous variant, unusually, is famous largely because of a very specific piece of 1990s software.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="sudoku" data-year="1979" data-kind="year">
+        <div class="history-timeline-era">1979</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="sudoku-history.html" data-i18n="game_sudoku">Sudoku</a></h3>
+        <p class="history-timeline-desc" data-i18n="sudoku_history_intro">Unlike every other game in this collection, Sudoku has no ancient pedigree at all - the puzzle in its modern form only dates from 1979.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="animalsudoku" data-year="1979" data-kind="year">
+        <div class="history-timeline-era">1979</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="animalsudoku-history.html" data-i18n="game_animalsudoku">Animal Sudoku</a></h3>
+        <p class="history-timeline-desc" data-i18n="animalsudoku_history_intro">Picture Sudoku on small grids is a children&#x27;s version of the number puzzle that became popular around the world in the mid-2000s.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="cratepusher" data-year="1981" data-kind="year">
+        <div class="history-timeline-era">1981</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="cratepusher-history.html" data-i18n="game_cratepusher">Crate Pusher</a></h3>
+        <p class="history-timeline-desc" data-i18n="cratepusher_history_intro">A puzzle about pushing crates in a storeroom, and why it has a different name here.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="mahjong" data-year="1981" data-kind="year">
+        <div class="history-timeline-era">1981</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="mahjong-history.html" data-i18n="game_mahjong_solitaire">Mahjong Solitaire</a></h3>
+        <p class="history-timeline-desc" data-i18n="mahjong_history_intro">A single-player tile-matching game named after, and visually borrowing from, a completely different four-player game it has almost nothing else in common with.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="nonogram" data-year="1987" data-kind="year">
+        <div class="history-timeline-era">1987</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="nonogram-history.html" data-i18n="game_nonograms">Nonograms</a></h3>
+        <p class="history-timeline-desc" data-i18n="nonogram_history_intro">A logic puzzle invented twice in Japan at about the same time, independently of each other - and named after one of its two inventors.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="amazons" data-year="1988" data-kind="year">
+        <div class="history-timeline-era">1988</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="amazons-history.html" data-i18n="game_amazons">Amazons</a></h3>
+        <p class="history-timeline-desc" data-i18n="amazons_history_intro">The Game of the Amazons is a modern abstract strategy game about carving up territory by permanently blocking off the board, one square at a time.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="slitherlink" data-year="1989" data-kind="year">
+        <div class="history-timeline-era">1989</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="slitherlink-history.html" data-i18n="game_slitherlink">Slitherlink</a></h3>
+        <p class="history-timeline-desc" data-i18n="slitherlink_history_intro">Unlike Cross Sums or Sudoku - both puzzles that started life elsewhere and only later passed through Japan - Slitherlink is a home-grown Nikoli invention from the start, with no earlier Western original to trace back to.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="minesweeper" data-year="1990" data-kind="year">
+        <div class="history-timeline-era">1990</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="minesweeper-history.html" data-i18n="game_minesweeper">Minesweeper</a></h3>
+        <p class="history-timeline-desc" data-i18n="minesweeper_history_intro">A puzzle whose defining rule - a completely safe first move - only became standard once computers, rather than a printed page, could generate a fresh board on demand.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="killersudoku" data-year="1991" data-kind="decade" data-value="1990">
+        <div class="history-timeline-era">1990s</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="killersudoku-history.html" data-i18n="game_killersudoku">Killer Sudoku</a></h3>
+        <p class="history-timeline-desc" data-i18n="killersudoku_history_intro">Sudoku meets the sums of Cross Sums: a variant that trades given digits for arithmetic.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="lightswitch" data-year="1995" data-kind="year">
+        <div class="history-timeline-era">1995</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="lightswitch-history.html" data-i18n="game_lightswitch">Light Switch</a></h3>
+        <p class="history-timeline-desc" data-i18n="lightswitch_history_intro">A 1990s handheld electronic puzzle that turned out to hide a genuinely elegant piece of mathematics underneath its simple button grid.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="wallmaze" data-year="1997" data-kind="late" data-value="20">
+        <div class="history-timeline-era">late 20th century</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="wallmaze-history.html" data-i18n="game_wall_maze">Wall Maze</a></h3>
+        <p class="history-timeline-desc" data-i18n="wallmaze_history_intro">Wall Maze is a modern abstract strategy game that turns a simple race across a grid into a genuine battle of tactics, just by adding a handful of walls.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="marblepush" data-year="1999" data-kind="late" data-value="20">
+        <div class="history-timeline-era">late 20th century</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="marblepush-history.html" data-i18n="game_marblepush">Marble Brink</a></h3>
+        <p class="history-timeline-desc" data-i18n="marblepush_history_intro">A pushing game for two on a hexagonal board, in which the only way to capture is to shove the opponent's marbles over the edge.</p>
+      </li>
+      </ol>
+      <h2 class="tl-epoch" id="tl-now" data-i18n="tl_epoch_now">Since 2000</h2>
+      <ol class="history-timeline">
+      <li class="history-timeline-item" data-slug="noneighbors" data-year="2001" data-kind="year">
+        <div class="history-timeline-era">2001</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="noneighbors-history.html" data-i18n="game_numberblocks">No Neighbors</a></h3>
         <p class="history-timeline-desc" data-i18n="numberblocks_history_intro">A modern logic puzzle from Japan with one simple twist: equal digits keep their distance.</p>
-        <a href="noneighbors-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
+      <li class="history-timeline-item" data-slug="catplaces" data-year="2003" data-kind="year">
         <div class="history-timeline-era">2003</div>
-        <h2 class="history-timeline-title"><a href="catplaces-history.html" data-i18n="game_catplaces">Cat Places</a></h2>
+        <h3 class="history-timeline-title"><a class="tl-link" href="catplaces-history.html" data-i18n="game_catplaces">Cat Places</a></h3>
         <p class="history-timeline-desc" data-i18n="kz_history_intro">The rules come from a logic puzzle devised in 2003 for the World Puzzle Championship in the Netherlands; here sleeping cats take the place of stars.</p>
-        <a href="catplaces-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">c. 2004 (Japan)</div>
-        <h2 class="history-timeline-title"><a href="calcudoku-history.html" data-i18n="game_calcudoku">Calcudoku</a></h2>
+      <li class="history-timeline-item" data-slug="calcudoku" data-year="2004" data-kind="about">
+        <div class="history-timeline-era">c. 2004</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="calcudoku-history.html" data-i18n="game_calcudoku">Calcudoku</a></h3>
         <p class="history-timeline-desc" data-i18n="calcudoku_history_intro">A young puzzle with old roots: arithmetic cages laid over a Latin square, first devised as a classroom exercise.</p>
-        <a href="calcudoku-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">mid-2000s (outside Japan)</div>
-        <h2 class="history-timeline-title"><a href="futoshiki-history.html" data-i18n="game_futoshiki">Futoshiki</a></h2>
+      <li class="history-timeline-item" data-slug="futoshiki" data-year="2005" data-kind="decade" data-value="2000">
+        <div class="history-timeline-era">2000s</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="futoshiki-history.html" data-i18n="game_futoshiki">Futoshiki</a></h3>
         <p class="history-timeline-desc" data-i18n="futoshiki_history_intro">A Japanese number puzzle whose name simply means inequality: a Latin square with small signs between the cells.</p>
-        <a href="futoshiki-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">2012 (Windows 8)</div>
-        <h2 class="history-timeline-title"><a href="pyramidsolitaire-history.html" data-i18n="game_pyramidsolitaire">Pyramid Solitaire</a></h2>
-        <p class="history-timeline-desc" data-i18n="pyramidsolitaire_history_intro">A patience game built around a completely different mechanic from Klondike, Four Cells Patience, or Spider: instead of building sequences, you clear the board by pairing cards that add up to 13.</p>
-        <a href="pyramidsolitaire-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
+      <li class="history-timeline-item" data-slug="zahlenfaden" data-year="2006" data-kind="decade" data-value="2000">
+        <div class="history-timeline-era">2000s</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="zahlenfaden-history.html" data-i18n="game_zahlenfaden">Number Thread</a></h3>
+        <p class="history-timeline-desc" data-i18n="zf_history_intro">Paths through a grid are an old puzzle idea: one line, every square once, numbers as signposts.</p>
       </li>
-      <li class="history-timeline-item">
+      <li class="history-timeline-item" data-slug="twenty48" data-year="2014" data-kind="year">
         <div class="history-timeline-era">2014</div>
-        <h2 class="history-timeline-title"><a href="cardtactics-history.html" data-i18n="game_card_tactics">Card Tactics</a></h2>
-        <p class="history-timeline-desc" data-i18n="cardtactics_history_intro">A race across the board in which open move cards, not the pieces, decide how a stone may move.</p>
-        <a href="cardtactics-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">2014</div>
-        <h2 class="history-timeline-title"><a href="twenty48-history.html" data-i18n="game_2048">2048</a></h2>
+        <h3 class="history-timeline-title"><a class="tl-link" href="twenty48-history.html" data-i18n="game_2048">2048</a></h3>
         <p class="history-timeline-desc" data-i18n="twenty48_history_intro">A game built almost entirely out of other games' ideas, made in a weekend, and cloned by more people than perhaps any browser game before it.</p>
-        <a href="twenty48-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">PaperGames 2026</div>
-        <h2 class="history-timeline-title"><a href="blockers-history.html" data-i18n="game_blockers">Blocked Path</a></h2>
+      </ol>
+      <h2 class="tl-epoch" id="tl-unknown" data-i18n="tl_epoch_unknown">Age unknown</h2>
+      <ol class="history-timeline">
+      <li class="history-timeline-item" data-slug="baghchal" data-year="0" data-kind="unknown">
+        <div class="history-timeline-era">Age unknown</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="baghchal-history.html" data-i18n="game_baghchal">Bagh-Chal</a></h3>
+        <p class="history-timeline-desc" data-i18n="baghchal_history_intro">Nepal's most iconic traditional board game: tigers hunting goats across a lattice of lines, with roots far older than any written record of the rules.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="surakarta" data-year="0" data-kind="unknown">
+        <div class="history-timeline-era">Age unknown</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="surakarta-history.html" data-i18n="game_surakarta">Surakarta</a></h3>
+        <p class="history-timeline-desc" data-i18n="surakarta_history_intro">A traditional Indonesian board game named after the very city on Java where it is believed to have originated.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="konane" data-year="0" data-kind="unknown">
+        <div class="history-timeline-era">Age unknown</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="konane-history.html" data-i18n="game_konane">Konane</a></h3>
+        <p class="history-timeline-desc" data-i18n="konane_history_intro">A traditional Native Hawaiian game of stones and strategy, carved directly into the land it was played on.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="yut" data-year="0" data-kind="unknown">
+        <div class="history-timeline-era">Age unknown</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="yut-history.html" data-i18n="game_yut">Yut</a></h3>
+        <p class="history-timeline-desc" data-i18n="yut_history_intro">Yut Nori is a traditional Korean folk game with four sticks, played above all at the Lunar New Year.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="snakesladders" data-year="0" data-kind="unknown">
+        <div class="history-timeline-era">Age unknown</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="snakesladders-history.html" data-i18n="game_snakesladders">Snakes and Ladders</a></h3>
+        <p class="history-timeline-desc" data-i18n="sl_history_intro">Snakes and Ladders comes from a family of Indian dice board games and reached England in the 1890s.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="klappenkasten" data-year="0" data-kind="unknown">
+        <div class="history-timeline-era">Age unknown</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="klappenkasten-history.html" data-i18n="game_klappenkasten">Klappenkasten</a></h3>
+        <p class="history-timeline-desc" data-i18n="kk_history_intro">A traditional dice game with a row of numbered flaps, played in pubs and on ships - where and when exactly it began is not certain.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="steckwuerfeln" data-year="0" data-kind="unknown">
+        <div class="history-timeline-era">Age unknown</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="steckwuerfeln-history.html" data-i18n="game_steckwuerfeln">Steckwürfeln</a></h3>
+        <p class="history-timeline-desc" data-i18n="sw_history_intro">A small traditional dice game on a board with numbered holes and pegs - simple, old and still sold as a wooden pocket game.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="schwimmen" data-year="0" data-kind="unknown">
+        <div class="history-timeline-era">Age unknown</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="schwimmen-history.html" data-i18n="game_schwimmen">Thirty-One</a></h3>
+        <p class="history-timeline-desc" data-i18n="schwimmen_history_intro">A quick pub and family game with many names, in which three cards and one suit decide everything.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="maumau" data-year="0" data-kind="unknown">
+        <div class="history-timeline-era">Age unknown</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="maumau-history.html" data-i18n="game_maumau">Mau Mau</a></h3>
+        <p class="history-timeline-desc" data-i18n="maumau_history_intro">A card game for the whole family, played in countless house-rule versions - and like many folk games, nobody knows who invented it.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="romme" data-year="0" data-kind="unknown">
+        <div class="history-timeline-era">Age unknown</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="romme-history.html" data-i18n="game_romme">Rummy (Rommé)</a></h3>
+        <p class="history-timeline-desc" data-i18n="romme_history_intro">The rummy that Germany plays with two packs and jokers - one of the many games in which players collect sets and runs.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="pyramidsolitaire" data-year="0" data-kind="unknown">
+        <div class="history-timeline-era">Age unknown</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="pyramidsolitaire-history.html" data-i18n="game_pyramidsolitaire">Pyramid Solitaire</a></h3>
+        <p class="history-timeline-desc" data-i18n="pyramidsolitaire_history_intro">A patience game built around a completely different mechanic from Klondike, Four Cells Patience, or Spider: instead of building sequences, you clear the board by pairing cards that add up to 13.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="categories" data-year="0" data-kind="unknown">
+        <div class="history-timeline-era">Age unknown</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="categories-history.html" data-i18n="game_categories">Categories</a></h3>
+        <p class="history-timeline-desc" data-i18n="categories_history_intro">A word game played with nothing but paper and pens, known under a different name in almost every country - and with an origin nobody wrote down.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="tenpairs" data-year="0" data-kind="unknown">
+        <div class="history-timeline-era">Age unknown</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="tenpairs-history.html" data-i18n="game_tenpairs">Pairs to Ten</a></h3>
+        <p class="history-timeline-desc" data-i18n="tp_history_intro">A pen-and-paper puzzle from school exercise books; where it comes from is not documented.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="differences" data-year="0" data-kind="unknown">
+        <div class="history-timeline-era">Age unknown</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="differences-history.html" data-i18n="game_differences">Spot the Difference</a></h3>
+        <p class="history-timeline-desc" data-i18n="df_history_intro">A puzzle known from newspapers, children's magazines and puzzle books; when and where it first appeared is not reliably documented.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="rechengitter" data-year="0" data-kind="unknown">
+        <div class="history-timeline-era">Age unknown</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="rechengitter-history.html" data-i18n="game_rechengitter">Calculation Grid</a></h3>
+        <p class="history-timeline-desc" data-i18n="mc_history_intro">A number puzzle of calculations in rows and columns, related to the ancient magic square of the numbers 1 to 9.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="hashi" data-year="0" data-kind="unknown">
+        <div class="history-timeline-era">Age unknown</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="hashi-history.html" data-i18n="game_hashi">Hashiwokakero</a></h3>
+        <p class="history-timeline-desc" data-i18n="hashi_history_intro">A pure counting-and-connectivity puzzle from the same Japanese publisher that turned Sudoku into a global phenomenon, with a name and a flavor that both trace back to the idea of connecting things with bridges.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="skyscrapers" data-year="0" data-kind="unknown">
+        <div class="history-timeline-era">Age unknown</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="skyscrapers-history.html" data-i18n="game_skyscrapers">Skyscrapers</a></h3>
+        <p class="history-timeline-desc" data-i18n="skyscrapers_history_intro">Skyscrapers belongs to the same family of Latin-square puzzles Sudoku comes from, but adds a distinctive twist that gives it its name: a line-of-sight rule read in from just outside the grid.</p>
+      </li>
+      <li class="history-timeline-item" data-slug="shapesort" data-year="0" data-kind="unknown">
+        <div class="history-timeline-era">Age unknown</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="shapesort-history.html" data-i18n="game_shapesort">Shape Sort</a></h3>
+        <p class="history-timeline-desc" data-i18n="shapesort_history_intro">Moving pieces between holders by fixed rules is an old idea in puzzles - the Tower of Hanoi did it in 1883.</p>
+      </li>
+      </ol>
+      <h2 class="tl-epoch" id="tl-own" data-i18n="tl_epoch_own">PaperGames' own games</h2>
+      <ol class="history-timeline">
+      <li class="history-timeline-item" data-slug="dreitafeln" data-year="2026" data-kind="own" data-value="row">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="dreitafeln-history.html" data-i18n="game_dreitafeln">Three Grids</a></h3>
+        <p class="history-timeline-desc" data-i18n="dreitafeln_history_intro">The old three-in-a-row game on three boards, with number cards that decide where you may play.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_row">the old three-in-a-row games</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="kleeberg" data-year="2026" data-kind="own" data-value="row">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="kleeberg-history.html" data-i18n="game_kleeberg">Kleeberg</a></h3>
+        <p class="history-timeline-desc" data-i18n="kb_history_intro">Kleeberg is a new game with its own rules; it builds on the old idea of getting three in a row.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_row">the old three-in-a-row games</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="viererzug" data-year="2026" data-kind="own" data-value="morris">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="viererzug-history.html" data-i18n="game_viererzug">Four Moves</a></h3>
+        <p class="history-timeline-desc" data-i18n="viererzug_history_intro">Put a few stones down, then slide them: a small board game built on a very old pattern.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_morris">place-then-move games such as Three Men's Morris</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="sternjagd" data-year="2026" data-kind="own" data-value="dicechase">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="sternjagd-history.html" data-i18n="game_sternjagd">Sternjagd</a></h3>
+        <p class="history-timeline-desc" data-i18n="sj_history_intro">Chase games with a die are traditional in many cultures; this version has its own board with arrows.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_dicechase">traditional dice race games</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="arrowludo" data-year="2026" data-kind="own" data-value="ludo">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="arrowludo-history.html" data-i18n="game_arrowludo">Arrow Ludo</a></h3>
+        <p class="history-timeline-desc" data-i18n="arrowludo_history_intro">Ludo with a shortcut across the middle, built on the old race game Pachisi.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_ludo">Pachisi and Ludo</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="blockers" data-year="2026" data-kind="own" data-value="dicechase">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="blockers-history.html" data-i18n="game_blockers">Blocked Path</a></h3>
         <p class="history-timeline-desc" data-i18n="bl_history_intro">Blocked Path is a race game at PaperGames; it takes up old elements of dice race games such as sending tokens home and blocking the way.</p>
-        <a href="blockers-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_dicechase">traditional dice race games</span></p>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">PaperGames 2026</div>
-        <h2 class="history-timeline-title"><a href="teufelsieben-history.html" data-i18n="game_teufelsieben">Devilish Seven</a></h2>
+      <li class="history-timeline-item" data-slug="cardtactics" data-year="2026" data-kind="own" data-value="halma">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="cardtactics-history.html" data-i18n="game_card_tactics">Card Tactics</a></h3>
+        <p class="history-timeline-desc" data-i18n="cardtactics_history_intro">A race across the board in which open move cards, not the pieces, decide how a stone may move.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_halma">Halma (1883)</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="maeusekreis" data-year="2026" data-kind="own" data-value="foxandgeese">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="maeusekreis-history.html" data-i18n="game_maeusekreis">Mouse Ring</a></h3>
+        <p class="history-timeline-desc" data-i18n="maeusekreis_history_intro">A small chasing game on a circle, in the tradition of old hunt games and of a mathematical puzzle.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_foxandgeese">Fox and Geese</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="linienwaechter" data-year="2026" data-kind="own" data-value="queens">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="linienwaechter-history.html" data-i18n="game_linienwaechter">Line Guards</a></h3>
+        <p class="history-timeline-desc" data-i18n="linienwaechter_history_intro">The old eight queens puzzle from the chessboard, with areas added.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_queens">the eight queens puzzle (1848)</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="rings" data-year="2026" data-kind="own" data-value="alberti">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="rings-history.html" data-i18n="game_rings">Turn the Rings</a></h3>
+        <p class="history-timeline-desc" data-i18n="rg_history_intro">Rings with signs that are turned against each other are old: Leon Battista Alberti described a cipher disk of two turning rings in 1467. The puzzle here is made for PaperGames.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_alberti">Alberti's cipher disk (1467)</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="loosen" data-year="2026" data-kind="own" data-value="chineserings">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="loosen-history.html" data-i18n="game_loosen">Loosen the Rings</a></h3>
+        <p class="history-timeline-desc" data-i18n="lr_history_intro">Ring puzzles are old - the Chinese rings were described around 1500; this flat version with gaps is new.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_chineserings">the Chinese rings (around 1500)</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="glidelanes" data-year="2026" data-kind="own" data-value="slidepuzzle">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="glidelanes-history.html" data-i18n="game_glidelanes">Glide Lanes</a></h3>
+        <p class="history-timeline-desc" data-i18n="aw_history_intro">Pieces that may slide only one way are relatives of the sliding puzzles that became a craze in 1880; the version with arrows is a young puzzle.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_slidepuzzle">the 15 puzzle (1880)</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="cake" data-year="2026" data-kind="own" data-value="zebra">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="cake-history.html" data-i18n="game_cake">Who Took the Cake?</a></h3>
+        <p class="history-timeline-desc" data-i18n="cake_history_intro">Logic puzzles in which a small case is solved by reasoning alone are much older than computers.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_zebra">the zebra puzzle (1962)</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="zahlenschloss" data-year="2026" data-kind="own" data-value="bullsandcows">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="zahlenschloss-history.html" data-i18n="game_zahlenschloss">Lock Logic</a></h3>
+        <p class="history-timeline-desc" data-i18n="zahlenschloss_history_intro">From an old guessing game with numbers to a puzzle in which nothing is guessed.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_bullsandcows">Bulls and Cows</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="wuerfelspur" data-year="2026" data-kind="own" data-value="dots">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="wuerfelspur-history.html" data-i18n="game_wuerfelspur">Dice Drift</a></h3>
+        <p class="history-timeline-desc" data-i18n="wuerfelspur_history_intro">A pencil-and-paper race on a sheet of dots, where a die decides every step.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_dots">pencil games on dot paper (1960s)</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="zahlenschritt" data-year="2026" data-kind="own" data-value="paper">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="zahlenschritt-history.html" data-i18n="game_zahlenschritt">Step Numbers</a></h3>
+        <p class="history-timeline-desc" data-i18n="zahlenschritt_history_intro">A paper game that children made up themselves: numbers, a pack of cards and neighbours.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_paper">a children's paper game</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="shadowmatch" data-year="2026" data-kind="own" data-value="silhouettes">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="shadowmatch-history.html" data-i18n="game_shadowmatch">Whose Shadow Is It?</a></h3>
+        <p class="history-timeline-desc" data-i18n="shadowmatch_history_intro">Shadows have been traced, cut out and played with for centuries - matching a shadow to its object is a small exercise in looking closely.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_silhouettes">silhouettes (18th century)</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="patternrow" data-year="2026" data-kind="own" data-value="matrices">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="patternrow-history.html" data-i18n="game_patternrow">Continue the Pattern</a></h3>
+        <p class="history-timeline-desc" data-i18n="patternrow_history_intro">Rows of repeating signs are as old as pottery and weaving - and continuing them is a favourite task in school books and tests.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_matrices">pattern tests (1930s)</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="oddone" data-year="2026" data-kind="own" data-value="tests">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="oddone-history.html" data-i18n="game_oddone">Find the Misfit</a></h3>
+        <p class="history-timeline-desc" data-i18n="oddone_history_intro">Finding the one that does not fit is a classic exercise in school books and thinking tests - it trains sorting things by their features.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_tests">school workbooks and thinking tests</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="weidefreunde" data-year="2026" data-kind="own" data-value="dicepictures">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="weidefreunde-history.html" data-i18n="game_weidefreunde">Pasture Friends</a></h3>
+        <p class="history-timeline-desc" data-i18n="weidefreunde_history_intro">Games with pictures instead of numbers and cards to collect are among the first games small children play - this one combines both.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_dicepictures">picture dice and collecting games</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="zoowurf" data-year="2026" data-kind="own" data-value="dicepictures">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="zoowurf-history.html" data-i18n="game_zoowurf">Zoo Toss</a></h3>
+        <p class="history-timeline-desc" data-i18n="zoowurf_history_intro">Rolling dice and matching pictures are among the first games small children play - this one combines both with a set of zoo animals.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_dicepictures">picture dice and collecting games</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="pfotenwurf" data-year="2026" data-kind="own" data-value="yacht">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="pfotenwurf-history.html" data-i18n="game_pfotenwurf">Critter Roll</a></h3>
+        <p class="history-timeline-desc" data-i18n="pfotenwurf_history_intro">Rolling five dice up to three times and choosing where to score is an old dice game idea - here with animals instead of numbers.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_yacht">Yacht (1938)</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="teufelsieben" data-year="2026" data-kind="own" data-value="risk">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="teufelsieben-history.html" data-i18n="game_teufelsieben">Devilish Seven</a></h3>
         <p class="history-timeline-desc" data-i18n="ts_history_intro">Go on or stop? Devilish Seven is a push-your-luck card game made for PaperGames.</p>
-        <a href="teufelsieben-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_risk">card games where you decide when to stop</span></p>
       </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">PaperGames 2026</div>
-        <h2 class="history-timeline-title"><a href="advent-history.html" data-i18n="game_advent">Puzzle Advent Calendar</a></h2>
-        <p class="history-timeline-desc" data-i18n="adv_history_intro">Counting the days to Christmas: from chalk lines on a door to printed calendars with small doors - and here one small puzzle a day.</p>
-        <a href="advent-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
-      </li>
-      <li class="history-timeline-item">
-        <div class="history-timeline-era">PaperGames 2026</div>
-        <h2 class="history-timeline-title"><a href="gipfelwurf-history.html" data-i18n="game_gipfelwurf">Ridge Roll</a></h2>
+      <li class="history-timeline-item" data-slug="gipfelwurf" data-year="2026" data-kind="own" data-value="pig">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="gipfelwurf-history.html" data-i18n="game_gipfelwurf">Ridge Roll</a></h3>
         <p class="history-timeline-desc" data-i18n="gw_history_intro">Roll on or make camp? Ridge Roll is a push-your-luck dice game made for PaperGames, in the old family of dice games in which one more roll can cost everything.</p>
-        <a href="gipfelwurf-history.html" class="history-timeline-link" data-i18n="history_read_more">Full history &rarr;</a>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_pig">the dice game Pig (1945)</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="adventurebook" data-year="2026" data-kind="own" data-value="roleplay">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="adventurebook-history.html" data-i18n="game_adventurebook">Adventure Book</a></h3>
+        <p class="history-timeline-desc" data-i18n="ab_history_intro">A role-playing game for one, with dice, values and rooms to explore – a kind of game that goes back to the tabletop role-playing games and adventure books of the 1970s.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_roleplay">role-playing games (1970s)</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="forestvillage" data-year="2026" data-kind="own" data-value="workers">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="forestvillage-history.html" data-i18n="game_forestvillage">Forest Village</a></h3>
+        <p class="history-timeline-desc" data-i18n="fv_history_intro">A village-building game with worker placement and a growing row of cards – two ideas that became popular in board games around the year 2000.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_workers">worker placement games (around 2000)</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="villains" data-year="2026" data-kind="own" data-value="grimm">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="villains-history.html" data-i18n="game_villains">Fairy-Tale Villains</a></h3>
+        <p class="history-timeline-desc" data-i18n="vl_history_intro">A game in which everyone plays a villain from the Grimms' fairy tales – figures that have been in the Children's and Household Tales since 1812.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_grimm">the Grimms' fairy tales (1812/1815)</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="cardduel" data-year="2026" data-kind="own" data-value="collectible">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="cardduel-history.html" data-i18n="game_cardduel">Card Duel</a></h3>
+        <p class="history-timeline-desc" data-i18n="cd_history_intro">A card game in which two players fight with creatures and spells – a young kind of game that goes back to the 1990s.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_collectible">collectible card games (from 1993)</span></p>
+      </li>
+      <li class="history-timeline-item" data-slug="advent" data-year="2026" data-kind="own" data-value="calendar">
+        <div class="history-timeline-era">PaperGames, 2026</div>
+        <h3 class="history-timeline-title"><a class="tl-link" href="advent-history.html" data-i18n="game_advent">Puzzle Advent Calendar</a></h3>
+        <p class="history-timeline-desc" data-i18n="adv_history_intro">Counting the days to Christmas: from chalk lines on a door to printed calendars with small doors - and here one small puzzle a day.</p>
+        <p class="tl-from"><span data-i18n="tl_from">Grew from:</span> <span data-i18n="tl_pre_calendar">the Advent calendar (19th century)</span></p>
       </li>
       </ol>
 
@@ -852,6 +800,9 @@
 <script src="offline-status.js"></script>
 <script src="density.js"></script>
 <script src="settings-menu.js"></script>
+<script src="games-catalog.js"></script>
+<script src="timeline-data.js"></script>
+<script src="history-timeline.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
 </body>

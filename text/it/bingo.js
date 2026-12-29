@@ -8,6 +8,7 @@ Object.assign(STRINGS.it, {
     bingo_rules_play: 'Scegli tipo e dimensione della scheda, modalità e schema. Premi Estrai per mostrare un elemento e segna le caselle. In due, passate il dispositivo e usate Scheda successiva. Solo chiamata non mostra schede: stampale prima.',
     bingo_rules_check: 'Premi Bingo! quando vuoi. Uno schema completo vince. Altrimenti sono indicate le caselle segnate ma non estratte, senza penalità.',
     bingo_history_title: 'La storia del bingo',
-    bingo_history_intro: 'Il bingo nacque da estrazioni di numeri e lotterie europee. Nei secoli XIX e XX si diffusero versioni con schede e numeri segnati. In seguito, le schede illustrate resero questa semplice idea accessibile anche ai bambini piccoli.'
+    bingo_history_intro: 'Il bingo nacque da estrazioni di numeri e lotterie europee. Nei secoli XIX e XX si diffusero versioni con schede e numeri segnati. In seguito, le schede illustrate resero questa semplice idea accessibile anche ai bambini piccoli.',
+    bingo_history_origin: "Secondo il racconto più diffuso, una lotteria di Stato nell'Italia del XVI secolo portò alla tombola da tavolo; il nome Bingo si affermò negli Stati Uniti negli anni 1920.",
 });
 I18n.markTextLoaded("it");

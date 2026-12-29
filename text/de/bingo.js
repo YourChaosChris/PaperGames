@@ -8,6 +8,7 @@ Object.assign(STRINGS.de, {
     bingo_rules_play: 'Starte ein Spiel und wähle Zahlen- oder Bildkarten, Größe, Modus und Gewinnmuster. Mit „Nächste Ziehung“ erscheint ein Element. Markiere passende Felder selbst. Beim Spiel zu zweit wird das Gerät weitergereicht; „Nächste Karte“ zeigt die aktive Karte. Im Ausrufer-Modus gibt es keine Karten auf dem Bildschirm; drucke sie vorher aus.',
     bingo_rules_check: 'Drücke jederzeit „Bingo!“. Ein vollständiges Muster gewinnt. Sonst werden nicht gezogene Markierungen umrandet. Es gibt keine Strafe.',
     bingo_history_title: 'Die Geschichte von Bingo',
-    bingo_history_intro: 'Bingo entwickelte sich aus Zahlenziehungen und Lotteriespielen in Europa. Im 19. und 20. Jahrhundert verbreiteten sich Varianten mit Karten und markierten Zahlen. Bilderkarten machten dieselbe einfache Ruf-und-Markier-Idee später auch für kleine Kinder zugänglich.'
+    bingo_history_intro: 'Bingo entwickelte sich aus Zahlenziehungen und Lotteriespielen in Europa. Im 19. und 20. Jahrhundert verbreiteten sich Varianten mit Karten und markierten Zahlen. Bilderkarten machten dieselbe einfache Ruf-und-Markier-Idee später auch für kleine Kinder zugänglich.',
+    bingo_history_origin: "Nach der üblichen Darstellung führte eine staatliche Lotterie im Italien des 16. Jahrhunderts zu Lotto-Spielen am Tisch; der Name Bingo kam in den 1920er Jahren in den USA auf.",
 });
 I18n.markTextLoaded("de");

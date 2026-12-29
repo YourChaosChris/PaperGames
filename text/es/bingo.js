@@ -8,6 +8,7 @@ Object.assign(STRINGS.es, {
     bingo_rules_play: 'Elige el tipo y tamaño de cartón, el modo y el patrón. Pulsa Siguiente extracción para mostrar un elemento y marca las casillas. A dos, pasa el dispositivo y usa Siguiente cartón. El modo Solo cantar no muestra cartones; imprímelos antes.',
     bingo_rules_check: 'Pulsa ¡Bingo! cuando quieras. Un patrón completo gana. Si falta, se señalan las marcas que no han salido, sin penalización.',
     bingo_history_title: 'Historia del bingo',
-    bingo_history_intro: 'El bingo surgió de sorteos de números y loterías europeas. En los siglos XIX y XX se difundieron versiones con cartones y números marcados. Más tarde, los cartones ilustrados acercaron esta sencilla idea a los niños pequeños.'
+    bingo_history_intro: 'El bingo surgió de sorteos de números y loterías europeas. En los siglos XIX y XX se difundieron versiones con cartones y números marcados. Más tarde, los cartones ilustrados acercaron esta sencilla idea a los niños pequeños.',
+    bingo_history_origin: "Según el relato habitual, una lotería estatal en la Italia del siglo XVI dio lugar a los juegos de lotería de mesa; el nombre Bingo se extendió en Estados Unidos en la década de 1920.",
 });
 I18n.markTextLoaded("es");
