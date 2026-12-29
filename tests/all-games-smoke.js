@@ -88,7 +88,7 @@ function fail(slug, check, detail) {
       // on a table or with a roll button, elsewhere in the game area. Never
       // "How does this work?" or the new game / undo / hint row. The control
       // has to be reachable at its centre.
-      const found = await page.waitForFunction(() => {
+      const findTap = () => page.waitForFunction(() => {
         const controls = "button,input,select,[role=button],[tabindex]:not([tabindex='-1']),[onclick]";
         const skip = ".howto,.howto-bar,#direct-new-game-button,.direct-new-game-button,#undo-btn,.hint-btn,.more-actions,.rare-action";
         const usable = (e) => {
@@ -107,6 +107,14 @@ function fail(slug, check, detail) {
         }
         return false;
       }, null, { timeout: 15000 }).then(() => true, () => false);
+      let found = await findTap();
+      // Skat: with certain deals everybody passes before you act; then only
+      // "New game" is left. Deal again, as a player would.
+      for (let deal = 0; !found && slug === "skat" && deal < 3; deal++) {
+        await page.locator("#sk-next, #direct-new-game-button").first().click();
+        await page.waitForTimeout(2000);
+        found = await findTap();
+      }
       if (!found) fail(slug, "tap enabled board element", "no clickable board element found");
       else {
         // A real tap at the centre: a horizontal SVG line has no height, so

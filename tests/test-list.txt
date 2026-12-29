@@ -3,6 +3,7 @@
 400 all-games-smoke.js
 13 static-checks.js
 1 timeline.js
+1 card-letters.js
 1 split-check.js
 2 run-all-shards.js
 262 split-pages.js

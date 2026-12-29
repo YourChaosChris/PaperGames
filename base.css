@@ -5006,7 +5006,7 @@ button.concan-meld {
 
 :root.theme-color button[data-i18n="undo_button"]:disabled {
   color: var(--muted);
-  border-color: var(--hairline);
+  border-color: transparent;
 }
 
 :root.theme-color select { min-height: 44px; }
@@ -5288,6 +5288,15 @@ html.text-size-xlarge .sudoku-numpad > .sudoku-numpad-btn {
   padding: 0 20px;
   border: 1px solid transparent !important;
   border-radius: 999px !important;
+  background-color: var(--surface);
+}
+
+/* The game picker of a game page has the same shape as those fields. */
+:root.theme-color .game-select,
+:root.theme-color .game-page .game-select {
+  padding-left: 16px;
+  border: 1px solid transparent;
+  border-radius: 999px;
   background-color: var(--surface);
 }
 

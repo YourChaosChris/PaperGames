@@ -12,7 +12,10 @@
 
 const CardFaces = (function () {
   const SYMBOL = { S: "♠", H: "♥", D: "♦", C: "♣" };
-  const RANK = { 1: "A", 11: "J", 12: "Q", 13: "K" };
+  // Ace, king, queen, jack as they are printed where the language is spoken
+  // (German "D" and "B", French "R", "D", "V" ...); all others A K Q J.
+  const LETTERS = { de: "AKDB", fr: "ARDV", nl: "AHVB", pl: "AKDW", ru: "ТКДВ", uk: "ТКДВ" };
+  const FACE = { 1: 0, 14: 0, 13: 1, 12: 2, 11: 3 };
 
   const HOLLOW = ' fill="#fff" stroke="currentColor" stroke-width="12" stroke-linejoin="round"';
   const FILLED = ' fill="currentColor"';
@@ -27,7 +30,44 @@ const CardFaces = (function () {
   };
 
   function rankText(card) {
-    return RANK[card.rank] || String(card.rank);
+    const lang = typeof document !== "undefined" && document.documentElement ? String(document.documentElement.lang || "en").slice(0, 2) : "en";
+    return card.rank in FACE ? (LETTERS[lang] || "AKQJ")[FACE[card.rank]] : String(card.rank);
+  }
+
+  // A hand that wraps gets rows of equal length (ten cards: ten in one row or
+  // two rows of five, never nine and one).
+  function balanceHand(hand) {
+    const cards = Array.prototype.filter.call(hand.children, (e) => /(^| )pc-card( |$)/.test(e.className) && e.offsetWidth);
+    if (hand.pcBalanced) { hand.style.maxWidth = hand.style.marginLeft = hand.style.marginRight = ""; hand.pcBalanced = false; }
+    const own = getComputedStyle(hand);
+    if (cards.length < 7 || (own.display === "flex" && own.flexWrap !== "wrap")) return;
+    const style = getComputedStyle(cards[0]);
+    const outer = cards[0].getBoundingClientRect().width + (parseFloat(style.marginLeft) || 0) + (parseFloat(style.marginRight) || 0);
+    const box = getComputedStyle(hand);
+    const padding = (parseFloat(box.paddingLeft) || 0) + (parseFloat(box.paddingRight) || 0);
+    const fit = Math.floor((hand.clientWidth - padding + 0.5) / outer);
+    if (fit < 2 || cards.length <= fit) return;
+    const each = Math.ceil(cards.length / Math.ceil(cards.length / fit));
+    if (each >= fit) return;
+    hand.style.maxWidth = Math.ceil(each * outer + padding + 2) + "px";
+    hand.style.marginLeft = hand.style.marginRight = "auto";
+    hand.pcBalanced = true;
+  }
+  function balanceHands() {
+    const seen = [];
+    Array.prototype.forEach.call(document.querySelectorAll("#board-section .pc-card"), (card) => {
+      if (seen.indexOf(card.parentNode) < 0) seen.push(card.parentNode);
+    });
+    seen.forEach(balanceHand);
+  }
+  if (typeof document !== "undefined" && document.addEventListener && typeof MutationObserver !== "undefined") {
+    document.addEventListener("DOMContentLoaded", () => {
+      const board = document.getElementById("board-section");
+      if (!board) return;
+      new MutationObserver(balanceHands).observe(board, { childList: true, subtree: true, attributes: true, attributeFilter: ["class"] });
+      window.addEventListener("resize", balanceHands);
+      balanceHands();
+    });
   }
 
   // Plain-text label ("10♥") for aria-labels and status text.
@@ -52,13 +92,13 @@ const CardFaces = (function () {
   // (Schwimmen, Durak, Concan). Ranks above 13 (Durak's Ace = 14) show
   // as "A".
   function renderTall(el, card) {
-    const rank = card.rank === 14 ? "A" : rankText(card);
+    const rank = rankText(card);
     el.innerHTML = '<span class="pc-rank">' + rank + "</span>" + suitSvg(card.suit).replace('class="card-suit"', 'class="card-suit pc-suit"');
   }
 
   // Plain-text label that also knows Durak's Ace (rank 14).
   function labelAny(card) {
-    return (card.rank === 14 ? "A" : rankText(card)) + SYMBOL[card.suit];
+    return rankText(card) + SYMBOL[card.suit];
   }
 
   // Replaces el's content with just the suit (empty foundations).

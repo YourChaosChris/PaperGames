@@ -35,7 +35,7 @@ Object.assign(STRINGS.fr, {
     pk_hd1: "Deux cartes de même valeur.",
     pk_hd0: "Rien de tout cela : la carte la plus haute compte.",
     pk_rules_example_title: "Qui gagne ?",
-    pk_rules_example: "Les cartes communes sont K♠ K♦ 7♣ 4♥ 2♠. Avec A♠ K♥, vous avez un brelan (trois rois). Le 7♦ 7♥ de l'ordinateur fait un full : trois sept et deux rois. Le full gagne.",
+    pk_rules_example: "Les cartes communes sont R♠ R♦ 7♣ 4♥ 2♠. Avec A♠ R♥, vous avez un brelan (trois rois). Le 7♦ 7♥ de l'ordinateur fait un full : trois sept et deux rois. Le full gagne.",
     pk_history_title: "L'histoire du Poker",
     pk_history_origins_title: "Du sud des États-Unis",
     pk_history_origins_p1: "Le poker s'est popularisé dans le sud des États-Unis au début du XIXe siècle ; les bateaux de jeu du Mississippi et des environs de La Nouvelle-Orléans ont aidé à le répandre dans les années 1830. Une des premières descriptions, d'une partie de poker sur un bateau à vapeur en 1829, est due à l'acteur anglais Joe Cowell. La plus ancienne forme connue se jouait avec seulement 20 cartes. Le jeu français de la poque et le jeu persan As-Nas sont cités comme ancêtres possibles ; des historiens comme David Parlett ont mis en doute une descendance directe de l'As-Nas.",

@@ -35,7 +35,7 @@ Object.assign(STRINGS.nl, {
     pk_hd1: "Twee kaarten met dezelfde waarde.",
     pk_hd0: "Niets van dit alles: de hoogste kaart telt.",
     pk_rules_example_title: "Wie wint?",
-    pk_rules_example: "De gedeelde kaarten zijn K♠ K♦ 7♣ 4♥ 2♠. Met A♠ K♥ heb je drie gelijke (drie heren). De 7♦ 7♥ van de computer maken een full house: drie zevens en twee heren. Het full house wint.",
+    pk_rules_example: "De gedeelde kaarten zijn H♠ H♦ 7♣ 4♥ 2♠. Met A♠ H♥ heb je drie gelijke (drie heren). De 7♦ 7♥ van de computer maken een full house: drie zevens en twee heren. Het full house wint.",
     pk_history_title: "De geschiedenis van Poker",
     pk_history_origins_title: "Uit het zuiden van de VS",
     pk_history_origins_p1: "Poker werd in het begin van de 19e eeuw populair in het zuiden van de VS; gokboten op de Mississippi en rond New Orleans hielpen het in de jaren 1830 te verspreiden. Een vroege beschrijving, van een pokerspel op een stoomboot in 1829, komt van de Engelse acteur Joe Cowell. De oudste bekende vorm werd met maar 20 kaarten gespeeld. Het Franse spel poque en het Perzische As-Nas worden als mogelijke voorlopers genoemd; historici als David Parlett hebben een directe afstamming van As-Nas betwijfeld.",
