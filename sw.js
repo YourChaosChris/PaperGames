@@ -6,7 +6,7 @@
 // Every new CACHE_NAME needs its entry in release-notes.js (version, date
 // and one sentence in all 12 languages): the update banner shows it, and
 // tests/static-checks.js fails without it.
-const CACHE_NAME = "papergames-cache-v332";
+const CACHE_NAME = "papergames-cache-v333";
 
 const APP_SHELL = [
   "./",
@@ -1546,19 +1546,19 @@ const FILE_HASHES = {
   "css/war.css": "11165c26",
   "css/xiangqi.css": "299dc18e",
   "css/yatzy.css": "ab958e8f",
-  "i18n.js": "8a634bea",
+  "i18n.js": "be77fc2b",
   "big-board.js": "e4968dce",
-  "lang/de.js": "72c82088",
-  "lang/fr.js": "cb02fbdb",
-  "lang/es.js": "d5874de7",
-  "lang/it.js": "35da462f",
-  "lang/nl.js": "01549ab2",
-  "lang/pl.js": "488c5382",
-  "lang/uk.js": "51fad600",
-  "lang/ru.js": "8498b925",
-  "lang/ja.js": "0a8d240d",
-  "lang/zh.js": "b9ef2ea0",
-  "lang/ar.js": "3b87c710",
+  "lang/de.js": "889947e3",
+  "lang/fr.js": "3ed2a08d",
+  "lang/es.js": "73c03252",
+  "lang/it.js": "c1c1a410",
+  "lang/nl.js": "0a2cdc95",
+  "lang/pl.js": "3de562eb",
+  "lang/uk.js": "e3eef60f",
+  "lang/ru.js": "ce6bc878",
+  "lang/ja.js": "812dde69",
+  "lang/zh.js": "17093f82",
+  "lang/ar.js": "01f4a18b",
   "text/en/abalone.js": "498fea56",
   "text/en/adventurebook.js": "f3c947b7",
   "text/en/alquerque.js": "cdd8ee0a",
@@ -1925,7 +1925,7 @@ const FILE_HASHES = {
   "quick-rules.js": "49c93d13",
   "adaptive-difficulty.js": "abfa62fe",
   "update-banner.js": "5ad481ad",
-  "release-notes.js": "c15115dc",
+  "release-notes.js": "2fce38a9",
   "error-banner.js": "a67457c5",
   "force-update.js": "75f1558c",
   "games-catalog.js": "70077fbd",
