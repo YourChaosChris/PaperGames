@@ -5300,6 +5300,7 @@ html.text-size-xlarge .sudoku-numpad > .sudoku-numpad-btn {
 }
 
 #games-filter {
+  min-height: 44px;
   margin-left: 0;
   padding-left: 0;
 }

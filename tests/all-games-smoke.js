@@ -97,7 +97,13 @@ function fail(slug, check, detail) {
         });
         return el ? all.indexOf(el) : -1;
       }).catch(() => -1);
-      if (chosen < 0) fail(slug, "tap enabled board element", "no clickable board element found");
+      // "How does this work?" belongs to the board and stands in the hint line above it.
+      const howto = page.locator("#howto-toggle");
+      if (await howto.isVisible().catch(() => false)) {
+        try { await howto.click({ timeout: 5000 }); }
+        catch (e) { fail(slug, "tap enabled board element", e.message); }
+      }
+      else if (chosen < 0) fail(slug, "tap enabled board element", "no clickable board element found");
       else {
         try { await page.locator("#board-container, #game-board, #board, [data-game-board]").first().locator("button:not([disabled]), input:not([disabled]), [role=button]:not([aria-disabled=true]), [tabindex]:not([tabindex='-1']), [onclick], *").nth(chosen).click({ timeout: 5000 }); }
         catch (e) { fail(slug, "tap enabled board element", e.message); }
