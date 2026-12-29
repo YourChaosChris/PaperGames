@@ -165,6 +165,7 @@ function showBoardCp() {
 
 // rng/isDaily: today's level (seeded from the UTC date) instead of a random one.
 function newLevelCp(difficulty, rng, isDaily) {
+  DailyChallenge.markActive("cratepusher", !!isDaily);
   const token = ++AppStateCp.token;
   AppStateCp.difficulty = difficulty;
   AppStateCp.generating = true;

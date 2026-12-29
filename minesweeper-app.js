@@ -168,6 +168,7 @@ function initMinesweeperApp() {
   // today's seed and opens the centre cell, so everyone starts from the
   // same opened position.
   function startNewGameMinesweeper(preset, rng, isDaily) {
+    DailyChallenge.markActive("minesweeper", !!isDaily);
     const cfg = MINESWEEPER_PRESETS[preset] || MINESWEEPER_PRESETS.intermediate;
     AppStateMinesweeper.preset = preset;
     AppStateMinesweeper.state = MinesweeperCore.createState(cfg.rows, cfg.cols, cfg.mines);

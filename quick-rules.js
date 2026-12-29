@@ -225,6 +225,9 @@
       if (board && board.classList.contains("hidden")) {
         // App scripts restore saved games before DOMContentLoaded. A visible
         // board therefore means the saved state won and must be preserved.
+        // A "puzzle of the day" link starts its own game (daily-challenge.js);
+        // two generators at once could finish in the wrong order.
+        if (/[?&]daily=1(?:&|$)/.test(window.location.search) && document.querySelector('[id^="daily-"][id$="-button"]')) return;
         start.click();
       }
       return;

@@ -133,6 +133,7 @@ function initTwenty48App() {
     dailyRng2048 = isDaily ? DailyChallenge.makeTodaysRng("twenty48") : null;
     AppState2048.state = Twenty48Core.createInitialState(dailyRng2048);
     AppState2048.isDaily = !!isDaily;
+    DailyChallenge.markActive("twenty48", !!isDaily);
     AppState2048.gameOver = false;
     AppState2048.wonAnnounced = false;
     AppState2048.moveCount = 0;

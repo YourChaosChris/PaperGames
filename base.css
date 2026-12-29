@@ -2251,6 +2251,12 @@ body:not(.game-page) .site-footer > * {
   min-height: 44px;
 }
 
+/* The "puzzle of the day" question (daily-challenge.js): two big buttons. */
+.daily-ask .result-modal-actions button {
+  min-height: 52px;
+  margin-top: var(--space-2);
+}
+
 .result-modal .result-modal-close,
 .result-modal .result-modal-replay {
   min-width: 6rem;

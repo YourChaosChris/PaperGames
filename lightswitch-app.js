@@ -96,6 +96,7 @@ function initLightSwitchApp() {
 
   // rng/isDaily: today's puzzle (seeded from the UTC date) instead of a random one.
   function startNewGameLightSwitch(difficulty, rng, isDaily) {
+    DailyChallenge.markActive("lightswitch", !!isDaily);
     const presses = LIGHTSWITCH_PRESETS[difficulty] || LIGHTSWITCH_PRESETS.medium;
     const generated = LightSwitchCore.generatePuzzle(LIGHTSWITCH_SIZE, presses, rng);
 

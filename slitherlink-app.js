@@ -135,6 +135,7 @@ function initSlitherlinkApp() {
       const puzzle = SlitherlinkPuzzles.generatePuzzle(difficulty, rng);
       AppStateSlitherlink.difficulty = difficulty;
       AppStateSlitherlink.isDaily = !!isDaily;
+      DailyChallenge.markActive("slitherlink", !!isDaily);
       AppStateSlitherlink.rows = puzzle.rows;
       AppStateSlitherlink.cols = puzzle.cols;
       AppStateSlitherlink.clues = puzzle.clues;

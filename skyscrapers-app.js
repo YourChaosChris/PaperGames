@@ -120,6 +120,7 @@ function initSkyscrapersApp() {
 
   // rng/isDaily: today's puzzle (seeded from the UTC date) instead of a random one.
   function startNewGameSkyscrapers(difficulty, rng, isDaily) {
+    DailyChallenge.markActive("skyscrapers", !!isDaily);
     setStatusSkyscrapers("offline-skyscrapers-status", (window.I18n && I18n.t("skyscrapers_generating")) || "Generating puzzle…");
     setStatusSkyscrapers("board-info", (window.I18n && I18n.t("skyscrapers_generating")) || "Generating puzzle…");
     // Generation can take up to a second or so on the largest (6x6)

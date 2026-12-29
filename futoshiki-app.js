@@ -104,6 +104,7 @@
 
   function startNewGame(daily) {
     const isDaily = daily === true && typeof DailyChallenge !== "undefined";
+    if (typeof DailyChallenge !== "undefined") DailyChallenge.markActive("futoshiki", isDaily);
     const options = isDaily ? { size: 5 } : readOptions();
     const rng = isDaily ? DailyChallenge.makeTodaysRng("futoshiki") : undefined;
     setStatus("offline-futoshiki-status", "Generating puzzle…");

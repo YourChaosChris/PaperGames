@@ -128,6 +128,7 @@ function initHashiApp() {
 
   // rng/isDaily: today's puzzle (seeded from the UTC date) instead of a random one.
   function startNewGameHashi(difficulty, rng, isDaily) {
+    DailyChallenge.markActive("hashi", !!isDaily);
     setStatusHashi("offline-hashi-status", (window.I18n && I18n.t("hashi_generating")) || "Generating puzzle…");
     setStatusHashi("board-info", (window.I18n && I18n.t("hashi_generating")) || "Generating puzzle…");
     // Generation involves a real uniqueness-verifying search and can take

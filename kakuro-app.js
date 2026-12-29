@@ -127,6 +127,7 @@ function initKakuroApp() {
       const puzzle = KakuroPuzzles.generatePuzzle(difficulty, rng);
       AppStateKakuro.difficulty = difficulty;
       AppStateKakuro.isDaily = !!isDaily;
+      DailyChallenge.markActive("kakuro", !!isDaily);
       AppStateKakuro.size = puzzle.size;
       AppStateKakuro.layout = puzzle.layout;
       AppStateKakuro.clues = puzzle.clues;

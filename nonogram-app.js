@@ -142,6 +142,7 @@ function initNonogramApp() {
     AppStateNonogram.clues = NonogramCore.computeClues(solution);
     AppStateNonogram.playerGrid = NonogramCore.createEmptyPlayerGrid(solution.length, solution[0].length);
     AppStateNonogram.isDaily = !!isDaily;
+    DailyChallenge.markActive("nonogram", !!isDaily);
     AppStateNonogram.gameOver = false;
     AppStateNonogram.moveCount = 0;
     AppStateNonogram.hinted = false;

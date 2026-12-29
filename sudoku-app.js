@@ -148,6 +148,7 @@ function initSudokuApp() {
         : SudokuCore.generatePuzzle(difficulty, rng);
       AppStateSudoku.difficulty = difficulty;
       AppStateSudoku.isDaily = !!isDaily;
+      DailyChallenge.markActive("sudoku", !!isDaily);
       AppStateSudoku.puzzle = puzzle;
       AppStateSudoku.solution = solution;
       AppStateSudoku.grid = puzzle.slice();

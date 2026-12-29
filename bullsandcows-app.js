@@ -127,6 +127,7 @@ function initBullsAndCowsApp() {
 
   // rng/isDaily: today's secret (seeded from the UTC date) instead of a random one.
   function startNewGameBullsAndCows(level, rng, isDaily) {
+    DailyChallenge.markActive("bullsandcows", !!isDaily);
     AppStateBullsAndCows.state = BullsAndCowsCore.createState(level, rng);
     AppStateBullsAndCows.currentGuess = defaultGuess();
     setGameResultBullsAndCows("");

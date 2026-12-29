@@ -111,6 +111,7 @@ const RegionPuzzle = (function () {
   // via DailyChallenge) instead of the options picked on the page.
   function startNewGame(daily) {
     const isDaily = daily === true && !!cfg.daily && typeof DailyChallenge !== "undefined";
+    if (typeof DailyChallenge !== "undefined") DailyChallenge.markActive(cfg.statsKey, isDaily);
     const options = isDaily ? Object.assign({}, cfg.daily.options) : cfg.readOptions();
     const rng = isDaily ? DailyChallenge.makeTodaysRng(cfg.statsKey) : undefined;
     const generating = tr(cfg.prefix + "_generating", "Generating puzzle…");
