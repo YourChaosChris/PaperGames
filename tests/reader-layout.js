@@ -12,7 +12,7 @@ const SIZES = [
   { n: "360 high contrast paper", width: 360, height: 740, look: "paper", contrast: true },
   { n: "1280 high contrast", width: 1280, height: 800, look: "color", contrast: true }
 ];
-const PAGES = ["index", "games", "games-cards", "games-favorites", "history", "stats", "guide", "romme", "sudoku", "skat", "chess"];
+const PAGES = ["index", "games", "games-cards", "games-favorites", "history", "stats", "guide", "romme", "sudoku", "skat", "chess", "seega"];
 const SETTINGS_ON = ["index", "romme"];
 
 function measure() {

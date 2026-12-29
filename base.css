@@ -1022,7 +1022,8 @@ font-size: 1.2rem;
 
 .score-line-captures {
   justify-self: center;
-  white-space: nowrap;
+  text-align: center;
+  min-width: 0;
 }
 
 /* About page */
@@ -1538,16 +1539,16 @@ margin: var(--space-2) 0;
    game pages they stand in even columns instead of a ragged cloud. */
 body:not(.game-page) .site-footer > * {
   -webkit-box-flex: 0;
-  flex: 0 0 50%;
+  flex: 0 0 calc(50% - 4px);
   justify-content: center;
-  margin: 0;
+  margin: 0 2px;
   padding: 0 var(--space-1);
   box-sizing: border-box;
   text-align: center;
 }
 
 @media (min-width: 560px) {
-  body:not(.game-page) .site-footer > * { flex-basis: 25%; }
+  body:not(.game-page) .site-footer > * { flex-basis: calc(25% - 4px); }
 }
 
 .site-footer a {
