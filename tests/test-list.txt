@@ -131,6 +131,7 @@
 6 hex-ui.js
 4 minesweeper-ui.js
 1 matches-core.js
+8 matches-ui.js
 35 cardduel-core.js
 9 cardduel-ui.js
 25 villains-core.js

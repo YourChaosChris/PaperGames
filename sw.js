@@ -2087,7 +2087,7 @@ const FILE_HASHES = {
   "tangram-history.html": "fa7f9952",
   "matches.html": "6658b86a",
   "matches-core.js": "f8e01227",
-  "matches-app.js": "b00aaab4",
+  "matches-app.js": "19a24fb5",
   "matches-rules.html": "69b908b9",
   "matches-history.html": "e86b2aa7",
   "catplaces.html": "c058a57a",

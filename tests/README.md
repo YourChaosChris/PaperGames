@@ -855,6 +855,8 @@ all parts back into one log in list order. The last line is exactly
   lost, every step legal; wins per seat at most 5 points from a fair share,
   the level "normal" against beginners clearly above a fair share, rounds
   per game. A few seconds.
+- `node tests/matches-ui.js` - needs the server and Playwright. Two
+  crossing matchsticks can both be tapped at 320, 360 and 600 px.
 - `node tests/matches-core.js` - no server or browser needed. All 90
   "Matchstick Puzzles": the start is wrong (sums) or lacks the asked
   number of squares, a full search finds a solution with exactly 1 or 2

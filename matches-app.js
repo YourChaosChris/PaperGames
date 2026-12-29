@@ -157,6 +157,43 @@ function pushHistoryMt() {
   AppStateMt.history.push({ set: AppStateMt.set.slice(), held: AppStateMt.held });
 }
 
+// Where two sticks cross, their tap areas overlap. A tap takes the stick
+// whose centre line is nearest; in the very middle it takes a stick when
+// picking up and a free place when laying. A second tap on the middle
+// takes the other stick, a third puts it back.
+function tapSlotMt(e, id) {
+  if (!e.detail) { onSlotMt(id); return; } // keyboard: the focused place
+  const hits = [];
+  document.querySelectorAll("#mt-board .mt-slot").forEach((btn) => {
+    const r = btn.getBoundingClientRect();
+    if (e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom) return;
+    const d = r.width > r.height ? Math.abs(e.clientY - r.top - r.height / 2) : Math.abs(e.clientX - r.left - r.width / 2);
+    hits.push({ id: btn.getAttribute("data-id"), d: d, upright: r.height > r.width });
+  });
+  if (hits.length < 2) { onSlotMt(id); return; }
+  const held = AppStateMt.held;
+  const has = (h) => AppStateMt.set.indexOf(h.id) !== -1;
+  const middle = hits.every((h) => h.d <= 4);
+  if (middle && held !== null && !AppStateMt.gameOver) {
+    const first = hits.filter((h) => h.upright)[0];
+    const other = hits.filter((h) => !h.upright && has(h))[0];
+    if (first && other && first.id === held) {
+      AppStateMt.set = AppStateMt.set.filter((x) => x !== other.id).concat([held]);
+      AppStateMt.held = other.id;
+      AppStateMt.hint = null;
+      renderMt();
+      saveMtGame();
+      return;
+    }
+    const mine = hits.filter((h) => h.id === held)[0];
+    if (mine) { onSlotMt(mine.id); return; }
+  }
+  // Nearest line; on a tie the one that can act, then the upright one.
+  const can = (h) => (held === null ? has(h) : !has(h)) ? 0 : 1;
+  hits.sort((a, b) => (middle ? can(a) - can(b) : a.d - b.d) || (b.upright - a.upright));
+  onSlotMt(hits[0].id);
+}
+
 function onSlotMt(id) {
   const p = AppStateMt.puzzle;
   if (!p || AppStateMt.gameOver) return;
@@ -314,7 +351,7 @@ function renderMt() {
   });
   box.innerHTML = html;
   box.style.maxWidth = (g.w / 12).toFixed(1) + "rem";
-  box.querySelectorAll(".mt-slot").forEach((btn) => btn.addEventListener("click", () => onSlotMt(btn.getAttribute("data-id"))));
+  box.querySelectorAll(".mt-slot").forEach((btn) => btn.addEventListener("click", (e) => tapSlotMt(e, btn.getAttribute("data-id"))));
   // Read out what the matches show now.
   let reading = "";
   if (p.kind === "e") reading = MatchesCore.readSum(p.start, AppStateMt.set) || "?";
