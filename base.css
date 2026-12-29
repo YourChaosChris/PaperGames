@@ -5403,3 +5403,22 @@ select,
   min-height: 44px;
   line-height: 44px;
 }
+
+/* A framed control keeps 12 px between frame and words, also in high
+   contrast, where every button gets a 3 px black frame. */
+:root button.small:not(.daily-more),
+:root button.secondary:not(.daily-more),
+:root button.primary,
+:root button.pager-btn,
+:root select,
+:root #games-filter,
+:root #howto-toggle,
+:root #direct-new-game-button,
+:root #undo-btn,
+:root #stats-reset,
+:root #hint-btn,
+:root #chess-hint,
+:root #sudoku-erase-button {
+  padding-left: 12px !important;
+  padding-right: 12px !important;
+}

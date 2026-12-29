@@ -7,7 +7,9 @@ const SIZES = [
   { n: "360", width: 360, height: 740, look: "color" },
   { n: "412", width: 412, height: 915, look: "color" },
   { n: "768", width: 768, height: 1024, look: "color" },
-  { n: "7inch", width: 632, height: 840, look: "paper" }
+  { n: "7inch", width: 632, height: 840, look: "paper" },
+  { n: "360 high contrast", width: 360, height: 740, look: "color", contrast: true },
+  { n: "360 high contrast paper", width: 360, height: 740, look: "paper", contrast: true }
 ];
 const PAGES = ["index", "games", "games-cards", "games-favorites", "history", "stats", "guide", "romme", "sudoku", "skat", "chess"];
 const SETTINGS_ON = ["index", "romme"];
@@ -36,6 +38,23 @@ function measure() {
     const r = box.getBoundingClientRect();
     if (r.height < 43.5 || r.width < 43.5) out.push("small target " + Math.round(r.width) + "x" + Math.round(r.height) + " " + name(el) + " \"" + (el.textContent || el.getAttribute("aria-label") || "").trim().slice(0, 30) + "\"");
   }
+  // A visible frame keeps 12 px between itself and the words.
+  for (const el of document.querySelectorAll("button, select, a.primary, a.secondary")) {
+    if (!seen(el) || el.closest("#board-container, .pc-card, .square, .number-pad, [id$='-board'], [id$='-pad']")) continue;
+    const s = getComputedStyle(el);
+    const framed = s.borderLeftStyle !== "none" && parseFloat(s.borderLeftWidth) > 0 && !/^rgba\(.*, 0\)$|^transparent$/.test(s.borderLeftColor);
+    if (!framed || !el.textContent.trim() || el.textContent.trim().length < 3) continue;
+    const box = el.getBoundingClientRect();
+    let gap;
+    if (el.tagName === "SELECT") gap = parseFloat(s.paddingLeft);
+    else {
+      const range = document.createRange();
+      range.selectNodeContents(el);
+      gap = 999;
+      for (const t of range.getClientRects()) if (t.width > 1) gap = Math.min(gap, t.left - box.left - parseFloat(s.borderLeftWidth), box.right - parseFloat(s.borderRightWidth) - t.right);
+    }
+    if (gap < 11.5) out.push("text " + Math.round(gap) + " px from the frame " + name(el) + " \"" + el.textContent.trim().slice(0, 30) + "\"");
+  }
   for (const row of document.querySelectorAll("#continue-grid .game-select-item, #favorites-grid .game-select-item")) {
     if (!row.offsetHeight) continue;
     const mid = (e) => { const r = e.getBoundingClientRect(); return r.top + r.height / 2; };
@@ -57,12 +76,13 @@ function measure() {
   let fails = 0, checked = 0;
   for (const s of SIZES) {
     const context = await browser.newContext({ viewport: { width: s.width, height: s.height }, hasTouch: true, serviceWorkers: "block" });
-    await context.addInitScript((look) => {
+    await context.addInitScript(([look, contrast]) => {
+      if (contrast) localStorage.setItem("einkchess_high_contrast", "1");
       localStorage.setItem("einkchess_lang", "de");
       localStorage.setItem("papergames_look", look);
       localStorage.setItem("einkchess_favorites", JSON.stringify(["chess", "hex"]));
       for (const g of ["skat", "sudoku", "romme"]) if (!localStorage.getItem("einkchess_save_" + g)) localStorage.setItem("einkchess_save_" + g, "{}");
-    }, s.look);
+    }, [s.look, !!s.contrast]);
     const page = await context.newPage();
     page.on("pageerror", (e) => { fails++; console.log("FAIL " + s.n + " page error: " + e.message); });
     for (const name of PAGES) {
