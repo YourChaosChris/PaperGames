@@ -3818,7 +3818,7 @@ button.concan-meld {
 /* "Show all" reads like the links beside it, not like a tiny button. */
 .daily-more {
   min-height: 44px;
-  margin: 0 0 0 6px;
+  margin: 0;
   vertical-align: middle;
 }
 
@@ -5333,12 +5333,10 @@ html.text-size-xlarge .sudoku-numpad > .sudoku-numpad-btn {
   font-size: 1rem;
   font-weight: 500;
   text-decoration: underline;
-  border-color: transparent;
+  border: 0;
   background: none;
-  margin-left: 0;
-  margin-right: 0;
-  padding-left: 0;
-  padding-right: 0;
+  margin: 0;
+  padding: 8px 11px;
 }
 
 #games-category-chips {
@@ -5421,4 +5419,31 @@ select,
 :root #sudoku-erase-button {
   padding-left: 12px !important;
   padding-right: 12px !important;
+}
+
+/* Narrow phones: less room for the picture, so no name breaks mid-word. */
+@media (max-width: 420px) {
+  .category-tile { padding-left: 2.5rem; padding-right: 0; }
+  [dir="rtl"] .category-tile { padding-left: 0; padding-right: 2.5rem; }
+}
+
+/* The frame of the header button keeps its distance from the top edge. */
+.app-header {
+  padding-top: 8px;
+}
+
+/* Also on wide screens (tablet, desktop) every header link is 44 px high. */
+.site-nav-link {
+  min-height: 44px;
+}
+
+/* Only where the author line shows at all (it is hidden on phones). */
+.app-title-author-link {
+  position: relative;
+  padding-top: 14px;
+  padding-bottom: 14px;
+}
+
+#settings-menu-button {
+  min-height: 44px;
 }

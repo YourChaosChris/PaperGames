@@ -94,7 +94,7 @@ const report = [];
       check(r.w <= W, "home at " + W + " px scrolls sideways (" + r.w + ")");
       // Task 281 added the daily puzzles to the start page (about 100 px more than
       // one screen without data).
-      if (W === 600) check(r.h <= (data ? 2 * H : H + 220), "home at 600 x 800 " + (data ? "with" : "without") + " data is " + r.h + " px high");
+      if (W === 600) check(r.h <= (data ? 2 * H : H + 240), "home at 600 x 800 " + (data ? "with" : "without") + " data is " + r.h + " px high");
       check(r.extraLinks === 0, "home entries have more than one link each");
       if (data) {
         check(r.cont === 3, "continue shows " + r.cont + " games, expected 3");

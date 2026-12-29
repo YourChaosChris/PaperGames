@@ -156,7 +156,7 @@
   function showDailyGames() {
     const box = document.getElementById("daily-game-links"), more = document.getElementById("daily-more");
     if (!box || !more) return;
-    Array.prototype.forEach.call(box.children, function (a, i) { a.hidden = !dailyOpen && i >= DAILY_SHOWN; });
+    Array.prototype.forEach.call(box.querySelectorAll("a"), function (a, i) { a.hidden = !dailyOpen && i >= DAILY_SHOWN; });
     more.setAttribute("aria-expanded", dailyOpen ? "true" : "false");
     I18n.setKey(more, dailyOpen ? "home_daily_less" : "home_daily_all");
   }
@@ -164,11 +164,14 @@
   function renderDailyGames() {
     const box = document.getElementById("daily-game-links");
     if (!box) return;
+    const more = document.getElementById("daily-more");
     box.innerHTML = DAILY_GAMES.map((slug) => {
       const game = catalogEntry(slug);
       if (!game) return "";
       return '<a href="' + slug + '.html?daily=1" data-i18n="' + game.nameKey + '">' + game.nameText + '</a>';
     }).join("");
+    // "Show all" is the last item of the row, so it wraps and lines up like the links.
+    if (more) box.appendChild(more);
     GamesRender.translateInto(box);
     showDailyGames();
   }

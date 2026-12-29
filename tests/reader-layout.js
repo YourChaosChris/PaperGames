@@ -9,7 +9,8 @@ const SIZES = [
   { n: "768", width: 768, height: 1024, look: "color" },
   { n: "7inch", width: 632, height: 840, look: "paper" },
   { n: "360 high contrast", width: 360, height: 740, look: "color", contrast: true },
-  { n: "360 high contrast paper", width: 360, height: 740, look: "paper", contrast: true }
+  { n: "360 high contrast paper", width: 360, height: 740, look: "paper", contrast: true },
+  { n: "1280 high contrast", width: 1280, height: 800, look: "color", contrast: true }
 ];
 const PAGES = ["index", "games", "games-cards", "games-favorites", "history", "stats", "guide", "romme", "sudoku", "skat", "chess"];
 const SETTINGS_ON = ["index", "romme"];
@@ -54,6 +55,36 @@ function measure() {
       for (const t of range.getClientRects()) if (t.width > 1) gap = Math.min(gap, t.left - box.left - parseFloat(s.borderLeftWidth), box.right - parseFloat(s.borderRightWidth) - t.right);
     }
     if (gap < 11.5) out.push("text " + Math.round(gap) + " px from the frame " + name(el) + " \"" + el.textContent.trim().slice(0, 30) + "\"");
+  }
+  // "Show all" stands among the daily puzzles like one of them.
+  const daily = [...document.querySelectorAll("#daily-game-links a:not([hidden]), #daily-more")].map((e) => {
+    const range = document.createRange(); range.selectNodeContents(e); return range.getBoundingClientRect();
+  });
+  if (daily.length > 1) {
+    const gaps = [], lefts = [];
+    daily.forEach((r, i) => {
+      if (i && Math.abs(r.top - daily[i - 1].top) < 8) gaps.push(Math.round(r.left - daily[i - 1].right));
+      else lefts.push(Math.round(r.left));
+    });
+    if (Math.max(...gaps) - Math.min(...gaps) > 2) out.push("daily links spaced " + gaps.join("/"));
+    if (Math.max(...lefts) - Math.min(...lefts) > 1) out.push("daily links left edges " + lefts.join("/"));
+  }
+  // No name of a collection breaks inside a word.
+  for (const el of document.querySelectorAll(".category-tile-name")) {
+    for (const m of el.textContent.matchAll(/[^\s-]+/g)) {
+      const range = document.createRange(); range.setStart(el.firstChild, m.index); range.setEnd(el.firstChild, m.index + m[0].length);
+      if ([...range.getClientRects()].filter((r) => r.width > 1).length > 1) out.push("word broken " + m[0]);
+    }
+  }
+  // The header is one line: the settings button stays beside the name.
+  const title = document.querySelector(".app-title-link"), menu = document.getElementById("settings-menu-button");
+  if (title && menu && seen(title) && seen(menu)) {
+    const a = title.getBoundingClientRect(), b = menu.getBoundingClientRect();
+    if (b.top >= a.bottom) out.push("header wraps onto two lines");
+  }
+  // A frame at the very top is not cut off.
+  for (const el of document.querySelectorAll(".app-header button, .app-header select")) {
+    if (seen(el) && el.getBoundingClientRect().top < 6) out.push("frame " + Math.round(el.getBoundingClientRect().top) + " px from the top " + name(el));
   }
   for (const row of document.querySelectorAll("#continue-grid .game-select-item, #favorites-grid .game-select-item")) {
     if (!row.offsetHeight) continue;
