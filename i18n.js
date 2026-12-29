@@ -888,7 +888,7 @@ const STRINGS = {
     release_v327: "Flap Box and Peg Dice: the computer's turn now runs roll by roll; tap Continue, or skip the turn.",
     release_v328: "Card backs (in the settings) and the letters motif for Pairs are now there for everyone.",
     release_v329: "Two games have new names: Four Cells Patience and Cross Sums. Saved games are kept.",
-    release_v333: "The history page is now a timeline of all games. Cards show the letters used in your language, and long hands wrap into even rows.",
+    release_v333: "Tidier start page with larger text and buttons, and the history page is now a timeline of all games. Cards show the letters of your language.",
     release_v332: "Airier pages: no boxes, game lists in two columns grouped by kind, and rare buttons behind More. The Skat computer no longer gets stuck.",
     release_v331: "New: picture guides for every game, more daily puzzles and hint buttons, and more board sizes and rules in several games. Statistics now list only games you have played.",
     release_v330: "New: a colour look, switched on under Settings, Display. Paper stays the default. Arabic text is easier to read on iPhones.",

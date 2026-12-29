@@ -876,7 +876,7 @@ STRINGS.de = {
     release_v327: "Klappenkasten und Steckwürfeln: Der Zug des Computers läuft jetzt Wurf für Wurf; tippe auf Weiter oder überspringe den Zug.",
     release_v328: "Kartenrückseiten (in den Einstellungen) und das Buchstaben-Motiv bei Paare gibt es jetzt für alle.",
     release_v329: "Zwei Spiele heißen jetzt anders: Vier-Felder-Patience und Kreuzsummen. Spielstände bleiben erhalten.",
-    release_v333: "Die Geschichtsseite ist jetzt ein Zeitstrahl aller Spiele. Karten zeigen die Buchstaben deiner Sprache, und lange Hände brechen in gleich lange Reihen um.",
+    release_v333: "Aufgeräumte Startseite mit größerer Schrift und größeren Knöpfen, und die Geschichtsseite ist jetzt ein Zeitstrahl aller Spiele. Karten zeigen die Buchstaben deiner Sprache.",
     release_v332: "Luftigere Seiten: keine Kästen, Spielelisten in zwei Spalten nach Art, seltene Knöpfe unter Mehr. Der Skat-Computer bleibt nicht mehr hängen.",
     release_v331: "Neu: Bildanleitungen für alle Spiele, mehr Tagesrätsel und Tipp-Knöpfe sowie weitere Brettgrößen und Regeln in mehreren Spielen. Die Statistik zeigt nur noch gespielte Spiele.",
     release_v330: "Neu: eine Farbdarstellung, einzuschalten unter Einstellungen, Darstellung. Papier bleibt Standard. Arabische Schrift wird auf iPhones richtig angezeigt.",

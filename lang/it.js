@@ -801,7 +801,7 @@ STRINGS.it = {
     release_v327: "Scatola delle tessere e dadi a pioli: il turno del computer ora procede lancio per lancio; tocca Continua o salta il turno.",
     release_v328: "I dorsi delle carte (nelle impostazioni) e il motivo a lettere di Coppie ora sono disponibili per tutti.",
     release_v329: "Due giochi hanno nuovi nomi: Solitario a quattro celle e Somme incrociate. Le partite salvate restano.",
-    release_v333: "La pagina della storia è ora una linea del tempo di tutti i giochi. Le carte mostrano le lettere della tua lingua e le mani lunghe si dividono in file uguali.",
+    release_v333: "Pagina iniziale più ordinata, con testo e pulsanti più grandi, e la pagina della storia è ora una linea del tempo di tutti i giochi. Le carte mostrano le lettere della tua lingua.",
     release_v332: "Pagine più ariose: senza riquadri, elenchi dei giochi in due colonne per tipo e pulsanti rari sotto Altro. Il computer di Skat non si blocca più.",
     release_v331: "Novità: istruzioni illustrate per tutti i giochi, più rompicapi del giorno e tasti suggerimento, e altre dimensioni e regole in diversi giochi. Le statistiche mostrano solo i giochi giocati.",
     release_v330: "Novità: un aspetto a colori, da attivare in Impostazioni, Aspetto. La carta resta predefinita. Il testo arabo si legge correttamente su iPhone.",

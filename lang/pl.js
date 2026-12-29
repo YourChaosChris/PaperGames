@@ -810,7 +810,7 @@ STRINGS.pl = {
     release_v327: "Skrzynka z klapkami i kości z kołeczkami: tura komputera przebiega teraz rzut po rzucie; dotknij Dalej albo pomiń turę.",
     release_v328: "Rewersy kart (w ustawieniach) i motyw z literami w grze w pary są teraz dostępne dla wszystkich.",
     release_v329: "Dwie gry mają nowe nazwy: Pasjans czterech pól i Krzyżówka sumowa. Zapisane gry zostają zachowane.",
-    release_v333: "Strona historii to teraz oś czasu wszystkich gier. Karty mają litery używane w Twoim języku, a długie ręce układają się w równe rzędy.",
+    release_v333: "Uporządkowana strona główna z większym tekstem i przyciskami, a strona historii to teraz oś czasu wszystkich gier. Karty mają litery używane w Twoim języku.",
     release_v332: "Przejrzystsze strony: bez ramek, listy gier w dwóch kolumnach według rodzaju, rzadkie przyciski pod „Więcej”. Komputer w Skacie już się nie zawiesza.",
     release_v331: "Nowości: instrukcje obrazkowe do wszystkich gier, więcej zagadek dnia i przycisków podpowiedzi oraz nowe rozmiary planszy i zasady w kilku grach. Statystyki pokazują tylko zagrane gry.",
     release_v330: "Nowość: kolorowy wygląd, włączany w Ustawieniach, Wygląd. Papier pozostaje domyślny. Tekst arabski wyświetla się poprawnie na iPhone’ach.",

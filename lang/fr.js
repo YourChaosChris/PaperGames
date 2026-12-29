@@ -801,7 +801,7 @@ STRINGS.fr = {
     release_v327: "Boîte à volets et dés à chevilles : le tour de l'ordinateur se déroule maintenant lancer par lancer ; touche Continuer ou passe le tour.",
     release_v328: "Les dos de cartes (dans les réglages) et le motif à lettres des paires sont maintenant disponibles pour tous.",
     release_v329: "Deux jeux ont de nouveaux noms : Patience aux quatre cases et Sommes croisées. Les parties sauvegardées sont conservées.",
-    release_v333: "La page d’histoire est désormais une frise de tous les jeux. Les cartes portent les lettres de votre langue et les longues mains se répartissent en rangées égales.",
+    release_v333: "Page d’accueil plus claire avec un texte et des boutons plus grands ; la page d’histoire est désormais une frise de tous les jeux. Les cartes portent les lettres de votre langue.",
     release_v332: "Des pages plus aérées : sans cadres, listes de jeux sur deux colonnes par type, boutons rares sous Plus. L'ordinateur du Skat ne se bloque plus.",
     release_v331: "Nouveau : des explications en images pour tous les jeux, plus de puzzles du jour et de boutons d'indice, et d'autres tailles de plateau et règles dans plusieurs jeux. Les statistiques ne montrent que les jeux joués.",
     release_v330: "Nouveau : un affichage en couleur, à activer dans Paramètres, Affichage. Le mode papier reste par défaut. Le texte arabe s’affiche correctement sur iPhone.",
