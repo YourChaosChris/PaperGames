@@ -1275,7 +1275,7 @@ const FILE_HASHES = {
   "romme-rules.html": "f8fdbc33",
   "romme-history.html": "253bcd5b",
   "cake.html": "659275d9",
-  "cake-rules.html": "a6c17334",
+  "cake-rules.html": "60091229",
   "cake-history.html": "fd4fdb49",
   "linkpairs.html": "f89031ca",
   "linkpairs-rules.html": "7fa17598",

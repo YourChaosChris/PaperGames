@@ -84,28 +84,32 @@ function fail(slug, check, detail) {
       if (!boardInfo.exists || !boardInfo.content) fail(slug, "board visible and non-empty", JSON.stringify(boardInfo));
       if (boardInfo.overflow > 0) fail(slug, "no sideways scroll at 360", boardInfo.overflow);
 
-      // Click the first enabled, visibly clickable board element. Pointer
-      // cursor catches games whose board cells are divs with JS listeners.
-      const boardTargets = page.locator("#board-container, #game-board, #board, [data-game-board]").first().locator("button:not([disabled]), input:not([disabled]), [role=button]:not([aria-disabled=true]), [tabindex]:not([tabindex='-1']), [onclick], *");
-      const chosen = await boardTargets.evaluateAll((els) => {
-        const root = els[0] && els[0].closest("#board-container, #game-board, #board, [data-game-board]");
-        if (!root) return -1;
-        const all = Array.from(root.querySelectorAll("button:not([disabled]), input:not([disabled]), [role=button]:not([aria-disabled=true]), [tabindex]:not([tabindex='-1']), [onclick], *"));
-        const el = all.find((e) => {
-          const r = e.getBoundingClientRect(), s = getComputedStyle(e);
-          return r.width > 0 && r.height > 0 && s.display !== "none" && s.visibility !== "hidden" && !e.disabled && (e.matches("button,input,[role=button],[tabindex],[onclick]") || s.cursor === "pointer");
-        });
-        return el ? all.indexOf(el) : -1;
-      }).catch(() => -1);
-      // "How does this work?" belongs to the board and stands in the hint line above it.
-      const howto = page.locator("#howto-toggle");
-      if (await howto.isVisible().catch(() => false)) {
-        try { await howto.click({ timeout: 5000 }); }
-        catch (e) { fail(slug, "tap enabled board element", e.message); }
-      }
-      else if (chosen < 0) fail(slug, "tap enabled board element", "no clickable board element found");
+      // Tap the game itself: a control on the board or, for games that play
+      // on a table or with a roll button, elsewhere in the game area. Never
+      // "How does this work?" or the new game / undo / hint row. The control
+      // has to be reachable at its centre.
+      const found = await page.waitForFunction(() => {
+        const controls = "button,input,select,[role=button],[tabindex]:not([tabindex='-1']),[onclick]";
+        const skip = ".howto,.howto-bar,#direct-new-game-button,.direct-new-game-button,#undo-btn,.hint-btn,.more-actions,.rare-action";
+        const usable = (e) => {
+          const s = getComputedStyle(e);
+          if (e.closest(skip) || e.disabled || e.getAttribute("aria-disabled") === "true") return false;
+          if (!e.matches(controls) && !(s.cursor === "pointer" && getComputedStyle(e.parentElement).cursor !== "pointer")) return false;
+          if (s.visibility === "hidden" || !e.getBoundingClientRect().width) return false;
+          e.scrollIntoView({ block: "center" });
+          const r = e.getBoundingClientRect(), top = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2);
+          return !!top && (e === top || e.contains(top));
+        };
+        for (const sel of ["#board-container, #game-board, #board, [data-game-board]", "#board-section"]) {
+          const root = document.querySelector(sel);
+          const el = root && Array.from(root.querySelectorAll("*")).find(usable);
+          if (el) { el.setAttribute("data-smoke-tap", ""); return true; }
+        }
+        return false;
+      }, null, { timeout: 15000 }).then(() => true, () => false);
+      if (!found) fail(slug, "tap enabled board element", "no clickable board element found");
       else {
-        try { await page.locator("#board-container, #game-board, #board, [data-game-board]").first().locator("button:not([disabled]), input:not([disabled]), [role=button]:not([aria-disabled=true]), [tabindex]:not([tabindex='-1']), [onclick], *").nth(chosen).click({ timeout: 5000 }); }
+        try { await page.locator("[data-smoke-tap]").click({ timeout: 5000 }); }
         catch (e) { fail(slug, "tap enabled board element", e.message); }
       }
       checkErrors("tap");
