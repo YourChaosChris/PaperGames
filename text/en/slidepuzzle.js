@@ -21,6 +21,13 @@ Object.assign(STRINGS.en, {
     slidepuzzle_history_loyd_title: "A claim without proof",
     slidepuzzle_history_loyd_p1: "The puzzle writer Sam Loyd claimed from 1891 until his death in 1911 that he had invented it. There is no evidence for this: he had nothing to do with its invention or its first popularity.",
     slidepuzzle_history_math_title: "Half cannot be solved",
-    slidepuzzle_history_math_p1: "As early as 1879 the mathematicians W. W. Johnson and W. E. Story showed that only half of all ways to put the tiles into the box can be solved - the rest can never be put in order. That is why PaperGames mixes every puzzle with real moves."
+    slidepuzzle_history_math_p1: "As early as 1879 the mathematicians W. W. Johnson and W. E. Story showed that only half of all ways to put the tiles into the box can be solved - the rest can never be put in order. That is why PaperGames mixes every puzzle with real moves.",
+    slidepuzzle_sum_goal: "Put the tiles in order.",
+    slidepuzzle_sum_step1: "Tap a tile next to the gap.",
+    slidepuzzle_sum_step2: "It slides into the gap.",
+    slidepuzzle_sum_step3: "You can also tap a tile further along the same row or column.",
+    slidepuzzle_pic_move: "The 8 can slide left.",
+    slidepuzzle_sum_end: "Solved when the numbers are in order and the gap is at the bottom right.",
+    slidepuzzle_pic_done: "In order.",
 });
 I18n.markTextLoaded("en");

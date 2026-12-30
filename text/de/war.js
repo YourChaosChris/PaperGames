@@ -25,6 +25,13 @@ Object.assign(STRINGS.de, {
     war_history_end_title: "Endet es immer?",
     war_history_end_p1: "Eine Partie Krieg kann sehr lange dauern und in der Theorie vielleicht nie enden. Die meisten Beschreibungen lassen auch offen, was passiert, wenn einem Spieler im Krieg die Karten ausgehen. Mathematiker haben untersucht, ob das Spiel enden muss; schon die Reihenfolge, in der gewonnene Karten unter den Stapel kommen, kann den Ausgang ändern.",
     war_history_modern_title: "Krieg bei PaperGames",
-    war_history_modern_p1: "Weil Krieg lange dauern kann, bietet PaperGames als Voreinstellung ein kurzes Spiel über 30 Runden. Gewonnene Karten kommen in zufälliger Reihenfolge unter den Stapel, und wer im Krieg nur noch eine Karte hat, deckt sie auf – eine der üblichen Lösungen für diese Frage."
+    war_history_modern_p1: "Weil Krieg lange dauern kann, bietet PaperGames als Voreinstellung ein kurzes Spiel über 30 Runden. Gewonnene Karten kommen in zufälliger Reihenfolge unter den Stapel, und wer im Krieg nur noch eine Karte hat, deckt sie auf – eine der üblichen Lösungen für diese Frage.",
+    war_sum_goal: "Gewinne alle Karten.",
+    war_sum_step1: "Beide decken die oberste Karte auf.",
+    war_sum_step2: "Die höhere Karte nimmt beide.",
+    war_sum_step3: "Gleich hoch: Krieg. Eine Karte verdeckt, eine offen.",
+    war_pic_higher: "Der König schlägt die 9.",
+    war_sum_end: "Wer keine Karte mehr aufdecken kann, verliert.",
+    war_pic_tie: "Zwei Buben. Im Krieg gewinnt das Ass alles.",
 });
 I18n.markTextLoaded("de");

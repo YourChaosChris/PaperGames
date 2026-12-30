@@ -799,5 +799,58 @@ for (const [core, d, name] of [["calcudoku", P.CALCUDOKU, "calcudoku"], ["killer
   }
 }
 
+// ---- group 9: easy games ----
+{
+  const load = (g) => { require("../rule-pics/" + g + ".js"); return P[g.toUpperCase()]; };
+  const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+  const marks = (rows, map) => rows.map((r) => r.split("").map((ch) => (ch === "." ? null : map[ch])));
+
+  const bi = load("bingo");
+  ok(bi.drawn.every((n) => bi.card.indexOf(n) >= 0), "bingo: drawn numbers are on the card");
+
+  const Fr = require("../fourinarow-core.js"), fr = load("fourinarow");
+  const colors = (rows) => { const blank = Array.from({ length: Fr.ROWS - rows.length }, () => ".".repeat(Fr.COLS)); const b = Fr.createInitialBoard(); const A = "b", D = Fr.otherColor("b"); marks(blank.concat(rows), { A, D }).forEach((row, r) => row.forEach((v, c) => { b[r][c] = v || b[r][c]; })); return b; };
+  ok(!Fr.getWinner(colors(fr.drop)) && !!Fr.getWinner(colors(fr.win)), "fourinarow: four in a diagonal");
+
+  load("gomoku");
+  ok(P.GOMOKU.board.some((r) => r.indexOf("AAAAA") >= 0), "gomoku: five");
+
+  const tt = load("tictactoe");
+  ok(tt.win[0] === "XXX" && !tt.turn.some((r) => r === "XXX"), "tictactoe: three");
+
+  const Ya = require("../yatzy-core.js"), ya = load("yatzy");
+  ok(Ya.potentialScore("fullHouse", ya.full) > 0 || Ya.potentialScore(ya.full, "fullHouse") > 0, "yatzy: full house");
+
+  const Tw = require("../twenty48-core.js"), tw = load("twenty48");
+  {
+    const grid = [tw.before.slice(), [0, 0, 0, 0], [0, 0, 0, 0], [0, 0, 0, 0]];
+    const out = Tw.slideGrid(grid, "left");
+    ok(same((out.grid || out)[0], tw.after), "twenty48: the slide");
+  }
+
+  load("pairs");
+
+  const wa = load("war");
+  ok(wa.tie[0][0] === wa.tie[1][0] && wa.war[1][0] === "A", "war: tie then ace");
+
+  load("oldmaid");
+
+  const Sn = require("../snakesladders-core.js"), sn = load("snakesladders");
+  ok(sn.ladder[1] > sn.ladder[0], "snakesladders: up");
+
+  const Sl = require("../slidepuzzle-core.js"), sl = load("slidepuzzle");
+  {
+    const st = { size: 3, tiles: sl.before.slice(), moves: 0 };
+    ok(Sl.isSolvable(st.tiles, 3) && Sl.canMove(st, 8), "slidepuzzle: the 8 can move");
+  }
+
+  const Ha = require("../hanoi-core.js"), ha = load("hanoi");
+  {
+    const st = { discs: 3, pegs: ha.start.map((p) => p.slice()), moves: 0, history: [] };
+    ok(Ha.canMove(st, 0, 2).ok, "hanoi: the step");
+    ok(same(ha.step, [[3, 2], [], [1]]), "hanoi: after the step");
+  }
+}
+
 console.log("rule-pictures: " + fails + " failures");
 process.exit(fails ? 1 : 0);

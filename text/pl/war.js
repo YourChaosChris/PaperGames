@@ -25,6 +25,13 @@ Object.assign(STRINGS.pl, {
     war_history_end_title: "Czy zawsze się kończy?",
     war_history_end_p1: "Partia Wojny może trwać bardzo długo, a teoretycznie może się nigdy nie skończyć. Większość opisów nie wyjaśnia też, co się dzieje, gdy graczowi skończą się karty podczas wojny. Matematycy badali, czy gra musi się skończyć; już kolejność, w jakiej wygrane karty wracają pod stos, może zmienić wynik.",
     war_history_modern_title: "Wojna w PaperGames",
-    war_history_modern_p1: "Ponieważ Wojna może trwać długo, PaperGames domyślnie proponuje krótką grę na 30 rund. Wygrane karty trafiają pod stos w losowej kolejności, a kto podczas wojny ma tylko jedną kartę, odkrywa ją – to jeden z typowych sposobów rozstrzygnięcia tej kwestii."
+    war_history_modern_p1: "Ponieważ Wojna może trwać długo, PaperGames domyślnie proponuje krótką grę na 30 rund. Wygrane karty trafiają pod stos w losowej kolejności, a kto podczas wojny ma tylko jedną kartę, odkrywa ją – to jeden z typowych sposobów rozstrzygnięcia tej kwestii.",
+  war_sum_goal: "Zdobądź wszystkie karty.",
+  war_sum_step1: "Obaj gracze odkrywają swoją wierzchnią kartę.",
+  war_sum_step2: "Wyższa karta zabiera obie.",
+  war_sum_step3: "Jednakowe karty: wojna. Jedna karta koszulką do góry, jedna odkryta.",
+  war_pic_higher: "Król bije dziewiątkę.",
+  war_sum_end: "Kto nie ma już karty do wyłożenia, przegrywa.",
+  war_pic_tie: "Dwa walety. Podczas wojny as zabiera wszystko."
 });
 I18n.markTextLoaded("pl");

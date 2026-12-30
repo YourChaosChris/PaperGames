@@ -31,6 +31,13 @@ Object.assign(STRINGS.de, {
     pairs_history_recall_p1: "Der Name Pelmanism wird meist auf das Pelman Institute in London zurückgeführt, das im frühen 20. Jahrhundert Kurse verkaufte, die den Verstand und das Erinnerungsvermögen schulen sollten.",
     pairs_history_modern_title: "Bei PaperGames",
     pairs_history_modern_p1: "Auf einem E-Reader drehen sich die Karten nie von selbst zurück: Ein langsamer Bildschirm soll nicht entscheiden, was du zu sehen bekommst. Die 18 Kartenbilder sind einfache schwarz-weiße Formen, die sich im Umriss unterscheiden, nicht im Farbton.",
-    pairs_history_modern_p1_store: "Die Karten drehen sich nie von selbst zurück: Ein langsamer Bildschirm soll nicht entscheiden, was du zu sehen bekommst. Die 18 Kartenbilder sind einfache schwarz-weiße Formen, die sich im Umriss unterscheiden, nicht im Farbton."
+    pairs_history_modern_p1_store: "Die Karten drehen sich nie von selbst zurück: Ein langsamer Bildschirm soll nicht entscheiden, was du zu sehen bekommst. Die 18 Kartenbilder sind einfache schwarz-weiße Formen, die sich im Umriss unterscheiden, nicht im Farbton.",
+    pairs_sum_goal: "Sammle die meisten Paare.",
+    pairs_sum_step1: "Deck zwei Karten auf.",
+    pairs_sum_step2: "Gleiches Bild: Nimm das Paar und mach weiter.",
+    pairs_sum_step3: "Ungleich: Sie werden wieder umgedreht.",
+    pairs_pic_match: "Zwei gleiche Karten: ein Paar.",
+    pairs_sum_end: "Sind alle Paare weg, gewinnen die meisten.",
+    pairs_pic_miss: "Kein Paar.",
 });
 I18n.markTextLoaded("de");

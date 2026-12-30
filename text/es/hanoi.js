@@ -19,6 +19,13 @@ Object.assign(STRINGS.es, {
     hanoi_history_legend_title: "Una leyenda inventada",
     hanoi_history_legend_p1: "La leyenda que acompañaba al juego contaba que unos sacerdotes de un templo de Benarés mueven una torre de 64 discos de oro; cuando terminen, el mundo se acabará. La leyenda formaba parte de la historia del juego, no de la historia real.",
     hanoi_history_math_title: "El mínimo de movimientos",
-    hanoi_history_math_p1: "Mover n discos exige al menos 2^n − 1 movimientos: primero los n − 1 más pequeños a la varilla del medio, luego el más grande a la meta y después los pequeños encima. Con 64 discos y un movimiento por segundo se tardaría mucho más que la edad del universo."
+    hanoi_history_math_p1: "Mover n discos exige al menos 2^n − 1 movimientos: primero los n − 1 más pequeños a la varilla del medio, luego el más grande a la meta y después los pequeños encima. Con 64 discos y un movimiento por segundo se tardaría mucho más que la edad del universo.",
+  hanoi_sum_goal: "Lleva toda la torre a la varilla de la derecha.",
+  hanoi_sum_step1: "Toca una varilla para levantar el disco de arriba.",
+  hanoi_sum_step2: "Toca otra varilla para dejarlo.",
+  hanoi_sum_step3: "Un disco nunca va sobre otro más pequeño.",
+  hanoi_pic_step: "El disco pequeño se mueve a la derecha.",
+  hanoi_sum_end: "Resuelto cuando la torre está a la derecha.",
+  hanoi_pic_done: "Hecho."
 });
 I18n.markTextLoaded("es");

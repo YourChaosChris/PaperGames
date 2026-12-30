@@ -28,6 +28,13 @@ Object.assign(STRINGS.es, {
     yatzy_history_modern_p1: "\"Yatzy\" es el nombre por el que este tipo de juego se conoce generalmente en Escandinavia, y presenta diferencias reales de reglas, no solo una etiqueta distinta: la hoja de puntuación nórdica añade dos categorías extra, Pareja y Dos Parejas, que la hoja estadounidense estándar del Yahtzee no tiene, con 15 categorías y 15 rondas en lugar de 13.",
     yatzy_history_modern_p2: "La bonificación de la sección superior también es distinta: el Yahtzee estadounidense otorga 35 puntos por alcanzar 63 o más en la sección de Unos a Seises, mientras que la hoja de puntuación escandinava del Yatzy usada aquí otorga 50 puntos por ese mismo umbral de 63 puntos - una diferencia pequeña pero real en las reglas, no solo un apodo regional para el mismo juego.",
     yatzy_history_names_title: "Una nota sobre los nombres",
-    yatzy_history_names_p1: "Yahtzee y Kniffel son marcas registradas. PaperGames no tiene relación con los titulares de estas marcas y ofrece la versión escandinava, el Yatzy, que tiene sus propias reglas para las escaleras."
+    yatzy_history_names_p1: "Yahtzee y Kniffel son marcas registradas. PaperGames no tiene relación con los titulares de estas marcas y ofrece la versión escandinava, el Yatzy, que tiene sus propias reglas para las escaleras.",
+  yatzy_sum_goal: "Consigue más puntos con cinco dados.",
+  yatzy_sum_step1: "Lanza los dados.",
+  yatzy_sum_step2: "Mantén los dados que te gusten y lanza los otros otra vez.",
+  yatzy_sum_step3: "Luego escribe el resultado en una línea libre.",
+  yatzy_pic_hold: "Los cincos en negrita se quedan.",
+  yatzy_sum_end: "Cada línea se usa una vez. El total más alto gana.",
+  yatzy_pic_full: "Tres iguales y dos iguales: un full."
 });
 I18n.markTextLoaded("es");

@@ -23,6 +23,12 @@ Object.assign(STRINGS.en, {
     gomoku_history_spread_p2: "Renju became the standard for serious tournament play, while the simpler, unrestricted ruleset played here (often called \"freestyle\" Gomoku) remained the more common casual version worldwide.",
     gomoku_history_modern_title: "A Solved First-Player Win",
     gomoku_history_modern_p1: "In 1994, researcher L. Victor Allis proved through exhaustive computer analysis (a technique called proof-number search) that freestyle Gomoku on a standard board is a forced win for the first player with perfect play.",
-    gomoku_history_modern_p2: "That result is exactly why competitive Renju exists: without its extra restrictions on Black, tournament Gomoku would be a solved formality rather than a real contest - a rare case where a solved game directly reshaped how it's played competitively, rather than just being an interesting footnote."
+    gomoku_history_modern_p2: "That result is exactly why competitive Renju exists: without its extra restrictions on Black, tournament Gomoku would be a solved formality rather than a real contest - a rare case where a solved game directly reshaped how it's played competitively, rather than just being an interesting footnote.",
+    gomoku_sum_goal: "Get five of your stones in a row.",
+    gomoku_sum_step1: "Black begins.",
+    gomoku_sum_step2: "Put a stone on a free crossing.",
+    gomoku_sum_step3: "Stones never move.",
+    gomoku_pic_five: "Five black stones in a row.",
+    gomoku_sum_end: "Five or more in a row, column or diagonal wins.",
 });
 I18n.markTextLoaded("en");

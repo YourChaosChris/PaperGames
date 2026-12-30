@@ -10,5 +10,12 @@ Object.assign(STRINGS.zh, {
     bingo_history_title: '宾果的历史',
     bingo_history_intro: '宾果源自欧洲的数字抽签和彩票。十九至二十世纪，带有卡片和数字标记的玩法广为流传。后来，图片卡也让这种简单玩法适合年幼儿童。',
     bingo_history_origin: "通常的说法是：16世纪意大利的国家彩票衍生出桌上乐透游戏，“宾果”这一名称于1920年代在美国流行开来。",
+  bingo_sum_goal: "最先拼出获胜图案。",
+  bingo_sum_step1: "抽一个数字或图片。",
+  bingo_sum_step2: "如果它在你的卡片上，就标记它。",
+  bingo_sum_step3: "图案完成时喊“宾果”。",
+  bingo_pic_mark: "抽到 8：标记它。",
+  bingo_sum_end: "玩家在游戏开始前选择的图案获胜，例如整行。",
+  bingo_pic_win: "整行。"
 });
 I18n.markTextLoaded("zh");

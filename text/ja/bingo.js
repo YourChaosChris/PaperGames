@@ -10,5 +10,12 @@ Object.assign(STRINGS.ja, {
     bingo_history_title: 'ビンゴの歴史',
     bingo_history_intro: 'ビンゴはヨーロッパの数字抽選やくじから広まりました。19世紀から20世紀にカードの数字に印を付ける遊びが各地に広がり、やがて絵カード版も子ども向けに作られました。',
     bingo_history_origin: "一般には、16世紀イタリアの国営くじから卓上のロトゲームが生まれ、「ビンゴ」という名は1920年代のアメリカで広まったとされます。",
+  bingo_sum_goal: "誰よりも早く勝利パターンを完成させましょう。",
+  bingo_sum_step1: "数字や絵を1つ引きます。",
+  bingo_sum_step2: "カードにあれば印をつけます。",
+  bingo_sum_step3: "パターンが完成したら「ビンゴ」と宣言します。",
+  bingo_pic_mark: "8が出ました。印をつけましょう。",
+  bingo_sum_end: "ゲーム前に選んだパターン（1列揃えるなど）を作ると勝ちです。",
+  bingo_pic_win: "1列揃い。"
 });
 I18n.markTextLoaded("ja");

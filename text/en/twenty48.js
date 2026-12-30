@@ -23,6 +23,12 @@ Object.assign(STRINGS.en, {
     twenty48_history_spread_p2: "This PaperGames version deliberately keeps the original's 4x4 board and 90%/10% two-or-four spawn rate rather than picking one of those variants - the same choice this collection makes everywhere else, favoring the standard, well-understood ruleset over a novel spin on it.",
     twenty48_history_modern_title: "A Small Board, Seriously Studied",
     twenty48_history_modern_p1: "Despite its simple rules, optimal 2048 play turns out to be a genuinely hard search problem because of the randomness in tile spawning: strong computer players use expectimax search (weighing moves against the probability of each possible next tile) rather than the plain minimax search a deterministic game like chess allows.",
-    twenty48_history_modern_p2: "The very best documented computer players reach the 32768 tile in most games and occasionally even 65536 - four and five doublings beyond the 2048 tile that most human players are thrilled to ever see once."
+    twenty48_history_modern_p2: "The very best documented computer players reach the 32768 tile in most games and occasionally even 65536 - four and five doublings beyond the 2048 tile that most human players are thrilled to ever see once.",
+    twenty48_sum_goal: "Reach a tile with 2048.",
+    twenty48_sum_step1: "Slide all tiles in one direction.",
+    twenty48_sum_step2: "Equal tiles that meet become one with their sum.",
+    twenty48_sum_step3: "A new tile appears.",
+    twenty48_pic_slide: "Slide left: 2 and 2 become 4.",
+    twenty48_sum_end: "The game ends when nothing can move any more.",
 });
 I18n.markTextLoaded("en");

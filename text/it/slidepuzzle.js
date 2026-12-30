@@ -21,6 +21,13 @@ Object.assign(STRINGS.it, {
     slidepuzzle_history_loyd_title: "Un’affermazione senza prove",
     slidepuzzle_history_loyd_p1: "L’autore di enigmi Sam Loyd sostenne dal 1891 fino alla sua morte nel 1911 di averlo inventato. Non ci sono prove: non ebbe alcun ruolo nella sua invenzione né nel suo primo successo.",
     slidepuzzle_history_math_title: "La metà non ha soluzione",
-    slidepuzzle_history_math_p1: "Già nel 1879 i matematici W. W. Johnson e W. E. Story dimostrarono che solo la metà dei modi di mettere le tessere nella scatola è risolvibile – il resto non si può mai mettere in ordine. Per questo PaperGames mescola ogni puzzle con mosse vere."
+    slidepuzzle_history_math_p1: "Già nel 1879 i matematici W. W. Johnson e W. E. Story dimostrarono che solo la metà dei modi di mettere le tessere nella scatola è risolvibile – il resto non si può mai mettere in ordine. Per questo PaperGames mescola ogni puzzle con mosse vere.",
+  slidepuzzle_sum_goal: "Metti le tessere in ordine.",
+  slidepuzzle_sum_step1: "Tocca una tessera vicino al vuoto.",
+  slidepuzzle_sum_step2: "Scivola nel vuoto.",
+  slidepuzzle_sum_step3: "Puoi anche toccare una tessera più lontano nella stessa riga o colonna.",
+  slidepuzzle_pic_move: "L'8 può scivolare a sinistra.",
+  slidepuzzle_sum_end: "Risolto quando i numeri sono in ordine e il vuoto è in basso a destra.",
+  slidepuzzle_pic_done: "In ordine."
 });
 I18n.markTextLoaded("it");

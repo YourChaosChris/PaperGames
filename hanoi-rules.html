@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_hanoi_desc">Move the whole tower of discs to the right rod, one disc at a time, never a bigger disc on a smaller one. 3 to 8 discs, move counter, undo and hints.</p>
       <p data-i18n="hanoi_rules_intro">A tower of discs, the smallest on top, stands on the left rod. Move it to the right rod.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="hanoi_sum_goal">Move the whole tower to the right peg.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="hanoi_sum_step1">Tap a peg to lift its top disc.</li>
+          <li data-i18n="hanoi_sum_step2">Tap another peg to put it down.</li>
+          <li data-i18n="hanoi_sum_step3">A disc never goes on a smaller one.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="hanoi-step"></div>
+          <figcaption data-i18n="hanoi_pic_step">The small disc moves to the right.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="hanoi_sum_end">Solved when the tower stands on the right.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="hanoi-done"></div>
+          <figcaption data-i18n="hanoi_pic_done">Done.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="hanoi_rules_basics_title">The rules</h2>
       <dl class="rule-list">
         <dt data-i18n="hanoi_term_move">A move</dt>
@@ -114,5 +136,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/hanoi.js"></script>
 </body>
 </html>

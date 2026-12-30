@@ -25,6 +25,13 @@ Object.assign(STRINGS.fr, {
     war_history_end_title: "Finit-elle toujours ?",
     war_history_end_p1: "Une partie de Bataille peut durer très longtemps et, en théorie, ne jamais finir. La plupart des descriptions ne disent pas non plus clairement ce qui se passe quand un joueur n'a plus de cartes pendant une bataille. Des mathématiciens ont étudié si le jeu doit finir ; l'ordre dans lequel les cartes gagnées retournent sous le tas peut changer l'issue.",
     war_history_modern_title: "La Bataille chez PaperGames",
-    war_history_modern_p1: "Comme la Bataille peut durer longtemps, PaperGames propose par défaut une partie courte de 30 tours. Les cartes gagnées vont sous le tas dans un ordre aléatoire, et un joueur qui n'a plus qu'une carte pendant une bataille la retourne – l'une des façons courantes de régler cette question."
+    war_history_modern_p1: "Comme la Bataille peut durer longtemps, PaperGames propose par défaut une partie courte de 30 tours. Les cartes gagnées vont sous le tas dans un ordre aléatoire, et un joueur qui n'a plus qu'une carte pendant une bataille la retourne – l'une des façons courantes de régler cette question.",
+  war_sum_goal: "Gagne toutes les cartes.",
+  war_sum_step1: "Chacun retourne sa carte du dessus.",
+  war_sum_step2: "La carte la plus haute prend les deux.",
+  war_sum_step3: "Cartes égales : guerre. Une carte face cachée, une face visible.",
+  war_pic_higher: "Le roi bat le 9.",
+  war_sum_end: "Celui qui n'a plus de carte à retourner perd.",
+  war_pic_tie: "Deux valets. Dans la guerre, l'as gagne tout."
 });
 I18n.markTextLoaded("fr");

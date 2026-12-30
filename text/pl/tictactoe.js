@@ -25,6 +25,13 @@ Object.assign(STRINGS.pl, {
     tictactoe_history_spread_p2: "W Stanach Zjednoczonych w XX wieku przyjęła się nazwa tic-tac-toe. Być może pochodzi od „tick-tack”, dawnej odmiany tryktraka znanej w Anglii już w XVI wieku.",
     tictactoe_history_modern_title: "Jedna z pierwszych gier komputerowych",
     tictactoe_history_modern_p1: "W 1952 roku A. S. (Sandy) Douglas napisał na Uniwersytecie Cambridge program OXO dla komputera EDSAC, w ramach swojej pracy doktorskiej o współdziałaniu człowieka z komputerem. Pole wybierało się tarczą telefonu, a komputer grał bezbłędnie. OXO należy do pierwszych znanych gier wideo.",
-    tictactoe_history_modern_p2: "Gra jest na tyle mała, że da się ją policzyć w całości: z dokładnością do obrotów i odbić istnieje 26 830 możliwych partii, a przy bezbłędnej grze każda kończy się remisem. Dokładnie tak działa tu poziom Trudny – przed każdym ruchem sprawdza wszystkie możliwe dalsze przebiegi."
+    tictactoe_history_modern_p2: "Gra jest na tyle mała, że da się ją policzyć w całości: z dokładnością do obrotów i odbić istnieje 26 830 możliwych partii, a przy bezbłędnej grze każda kończy się remisem. Dokładnie tak działa tu poziom Trudny – przed każdym ruchem sprawdza wszystkie możliwe dalsze przebiegi.",
+  tictactoe_sum_goal: "Ułóż trzy swoje znaki w rzędzie.",
+  tictactoe_sum_step1: "Gracz 1 ma krzyżyk, gracz 2 kółko.",
+  tictactoe_sum_step2: "Ruchy wykonujcie na zmianę.",
+  tictactoe_sum_step3: "Dotknij wolnego pola.",
+  tictactoe_pic_turn: "Po jednym znaku.",
+  tictactoe_sum_end: "Trzy w rzędzie wygrywają. Dziewięć zajętych pól bez tego to remis.",
+  tictactoe_pic_win: "Trzy krzyżyki."
 });
 I18n.markTextLoaded("pl");

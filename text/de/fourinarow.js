@@ -23,6 +23,13 @@ Object.assign(STRINGS.de, {
     fourinarow_history_spread_p2: "Das simple physische Design – ein senkrechtes Gitter, zwei Farben von Scheiben, die Schwerkraft übernimmt das Sortieren – machte es billig in der Herstellung und in Sekunden erlernbar, ein großer Grund dafür, dass es seit Jahrzehnten ein fester Bestandteil von Familien- und Reisespielesammlungen ist.",
     fourinarow_history_modern_title: "Ein vollständig gelöstes Spiel",
     fourinarow_history_modern_p1: "1988 bewiesen zwei unabhängig voneinander arbeitende Forscher – James D. Allen und Victor Allis –, dass Vier Gewinnt bei perfektem Spiel ein Sieg für den ersten Spieler ist: Der erste Spieler gewinnt, wenn er in der exakten Mittelspalte beginnt, und kann gegen jede Verteidigung einen Sieg erzwingen.",
-    fourinarow_history_modern_p2: "Damit steht Vier Gewinnt neben Dame und Mühle als klassisches Spiel, dessen Ausgang heute mathematisch feststeht – auch wenn, wie bei jenen, das theoretische Ergebnis nichts an dem Können ändert, das eine echte Partie zwischen zwei Menschen weiterhin erfordert."
+    fourinarow_history_modern_p2: "Damit steht Vier Gewinnt neben Dame und Mühle als klassisches Spiel, dessen Ausgang heute mathematisch feststeht – auch wenn, wie bei jenen, das theoretische Ergebnis nichts an dem Können ändert, das eine echte Partie zwischen zwei Menschen weiterhin erfordert.",
+    fourinarow_sum_goal: "Bring vier eigene Steine in eine Reihe.",
+    fourinarow_sum_step1: "Wähle eine Spalte.",
+    fourinarow_sum_step2: "Dein Stein fällt auf den untersten freien Platz.",
+    fourinarow_sum_step3: "Dann ist der andere dran.",
+    fourinarow_pic_drop: "Die Steine stapeln sich von unten.",
+    fourinarow_sum_end: "Vier waagerecht, senkrecht oder schräg gewinnen. Ist alles voll, ist es remis.",
+    fourinarow_pic_win: "Vier in der Schräge.",
 });
 I18n.markTextLoaded("de");

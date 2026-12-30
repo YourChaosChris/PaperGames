@@ -24,6 +24,12 @@ Object.assign(STRINGS.zh, {
     sl_history_england_p1: "19世纪90年代，这个游戏传到了英国。已知最早的英文版本由 F. H. 艾尔斯出版，于1892年10月登记。后来它也在美国销售，从1943年起用的是另一个名字。",
     sl_history_modern_title: "PaperGames 的蛇梯棋",
     sl_history_modern_p1: "PaperGames 使用两个自己的棋盘，梯子和蛇的布置也是自己的，其中有一个给小小孩的 50 格小棋盘。棋子按形状而不是颜色区分，所以游戏在黑白电子墨水屏上也能玩，走法以文字显示在状态行里，而不是用动画。",
-    sl_history_modern_p1_store: "PaperGames 使用两个自己的棋盘，梯子和蛇的布置也是自己的，其中有一个给小小孩的 50 格小棋盘。。"
+    sl_history_modern_p1_store: "PaperGames 使用两个自己的棋盘，梯子和蛇的布置也是自己的，其中有一个给小小孩的 50 格小棋盘。。",
+  snakesladders_sum_goal: "最先到达最后一格。",
+  snakesladders_sum_step1: "掷骰子前进。",
+  snakesladders_sum_step2: "梯子底部：爬上去。",
+  snakesladders_sum_step3: "蛇头：滑下去。",
+  snakesladders_pic_ladder: "停在3上就爬到8。",
+  snakesladders_sum_end: "最先到最后一格的人获胜。"
 });
 I18n.markTextLoaded("zh");

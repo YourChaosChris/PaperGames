@@ -25,6 +25,13 @@ Object.assign(STRINGS.en, {
     war_history_end_title: "Does It Always End?",
     war_history_end_p1: "A game of War can take very long, and in theory it might never end. Most descriptions are also unclear about what happens when a player runs out of cards during a war. Mathematicians have studied whether the game must end; the order in which won cards go back under the pile can change the outcome.",
     war_history_modern_title: "War at PaperGames",
-    war_history_modern_p1: "Because War can last a long time, PaperGames offers a short game of 30 rounds as the default. Won cards go under the pile in random order, and a player with only one card left in a war turns it up - one of the common ways of settling that question."
+    war_history_modern_p1: "Because War can last a long time, PaperGames offers a short game of 30 rounds as the default. Won cards go under the pile in random order, and a player with only one card left in a war turns it up - one of the common ways of settling that question.",
+    war_sum_goal: "Win all the cards.",
+    war_sum_step1: "Both turn up their top card.",
+    war_sum_step2: "The higher card takes both.",
+    war_sum_step3: "Equal cards: war. One card face down, one face up.",
+    war_pic_higher: "The king beats the 9.",
+    war_sum_end: "Who has no card left to turn up loses.",
+    war_pic_tie: "Two jacks. In the war the ace wins everything.",
 });
 I18n.markTextLoaded("en");

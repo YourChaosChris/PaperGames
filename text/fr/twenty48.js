@@ -23,6 +23,12 @@ Object.assign(STRINGS.fr, {
     twenty48_history_spread_p2: "Cette version d'PaperGames conserve délibérément le plateau 4x4 original et le taux d'apparition de 90 %/10 % pour les tuiles deux ou quatre, plutôt que d'adopter l'une de ces variantes - le même choix que fait cette collection partout ailleurs, en privilégiant le règlement standard et bien connu plutôt qu'une variation originale.",
     twenty48_history_modern_title: "Un petit plateau, sérieusement étudié",
     twenty48_history_modern_p1: "Malgré ses règles simples, jouer au 2048 de façon optimale se révèle être un problème de recherche véritablement difficile à cause du hasard dans l'apparition des tuiles : les meilleurs joueurs informatiques utilisent une recherche expectiminimax (pesant les coups selon la probabilité de chaque tuile suivante possible) plutôt que la simple recherche minimax que permet un jeu déterministe comme les échecs.",
-    twenty48_history_modern_p2: "Les meilleurs joueurs informatiques documentés atteignent la tuile 32768 dans la plupart des parties et parfois même 65536 - quatre et cinq doublements au-delà de la tuile 2048 que la plupart des joueurs humains sont ravis d'apercevoir ne serait-ce qu'une fois."
+    twenty48_history_modern_p2: "Les meilleurs joueurs informatiques documentés atteignent la tuile 32768 dans la plupart des parties et parfois même 65536 - quatre et cinq doublements au-delà de la tuile 2048 que la plupart des joueurs humains sont ravis d'apercevoir ne serait-ce qu'une fois.",
+  twenty48_sum_goal: "Atteins la case 2048.",
+  twenty48_sum_step1: "Fais glisser toutes les cases dans une direction.",
+  twenty48_sum_step2: "Deux cases égales qui se touchent en forment une seule avec leur somme.",
+  twenty48_sum_step3: "Une nouvelle case apparaît.",
+  twenty48_pic_slide: "Glisser à gauche : 2 et 2 font 4.",
+  twenty48_sum_end: "La partie finit quand plus rien ne peut bouger."
 });
 I18n.markTextLoaded("fr");

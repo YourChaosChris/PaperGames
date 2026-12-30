@@ -31,6 +31,13 @@ Object.assign(STRINGS.ja, {
     pairs_history_recall_p1: "Pelmanismという名前は、ふつうロンドンのペルマン研究所（Pelman Institute）にさかのぼるとされます。この研究所は20世紀初めに、頭脳と思い出す力を鍛えるための講座を販売していました。",
     pairs_history_modern_title: "PaperGamesでは",
     pairs_history_modern_p1: "電子書籍リーダーでは、カードが勝手に裏返ることはありません。表示の遅い画面に、何が見えるかを決めさせるべきではないからです。18種類のカードの絵柄は、濃淡ではなく輪郭で区別できるシンプルな白黒の図形です。",
-    pairs_history_modern_p1_store: "。表示の遅い画面に、何が見えるかを決めさせるべきではないからです。18種類のカードの絵柄は、濃淡ではなく輪郭で区別できるシンプルな白黒の図形です。"
+    pairs_history_modern_p1_store: "。表示の遅い画面に、何が見えるかを決めさせるべきではないからです。18種類のカードの絵柄は、濃淡ではなく輪郭で区別できるシンプルな白黒の図形です。",
+  pairs_sum_goal: "ペアを一番多く集めましょう。",
+  pairs_sum_step1: "カードを2枚めくります。",
+  pairs_sum_step2: "同じ絵柄：ペアを獲得し、もう一度めくれます。",
+  pairs_sum_step3: "違う絵柄：裏に戻ります。",
+  pairs_pic_match: "同じカードが2枚：ペア。",
+  pairs_sum_end: "すべてのペアが取られたら、ペアが一番多い人の勝ちです。",
+  pairs_pic_miss: "ペアではありません。"
 });
 I18n.markTextLoaded("ja");

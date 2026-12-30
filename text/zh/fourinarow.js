@@ -23,6 +23,13 @@ Object.assign(STRINGS.zh, {
     fourinarow_history_spread_p2: "它简洁的实体设计——一个竖立的网格、两种颜色的棋子、靠重力完成分拣——使它成本低廉、易于生产，也让任何人都能在几秒钟内学会玩法，这正是它几十年来始终是家庭和旅行必备游戏的重要原因。",
     fourinarow_history_modern_title: "一款被完全破解的游戏",
     fourinarow_history_modern_p1: "1988 年，两位各自独立研究的学者——詹姆斯·D·艾伦（James D. Allen）和维克多·阿利斯（Victor Allis）——证明了在双方都下出最佳着法的情况下，四子棋是先手必胜的：先手方只要从正中间那一列开始，就能对任何防守都强行取胜。",
-    fourinarow_history_modern_p2: "这让四子棋与西洋跳棋、九子棋一起，跻身那些结果已被数学方式精确证实的经典游戏之列——不过和那些游戏一样，知道理论结果，丝毫不会削弱两位真人对局时所需要的实战技巧。"
+    fourinarow_history_modern_p2: "这让四子棋与西洋跳棋、九子棋一起，跻身那些结果已被数学方式精确证实的经典游戏之列——不过和那些游戏一样，知道理论结果，丝毫不会削弱两位真人对局时所需要的实战技巧。",
+  fourinarow_sum_goal: "让四个你的棋子排成一排。",
+  fourinarow_sum_step1: "选一列。",
+  fourinarow_sum_step2: "你的棋子掉进最低的空白处。",
+  fourinarow_sum_step3: "然后另一个玩家移动。",
+  fourinarow_pic_drop: "棋子从底部堆起。",
+  fourinarow_sum_end: "横、竖或斜四连即胜。棋盘满为平手。",
+  fourinarow_pic_win: "斜线四连。"
 });
 I18n.markTextLoaded("zh");

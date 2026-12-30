@@ -23,6 +23,13 @@ Object.assign(STRINGS.ja, {
     oldmaid_history_cards_title: "特別な絵札",
     oldmaid_history_cards_p1: "ドイツ語圏では、ふつう31枚か37枚の特別な絵札で遊ぶことがよくあり、1枚だけのカードはたいてい煙突掃除人か黒ネコです。黒いジャックを1枚抜いた32枚のふつうのトランプでも遊べます。負けた人は顔にすすを塗られることがよくあります。",
     oldmaid_history_modern_title: "PaperGamesのババ抜き",
-    oldmaid_history_modern_p1: "PaperGamesでは「ペア」の動物の絵を使い、黒いピーターをシルクハットの黒ネコとして描いています。カードに文字がないので、まだ字が読めない子どもや言葉がわからない子どもも遊べます。"
+    oldmaid_history_modern_p1: "PaperGamesでは「ペア」の動物の絵を使い、黒いピーターをシルクハットの黒ネコとして描いています。カードに文字がないので、まだ字が読めない子どもや言葉がわからない子どもも遊べます。",
+  oldmaid_sum_goal: "最後にババを持たないようにしましょう。",
+  oldmaid_sum_step1: "手札のペアをすべて場に出します。",
+  oldmaid_sum_step2: "隣のプレイヤーから裏向きのカードを1枚引きます。",
+  oldmaid_sum_step3: "ペアができた？ 場に出しましょう。",
+  oldmaid_pic_pair: "同じ動物が2枚でペアになります。",
+  oldmaid_sum_end: "最後にババを持っていた人の負けです。",
+  oldmaid_pic_peter: "シルクハットをかぶった猫には相棒がいません。"
 });
 I18n.markTextLoaded("ja");

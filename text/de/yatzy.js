@@ -28,6 +28,13 @@ Object.assign(STRINGS.de, {
     yatzy_history_modern_p1: "\"Yatzy\" ist der Name, unter dem diese Spielart in Skandinavien allgemein bekannt ist, und es unterscheidet sich nicht nur durch die Bezeichnung, sondern auch durch echte Regeln: Der nordische Spielbogen enthält zwei zusätzliche Kategorien, Ein Paar und Zwei Paare, die der amerikanische Yahtzee-Bogen nicht kennt - macht 15 Kategorien und 15 Runden statt 13.",
     yatzy_history_modern_p2: "Auch der Bonus im oberen Bereich unterscheidet sich: Das amerikanische Yahtzee vergibt 35 Punkte, wenn man im Bereich Einser bis Sechser 63 oder mehr Punkte erreicht, während der hier verwendete skandinavische Yatzy-Spielbogen für dieselbe Schwelle von 63 Punkten 50 Punkte vergibt - ein kleiner, aber echter Unterschied im Regelwerk, nicht nur ein regionaler Spitzname für dasselbe Spiel.",
     yatzy_history_names_title: "Ein Hinweis zu den Namen",
-    yatzy_history_names_p1: "Yahtzee und Kniffel sind eingetragene Marken. PaperGames steht in keiner Verbindung zu den Inhabern dieser Marken und bietet die skandinavische Fassung Yatzy an, die eigene Regeln für die Straßen hat."
+    yatzy_history_names_p1: "Yahtzee und Kniffel sind eingetragene Marken. PaperGames steht in keiner Verbindung zu den Inhabern dieser Marken und bietet die skandinavische Fassung Yatzy an, die eigene Regeln für die Straßen hat.",
+    yatzy_sum_goal: "Sammle mit fünf Würfeln die meisten Punkte.",
+    yatzy_sum_step1: "Würfle.",
+    yatzy_sum_step2: "Halte Würfel fest und würfle die anderen noch einmal.",
+    yatzy_sum_step3: "Dann trag das Ergebnis in eine freie Zeile ein.",
+    yatzy_pic_hold: "Die dicken Fünfen bleiben liegen.",
+    yatzy_sum_end: "Jede Zeile gibt es nur einmal. Die höchste Summe gewinnt.",
+    yatzy_pic_full: "Drei und zwei Gleiche: ein Full House.",
 });
 I18n.markTextLoaded("de");

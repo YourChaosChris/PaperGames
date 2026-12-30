@@ -25,6 +25,13 @@ Object.assign(STRINGS.nl, {
     war_history_end_title: "Eindigt het altijd?",
     war_history_end_p1: "Een potje oorlogje kan heel lang duren en in theorie misschien nooit eindigen. De meeste beschrijvingen laten ook open wat er gebeurt als een speler tijdens een oorlog geen kaarten meer heeft. Wiskundigen hebben onderzocht of het spel moet eindigen; de volgorde waarin gewonnen kaarten onder de stapel gaan, kan de uitkomst veranderen.",
     war_history_modern_title: "Oorlogje bij PaperGames",
-    war_history_modern_p1: "Omdat oorlogje lang kan duren, biedt PaperGames standaard een kort spel van 30 rondes. Gewonnen kaarten gaan in willekeurige volgorde onder de stapel, en wie in een oorlog nog maar één kaart heeft, draait die om – een van de gangbare oplossingen voor die vraag."
+    war_history_modern_p1: "Omdat oorlogje lang kan duren, biedt PaperGames standaard een kort spel van 30 rondes. Gewonnen kaarten gaan in willekeurige volgorde onder de stapel, en wie in een oorlog nog maar één kaart heeft, draait die om – een van de gangbare oplossingen voor die vraag.",
+  war_sum_goal: "Win alle kaarten.",
+  war_sum_step1: "Beiden draaien hun bovenste kaart om.",
+  war_sum_step2: "De grotere kaart neemt beide.",
+  war_sum_step3: "Gelijke kaarten: oorlog. Eén kaart dicht, één open.",
+  war_pic_higher: "De koning wint van de 9.",
+  war_sum_end: "Wie geen kaart meer heeft om om te draaien, verliest.",
+  war_pic_tie: "Twee boeren. In de oorlog wint de as alles."
 });
 I18n.markTextLoaded("nl");

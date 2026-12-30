@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_war_desc">The simple card game of pure luck: both turn up a card, the higher one takes both - and on a tie it's war. 32 cards, against the computer, no decisions; a short game of 30 rounds or play to the end.</p>
       <p data-i18n="war_rules_intro">A card game of pure luck for two: the higher card wins, and a tie means war.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="war_sum_goal">Win all the cards.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="war_sum_step1">Both turn up their top card.</li>
+          <li data-i18n="war_sum_step2">The higher card takes both.</li>
+          <li data-i18n="war_sum_step3">Equal cards: war. One card face down, one face up.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="war-higher"></div>
+          <figcaption data-i18n="war_pic_higher">The king beats the 9.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="war-tie"></div>
+          <figcaption data-i18n="war_pic_tie">Two jacks. In the war the ace wins everything.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="war_sum_end">Who has no card left to turn up loses.</p>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="war_rules_basics_title">The rules</h2>
       <dl class="rule-list">
         <dt data-i18n="war_term_cards">The cards</dt>
@@ -123,5 +145,8 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="card-faces.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/war.js"></script>
 </body>
 </html>

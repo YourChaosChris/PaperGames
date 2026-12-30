@@ -23,6 +23,12 @@ Object.assign(STRINGS.de, {
     gomoku_history_spread_p2: "Renju wurde zum Standard für ernsthaften Turnierbetrieb, während die einfachere, uneingeschränkte Regelvariante, die hier gespielt wird (oft „Freestyle“-Gomoku genannt), weltweit die verbreitetere Freizeitversion blieb.",
     gomoku_history_modern_title: "Ein gelöster Sieg für den ersten Spieler",
     gomoku_history_modern_p1: "1994 bewies der Forscher L. Victor Allis durch erschöpfende Computeranalyse (eine Technik namens Proof-Number-Search), dass Freestyle-Gomoku auf einem Standardbrett bei perfektem Spiel ein erzwungener Sieg für den ersten Spieler ist.",
-    gomoku_history_modern_p2: "Genau deshalb gibt es das wettkampftaugliche Renju: Ohne seine zusätzlichen Einschränkungen für Schwarz wäre Turnier-Gomoku eine gelöste Formsache statt eines echten Wettstreits – ein seltener Fall, in dem ein gelöstes Spiel direkt verändert hat, wie es im Wettkampf gespielt wird, statt nur eine interessante Randnotiz zu bleiben."
+    gomoku_history_modern_p2: "Genau deshalb gibt es das wettkampftaugliche Renju: Ohne seine zusätzlichen Einschränkungen für Schwarz wäre Turnier-Gomoku eine gelöste Formsache statt eines echten Wettstreits – ein seltener Fall, in dem ein gelöstes Spiel direkt verändert hat, wie es im Wettkampf gespielt wird, statt nur eine interessante Randnotiz zu bleiben.",
+    gomoku_sum_goal: "Bring fünf eigene Steine in eine Reihe.",
+    gomoku_sum_step1: "Schwarz beginnt.",
+    gomoku_sum_step2: "Setz einen Stein auf einen freien Kreuzungspunkt.",
+    gomoku_sum_step3: "Steine werden nie bewegt.",
+    gomoku_pic_five: "Fünf schwarze Steine in einer Reihe.",
+    gomoku_sum_end: "Fünf oder mehr waagerecht, senkrecht oder schräg gewinnen.",
 });
 I18n.markTextLoaded("de");

@@ -24,6 +24,12 @@ Object.assign(STRINGS.de, {
     sl_history_england_p1: "In den 1890er-Jahren kam das Spiel nach Großbritannien. Die älteste bekannte englische Ausgabe, von F. H. Ayres, wurde im Oktober 1892 eingetragen. Später wurde es auch in den USA verkauft, ab 1943 unter anderem Namen.",
     sl_history_modern_title: "Das Leiterspiel bei PaperGames",
     sl_history_modern_p1: "PaperGames verwendet zwei eigene Pläne mit eigener Anordnung der Leitern und Schlangen, darunter einen kleinen mit 50 Feldern für kleine Kinder. Die Figuren unterscheiden sich durch die Form statt durch die Farbe, damit das Spiel auf Schwarz-Weiß-E-Ink funktioniert, und die Züge stehen in der Statuszeile, statt animiert zu werden.",
-    sl_history_modern_p1_store: "PaperGames verwendet zwei eigene Pläne mit eigener Anordnung der Leitern und Schlangen, darunter einen kleinen mit 50 Feldern für kleine Kinder. Die Figuren unterscheiden sich durch die Form statt durch die Farbe, und die Züge stehen in der Statuszeile, statt animiert zu werden."
+    sl_history_modern_p1_store: "PaperGames verwendet zwei eigene Pläne mit eigener Anordnung der Leitern und Schlangen, darunter einen kleinen mit 50 Feldern für kleine Kinder. Die Figuren unterscheiden sich durch die Form statt durch die Farbe, und die Züge stehen in der Statuszeile, statt animiert zu werden.",
+    snakesladders_sum_goal: "Erreiche als Erster das letzte Feld.",
+    snakesladders_sum_step1: "Würfle und zieh.",
+    snakesladders_sum_step2: "Am Fuß einer Leiter: hochklettern.",
+    snakesladders_sum_step3: "Auf einem Schlangenkopf: hinunterrutschen.",
+    snakesladders_pic_ladder: "Wer auf 3 landet, klettert auf 8.",
+    snakesladders_sum_end: "Wer zuerst auf dem letzten Feld ist, gewinnt.",
 });
 I18n.markTextLoaded("de");

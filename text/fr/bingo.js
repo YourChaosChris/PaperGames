@@ -10,5 +10,12 @@ Object.assign(STRINGS.fr, {
     bingo_history_title: 'Histoire du bingo',
     bingo_history_intro: 'Le bingo vient des tirages de nombres et des loteries européennes. Aux XIXe et XXe siècles, les versions avec cartes et nombres marqués se sont répandues. Les cartes illustrées ont ensuite rendu cette idée simple accessible aux jeunes enfants.',
     bingo_history_origin: "Selon le récit habituel, une loterie d'État en Italie au XVIe siècle a donné naissance aux jeux de loto de table ; le nom Bingo s'est répandu aux États-Unis dans les années 1920.",
+  bingo_sum_goal: "Sois le premier à compléter le motif gagnant.",
+  bingo_sum_step1: "Tire un numéro ou une image.",
+  bingo_sum_step2: "Coche-le s'il est sur ta carte.",
+  bingo_sum_step3: "Crie bingo quand ton motif est complet.",
+  bingo_pic_mark: "Le 8 est sorti : coche-le.",
+  bingo_sum_end: "Le motif choisi avant la partie gagne, par exemple une ligne complète.",
+  bingo_pic_win: "Une ligne complète."
 });
 I18n.markTextLoaded("fr");

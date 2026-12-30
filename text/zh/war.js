@@ -25,6 +25,13 @@ Object.assign(STRINGS.zh, {
     war_history_end_title: "一定会结束吗？",
     war_history_end_p1: "一局可能打得很久，理论上甚至可能永远打不完。大多数说明也没讲清楚：开战时一方的牌用完了该怎么办。数学家研究过这个游戏是否一定会结束；仅仅是赢来的牌放回牌堆底下的顺序，就可能改变结果。",
     war_history_modern_title: "PaperGames 的比大小",
-    war_history_modern_p1: "因为这种游戏可能很长，PaperGames 默认提供 30 轮的短局。赢来的牌以随机顺序放到牌堆底下，开战时只剩一张牌的玩家把它翻开——这是处理这个问题的常见办法之一。"
+    war_history_modern_p1: "因为这种游戏可能很长，PaperGames 默认提供 30 轮的短局。赢来的牌以随机顺序放到牌堆底下，开战时只剩一张牌的玩家把它翻开——这是处理这个问题的常见办法之一。",
+  war_sum_goal: "赢所有牌。",
+  war_sum_step1: "两人各自翻开顶牌。",
+  war_sum_step2: "大点的牌赢两张。",
+  war_sum_step3: "一样的牌：开战。一张翻下，一张翻上。",
+  war_pic_higher: "国王打败 9。",
+  war_sum_end: "没有牌可翻的人输。",
+  war_pic_tie: "两个 J。开战时，A 赢全部。"
 });
 I18n.markTextLoaded("zh");

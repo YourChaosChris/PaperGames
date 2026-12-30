@@ -21,6 +21,13 @@ Object.assign(STRINGS.ja, {
     slidepuzzle_history_loyd_title: "証拠のない主張",
     slidepuzzle_history_loyd_p1: "パズル作家のサム・ロイドは、1891年から1911年になくなるまで、自分が考えたと言いつづけました。その証拠はなく、ロイドは考案にも最初の流行にも関わっていません。",
     slidepuzzle_history_math_title: "半分はとけない",
-    slidepuzzle_history_math_p1: "1879年にはもう、数学者のW. W. ジョンソンとW. E. ストーリーが、タイルを箱に入れる入れ方のうち、とけるのは半分だけだと示しました。残りはどうやっても順番になりません。だからPaperGamesは、どのパズルも本当の手でまぜます。"
+    slidepuzzle_history_math_p1: "1879年にはもう、数学者のW. W. ジョンソンとW. E. ストーリーが、タイルを箱に入れる入れ方のうち、とけるのは半分だけだと示しました。残りはどうやっても順番になりません。だからPaperGamesは、どのパズルも本当の手でまぜます。",
+  slidepuzzle_sum_goal: "タイルを順番通りに並べましょう。",
+  slidepuzzle_sum_step1: "空きマスの隣にあるタイルをタップします。",
+  slidepuzzle_sum_step2: "空きマスにタイルがスライドします。",
+  slidepuzzle_sum_step3: "同じ行や列にある少し離れたタイルをタップすることもできます。",
+  slidepuzzle_pic_move: "8は左にスライドできます。",
+  slidepuzzle_sum_end: "数字が順番に並び、空きマスが右下に来たらクリアです。",
+  slidepuzzle_pic_done: "順番通り。"
 });
 I18n.markTextLoaded("ja");

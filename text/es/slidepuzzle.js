@@ -21,6 +21,13 @@ Object.assign(STRINGS.es, {
     slidepuzzle_history_loyd_title: "Una afirmación sin pruebas",
     slidepuzzle_history_loyd_p1: "El autor de acertijos Sam Loyd afirmó desde 1891 hasta su muerte en 1911 que él lo había inventado. No hay pruebas de ello: no tuvo nada que ver con su invención ni con su primer éxito.",
     slidepuzzle_history_math_title: "La mitad no tiene solución",
-    slidepuzzle_history_math_p1: "Ya en 1879 los matemáticos W. W. Johnson y W. E. Story demostraron que solo la mitad de las formas de colocar las fichas en la caja tiene solución; el resto nunca se puede ordenar. Por eso PaperGames mezcla cada puzle con movimientos reales."
+    slidepuzzle_history_math_p1: "Ya en 1879 los matemáticos W. W. Johnson y W. E. Story demostraron que solo la mitad de las formas de colocar las fichas en la caja tiene solución; el resto nunca se puede ordenar. Por eso PaperGames mezcla cada puzle con movimientos reales.",
+  slidepuzzle_sum_goal: "Ordena las fichas.",
+  slidepuzzle_sum_step1: "Toca una ficha junto al hueco.",
+  slidepuzzle_sum_step2: "Se desliza al hueco.",
+  slidepuzzle_sum_step3: "También puedes tocar una ficha más lejana de la misma fila o columna.",
+  slidepuzzle_pic_move: "El 8 puede deslizarse a la izquierda.",
+  slidepuzzle_sum_end: "Resuelto cuando los números están en orden y el hueco en la esquina inferior derecha.",
+  slidepuzzle_pic_done: "En orden."
 });
 I18n.markTextLoaded("es");

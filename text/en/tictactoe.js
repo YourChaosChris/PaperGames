@@ -25,6 +25,13 @@ Object.assign(STRINGS.en, {
     tictactoe_history_spread_p2: "In the United States it came to be called tic-tac-toe during the 20th century. The name may go back to \"tick-tack\", an old form of backgammon known in England since the 16th century.",
     tictactoe_history_modern_title: "One of the First Computer Games",
     tictactoe_history_modern_p1: "In 1952 A. S. (Sandy) Douglas wrote OXO for the EDSAC computer at the University of Cambridge, as part of his doctoral thesis on how people and computers interact. Players picked their square with a rotary telephone dial, and the computer played a perfect game. OXO counts among the first known video games.",
-    tictactoe_history_modern_p2: "The game is small enough to be worked out completely: up to rotations and reflections there are 26,830 possible games, and with perfect play every game ends in a draw. The Hard level here does exactly that - before each move it looks at every possible way the game can go on."
+    tictactoe_history_modern_p2: "The game is small enough to be worked out completely: up to rotations and reflections there are 26,830 possible games, and with perfect play every game ends in a draw. The Hard level here does exactly that - before each move it looks at every possible way the game can go on.",
+    tictactoe_sum_goal: "Get three of your marks in a row.",
+    tictactoe_sum_step1: "Player 1 has the cross, player 2 the circle.",
+    tictactoe_sum_step2: "Take turns.",
+    tictactoe_sum_step3: "Tap a free field.",
+    tictactoe_pic_turn: "One mark each.",
+    tictactoe_sum_end: "Three in a row wins. Nine full fields without it is a draw.",
+    tictactoe_pic_win: "Three crosses.",
 });
 I18n.markTextLoaded("en");

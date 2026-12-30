@@ -25,6 +25,13 @@ Object.assign(STRINGS.fr, {
     tictactoe_history_spread_p2: "Aux États-Unis, le nom de tic-tac-toe s'est imposé au XXe siècle. Il vient peut-être de « tick-tack », une ancienne forme de backgammon connue en Angleterre dès le XVIe siècle.",
     tictactoe_history_modern_title: "L'un des premiers jeux sur ordinateur",
     tictactoe_history_modern_p1: "En 1952, A. S. (Sandy) Douglas écrit OXO pour l'ordinateur EDSAC de l'université de Cambridge, dans le cadre de sa thèse de doctorat sur l'interaction entre l'humain et l'ordinateur. On choisissait sa case avec un cadran de téléphone, et l'ordinateur jouait parfaitement. OXO compte parmi les premiers jeux vidéo connus.",
-    tictactoe_history_modern_p2: "Le jeu est assez petit pour être entièrement calculé : à rotations et symétries près, il existe 26 830 parties possibles, et en jouant parfaitement, chacune se termine par une partie nulle. C'est exactement ce que fait ici le mode Difficile : avant chaque coup, il examine toutes les suites possibles."
+    tictactoe_history_modern_p2: "Le jeu est assez petit pour être entièrement calculé : à rotations et symétries près, il existe 26 830 parties possibles, et en jouant parfaitement, chacune se termine par une partie nulle. C'est exactement ce que fait ici le mode Difficile : avant chaque coup, il examine toutes les suites possibles.",
+  tictactoe_sum_goal: "Aligne trois de tes marques.",
+  tictactoe_sum_step1: "Le joueur 1 a la croix, le joueur 2 le rond.",
+  tictactoe_sum_step2: "Jouez à tour de rôle.",
+  tictactoe_sum_step3: "Touche une case vide.",
+  tictactoe_pic_turn: "Une marque chacun.",
+  tictactoe_sum_end: "Trois alignés gagnent. Neuf cases pleines sans alignement : match nul.",
+  tictactoe_pic_win: "Trois croix."
 });
 I18n.markTextLoaded("fr");

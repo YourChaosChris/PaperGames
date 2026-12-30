@@ -23,6 +23,12 @@ Object.assign(STRINGS.it, {
     twenty48_history_spread_p2: "Questa versione di PaperGames mantiene deliberatamente il tavoliere 4x4 originale e la probabilità di comparsa 90%/10% tra il 2 e il 4, invece di scegliere una di quelle varianti - la stessa scelta che questa raccolta fa ovunque altrove, preferendo il regolamento standard e ben conosciuto a una variazione originale.",
     twenty48_history_modern_title: "Un piccolo tavoliere, studiato seriamente",
     twenty48_history_modern_p1: "Nonostante le sue regole semplici, il gioco ottimale di 2048 si rivela essere un problema di ricerca genuinamente difficile a causa della casualità nella comparsa delle tessere: i migliori giocatori computerizzati usano la ricerca expectimax (valutando le mosse rispetto alla probabilità di ogni possibile tessera successiva) invece della semplice ricerca minimax che un gioco deterministico come gli scacchi permette.",
-    twenty48_history_modern_p2: "I migliori giocatori computerizzati documentati raggiungono la tessera 32768 nella maggior parte delle partite e occasionalmente perfino la 65536 - quattro e cinque raddoppi oltre la tessera 2048 che la maggior parte dei giocatori umani è entusiasta di vedere anche solo una volta."
+    twenty48_history_modern_p2: "I migliori giocatori computerizzati documentati raggiungono la tessera 32768 nella maggior parte delle partite e occasionalmente perfino la 65536 - quattro e cinque raddoppi oltre la tessera 2048 che la maggior parte dei giocatori umani è entusiasta di vedere anche solo una volta.",
+  twenty48_sum_goal: "Raggiungi la tessera 2048.",
+  twenty48_sum_step1: "Scivola tutte le tessere in una direzione.",
+  twenty48_sum_step2: "Le tessere uguali che si incontrano diventano una con la loro somma.",
+  twenty48_sum_step3: "Appare una nuova tessera.",
+  twenty48_pic_slide: "Scivola a sinistra: 2 e 2 fanno 4.",
+  twenty48_sum_end: "La partita finisce quando nulla può più muoversi."
 });
 I18n.markTextLoaded("it");

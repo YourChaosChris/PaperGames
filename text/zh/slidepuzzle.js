@@ -21,6 +21,13 @@ Object.assign(STRINGS.zh, {
     slidepuzzle_history_loyd_title: "没有证据的说法",
     slidepuzzle_history_loyd_p1: "谜题作家萨姆·劳埃德从1891年直到1911年去世，一直声称是他发明了推盘。这没有任何证据：他与推盘的发明和最初的流行都没有关系。",
     slidepuzzle_history_math_title: "一半无解",
-    slidepuzzle_history_math_p1: "早在1879年，数学家W. W. 约翰逊和W. E. 斯托里就证明了：把方块放进盒子的所有摆法中，只有一半有解，其余的永远排不好。所以PaperGames总是用真实的步骤打乱每一道题。"
+    slidepuzzle_history_math_p1: "早在1879年，数学家W. W. 约翰逊和W. E. 斯托里就证明了：把方块放进盒子的所有摆法中，只有一半有解，其余的永远排不好。所以PaperGames总是用真实的步骤打乱每一道题。",
+  slidepuzzle_sum_goal: "把数字块按顺序排好。",
+  slidepuzzle_sum_step1: "点空格旁边的一块。",
+  slidepuzzle_sum_step2: "它滑进空格。",
+  slidepuzzle_sum_step3: "也可以点同一行或同一列里更远的一块。",
+  slidepuzzle_pic_move: "8可以向左滑。",
+  slidepuzzle_sum_end: "数字按顺序排好、空格在右下角就完成了。",
+  slidepuzzle_pic_done: "顺序正确。"
 });
 I18n.markTextLoaded("zh");

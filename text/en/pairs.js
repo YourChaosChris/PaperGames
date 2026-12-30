@@ -31,6 +31,13 @@ Object.assign(STRINGS.en, {
     pairs_history_recall_p1: "The name Pelmanism is usually traced back to the Pelman Institute in London, which in the early 20th century sold courses meant to train the mind and the power of recall.",
     pairs_history_modern_title: "On PaperGames",
     pairs_history_modern_p1: "On an e-reader the cards never turn back on their own: a slow screen should not decide what you get to see. The 18 card faces are simple black-and-white shapes that differ in outline, not in shade.",
-    pairs_history_modern_p1_store: "The cards never turn back on their own: a slow screen should not decide what you get to see. The 18 card faces are simple black-and-white shapes that differ in outline, not in shade."
+    pairs_history_modern_p1_store: "The cards never turn back on their own: a slow screen should not decide what you get to see. The 18 card faces are simple black-and-white shapes that differ in outline, not in shade.",
+    pairs_sum_goal: "Collect the most pairs.",
+    pairs_sum_step1: "Turn up two cards.",
+    pairs_sum_step2: "Same picture: take the pair and go again.",
+    pairs_sum_step3: "Different: they are turned back.",
+    pairs_pic_match: "Two equal cards: a pair.",
+    pairs_sum_end: "When all pairs are taken, the most pairs win.",
+    pairs_pic_miss: "No pair.",
 });
 I18n.markTextLoaded("en");

@@ -23,6 +23,13 @@ Object.assign(STRINGS.es, {
     fourinarow_history_spread_p2: "Su sencillo diseño físico —una cuadrícula vertical, dos colores de fichas, la gravedad haciendo el trabajo de clasificar— lo hizo barato de fabricar y algo que cualquiera podía aprender en segundos, gran parte de la razón por la que ha seguido siendo un básico de las noches en familia y los viajes durante décadas.",
     fourinarow_history_modern_title: "Un juego completamente resuelto",
     fourinarow_history_modern_p1: "En 1988, dos investigadores que trabajaban de forma independiente —James D. Allen y Victor Allis— demostraron que el Conecta 4 es una victoria garantizada para el primer jugador con un juego perfecto: el primer jugador gana empezando por la columna central exacta, y puede forzar la victoria contra cualquier defensa.",
-    fourinarow_history_modern_p2: "Eso sitúa al Conecta 4 junto a las damas y el Molino como un juego clásico cuyo resultado ya se conoce con certeza matemática, aunque, como con esos otros, conocer el resultado teórico no resta nada a la habilidad que sigue exigiendo una partida real entre dos personas."
+    fourinarow_history_modern_p2: "Eso sitúa al Conecta 4 junto a las damas y el Molino como un juego clásico cuyo resultado ya se conoce con certeza matemática, aunque, como con esos otros, conocer el resultado teórico no resta nada a la habilidad que sigue exigiendo una partida real entre dos personas.",
+  fourinarow_sum_goal: "Consigue cuatro de tus fichas en línea.",
+  fourinarow_sum_step1: "Elige una columna.",
+  fourinarow_sum_step2: "Tu ficha cae en el lugar libre más bajo.",
+  fourinarow_sum_step3: "Luego mueve el otro jugador.",
+  fourinarow_pic_drop: "Las fichas se apilan desde abajo.",
+  fourinarow_sum_end: "Cuatro en línea, columna o diagonal ganan. Tablero lleno es tablas.",
+  fourinarow_pic_win: "Cuatro en diagonal."
 });
 I18n.markTextLoaded("es");

@@ -10,5 +10,12 @@ Object.assign(STRINGS.en, {
     bingo_history_title: 'The story of Bingo',
     bingo_history_intro: 'Bingo grew from number-drawing and lottery games in Europe. During the nineteenth and twentieth centuries, versions with cards and marked numbers spread widely. Picture cards later made the same simple call-and-mark idea easy for young children too.',
     bingo_history_origin: "The usual account: a state lottery in Italy from the 16th century led to tabletop lotto games, and the name Bingo came into use in the United States in the 1920s.",
+    bingo_sum_goal: "Be the first to complete the winning pattern.",
+    bingo_sum_step1: "Draw one number or picture.",
+    bingo_sum_step2: "Mark it if it is on your card.",
+    bingo_sum_step3: "Call bingo when your pattern is complete.",
+    bingo_pic_mark: "8 was drawn: mark it.",
+    bingo_sum_end: "The pattern you chose before the game wins, for example a full row.",
+    bingo_pic_win: "A full row.",
 });
 I18n.markTextLoaded("en");

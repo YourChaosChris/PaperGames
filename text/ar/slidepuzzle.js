@@ -21,6 +21,13 @@ Object.assign(STRINGS.ar, {
     slidepuzzle_history_loyd_title: "ادعاء بلا دليل",
     slidepuzzle_history_loyd_p1: "ادّعى كاتب الألغاز سام لويد منذ عام 1891 حتى وفاته عام 1911 أنه هو من اخترع اللغز. ولا دليل على ذلك: لم تكن له أي صلة باختراعه ولا بانتشاره الأول.",
     slidepuzzle_history_math_title: "النصف لا حل له",
-    slidepuzzle_history_math_p1: "في عام 1879 بيّن الرياضيان و. و. جونسون وو. إ. ستوري أن نصف طرق وضع المربعات في الصندوق فقط له حل، أما الباقي فلا يمكن ترتيبه أبدًا. لذلك يخلط PaperGames كل لغز بحركات حقيقية."
+    slidepuzzle_history_math_p1: "في عام 1879 بيّن الرياضيان و. و. جونسون وو. إ. ستوري أن نصف طرق وضع المربعات في الصندوق فقط له حل، أما الباقي فلا يمكن ترتيبه أبدًا. لذلك يخلط PaperGames كل لغز بحركات حقيقية.",
+  slidepuzzle_sum_goal: "رتّب القطع.",
+  slidepuzzle_sum_step1: "المس قطعة بجانب الفراغ.",
+  slidepuzzle_sum_step2: "تنزلق إلى الفراغ.",
+  slidepuzzle_sum_step3: "يمكنك أيضًا لمس قطعة أبعد في الصف أو العمود نفسه.",
+  slidepuzzle_pic_move: "يمكن للقطعة 8 أن تنزلق إلى اليسار.",
+  slidepuzzle_sum_end: "تُحل عندما تكون الأرقام مرتبة والفراغ في الأسفل إلى اليمين.",
+  slidepuzzle_pic_done: "مرتبة."
 });
 I18n.markTextLoaded("ar");

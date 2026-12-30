@@ -31,6 +31,13 @@ Object.assign(STRINGS.es, {
     pairs_history_recall_p1: "El nombre Pelmanism suele remontarse al Pelman Institute de Londres, que a principios del siglo XX vendía cursos destinados a entrenar la mente y la capacidad de recordar.",
     pairs_history_modern_title: "En PaperGames",
     pairs_history_modern_p1: "En un lector electrónico, las cartas nunca se dan la vuelta solas: una pantalla lenta no debe decidir lo que llegas a ver. Las 18 caras de las cartas son sencillas formas en blanco y negro que se distinguen por su contorno, no por su tono.",
-    pairs_history_modern_p1_store: "Las cartas nunca se dan la vuelta solas: una pantalla lenta no debe decidir lo que llegas a ver. Las 18 caras de las cartas son sencillas formas en blanco y negro que se distinguen por su contorno, no por su tono."
+    pairs_history_modern_p1_store: "Las cartas nunca se dan la vuelta solas: una pantalla lenta no debe decidir lo que llegas a ver. Las 18 caras de las cartas son sencillas formas en blanco y negro que se distinguen por su contorno, no por su tono.",
+  pairs_sum_goal: "Consigue más parejas que nadie.",
+  pairs_sum_step1: "Voltea dos cartas.",
+  pairs_sum_step2: "Misma imagen: quédate la pareja y sigue.",
+  pairs_sum_step3: "Diferentes: se vuelven boca abajo.",
+  pairs_pic_match: "Dos cartas iguales: una pareja.",
+  pairs_sum_end: "Cuando no quedan parejas, gana quien tiene más.",
+  pairs_pic_miss: "No hay pareja."
 });
 I18n.markTextLoaded("es");

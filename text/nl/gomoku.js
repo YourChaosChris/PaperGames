@@ -23,6 +23,12 @@ Object.assign(STRINGS.nl, {
     gomoku_history_spread_p2: "Renju werd de standaard voor serieus toernooispel, terwijl de eenvoudigere, onbeperkte regelset die hier wordt gespeeld (vaak \"freestyle\"-Gomoku genoemd) wereldwijd de gangbaardere vrijetijdsversie bleef.",
     gomoku_history_modern_title: "Een Opgeloste Winst voor de Eerste Speler",
     gomoku_history_modern_p1: "In 1994 bewees onderzoeker L. Victor Allis door uitputtende computeranalyse (een techniek genaamd proof-number search) dat freestyle-Gomoku op een standaardbord bij perfect spel een geforceerde winst voor de eerste speler is.",
-    gomoku_history_modern_p2: "Dat resultaat is precies de reden dat competitief Renju bestaat: zonder zijn extra beperkingen voor Zwart zou toernooi-Gomoku een opgeloste formaliteit zijn in plaats van een echte wedstrijd - een zeldzaam geval waarin een opgelost spel rechtstreeks veranderde hoe het competitief wordt gespeeld, in plaats van slechts een interessante voetnoot te blijven."
+    gomoku_history_modern_p2: "Dat resultaat is precies de reden dat competitief Renju bestaat: zonder zijn extra beperkingen voor Zwart zou toernooi-Gomoku een opgeloste formaliteit zijn in plaats van een echte wedstrijd - een zeldzaam geval waarin een opgelost spel rechtstreeks veranderde hoe het competitief wordt gespeeld, in plaats van slechts een interessante voetnoot te blijven.",
+  gomoku_sum_goal: "Krijg vijf van je stenen op een rij.",
+  gomoku_sum_step1: "Zwart begint.",
+  gomoku_sum_step2: "Zet een steen op een vrij kruispunt.",
+  gomoku_sum_step3: "Stenen bewegen nooit.",
+  gomoku_pic_five: "Vijf zwarte stenen op een rij.",
+  gomoku_sum_end: "Vijf of meer op rij, kolom of diagonaal wint."
 });
 I18n.markTextLoaded("nl");

@@ -28,6 +28,13 @@ Object.assign(STRINGS.nl, {
     yatzy_history_modern_p1: "\"Yatzy\" is de naam waaronder dit soort spel in Scandinavië algemeen bekend is, en het speelt met een paar echte regelverschillen, niet alleen een ander etiket: het Noordse scoreformulier voegt twee extra categorieën toe, Eén Paar en Twee Paar, die het standaard Amerikaanse Yahtzee-formulier niet kent - dat maakt 15 categorieën en 15 rondes in plaats van 13.",
     yatzy_history_modern_p2: "Ook de bonus van het bovenste deel verschilt: het Amerikaanse Yahtzee kent 35 punten toe voor het halen van 63 of meer in het deel Enen tot Zessen, terwijl het hier gebruikte Scandinavische Yatzy-scoreformulier 50 punten toekent voor diezelfde drempel van 63 punten - een klein maar echt verschil in de regels, niet zomaar een regionale bijnaam voor hetzelfde spel.",
     yatzy_history_names_title: "Een opmerking over de namen",
-    yatzy_history_names_p1: "Yahtzee en Kniffel zijn geregistreerde merken. PaperGames heeft geen band met de houders van deze merken en biedt de Scandinavische versie Yatzy aan, die eigen regels voor de straten heeft."
+    yatzy_history_names_p1: "Yahtzee en Kniffel zijn geregistreerde merken. PaperGames heeft geen band met de houders van deze merken en biedt de Scandinavische versie Yatzy aan, die eigen regels voor de straten heeft.",
+  yatzy_sum_goal: "Behaal de meeste punten met vijf dobbelstenen.",
+  yatzy_sum_step1: "Gooi de dobbelstenen.",
+  yatzy_sum_step2: "Houd de dobbelstenen die je wilt en gooi de andere opnieuw.",
+  yatzy_sum_step3: "Schrijf daarna het resultaat in een lege regel.",
+  yatzy_pic_hold: "De vette vijven worden vastgehouden.",
+  yatzy_sum_end: "Elke regel wordt één keer gebruikt. Het hoogste totaal wint.",
+  yatzy_pic_full: "Drie en een paar: full house."
 });
 I18n.markTextLoaded("nl");

@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_tictactoe_desc">Three in a row on a 3x3 grid - the classic pencil-and-paper game. Local 2-player or vs. the built-in engine, which never loses on Hard.</p>
       <p data-i18n="tictactoe_rules_intro">A quick reference for how PaperGames plays Tic-Tac-Toe, also known as Noughts and Crosses.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="tictactoe_sum_goal">Get three of your marks in a row.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="tictactoe_sum_step1">Player 1 has the cross, player 2 the circle.</li>
+          <li data-i18n="tictactoe_sum_step2">Take turns.</li>
+          <li data-i18n="tictactoe_sum_step3">Tap a free field.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="tictactoe-turn"></div>
+          <figcaption data-i18n="tictactoe_pic_turn">One mark each.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="tictactoe_sum_end">Three in a row wins. Nine full fields without it is a draw.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="tictactoe-win"></div>
+          <figcaption data-i18n="tictactoe_pic_win">Three crosses.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="tictactoe_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt><span class="ttt-term-icon" aria-hidden="true"><svg class="ttt-mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><line x1="24" y1="24" x2="76" y2="76"/><line x1="76" y1="24" x2="24" y2="76"/></svg></span> <span data-i18n="tictactoe_term_board">The board and marks</span></dt>
@@ -121,5 +143,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/tictactoe.js"></script>
 </body>
 </html>

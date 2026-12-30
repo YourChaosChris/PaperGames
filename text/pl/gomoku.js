@@ -23,6 +23,12 @@ Object.assign(STRINGS.pl, {
     gomoku_history_spread_p2: "Renju stało się standardem poważnej gry turniejowej, podczas gdy prostszy, nieograniczony zestaw zasad rozgrywany tutaj (często nazywany Gomoku \"freestyle\") pozostał bardziej rozpowszechnioną, swobodną wersją na całym świecie.",
     gomoku_history_modern_title: "Rozwiązana wygrana pierwszego gracza",
     gomoku_history_modern_p1: "W 1994 roku badacz L. Victor Allis udowodnił, poprzez wyczerpującą analizę komputerową (technikę zwaną przeszukiwaniem liczb dowodowych), że przy doskonałej grze Gomoku freestyle na standardowej planszy jest wymuszoną wygraną pierwszego gracza.",
-    gomoku_history_modern_p2: "Ten wynik jest właśnie powodem istnienia turniejowego Renju: bez dodatkowych ograniczeń nałożonych na Czarnego, turniejowe Gomoku byłoby rozwiązaną formalnością, a nie prawdziwą rywalizacją - rzadki przypadek, gdy rozwiązana gra bezpośrednio przekształciła sposób jej rozgrywania na poziomie zawodowym, zamiast pozostać jedynie ciekawym przypisem."
+    gomoku_history_modern_p2: "Ten wynik jest właśnie powodem istnienia turniejowego Renju: bez dodatkowych ograniczeń nałożonych na Czarnego, turniejowe Gomoku byłoby rozwiązaną formalnością, a nie prawdziwą rywalizacją - rzadki przypadek, gdy rozwiązana gra bezpośrednio przekształciła sposób jej rozgrywania na poziomie zawodowym, zamiast pozostać jedynie ciekawym przypisem.",
+  gomoku_sum_goal: "Ułóż pięć swoich kamieni w rzędzie.",
+  gomoku_sum_step1: "Zaczynają czarne.",
+  gomoku_sum_step2: "Połóż kamień na wolnym przecięciu linii.",
+  gomoku_sum_step3: "Kamienie nigdy się nie poruszają.",
+  gomoku_pic_five: "Pięć czarnych kamieni w rzędzie.",
+  gomoku_sum_end: "Wygrywa pięć lub więcej w rzędzie, kolumnie lub po przekątnej."
 });
 I18n.markTextLoaded("pl");

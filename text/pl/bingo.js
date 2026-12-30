@@ -10,5 +10,12 @@ Object.assign(STRINGS.pl, {
     bingo_history_title: 'Historia bingo',
     bingo_history_intro: 'Bingo wywodzi się z europejskich losowań liczb i loterii. W XIX i XX wieku rozpowszechniły się wersje z kartami i zaznaczanymi liczbami. Później karty obrazkowe ułatwiły tę prostą zabawę małym dzieciom.',
     bingo_history_origin: "Według powszechnej wersji z państwowej loterii we Włoszech XVI wieku wywodzi się lotto stołowe; nazwa Bingo przyjęła się w USA w latach 20. XX wieku.",
+  bingo_sum_goal: "Ułóż zwycięski wzór jako pierwszy.",
+  bingo_sum_step1: "Wylosuj jedną liczbę lub obrazek.",
+  bingo_sum_step2: "Zaznacz ją, jeśli masz ją na karcie.",
+  bingo_sum_step3: "Zawołaj „bingo”, gdy ułożysz wzór.",
+  bingo_pic_mark: "Wylosowano 8: zaznacz ją.",
+  bingo_sum_end: "Wygrywa wzór wybrany przed grą, na przykład pełny rząd.",
+  bingo_pic_win: "Pełny rząd."
 });
 I18n.markTextLoaded("pl");

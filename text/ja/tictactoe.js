@@ -25,6 +25,13 @@ Object.assign(STRINGS.ja, {
     tictactoe_history_spread_p2: "アメリカでは20世紀にtic-tac-toeという名前が定着しました。16世紀のイングランドですでに知られていた、バックギャモンの古い形「tick-tack」に由来する可能性があります。",
     tictactoe_history_modern_title: "最初期のコンピューターゲーム",
     tictactoe_history_modern_p1: "1952年、A・S・（サンディ・）ダグラスはケンブリッジ大学のコンピューターEDSAC用にOXOを作りました。人とコンピューターの関わりに関する博士論文の一部です。プレイヤーは電話のダイヤルでマスを選び、コンピューターは完璧に指しました。OXOは最初期の知られたビデオゲームの一つとされています。",
-    tictactoe_history_modern_p2: "このゲームは小さいので完全に計算しつくせます。回転と鏡映を同一視すると可能なゲームは26,830通りで、互いに最善を尽くせば必ず引き分けになります。ここの「難しい」はまさにそれを行い、一手ごとにすべての続きを調べています。"
+    tictactoe_history_modern_p2: "このゲームは小さいので完全に計算しつくせます。回転と鏡映を同一視すると可能なゲームは26,830通りで、互いに最善を尽くせば必ず引き分けになります。ここの「難しい」はまさにそれを行い、一手ごとにすべての続きを調べています。",
+  tictactoe_sum_goal: "自分のマークを3つ一列に並べましょう。",
+  tictactoe_sum_step1: "プレイヤー1が✕、プレイヤー2が〇です。",
+  tictactoe_sum_step2: "交互にプレイします。",
+  tictactoe_sum_step3: "空いているマスをタップします。",
+  tictactoe_pic_turn: "それぞれ1つずつです。",
+  tictactoe_sum_end: "3つ一列に並べると勝ちです。揃わずに9マスすべて埋まると引き分けです。",
+  tictactoe_pic_win: "✕が3つ。"
 });
 I18n.markTextLoaded("ja");

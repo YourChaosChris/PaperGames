@@ -19,6 +19,13 @@ Object.assign(STRINGS.en, {
     hanoi_history_legend_title: "An invented legend",
     hanoi_history_legend_p1: "The legend that came with the puzzle told of priests in a temple in Benares who move a tower of 64 golden discs; when they finish, the world will end. The legend belonged to the game's story, not to real history.",
     hanoi_history_math_title: "The fewest moves",
-    hanoi_history_math_p1: "Moving n discs takes at least 2^n − 1 moves: first the n − 1 smaller discs to the middle rod, then the biggest to the goal, then the smaller ones on top of it. With 64 discs and one move per second, that would take far longer than the age of the universe."
+    hanoi_history_math_p1: "Moving n discs takes at least 2^n − 1 moves: first the n − 1 smaller discs to the middle rod, then the biggest to the goal, then the smaller ones on top of it. With 64 discs and one move per second, that would take far longer than the age of the universe.",
+    hanoi_sum_goal: "Move the whole tower to the right peg.",
+    hanoi_sum_step1: "Tap a peg to lift its top disc.",
+    hanoi_sum_step2: "Tap another peg to put it down.",
+    hanoi_sum_step3: "A disc never goes on a smaller one.",
+    hanoi_pic_step: "The small disc moves to the right.",
+    hanoi_sum_end: "Solved when the tower stands on the right.",
+    hanoi_pic_done: "Done.",
 });
 I18n.markTextLoaded("en");

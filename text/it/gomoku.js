@@ -23,6 +23,12 @@ Object.assign(STRINGS.it, {
     gomoku_history_spread_p2: "Il Renju divenne lo standard per il gioco serio nei tornei, mentre il regolamento più semplice e senza restrizioni giocato qui (spesso chiamato Gomoku \"freestyle\") è rimasto la versione informale più comune nel mondo.",
     gomoku_history_modern_title: "Una vittoria del primo giocatore risolta",
     gomoku_history_modern_p1: "Nel 1994, il ricercatore L. Victor Allis dimostrò attraverso un'analisi computerizzata esaustiva (una tecnica chiamata ricerca a numero di prova) che il Gomoku freestyle su un tavoliere standard è una vittoria forzata per il primo giocatore con gioco perfetto.",
-    gomoku_history_modern_p2: "Questo risultato è esattamente il motivo per cui esiste il Renju competitivo: senza le sue restrizioni extra sul Nero, il Gomoku nei tornei sarebbe una formalità già risolta invece di una vera sfida - un caso raro in cui un gioco risolto ha rimodellato direttamente il modo in cui viene giocato a livello competitivo, invece di restare solo una curiosità interessante."
+    gomoku_history_modern_p2: "Questo risultato è esattamente il motivo per cui esiste il Renju competitivo: senza le sue restrizioni extra sul Nero, il Gomoku nei tornei sarebbe una formalità già risolta invece di una vera sfida - un caso raro in cui un gioco risolto ha rimodellato direttamente il modo in cui viene giocato a livello competitivo, invece di restare solo una curiosità interessante.",
+  gomoku_sum_goal: "Metti in fila cinque delle tue pietre.",
+  gomoku_sum_step1: "Il nero comincia.",
+  gomoku_sum_step2: "Metti una pietra su un incrocio libero.",
+  gomoku_sum_step3: "Le pietre non si muovono mai.",
+  gomoku_pic_five: "Cinque pietre nere in fila.",
+  gomoku_sum_end: "Cinque o più in riga, colonna o diagonale vincono."
 });
 I18n.markTextLoaded("it");

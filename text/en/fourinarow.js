@@ -23,6 +23,13 @@ Object.assign(STRINGS.en, {
     fourinarow_history_spread_p2: "Its simple physical design - a vertical grid, two colors of discs, gravity doing the sorting - made it cheap to manufacture and something anyone could learn in seconds, a big part of why it has stayed a family and travel game staple for decades.",
     fourinarow_history_modern_title: "A Fully Solved Game",
     fourinarow_history_modern_p1: "In 1988, two researchers working independently - James D. Allen and Victor Allis - proved that Connect Four is a first-player win with perfect play: the first player wins by starting in the exact center column, and can force a win against any defense.",
-    fourinarow_history_modern_p2: "That puts Connect Four alongside checkers and Nine Men's Morris as a classic game whose outcome is now known with mathematical certainty - though, as with those, knowing the theoretical result takes nothing away from the skill a real game between two humans still requires."
+    fourinarow_history_modern_p2: "That puts Connect Four alongside checkers and Nine Men's Morris as a classic game whose outcome is now known with mathematical certainty - though, as with those, knowing the theoretical result takes nothing away from the skill a real game between two humans still requires.",
+    fourinarow_sum_goal: "Get four of your discs in a row.",
+    fourinarow_sum_step1: "Choose a column.",
+    fourinarow_sum_step2: "Your disc falls to the lowest free place.",
+    fourinarow_sum_step3: "Then the other player moves.",
+    fourinarow_pic_drop: "Discs stack from the bottom.",
+    fourinarow_sum_end: "Four in a row, column or diagonal wins. A full board is a draw.",
+    fourinarow_pic_win: "Four in a diagonal.",
 });
 I18n.markTextLoaded("en");

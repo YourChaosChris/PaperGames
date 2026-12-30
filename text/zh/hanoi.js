@@ -19,6 +19,13 @@ Object.assign(STRINGS.zh, {
     hanoi_history_legend_title: "编造的传说",
     hanoi_history_legend_p1: "随游戏附带的传说讲到，贝拿勒斯一座寺庙里的僧侣在移动一座由64个金盘组成的塔，等他们移完，世界就会毁灭。这个传说是游戏故事的一部分，并不是真实的历史。",
     hanoi_history_math_title: "最少步数",
-    hanoi_history_math_p1: "移动n个圆盘至少需要2^n − 1步：先把较小的n − 1个圆盘移到中柱，再把最大的移到目标柱，然后把较小的移到它上面。如果是64个圆盘、每秒移一步，所需时间远远超过宇宙的年龄。"
+    hanoi_history_math_p1: "移动n个圆盘至少需要2^n − 1步：先把较小的n − 1个圆盘移到中柱，再把最大的移到目标柱，然后把较小的移到它上面。如果是64个圆盘、每秒移一步，所需时间远远超过宇宙的年龄。",
+  hanoi_sum_goal: "把整座塔移到右边的柱子上。",
+  hanoi_sum_step1: "点一根柱子，拿起最上面的圆盘。",
+  hanoi_sum_step2: "再点另一根柱子放下。",
+  hanoi_sum_step3: "大圆盘永远不能放在小圆盘上。",
+  hanoi_pic_step: "小圆盘移到右边。",
+  hanoi_sum_end: "塔立在右边就完成了。",
+  hanoi_pic_done: "完成。"
 });
 I18n.markTextLoaded("zh");

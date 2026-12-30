@@ -28,6 +28,13 @@ Object.assign(STRINGS.zh, {
     yatzy_history_modern_p1: "「快艇骰子」是这类游戏在北欧地区常用的名称，它和美式版本的差异并不只是名字不同，而是有真正的规则区别：北欧版记分表增加了两个额外项目——一对和两对，这是标准美式 Yahtzee 记分表所没有的，因此项目数变成15个、15个回合，而不是13个。",
     yatzy_history_modern_p2: "上半区的奖励分也不同：美式 Yahtzee 在1点到6点的总分达到63分或以上时奖励35分，而这里使用的北欧版快艇骰子记分表在同样达到63分的门槛时会奖励50分——这是规则上一个虽小却真实的差异，而不仅仅是同一款游戏在不同地区的叫法。",
     yatzy_history_names_title: "关于名称的说明",
-    yatzy_history_names_p1: "Yahtzee 和 Kniffel 是注册商标。PaperGames 与这些商标的所有者没有任何关联，提供的是斯堪的纳维亚版本 Yatzy，它对顺子有自己的规则。"
+    yatzy_history_names_p1: "Yahtzee 和 Kniffel 是注册商标。PaperGames 与这些商标的所有者没有任何关联，提供的是斯堪的纳维亚版本 Yatzy，它对顺子有自己的规则。",
+  yatzy_sum_goal: "用五颗骰子得最高分。",
+  yatzy_sum_step1: "掷骰子。",
+  yatzy_sum_step2: "留着你喜欢的骰子，重新掷其他的。",
+  yatzy_sum_step3: "然后写到一条空白行上。",
+  yatzy_pic_hold: "粗体的 5 留着。",
+  yatzy_sum_end: "每行只用一次。总分最高者胜。",
+  yatzy_pic_full: "三个相同加一对：葫芦。"
 });
 I18n.markTextLoaded("zh");

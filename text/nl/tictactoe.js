@@ -25,6 +25,13 @@ Object.assign(STRINGS.nl, {
     tictactoe_history_spread_p2: "In de Verenigde Staten raakte in de 20e eeuw de naam tic-tac-toe ingeburgerd. Die gaat mogelijk terug op 'tick-tack', een oude vorm van backgammon die in Engeland al in de 16e eeuw bekend was.",
     tictactoe_history_modern_title: "Een van de eerste computerspellen",
     tictactoe_history_modern_p1: "In 1952 schreef A. S. (Sandy) Douglas aan de universiteit van Cambridge OXO voor de computer EDSAC, als onderdeel van zijn proefschrift over de wisselwerking tussen mens en computer. Je koos je vakje met een telefoonkiesschijf en de computer speelde foutloos. OXO geldt als een van de eerste bekende videospellen.",
-    tictactoe_history_modern_p2: "Het spel is klein genoeg om volledig door te rekenen: op draaiingen en spiegelingen na zijn er 26.830 mogelijke partijen, en bij foutloos spel eindigt elke partij in gelijkspel. Precies dat doet het niveau Moeilijk hier: voor elke zet bekijkt het elk mogelijk vervolg."
+    tictactoe_history_modern_p2: "Het spel is klein genoeg om volledig door te rekenen: op draaiingen en spiegelingen na zijn er 26.830 mogelijke partijen, en bij foutloos spel eindigt elke partij in gelijkspel. Precies dat doet het niveau Moeilijk hier: voor elke zet bekijkt het elk mogelijk vervolg.",
+  tictactoe_sum_goal: "Krijg drie van je markeringen op een rij.",
+  tictactoe_sum_step1: "Speler 1 heeft het kruisje, speler 2 het rondje.",
+  tictactoe_sum_step2: "Speel om de beurt.",
+  tictactoe_sum_step3: "Tik op een vrij veld.",
+  tictactoe_pic_turn: "Eén markering per speler.",
+  tictactoe_sum_end: "Drie op rij wint. Negen volle velden zonder is gelijkspel.",
+  tictactoe_pic_win: "Drie kruisen."
 });
 I18n.markTextLoaded("nl");

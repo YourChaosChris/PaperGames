@@ -25,6 +25,13 @@ Object.assign(STRINGS.it, {
     war_history_end_title: "Finisce sempre?",
     war_history_end_p1: "Una partita di Battaglia può durare molto e in teoria forse non finire mai. La maggior parte delle descrizioni non chiarisce nemmeno cosa succede quando un giocatore resta senza carte durante una battaglia. I matematici hanno studiato se il gioco debba finire; anche l'ordine in cui le carte vinte tornano sotto il mazzo può cambiare l'esito.",
     war_history_modern_title: "La Battaglia su PaperGames",
-    war_history_modern_p1: "Poiché la Battaglia può durare molto, PaperGames propone di default una partita breve di 30 turni. Le carte vinte vanno sotto il mazzo in ordine casuale e chi in battaglia ha solo una carta la gira: uno dei modi abituali di risolvere la questione."
+    war_history_modern_p1: "Poiché la Battaglia può durare molto, PaperGames propone di default una partita breve di 30 turni. Le carte vinte vanno sotto il mazzo in ordine casuale e chi in battaglia ha solo una carta la gira: uno dei modi abituali di risolvere la questione.",
+  war_sum_goal: "Vinci tutte le carte.",
+  war_sum_step1: "Entrambi scoprono la carta in cima.",
+  war_sum_step2: "La carta più alta le prende entrambe.",
+  war_sum_step3: "Carte uguali: guerra. Una carta faccia in giù, una faccia in su.",
+  war_pic_higher: "Il re batte il 9.",
+  war_sum_end: "Chi non ha più carte da scoprire perde.",
+  war_pic_tie: "Due fanti. Nella guerra l'asso vince tutto."
 });
 I18n.markTextLoaded("it");

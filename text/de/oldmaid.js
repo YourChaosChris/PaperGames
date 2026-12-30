@@ -23,6 +23,13 @@ Object.assign(STRINGS.de, {
     oldmaid_history_cards_title: "Besondere Bildkarten",
     oldmaid_history_cards_p1: "Im deutschsprachigen Raum wird Schwarzer Peter oft mit besonderen Bildkarten gespielt, meist 31 oder 37, die einzelne Karte ist meist ein Schornsteinfeger oder eine schwarze Katze. Man kann auch ein gewöhnliches Blatt mit 32 Karten nehmen, aus dem ein schwarzer Bube entfernt wird. Der Verlierer bekommt oft einen Rußstrich ins Gesicht.",
     oldmaid_history_modern_title: "Schwarzer Peter bei PaperGames",
-    oldmaid_history_modern_p1: "PaperGames nimmt die Tierbilder aus seinem Spiel Paare und zeichnet den Schwarzen Peter als schwarzen Kater mit Zylinder. Die Karten tragen keine Schrift, damit auch Kinder mitspielen können, die noch nicht lesen oder die Sprache nicht sprechen."
+    oldmaid_history_modern_p1: "PaperGames nimmt die Tierbilder aus seinem Spiel Paare und zeichnet den Schwarzen Peter als schwarzen Kater mit Zylinder. Die Karten tragen keine Schrift, damit auch Kinder mitspielen können, die noch nicht lesen oder die Sprache nicht sprechen.",
+    oldmaid_sum_goal: "Behalte nicht den Schwarzen Peter.",
+    oldmaid_sum_step1: "Leg alle Paare aus deiner Hand ab.",
+    oldmaid_sum_step2: "Zieh eine verdeckte Karte vom Nachbarn.",
+    oldmaid_sum_step3: "Ein neues Paar? Leg es ab.",
+    oldmaid_pic_pair: "Zwei gleiche Tiere sind ein Paar.",
+    oldmaid_sum_end: "Wer am Ende den Schwarzen Peter hält, verliert.",
+    oldmaid_pic_peter: "Der Kater mit Zylinder hat keinen Partner.",
 });
 I18n.markTextLoaded("de");

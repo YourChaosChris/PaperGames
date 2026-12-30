@@ -10,5 +10,12 @@ Object.assign(STRINGS.it, {
     bingo_history_title: 'La storia del bingo',
     bingo_history_intro: 'Il bingo nacque da estrazioni di numeri e lotterie europee. Nei secoli XIX e XX si diffusero versioni con schede e numeri segnati. In seguito, le schede illustrate resero questa semplice idea accessibile anche ai bambini piccoli.',
     bingo_history_origin: "Secondo il racconto più diffuso, una lotteria di Stato nell'Italia del XVI secolo portò alla tombola da tavolo; il nome Bingo si affermò negli Stati Uniti negli anni 1920.",
+  bingo_sum_goal: "Sii il primo a completare il motivo vincente.",
+  bingo_sum_step1: "Estrai un numero o un'immagine.",
+  bingo_sum_step2: "Segnalalo se è sulla tua scheda.",
+  bingo_sum_step3: "Grida bingo quando il tuo motivo è completo.",
+  bingo_pic_mark: "È uscito l'8: segnalo.",
+  bingo_sum_end: "Il motivo scelto prima del gioco vince, ad esempio una riga piena.",
+  bingo_pic_win: "Una riga piena."
 });
 I18n.markTextLoaded("it");

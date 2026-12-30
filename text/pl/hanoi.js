@@ -19,6 +19,13 @@ Object.assign(STRINGS.pl, {
     hanoi_history_legend_title: "Wymyślona legenda",
     hanoi_history_legend_p1: "Legenda dołączona do gry opowiadała o kapłanach w świątyni w Benares, którzy przenoszą wieżę z 64 złotych krążków; gdy skończą, nastąpi koniec świata. Legenda była częścią opowieści o grze, a nie prawdziwej historii.",
     hanoi_history_math_title: "Najmniej ruchów",
-    hanoi_history_math_p1: "Przeniesienie n krążków wymaga co najmniej 2^n − 1 ruchów: najpierw n − 1 mniejszych krążków na środkowy pręt, potem największy na cel, a potem mniejsze na niego. Przy 64 krążkach i jednym ruchu na sekundę trwałoby to znacznie dłużej niż wiek wszechświata."
+    hanoi_history_math_p1: "Przeniesienie n krążków wymaga co najmniej 2^n − 1 ruchów: najpierw n − 1 mniejszych krążków na środkowy pręt, potem największy na cel, a potem mniejsze na niego. Przy 64 krążkach i jednym ruchu na sekundę trwałoby to znacznie dłużej niż wiek wszechświata.",
+  hanoi_sum_goal: "Przenieś całą wieżę na prawy słupek.",
+  hanoi_sum_step1: "Dotknij słupka, aby podnieść jego górny krążek.",
+  hanoi_sum_step2: "Dotknij innego słupka, aby go odłożyć.",
+  hanoi_sum_step3: "Nigdy nie kładzie się krążka na mniejszy.",
+  hanoi_pic_step: "Mały krążek przesuwa się w prawo.",
+  hanoi_sum_end: "Ułożone, gdy wieża stoi po prawej stronie.",
+  hanoi_pic_done: "Gotowe."
 });
 I18n.markTextLoaded("pl");

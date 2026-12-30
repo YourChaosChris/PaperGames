@@ -21,6 +21,13 @@ Object.assign(STRINGS.de, {
     slidepuzzle_history_loyd_title: "Eine Behauptung ohne Beleg",
     slidepuzzle_history_loyd_p1: "Der Rätselautor Sam Loyd behauptete von 1891 bis zu seinem Tod 1911, er habe das Rätsel erfunden. Dafür gibt es keinen Beleg: Mit der Erfindung und der ersten Beliebtheit hatte er nichts zu tun.",
     slidepuzzle_history_math_title: "Die Hälfte ist unlösbar",
-    slidepuzzle_history_math_p1: "Schon 1879 zeigten die Mathematiker W. W. Johnson und W. E. Story, dass nur die Hälfte aller Arten, die Plättchen in den Kasten zu legen, lösbar ist – der Rest lässt sich nie in Ordnung bringen. Deshalb mischt PaperGames jedes Rätsel mit echten Zügen."
+    slidepuzzle_history_math_p1: "Schon 1879 zeigten die Mathematiker W. W. Johnson und W. E. Story, dass nur die Hälfte aller Arten, die Plättchen in den Kasten zu legen, lösbar ist – der Rest lässt sich nie in Ordnung bringen. Deshalb mischt PaperGames jedes Rätsel mit echten Zügen.",
+    slidepuzzle_sum_goal: "Bring die Plättchen in die Reihenfolge.",
+    slidepuzzle_sum_step1: "Tippe ein Plättchen neben der Lücke an.",
+    slidepuzzle_sum_step2: "Es rutscht in die Lücke.",
+    slidepuzzle_sum_step3: "Du kannst auch eines weiter hinten in derselben Reihe oder Spalte antippen.",
+    slidepuzzle_pic_move: "Die 8 kann nach links rutschen.",
+    slidepuzzle_sum_end: "Gelöst, wenn die Zahlen stimmen und die Lücke unten rechts ist.",
+    slidepuzzle_pic_done: "In der richtigen Reihenfolge.",
 });
 I18n.markTextLoaded("de");

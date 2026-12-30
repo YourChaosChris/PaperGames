@@ -19,6 +19,13 @@ Object.assign(STRINGS.nl, {
     hanoi_history_legend_title: "Een verzonnen legende",
     hanoi_history_legend_p1: "De legende die bij het spel hoorde, vertelde over priesters in een tempel in Benares die een toren van 64 gouden schijven verplaatsen; als ze klaar zijn, vergaat de wereld. De legende hoorde bij het verhaal van het spel, niet bij de echte geschiedenis.",
     hanoi_history_math_title: "Het kleinste aantal zetten",
-    hanoi_history_math_p1: "Voor n schijven zijn minstens 2^n − 1 zetten nodig: eerst de n − 1 kleinere schijven naar de middelste staaf, dan de grootste naar het doel, dan de kleinere erbovenop. Met 64 schijven en één zet per seconde zou dat veel langer duren dan het heelal oud is."
+    hanoi_history_math_p1: "Voor n schijven zijn minstens 2^n − 1 zetten nodig: eerst de n − 1 kleinere schijven naar de middelste staaf, dan de grootste naar het doel, dan de kleinere erbovenop. Met 64 schijven en één zet per seconde zou dat veel langer duren dan het heelal oud is.",
+  hanoi_sum_goal: "Verplaats de hele toren naar de paal rechts.",
+  hanoi_sum_step1: "Tik op een paal om zijn bovenste schijf te tillen.",
+  hanoi_sum_step2: "Tik op een andere paal om het neer te zetten.",
+  hanoi_sum_step3: "Een schijf gaat nooit op een kleinere.",
+  hanoi_pic_step: "De kleine schijf verplaatst zich naar rechts.",
+  hanoi_sum_end: "Opgelost wanneer de toren rechts staat.",
+  hanoi_pic_done: "Klaar."
 });
 I18n.markTextLoaded("nl");

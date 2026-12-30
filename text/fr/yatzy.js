@@ -28,6 +28,13 @@ Object.assign(STRINGS.fr, {
     yatzy_history_modern_p1: "\"Yatzy\" est le nom sous lequel ce type de jeu est généralement connu en Scandinavie, et il comporte de vraies différences de règles, pas seulement une étiquette différente : la feuille de score nordique ajoute deux catégories supplémentaires, Paire et Deux Paires, absentes de la feuille américaine standard du Yahtzee, pour 15 catégories et 15 manches au lieu de 13.",
     yatzy_history_modern_p2: "Le bonus de la section supérieure diffère aussi : le Yahtzee américain accorde 35 points pour avoir atteint 63 points ou plus dans la section As à Six, tandis que la feuille de score scandinave du Yatzy utilisée ici accorde 50 points pour ce même seuil de 63 points - une différence de règle réelle, quoique modeste, et pas seulement un surnom régional pour un jeu identique.",
     yatzy_history_names_title: "À propos des noms",
-    yatzy_history_names_p1: "Yahtzee et Kniffel sont des marques déposées. PaperGames n'a aucun lien avec les titulaires de ces marques et propose la version scandinave, le Yatzy, qui a ses propres règles pour les suites."
+    yatzy_history_names_p1: "Yahtzee et Kniffel sont des marques déposées. PaperGames n'a aucun lien avec les titulaires de ces marques et propose la version scandinave, le Yatzy, qui a ses propres règles pour les suites.",
+  yatzy_sum_goal: "Fais le plus de points avec cinq dés.",
+  yatzy_sum_step1: "Lance les dés.",
+  yatzy_sum_step2: "Garde les dés que tu aimes et relance les autres.",
+  yatzy_sum_step3: "Puis note le résultat dans une ligne vide.",
+  yatzy_pic_hold: "Les cinq en gras sont gardés.",
+  yatzy_sum_end: "Chaque ligne est utilisée une fois. Le plus haut total gagne.",
+  yatzy_pic_full: "Trois et deux identiques : un full."
 });
 I18n.markTextLoaded("fr");

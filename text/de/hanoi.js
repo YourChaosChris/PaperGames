@@ -19,6 +19,13 @@ Object.assign(STRINGS.de, {
     hanoi_history_legend_title: "Eine erfundene Legende",
     hanoi_history_legend_p1: "Die Legende, die dem Spiel beigegeben war, erzählte von Priestern in einem Tempel in Benares, die einen Turm aus 64 goldenen Scheiben versetzen; sind sie fertig, gehe die Welt unter. Die Legende gehörte zur Geschichte des Spiels, nicht zur wirklichen Geschichte.",
     hanoi_history_math_title: "Die wenigsten Züge",
-    hanoi_history_math_p1: "Für n Scheiben braucht man mindestens 2^n − 1 Züge: erst die n − 1 kleineren Scheiben auf den mittleren Stab, dann die größte ans Ziel, dann die kleineren darauf. Mit 64 Scheiben und einem Zug pro Sekunde würde das weit länger dauern, als das Weltall alt ist."
+    hanoi_history_math_p1: "Für n Scheiben braucht man mindestens 2^n − 1 Züge: erst die n − 1 kleineren Scheiben auf den mittleren Stab, dann die größte ans Ziel, dann die kleineren darauf. Mit 64 Scheiben und einem Zug pro Sekunde würde das weit länger dauern, als das Weltall alt ist.",
+    hanoi_sum_goal: "Bring den ganzen Turm auf den rechten Stab.",
+    hanoi_sum_step1: "Tippe einen Stab an: Du nimmst die oberste Scheibe.",
+    hanoi_sum_step2: "Tippe einen anderen Stab an, um sie abzulegen.",
+    hanoi_sum_step3: "Eine Scheibe darf nie auf einer kleineren liegen.",
+    hanoi_pic_step: "Die kleine Scheibe wandert nach rechts.",
+    hanoi_sum_end: "Gelöst, wenn der Turm rechts steht.",
+    hanoi_pic_done: "Fertig.",
 });
 I18n.markTextLoaded("de");

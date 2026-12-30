@@ -23,6 +23,13 @@ Object.assign(STRINGS.nl, {
     oldmaid_history_cards_title: "Speciale plaatjeskaarten",
     oldmaid_history_cards_p1: "In Duitstalige landen wordt het spel vaak met speciale plaatjeskaarten gespeeld, meestal 31 of 37; de losse kaart is meestal een schoorsteenveger of een zwarte kat. Je kunt ook een gewoon spel van 32 kaarten nemen waaruit één zwarte boer wordt gehaald. De verliezer krijgt vaak een roetveeg op het gezicht.",
     oldmaid_history_modern_title: "Zwarte Piet bij PaperGames",
-    oldmaid_history_modern_p1: "PaperGames gebruikt de dierenplaatjes uit zijn spel Paren en tekent de Zwarte Piet als zwarte kater met een hoge hoed. De kaarten dragen geen tekst, zodat ook kinderen die nog niet lezen of de taal niet spreken kunnen meespelen."
+    oldmaid_history_modern_p1: "PaperGames gebruikt de dierenplaatjes uit zijn spel Paren en tekent de Zwarte Piet als zwarte kater met een hoge hoed. De kaarten dragen geen tekst, zodat ook kinderen die nog niet lezen of de taal niet spreken kunnen meespelen.",
+  oldmaid_sum_goal: "Blijf niet met Zwarte Piet zitten.",
+  oldmaid_sum_step1: "Leg alle paren uit je hand neer.",
+  oldmaid_sum_step2: "Haal één verborgen kaart van je buurman.",
+  oldmaid_sum_step3: "Een nieuw paar? Leg het neer.",
+  oldmaid_pic_pair: "Twee gelijke dieren zijn een paar.",
+  oldmaid_sum_end: "Wie de laatste kaart houdt, Zwarte Piet, verliest.",
+  oldmaid_pic_peter: "De kat met de hoge hoed heeft geen maatje."
 });
 I18n.markTextLoaded("nl");

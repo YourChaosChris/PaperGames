@@ -21,6 +21,13 @@ Object.assign(STRINGS.nl, {
     slidepuzzle_history_loyd_title: "Een bewering zonder bewijs",
     slidepuzzle_history_loyd_p1: "Puzzelschrijver Sam Loyd beweerde van 1891 tot zijn dood in 1911 dat hij de puzzel had uitgevonden. Daar is geen bewijs voor: hij had niets te maken met de uitvinding of het eerste succes.",
     slidepuzzle_history_math_title: "De helft is onoplosbaar",
-    slidepuzzle_history_math_p1: "Al in 1879 toonden de wiskundigen W. W. Johnson en W. E. Story aan dat maar de helft van alle manieren om de tegels in de doos te leggen oplosbaar is – de rest komt nooit op volgorde. Daarom schudt PaperGames elke puzzel met echte zetten."
+    slidepuzzle_history_math_p1: "Al in 1879 toonden de wiskundigen W. W. Johnson en W. E. Story aan dat maar de helft van alle manieren om de tegels in de doos te leggen oplosbaar is – de rest komt nooit op volgorde. Daarom schudt PaperGames elke puzzel met echte zetten.",
+  slidepuzzle_sum_goal: "Zet de tegels in volgorde.",
+  slidepuzzle_sum_step1: "Tik op een tegel naast de opening.",
+  slidepuzzle_sum_step2: "Hij glijdt in het gat.",
+  slidepuzzle_sum_step3: "Je kunt ook een tegel verder op in dezelfde rij of kolom tikken.",
+  slidepuzzle_pic_move: "De 8 kan naar links glijden.",
+  slidepuzzle_sum_end: "Opgelost wanneer de nummers in volgorde zijn en de opening rechts onderin staat.",
+  slidepuzzle_pic_done: "In volgorde."
 });
 I18n.markTextLoaded("nl");

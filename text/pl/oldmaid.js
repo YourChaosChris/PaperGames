@@ -23,6 +23,13 @@ Object.assign(STRINGS.pl, {
     oldmaid_history_cards_title: "Specjalne karty obrazkowe",
     oldmaid_history_cards_p1: "W krajach niemieckojęzycznych często gra się specjalnymi kartami obrazkowymi, zwykle 31 lub 37; pojedyncza karta to najczęściej kominiarz albo czarny kot. Można też grać zwykłą talią 32 kart, z której usuwa się jednego czarnego waleta. Przegrany często dostaje smugę sadzy na twarzy.",
     oldmaid_history_modern_title: "Piotruś w PaperGames",
-    oldmaid_history_modern_p1: "PaperGames korzysta z obrazków zwierząt ze swojej gry Pary i rysuje Czarnego Piotrusia jako czarnego kota w cylindrze. Karty nie mają napisów, więc mogą grać także dzieci, które jeszcze nie czytają albo nie znają języka."
+    oldmaid_history_modern_p1: "PaperGames korzysta z obrazków zwierząt ze swojej gry Pary i rysuje Czarnego Piotrusia jako czarnego kota w cylindrze. Karty nie mają napisów, więc mogą grać także dzieci, które jeszcze nie czytają albo nie znają języka.",
+  oldmaid_sum_goal: "Nie zostań z Piotrusiem.",
+  oldmaid_sum_step1: "Odłóż wszystkie pary z ręki.",
+  oldmaid_sum_step2: "Wyciągnij jedną zakrytą kartę od sąsiada.",
+  oldmaid_sum_step3: "Nowa para? Odłóż ją.",
+  oldmaid_pic_pair: "Dwa jednakowe zwierzęta tworzą parę.",
+  oldmaid_sum_end: "Kto na końcu ma Piotrusia, przegrywa.",
+  oldmaid_pic_peter: "Kot w cylindrze nie ma pary."
 });
 I18n.markTextLoaded("pl");

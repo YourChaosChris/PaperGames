@@ -28,6 +28,13 @@ Object.assign(STRINGS.pl, {
     yatzy_history_modern_p1: "\"Yatzy\" to nazwa, pod jaką ten rodzaj gry jest powszechnie znany w całej Skandynawii, i różni się nie tylko etykietą, ale i rzeczywistymi zasadami: nordycka karta wyników dodaje dwie dodatkowe kategorie, Parę i Dwie Pary, których nie ma standardowa amerykańska karta Yahtzee - co daje 15 kategorii i 15 rund zamiast 13.",
     yatzy_history_modern_p2: "Różni się też bonus w górnej sekcji: amerykańskie Yahtzee przyznaje 35 punktów za osiągnięcie 63 lub więcej punktów w sekcji od Jedynek do Szóstek, podczas gdy skandynawska karta wyników Yatzy użyta tutaj przyznaje 50 punktów za ten sam próg 63 punktów - niewielka, ale prawdziwa różnica w zasadach, a nie tylko regionalna nazwa tej samej gry.",
     yatzy_history_names_title: "Uwaga o nazwach",
-    yatzy_history_names_p1: "Yahtzee i Kniffel to zarejestrowane znaki towarowe. PaperGames nie ma żadnego związku z właścicielami tych znaków i oferuje wersję skandynawską, Yatzy, która ma własne zasady dla strit."
+    yatzy_history_names_p1: "Yahtzee i Kniffel to zarejestrowane znaki towarowe. PaperGames nie ma żadnego związku z właścicielami tych znaków i oferuje wersję skandynawską, Yatzy, która ma własne zasady dla strit.",
+  yatzy_sum_goal: "Zdobądź najwięcej punktów pięcioma kośćmi.",
+  yatzy_sum_step1: "Rzuć kośćmi.",
+  yatzy_sum_step2: "Zatrzymaj wybrane kości, a pozostałymi rzuć ponownie.",
+  yatzy_sum_step3: "Następnie wpisz wynik w jeden wolny wiersz.",
+  yatzy_pic_hold: "Pogrubione piątki są zatrzymane.",
+  yatzy_sum_end: "Każdy wiersz jest używany raz. Wygrywa najwyższa suma.",
+  yatzy_pic_full: "Trzy i dwie jednakowe: ful."
 });
 I18n.markTextLoaded("pl");

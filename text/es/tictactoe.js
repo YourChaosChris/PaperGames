@@ -25,6 +25,13 @@ Object.assign(STRINGS.es, {
     tictactoe_history_spread_p2: "En Estados Unidos se impuso durante el siglo XX el nombre de tic-tac-toe. Quizá venga de «tick-tack», una antigua forma de backgammon conocida en Inglaterra ya en el siglo XVI.",
     tictactoe_history_modern_title: "Uno de los primeros juegos de ordenador",
     tictactoe_history_modern_p1: "En 1952, A. S. (Sandy) Douglas escribió OXO para el ordenador EDSAC de la Universidad de Cambridge, como parte de su tesis doctoral sobre la interacción entre personas y ordenadores. La casilla se elegía con un disco de teléfono y el ordenador jugaba a la perfección. OXO se cuenta entre los primeros videojuegos conocidos.",
-    tictactoe_history_modern_p2: "El juego es lo bastante pequeño para calcularlo por completo: sin contar giros y reflejos hay 26 830 partidas posibles, y con un juego perfecto todas terminan en empate. Eso es justo lo que hace aquí el nivel Difícil: antes de cada jugada examina todas las continuaciones posibles."
+    tictactoe_history_modern_p2: "El juego es lo bastante pequeño para calcularlo por completo: sin contar giros y reflejos hay 26 830 partidas posibles, y con un juego perfecto todas terminan en empate. Eso es justo lo que hace aquí el nivel Difícil: antes de cada jugada examina todas las continuaciones posibles.",
+  tictactoe_sum_goal: "Consigue tres de tus marcas en línea.",
+  tictactoe_sum_step1: "El jugador 1 tiene la cruz, el jugador 2 el círculo.",
+  tictactoe_sum_step2: "Juegan por turnos.",
+  tictactoe_sum_step3: "Toca una casilla libre.",
+  tictactoe_pic_turn: "Una marca cada uno.",
+  tictactoe_sum_end: "Tres en línea ganan. Nueve casillas llenas sin eso es tablas.",
+  tictactoe_pic_win: "Tres cruces."
 });
 I18n.markTextLoaded("es");

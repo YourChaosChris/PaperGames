@@ -25,6 +25,13 @@ Object.assign(STRINGS.zh, {
     tictactoe_history_spread_p2: "在美国，tic-tac-toe 这个名字在 20 世纪流行开来。它可能源自“tick-tack”，一种早在 16 世纪就已在英格兰为人所知的古老双陆棋。",
     tictactoe_history_modern_title: "最早的电脑游戏之一",
     tictactoe_history_modern_p1: "1952 年，A. S.（桑迪）·道格拉斯在剑桥大学为 EDSAC 计算机编写了 OXO，这是他关于人机交互的博士论文的一部分。玩家用电话拨号盘选择格子，电脑则下得毫无破绽。OXO 被认为是最早的已知电子游戏之一。",
-    tictactoe_history_modern_p2: "这个游戏足够小，可以完全算尽：不计旋转和镜像，共有 26,830 种可能的对局，双方都下出最佳着法时，每一局都会以平局结束。这里的“困难”难度正是这样做的——每走一步之前，它都会查看所有可能的后续走法。"
+    tictactoe_history_modern_p2: "这个游戏足够小，可以完全算尽：不计旋转和镜像，共有 26,830 种可能的对局，双方都下出最佳着法时，每一局都会以平局结束。这里的“困难”难度正是这样做的——每走一步之前，它都会查看所有可能的后续走法。",
+  tictactoe_sum_goal: "让三个你的棋子排成一排。",
+  tictactoe_sum_step1: "1 号玩家有十字，2 号玩家有圆圈。",
+  tictactoe_sum_step2: "轮流。",
+  tictactoe_sum_step3: "点一个空格。",
+  tictactoe_pic_turn: "每人画一个标志。",
+  tictactoe_sum_end: "三子连线者胜。九格满却没有连线为平手。",
+  tictactoe_pic_win: "三个十字。"
 });
 I18n.markTextLoaded("zh");

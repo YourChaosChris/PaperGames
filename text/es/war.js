@@ -25,6 +25,13 @@ Object.assign(STRINGS.es, {
     war_history_end_title: "¿Termina siempre?",
     war_history_end_p1: "Una partida de Guerra puede durar mucho y, en teoría, quizá no terminar nunca. La mayoría de las descripciones tampoco aclaran qué pasa si a un jugador se le acaban las cartas durante una guerra. Los matemáticos han estudiado si el juego debe terminar; el orden en que las cartas ganadas vuelven bajo el montón puede cambiar el resultado.",
     war_history_modern_title: "La Guerra en PaperGames",
-    war_history_modern_p1: "Como la Guerra puede durar mucho, PaperGames ofrece por defecto una partida corta de 30 rondas. Las cartas ganadas van bajo el montón en orden aleatorio, y quien en una guerra solo tiene una carta la levanta: una de las formas habituales de resolver esa duda."
+    war_history_modern_p1: "Como la Guerra puede durar mucho, PaperGames ofrece por defecto una partida corta de 30 rondas. Las cartas ganadas van bajo el montón en orden aleatorio, y quien en una guerra solo tiene una carta la levanta: una de las formas habituales de resolver esa duda.",
+  war_sum_goal: "Gana todas las cartas.",
+  war_sum_step1: "Ambos vuelven su carta superior.",
+  war_sum_step2: "La carta más alta toma ambas.",
+  war_sum_step3: "Cartas iguales: guerra. Una boca abajo, una boca arriba.",
+  war_pic_higher: "El rey gana al 9.",
+  war_sum_end: "Quien no tenga cartas para voltear pierde.",
+  war_pic_tie: "Dos jotas. En la guerra, el as gana todo."
 });
 I18n.markTextLoaded("es");

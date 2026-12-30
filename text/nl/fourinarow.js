@@ -23,6 +23,13 @@ Object.assign(STRINGS.nl, {
     fourinarow_history_spread_p2: "Het eenvoudige fysieke ontwerp - een verticaal raster, twee kleuren schijven, de zwaartekracht die het sorteren doet - maakte het goedkoop om te produceren en iets dat iedereen in seconden kon leren, een belangrijke reden waarom het al decennia een vast onderdeel is van familie- en reisspellen.",
     fourinarow_history_modern_title: "Een Volledig Opgelost Spel",
     fourinarow_history_modern_p1: "In 1988 bewezen twee onafhankelijk van elkaar werkende onderzoekers - James D. Allen en Victor Allis - dat Vier op een Rij bij perfect spel een winst voor de eerste speler is: de eerste speler wint door in de exacte middelste kolom te beginnen, en kan tegen elke verdediging een winst afdwingen.",
-    fourinarow_history_modern_p2: "Dat plaatst Vier op een Rij naast dammen en het Molenspel als een klassiek spel waarvan de uitkomst nu met wiskundige zekerheid bekend is - al neemt, net als bij die andere spellen, het kennen van het theoretische resultaat niets weg van de vaardigheid die een echte partij tussen twee mensen nog steeds vereist."
+    fourinarow_history_modern_p2: "Dat plaatst Vier op een Rij naast dammen en het Molenspel als een klassiek spel waarvan de uitkomst nu met wiskundige zekerheid bekend is - al neemt, net als bij die andere spellen, het kennen van het theoretische resultaat niets weg van de vaardigheid die een echte partij tussen twee mensen nog steeds vereist.",
+  fourinarow_sum_goal: "Krijg vier van je schijven op een rij.",
+  fourinarow_sum_step1: "Kies een kolom.",
+  fourinarow_sum_step2: "Je schijf valt in de laagste vrije plek.",
+  fourinarow_sum_step3: "Dan is de andere speler aan de beurt.",
+  fourinarow_pic_drop: "Schijven stapelen vanaf de onderkant.",
+  fourinarow_sum_end: "Vier op rij, kolom of diagonaal wint. Een vol bord is gelijkspel.",
+  fourinarow_pic_win: "Vier op een diagonaal."
 });
 I18n.markTextLoaded("nl");

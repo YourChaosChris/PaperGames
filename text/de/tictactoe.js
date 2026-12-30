@@ -25,6 +25,13 @@ Object.assign(STRINGS.de, {
     tictactoe_history_spread_p2: "In den USA setzte sich im 20. Jahrhundert der Name tic-tac-toe durch. Er geht vielleicht auf „tick-tack“ zurück, eine alte Form des Backgammon, die in England schon im 16. Jahrhundert bekannt war.",
     tictactoe_history_modern_title: "Eines der ersten Computerspiele",
     tictactoe_history_modern_p1: "1952 schrieb A. S. (Sandy) Douglas an der Universität Cambridge das Programm OXO für den Rechner EDSAC, als Teil seiner Doktorarbeit darüber, wie Mensch und Computer miteinander umgehen. Man wählte sein Feld mit einer Telefon-Wählscheibe, und der Computer spielte fehlerfrei. OXO gilt als eines der ersten bekannten Videospiele.",
-    tictactoe_history_modern_p2: "Das Spiel ist klein genug, um es vollständig durchzurechnen: Bis auf Drehungen und Spiegelungen gibt es 26.830 mögliche Partien, und bei fehlerfreiem Spiel endet jede unentschieden. Genau das macht die Stufe „Schwer“ hier – vor jedem Zug schaut sie sich jeden möglichen weiteren Verlauf an."
+    tictactoe_history_modern_p2: "Das Spiel ist klein genug, um es vollständig durchzurechnen: Bis auf Drehungen und Spiegelungen gibt es 26.830 mögliche Partien, und bei fehlerfreiem Spiel endet jede unentschieden. Genau das macht die Stufe „Schwer“ hier – vor jedem Zug schaut sie sich jeden möglichen weiteren Verlauf an.",
+    tictactoe_sum_goal: "Bring drei eigene Zeichen in eine Reihe.",
+    tictactoe_sum_step1: "Spieler 1 hat das Kreuz, Spieler 2 den Kreis.",
+    tictactoe_sum_step2: "Ihr seid abwechselnd dran.",
+    tictactoe_sum_step3: "Tippe ein freies Feld an.",
+    tictactoe_pic_turn: "Je ein Zeichen.",
+    tictactoe_sum_end: "Drei in einer Reihe gewinnen. Neun volle Felder ohne Reihe sind unentschieden.",
+    tictactoe_pic_win: "Drei Kreuze.",
 });
 I18n.markTextLoaded("de");

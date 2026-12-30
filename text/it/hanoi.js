@@ -19,6 +19,13 @@ Object.assign(STRINGS.it, {
     hanoi_history_legend_title: "Una leggenda inventata",
     hanoi_history_legend_p1: "La leggenda che accompagnava il gioco raccontava di sacerdoti in un tempio di Benares che spostano una torre di 64 dischi d’oro; quando avranno finito, il mondo finirà. La leggenda faceva parte della storia del gioco, non della storia vera.",
     hanoi_history_math_title: "Il minimo di mosse",
-    hanoi_history_math_p1: "Spostare n dischi richiede almeno 2^n − 1 mosse: prima gli n − 1 dischi più piccoli sul paletto centrale, poi il più grande sull’arrivo, poi i più piccoli sopra. Con 64 dischi e una mossa al secondo ci vorrebbe molto più dell’età dell’universo."
+    hanoi_history_math_p1: "Spostare n dischi richiede almeno 2^n − 1 mosse: prima gli n − 1 dischi più piccoli sul paletto centrale, poi il più grande sull’arrivo, poi i più piccoli sopra. Con 64 dischi e una mossa al secondo ci vorrebbe molto più dell’età dell’universo.",
+  hanoi_sum_goal: "Sposta tutta la torre sul piolo di destra.",
+  hanoi_sum_step1: "Tocca un piolo per sollevare il disco in cima.",
+  hanoi_sum_step2: "Tocca un altro piolo per posarlo.",
+  hanoi_sum_step3: "Un disco non va su uno più piccolo.",
+  hanoi_pic_step: "Il disco piccolo si muove a destra.",
+  hanoi_sum_end: "Risolto quando la torre sta a destra.",
+  hanoi_pic_done: "Fatto."
 });
 I18n.markTextLoaded("it");

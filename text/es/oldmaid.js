@@ -23,6 +23,13 @@ Object.assign(STRINGS.es, {
     oldmaid_history_cards_title: "Cartas ilustradas especiales",
     oldmaid_history_cards_p1: "En los países de habla alemana se juega a menudo con cartas ilustradas especiales, normalmente 31 o 37; la carta suelta suele ser un deshollinador o un gato negro. También puede jugarse con una baraja corriente de 32 cartas a la que se quita una jota negra. Al perdedor a menudo le pintan una mancha de hollín en la cara.",
     oldmaid_history_modern_title: "La mona en PaperGames",
-    oldmaid_history_modern_p1: "PaperGames usa los dibujos de animales de su juego Parejas y dibuja el Pedro Negro como un gato negro con sombrero de copa. Las cartas no llevan texto, para que puedan jugar los niños que aún no leen o no hablan el idioma."
+    oldmaid_history_modern_p1: "PaperGames usa los dibujos de animales de su juego Parejas y dibuja el Pedro Negro como un gato negro con sombrero de copa. Las cartas no llevan texto, para que puedan jugar los niños que aún no leen o no hablan el idioma.",
+  oldmaid_sum_goal: "No te quedes con la mona.",
+  oldmaid_sum_step1: "Descarta todas las parejas de tu mano.",
+  oldmaid_sum_step2: "Roba una carta oculta a tu vecino.",
+  oldmaid_sum_step3: "¿Una pareja nueva? Descártala.",
+  oldmaid_pic_pair: "Dos animales iguales son una pareja.",
+  oldmaid_sum_end: "Quien se queda con la última carta, la mona, pierde.",
+  oldmaid_pic_peter: "El gato con sombrero de copa no tiene pareja."
 });
 I18n.markTextLoaded("es");

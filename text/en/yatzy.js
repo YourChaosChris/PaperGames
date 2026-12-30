@@ -28,6 +28,13 @@ Object.assign(STRINGS.en, {
     yatzy_history_modern_p1: "\"Yatzy\" is the name this style of game is generally known by across Scandinavia, and it plays with a couple of real rule differences rather than just a different label: the Nordic scoresheet adds two extra categories, One Pair and Two Pairs, that the standard American Yahtzee sheet doesn't have, for 15 categories and 15 rounds instead of 13.",
     yatzy_history_modern_p2: "The upper-section bonus differs too: American Yahtzee awards 35 points for reaching 63 or more in the Ones-through-Sixes section, while the Scandinavian Yatzy scoresheet used here awards 50 points for the same 63-point threshold - a small but genuine difference in the ruleset, not just a regional nickname for the identical game.",
     yatzy_history_names_title: "A Note on the Names",
-    yatzy_history_names_p1: "Yahtzee and Kniffel are registered trademarks. PaperGames is not affiliated with the owners of these trademarks and offers the Scandinavian version, Yatzy, which has its own rules for the straights."
+    yatzy_history_names_p1: "Yahtzee and Kniffel are registered trademarks. PaperGames is not affiliated with the owners of these trademarks and offers the Scandinavian version, Yatzy, which has its own rules for the straights.",
+    yatzy_sum_goal: "Score the most points with five dice.",
+    yatzy_sum_step1: "Roll the dice.",
+    yatzy_sum_step2: "Keep the dice you like and roll the others again.",
+    yatzy_sum_step3: "Then write the result into one free line.",
+    yatzy_pic_hold: "The thick fives are held.",
+    yatzy_sum_end: "Every line is used once. The highest total wins.",
+    yatzy_pic_full: "Three and two of a kind: a full house.",
 });
 I18n.markTextLoaded("en");

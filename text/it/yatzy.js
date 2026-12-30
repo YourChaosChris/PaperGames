@@ -28,6 +28,13 @@ Object.assign(STRINGS.it, {
     yatzy_history_modern_p1: "\"Yatzy\" è il nome con cui questo tipo di gioco è generalmente conosciuto in tutta la Scandinavia, e presenta vere differenze di regole, non solo un'etichetta diversa: la scheda punti nordica aggiunge due categorie in più, Coppia e Due Coppie, assenti nella scheda standard americana di Yahtzee, per un totale di 15 categorie e 15 turni invece di 13.",
     yatzy_history_modern_p2: "Anche il bonus della sezione superiore è diverso: lo Yahtzee americano assegna 35 punti per aver raggiunto 63 o più punti nella sezione da Uno a Sei, mentre la scheda punti scandinava di Yatzy usata qui assegna 50 punti per la stessa soglia di 63 punti - una differenza piccola ma reale nel regolamento, non solo un soprannome regionale per lo stesso identico gioco.",
     yatzy_history_names_title: "Una nota sui nomi",
-    yatzy_history_names_p1: "Yahtzee e Kniffel sono marchi registrati. PaperGames non ha alcun legame con i titolari di questi marchi e offre la versione scandinava, lo Yatzy, che ha regole proprie per le scale."
+    yatzy_history_names_p1: "Yahtzee e Kniffel sono marchi registrati. PaperGames non ha alcun legame con i titolari di questi marchi e offre la versione scandinava, lo Yatzy, che ha regole proprie per le scale.",
+  yatzy_sum_goal: "Fai più punti con cinque dadi.",
+  yatzy_sum_step1: "Lancia i dadi.",
+  yatzy_sum_step2: "Tieni i dadi che vuoi e rilancia gli altri.",
+  yatzy_sum_step3: "Poi scrivi il risultato in una riga libera.",
+  yatzy_pic_hold: "I cinque in grassetto restano.",
+  yatzy_sum_end: "Ogni riga è usata una volta. Il totale più alto vince.",
+  yatzy_pic_full: "Tre uguali e due uguali: un full."
 });
 I18n.markTextLoaded("it");

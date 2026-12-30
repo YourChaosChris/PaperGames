@@ -10,5 +10,12 @@ Object.assign(STRINGS.de, {
     bingo_history_title: 'Die Geschichte von Bingo',
     bingo_history_intro: 'Bingo entwickelte sich aus Zahlenziehungen und Lotteriespielen in Europa. Im 19. und 20. Jahrhundert verbreiteten sich Varianten mit Karten und markierten Zahlen. Bilderkarten machten dieselbe einfache Ruf-und-Markier-Idee später auch für kleine Kinder zugänglich.',
     bingo_history_origin: "Nach der üblichen Darstellung führte eine staatliche Lotterie im Italien des 16. Jahrhunderts zu Lotto-Spielen am Tisch; der Name Bingo kam in den 1920er Jahren in den USA auf.",
+    bingo_sum_goal: "Schaffe als Erster das Gewinnmuster.",
+    bingo_sum_step1: "Zieh eine Zahl oder ein Bild.",
+    bingo_sum_step2: "Markiere sie, wenn sie auf deiner Karte steht.",
+    bingo_sum_step3: "Ruf Bingo, wenn dein Muster voll ist.",
+    bingo_pic_mark: "Die 8 wurde gezogen: markieren.",
+    bingo_sum_end: "Das vorher gewählte Muster gewinnt, zum Beispiel eine volle Reihe.",
+    bingo_pic_win: "Eine volle Reihe.",
 });
 I18n.markTextLoaded("de");

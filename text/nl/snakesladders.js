@@ -24,6 +24,12 @@ Object.assign(STRINGS.nl, {
     sl_history_england_p1: "In de jaren 1890 kwam het spel naar het Verenigd Koninkrijk. De oudst bekende Engelse uitgave, van F. H. Ayres, werd in oktober 1892 geregistreerd. Later werd het ook in de Verenigde Staten verkocht, vanaf 1943 onder een andere naam.",
     sl_history_modern_title: "Slangen en ladders bij PaperGames",
     sl_history_modern_p1: "PaperGames gebruikt twee eigen borden met een eigen indeling van ladders en slangen, waaronder een klein bord met 50 vakjes voor kleine kinderen. De pionnen verschillen in vorm in plaats van kleur, zodat het spel werkt op zwart-wit e-ink, en de zetten worden in de statusregel beschreven in plaats van geanimeerd.",
-    sl_history_modern_p1_store: "PaperGames gebruikt twee eigen borden met een eigen indeling van ladders en slangen, waaronder een klein bord met 50 vakjes voor kleine kinderen.."
+    sl_history_modern_p1_store: "PaperGames gebruikt twee eigen borden met een eigen indeling van ladders en slangen, waaronder een klein bord met 50 vakjes voor kleine kinderen..",
+  snakesladders_sum_goal: "Haal het laatste veld als eerste.",
+  snakesladders_sum_step1: "Gooi de dobbelsteen en beweeg.",
+  snakesladders_sum_step2: "Voet van een ladder: klim op.",
+  snakesladders_sum_step3: "Kop van een slang: glijd omlaag.",
+  snakesladders_pic_ladder: "Landen op 3 klim je op 8.",
+  snakesladders_sum_end: "De eerste op het laatste veld wint."
 });
 I18n.markTextLoaded("nl");

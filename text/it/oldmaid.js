@@ -23,6 +23,13 @@ Object.assign(STRINGS.it, {
     oldmaid_history_cards_title: "Carte illustrate speciali",
     oldmaid_history_cards_p1: "Nei paesi di lingua tedesca si gioca spesso con carte illustrate speciali, di solito 31 o 37; la carta spaiata è per lo più uno spazzacamino o un gatto nero. Si può giocare anche con un normale mazzo da 32 carte da cui si toglie un fante nero. Chi perde riceve spesso una macchia di fuliggine sul viso.",
     oldmaid_history_modern_title: "L'Uomo nero su PaperGames",
-    oldmaid_history_modern_p1: "PaperGames usa le figure di animali del suo gioco Coppie e disegna l'Uomo nero come un gatto nero con il cilindro. Le carte non hanno scritte, così possono giocare anche i bambini che non sanno ancora leggere o non parlano la lingua."
+    oldmaid_history_modern_p1: "PaperGames usa le figure di animali del suo gioco Coppie e disegna l'Uomo nero come un gatto nero con il cilindro. Le carte non hanno scritte, così possono giocare anche i bambini che non sanno ancora leggere o non parlano la lingua.",
+  oldmaid_sum_goal: "Non restare con l'Uomo nero.",
+  oldmaid_sum_step1: "Metti giù tutte le coppie dalla tua mano.",
+  oldmaid_sum_step2: "Prendi una carta coperta dal tuo vicino.",
+  oldmaid_sum_step3: "Una nuova coppia? Mettila giù.",
+  oldmaid_pic_pair: "Due animali uguali sono una coppia.",
+  oldmaid_sum_end: "Chi resta con l'ultima carta, l'Uomo nero, perde.",
+  oldmaid_pic_peter: "Il gatto col cilindro non ha un compagno."
 });
 I18n.markTextLoaded("it");

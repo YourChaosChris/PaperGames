@@ -24,6 +24,12 @@ Object.assign(STRINGS.pl, {
     sl_history_england_p1: "W latach 90. XIX wieku gra trafiła do Wielkiej Brytanii. Najstarsza znana wersja angielska, autorstwa F. H. Ayresa, została zarejestrowana w październiku 1892 roku. Później sprzedawano ją także w Stanach Zjednoczonych, od 1943 roku pod inną nazwą.",
     sl_history_modern_title: "Węże i drabiny w PaperGames",
     sl_history_modern_p1: "PaperGames używa dwóch własnych plansz z własnym układem drabin i węży, w tym małej planszy z 50 polami dla małych dzieci. Pionki różnią się kształtem zamiast kolorem, aby gra działała na czarno-białym e-papierze, a ruchy są opisywane w wierszu stanu zamiast animowane.",
-    sl_history_modern_p1_store: "PaperGames używa dwóch własnych plansz z własnym układem drabin i węży, w tym małej planszy z 50 polami dla małych dzieci. Pionki różnią się kształtem zamiast kolorem, a ruchy są opisywane w wierszu stanu zamiast animowane."
+    sl_history_modern_p1_store: "PaperGames używa dwóch własnych plansz z własnym układem drabin i węży, w tym małej planszy z 50 polami dla małych dzieci. Pionki różnią się kształtem zamiast kolorem, a ruchy są opisywane w wierszu stanu zamiast animowane.",
+  snakesladders_sum_goal: "Dotrzyj do ostatniego pola jako pierwszy.",
+  snakesladders_sum_step1: "Rzuć kostką i wykonaj ruch.",
+  snakesladders_sum_step2: "Dół drabiny: wejdź w górę.",
+  snakesladders_sum_step3: "Głowa węża: ześlizgnij się w dół.",
+  snakesladders_pic_ladder: "Stając na 3, wchodzisz na 8.",
+  snakesladders_sum_end: "Wygrywa ten, kto pierwszy dotrze do ostatniego pola."
 });
 I18n.markTextLoaded("pl");

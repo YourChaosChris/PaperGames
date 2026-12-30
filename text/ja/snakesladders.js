@@ -24,6 +24,12 @@ Object.assign(STRINGS.ja, {
     sl_history_england_p1: "このゲームは1890年代にイギリスへ伝わりました。知られている最古の英語版は F・H・エアーズによるもので、1892年10月に登録されました。のちにアメリカでも売られ、1943年からは別の名前で出ています。",
     sl_history_modern_title: "PaperGamesのへびとはしご",
     sl_history_modern_p1: "PaperGamesでは、はしごとへびの並びも独自の2つの盤を使い、小さい子向けに50マスの盤も用意しています。コマは色ではなく形で見分けるので白黒の電子ペーパーでも遊べ、動きはアニメーションではなく状態の行に文章で表示されます。",
-    sl_history_modern_p1_store: "PaperGamesでは、はしごとへびの並びも独自の2つの盤を使い、小さい子向けに50マスの盤も用意しています。。"
+    sl_history_modern_p1_store: "PaperGamesでは、はしごとへびの並びも独自の2つの盤を使い、小さい子向けに50マスの盤も用意しています。。",
+  snakesladders_sum_goal: "誰よりも早く最後のマスに到達しましょう。",
+  snakesladders_sum_step1: "サイコロを振って進みます。",
+  snakesladders_sum_step2: "はしごのマス：上によじ登ります。",
+  snakesladders_sum_step3: "ヘビの頭：下にすべり落ちます。",
+  snakesladders_pic_ladder: "3に止まると、8へ登ります。",
+  snakesladders_sum_end: "最初に最後のマスへ着いた人の勝ちです。"
 });
 I18n.markTextLoaded("ja");

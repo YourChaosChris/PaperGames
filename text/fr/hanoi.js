@@ -19,6 +19,13 @@ Object.assign(STRINGS.fr, {
     hanoi_history_legend_title: "Une légende inventée",
     hanoi_history_legend_p1: "La légende qui accompagnait le jeu racontait que des prêtres, dans un temple de Bénarès, déplacent une tour de 64 disques d’or ; quand ils auront fini, le monde prendra fin. La légende faisait partie de l’histoire du jeu, pas de l’histoire réelle.",
     hanoi_history_math_title: "Le minimum de coups",
-    hanoi_history_math_p1: "Déplacer n disques demande au moins 2^n − 1 coups : d’abord les n − 1 plus petits sur la tige du milieu, puis le plus grand sur la tige d’arrivée, puis les plus petits par-dessus. Avec 64 disques et un coup par seconde, il faudrait bien plus longtemps que l’âge de l’univers."
+    hanoi_history_math_p1: "Déplacer n disques demande au moins 2^n − 1 coups : d’abord les n − 1 plus petits sur la tige du milieu, puis le plus grand sur la tige d’arrivée, puis les plus petits par-dessus. Avec 64 disques et un coup par seconde, il faudrait bien plus longtemps que l’âge de l’univers.",
+  hanoi_sum_goal: "Déplace toute la tour sur le piquet de droite.",
+  hanoi_sum_step1: "Touche un piquet pour soulever son disque du dessus.",
+  hanoi_sum_step2: "Touche un autre piquet pour le poser.",
+  hanoi_sum_step3: "Un disque ne va jamais sur un plus petit.",
+  hanoi_pic_step: "Le petit disque se déplace à droite.",
+  hanoi_sum_end: "Résolu quand la tour est sur la droite.",
+  hanoi_pic_done: "Fini."
 });
 I18n.markTextLoaded("fr");

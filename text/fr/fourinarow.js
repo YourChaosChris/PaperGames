@@ -23,6 +23,13 @@ Object.assign(STRINGS.fr, {
     fourinarow_history_spread_p2: "Son design physique simple - une grille verticale, deux couleurs de pions, la gravité faisant le tri - le rendait bon marché à fabriquer et quelque chose que tout le monde pouvait apprendre en quelques secondes, une grande partie de la raison pour laquelle il est resté un incontournable des jeux en famille et en voyage pendant des décennies.",
     fourinarow_history_modern_title: "Un jeu entièrement résolu",
     fourinarow_history_modern_p1: "En 1988, deux chercheurs travaillant indépendamment - James D. Allen et Victor Allis - ont prouvé que le Puissance 4 est gagné pour le premier joueur avec un jeu parfait : le premier joueur gagne en commençant dans la colonne centrale exacte, et peut forcer la victoire contre n'importe quelle défense.",
-    fourinarow_history_modern_p2: "Cela place le Puissance 4 aux côtés des dames et du jeu du moulin comme un jeu classique dont l'issue est désormais connue avec une certitude mathématique - bien que, comme pour ceux-ci, connaître le résultat théorique n'enlève rien à l'habileté qu'exige encore une vraie partie entre deux humains."
+    fourinarow_history_modern_p2: "Cela place le Puissance 4 aux côtés des dames et du jeu du moulin comme un jeu classique dont l'issue est désormais connue avec une certitude mathématique - bien que, comme pour ceux-ci, connaître le résultat théorique n'enlève rien à l'habileté qu'exige encore une vraie partie entre deux humains.",
+  fourinarow_sum_goal: "Aligne quatre de tes jetons.",
+  fourinarow_sum_step1: "Choisis une colonne.",
+  fourinarow_sum_step2: "Ton jeton tombe à la place libre la plus basse.",
+  fourinarow_sum_step3: "Ensuite, l'autre joueur joue.",
+  fourinarow_pic_drop: "Les jetons s'empilent à partir du bas.",
+  fourinarow_sum_end: "Quatre en ligne, en colonne ou en diagonale gagnent. Grille pleine : match nul.",
+  fourinarow_pic_win: "Quatre en diagonale."
 });
 I18n.markTextLoaded("fr");

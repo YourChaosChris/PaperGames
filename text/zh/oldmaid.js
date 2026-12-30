@@ -23,6 +23,13 @@ Object.assign(STRINGS.zh, {
     oldmaid_history_cards_title: "特制图画牌",
     oldmaid_history_cards_p1: "在德语国家，人们常用特制的图画牌玩，通常是 31 张或 37 张，多出的那张一般是扫烟囱的人或黑猫。也可以用普通的 32 张牌，去掉一张黑色的 J。输的人常常会被在脸上抹一道烟灰。",
     oldmaid_history_modern_title: "PaperGames 的抽乌龟",
-    oldmaid_history_modern_p1: "PaperGames 使用它的“翻牌配对”游戏里的动物图画，并把黑彼得画成戴礼帽的黑猫。牌上没有文字，还不识字或不懂这种语言的孩子也能玩。"
+    oldmaid_history_modern_p1: "PaperGames 使用它的“翻牌配对”游戏里的动物图画，并把黑彼得画成戴礼帽的黑猫。牌上没有文字，还不识字或不懂这种语言的孩子也能玩。",
+  oldmaid_sum_goal: "别让黑彼得留在自己手里。",
+  oldmaid_sum_step1: "把手里的对子都放下。",
+  oldmaid_sum_step2: "从邻座抽一张盖着的牌。",
+  oldmaid_sum_step3: "凑成新对子？放下。",
+  oldmaid_pic_pair: "两只相同的动物是一对。",
+  oldmaid_sum_end: "最后拿着黑彼得的人输。",
+  oldmaid_pic_peter: "戴高礼帽的猫没有同伴。"
 });
 I18n.markTextLoaded("zh");

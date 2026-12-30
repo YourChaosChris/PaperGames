@@ -10,5 +10,12 @@ Object.assign(STRINGS.nl, {
     bingo_history_title: 'De geschiedenis van bingo',
     bingo_history_intro: 'Bingo ontstond uit getallentrekkingen en loterijen in Europa. In de negentiende en twintigste eeuw verspreidden versies met kaarten en gemarkeerde getallen zich. Later maakten kaarten met plaatjes hetzelfde eenvoudige spel toegankelijk voor jonge kinderen.',
     bingo_history_origin: "Volgens de gangbare lezing leidde een staatsloterij in het Italië van de 16e eeuw tot lottospellen aan tafel; de naam Bingo kwam in de jaren 1920 in de Verenigde Staten op.",
+  bingo_sum_goal: "Wees de eerste om het winnende patroon te voltooien.",
+  bingo_sum_step1: "Trek een nummer of een tekening.",
+  bingo_sum_step2: "Markeer het als het op je kaart staat.",
+  bingo_sum_step3: "Roep bingo wanneer je patroon compleet is.",
+  bingo_pic_mark: "8 werd getrokken: markeer het.",
+  bingo_sum_end: "Het patroon dat je vóór het spel koos, wint, bijvoorbeeld een volle rij.",
+  bingo_pic_win: "Een volle rij."
 });
 I18n.markTextLoaded("nl");

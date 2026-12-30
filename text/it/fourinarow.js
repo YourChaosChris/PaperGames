@@ -23,6 +23,13 @@ Object.assign(STRINGS.it, {
     fourinarow_history_spread_p2: "Il suo design fisico semplice - una griglia verticale, dischi di due colori, la gravità che fa il lavoro di smistamento - lo rese economico da produrre e qualcosa che chiunque poteva imparare in pochi secondi, gran parte del motivo per cui è rimasto per decenni un classico dei giochi in famiglia e da viaggio.",
     fourinarow_history_modern_title: "Un gioco completamente risolto",
     fourinarow_history_modern_p1: "Nel 1988, due ricercatori che lavoravano indipendentemente - James D. Allen e Victor Allis - dimostrarono che Forza 4 è una vittoria per il primo giocatore con gioco perfetto: il primo giocatore vince iniziando esattamente nella colonna centrale, e può forzare la vittoria contro qualsiasi difesa.",
-    fourinarow_history_modern_p2: "Questo colloca Forza 4 accanto alla dama e al Filetto come un gioco classico il cui esito è ormai noto con certezza matematica - anche se, come per quelli, conoscere il risultato teorico non toglie nulla all'abilità che una vera partita tra due esseri umani richiede ancora."
+    fourinarow_history_modern_p2: "Questo colloca Forza 4 accanto alla dama e al Filetto come un gioco classico il cui esito è ormai noto con certezza matematica - anche se, come per quelli, conoscere il risultato teorico non toglie nulla all'abilità che una vera partita tra due esseri umani richiede ancora.",
+  fourinarow_sum_goal: "Metti in fila quattro dei tuoi dischi.",
+  fourinarow_sum_step1: "Scegli una colonna.",
+  fourinarow_sum_step2: "Il tuo disco cade nel primo posto libero in basso.",
+  fourinarow_sum_step3: "Poi tocca all'altro giocatore.",
+  fourinarow_pic_drop: "I dischi si impilano dal basso.",
+  fourinarow_sum_end: "Quattro in riga, colonna o diagonale vincono. Griglia piena: pareggio.",
+  fourinarow_pic_win: "Quattro in diagonale."
 });
 I18n.markTextLoaded("it");

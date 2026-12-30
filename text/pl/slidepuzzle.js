@@ -21,6 +21,13 @@ Object.assign(STRINGS.pl, {
     slidepuzzle_history_loyd_title: "Twierdzenie bez dowodu",
     slidepuzzle_history_loyd_p1: "Autor łamigłówek Sam Loyd twierdził od 1891 roku aż do śmierci w 1911, że to on ją wymyślił. Nie ma na to dowodu: nie miał nic wspólnego z jej wynalezieniem ani z pierwszą popularnością.",
     slidepuzzle_history_math_title: "Połowa nie ma rozwiązania",
-    slidepuzzle_history_math_p1: "Już w 1879 roku matematycy W. W. Johnson i W. E. Story wykazali, że tylko połowa sposobów włożenia płytek do pudełka ma rozwiązanie – reszty nigdy nie da się ułożyć. Dlatego PaperGames miesza każdą układankę prawdziwymi ruchami."
+    slidepuzzle_history_math_p1: "Już w 1879 roku matematycy W. W. Johnson i W. E. Story wykazali, że tylko połowa sposobów włożenia płytek do pudełka ma rozwiązanie – reszty nigdy nie da się ułożyć. Dlatego PaperGames miesza każdą układankę prawdziwymi ruchami.",
+  slidepuzzle_sum_goal: "Ułóż kafelki w odpowiedniej kolejności.",
+  slidepuzzle_sum_step1: "Dotknij kafelka obok pustego miejsca.",
+  slidepuzzle_sum_step2: "Przesunie się on na puste miejsce.",
+  slidepuzzle_sum_step3: "Możesz też dotknąć kafelka dalej w tym samym rzędzie lub kolumnie.",
+  slidepuzzle_pic_move: "Ósemka może przesunąć się w lewo.",
+  slidepuzzle_sum_end: "Ułożone, gdy liczby są w kolejności, a puste miejsce znajduje się w prawym dolnym rogu.",
+  slidepuzzle_pic_done: "W kolejności."
 });
 I18n.markTextLoaded("pl");

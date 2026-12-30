@@ -23,6 +23,13 @@ Object.assign(STRINGS.en, {
     oldmaid_history_cards_title: "Special Picture Cards",
     oldmaid_history_cards_p1: "In German-speaking countries Black Peter is often played with special picture cards, typically 31 or 37, the odd card usually a chimney sweep or a black cat. It can also be played with an ordinary 32-card pack from which one black Jack is removed. The loser often gets a smudge of soot on the face.",
     oldmaid_history_modern_title: "Old Maid at PaperGames",
-    oldmaid_history_modern_p1: "PaperGames uses the animal pictures of its Pairs game and draws the Black Peter as a black cat with a top hat. The cards carry no writing, so children who cannot read yet, or do not speak the language, can play."
+    oldmaid_history_modern_p1: "PaperGames uses the animal pictures of its Pairs game and draws the Black Peter as a black cat with a top hat. The cards carry no writing, so children who cannot read yet, or do not speak the language, can play.",
+    oldmaid_sum_goal: "Do not be left with the Black Peter.",
+    oldmaid_sum_step1: "Put down all pairs from your hand.",
+    oldmaid_sum_step2: "Draw one hidden card from your neighbour.",
+    oldmaid_sum_step3: "A new pair? Put it down.",
+    oldmaid_pic_pair: "Two equal animals are a pair.",
+    oldmaid_sum_end: "The one holding the last card, the Black Peter, loses.",
+    oldmaid_pic_peter: "The cat with the top hat has no partner.",
 });
 I18n.markTextLoaded("en");

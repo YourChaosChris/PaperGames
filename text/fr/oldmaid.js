@@ -23,6 +23,13 @@ Object.assign(STRINGS.fr, {
     oldmaid_history_cards_title: "Des cartes illustrées",
     oldmaid_history_cards_p1: "Dans les pays germanophones, on joue souvent avec des cartes illustrées spéciales, en général 31 ou 37 ; la carte seule est le plus souvent un ramoneur ou un chat noir. On peut aussi jouer avec un jeu ordinaire de 32 cartes dont on retire un valet noir. Le perdant reçoit souvent une trace de suie sur le visage.",
     oldmaid_history_modern_title: "Le Mistigri chez PaperGames",
-    oldmaid_history_modern_p1: "PaperGames reprend les images d'animaux de son jeu Paires et dessine le Mistigri en chat noir au chapeau haut-de-forme. Les cartes ne portent aucune écriture, pour que les enfants qui ne savent pas encore lire ou ne parlent pas la langue puissent jouer."
+    oldmaid_history_modern_p1: "PaperGames reprend les images d'animaux de son jeu Paires et dessine le Mistigri en chat noir au chapeau haut-de-forme. Les cartes ne portent aucune écriture, pour que les enfants qui ne savent pas encore lire ou ne parlent pas la langue puissent jouer.",
+  oldmaid_sum_goal: "Ne reste pas avec le Mistigri.",
+  oldmaid_sum_step1: "Pose toutes les paires de ta main.",
+  oldmaid_sum_step2: "Tire une carte cachée chez ton voisin.",
+  oldmaid_sum_step3: "Une nouvelle paire ? Pose-la.",
+  oldmaid_pic_pair: "Deux animaux identiques forment une paire.",
+  oldmaid_sum_end: "Celui qui garde la dernière carte, le Mistigri, perd.",
+  oldmaid_pic_peter: "Le chat au haut-de-forme n'a pas de partenaire."
 });
 I18n.markTextLoaded("fr");

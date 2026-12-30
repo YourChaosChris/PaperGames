@@ -23,6 +23,12 @@ Object.assign(STRINGS.es, {
     gomoku_history_spread_p2: "El Renju se convirtió en el estándar para el juego de torneo serio, mientras que el conjunto de reglas más simple y sin restricciones que se juega aquí (a menudo llamado Gomoku \"libre\") siguió siendo la versión casual más común en todo el mundo.",
     gomoku_history_modern_title: "Una victoria del primer jugador resuelta",
     gomoku_history_modern_p1: "En 1994, el investigador L. Victor Allis demostró mediante un análisis informático exhaustivo (una técnica llamada búsqueda por número de prueba) que el Gomoku libre en un tablero estándar es una victoria forzada para el primer jugador con un juego perfecto.",
-    gomoku_history_modern_p2: "Ese resultado es exactamente la razón por la que existe el Renju competitivo: sin sus restricciones adicionales sobre Negro, el Gomoku de torneo sería una formalidad ya resuelta en lugar de una competición real: un caso poco frecuente en el que un juego resuelto cambió directamente la forma en que se practica a nivel competitivo, en lugar de ser solo una curiosidad."
+    gomoku_history_modern_p2: "Ese resultado es exactamente la razón por la que existe el Renju competitivo: sin sus restricciones adicionales sobre Negro, el Gomoku de torneo sería una formalidad ya resuelta en lugar de una competición real: un caso poco frecuente en el que un juego resuelto cambió directamente la forma en que se practica a nivel competitivo, en lugar de ser solo una curiosidad.",
+  gomoku_sum_goal: "Consigue cinco de tus piedras en línea.",
+  gomoku_sum_step1: "El negro empieza.",
+  gomoku_sum_step2: "Coloca una piedra en una intersección libre.",
+  gomoku_sum_step3: "Las piedras nunca se mueven.",
+  gomoku_pic_five: "Cinco piedras negras en línea.",
+  gomoku_sum_end: "Cinco o más en línea, columna o diagonal ganan."
 });
 I18n.markTextLoaded("es");
