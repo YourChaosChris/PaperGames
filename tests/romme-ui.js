@@ -350,7 +350,7 @@ const overflow = (page) => page.evaluate(() => document.documentElement.scrollWi
     check(w + "double: round list says x2: " + await text(page, "#romme-round-scores"), /x2 Hand-Rommé/.test(await text(page, "#romme-round-scores")) && await page.evaluate(() => AppStateRomme.state.over && AppStateRomme.state.penalties[1] === 22));
     check(w + "double: no sideways scroll", (await overflow(page)) <= 0);
     await page.evaluate(() => window.ResultModal && window.ResultModal.hide());
-    // Task 266: Kirsten's Q♠ case on the page: take it from four queens, lay it out with a queen and a joker.
+    // Task 266: a player's Q♠ case on the page: take it from four queens, lay it out with a queen and a joker.
     await setState(page, { players: 2, dealer: 1, takeRule: true }, `
       const queens = C.buildMeld([card(12, "S"), card(12, "H"), card(12, "D"), card(12, "C")]); queens.owner = 1;
       s.players[0].hand = [card(12, "D"), joker(), card(9, "C")];

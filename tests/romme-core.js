@@ -374,7 +374,7 @@ function knockState(extra) {
 
 // ---- Task 154: a taken card only goes into a NEW meld --------------------
 {
-  // Kirsten's case: 8♠ taken from a set of four 8s, run 9-Q♠ on the table,
+  // A player's case: 8♠ taken from a set of four 8s, run 9-Q♠ on the table,
   // 7♠ in hand. Adding the 8♠ to the run is refused; 8♠ with only the 7♠
   // is no meld; 6-7-8 is; other hand cards may still be added.
   const eights = C.buildMeld([card(8, "S"), card(8, "H"), card(8, "D"), card(8, "C")]);
@@ -446,7 +446,7 @@ function knockState(extra) {
   }
 }
 
-// ---- Task 266: Kirsten's Pik-Dame case ------------------------------------
+// ---- Task 266: a player's Pik-Dame case ------------------------------------
 {
   // House rule "take": Q♠ out of a set of four queens, laid out again with
   // another queen from the hand and a joker from the hand as a new set.

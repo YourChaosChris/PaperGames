@@ -79,7 +79,7 @@ const HIDDEN = [];
     check("privacy: app section shown", await visible(page, '[data-i18n="privacy_app_heading"]'));
     check("privacy: hosting and Lichess hidden", !(await visible(page, '[data-i18n="privacy_hosting_heading"]')) && !(await visible(page, '[data-i18n="privacy_lichess_heading"]')));
     check("privacy: no PayPal, GitHub or Lichess", !/PayPal|GitHub|Lichess/.test(priv));
-    check("privacy: purchases only through Apple and Google", /App Store/.test(priv) && /Google Play/.test(priv));
+    check("privacy: purchases only through Apple, no Android edition", /App Store/.test(priv) && !/Google(?!mail)|Android|anonym/i.test(priv));
     check("privacy page: no horizontal scrolling", (await overflow(page)) <= 0);
     // Task 250: the app is CalmGames, calm.html is not in the app.
     await page.goto(BASE + "calm.html?lang=de", { waitUntil: "load" }).catch(() => {});
