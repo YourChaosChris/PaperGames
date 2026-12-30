@@ -25,6 +25,13 @@ Object.assign(STRINGS.fr, {
     aw_history_slide_title: "Des pièces qui glissent",
     aw_history_slide_p1: "Les énigmes où des pièces glissent dans un cadre sont anciennes. La plus connue est le taquin : quinze blocs numérotés dans une boîte prévue pour seize. Il a été inventé par Noyes Palmer Chapman, receveur des postes à Canastota, dans l'État de New York. À partir de décembre 1879, l'artisan du bois bostonien Matthias Rice l'a fabriqué sous le nom de « Gem Puzzle », et en 1880 il est devenu une mode folle en Amérique, puis bientôt en Europe. Sam Loyd a prétendu plus tard l'avoir inventé, mais il n'y était pour rien.",
     aw_history_arrows_title: "Des flèches qui sortent",
-    aw_history_arrows_p1: "Dans l'énigme des flèches, chaque pièce ne peut aller que dans une direction, et elle quitte le plateau au lieu de glisser d'avant en arrière. Ces énigmes sont devenues populaires ces dernières années dans les jeux pour écrans tactiles ; on ne leur connaît pas d'inventeur unique. Les énigmes d'ici sont faites pour PaperGames : construites à rebours, pour que chaque plateau puisse être vidé."
+    aw_history_arrows_p1: "Dans l'énigme des flèches, chaque pièce ne peut aller que dans une direction, et elle quitte le plateau au lieu de glisser d'avant en arrière. Ces énigmes sont devenues populaires ces dernières années dans les jeux pour écrans tactiles ; on ne leur connaît pas d'inventeur unique. Les énigmes d'ici sont faites pour PaperGames : construites à rebours, pour que chaque plateau puisse être vidé.",
+  glidelanes_sum_goal: "Sort toutes les flèches de la grille.",
+  glidelanes_sum_step1: "Touche une flèche.",
+  glidelanes_sum_step2: "Elle glisse dans le sens de sa pointe si le chemin est libre.",
+  glidelanes_sum_step3: "Bloqué ? Retire d'abord la flèche qui bloque.",
+  glidelanes_pic_block: "La flèche de droite bloque l'autre.",
+  glidelanes_pic_free: "Maintenant, le chemin est libre.",
+  glidelanes_sum_end: "Gagné quand la grille est vide."
 });
 I18n.markTextLoaded("fr");

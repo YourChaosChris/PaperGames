@@ -25,6 +25,13 @@ Object.assign(STRINGS.en, {
     sj_history_old_title: "Chase games",
     sj_history_old_p1: "Games in which pieces chase one another along a path while a die decides the steps are found in many cultures, and catching an opponent's piece is a favourite rule among children. Exactly where and when this kind of game began is not certain.",
     sj_history_version_title: "This version",
-    sj_history_version_p1: "Sternjagd follows the pattern of a traditional dice chase game. The star-shaped board with its arrows, the three stars and the rules for catching are our own design; no historical board was copied."
+    sj_history_version_p1: "Sternjagd follows the pattern of a traditional dice chase game. The star-shaped board with its arrows, the three stars and the rules for catching are our own design; no historical board was copied.",
+    sternjagd_sum_goal: "Catch the others and be the last one left.",
+    sternjagd_sum_step1: "Roll the die.",
+    sternjagd_sum_step2: "Move exactly that many steps along the arrows.",
+    sternjagd_sum_step3: "End on an opponent: you catch it.",
+    sternjagd_pic_move: "A 3: three steps, the square token is caught.",
+    sternjagd_sum_end: "Each catch costs a star. No stars, out of the game.",
+    sternjagd_pic_stars: "Three stars at the start, two after a catch.",
 });
 I18n.markTextLoaded("en");

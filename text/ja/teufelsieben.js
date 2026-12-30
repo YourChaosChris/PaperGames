@@ -31,5 +31,12 @@ Object.assign(STRINGS.ja, {
     ts_history_modern_title: "このバージョン",
     ts_history_modern_p1: "悪魔のセブンはPaperGames向けに独自のカード、ルール、文章で作られました。1〜10の独自配分、連番ボーナス、勇気、取り消し、パス、橋、収集家、のぞくを使います。",
     ts_history_modern_p1_store: "ナンバーデアはPaperGames向けに独自のカード、ルール、文章で作られました。1〜10の独自配分、連番ボーナス、勇気、取り消し、パス、橋、収集家、のぞくを使います。",
+  teufelsieben_sum_goal: "最も多くのポイントを集めます。",
+  teufelsieben_sum_step1: "カードを1枚ずつめくります。",
+  teufelsieben_sum_step2: "最初のカードの後なら、いつでもやめることができます。",
+  teufelsieben_sum_step3: "すでに持っている数字が出たらバーストとなり、このラウンドのポイントは獲得できません。",
+  teufelsieben_pic_run: "4つ並べると10ポイントのボーナス。",
+  teufelsieben_pic_bust: "2枚目の8：バースト。",
+  teufelsieben_sum_end: "誰かがゴールに到達したラウンドの終了時、最もポイントが多い人が勝ちとなります。"
 });
 I18n.markTextLoaded("ja");

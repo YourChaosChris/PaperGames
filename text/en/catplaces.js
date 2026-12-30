@@ -21,6 +21,13 @@ Object.assign(STRINGS.en, {
     kz_history_genre_title: "A puzzle from 2003",
     kz_history_genre_p1: "Among puzzle fans this kind of puzzle is called \"Star Battle\". The Dutch puzzle designer Hans Eendebak devised it for the World Puzzle Championship of 2003 in the Netherlands. Since then it has appeared in puzzle magazines, newspapers and apps under many names, often with two stars in every row, column and region of a larger field.",
     kz_history_cats_title: "Why cats?",
-    kz_history_cats_p1: "Cat Places uses the simplest form, with one per row, column and room. Instead of stars there are sleeping cats: each wants a spot of its own and does not want to touch its neighbours. The drawings were made for this game."
+    kz_history_cats_p1: "Cat Places uses the simplest form, with one per row, column and room. Instead of stars there are sleeping cats: each wants a spot of its own and does not want to touch its neighbours. The drawings were made for this game.",
+    catplaces_sum_goal: "Put one cat in every row, column and room.",
+    catplaces_sum_step1: "Tap a field once for a cat.",
+    catplaces_sum_step2: "Tap again for a dot, a note that no cat goes there.",
+    catplaces_sum_step3: "Cats never touch, not even at a corner.",
+    catplaces_pic_start: "Thick lines show the rooms.",
+    catplaces_sum_end: "Solved when all cats are placed correctly.",
+    catplaces_pic_done: "One cat per row, column and room.",
 });
 I18n.markTextLoaded("en");

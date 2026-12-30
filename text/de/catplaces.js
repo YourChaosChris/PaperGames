@@ -21,6 +21,13 @@ Object.assign(STRINGS.de, {
     kz_history_genre_title: "Ein Rätsel von 2003",
     kz_history_genre_p1: "Unter Rätselfreunden heißt diese Rätselart „Star Battle“. Der niederländische Rätselautor Hans Eendebak hat sie für die Rätsel-Weltmeisterschaft 2003 in den Niederlanden erfunden. Seitdem erscheint sie unter vielen Namen in Rätselheften, Zeitungen und Apps, oft mit zwei Sternen in jeder Zeile, Spalte und jedem Gebiet eines größeren Feldes.",
     kz_history_cats_title: "Warum Katzen?",
-    kz_history_cats_p1: "Katzenplätze nutzt die einfachste Form mit einer pro Zeile, Spalte und Raum. Statt Sternen gibt es schlafende Katzen: Jede will einen Platz für sich und mag ihre Nachbarn nicht berühren. Die Zeichnungen sind eigens für dieses Spiel entstanden."
+    kz_history_cats_p1: "Katzenplätze nutzt die einfachste Form mit einer pro Zeile, Spalte und Raum. Statt Sternen gibt es schlafende Katzen: Jede will einen Platz für sich und mag ihre Nachbarn nicht berühren. Die Zeichnungen sind eigens für dieses Spiel entstanden.",
+    catplaces_sum_goal: "Setz in jede Zeile, Spalte und jeden Raum eine Katze.",
+    catplaces_sum_step1: "Tippe ein Feld einmal an: eine Katze.",
+    catplaces_sum_step2: "Noch einmal: ein Punkt, als Notiz für „keine Katze“.",
+    catplaces_sum_step3: "Katzen berühren sich nie, auch nicht an der Ecke.",
+    catplaces_pic_start: "Dicke Linien zeigen die Räume.",
+    catplaces_sum_end: "Gelöst, wenn alle Katzen richtig sitzen.",
+    catplaces_pic_done: "Eine Katze je Zeile, Spalte und Raum.",
 });
 I18n.markTextLoaded("de");

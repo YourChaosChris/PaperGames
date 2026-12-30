@@ -21,6 +21,13 @@ Object.assign(STRINGS.nl, {
     kz_history_genre_title: "Een puzzel uit 2003",
     kz_history_genre_p1: "Onder puzzelaars heet dit soort puzzel ‘Star Battle’. De Nederlandse puzzelmaker Hans Eendebak bedacht hem voor het wereldkampioenschap puzzelen van 2003 in Nederland. Sindsdien verschijnt hij onder veel namen in puzzelbladen, kranten en apps, vaak met twee sterren in elke rij, kolom en elk gebied van een groter veld.",
     kz_history_cats_title: "Waarom katten?",
-    kz_history_cats_p1: "Kattenplekjes gebruikt de eenvoudigste vorm, met één per rij, kolom en kamer. In plaats van sterren zijn er slapende katten: elke kat wil een eigen plekje en wil zijn buren niet raken. De tekeningen zijn voor dit spel gemaakt."
+    kz_history_cats_p1: "Kattenplekjes gebruikt de eenvoudigste vorm, met één per rij, kolom en kamer. In plaats van sterren zijn er slapende katten: elke kat wil een eigen plekje en wil zijn buren niet raken. De tekeningen zijn voor dit spel gemaakt.",
+  catplaces_sum_goal: "Zet een kat in elke rij, kolom en vertrek.",
+  catplaces_sum_step1: "Tik één keer op een veld voor een kat.",
+  catplaces_sum_step2: "Tik nogmaals voor een punt, een notitie dat er geen kat komt.",
+  catplaces_sum_step3: "Katten raken elkaar nooit, zelfs niet op een hoek.",
+  catplaces_pic_start: "Dikke lijnen tonen de vertrekken.",
+  catplaces_sum_end: "Opgelost als alle katten goed geplaatst zijn.",
+  catplaces_pic_done: "Eén kat per rij, kolom en vertrek."
 });
 I18n.markTextLoaded("nl");

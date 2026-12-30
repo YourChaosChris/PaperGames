@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_sternjagd_desc">A chase game for two to four players with one die: the number rolled is the exact number of steps along the arrows of a star-shaped board. Stop on an opponent to take one of its three stars; passing over changes nothing. The last player with stars left wins.</p>
       <p data-i18n="sj_rules_intro">Chase the others over the board with one die and take their stars; the last player with stars left wins.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="sternjagd_sum_goal">Catch the others and be the last one left.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="sternjagd_sum_step1">Roll the die.</li>
+          <li data-i18n="sternjagd_sum_step2">Move exactly that many steps along the arrows.</li>
+          <li data-i18n="sternjagd_sum_step3">End on an opponent: you catch it.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="sternjagd-move"></div>
+          <figcaption data-i18n="sternjagd_pic_move">A 3: three steps, the square is caught.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="sternjagd_sum_end">Each catch costs a star. No stars, out of the game.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="sternjagd-stars"></div>
+          <figcaption data-i18n="sternjagd_pic_stars">Three stars at the start, two after a catch.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="sj_rules_basics_title">The basics</h2>
       <dl class="rule-list">
         <dt data-i18n="sj_term_board">Board</dt>
@@ -121,5 +143,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/sternjagd.js"></script>
 </body>
 </html>

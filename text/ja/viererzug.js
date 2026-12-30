@@ -22,6 +22,13 @@ Object.assign(STRINGS.ja, {
     viererzug_history_modern_p1: "20世紀に、この型はとても小さな盤に応用されました。1945年にアメリカで、5 x 5の盤にそれぞれ4つの石を使い、4つが一列または正方形に並べば勝ちという市販のゲームが出ています。のちに木製のゲームが、独自のルールで同じ発想を使いました。数個の石を1歩ずつ動かして形を作るという原理そのものは、だれのものでもありません。",
     viererzug_history_here_title: "ここでのフォー・ムーブス",
     viererzug_history_here_p1: "PaperGamesは、この古い原理を使って、独自の名前の独自のゲームを作りました。盤はどの電子書籍リーダーにも収まる小ささで、時計は要りません。コンピュータは3段階で対戦します。",
-    viererzug_history_here_p1_store: "PaperGamesは、この古い原理を使って、独自の名前の独自のゲームを作りました。。コンピュータは3段階で対戦します。"
+    viererzug_history_here_p1_store: "PaperGamesは、この古い原理を使って、独自の名前の独自のゲームを作りました。。コンピュータは3段階で対戦します。",
+  viererzug_sum_goal: "自分の石を直線または正方形に4つ並べます。",
+  viererzug_sum_step1: "最初に両者が交互に石を4つずつ配置します。",
+  viererzug_sum_step2: "次に石を空きマスに1歩動かします。",
+  viererzug_sum_step3: "斜めの移動も有効です。飛び越しや取る動きはありません。",
+  viererzug_pic_line: "黒い石が直線に4つ。",
+  viererzug_sum_end: "直線または正方形ができるとすぐに勝ちになります。",
+  viererzug_pic_square: "正方形に4つ。"
 });
 I18n.markTextLoaded("ja");

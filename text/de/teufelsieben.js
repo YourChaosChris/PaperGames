@@ -31,5 +31,12 @@ Object.assign(STRINGS.de, {
     ts_history_modern_title: "Diese Fassung",
     ts_history_modern_p1: "Teuflische Sieben wurde für PaperGames gemacht, mit eigenen Karten, Regeln und Texten: Zahlen von 1 bis 10 in eigener Mischung, ein Bonus für Zahlen in einer Reihe und die Sonderkarten Mut, Streichen, Weitergabe, Brücke, Sammler und Blick.",
     ts_history_modern_p1_store: "Das Zahlenwagnis wurde für PaperGames gemacht, mit eigenen Karten, Regeln und Texten: Zahlen von 1 bis 10 in eigener Mischung, ein Bonus für Zahlen in einer Reihe und die Sonderkarten Mut, Streichen, Weitergabe, Brücke, Sammler und Blick.",
+    teufelsieben_sum_goal: "Sammle die meisten Punkte.",
+    teufelsieben_sum_step1: "Deck Karte um Karte auf.",
+    teufelsieben_sum_step2: "Nach der ersten Karte darfst du jederzeit aufhören.",
+    teufelsieben_sum_step3: "Eine Zahl, die du schon hast: geplatzt, keine Punkte in dieser Runde.",
+    teufelsieben_pic_run: "Vier in Folge geben 10 Punkte extra.",
+    teufelsieben_pic_bust: "Die zweite 8: geplatzt.",
+    teufelsieben_sum_end: "Nach der Runde, in der jemand das Ziel erreicht, gewinnen die meisten Punkte.",
 });
 I18n.markTextLoaded("de");

@@ -23,6 +23,13 @@ Object.assign(STRINGS.fr, {
     tg_history_china_title: "Les sept planches de l'habileté",
     tg_history_china_p1: "En Chine, l'énigme s'appelle qiqiao ban, « les sept planches de l'habileté ». On ne sait pas qui l'a inventée ; le plus ancien livre de figures de tangram conservé y a été imprimé en 1813. Les pièces sont découpées dans un carré, et chaque figure (personnages, animaux, objets ou signes) les utilise toutes les sept.",
     tg_history_west_title: "Une mode folle en Occident",
-    tg_history_west_p1: "Des livres de tangram chinois sont arrivés par bateau à Philadelphie en 1816, et en 1817 « The Fashionable Chinese Puzzle » a paru à Londres. En 1817 et 1818, l'énigme est devenue une mode folle en Grande-Bretagne, en France, au Danemark et ailleurs. Le mot « tangram » apparaît pour la première fois en 1848, dans un livre de l'Américain Thomas Hill. Les silhouettes d'ici ont été dessinées pour PaperGames."
+    tg_history_west_p1: "Des livres de tangram chinois sont arrivés par bateau à Philadelphie en 1816, et en 1817 « The Fashionable Chinese Puzzle » a paru à Londres. En 1817 et 1818, l'énigme est devenue une mode folle en Grande-Bretagne, en France, au Danemark et ailleurs. Le mot « tangram » apparaît pour la première fois en 1848, dans un livre de l'Américain Thomas Hill. Les silhouettes d'ici ont été dessinées pour PaperGames.",
+  tangram_sum_goal: "Remplis le contour avec les sept pièces.",
+  tangram_sum_step1: "Choisis une pièce.",
+  tangram_sum_step2: "Tourne-la si besoin.",
+  tangram_sum_step3: "Touche l'endroit où elle va.",
+  tangram_pic_outline: "Un contour : une maison.",
+  tangram_sum_end: "Gagné quand le contour est plein et que rien ne chevauche.",
+  tangram_pic_done: "Sept pièces forment la maison."
 });
 I18n.markTextLoaded("fr");

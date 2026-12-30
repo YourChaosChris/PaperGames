@@ -31,5 +31,12 @@ Object.assign(STRINGS.it, {
     ts_history_modern_title: "Questa versione",
     ts_history_modern_p1: "Il Sette del Diavolo è stato creato per PaperGames, con carte, regole e testi propri: numeri da 1 a 10 in una miscela originale, bonus per le sequenze e Coraggio, Rimuovi, Passa, Ponte, Collezionista e Sbircia.",
     ts_history_modern_p1_store: "La Sfida di numeri è stata creata per PaperGames, con carte, regole e testi propri: numeri da 1 a 10 in una miscela originale, bonus per le sequenze e Coraggio, Rimuovi, Passa, Ponte, Collezionista e Sbircia.",
+  teufelsieben_sum_goal: "Raccogli più punti possibili.",
+  teufelsieben_sum_step1: "Volta carta dopo carta.",
+  teufelsieben_sum_step2: "Fermati quando vuoi dopo la prima carta.",
+  teufelsieben_sum_step3: "Un numero che hai già: fallito, nessun punto in questo round.",
+  teufelsieben_pic_run: "Quattro di seguito valgono 10 punti extra.",
+  teufelsieben_pic_bust: "Il secondo 8: fallito.",
+  teufelsieben_sum_end: "Dopo il round in cui qualcuno raggiunge l'obiettivo, vince chi ha più punti."
 });
 I18n.markTextLoaded("it");

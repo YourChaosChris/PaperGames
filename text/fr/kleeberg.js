@@ -23,6 +23,13 @@ Object.assign(STRINGS.fr, {
     kb_history_old_title: "Trois alignés",
     kb_history_old_p1: "Les jeux où deux joueurs posent des pions à tour de rôle pour former une ligne de trois se jouent depuis très longtemps en de nombreux endroits, souvent gravés sur une planche ou dessinés sur papier. Où et quand ils sont nés exactement n’est pas sûr.",
     kb_history_version_title: "Cette version",
-    kb_history_version_p1: "Kleeberg est notre propre invention. Le plateau en pyramide, la règle de ne construire qu’au-dessus de deux cases remplies, les cœurs et les trèfles et les textes sont notre propre création. Ce n’est pas la copie d’un jeu existant."
+    kb_history_version_p1: "Kleeberg est notre propre invention. Le plateau en pyramide, la règle de ne construire qu’au-dessus de deux cases remplies, les cœurs et les trèfles et les textes sont notre propre création. Ce n’est pas la copie d’un jeu existant.",
+  kleeberg_sum_goal: "Mets trois de tes marques dans une ligne droite.",
+  kleeberg_sum_step1: "Mets une marque sur un champ libre.",
+  kleeberg_sum_step2: "Un champ est libre si les deux champs en dessous sont remplis.",
+  kleeberg_sum_step3: "La ligne du bas est toujours libre.",
+  kleeberg_pic_open: "De petits cercles montrent les champs libres.",
+  kleeberg_sum_end: "Trois dans une ligne, tu gagnes. Une colline pleine sans alignement, c'est nul.",
+  kleeberg_pic_win: "Trois cœurs sur une pente."
 });
 I18n.markTextLoaded("fr");

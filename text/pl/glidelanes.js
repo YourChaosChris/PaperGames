@@ -25,6 +25,13 @@ Object.assign(STRINGS.pl, {
     aw_history_slide_title: "Przesuwane elementy",
     aw_history_slide_p1: "Łamigłówki, w których elementy przesuwają się w ramce, są stare. Najbardziej znana jest piętnastka: piętnaście ponumerowanych klocków w pudełku z miejscem na szesnaście. Wymyślił ją Noyes Palmer Chapman, naczelnik poczty w Canastocie w stanie Nowy Jork. Od grudnia 1879 roku bostoński rzemieślnik Matthias Rice wytwarzał ją jako „Gem Puzzle”, a w 1880 roku stała się szałem w Ameryce, a wkrótce też w Europie. Sam Loyd twierdził później, że to on ją wymyślił, ale nie miał z nią nic wspólnego.",
     aw_history_arrows_title: "Strzałki, które wychodzą",
-    aw_history_arrows_p1: "W łamigłówce ze strzałkami każdy element może się ruszać tylko w jednym kierunku i opuszcza planszę, zamiast przesuwać się tam i z powrotem. Takie łamigłówki stały się w ostatnich latach popularne w grach na ekrany dotykowe; nie znamy jednego wynalazcy. Łamigłówki tutaj są zrobione dla PaperGames: budowane od końca, tak by każdą planszę dało się oczyścić."
+    aw_history_arrows_p1: "W łamigłówce ze strzałkami każdy element może się ruszać tylko w jednym kierunku i opuszcza planszę, zamiast przesuwać się tam i z powrotem. Takie łamigłówki stały się w ostatnich latach popularne w grach na ekrany dotykowe; nie znamy jednego wynalazcy. Łamigłówki tutaj są zrobione dla PaperGames: budowane od końca, tak by każdą planszę dało się oczyścić.",
+  glidelanes_sum_goal: "Wydostań każdą strzałkę z planszy.",
+  glidelanes_sum_step1: "Dotknij strzałki.",
+  glidelanes_sum_step2: "Przesuwa się ona w kierunku grotu, jeśli droga jest wolna.",
+  glidelanes_sum_step3: "Zablokowana? Najpierw usuń strzałkę, która stoi na drodze.",
+  glidelanes_pic_block: "Prawa strzałka blokuje drogę drugiej.",
+  glidelanes_pic_free: "Teraz droga jest wolna.",
+  glidelanes_sum_end: "Rozwiązane, gdy plansza jest pusta."
 });
 I18n.markTextLoaded("pl");

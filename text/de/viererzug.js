@@ -22,6 +22,13 @@ Object.assign(STRINGS.de, {
     viererzug_history_modern_p1: "Im 20. Jahrhundert wurde das Muster auf ein sehr kleines Brett übertragen: 1945 erschien in den USA ein Handelsspiel mit je vier Steinen auf einem 5 x 5-Brett, bei dem eine Reihe oder ein Quadrat aus vier Steinen gewinnt. Später nutzten Holzspiele dieselbe Idee mit eigenen Regeln. Das Prinzip selbst, wenige Steine, die Schritt für Schritt zu einer Figur gezogen werden, gehört niemandem.",
     viererzug_history_here_title: "Viererzug hier",
     viererzug_history_here_p1: "PaperGames nutzt dieses alte Prinzip für ein eigenes Spiel mit eigenem Namen. Das Brett ist klein genug für jeden E-Reader, eine Partie braucht keine Uhr, und der Computer spielt in drei Stufen.",
-    viererzug_history_here_p1_store: "PaperGames nutzt dieses alte Prinzip für ein eigenes Spiel mit eigenem Namen. Eine Partie braucht keine Uhr, und der Computer spielt in drei Stufen."
+    viererzug_history_here_p1_store: "PaperGames nutzt dieses alte Prinzip für ein eigenes Spiel mit eigenem Namen. Eine Partie braucht keine Uhr, und der Computer spielt in drei Stufen.",
+    viererzug_sum_goal: "Bring vier eigene Steine in eine Linie oder ein Quadrat.",
+    viererzug_sum_step1: "Zuerst setzt ihr abwechselnd je vier Steine.",
+    viererzug_sum_step2: "Dann zieh einen Stein einen Schritt auf ein freies Feld.",
+    viererzug_sum_step3: "Auch schräg. Gesprungen oder geschlagen wird nicht.",
+    viererzug_pic_line: "Vier schwarze Steine in einer Linie.",
+    viererzug_sum_end: "Linie oder Quadrat gewinnen sofort.",
+    viererzug_pic_square: "Vier im Quadrat.",
 });
 I18n.markTextLoaded("de");

@@ -23,6 +23,13 @@ Object.assign(STRINGS.en, {
     zb_history_books_title: "Puzzle books",
     zb_history_books_p1: "In the 20th century such puzzles became a fixed part of children's magazines and puzzle books, in many languages and under many names. They help with counting and with a steady hand. Later came books for adults with hundreds of dots, where the picture stays hidden until the end.",
     zb_history_here_title: "This version",
-    zb_history_here_p1: "All pictures here are simple drawings of our own: a house, a fish, a rocket, a lighthouse and more. No picture is copied from a book."
+    zb_history_here_p1: "All pictures here are simple drawings of our own: a house, a fish, a rocket, a lighthouse and more. No picture is copied from a book.",
+    zahlenbild_sum_goal: "Join the dots to make a picture.",
+    zahlenbild_sum_step1: "Tap dot 1.",
+    zahlenbild_sum_step2: "Then 2, 3 and so on.",
+    zahlenbild_sum_step3: "A wrong dot changes nothing.",
+    zahlenbild_pic_part: "Lines up to dot 6.",
+    zahlenbild_sum_end: "After the last dot the picture appears.",
+    zahlenbild_pic_done: "A house.",
 });
 I18n.markTextLoaded("en");

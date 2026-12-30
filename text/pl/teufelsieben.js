@@ -31,5 +31,12 @@ Object.assign(STRINGS.pl, {
     ts_history_modern_title: "Ta wersja",
     ts_history_modern_p1: "Diabelska Siódemka powstała dla PaperGames i ma własne karty, zasady i teksty: własny układ liczb 1–10, premię za ciąg i karty Odwaga, Skreślenie, Przekazanie, Most, Kolekcjoner oraz Podgląd.",
     ts_history_modern_p1_store: "Wyzwanie liczb powstało dla PaperGames i ma własne karty, zasady i teksty: własny układ liczb 1–10, premię za ciąg i karty Odwaga, Skreślenie, Przekazanie, Most, Kolekcjoner oraz Podgląd.",
+  teufelsieben_sum_goal: "Zdobyj najwięcej punktów.",
+  teufelsieben_sum_step1: "Odsłaniaj kartę po karcie.",
+  teufelsieben_sum_step2: "Skończ, kiedy chcesz, po pierwszej karcie.",
+  teufelsieben_sum_step3: "Liczba, którą już masz: skucha, brak punktów w tej rundzie.",
+  teufelsieben_pic_run: "Cztery w linii dają 10 dodatkowych punktów.",
+  teufelsieben_pic_bust: "Druga ósemka: skucha.",
+  teufelsieben_sum_end: "Po rundzie, w której ktoś osiągnie cel, wygrywa gracz z największą liczbą punktów."
 });
 I18n.markTextLoaded("pl");

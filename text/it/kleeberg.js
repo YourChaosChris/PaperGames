@@ -23,6 +23,13 @@ Object.assign(STRINGS.it, {
     kb_history_old_title: "Tre in fila",
     kb_history_old_p1: "I giochi in cui due giocatori mettono pedine a turno per formare una fila di tre si giocano da moltissimo tempo in molti luoghi, spesso incisi su una tavola o disegnati su carta. Dove e quando siano nati esattamente non è certo.",
     kb_history_version_title: "Questa versione",
-    kb_history_version_p1: "Kleeberg è una nostra invenzione. Il tavolo a piramide, la regola di costruire solo sopra due caselle piene, i cuori e i quadrifogli e i testi sono un nostro disegno. Non è la copia di un gioco esistente."
+    kb_history_version_p1: "Kleeberg è una nostra invenzione. Il tavolo a piramide, la regola di costruire solo sopra due caselle piene, i cuori e i quadrifogli e i testi sono un nostro disegno. Non è la copia di un gioco esistente.",
+  kleeberg_sum_goal: "Metti tre dei tuoi segni in linea retta.",
+  kleeberg_sum_step1: "Metti un segno su un campo libero.",
+  kleeberg_sum_step2: "Un campo è libero se i due sotto sono riempiti.",
+  kleeberg_sum_step3: "La riga in basso è sempre libera.",
+  kleeberg_pic_open: "Piccoli anelli mostrano i campi liberi.",
+  kleeberg_sum_end: "Tre in linea, vinci. Una collina piena senza linea, pareggio.",
+  kleeberg_pic_win: "Tre cuori su una pendenza."
 });
 I18n.markTextLoaded("it");

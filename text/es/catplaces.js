@@ -21,6 +21,13 @@ Object.assign(STRINGS.es, {
     kz_history_genre_title: "Un acertijo de 2003",
     kz_history_genre_p1: "Entre los aficionados a los acertijos, este tipo se llama «Star Battle». El diseñador neerlandés Hans Eendebak lo ideó para el campeonato mundial de puzles de 2003 en los Países Bajos. Desde entonces aparece con muchos nombres en revistas, periódicos y aplicaciones, a menudo con dos estrellas por fila, columna y región en un tablero más grande.",
     kz_history_cats_title: "¿Por qué gatos?",
-    kz_history_cats_p1: "Sitios de gatos usa la forma más sencilla, con uno por fila, columna y habitación. En lugar de estrellas hay gatos dormidos: cada uno quiere su propio sitio y no quiere tocar a sus vecinos. Los dibujos se hicieron para este juego."
+    kz_history_cats_p1: "Sitios de gatos usa la forma más sencilla, con uno por fila, columna y habitación. En lugar de estrellas hay gatos dormidos: cada uno quiere su propio sitio y no quiere tocar a sus vecinos. Los dibujos se hicieron para este juego.",
+  catplaces_sum_goal: "Pon un gato en cada fila, columna y sala.",
+  catplaces_sum_step1: "Toca una casilla una vez para un gato.",
+  catplaces_sum_step2: "Toca otra vez para un punto, una nota de que no va gato.",
+  catplaces_sum_step3: "Los gatos nunca se tocan, ni siquiera en la esquina.",
+  catplaces_pic_start: "Las líneas gruesas muestran las salas.",
+  catplaces_sum_end: "Ganado cuando todos los gatos están bien puestos.",
+  catplaces_pic_done: "Un gato por fila, columna y sala."
 });
 I18n.markTextLoaded("es");

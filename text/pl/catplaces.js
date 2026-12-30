@@ -21,6 +21,13 @@ Object.assign(STRINGS.pl, {
     kz_history_genre_title: "Łamigłówka z 2003 roku",
     kz_history_genre_p1: "Wśród miłośników łamigłówek ten rodzaj nazywa się „Star Battle”. Holenderski autor łamigłówek Hans Eendebak wymyślił go na mistrzostwa świata w łamigłówkach w 2003 roku w Holandii. Od tamtej pory ukazuje się pod wieloma nazwami w czasopismach, gazetach i aplikacjach, często z dwiema gwiazdkami w każdym wierszu, kolumnie i obszarze większej planszy.",
     kz_history_cats_title: "Dlaczego koty?",
-    kz_history_cats_p1: "Miejsca dla kotów używają najprostszej formy: jeden na wiersz, kolumnę i pokój. Zamiast gwiazdek są śpiące koty: każdy chce mieć własne miejsce i nie chce dotykać sąsiadów. Rysunki powstały specjalnie dla tej gry."
+    kz_history_cats_p1: "Miejsca dla kotów używają najprostszej formy: jeden na wiersz, kolumnę i pokój. Zamiast gwiazdek są śpiące koty: każdy chce mieć własne miejsce i nie chce dotykać sąsiadów. Rysunki powstały specjalnie dla tej gry.",
+  catplaces_sum_goal: "Umieść jednego kota w każdym wierszu, kolumnie i pokoju.",
+  catplaces_sum_step1: "Dotknij pola raz, aby postawić kota.",
+  catplaces_sum_step2: "Dotknij ponownie, aby postawić kropkę – informację, że kot tam nie pasuje.",
+  catplaces_sum_step3: "Koty nigdy się nie stykają, nawet rogami.",
+  catplaces_pic_start: "Grube linie pokazują pokoje.",
+  catplaces_sum_end: "Rozwiązane, gdy wszystkie koty są rozmieszczone poprawnie.",
+  catplaces_pic_done: "Jeden kot w każdym wierszu, kolumnie i pokoju."
 });
 I18n.markTextLoaded("pl");

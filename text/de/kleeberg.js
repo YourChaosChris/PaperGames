@@ -23,6 +23,13 @@ Object.assign(STRINGS.de, {
     kb_history_old_title: "Drei in einer Reihe",
     kb_history_old_p1: "Spiele, bei denen zwei abwechselnd Steine setzen und eine Reihe aus dreien bilden wollen, werden seit sehr langer Zeit an vielen Orten gespielt, oft in ein Brett geritzt oder auf Papier gezeichnet. Wo und wann genau sie begannen, ist nicht sicher.",
     kb_history_version_title: "Diese Fassung",
-    kb_history_version_p1: "Kleeberg ist unsere eigene Erfindung. Das Pyramidenbrett, die Regel, nur auf zwei gefüllte Felder zu bauen, die Herzen und Kleeblätter und die Texte sind unser eigener Entwurf. Es ist keine Kopie eines bestehenden Spiels."
+    kb_history_version_p1: "Kleeberg ist unsere eigene Erfindung. Das Pyramidenbrett, die Regel, nur auf zwei gefüllte Felder zu bauen, die Herzen und Kleeblätter und die Texte sind unser eigener Entwurf. Es ist keine Kopie eines bestehenden Spiels.",
+    kleeberg_sum_goal: "Bring drei deiner Zeichen in eine gerade Linie.",
+    kleeberg_sum_step1: "Setz ein Zeichen auf ein offenes Feld.",
+    kleeberg_sum_step2: "Offen ist ein Feld, wenn die beiden darunter gefüllt sind.",
+    kleeberg_sum_step3: "Die unterste Reihe ist immer offen.",
+    kleeberg_pic_open: "Kleine Ringe zeigen die offenen Felder.",
+    kleeberg_sum_end: "Drei in einer Linie gewinnen. Ist alles voll ohne Linie, ist es unentschieden.",
+    kleeberg_pic_win: "Drei Herzen an einer Schräge.",
 });
 I18n.markTextLoaded("de");

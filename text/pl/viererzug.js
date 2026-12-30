@@ -22,6 +22,13 @@ Object.assign(STRINGS.pl, {
     viererzug_history_modern_p1: "W XX wieku ten schemat zastosowano na bardzo małej planszy: w 1945 roku w Stanach Zjednoczonych ukazała się gra handlowa z czterema pionkami na stronę na planszy 5 x 5, w której wygrywa rząd lub kwadrat z czterech pionków. Później gry z drewna wykorzystały ten sam pomysł z własnymi zasadami. Sama zasada, kilka pionków przesuwanych krok po kroku, aż utworzą kształt, nie należy do nikogo.",
     viererzug_history_here_title: "Cztery Ruchy tutaj",
     viererzug_history_here_p1: "PaperGames używa tej starej zasady we własnej grze z własną nazwą. Plansza jest dość mała dla każdego czytnika, partia nie wymaga zegara, a komputer gra na trzech poziomach.",
-    viererzug_history_here_p1_store: "PaperGames używa tej starej zasady we własnej grze z własną nazwą.."
+    viererzug_history_here_p1_store: "PaperGames używa tej starej zasady we własnej grze z własną nazwą..",
+  viererzug_sum_goal: "Ułóż cztery swoje kamienie w linii lub w kwadracie.",
+  viererzug_sum_step1: "Najpierw obie strony stawią po cztery kamienie na zmianę.",
+  viererzug_sum_step2: "Następnie przesuń kamień o krok na wolne pole.",
+  viererzug_sum_step3: "Kroki po przekątnej również się liczą. Brak skakania, brak bicia.",
+  viererzug_pic_line: "Cztery czarne kamienie w linii.",
+  viererzug_sum_end: "Linia lub kwadrat wygrywają natychmiast.",
+  viererzug_pic_square: "Cztery w kwadracie."
 });
 I18n.markTextLoaded("pl");

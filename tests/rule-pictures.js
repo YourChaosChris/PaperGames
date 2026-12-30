@@ -750,5 +750,54 @@ for (const [core, d, name] of [["calcudoku", P.CALCUDOKU, "calcudoku"], ["killer
   }
 }
 
+// ---- group 8: medium games, checked against their cores ----
+{
+  const load = (g) => { require("../rule-pics/" + g + ".js"); return P[g.toUpperCase()]; };
+  const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+
+  const Gl = require("../glidelanes-core.js"), gl = load("glidelanes");
+  ok(!Gl.canLeave(gl, Gl.occupancy(gl, [true, true]), 0) && Gl.canLeave(gl, Gl.occupancy(gl, [true, true]), 1), "glidelanes: one arrow blocked, one free");
+  {
+    const one = { rows: gl.rows, cols: gl.cols, arrows: gl.arrows.slice(0, 1) };
+    ok(Gl.canLeave(one, Gl.occupancy(one, [true]), 0), "glidelanes: free after the other left");
+  }
+
+  const Tg = require("../tangram-core.js"), tg = load("tangram");
+  {
+    const want = Tg.solve(Tg.parseFigure(Tg.FIGURES[0][2])).map((p) => Tg.polygon(Tg.KIND[p.piece], p.k, p.flip).map((q) => [q[0] + p.x, q[1] + p.y]));
+    ok(tg.polys.length === 7 && same(tg.polys, want), "tangram: the house");
+  }
+
+  const Cp = require("../catplaces-core.js"), cp = load("catplaces");
+  ok(Cp.isSolved(cp, cp.solution), "catplaces: solved");
+
+  const Sj = require("../sternjagd-core.js"), sj = load("sternjagd");
+  ok(sj.die >= 1 && Sj.STARS === 3 && Sj.reachable(0, sj.die).length > 0, "sternjagd: the move");
+
+  const Kb = require("../kleeberg-core.js"), kb = load("kleeberg");
+  {
+    const play = (marks) => marks.reduce((st, m) => { ok(st.current + 1 === m[1], "kleeberg: whose turn"); const next = Kb.place(st, m[0]); ok(next !== st, "kleeberg: field " + m[0] + " is open"); return next; }, Kb.newGame({}));
+    const start = play(kb.start);
+    ok(kb.open.every((i) => Kb.open(start.board, i)) && Kb.openCells(start.board).length === kb.open.length, "kleeberg: open fields");
+    const end = play(kb.line);
+    ok(end.phase !== "play", "kleeberg: three in a line ends the game");
+  }
+
+  const Ts = require("../teufelsieben-core.js"), ts = load("teufelsieben");
+  ok(Ts.handPoints({ status: "stopped", numbers: ts.run, bridges: 0, collectors: 0, courageUsed: 0 }) === 28, "teufelsieben: 28 points");
+
+  load("advent");
+
+  const Zb = require("../zahlenbild-core.js"), zb = load("zahlenbild");
+  ok(same(zb.dots, Zb.MOTIFS.easy[0].dots()), "zahlenbild: the house");
+
+  const Vz = require("../viererzug-core.js"), vz = load("viererzug");
+  for (const k of ["line", "square"]) {
+    const b = vz[k].map((row) => row.split("").map((ch) => (ch === "." ? null : ch)));
+    const w = Vz.getWinner(b);
+    ok(!!w && w.winner === "A", "viererzug: " + k);
+  }
+}
+
 console.log("rule-pictures: " + fails + " failures");
 process.exit(fails ? 1 : 0);

@@ -23,6 +23,13 @@ Object.assign(STRINGS.de, {
     zb_history_books_title: "Rätselhefte",
     zb_history_books_p1: "Im 20. Jahrhundert wurden solche Rätsel ein fester Teil von Kinderzeitschriften und Rätselheften, in vielen Sprachen und unter vielen Namen. Sie üben das Zählen und eine ruhige Hand. Später kamen Hefte für Erwachsene mit Hunderten von Punkten, bei denen das Bild bis zum Schluss verborgen bleibt.",
     zb_history_here_title: "Diese Fassung",
-    zb_history_here_p1: "Alle Bilder hier sind einfache eigene Zeichnungen: ein Haus, ein Fisch, eine Rakete, ein Leuchtturm und mehr. Kein Bild ist aus einem Buch übernommen."
+    zb_history_here_p1: "Alle Bilder hier sind einfache eigene Zeichnungen: ein Haus, ein Fisch, eine Rakete, ein Leuchtturm und mehr. Kein Bild ist aus einem Buch übernommen.",
+    zahlenbild_sum_goal: "Verbinde die Punkte zu einem Bild.",
+    zahlenbild_sum_step1: "Tippe auf Punkt 1.",
+    zahlenbild_sum_step2: "Dann auf 2, 3 und so weiter.",
+    zahlenbild_sum_step3: "Ein falscher Punkt ändert nichts.",
+    zahlenbild_pic_part: "Linien bis Punkt 6.",
+    zahlenbild_sum_end: "Nach dem letzten Punkt erscheint das Bild.",
+    zahlenbild_pic_done: "Ein Haus.",
 });
 I18n.markTextLoaded("de");

@@ -23,6 +23,13 @@ Object.assign(STRINGS.it, {
     tg_history_china_title: "Le sette tavolette dell'abilità",
     tg_history_china_p1: "In Cina il rompicapo si chiama qiqiao ban, «le sette tavolette dell'abilità». Non si sa chi l'abbia inventato; il più antico libro di figure di tangram giunto fino a noi vi fu stampato nel 1813. I pezzi si ritagliano da un quadrato e ogni figura (persone, animali, oggetti o segni) li usa tutti e sette.",
     tg_history_west_title: "Una mania in Occidente",
-    tg_history_west_p1: "Libri cinesi di tangram arrivarono via nave a Filadelfia nel 1816, e nel 1817 a Londra uscì «The Fashionable Chinese Puzzle». Nel 1817 e nel 1818 il rompicapo divenne una mania in Gran Bretagna, Francia, Danimarca e altri paesi. La parola «tangram» compare per la prima volta nel 1848, in un libro dell'americano Thomas Hill. Le sagome qui sono state disegnate per PaperGames."
+    tg_history_west_p1: "Libri cinesi di tangram arrivarono via nave a Filadelfia nel 1816, e nel 1817 a Londra uscì «The Fashionable Chinese Puzzle». Nel 1817 e nel 1818 il rompicapo divenne una mania in Gran Bretagna, Francia, Danimarca e altri paesi. La parola «tangram» compare per la prima volta nel 1848, in un libro dell'americano Thomas Hill. Le sagome qui sono state disegnate per PaperGames.",
+  tangram_sum_goal: "Riempi il contorno con tutti e sette i pezzi.",
+  tangram_sum_step1: "Scegli un pezzo.",
+  tangram_sum_step2: "Ruotalo se serve.",
+  tangram_sum_step3: "Tocca il punto dove va.",
+  tangram_pic_outline: "Un contorno: una casa.",
+  tangram_sum_end: "Vinto quando il contorno è pieno e i pezzi non si sovrappongono.",
+  tangram_pic_done: "Sette pezzi fanno la casa."
 });
 I18n.markTextLoaded("it");

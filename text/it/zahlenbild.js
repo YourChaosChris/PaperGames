@@ -23,6 +23,13 @@ Object.assign(STRINGS.it, {
     zb_history_books_title: "Libri di giochi",
     zb_history_books_p1: "Nel XX secolo questi giochi divennero una presenza fissa nelle riviste per bambini e nei libri di giochi, in molte lingue e con tanti nomi. Aiutano a contare e a tenere la mano ferma. In seguito arrivarono libri per adulti con centinaia di punti, dove il disegno resta nascosto fino alla fine.",
     zb_history_here_title: "Questa versione",
-    zb_history_here_p1: "Tutti i disegni di questa versione sono semplici e originali: una casa, un pesce, un razzo, un faro e altro. Nessun disegno è copiato da un libro."
+    zb_history_here_p1: "Tutti i disegni di questa versione sono semplici e originali: una casa, un pesce, un razzo, un faro e altro. Nessun disegno è copiato da un libro.",
+  zahlenbild_sum_goal: "Collega i punti per fare un'immagine.",
+  zahlenbild_sum_step1: "Tocca il punto 1.",
+  zahlenbild_sum_step2: "Poi 2, 3 e via dicendo.",
+  zahlenbild_sum_step3: "Un punto sbagliato non cambia nulla.",
+  zahlenbild_pic_part: "Linee fino al punto 6.",
+  zahlenbild_sum_end: "Dopo l'ultimo punto appare l'immagine.",
+  zahlenbild_pic_done: "Una casa."
 });
 I18n.markTextLoaded("it");

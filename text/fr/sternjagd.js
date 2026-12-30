@@ -25,6 +25,13 @@ Object.assign(STRINGS.fr, {
     sj_history_old_title: "Jeux de poursuite",
     sj_history_old_p1: "Les jeux où des pions se poursuivent sur un chemin tandis qu'un dé fixe les pas existent dans beaucoup de cultures, et attraper le pion d'un adversaire est une règle chère aux enfants. On ne sait pas avec certitude où ni quand ce genre de jeu est né.",
     sj_history_version_title: "Cette version",
-    sj_history_version_p1: "Sternjagd suit le modèle d'un jeu de poursuite aux dés traditionnel. Le plateau en étoile avec ses flèches, les trois étoiles et les règles de capture sont notre propre conception ; aucun plateau historique n'a été copié."
+    sj_history_version_p1: "Sternjagd suit le modèle d'un jeu de poursuite aux dés traditionnel. Le plateau en étoile avec ses flèches, les trois étoiles et les règles de capture sont notre propre conception ; aucun plateau historique n'a été copié.",
+  sternjagd_sum_goal: "Attrape les autres et sois le dernier.",
+  sternjagd_sum_step1: "Lance le dé.",
+  sternjagd_sum_step2: "Déplace-toi exactement autant de pas dans le sens des flèches.",
+  sternjagd_sum_step3: "Arrête-toi sur un adversaire : tu l'attrapes.",
+  sternjagd_pic_move: "Un 3 : trois pas, le pion carré est attrapé.",
+  sternjagd_sum_end: "Chaque capture coûte une étoile. Sans étoile, tu es éliminé.",
+  sternjagd_pic_stars: "Trois étoiles au départ, deux après une capture."
 });
 I18n.markTextLoaded("fr");

@@ -23,6 +23,13 @@ Object.assign(STRINGS.en, {
     tg_history_china_title: "Seven boards of skill",
     tg_history_china_p1: "In China the puzzle is called qiqiao ban, \"seven boards of skill\". Who invented it is not known; the oldest surviving book of tangram figures was printed there in 1813. The pieces are cut from a square, and every figure - people, animals, things or signs - uses all seven of them.",
     tg_history_west_title: "A craze in the West",
-    tg_history_west_p1: "Chinese tangram books reached Philadelphia by ship in 1816, and in 1817 \"The Fashionable Chinese Puzzle\" appeared in London. In 1817 and 1818 the puzzle became a craze in Britain, France, Denmark and other countries. The word \"tangram\" is first found in 1848, in a book by the American Thomas Hill. The outlines here were drawn for PaperGames."
+    tg_history_west_p1: "Chinese tangram books reached Philadelphia by ship in 1816, and in 1817 \"The Fashionable Chinese Puzzle\" appeared in London. In 1817 and 1818 the puzzle became a craze in Britain, France, Denmark and other countries. The word \"tangram\" is first found in 1848, in a book by the American Thomas Hill. The outlines here were drawn for PaperGames.",
+    tangram_sum_goal: "Fill the outline with all seven pieces.",
+    tangram_sum_step1: "Choose a piece.",
+    tangram_sum_step2: "Turn it if needed.",
+    tangram_sum_step3: "Tap the spot where it belongs.",
+    tangram_pic_outline: "An outline: a house.",
+    tangram_sum_end: "Solved when the outline is full and no pieces overlap.",
+    tangram_pic_done: "Seven pieces make the house.",
 });
 I18n.markTextLoaded("en");

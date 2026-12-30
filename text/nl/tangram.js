@@ -23,6 +23,13 @@ Object.assign(STRINGS.nl, {
     tg_history_china_title: "Zeven plankjes van vernuft",
     tg_history_china_p1: "In China heet de puzzel qiqiao ban, ‘zeven plankjes van vernuft’. Wie hem bedacht, is niet bekend; het oudste bewaarde boek met tangramfiguren werd er in 1813 gedrukt. De stukken worden uit een vierkant gesneden, en elke figuur - mensen, dieren, dingen of tekens - gebruikt ze alle zeven.",
     tg_history_west_title: "Een rage in het Westen",
-    tg_history_west_p1: "Chinese tangramboeken kwamen in 1816 per schip in Philadelphia aan, en in 1817 verscheen in Londen ‘The Fashionable Chinese Puzzle’. In 1817 en 1818 werd de puzzel een rage in Groot-Brittannië, Frankrijk, Denemarken en andere landen. Het woord ‘tangram’ komt voor het eerst voor in 1848, in een boek van de Amerikaan Thomas Hill. De silhouetten hier zijn getekend voor PaperGames."
+    tg_history_west_p1: "Chinese tangramboeken kwamen in 1816 per schip in Philadelphia aan, en in 1817 verscheen in Londen ‘The Fashionable Chinese Puzzle’. In 1817 en 1818 werd de puzzel een rage in Groot-Brittannië, Frankrijk, Denemarken en andere landen. Het woord ‘tangram’ komt voor het eerst voor in 1848, in een boek van de Amerikaan Thomas Hill. De silhouetten hier zijn getekend voor PaperGames.",
+  tangram_sum_goal: "Vul de contouren in met alle zeven delen.",
+  tangram_sum_step1: "Kies een deel.",
+  tangram_sum_step2: "Draai het als nodig.",
+  tangram_sum_step3: "Tik op de plek waar het hoort.",
+  tangram_pic_outline: "Een contour: een huis.",
+  tangram_sum_end: "Opgelost als de contouren vol zijn en geen delen overlappen.",
+  tangram_pic_done: "Zeven delen maken het huis."
 });
 I18n.markTextLoaded("nl");

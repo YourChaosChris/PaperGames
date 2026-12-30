@@ -22,5 +22,11 @@ Object.assign(STRINGS.fr, {
     adv_history_doors_p1: "Les calendriers avec de petites portes ou fenêtres à ouvrir se sont répandus à partir d'environ 1920. Pendant la Seconde Guerre mondiale, le papier était rationné et l'impression de ces calendriers a largement cessé ; après 1945, ils sont revenus, notamment chez l'éditeur Richard Sellmer à Stuttgart, dont le premier calendrier est paru pour la saison 1946.",
     adv_history_today_title: "Chocolat et énigmes",
     adv_history_today_p1: "Les calendriers garnis de chocolat sont connus depuis les années 1950. Aujourd'hui, il existe aussi des calendriers avec une énigme derrière chaque porte ; celui-ci propose de petites énigmes logiques de PaperGames.",
+  advent_sum_goal: "Résous une énigme derrière chacune des 24 portes.",
+  advent_sum_step1: "Une porte s'ouvre à son jour en décembre.",
+  advent_sum_step2: "La porte précédente doit être résolue.",
+  advent_sum_step3: "Ouvre-la et résous l'énigme.",
+  advent_pic_doors: "Résolu, ouvert, fermé.",
+  advent_sum_end: "Une porte est finie si son énigme est bonne."
 });
 I18n.markTextLoaded("fr");

@@ -23,6 +23,13 @@ Object.assign(STRINGS.de, {
     tg_history_china_title: "Sieben Bretter der Geschicklichkeit",
     tg_history_china_p1: "In China heißt das Rätsel qiqiao ban, „sieben Bretter der Geschicklichkeit“. Wer es erfunden hat, weiß man nicht; das älteste erhaltene Buch mit Tangram-Figuren wurde dort 1813 gedruckt. Die Teile werden aus einem Quadrat geschnitten, und jede Figur – Menschen, Tiere, Dinge oder Zeichen – braucht alle sieben.",
     tg_history_west_title: "Große Mode im Westen",
-    tg_history_west_p1: "Chinesische Tangram-Bücher kamen 1816 mit einem Schiff nach Philadelphia, und 1817 erschien in London „The Fashionable Chinese Puzzle“. 1817 und 1818 wurde das Rätsel in Großbritannien, Frankreich, Dänemark und anderen Ländern große Mode. Das Wort „Tangram“ findet sich zuerst 1848 in einem Buch des Amerikaners Thomas Hill. Die Umrisse hier wurden für PaperGames gezeichnet."
+    tg_history_west_p1: "Chinesische Tangram-Bücher kamen 1816 mit einem Schiff nach Philadelphia, und 1817 erschien in London „The Fashionable Chinese Puzzle“. 1817 und 1818 wurde das Rätsel in Großbritannien, Frankreich, Dänemark und anderen Ländern große Mode. Das Wort „Tangram“ findet sich zuerst 1848 in einem Buch des Amerikaners Thomas Hill. Die Umrisse hier wurden für PaperGames gezeichnet.",
+    tangram_sum_goal: "Fülle den Umriss mit allen sieben Teilen.",
+    tangram_sum_step1: "Wähle ein Teil.",
+    tangram_sum_step2: "Dreh es, wenn nötig.",
+    tangram_sum_step3: "Tippe dorthin, wo es hingehört.",
+    tangram_pic_outline: "Ein Umriss: ein Haus.",
+    tangram_sum_end: "Gelöst, wenn der Umriss voll ist und sich nichts überdeckt.",
+    tangram_pic_done: "Sieben Teile ergeben das Haus.",
 });
 I18n.markTextLoaded("de");

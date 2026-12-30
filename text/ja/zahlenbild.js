@@ -23,6 +23,13 @@ Object.assign(STRINGS.ja, {
     zb_history_books_title: "パズルの本",
     zb_history_books_p1: "20世紀には、こうしたパズルは多くの言語・名前で、子ども向け雑誌やパズル本の定番になりました。数を数える練習になり、手先も鍛えられます。その後、何百もの点があり、最後まで絵が見えない大人向けの本も登場しました。",
     zb_history_here_title: "このゲーム",
-    zb_history_here_p1: "このゲームの絵はすべて、家、魚、ロケット、灯台など、シンプルなオリジナル作品です。本からの複製はありません。"
+    zb_history_here_p1: "このゲームの絵はすべて、家、魚、ロケット、灯台など、シンプルなオリジナル作品です。本からの複製はありません。",
+  zahlenbild_sum_goal: "ドットをつないで絵を完成させます。",
+  zahlenbild_sum_step1: "ドット1をタップします。",
+  zahlenbild_sum_step2: "次に2、3と続けます。",
+  zahlenbild_sum_step3: "間違ったドットをタップしても何も変わりません。",
+  zahlenbild_pic_part: "ドット6までのライン。",
+  zahlenbild_sum_end: "最後のドットを終えると絵が現れます。",
+  zahlenbild_pic_done: "家。"
 });
 I18n.markTextLoaded("ja");

@@ -22,6 +22,13 @@ Object.assign(STRINGS.fr, {
     viererzug_history_modern_p1: "Au XXe siècle, ce schéma a été appliqué à un très petit plateau : un jeu du commerce avec quatre pions chacun sur un plateau 5 x 5, où une ligne ou un carré de quatre gagne, est paru aux États-Unis en 1945. Plus tard, des jeux en bois ont repris la même idée avec leurs propres règles. Le principe lui-même, quelques pions qui glissent pas à pas jusqu'à former une figure, n'appartient à personne.",
     viererzug_history_here_title: "Quatre Pas ici",
     viererzug_history_here_p1: "PaperGames utilise ce vieux principe pour son propre jeu, avec son propre nom. Le plateau est assez petit pour toute liseuse, une partie n'a pas besoin de chronomètre, et l'ordinateur joue à trois niveaux.",
-    viererzug_history_here_p1_store: "PaperGames utilise ce vieux principe pour son propre jeu, avec son propre nom.."
+    viererzug_history_here_p1_store: "PaperGames utilise ce vieux principe pour son propre jeu, avec son propre nom..",
+  viererzug_sum_goal: "Mets quatre de tes pierres dans une ligne ou un carré.",
+  viererzug_sum_step1: "D'abord, les deux côtés placent quatre pierres chacun à tour de rôle.",
+  viererzug_sum_step2: "Puis déplace une pierre d'un pas vers un champ libre.",
+  viererzug_sum_step3: "Les pas en diagonale comptent aussi. Pas de saut, pas de capture.",
+  viererzug_pic_line: "Quatre pierres noires dans une ligne.",
+  viererzug_sum_end: "Une ligne ou un carré gagne tout de suite.",
+  viererzug_pic_square: "Quatre dans un carré."
 });
 I18n.markTextLoaded("fr");

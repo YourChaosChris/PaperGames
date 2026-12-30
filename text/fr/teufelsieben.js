@@ -31,5 +31,12 @@ Object.assign(STRINGS.fr, {
     ts_history_modern_title: "Cette version",
     ts_history_modern_p1: "Le Sept du Diable a été créé pour PaperGames, avec ses cartes, règles et textes : des nombres de 1 à 10 en quantité propre, un bonus de suite et les cartes Courage, Retrait, Passage, Pont, Collectionneur et Regard.",
     ts_history_modern_p1_store: "Le Défi des nombres a été créé pour PaperGames, avec ses cartes, règles et textes : des nombres de 1 à 10 en quantité propre, un bonus de suite et les cartes Courage, Retrait, Passage, Pont, Collectionneur et Regard.",
+  teufelsieben_sum_goal: "Amasse le plus de points.",
+  teufelsieben_sum_step1: "Retourne carte après carte.",
+  teufelsieben_sum_step2: "Arrête-toi quand tu veux après la première carte.",
+  teufelsieben_sum_step3: "Un numéro que tu as déjà : raté, pas de points ce tour.",
+  teufelsieben_pic_run: "Quatre de suite donnent 10 points de plus.",
+  teufelsieben_pic_bust: "Le deuxième 8 : raté.",
+  teufelsieben_sum_end: "Après le tour où quelqu'un atteint l'objectif, le plus de points gagne."
 });
 I18n.markTextLoaded("fr");

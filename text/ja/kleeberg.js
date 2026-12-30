@@ -23,6 +23,13 @@ Object.assign(STRINGS.ja, {
     kb_history_old_title: "3つ並べ",
     kb_history_old_p1: "二人が交代で駒を置いて3つ並べようとするゲームは、とても昔から各地で遊ばれ、板に刻まれたり紙に描かれたりしてきました。いつどこで始まったのかははっきりしていません。",
     kb_history_version_title: "この版",
-    kb_history_version_p1: "Kleebergは私たち独自の考案です。ピラミッドの盤、埋まった2つのマスの上にしか置けないルール、ハートとクローバー、文章はすべて私たちのデザインで、既存のゲームのコピーではありません。"
+    kb_history_version_p1: "Kleebergは私たち独自の考案です。ピラミッドの盤、埋まった2つのマスの上にしか置けないルール、ハートとクローバー、文章はすべて私たちのデザインで、既存のゲームのコピーではありません。",
+  kleeberg_sum_goal: "自分のマークを一直線に3つ揃えます。",
+  kleeberg_sum_step1: "空いているマスにマークを置きます。",
+  kleeberg_sum_step2: "下の2つのマスが両方とも埋まると、そのマスは空きます。",
+  kleeberg_sum_step3: "一番下の行は常に空いています。",
+  kleeberg_pic_open: "小さなリングが空きマスを示しています。",
+  kleeberg_sum_end: "3つ並べると勝ちです。マークのない山ができたら引き分けです。",
+  kleeberg_pic_win: "斜面に沿って3つのハート。"
 });
 I18n.markTextLoaded("ja");

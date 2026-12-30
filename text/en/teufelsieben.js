@@ -31,5 +31,12 @@ Object.assign(STRINGS.en, {
     ts_history_modern_title: "This version",
     ts_history_modern_p1: "Devilish Seven was made for PaperGames, with its own cards, rules and texts: a custom mix of numbers from 1 to 10, a bonus for runs of numbers, and the special cards Courage, Strike, Pass, Bridge, Collector and Peek.",
     ts_history_modern_p1_store: "Number Dare was made for PaperGames, with its own cards, rules and texts: a custom mix of numbers from 1 to 10, a bonus for runs of numbers, and the special cards Courage, Strike, Pass, Bridge, Collector and Peek.",
+    teufelsieben_sum_goal: "Collect the most points.",
+    teufelsieben_sum_step1: "Turn up card after card.",
+    teufelsieben_sum_step2: "Stop whenever you like after the first card.",
+    teufelsieben_sum_step3: "A number you already have: bust, no points this round.",
+    teufelsieben_pic_run: "Four in a row give 10 extra points.",
+    teufelsieben_pic_bust: "The second 8: bust.",
+    teufelsieben_sum_end: "After the round in which someone reaches the goal, the most points win.",
 });
 I18n.markTextLoaded("en");

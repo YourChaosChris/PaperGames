@@ -31,5 +31,12 @@ Object.assign(STRINGS.es, {
     ts_history_modern_title: "Esta versión",
     ts_history_modern_p1: "El Siete del Diablo se creó para PaperGames, con cartas, reglas y textos propios: una mezcla de números del 1 al 10, un bonus por secuencias y Valor, Tachar, Pasar, Puente, Coleccionista y Mirar.",
     ts_history_modern_p1_store: "El Reto de números se creó para PaperGames, con cartas, reglas y textos propios: una mezcla de números del 1 al 10, un bonus por secuencias y Valor, Tachar, Pasar, Puente, Coleccionista y Mirar.",
+  teufelsieben_sum_goal: "Consigue el mayor número de puntos.",
+  teufelsieben_sum_step1: "Dales la vuelta a las cartas, una tras otra.",
+  teufelsieben_sum_step2: "Para cuando quieras tras la primera carta.",
+  teufelsieben_sum_step3: "Un número que ya tienes: estallido, sin puntos esta ronda.",
+  teufelsieben_pic_run: "Cuatro seguidos dan 10 puntos extra.",
+  teufelsieben_pic_bust: "El segundo 8: estallido.",
+  teufelsieben_sum_end: "Tras la ronda en que alguien llega al objetivo, gana el de más puntos."
 });
 I18n.markTextLoaded("es");

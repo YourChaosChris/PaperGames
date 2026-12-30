@@ -22,5 +22,11 @@ Object.assign(STRINGS.en, {
     adv_history_doors_p1: "Calendars with small doors or windows to open spread from around 1920. During the Second World War paper was rationed and the printing of such calendars largely stopped; after 1945 they returned, among others from the Stuttgart publisher Richard Sellmer, whose first calendar came out for the 1946 season.",
     adv_history_today_title: "Chocolate and puzzles",
     adv_history_today_p1: "Calendars filled with chocolate are known from the 1950s. Today there are also calendars with a puzzle behind every door; this one shows small logic puzzles from PaperGames.",
+    advent_sum_goal: "Solve a puzzle behind each of the 24 doors.",
+    advent_sum_step1: "A door opens on its day in December.",
+    advent_sum_step2: "The door before it must be solved.",
+    advent_sum_step3: "Open it and solve the puzzle.",
+    advent_pic_doors: "Solved, open, closed.",
+    advent_sum_end: "A door is done when its puzzle is right.",
 });
 I18n.markTextLoaded("en");

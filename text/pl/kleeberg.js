@@ -23,6 +23,13 @@ Object.assign(STRINGS.pl, {
     kb_history_old_title: "Trzy w rzędzie",
     kb_history_old_p1: "Gry, w których dwie osoby na zmianę kładą pionki i chcą ułożyć rząd z trzech, są znane od bardzo dawna w wielu miejscach, często wyskrobane na desce lub narysowane na papierze. Gdzie i kiedy dokładnie powstały, nie wiadomo na pewno.",
     kb_history_version_title: "Ta wersja",
-    kb_history_version_p1: "Kleeberg to nasz własny pomysł. Plansza w kształcie piramidy, zasada budowania tylko na dwóch zapełnionych polach, serca i koniczynki oraz teksty to nasz własny projekt. To nie jest kopia istniejącej gry."
+    kb_history_version_p1: "Kleeberg to nasz własny pomysł. Plansza w kształcie piramidy, zasada budowania tylko na dwóch zapełnionych polach, serca i koniczynki oraz teksty to nasz własny projekt. To nie jest kopia istniejącej gry.",
+  kleeberg_sum_goal: "Ułóż trzy swoje symbole w linii prostej.",
+  kleeberg_sum_step1: "Umieść symbol na wolnym polu.",
+  kleeberg_sum_step2: "Pole jest wolne, gdy oba pola poniżej są zajęte.",
+  kleeberg_sum_step3: "Dolny rząd jest zawsze wolny.",
+  kleeberg_pic_open: "Małe pierścienie wskazują wolne pola.",
+  kleeberg_sum_end: "Trzy w linii wygrywają. Pełna góra bez żadnego układu to remis.",
+  kleeberg_pic_win: "Trzy serca wzdłuż stoku."
 });
 I18n.markTextLoaded("pl");

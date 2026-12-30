@@ -25,6 +25,13 @@ Object.assign(STRINGS.nl, {
     aw_history_slide_title: "Schuivende stukken",
     aw_history_slide_p1: "Puzzels waarin stukken binnen een kader schuiven, zijn oud. De bekendste is de vijftienpuzzel: vijftien genummerde blokjes in een doos met plaats voor zestien. Hij werd bedacht door Noyes Palmer Chapman, postmeester in Canastota in de staat New York. Vanaf december 1879 maakte de Bostonse houtbewerker Matthias Rice hem als ‘Gem Puzzle’, en in 1880 werd hij een rage in Amerika en al snel ook in Europa. Sam Loyd beweerde later dat hij hem had uitgevonden, maar hij had er niets mee te maken.",
     aw_history_arrows_title: "Pijlen die vertrekken",
-    aw_history_arrows_p1: "Bij de pijlenpuzzel mag elk stuk maar één kant op en verlaat het het veld in plaats van heen en weer te schuiven. Zulke puzzels zijn de laatste jaren populair geworden in spellen voor aanraakschermen; één bepaalde uitvinder is niet bekend. De puzzels hier zijn gemaakt voor PaperGames: achterstevoren gebouwd, zodat elk veld leeg kan."
+    aw_history_arrows_p1: "Bij de pijlenpuzzel mag elk stuk maar één kant op en verlaat het het veld in plaats van heen en weer te schuiven. Zulke puzzels zijn de laatste jaren populair geworden in spellen voor aanraakschermen; één bepaalde uitvinder is niet bekend. De puzzels hier zijn gemaakt voor PaperGames: achterstevoren gebouwd, zodat elk veld leeg kan.",
+  glidelanes_sum_goal: "Haal alle pijlen uit het raster.",
+  glidelanes_sum_step1: "Tik op een pijl.",
+  glidelanes_sum_step2: "Hij glijdt in de richting van de punt, als de weg vrij is.",
+  glidelanes_sum_step3: "Geblokkeerd? Haal eerst de pijl weg die in de weg staat.",
+  glidelanes_pic_block: "De pijl rechts staat in de weg van de andere.",
+  glidelanes_pic_free: "Nu is de weg vrij.",
+  glidelanes_sum_end: "Wanneer het raster leeg is, is het opgelost."
 });
 I18n.markTextLoaded("nl");

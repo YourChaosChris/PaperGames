@@ -25,6 +25,13 @@ Object.assign(STRINGS.de, {
     sj_history_old_title: "Fangspiele",
     sj_history_old_p1: "Spiele, in denen Figuren einander auf einem Weg jagen und ein Würfel die Schritte bestimmt, gibt es in vielen Kulturen, und das Fangen einer gegnerischen Figur ist bei Kindern eine beliebte Regel. Wo und wann diese Art Spiel genau entstand, ist nicht sicher.",
     sj_history_version_title: "Diese Fassung",
-    sj_history_version_p1: "Sternjagd folgt dem Muster eines überlieferten Würfel-Fangspiels. Das sternförmige Brett mit seinen Pfeilen, die drei Sterne und die Fangregeln sind unser eigener Entwurf; ein historisches Brett wurde nicht nachgebaut."
+    sj_history_version_p1: "Sternjagd folgt dem Muster eines überlieferten Würfel-Fangspiels. Das sternförmige Brett mit seinen Pfeilen, die drei Sterne und die Fangregeln sind unser eigener Entwurf; ein historisches Brett wurde nicht nachgebaut.",
+    sternjagd_sum_goal: "Fang die anderen und bleib als Letzter übrig.",
+    sternjagd_sum_step1: "Würfle.",
+    sternjagd_sum_step2: "Zieh genau so viele Schritte entlang der Pfeile.",
+    sternjagd_sum_step3: "Endest du auf einem Gegner, fängst du ihn.",
+    sternjagd_pic_move: "Eine 3: drei Schritte, die eckige Figur ist gefangen.",
+    sternjagd_sum_end: "Jeder Fang kostet einen Stern. Ohne Sterne bist du raus.",
+    sternjagd_pic_stars: "Drei Sterne zu Beginn, zwei nach einem Fang.",
 });
 I18n.markTextLoaded("de");

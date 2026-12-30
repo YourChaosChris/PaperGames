@@ -22,5 +22,11 @@ Object.assign(STRINGS.nl, {
     adv_history_doors_p1: "Kalenders met kleine deurtjes of raampjes om te openen raakten vanaf ongeveer 1920 verspreid. Tijdens de Tweede Wereldoorlog werd papier gerantsoeneerd en kwam het drukken van zulke kalenders grotendeels stil te liggen; na 1945 keerden ze terug, onder meer bij uitgever Richard Sellmer uit Stuttgart, wiens eerste kalender voor het seizoen 1946 verscheen.",
     adv_history_today_title: "Chocolade en puzzels",
     adv_history_today_p1: "Kalenders gevuld met chocolade zijn bekend sinds de jaren 1950. Tegenwoordig bestaan er ook kalenders met achter elk deurtje een puzzel; deze bevat kleine logische puzzels van PaperGames.",
+  advent_sum_goal: "Los een raadsel op achter elk van de 24 deuren.",
+  advent_sum_step1: "Een deur opent op zijn dag in december.",
+  advent_sum_step2: "De deur ervoor moet opgelost zijn.",
+  advent_sum_step3: "Open het en los het raadsel op.",
+  advent_pic_doors: "Opgelost, open, gesloten.",
+  advent_sum_end: "Een deur is klaar als het raadsel goed is."
 });
 I18n.markTextLoaded("nl");

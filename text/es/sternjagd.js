@@ -25,6 +25,13 @@ Object.assign(STRINGS.es, {
     sj_history_old_title: "Juegos de persecución",
     sj_history_old_p1: "Los juegos en que las fichas se persiguen por un camino y un dado decide los pasos existen en muchas culturas, y atrapar la ficha de un rival es una regla muy querida por los niños. No se sabe con certeza dónde ni cuándo empezó este tipo de juego.",
     sj_history_version_title: "Esta versión",
-    sj_history_version_p1: "Sternjagd sigue el modelo de un juego tradicional de persecución con dado. El tablero en forma de estrella con sus flechas, las tres estrellas y las reglas de captura son un diseño propio; no se ha copiado ningún tablero histórico."
+    sj_history_version_p1: "Sternjagd sigue el modelo de un juego tradicional de persecución con dado. El tablero en forma de estrella con sus flechas, las tres estrellas y las reglas de captura son un diseño propio; no se ha copiado ningún tablero histórico.",
+  sternjagd_sum_goal: "Atrapa a los otros y sé el último.",
+  sternjagd_sum_step1: "Lanza el dado.",
+  sternjagd_sum_step2: "Mueve exactamente esos pasos siguiendo las flechas.",
+  sternjagd_sum_step3: "Termina en un rival: lo atrapas.",
+  sternjagd_pic_move: "Un 3: tres pasos, la ficha cuadrada queda atrapada.",
+  sternjagd_sum_end: "Cada captura cuesta una estrella. Sin estrellas, quedas fuera.",
+  sternjagd_pic_stars: "Tres estrellas al inicio, dos tras una captura."
 });
 I18n.markTextLoaded("es");

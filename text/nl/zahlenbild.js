@@ -23,6 +23,13 @@ Object.assign(STRINGS.nl, {
     zb_history_books_title: "Puzzelboeken",
     zb_history_books_p1: "In de 20e eeuw werden zulke puzzels een vast onderdeel van kindertijdschriften en puzzelboeken, in veel talen en onder veel namen. Ze helpen bij het tellen en bij een vaste hand. Later kwamen er boeken voor volwassenen met honderden stippen, waarbij de tekening tot het einde verborgen blijft.",
     zb_history_here_title: "Deze versie",
-    zb_history_here_p1: "Alle afbeeldingen in deze versie zijn eenvoudige, eigen tekeningen: een huis, een vis, een raket, een vuurtoren en meer. Geen enkele tekening is uit een boek gekopieerd."
+    zb_history_here_p1: "Alle afbeeldingen in deze versie zijn eenvoudige, eigen tekeningen: een huis, een vis, een raket, een vuurtoren en meer. Geen enkele tekening is uit een boek gekopieerd.",
+  zahlenbild_sum_goal: "Verbind de punten tot een plaatje.",
+  zahlenbild_sum_step1: "Tik op punt 1.",
+  zahlenbild_sum_step2: "Dan 2, 3 en zo verder.",
+  zahlenbild_sum_step3: "Een verkeerd punt verandert niets.",
+  zahlenbild_pic_part: "Lijnen tot punt 6.",
+  zahlenbild_sum_end: "Na het laatste punt verschijnt het beeld.",
+  zahlenbild_pic_done: "Een huis."
 });
 I18n.markTextLoaded("nl");

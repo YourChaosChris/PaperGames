@@ -23,6 +23,13 @@ Object.assign(STRINGS.fr, {
     zb_history_books_title: "Les livres de jeux",
     zb_history_books_p1: "Au XXe siècle, ces jeux sont devenus incontournables dans les magazines pour enfants et les livres de jeux, sous de nombreux noms et dans de nombreuses langues. Ils aident à compter et à garder une main sûre. Plus tard sont arrivés des livres pour adultes avec des centaines de points, où l’image reste cachée jusqu’à la fin.",
     zb_history_here_title: "Cette version",
-    zb_history_here_p1: "Toutes les images de cette version sont de simples dessins originaux : une maison, un poisson, une fusée, un phare et bien d’autres. Aucune image n’est copiée d’un livre."
+    zb_history_here_p1: "Toutes les images de cette version sont de simples dessins originaux : une maison, un poisson, une fusée, un phare et bien d’autres. Aucune image n’est copiée d’un livre.",
+  zahlenbild_sum_goal: "Relie les points pour faire une image.",
+  zahlenbild_sum_step1: "Touche le point 1.",
+  zahlenbild_sum_step2: "Puis 2, 3 et ainsi de suite.",
+  zahlenbild_sum_step3: "Un mauvais point ne change rien.",
+  zahlenbild_pic_part: "Des lignes jusqu'au point 6.",
+  zahlenbild_sum_end: "Après le dernier point, l'image apparaît.",
+  zahlenbild_pic_done: "Une maison."
 });
 I18n.markTextLoaded("fr");

@@ -21,6 +21,13 @@ Object.assign(STRINGS.fr, {
     kz_history_genre_title: "Une énigme de 2003",
     kz_history_genre_p1: "Chez les amateurs d'énigmes, ce type d'énigme s'appelle « Star Battle ». Le concepteur néerlandais Hans Eendebak l'a inventé pour le championnat du monde de puzzles de 2003 aux Pays-Bas. Depuis, il paraît sous de nombreux noms dans des magazines, des journaux et des applications, souvent avec deux étoiles par ligne, colonne et région sur un plus grand plateau.",
     kz_history_cats_title: "Pourquoi des chats ?",
-    kz_history_cats_p1: "Places des chats utilise la forme la plus simple, un par ligne, colonne et pièce. Au lieu d'étoiles, il y a des chats endormis : chacun veut sa place et ne veut pas toucher ses voisins. Les dessins ont été créés pour ce jeu."
+    kz_history_cats_p1: "Places des chats utilise la forme la plus simple, un par ligne, colonne et pièce. Au lieu d'étoiles, il y a des chats endormis : chacun veut sa place et ne veut pas toucher ses voisins. Les dessins ont été créés pour ce jeu.",
+  catplaces_sum_goal: "Mets un chat dans chaque ligne, colonne et pièce.",
+  catplaces_sum_step1: "Touche un champ une fois pour un chat.",
+  catplaces_sum_step2: "Touche encore pour un point : une note, aucun chat n'ira là.",
+  catplaces_sum_step3: "Les chats ne touchent jamais, même pas aux coins.",
+  catplaces_pic_start: "Les traits épais montrent les pièces.",
+  catplaces_sum_end: "Gagné quand tous les chats sont placés correctement.",
+  catplaces_pic_done: "Un chat par ligne, colonne et pièce."
 });
 I18n.markTextLoaded("fr");

@@ -25,6 +25,13 @@ Object.assign(STRINGS.ja, {
     sj_history_old_title: "追いかけっこゲーム",
     sj_history_old_p1: "こまが道の上で互いを追い、サイコロが歩数を決めるゲームは多くの文化にあり、相手のこまをつかまえるルールは子どもたちにも人気です。この種のゲームがいつどこで生まれたのかは、はっきりしません。",
     sj_history_version_title: "この版について",
-    sj_history_version_p1: "Sternjagd は、伝統的なサイコロの追いかけっこゲームの形に沿っています。矢印のある星形の盤、3つの星、つかまえるルールは独自の設計で、歴史的な盤を写したものではありません。"
+    sj_history_version_p1: "Sternjagd は、伝統的なサイコロの追いかけっこゲームの形に沿っています。矢印のある星形の盤、3つの星、つかまえるルールは独自の設計で、歴史的な盤を写したものではありません。",
+  sternjagd_sum_goal: "他のプレイヤーを捕まえて最後の一人になりましょう。",
+  sternjagd_sum_step1: "サイコロを振ります。",
+  sternjagd_sum_step2: "矢印に沿って出た目の数だけ進みます。",
+  sternjagd_sum_step3: "相手のマスで止まると、その相手を捕まえます。",
+  sternjagd_pic_move: "3が出たら3歩進み、四角い駒を捕まえます。",
+  sternjagd_sum_end: "捕まえるごとに星を1つ消費します。星がなくなるとゲームオーバーです。",
+  sternjagd_pic_stars: "最初は星3つ、捕まえると2つになります。"
 });
 I18n.markTextLoaded("ja");

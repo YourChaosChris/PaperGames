@@ -31,5 +31,12 @@ Object.assign(STRINGS.nl, {
     ts_history_modern_title: "Deze versie",
     ts_history_modern_p1: "Duivelse Zeven is gemaakt voor PaperGames, met eigen kaarten, regels en teksten: een eigen mix van getallen 1 t/m 10, een bonus voor reeksen en Moed, Wissen, Doorgifte, Brug, Verzamelaar en Kijkje.",
     ts_history_modern_p1_store: "Getallenwaagstuk is gemaakt voor PaperGames, met eigen kaarten, regels en teksten: een eigen mix van getallen 1 t/m 10, een bonus voor reeksen en Moed, Wissen, Doorgifte, Brug, Verzamelaar en Kijkje.",
+  teufelsieben_sum_goal: "Verzamel de meeste punten.",
+  teufelsieben_sum_step1: "Draai kaart na kaart om.",
+  teufelsieben_sum_step2: "Stop wanneer je wilt na de eerste kaart.",
+  teufelsieben_sum_step3: "Een nummer dat je al hebt: kapot, geen punten deze ronde.",
+  teufelsieben_pic_run: "Vier op een rij geven 10 extra punten.",
+  teufelsieben_pic_bust: "De tweede 8: kapot.",
+  teufelsieben_sum_end: "Na de ronde waarin iemand het doel bereikt, wint de meeste punten."
 });
 I18n.markTextLoaded("nl");

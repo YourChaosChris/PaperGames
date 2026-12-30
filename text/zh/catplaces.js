@@ -21,6 +21,13 @@ Object.assign(STRINGS.zh, {
     kz_history_genre_title: "2003年的谜题",
     kz_history_genre_p1: "在谜题爱好者中，这类谜题被称为“Star Battle”。荷兰谜题作者汉斯·恩德巴克为2003年在荷兰举行的世界谜题锦标赛设计了它。此后它以许多名字出现在谜题杂志、报纸和应用中，常见的是在更大的盘面上每行、每列和每个区域各放两颗星。",
     kz_history_cats_title: "为什么是猫？",
-    kz_history_cats_p1: "猫咪的位置采用最简单的形式：每行、每列、每个房间各一只。这里没有星星，而是睡觉的猫：每只猫都想要自己的位置，也不想碰到邻居。图画是专门为这个游戏画的。"
+    kz_history_cats_p1: "猫咪的位置采用最简单的形式：每行、每列、每个房间各一只。这里没有星星，而是睡觉的猫：每只猫都想要自己的位置，也不想碰到邻居。图画是专门为这个游戏画的。",
+  catplaces_sum_goal: "每行、每列和每个房间放一只猫。",
+  catplaces_sum_step1: "点一下格子放一只猫。",
+  catplaces_sum_step2: "再点一下放个点，表示这里不放猫。",
+  catplaces_sum_step3: "猫不能挨着，连角也不行。",
+  catplaces_pic_start: "粗线表示房间。",
+  catplaces_sum_end: "当所有猫放对位置时就赢。",
+  catplaces_pic_done: "每行、每列和每个房间一只猫。"
 });
 I18n.markTextLoaded("zh");

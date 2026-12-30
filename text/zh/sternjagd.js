@@ -25,6 +25,13 @@ Object.assign(STRINGS.zh, {
     sj_history_old_title: "追逐游戏",
     sj_history_old_p1: "棋子沿路径互相追逐、由骰子决定步数的游戏在许多文化中都有，抓住对手的棋子也是孩子们喜爱的规则。这类游戏究竟起源于何时何地，并不确定。",
     sj_history_version_title: "本版本",
-    sj_history_version_p1: "Sternjagd 沿用传统骰子追逐游戏的模式。带箭头的星形棋盘、三颗星和抓捕规则都是我们自己的设计，没有复制任何历史上的棋盘。"
+    sj_history_version_p1: "Sternjagd 沿用传统骰子追逐游戏的模式。带箭头的星形棋盘、三颗星和抓捕规则都是我们自己的设计，没有复制任何历史上的棋盘。",
+  sternjagd_sum_goal: "抓住别人，成为最后一个剩下的。",
+  sternjagd_sum_step1: "掷骰子。",
+  sternjagd_sum_step2: "沿着箭头方向准确移动那个步数。",
+  sternjagd_sum_step3: "停在对手上：抓住它。",
+  sternjagd_pic_move: "掷出3：走三步，抓住方形棋子。",
+  sternjagd_sum_end: "每抓一次扣一颗星。没星就出局。",
+  sternjagd_pic_stars: "开始时三颗星，抓一次后剩两颗。"
 });
 I18n.markTextLoaded("zh");

@@ -22,5 +22,11 @@ Object.assign(STRINGS.pl, {
     adv_history_doors_p1: "Kalendarze z małymi drzwiczkami lub okienkami do otwierania rozpowszechniły się około 1920 roku. Podczas II wojny światowej papier był racjonowany, a druk takich kalendarzy w dużej mierze ustał; po 1945 roku wróciły, między innymi dzięki wydawcy Richardowi Sellmerowi ze Stuttgartu, którego pierwszy kalendarz ukazał się na sezon 1946.",
     adv_history_today_title: "Czekolada i łamigłówki",
     adv_history_today_p1: "Kalendarze wypełnione czekoladą są znane od lat 50. XX wieku. Dziś są też kalendarze z łamigłówką za każdym okienkiem; ten zawiera małe łamigłówki logiczne PaperGames.",
+  advent_sum_goal: "Rozwiąż łamigłówkę za każdymi z 24 drzwiczek.",
+  advent_sum_step1: "Drzwiczki otwierają się w odpowiednim dniu grudnia.",
+  advent_sum_step2: "Poprzednie drzwiczki muszą zostać rozwiązane.",
+  advent_sum_step3: "Otwórz je i rozwiąż łamigłówkę.",
+  advent_pic_doors: "Rozwiązane, otwarte, zamknięte.",
+  advent_sum_end: "Drzwiczki są ukończone, gdy ich łamigłówka jest poprawna."
 });
 I18n.markTextLoaded("pl");

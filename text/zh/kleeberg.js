@@ -23,6 +23,13 @@ Object.assign(STRINGS.zh, {
     kb_history_old_title: "三子连线",
     kb_history_old_p1: "两人轮流放子、想连成三个一排的游戏，很早以前就在许多地方流行，常常刻在木板上或画在纸上。它们究竟起源于何时何地，并不确定。",
     kb_history_version_title: "本版本",
-    kb_history_version_p1: "Kleeberg 是我们自己的创作。金字塔棋盘、只能搭在两个已填满格子上方的规则、红心与四叶草以及文字都是我们自己的设计，不是现有游戏的复制品。"
+    kb_history_version_p1: "Kleeberg 是我们自己的创作。金字塔棋盘、只能搭在两个已填满格子上方的规则、红心与四叶草以及文字都是我们自己的设计，不是现有游戏的复制品。",
+  kleeberg_sum_goal: "让你的三个标记排成一条直线。",
+  kleeberg_sum_step1: "在空格子放一个标记。",
+  kleeberg_sum_step2: "如果下面的两个格子都满了，这个格子才算空。",
+  kleeberg_sum_step3: "最下面一行总是空的。",
+  kleeberg_pic_open: "小圆圈表示空格子。",
+  kleeberg_sum_end: "三个连成一线就赢。山坡满了一线没成是平局。",
+  kleeberg_pic_win: "斜坡上的三颗心。"
 });
 I18n.markTextLoaded("zh");

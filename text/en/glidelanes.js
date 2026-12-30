@@ -25,6 +25,13 @@ Object.assign(STRINGS.en, {
     aw_history_slide_title: "Sliding pieces",
     aw_history_slide_p1: "Puzzles in which pieces slide inside a frame are old. The best known is the 15 puzzle: fifteen numbered blocks in a box with room for sixteen. It was invented by Noyes Palmer Chapman, a postmaster in Canastota, New York. From December 1879 the Boston woodworker Matthias Rice made it as the \"Gem Puzzle\", and in 1880 it became a craze in America and soon in Europe. Sam Loyd later claimed to have invented it, but he had nothing to do with it.",
     aw_history_arrows_title: "Arrows that leave",
-    aw_history_arrows_p1: "In the arrow puzzle each piece may move in one direction only, and it leaves the field instead of sliding back and forth. Such puzzles have become popular in recent years in games for touch screens; no single inventor is known. The puzzles here are made for PaperGames: built backwards, so that every field can be cleared."
+    aw_history_arrows_p1: "In the arrow puzzle each piece may move in one direction only, and it leaves the field instead of sliding back and forth. Such puzzles have become popular in recent years in games for touch screens; no single inventor is known. The puzzles here are made for PaperGames: built backwards, so that every field can be cleared.",
+    glidelanes_sum_goal: "Get every arrow out of the grid.",
+    glidelanes_sum_step1: "Tap an arrow.",
+    glidelanes_sum_step2: "It slides where its tip points, if the way is free.",
+    glidelanes_sum_step3: "Blocked? Take out the arrow in the way first.",
+    glidelanes_pic_block: "The right arrow is in the way of the other.",
+    glidelanes_pic_free: "Now the way is free.",
+    glidelanes_sum_end: "Solved when the grid is empty.",
 });
 I18n.markTextLoaded("en");

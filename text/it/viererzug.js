@@ -22,6 +22,13 @@ Object.assign(STRINGS.it, {
     viererzug_history_modern_p1: "Nel Novecento lo schema fu applicato a una scacchiera molto piccola: nel 1945 uscì negli Stati Uniti un gioco commerciale con quattro pedine a testa su una scacchiera 5 x 5, in cui vince una fila o un quadrato di quattro. Più tardi giochi di legno usarono la stessa idea con regole proprie. Il principio in sé, poche pedine che scorrono passo dopo passo fino a formare una figura, non appartiene a nessuno.",
     viererzug_history_here_title: "Quattro Passi qui",
     viererzug_history_here_p1: "PaperGames usa questo vecchio principio per un gioco proprio con un nome proprio. La scacchiera è abbastanza piccola per qualsiasi e-reader, una partita non ha bisogno di orologio e il computer gioca su tre livelli.",
-    viererzug_history_here_p1_store: "PaperGames usa questo vecchio principio per un gioco proprio con un nome proprio.."
+    viererzug_history_here_p1_store: "PaperGames usa questo vecchio principio per un gioco proprio con un nome proprio..",
+  viererzug_sum_goal: "Metti quattro delle tue pietre in linea o in quadrato.",
+  viererzug_sum_step1: "Prima entrambi i lati piazzano quattro pietre ciascuno a turni.",
+  viererzug_sum_step2: "Poi muovi una pietra di un passo su un campo libero.",
+  viererzug_sum_step3: "I passi in diagonale contano anche. Niente salti, niente catture.",
+  viererzug_pic_line: "Quattro pietre nere in linea.",
+  viererzug_sum_end: "Una linea o un quadrato vince subito.",
+  viererzug_pic_square: "Quattro in un quadrato."
 });
 I18n.markTextLoaded("it");

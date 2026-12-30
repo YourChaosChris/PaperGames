@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_teufelsieben_desc">A push-your-luck card game: reveal cards one by one, then stop in time. Repeating a number makes you bust; runs of four or more numbers earn a bonus. 2 to 6 players, against the computer or on one device.</p>
       <p data-i18n="ts_rules_intro">Reveal cards one by one and stop in time. Repeating a number makes you bust. When somebody reaches the target, most points win.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="teufelsieben_sum_goal">Collect the most points.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="teufelsieben_sum_step1">Turn up card after card.</li>
+          <li data-i18n="teufelsieben_sum_step2">Stop whenever you like after the first card.</li>
+          <li data-i18n="teufelsieben_sum_step3">A number you already have: bust, no points this round.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="teufelsieben-run"></div>
+          <figcaption data-i18n="teufelsieben_pic_run">Four in a row give 10 extra points.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="teufelsieben-bust"></div>
+          <figcaption data-i18n="teufelsieben_pic_bust">The second 8: bust.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="teufelsieben_sum_end">After the round in which someone reaches the goal, the most points win.</p>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="ts_rules_basics_title">The rules</h2>
       <dl class="rule-list">
         <dt data-i18n="ts_term_cards">The cards</dt><dd data-i18n="ts_rules_cards">60 cards. Numbers 1 to 10: three 1s, four 2s, five 3s, six each of 4, 5, 6 and 7, five 8s, four 9s and three 10s. Two each of Courage, Strike, Pass, Bridge, Collector and Peek.</dd>
@@ -115,5 +137,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/teufelsieben.js"></script>
 </body>
 </html>

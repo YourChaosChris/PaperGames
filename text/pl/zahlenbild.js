@@ -23,6 +23,13 @@ Object.assign(STRINGS.pl, {
     zb_history_books_title: "Zeszyty z łamigłówkami",
     zb_history_books_p1: "W XX wieku takie łamigłówki na stałe trafiły do czasopism dla dzieci i zeszytów z zagadkami, w wielu językach i pod wieloma nazwami. Pomagają ćwiczyć liczenie i pewną rękę. Później powstały książki dla dorosłych z setkami kropek, w których obrazek pozostaje ukryty aż do końca.",
     zb_history_here_title: "Ta wersja",
-    zb_history_here_p1: "Wszystkie obrazki w tej wersji to proste, własne rysunki: dom, ryba, rakieta, latarnia morska i inne. Żaden obrazek nie jest skopiowany z książki."
+    zb_history_here_p1: "Wszystkie obrazki w tej wersji to proste, własne rysunki: dom, ryba, rakieta, latarnia morska i inne. Żaden obrazek nie jest skopiowany z książki.",
+  zahlenbild_sum_goal: "Połącz kropki, aby stworzyć obrazek.",
+  zahlenbild_sum_step1: "Dotknij kropki 1.",
+  zahlenbild_sum_step2: "Potem 2, 3 i tak dalej.",
+  zahlenbild_sum_step3: "Błędna kropka nic nie zmienia.",
+  zahlenbild_pic_part: "Linie aż do kropki 6.",
+  zahlenbild_sum_end: "Po ostatniej kropce pojawia się obrazek.",
+  zahlenbild_pic_done: "Dom."
 });
 I18n.markTextLoaded("pl");

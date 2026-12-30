@@ -25,6 +25,13 @@ Object.assign(STRINGS.pl, {
     sj_history_old_title: "Gry w pościg",
     sj_history_old_p1: "Gry, w których pionki gonią się po ścieżce, a kość decyduje o krokach, znane są w wielu kulturach, a łapanie pionka przeciwnika to ulubiona zasada dzieci. Gdzie i kiedy dokładnie powstał ten rodzaj gier, nie wiadomo na pewno.",
     sj_history_version_title: "Ta wersja",
-    sj_history_version_p1: "Sternjagd opiera się na wzorze tradycyjnej gry w pościg z kością. Plansza w kształcie gwiazdy ze strzałkami, trzy gwiazdy i zasady łapania to nasz własny projekt; nie skopiowano żadnej historycznej planszy."
+    sj_history_version_p1: "Sternjagd opiera się na wzorze tradycyjnej gry w pościg z kością. Plansza w kształcie gwiazdy ze strzałkami, trzy gwiazdy i zasady łapania to nasz własny projekt; nie skopiowano żadnej historycznej planszy.",
+  sternjagd_sum_goal: "Złap innych i zostań ostatnim graczem.",
+  sternjagd_sum_step1: "Rzuć kością.",
+  sternjagd_sum_step2: "Przesuń się dokładnie o tyle kroków wzdłuż strzałek.",
+  sternjagd_sum_step3: "Zakończ ruch na przeciwniku: łapiesz go.",
+  sternjagd_pic_move: "Trójka: trzy kroki, kwadratowy pionek zostaje złapany.",
+  sternjagd_sum_end: "Każde złapanie kosztuje gwiazdkę. Brak gwiazdek oznacza odpadnięcie z gry.",
+  sternjagd_pic_stars: "Trzy gwiazdki na starcie, dwie po złapaniu."
 });
 I18n.markTextLoaded("pl");

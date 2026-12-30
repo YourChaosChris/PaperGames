@@ -31,5 +31,12 @@ Object.assign(STRINGS.zh, {
     ts_history_modern_title: "本版本",
     ts_history_modern_p1: "魔鬼七为PaperGames制作，采用自有卡牌、规则和文字：数字1至10的独特配比、连续数字奖励，以及勇气、划掉、传递、桥梁、收藏家和窥视。",
     ts_history_modern_p1_store: "数字挑战为PaperGames制作，采用自有卡牌、规则和文字：数字1至10的独特配比、连续数字奖励，以及勇气、划掉、传递、桥梁、收藏家和窥视。",
+  teufelsieben_sum_goal: "集最多的分。",
+  teufelsieben_sum_step1: "一张张翻牌。",
+  teufelsieben_sum_step2: "第一张牌后，随时可以停。",
+  teufelsieben_sum_step3: "翻到你已有的数字：爆底，这轮不得分。",
+  teufelsieben_pic_run: "四张连号加10分。",
+  teufelsieben_pic_bust: "第二张8：爆底。",
+  teufelsieben_sum_end: "有人达到目标的那轮结束后，分高者赢。"
 });
 I18n.markTextLoaded("zh");

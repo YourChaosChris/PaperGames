@@ -22,5 +22,11 @@ Object.assign(STRINGS.it, {
     adv_history_doors_p1: "I calendari con piccole porte o finestre da aprire si diffusero a partire dal 1920 circa. Durante la Seconda guerra mondiale la carta fu razionata e la stampa di questi calendari si fermò in gran parte; dopo il 1945 tornarono, tra gli altri, grazie all'editore Richard Sellmer di Stoccarda, il cui primo calendario uscì per la stagione 1946.",
     adv_history_today_title: "Cioccolato e rompicapi",
     adv_history_today_p1: "I calendari con cioccolatini sono noti dagli anni Cinquanta. Oggi esistono anche calendari con un rompicapo dietro ogni casella; questo propone piccoli rompicapi di logica di PaperGames.",
+  advent_sum_goal: "Risolvi un rompicapo dietro ognuna delle 24 porte.",
+  advent_sum_step1: "Una porta si apre nel suo giorno di dicembre.",
+  advent_sum_step2: "La porta prima deve essere risolta.",
+  advent_sum_step3: "Aprila e risolvi il rompicapo.",
+  advent_pic_doors: "Risolto, aperto, chiuso.",
+  advent_sum_end: "Una porta è finita se il suo rompicapo è giusto."
 });
 I18n.markTextLoaded("it");

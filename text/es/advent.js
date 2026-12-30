@@ -22,5 +22,11 @@ Object.assign(STRINGS.es, {
     adv_history_doors_p1: "Los calendarios con pequeñas puertas o ventanas que se abrían se extendieron hacia 1920. Durante la Segunda Guerra Mundial se racionó el papel y la impresión de estos calendarios se detuvo en gran medida; después de 1945 volvieron, entre otros, gracias al editor Richard Sellmer de Stuttgart, cuyo primer calendario salió para la temporada de 1946.",
     adv_history_today_title: "Chocolate y acertijos",
     adv_history_today_p1: "Se conocen calendarios con chocolate desde la década de 1950. Hoy también hay calendarios con un acertijo detrás de cada puerta; este ofrece pequeños acertijos de lógica de PaperGames.",
+  advent_sum_goal: "Resuelve un rompecabezas tras cada una de las 24 puertas.",
+  advent_sum_step1: "Una puerta se abre en su día de diciembre.",
+  advent_sum_step2: "La puerta anterior debe estar resuelta.",
+  advent_sum_step3: "Ábrela y resuelve el rompecabezas.",
+  advent_pic_doors: "Resuelto, abierto, cerrado.",
+  advent_sum_end: "Una puerta está hecha si su rompecabezas está bien."
 });
 I18n.markTextLoaded("es");

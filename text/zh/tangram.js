@@ -23,6 +23,13 @@ Object.assign(STRINGS.zh, {
     tg_history_china_title: "七块巧板",
     tg_history_china_p1: "在中国，这个谜题叫“七巧板”。发明者已不可考；现存最早的七巧板图谱于1813年在中国印行。拼板由一个正方形切成，每个图形——人物、动物、物品或符号——都要用上全部七块。",
     tg_history_west_title: "风靡西方",
-    tg_history_west_p1: "1816年，中国的七巧板书籍随船到达费城；1817年，伦敦出版了《The Fashionable Chinese Puzzle》。1817年和1818年，这个谜题在英国、法国、丹麦等国风靡一时。“tangram”一词最早见于1848年美国人托马斯·希尔的一本书。这里的轮廓是为PaperGames绘制的。"
+    tg_history_west_p1: "1816年，中国的七巧板书籍随船到达费城；1817年，伦敦出版了《The Fashionable Chinese Puzzle》。1817年和1818年，这个谜题在英国、法国、丹麦等国风靡一时。“tangram”一词最早见于1848年美国人托马斯·希尔的一本书。这里的轮廓是为PaperGames绘制的。",
+  tangram_sum_goal: "用全部七块拼图填满轮廓。",
+  tangram_sum_step1: "选一块拼图。",
+  tangram_sum_step2: "如果需要就转动它。",
+  tangram_sum_step3: "点一下它该放的位置。",
+  tangram_pic_outline: "一个轮廓：房子。",
+  tangram_sum_end: "当轮廓填满且没有重叠时就赢。",
+  tangram_pic_done: "七块拼出房子。"
 });
 I18n.markTextLoaded("zh");

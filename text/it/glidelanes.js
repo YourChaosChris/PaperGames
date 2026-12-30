@@ -25,6 +25,13 @@ Object.assign(STRINGS.it, {
     aw_history_slide_title: "Pezzi che scorrono",
     aw_history_slide_p1: "I rompicapi in cui i pezzi scorrono dentro una cornice sono antichi. Il più noto è il gioco del quindici: quindici blocchetti numerati in una scatola con posto per sedici. Lo inventò Noyes Palmer Chapman, direttore delle poste di Canastota, nello stato di New York. Dal dicembre 1879 l'artigiano del legno di Boston Matthias Rice lo produsse come «Gem Puzzle», e nel 1880 divenne una mania in America e presto anche in Europa. Sam Loyd sostenne in seguito di averlo inventato, ma non c'entrava nulla.",
     aw_history_arrows_title: "Frecce che escono",
-    aw_history_arrows_p1: "Nel rompicapo delle frecce ogni pezzo può muoversi in una sola direzione ed esce dal campo invece di scorrere avanti e indietro. Questi rompicapi sono diventati popolari negli ultimi anni nei giochi per schermi tattili; non se ne conosce un inventore preciso. I rompicapi qui sono fatti per PaperGames: costruiti all'indietro, perché ogni campo si possa svuotare."
+    aw_history_arrows_p1: "Nel rompicapo delle frecce ogni pezzo può muoversi in una sola direzione ed esce dal campo invece di scorrere avanti e indietro. Questi rompicapi sono diventati popolari negli ultimi anni nei giochi per schermi tattili; non se ne conosce un inventore preciso. I rompicapi qui sono fatti per PaperGames: costruiti all'indietro, perché ogni campo si possa svuotare.",
+  glidelanes_sum_goal: "Togli tutte le frecce dalla griglia.",
+  glidelanes_sum_step1: "Tocca una freccia.",
+  glidelanes_sum_step2: "Scivola nel verso della punta se la strada è libera.",
+  glidelanes_sum_step3: "Bloccata? Rimuovi prima la freccia che blocca.",
+  glidelanes_pic_block: "La freccia a destra blocca l'altra.",
+  glidelanes_pic_free: "Ora la strada è libera.",
+  glidelanes_sum_end: "Vinto quando la griglia è vuota."
 });
 I18n.markTextLoaded("it");

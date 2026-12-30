@@ -23,6 +23,13 @@ Object.assign(STRINGS.zh, {
     zb_history_books_title: "谜题书",
     zb_history_books_p1: "20世纪，这类谜题成为儿童杂志和谜题书的固定内容，名称和语言各不相同。它们能练习计数和稳定运笔。后来还出现了面向成人的书，点有数百个，图画直到最后才会显现。",
     zb_history_here_title: "本作",
-    zb_history_here_p1: "这里的图画都是原创的简单图案：房子、鱼、火箭、灯塔等。没有图画是从书中复制的。"
+    zb_history_here_p1: "这里的图画都是原创的简单图案：房子、鱼、火箭、灯塔等。没有图画是从书中复制的。",
+  zahlenbild_sum_goal: "连点画图。",
+  zahlenbild_sum_step1: "点1号点。",
+  zahlenbild_sum_step2: "然后2号、3号，以此类推。",
+  zahlenbild_sum_step3: "点错了没关系。",
+  zahlenbild_pic_part: "连到6号点。",
+  zahlenbild_sum_end: "连完最后一个点，图片出现。",
+  zahlenbild_pic_done: "房子。"
 });
 I18n.markTextLoaded("zh");

@@ -22,5 +22,11 @@ Object.assign(STRINGS.zh, {
     adv_history_doors_p1: "带有可开启小门或小窗的日历约从1920年开始普及。第二次世界大战期间纸张实行配给，这类日历的印刷基本停止；1945年后它们重新出现，其中包括斯图加特出版商Richard Sellmer的产品，他的首个日历于1946年节日季推出。",
     adv_history_today_title: "巧克力和谜题",
     adv_history_today_p1: "加入巧克力的日历从1950年代起广为人知。如今也有每扇门后藏着一道谜题的日历；这款日历收录了PaperGames的小型逻辑谜题。",
+  advent_sum_goal: "每个门后有一个谜题，共有24个门。",
+  advent_sum_step1: "12月里每个门在它的那天打开。",
+  advent_sum_step2: "前一个门必须先解开。",
+  advent_sum_step3: "打开它并解开谜题。",
+  advent_pic_doors: "解开、打开、关闭。",
+  advent_sum_end: "门后的谜题解对了，门就算完成。"
 });
 I18n.markTextLoaded("zh");

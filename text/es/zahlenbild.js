@@ -23,6 +23,13 @@ Object.assign(STRINGS.es, {
     zb_history_books_title: "Libros de pasatiempos",
     zb_history_books_p1: "En el siglo XX, estos pasatiempos se hicieron habituales en revistas infantiles y libros de juegos, con muchos nombres y en muchos idiomas. Ayudan a contar y a tener buen pulso. Más tarde llegaron libros para adultos con cientos de puntos, donde el dibujo permanece oculto hasta el final.",
     zb_history_here_title: "Esta versión",
-    zb_history_here_p1: "Todos los dibujos de esta versión son sencillos y originales: una casa, un pez, un cohete, un faro y más. Ningún dibujo está copiado de un libro."
+    zb_history_here_p1: "Todos los dibujos de esta versión son sencillos y originales: una casa, un pez, un cohete, un faro y más. Ningún dibujo está copiado de un libro.",
+  zahlenbild_sum_goal: "Une los puntos para hacer una imagen.",
+  zahlenbild_sum_step1: "Toca el punto 1.",
+  zahlenbild_sum_step2: "Luego 2, 3 y así.",
+  zahlenbild_sum_step3: "Un punto mal no cambia nada.",
+  zahlenbild_pic_part: "Líneas hasta el punto 6.",
+  zahlenbild_sum_end: "Después del último punto aparece la imagen.",
+  zahlenbild_pic_done: "Una casa."
 });
 I18n.markTextLoaded("es");

@@ -25,6 +25,13 @@ Object.assign(STRINGS.nl, {
     sj_history_old_title: "Achtervolgingsspelen",
     sj_history_old_p1: "Spellen waarin pionnen elkaar over een pad achternazitten en een dobbelsteen de stappen bepaalt, bestaan in veel culturen, en het vangen van een pion van de tegenstander is bij kinderen een geliefde regel. Waar en wanneer dit soort spel precies ontstond, is niet zeker.",
     sj_history_version_title: "Deze versie",
-    sj_history_version_p1: "Sternjagd volgt het patroon van een traditioneel dobbelspel met achtervolging. Het stervormige bord met zijn pijlen, de drie sterren en de vangregels zijn ons eigen ontwerp; er is geen historisch bord nagebouwd."
+    sj_history_version_p1: "Sternjagd volgt het patroon van een traditioneel dobbelspel met achtervolging. Het stervormige bord met zijn pijlen, de drie sterren en de vangregels zijn ons eigen ontwerp; er is geen historisch bord nagebouwd.",
+  sternjagd_sum_goal: "Vang de anderen en wees de laatste over.",
+  sternjagd_sum_step1: "Gooi met de dobbelsteen.",
+  sternjagd_sum_step2: "Beweeg exact zoveel stappen in de richting van de pijlen.",
+  sternjagd_sum_step3: "Eindig op een tegenstander: je vangt hem.",
+  sternjagd_pic_move: "Een 3: drie stappen, de vierkante pion is gevangen.",
+  sternjagd_sum_end: "Elke vangst kost een ster. Geen sterren, dan lig je eruit.",
+  sternjagd_pic_stars: "Drie sterren aan het begin, twee na een vangst."
 });
 I18n.markTextLoaded("nl");

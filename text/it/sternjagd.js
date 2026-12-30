@@ -25,6 +25,13 @@ Object.assign(STRINGS.it, {
     sj_history_old_title: "Giochi di inseguimento",
     sj_history_old_p1: "I giochi in cui le pedine si inseguono lungo un percorso e un dado decide i passi esistono in molte culture, e prendere la pedina di un avversario è una regola amata dai bambini. Dove e quando sia nato questo tipo di gioco non è certo.",
     sj_history_version_title: "Questa versione",
-    sj_history_version_p1: "Sternjagd segue il modello di un tradizionale gioco di inseguimento con i dadi. Il tabellone a stella con le sue frecce, le tre stelle e le regole di cattura sono un nostro progetto; nessun tabellone storico è stato copiato."
+    sj_history_version_p1: "Sternjagd segue il modello di un tradizionale gioco di inseguimento con i dadi. Il tabellone a stella con le sue frecce, le tre stelle e le regole di cattura sono un nostro progetto; nessun tabellone storico è stato copiato.",
+  sternjagd_sum_goal: "Cattura gli altri e resta l'ultimo.",
+  sternjagd_sum_step1: "Lancia il dado.",
+  sternjagd_sum_step2: "Muovi esattamente quei passi seguendo le frecce.",
+  sternjagd_sum_step3: "Se finisci su un avversario, lo catturi.",
+  sternjagd_pic_move: "Un 3: tre passi, la pedina quadrata è presa.",
+  sternjagd_sum_end: "Ogni presa costa una stella. Niente stelle, fuori dal gioco.",
+  sternjagd_pic_stars: "Tre stelle all'inizio, due dopo una presa."
 });
 I18n.markTextLoaded("it");

@@ -23,6 +23,13 @@ Object.assign(STRINGS.pl, {
     tg_history_china_title: "Siedem deseczek zręczności",
     tg_history_china_p1: "W Chinach łamigłówka nazywa się qiqiao ban, „siedem deseczek zręczności”. Nie wiadomo, kto ją wymyślił; najstarszą zachowaną książkę z figurami tangramu wydrukowano tam w 1813 roku. Elementy wycina się z kwadratu, a każda figura - ludzie, zwierzęta, przedmioty czy znaki - wykorzystuje wszystkie siedem.",
     tg_history_west_title: "Szał na Zachodzie",
-    tg_history_west_p1: "Chińskie książki z tangramem dotarły statkiem do Filadelfii w 1816 roku, a w 1817 roku w Londynie ukazała się „The Fashionable Chinese Puzzle”. W latach 1817 i 1818 łamigłówka stała się szałem w Wielkiej Brytanii, Francji, Danii i innych krajach. Słowo „tangram” pojawia się po raz pierwszy w 1848 roku w książce Amerykanina Thomasa Hilla. Kontury tutaj narysowano dla PaperGames."
+    tg_history_west_p1: "Chińskie książki z tangramem dotarły statkiem do Filadelfii w 1816 roku, a w 1817 roku w Londynie ukazała się „The Fashionable Chinese Puzzle”. W latach 1817 i 1818 łamigłówka stała się szałem w Wielkiej Brytanii, Francji, Danii i innych krajach. Słowo „tangram” pojawia się po raz pierwszy w 1848 roku w książce Amerykanina Thomasa Hilla. Kontury tutaj narysowano dla PaperGames.",
+  tangram_sum_goal: "Wypełnij kontur wszystkimi siedmioma klockami.",
+  tangram_sum_step1: "Wybierz klocek.",
+  tangram_sum_step2: "Obróć go, jeśli trzeba.",
+  tangram_sum_step3: "Dotknij miejsca, do którego należy.",
+  tangram_pic_outline: "Kontur: dom.",
+  tangram_sum_end: "Rozwiązane, gdy kontur jest pełny, a klocki na siebie nie nachodzą.",
+  tangram_pic_done: "Siedem klocków tworzy dom."
 });
 I18n.markTextLoaded("pl");

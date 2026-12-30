@@ -25,6 +25,13 @@ Object.assign(STRINGS.zh, {
     aw_history_slide_title: "滑动的拼块",
     aw_history_slide_p1: "让拼块在框里滑动的谜题由来已久。最有名的是“十五谜题”：一个能放十六块的盒子里装着十五块带数字的方块。它的发明者是纽约州卡纳斯托塔的邮政局长诺伊斯·帕尔默·查普曼。从1879年12月起，波士顿的木匠马蒂亚斯·赖斯把它做成“Gem Puzzle”出售，1880年它在美国风靡一时，很快又传到欧洲。后来萨姆·劳埃德声称是他发明的，但其实与他毫无关系。",
     aw_history_arrows_title: "离开的箭头",
-    aw_history_arrows_p1: "在箭头谜题里，每个拼块只能朝一个方向移动，而且是离开格子，而不是来回滑动。这类谜题近年来在触屏游戏中流行起来；并没有一位可以指名的发明者。这里的题目是为PaperGames制作的：倒着搭建，所以每个格子都能清空。"
+    aw_history_arrows_p1: "在箭头谜题里，每个拼块只能朝一个方向移动，而且是离开格子，而不是来回滑动。这类谜题近年来在触屏游戏中流行起来；并没有一位可以指名的发明者。这里的题目是为PaperGames制作的：倒着搭建，所以每个格子都能清空。",
+  glidelanes_sum_goal: "把所有箭头移出网格。",
+  glidelanes_sum_step1: "点一下箭头。",
+  glidelanes_sum_step2: "如果路径畅通，它会朝箭头指向滑动。",
+  glidelanes_sum_step3: "被挡住了？先把挡路的箭头拿走。",
+  glidelanes_pic_block: "右边的箭头挡住了另一个。",
+  glidelanes_pic_free: "现在路通了。",
+  glidelanes_sum_end: "当网格清空时就赢。"
 });
 I18n.markTextLoaded("zh");

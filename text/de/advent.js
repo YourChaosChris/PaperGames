@@ -22,5 +22,11 @@ Object.assign(STRINGS.de, {
     adv_history_doors_p1: "Kalender mit kleinen Türchen oder Fenstern zum Öffnen verbreiteten sich ab etwa 1920. Im Zweiten Weltkrieg wurde Papier bewirtschaftet, und der Druck solcher Kalender kam weitgehend zum Erliegen; nach 1945 kamen sie zurück, unter anderem vom Stuttgarter Verleger Richard Sellmer, dessen erster Kalender zur Adventszeit 1946 erschien.",
     adv_history_today_title: "Schokolade und Rätsel",
     adv_history_today_p1: "Mit Schokolade gefüllte Kalender sind seit den 1950er-Jahren bekannt. Heute gibt es auch Kalender mit einem Rätsel hinter jedem Türchen; dieser zeigt kleine Logikrätsel von PaperGames.",
+    advent_sum_goal: "Löse hinter jedem der 24 Türchen ein Rätsel.",
+    advent_sum_step1: "Ein Türchen öffnet sich an seinem Tag im Dezember.",
+    advent_sum_step2: "Das Türchen davor muss gelöst sein.",
+    advent_sum_step3: "Öffne es und löse das Rätsel.",
+    advent_pic_doors: "Gelöst, offen, geschlossen.",
+    advent_sum_end: "Ein Türchen ist geschafft, wenn sein Rätsel stimmt.",
 });
 I18n.markTextLoaded("de");

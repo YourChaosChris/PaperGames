@@ -25,6 +25,13 @@ Object.assign(STRINGS.es, {
     aw_history_slide_title: "Piezas que se deslizan",
     aw_history_slide_p1: "Los acertijos en los que las piezas se deslizan dentro de un marco son antiguos. El más conocido es el juego del 15: quince bloques numerados en una caja con sitio para dieciséis. Lo inventó Noyes Palmer Chapman, jefe de correos de Canastota, en el estado de Nueva York. Desde diciembre de 1879, el artesano de la madera de Boston Matthias Rice lo fabricó como «Gem Puzzle», y en 1880 causó furor en América y pronto en Europa. Sam Loyd afirmó más tarde haberlo inventado, pero no tuvo nada que ver.",
     aw_history_arrows_title: "Flechas que salen",
-    aw_history_arrows_p1: "En el acertijo de flechas cada pieza solo puede moverse en una dirección y sale del tablero en lugar de deslizarse de un lado a otro. Estos acertijos se han hecho populares en los últimos años en juegos para pantallas táctiles; no se conoce un inventor concreto. Los acertijos de aquí están hechos para PaperGames: construidos al revés, para que cada tablero pueda vaciarse."
+    aw_history_arrows_p1: "En el acertijo de flechas cada pieza solo puede moverse en una dirección y sale del tablero en lugar de deslizarse de un lado a otro. Estos acertijos se han hecho populares en los últimos años en juegos para pantallas táctiles; no se conoce un inventor concreto. Los acertijos de aquí están hechos para PaperGames: construidos al revés, para que cada tablero pueda vaciarse.",
+  glidelanes_sum_goal: "Saca todas las flechas de la rejilla.",
+  glidelanes_sum_step1: "Toca una flecha.",
+  glidelanes_sum_step2: "Desliza en la dirección de su punta si el camino está libre.",
+  glidelanes_sum_step3: "¿Bloqueado? Quita primero la flecha que estorba.",
+  glidelanes_pic_block: "La flecha de la derecha le corta el paso a la otra.",
+  glidelanes_pic_free: "Ahora el camino está libre.",
+  glidelanes_sum_end: "Ganado cuando la rejilla está vacía."
 });
 I18n.markTextLoaded("es");

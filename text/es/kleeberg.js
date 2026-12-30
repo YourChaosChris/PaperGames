@@ -23,6 +23,13 @@ Object.assign(STRINGS.es, {
     kb_history_old_title: "Tres en raya",
     kb_history_old_p1: "Los juegos en los que dos jugadores colocan fichas por turnos para formar una fila de tres se juegan desde hace muchísimo tiempo en muchos lugares, a menudo grabados en una tabla o dibujados en papel. No se sabe con certeza dónde ni cuándo empezaron.",
     kb_history_version_title: "Esta versión",
-    kb_history_version_p1: "Kleeberg es un invento propio. El tablero en pirámide, la regla de construir solo encima de dos casillas llenas, los corazones y tréboles y los textos son diseño nuestro. No es una copia de un juego existente."
+    kb_history_version_p1: "Kleeberg es un invento propio. El tablero en pirámide, la regla de construir solo encima de dos casillas llenas, los corazones y tréboles y los textos son diseño nuestro. No es una copia de un juego existente.",
+  kleeberg_sum_goal: "Pon tres de tus marcas en línea recta.",
+  kleeberg_sum_step1: "Pon una marca en una casilla libre.",
+  kleeberg_sum_step2: "Una casilla es libre si las dos de abajo están llenas.",
+  kleeberg_sum_step3: "La fila de abajo siempre es libre.",
+  kleeberg_pic_open: "Pequeños anillos muestran las casillas libres.",
+  kleeberg_sum_end: "Tres en línea, ganas. Una colina llena sin línea, empate.",
+  kleeberg_pic_win: "Tres corazones en una pendiente."
 });
 I18n.markTextLoaded("es");

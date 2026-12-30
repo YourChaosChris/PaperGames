@@ -22,6 +22,13 @@ Object.assign(STRINGS.es, {
     viererzug_history_modern_p1: "En el siglo XX el patrón se aplicó a un tablero muy pequeño: en 1945 apareció en Estados Unidos un juego comercial con cuatro fichas cada uno en un tablero de 5 x 5, en el que gana una línea o un cuadrado de cuatro. Más tarde, juegos de madera usaron la misma idea con reglas propias. El principio en sí, pocas fichas que se deslizan paso a paso hasta formar una figura, no pertenece a nadie.",
     viererzug_history_here_title: "Cuatro Pasos aquí",
     viererzug_history_here_p1: "PaperGames usa este viejo principio para un juego propio con nombre propio. El tablero es lo bastante pequeño para cualquier lector electrónico, la partida no necesita reloj y el ordenador juega en tres niveles.",
-    viererzug_history_here_p1_store: "PaperGames usa este viejo principio para un juego propio con nombre propio. El tablero es lo bastante pequeño, la partida no necesita reloj y el ordenador juega en tres niveles."
+    viererzug_history_here_p1_store: "PaperGames usa este viejo principio para un juego propio con nombre propio. El tablero es lo bastante pequeño, la partida no necesita reloj y el ordenador juega en tres niveles.",
+  viererzug_sum_goal: "Pon cuatro de tus piedras en línea o en cuadrado.",
+  viererzug_sum_step1: "Primero, los dos colocan cuatro piedras cada uno por turnos.",
+  viererzug_sum_step2: "Luego mueve una piedra un paso a una casilla libre.",
+  viererzug_sum_step3: "Los pasos en diagonal también cuentan. No saltar, no capturar.",
+  viererzug_pic_line: "Cuatro piedras negras en línea.",
+  viererzug_sum_end: "Una línea o un cuadrado gana al instante.",
+  viererzug_pic_square: "Cuatro en un cuadrado."
 });
 I18n.markTextLoaded("es");

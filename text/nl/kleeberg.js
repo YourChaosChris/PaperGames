@@ -23,6 +23,13 @@ Object.assign(STRINGS.nl, {
     kb_history_old_title: "Drie op een rij",
     kb_history_old_p1: "Spellen waarbij twee spelers om de beurt stenen neerzetten en een rij van drie proberen te maken, worden al heel lang op veel plaatsen gespeeld, vaak in een plank gekrast of op papier getekend. Waar en wanneer ze precies begonnen, is niet zeker.",
     kb_history_version_title: "Deze versie",
-    kb_history_version_p1: "Kleeberg is onze eigen uitvinding. Het piramidebord, de regel dat je alleen op twee gevulde vakjes mag bouwen, de harten en klavers en de teksten zijn ons eigen ontwerp. Het is geen kopie van een bestaand spel."
+    kb_history_version_p1: "Kleeberg is onze eigen uitvinding. Het piramidebord, de regel dat je alleen op twee gevulde vakjes mag bouwen, de harten en klavers en de teksten zijn ons eigen ontwerp. Het is geen kopie van een bestaand spel.",
+  kleeberg_sum_goal: "Zet drie van je tekens op een rij.",
+  kleeberg_sum_step1: "Zet een teken op een vrij veld.",
+  kleeberg_sum_step2: "Een veld is vrij als de twee velden eronder gevuld zijn.",
+  kleeberg_sum_step3: "De onderste rij is altijd vrij.",
+  kleeberg_pic_open: "Kleine ringen tonen de vrije velden.",
+  kleeberg_sum_end: "Drie op een rij wint. Een volle heuvel zonder rij is gelijkspel.",
+  kleeberg_pic_win: "Drie harten langs een helling."
 });
 I18n.markTextLoaded("nl");

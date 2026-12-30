@@ -22,5 +22,11 @@ Object.assign(STRINGS.ja, {
     adv_history_doors_p1: "開けられる小さな扉や窓のあるカレンダーは、1920年ごろから広まりました。第二次世界大戦中は紙が配給制となり、こうしたカレンダーの印刷はほぼ停止しました。1945年以降に再び作られるようになり、シュトゥットガルトの出版社Richard Sellmerもその一社で、最初のカレンダーは1946年向けに発売されました。",
     adv_history_today_title: "チョコレートとパズル",
     adv_history_today_p1: "チョコレート入りのカレンダーは1950年代から知られています。現在は、扉ごとにパズルがあるカレンダーもあります。このカレンダーにはPaperGamesの小さな論理パズルが入っています。",
+  advent_sum_goal: "24個の扉の裏にあるパズルを解きます。",
+  advent_sum_step1: "12月のその日に扉が開きます。",
+  advent_sum_step2: "その前の扉を解く必要があります。",
+  advent_sum_step3: "扉を開けてパズルを解きましょう。",
+  advent_pic_doors: "解決済み、オープン、クローズ。",
+  advent_sum_end: "パズルが正しく解けると扉は完了です。"
 });
 I18n.markTextLoaded("ja");

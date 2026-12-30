@@ -23,6 +23,13 @@ Object.assign(STRINGS.en, {
     kb_history_old_title: "Three in a row",
     kb_history_old_p1: "Games in which two players put down pieces in turn and try to make a row of three have been played in many places for a very long time, often scratched into a board or drawn on paper. Exactly where and when they began is not certain.",
     kb_history_version_title: "This version",
-    kb_history_version_p1: "Kleeberg is our own invention. The pyramid board, the rule that you may only build on top of two filled fields, the hearts and clovers, and the texts are our own design. It is not a copy of an existing game."
+    kb_history_version_p1: "Kleeberg is our own invention. The pyramid board, the rule that you may only build on top of two filled fields, the hearts and clovers, and the texts are our own design. It is not a copy of an existing game.",
+    kleeberg_sum_goal: "Get three of your marks in a straight line.",
+    kleeberg_sum_step1: "Put a mark on an open field.",
+    kleeberg_sum_step2: "A field is open when both fields below are filled.",
+    kleeberg_sum_step3: "The bottom row is always open.",
+    kleeberg_pic_open: "Small rings show the open fields.",
+    kleeberg_sum_end: "Three in a line wins. A full hill with none is a draw.",
+    kleeberg_pic_win: "Three hearts along a slope.",
 });
 I18n.markTextLoaded("en");

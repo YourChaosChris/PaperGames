@@ -25,6 +25,13 @@ Object.assign(STRINGS.de, {
     aw_history_slide_title: "Gleitende Teile",
     aw_history_slide_p1: "Rätsel, bei denen Teile in einem Rahmen gleiten, sind alt. Das bekannteste ist das 15er-Puzzle: fünfzehn nummerierte Steine in einem Kasten mit Platz für sechzehn. Erfunden hat es Noyes Palmer Chapman, Postmeister in Canastota im Staat New York. Ab Dezember 1879 stellte der Bostoner Holzhandwerker Matthias Rice es als „Gem Puzzle“ her, und 1880 wurde es in Amerika und bald auch in Europa große Mode. Sam Loyd behauptete später, er habe es erfunden, doch er hatte nichts damit zu tun.",
     aw_history_arrows_title: "Pfeile, die hinausgleiten",
-    aw_history_arrows_p1: "Beim Pfeilrätsel darf jedes Teil nur in eine Richtung ziehen, und es verlässt das Feld, statt hin und her zu gleiten. Solche Rätsel sind in den letzten Jahren in Spielen für Touchscreens beliebt geworden; einen einzelnen Erfinder kennt man nicht. Die Rätsel hier sind für PaperGames gemacht: rückwärts gebaut, sodass sich jedes Feld räumen lässt."
+    aw_history_arrows_p1: "Beim Pfeilrätsel darf jedes Teil nur in eine Richtung ziehen, und es verlässt das Feld, statt hin und her zu gleiten. Solche Rätsel sind in den letzten Jahren in Spielen für Touchscreens beliebt geworden; einen einzelnen Erfinder kennt man nicht. Die Rätsel hier sind für PaperGames gemacht: rückwärts gebaut, sodass sich jedes Feld räumen lässt.",
+    glidelanes_sum_goal: "Räume jeden Pfeil aus dem Feld.",
+    glidelanes_sum_step1: "Tippe einen Pfeil an.",
+    glidelanes_sum_step2: "Er gleitet dorthin, wohin die Spitze zeigt, wenn der Weg frei ist.",
+    glidelanes_sum_step3: "Steht einer im Weg, nimm zuerst den heraus.",
+    glidelanes_pic_block: "Der rechte Pfeil steht dem anderen im Weg.",
+    glidelanes_pic_free: "Jetzt ist der Weg frei.",
+    glidelanes_sum_end: "Gelöst, wenn das Feld leer ist.",
 });
 I18n.markTextLoaded("de");

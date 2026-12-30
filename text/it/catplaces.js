@@ -21,6 +21,13 @@ Object.assign(STRINGS.it, {
     kz_history_genre_title: "Un rompicapo del 2003",
     kz_history_genre_p1: "Tra gli appassionati questo tipo di rompicapo si chiama «Star Battle». Il creatore olandese di rompicapi Hans Eendebak lo ideò per il campionato mondiale di rompicapi del 2003 nei Paesi Bassi. Da allora compare con molti nomi su riviste, giornali e app, spesso con due stelle per riga, colonna e regione su un campo più grande.",
     kz_history_cats_title: "Perché i gatti?",
-    kz_history_cats_p1: "Posti dei gatti usa la forma più semplice, con uno per riga, colonna e stanza. Al posto delle stelle ci sono gatti addormentati: ognuno vuole un posto tutto suo e non vuole toccare i vicini. I disegni sono stati creati per questo gioco."
+    kz_history_cats_p1: "Posti dei gatti usa la forma più semplice, con uno per riga, colonna e stanza. Al posto delle stelle ci sono gatti addormentati: ognuno vuole un posto tutto suo e non vuole toccare i vicini. I disegni sono stati creati per questo gioco.",
+  catplaces_sum_goal: "Metti un gatto in ogni riga, colonna e stanza.",
+  catplaces_sum_step1: "Tocca un campo una volta per un gatto.",
+  catplaces_sum_step2: "Tocca ancora per un punto, una nota che non va lì il gatto.",
+  catplaces_sum_step3: "I gatti non si toccano mai, nemmeno in diagonale.",
+  catplaces_pic_start: "Le linee spesse mostrano le stanze.",
+  catplaces_sum_end: "Vinto quando tutti i gatti sono posizionati bene.",
+  catplaces_pic_done: "Un gatto per riga, colonna e stanza."
 });
 I18n.markTextLoaded("it");
