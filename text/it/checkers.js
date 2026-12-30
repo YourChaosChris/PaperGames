@@ -51,6 +51,14 @@ Object.assign(STRINGS.it, {
     checkers_history_spread_p2: "Campionati nazionali e mondiali si tengono dall'Ottocento, e il gioco competitivo organizzato in Gran Bretagna, negli Stati Uniti e altrove ha prodotto generazioni di giocatori celebri e aperture studiate a fondo.",
     checkers_history_modern_title: "Un gioco risolto",
     checkers_history_modern_p1: "La dama occupa un posto unico nella teoria dei giochi: nel 2007, dopo quasi due decenni di calcoli, il programma Chinook di Jonathan Schaeffer dimostrò che la dama è patta con gioco perfetto da entrambe le parti - il gioco più complesso risolto in modo così completo fino a quel momento.",
-    checkers_history_modern_p2: "Questo non rende la dama meno divertente da giocare - come un finale di scacchi risolto, conoscere il risultato teorico non cambia nulla riguardo all'abilità necessaria per condurre una vera partita sul tavoliere."
+    checkers_history_modern_p2: "Questo non rende la dama meno divertente da giocare - come un finale di scacchi risolto, conoscere il risultato teorico non cambia nulla riguardo all'abilità necessaria per condurre una vera partita sul tavoliere.",
+  checkers_sum_goal: "Prendi tutti i pezzi dell'altro, o lascialo senza mosse.",
+  checkers_sum_step1: "Nero inizia. Spostati di una casella in avanti in diagonale.",
+  checkers_sum_step2: "Salta in diagonale sopra un nemico su una casella vuota dietro di esso.",
+  checkers_sum_step3: "Se puoi saltare, devi. Salta se puoi.",
+  checkers_pic_step: "Un passo semplice in avanti.",
+  checkers_pic_jump: "Il pezzo saltato viene rimosso.",
+  checkers_sum_end: "Un pezzo sull'ultima fila diventa re. Si muove anche in diagonale all'indietro.",
+  checkers_pic_king: "Il re ottiene un anello."
 });
 I18n.markTextLoaded("it");

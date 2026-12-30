@@ -24,6 +24,14 @@ Object.assign(STRINGS.pl, {
     wallmaze_history_names_title: "Dlaczego inna nazwa",
     wallmaze_history_names_p1: "Ta sama zasada gry jest też sprzedawana pod nazwą Quoridor, zarejestrowanym znakiem towarowym firmy Gigamic. PaperGames nie ma żadnego związku z Gigamic ani z tą grą i dlatego używa własnej nazwy Labirynt Murów.",
     wallmaze_history_version_title: "Ta wersja",
-    wallmaze_history_version_p1: "PaperGames gra na planszy 9x9, z dziesięcioma ścianami na gracza. Stawianie ściany to swój własny, niewielki tryb: dotknij \"Postaw ścianę\", dotknij dowolnego miejsca na planszy, by zobaczyć podgląd najbliższej legalnej ściany w tym miejscu, i potwierdź - celowo wybaczający cel na ekranie dotykowym, zamiast konieczności trafienia w dokładny punkt."
+    wallmaze_history_version_p1: "PaperGames gra na planszy 9x9, z dziesięcioma ścianami na gracza. Stawianie ściany to swój własny, niewielki tryb: dotknij \"Postaw ścianę\", dotknij dowolnego miejsca na planszy, by zobaczyć podgląd najbliższej legalnej ściany w tym miejscu, i potwierdź - celowo wybaczający cel na ekranie dotykowym, zamiast konieczności trafienia w dokładny punkt.",
+  wallmaze_sum_goal: "Dotrzyj pierwszy na drugą stronę planszy.",
+  wallmaze_sum_step1: "Przesuń swój pionek o jedno pole: w górę, w dół, w lewo lub w prawo.",
+  wallmaze_sum_step2: "Lub umieść jedną ze swoich 10 ścian.",
+  wallmaze_sum_step3: "Ściana nigdy nie może całkowicie zablokować drogi.",
+  wallmaze_pic_start: "Oba pionki zaczynają na środku swoich krawędzi.",
+  wallmaze_pic_wall: "Ściana ma długość dwóch pól.",
+  wallmaze_pic_jump: "Pionki obok siebie: możesz przeskoczyć.",
+  wallmaze_sum_end: "Pierwszy pionek w ostatnim rzędzie wygrywa."
 });
 I18n.markTextLoaded("pl");

@@ -38,6 +38,13 @@ Object.assign(STRINGS.it, {
     mancala_history_spread_p2: "Questa varietà è parte del motivo per cui i giochi di mancala restano profondamente radicati nella cultura quotidiana di gran parte dell'Africa e dell'Asia, spesso giocati in modo informale nei mercati e nei cortili con nient'altro che un tavoliere graffiato nel terreno e una manciata di semi o sassolini.",
     mancala_history_modern_title: "Kalaha: un regolamento standardizzato",
     mancala_history_modern_p1: "Il regolamento specifico usato da PaperGames - due file di sei buche, un deposito a ciascuna estremità, cattura in una buca vuota, e un turno extra per l'atterraggio nel proprio deposito - è il Kalaha, una variante del mancala che fu registrata come marchio e resa popolare come gioco da tavolo prodotto in serie negli Stati Uniti a metà del Novecento.",
-    mancala_history_modern_p2: "Le regole chiare e precisamente definite del Kalaha lo resero fin da subito adatto ai computer, ed è oggi uno dei regolamenti di mancala più comuni nei giochi e nelle app digitali in tutto il mondo, compresa questa."
+    mancala_history_modern_p2: "Le regole chiare e precisamente definite del Kalaha lo resero fin da subito adatto ai computer, ed è oggi uno dei regolamenti di mancala più comuni nei giochi e nelle app digitali in tutto il mondo, compresa questa.",
+  mancala_sum_goal: "Raccogli il maggior numero di semi nel tuo deposito.",
+  mancala_sum_step1: "Prendi una delle tue buche.",
+  mancala_sum_step2: "Deposita i suoi semi uno per uno nelle buche successive. Salta l'altro deposito.",
+  mancala_sum_step3: "Ultimo seme nel tuo deposito: gioca di nuovo.",
+  mancala_pic_sow: "Terza buca: quattro semi vanno a destra, l'ultimo nel tuo deposito.",
+  mancala_pic_take: "Ultimo seme nella tua buca vuota: prendi quello e i semi di fronte.",
+  mancala_sum_end: "Il gioco finisce quando le buche di un lato sono vuote. Più semi vince."
 });
 I18n.markTextLoaded("it");

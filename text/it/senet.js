@@ -27,6 +27,14 @@ Object.assign(STRINGS.it, {
     senet_history_spread_p2: "La raffigurazione più famosa è un dipinto murale nella tomba della regina Nefertari (XIII secolo a.C.), che la mostra mentre gioca a Senet da sola - una scena intesa come un modo per assicurarsi un passaggio sicuro nell'aldilà, più che un semplice svago.",
     senet_history_modern_title: "Un tavoliere senza regolamento",
     senet_history_modern_p1: "Non è mai stato ritrovato alcun testo antico che descriva le regole esatte del Senet. Tutto ciò che si gioca oggi, compresa la versione di PaperGames, è una ricostruzione moderna assemblata a partire dalle disposizioni dei tavolieri, dal numero di pedine ritrovate nelle sepolture, e da tavolieri greco-romani successivi che mostrano giochi affini con regole documentate.",
-    senet_history_modern_p2: "La ricostruzione del 1978 dell'egittologo Timothy Kendall è uno dei punti di partenza più usati per questi regolamenti moderni, anche se - a differenza di un gioco risolto come Forza 4 - non c'è modo di sapere quanto ciascuno di essi corrisponda davvero al modo in cui si giocava a Senet tremila anni fa."
+    senet_history_modern_p2: "La ricostruzione del 1978 dell'egittologo Timothy Kendall è uno dei punti di partenza più usati per questi regolamenti moderni, anche se - a differenza di un gioco risolto come Forza 4 - non c'è modo di sapere quanto ciascuno di essi corrisponda davvero al modo in cui si giocava a Senet tremila anni fa.",
+  senet_sum_goal: "Fai uscire per primo tutti i tuoi 5 pezzi dalla pista.",
+  senet_sum_step1: "Lancia quattro bastoncini. Conta i lati segnati; nessuno conta 6.",
+  senet_sum_step2: "Sposta un pezzo di quelle caselle.",
+  senet_sum_step3: "Un nemico solo può essere colpito. Due insieme sono al sicuro.",
+  senet_pic_track: "La pista serpeggia in tre file. 15 e 26 sono speciali.",
+  senet_pic_sticks: "Tre lati segnati sono 3. Nessuno è 6.",
+  senet_pic_hit: "Il pezzo bianco scambia indietro da dove è venuto il nero.",
+  senet_sum_end: "Hai bisogno del numero esatto per uscire. Tutti e 5 fuori vincono."
 });
 I18n.markTextLoaded("it");

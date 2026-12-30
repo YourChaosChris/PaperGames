@@ -28,6 +28,13 @@ Object.assign(STRINGS.zh, {
     reversi_history_modern_p1: "事实证明，黑白棋是计算机博弈研究一个格外理想的课题：它的规则十分简单，但可能出现的局面数量极其庞大，长期以来令简单粗暴的策略难以奏效。",
     reversi_history_modern_p2: "1997 年 8 月，迈克尔·布罗（Michael Buro）编写的程序 Logistello 以 6 比 0 击败了卫冕人类世界冠军村上健（Takeshi Murakami）——这一里程碑式的结果，与国际象棋“深蓝”的胜利发生在同一年。此后黑白棋引擎的棋力持续增强，如今这款游戏在相当广泛的局面范围内，已被视为已解或近乎已解。",
     reversi_history_names_title: "为什么叫黑白棋",
-    reversi_history_names_p1: "黑白棋（Reversi）本身诞生于 19 世纪，属于公有领域。Othello 是注册商标。PaperGames 与该商标的所有者没有任何关联，因此使用更古老的名称 Reversi（黑白棋）。"
+    reversi_history_names_p1: "黑白棋（Reversi）本身诞生于 19 世纪，属于公有领域。Othello 是注册商标。PaperGames 与该商标的所有者没有任何关联，因此使用更古老的名称 Reversi（黑白棋）。",
+  reversi_sum_goal: "结束时拥有比对方更多的棋子。",
+  reversi_sum_step1: "黑棋开始。",
+  reversi_sum_step2: "放置一个棋子，使敌方棋子位于它和你的另一个棋子之间。",
+  reversi_sum_step3: "那些棋子变成你的颜色。无处可下就跳过。",
+  reversi_pic_start: "开始：每人两个棋子。",
+  reversi_pic_flip: "黑棋在右边下：两个白棋变黑。",
+  reversi_sum_end: "游戏在没有人能走时结束。棋子多者胜。"
 });
 I18n.markTextLoaded("zh");

@@ -28,6 +28,14 @@ Object.assign(STRINGS.en, {
     ur_history_spread_p2: "It took until the 1980s for British Museum curator Irving Finkel to translate that tablet and, together with the shape of the boards, reconstruct a playable ruleset from it - the basis of the rules used in this app, more than 4,400 years after the game was first buried.",
     ur_history_modern_title: "A Surprise 21st-Century Revival",
     ur_history_modern_p1: "The Royal Game of Ur remained a niche curiosity among historians until it found a large new audience in 2017, when Irving Finkel played it against popular YouTuber Tom Scott in a British Museum video that has since been watched very widely.",
-    ur_history_modern_p2: "That video sparked a small renaissance: dedicated fan sites, tournaments, and digital versions (including this one) now let anyone play a game roughly as old as the pyramids of Giza."
+    ur_history_modern_p2: "That video sparked a small renaissance: dedicated fan sites, tournaments, and digital versions (including this one) now let anyone play a game roughly as old as the pyramids of Giza.",
+    ur_sum_goal: "Bring all your 7 pieces home first.",
+    ur_sum_step1: "Throw four dice: the marked tips count, 0 to 4.",
+    ur_sum_step2: "Move one piece that many squares. With 0 your turn is over.",
+    ur_sum_step3: "Land on an enemy in the middle row: it goes back to the start.",
+    ur_pic_track: "Your own way. On a star you are safe and throw again.",
+    ur_pic_dice: "Two marked tips: you move 2.",
+    ur_pic_hit: "The white piece goes back to its start.",
+    ur_sum_end: "You need the exact number to leave. All 7 home wins.",
 });
 I18n.markTextLoaded("en");

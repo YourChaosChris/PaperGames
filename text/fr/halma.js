@@ -22,6 +22,13 @@ Object.assign(STRINGS.fr, {
     halma_history_legacy_p1: "Le Halma est généralement cité comme l'ancêtre direct des Dames chinoises, un jeu plus tardif qui a remplacé le plateau carré et la disposition rectangulaire pour quatre joueurs du Halma par un plateau en étoile à six branches - malgré son nom, les Dames chinoises n'ont aucun lien particulier avec la Chine et n'y ont pas été inventées.",
     halma_history_legacy_p2: "Le jeu original prend en charge deux ou quatre joueurs et se pratique traditionnellement sur un plateau de 16x16, avec des camps de 19 pièces chacun à deux joueurs et de 13 à quatre ; il existe aussi des variantes plus petites et plus rapides pour deux joueurs.",
     halma_history_version_title: "Cette version",
-    halma_history_version_p1: "PaperGames joue une variante à deux joueurs plus petite : un plateau de 10x10 avec dix pièces et un camp triangulaire de quatre rangées par côté, conservant les mêmes règles de déplacement et de sauts enchaînés tout en rendant les parties nettement plus courtes que l'original en 16x16."
+    halma_history_version_p1: "PaperGames joue une variante à deux joueurs plus petite : un plateau de 10x10 avec dix pièces et un camp triangulaire de quatre rangées par côté, conservant les mêmes règles de déplacement et de sauts enchaînés tout en rendant les parties nettement plus courtes que l'original en 16x16.",
+  halma_sum_goal: "Amène toutes tes pièces dans le coin opposé.",
+  halma_sum_step1: "Déplace une pièce d'une case dans l'une des 8 directions.",
+  halma_sum_step2: "Ou saute par-dessus une pièce adjacente sur la case vide derrière elle.",
+  halma_sum_step3: "Plusieurs sauts dans un tour sont permis. Rien n'est pris.",
+  halma_pic_start: "Chaque côté commence dans son coin.",
+  halma_pic_jump: "Deux sauts dans un tour.",
+  halma_sum_end: "Le premier avec toutes ses dix pièces de l'autre côté gagne."
 });
 I18n.markTextLoaded("fr");

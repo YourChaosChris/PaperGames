@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_sternhalma_desc">Race all ten of your marbles across the star-shaped board into the point opposite yours. Local 2-player or vs. the built-in engine.</p>
       <p data-i18n="sternhalma_rules_intro">A quick reference for how PaperGames plays Chinese Checkers - useful if you're rusty, or learning.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="sternhalma_sum_goal">Bring all your marbles into the opposite point of the star.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="sternhalma_sum_step1">Move a marble one hole to a neighbour.</li>
+          <li data-i18n="sternhalma_sum_step2">Or jump over a neighbouring marble into the empty hole behind it.</li>
+          <li data-i18n="sternhalma_sum_step3">Several jumps in one turn are allowed. Nothing is taken.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="sternhalma-start"></div>
+          <figcaption data-i18n="sternhalma_pic_start">The start on the star.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="sternhalma-jump"></div>
+          <figcaption data-i18n="sternhalma_pic_jump">The black marble jumps over the white one.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="sternhalma_sum_end">The first with all ten marbles across wins.</p>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="sternhalma_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt><span class="sternhalma-icon-piece sternhalma-icon-piece-p1" aria-hidden="true"></span> <span data-i18n="sternhalma_term_setup">The setup</span></dt>
@@ -118,5 +140,8 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="sternhalma-core.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/sternhalma.js"></script>
 </body>
 </html>

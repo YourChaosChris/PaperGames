@@ -22,6 +22,13 @@ Object.assign(STRINGS.pl, {
     halma_history_legacy_p1: "Halmę zwykle uznaje się za bezpośredniego przodka warcabów chińskich, późniejszej gry, która zamieniła kwadratową planszę Halmy i prostokątny układ obsługujący 4 graczy na planszę w kształcie sześcioramiennej gwiazdy - mimo nazwy, warcaby chińskie nie mają żadnego szczególnego związku z Chinami i nie zostały tam wynalezione.",
     halma_history_legacy_p2: "Oryginalna gra obsługuje dwóch lub czterech graczy i tradycyjnie rozgrywa się ją na planszy 16x16, z obozami po 19 pionków przy dwóch graczach i po 13 przy czterech; istnieją też mniejsze i szybsze warianty dla dwóch graczy.",
     halma_history_version_title: "Ta wersja",
-    halma_history_version_p1: "PaperGames rozgrywa mniejszy wariant dla dwóch graczy: planszę 10x10 z dziesięcioma pionkami i czterorzędowym trójkątnym obozem na stronę, zachowując te same zasady ruchu i łańcuchowych skoków, przy czym partie są zauważalnie krótsze niż w pełnym oryginale 16x16."
+    halma_history_version_p1: "PaperGames rozgrywa mniejszy wariant dla dwóch graczy: planszę 10x10 z dziesięcioma pionkami i czterorzędowym trójkątnym obozem na stronę, zachowując te same zasady ruchu i łańcuchowych skoków, przy czym partie są zauważalnie krótsze niż w pełnym oryginale 16x16.",
+  halma_sum_goal: "Wprowadź wszystkie swoje bierki do przeciwległego narożnika.",
+  halma_sum_step1: "Przesuń jedną bierkę o jedno pole w jednym z 8 kierunków.",
+  halma_sum_step2: "Lub przeskocz nad sąsiednią bierką na wolne pole za nią.",
+  halma_sum_step3: "Dozwolonych jest kilka skoków w jednej turze. Nic nie jest zbijane.",
+  halma_pic_start: "Każda strona zaczyna w swoim narożniku.",
+  halma_pic_jump: "Dwa skoki w jednej turze.",
+  halma_sum_end: "Wygrywa ten, kto pierwszy przeprowadzi wszystkie dziesięć bierek."
 });
 I18n.markTextLoaded("pl");

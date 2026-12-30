@@ -27,6 +27,14 @@ Object.assign(STRINGS.nl, {
     senet_history_spread_p2: "De beroemdste afbeelding is een muurschildering uit het graf van koningin Nefertari (13e eeuw v.Chr.), die haar alleen Senet spelend toont - een scène die wordt begrepen als het verzekeren van een veilige doortocht door het hiernamaals, niet als eenvoudig tijdverdrijf.",
     senet_history_modern_title: "Een Bord Zonder Regelboek",
     senet_history_modern_p1: "Er is nooit een oude tekst gevonden die de exacte regels van Senet beschrijft. Alles wat vandaag gespeeld wordt, inclusief de versie van PaperGames, is een moderne reconstructie, samengesteld uit bordindelingen, het aantal in graven gevonden stukken, en latere Grieks-Romeinse borden die verwante spellen met overgeleverde regels tonen.",
-    senet_history_modern_p2: "De reconstructie van Egyptoloog Timothy Kendall uit 1978 is een van de meest gebruikte uitgangspunten voor deze moderne regelwerken - al valt er, anders dan bij een opgelost spel zoals Connect Four, niet vast te stellen hoe dicht een van deze reconstructies aansluit bij hoe Senet drieduizend jaar geleden daadwerkelijk werd gespeeld."
+    senet_history_modern_p2: "De reconstructie van Egyptoloog Timothy Kendall uit 1978 is een van de meest gebruikte uitgangspunten voor deze moderne regelwerken - al valt er, anders dan bij een opgelost spel zoals Connect Four, niet vast te stellen hoe dicht een van deze reconstructies aansluit bij hoe Senet drieduizend jaar geleden daadwerkelijk werd gespeeld.",
+  senet_sum_goal: "Breng al je 5 stukken als eerste van het spoor.",
+  senet_sum_step1: "Gooi vier stokjes. Tel de gemarkeerde zijkanten; geen telt 6.",
+  senet_sum_step2: "Beweeg één stuk dat aantal vakken.",
+  senet_sum_step3: "Een eenzame vijand kan worden geraakt. Samen zijn twee veilig.",
+  senet_pic_track: "Het spoor kronkelt in drie rijen. 15 en 26 zijn speciaal.",
+  senet_pic_sticks: "Drie gemarkeerde zijkanten zijn 3. Geen is 6.",
+  senet_pic_hit: "Het witte stuk wisselt terug naar waar zwart vandaan kwam.",
+  senet_sum_end: "Je hebt het exacte nummer nodig om te vertrekken. Alle 5 eraf wint."
 });
 I18n.markTextLoaded("nl");

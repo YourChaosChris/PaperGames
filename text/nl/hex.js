@@ -26,6 +26,13 @@ Object.assign(STRINGS.nl, {
     hex_history_math_p1: "Hex is een geliefd onderwerp in speltheorie en topologie vanwege een helder, bewijsbaar feit: het spel kan nooit op remise eindigen - een gevolg van dezelfde wiskunde die ten grondslag ligt aan de dekpuntstelling van Brouwer - wat tegelijk via een strategie-stelen-argument bewijst dat de eerste speler een winnende strategie moet hebben, ook al weet niemand hoe die strategie er voor grotere borden precies uitziet.",
     hex_history_math_p2: "Hex volledig oplossen wordt dramatisch moeilijker naarmate het bord groeit: computerzoektochten hebben alle borden tot en met 9x9 volledig opgelost en op 10x10 pas enkele openingen, maar de standaard toernooigrootte 11x11 en groter blijven onopgelost, waardoor Hex een blijvend doelwit is voor zowel spel-AI-onderzoek als combinatorische speltheorie.",
     hex_history_version_title: "Deze Versie",
-    hex_history_version_p1: "PaperGames speelt op een 9x9-bord, een formaat dat partijen aangenaam korter houdt terwijl het zowel de verbindings- als de blokkeerstrategie nog echt ruimte geeft. In de instellingen kun je ook een bord van 11 × 11 kiezen."
+    hex_history_version_p1: "PaperGames speelt op een 9x9-bord, een formaat dat partijen aangenaam korter houdt terwijl het zowel de verbindings- als de blokkeerstrategie nog echt ruimte geeft. In de instellingen kun je ook een bord van 11 × 11 kiezen.",
+  hex_sum_goal: "Verbind je twee randen met een ononderbroken keten.",
+  hex_sum_step1: "Zwart verbindt boven en onder, Wit links en rechts.",
+  hex_sum_step2: "Plaats een steen op elk leeg zeshoek.",
+  hex_sum_step3: "Stenen bewegen nooit. Wit mag zijkanten wisselen na de eerste steen.",
+  hex_pic_stone: "Dikke randen behoren tot Zwart, dubbele lijnen tot Wit.",
+  hex_sum_end: "De eerste complete keten wint. Gelijkspel bestaat niet.",
+  hex_pic_win: "Zwart heeft boven en onder verbonden."
 });
 I18n.markTextLoaded("nl");

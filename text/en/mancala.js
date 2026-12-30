@@ -38,6 +38,13 @@ Object.assign(STRINGS.en, {
     mancala_history_spread_p2: "That variety is part of why mancala games remain deeply embedded in everyday culture across much of Africa and Asia, often played casually in markets and courtyards with nothing more than a board scratched into the ground and a handful of seeds or pebbles.",
     mancala_history_modern_title: "Kalaha: A Standardized Ruleset",
     mancala_history_modern_p1: "The specific ruleset PaperGames uses - two rows of six pits, a store at each end, capture into an empty pit, and an extra turn for landing in your own store - is Kalaha, a mancala variant that was trademarked and popularized as a mass-produced board game in the mid-20th century United States.",
-    mancala_history_modern_p2: "Kalaha's clean, precisely defined rules made it a natural fit for computers early on, and it's now one of the most common mancala rulesets found in digital games and apps worldwide, including this one."
+    mancala_history_modern_p2: "Kalaha's clean, precisely defined rules made it a natural fit for computers early on, and it's now one of the most common mancala rulesets found in digital games and apps worldwide, including this one.",
+    mancala_sum_goal: "Collect the most seeds in your store.",
+    mancala_sum_step1: "Pick one of your pits.",
+    mancala_sum_step2: "Drop its seeds one by one into the next pits. Skip the other store.",
+    mancala_sum_step3: "Last seed in your store: go again.",
+    mancala_pic_sow: "Third pit: four seeds go to the right, the last into your store.",
+    mancala_pic_take: "Last seed in your empty pit: you take it and the seeds opposite.",
+    mancala_sum_end: "The game ends when one side's pits are empty. More seeds wins.",
 });
 I18n.markTextLoaded("en");

@@ -51,6 +51,14 @@ Object.assign(STRINGS.zh, {
     checkers_history_spread_p2: "自 19 世纪起，各国及世界级的锦标赛陆续举办，英国、美国等地有组织的竞技对局，造就了一代又一代备受推崇的高手，也留下了许多被深入研究的开局。",
     checkers_history_modern_title: "一款被彻底破解的游戏",
     checkers_history_modern_p1: "西洋跳棋在博弈论中占有独特地位：2007 年，经过近二十年的计算，乔纳森·谢弗（Jonathan Schaeffer）编写的程序 Chinook 证明了在双方都下出最佳着法的情况下，西洋跳棋必和——这是当时被如此彻底破解过的最复杂的游戏。",
-    checkers_history_modern_p2: "这丝毫没有让西洋跳棋变得不再有趣——就像国际象棋中一个已被破解的残局一样，知道理论上的结果，并不会改变真实对局时所需要的实战技巧。"
+    checkers_history_modern_p2: "这丝毫没有让西洋跳棋变得不再有趣——就像国际象棋中一个已被破解的残局一样，知道理论上的结果，并不会改变真实对局时所需要的实战技巧。",
+  checkers_sum_goal: "拿走对方所有棋子，或让对方无路可走。",
+  checkers_sum_step1: "黑棋开始。向前斜走一格。",
+  checkers_sum_step2: "斜跳过一个敌方棋子，落在它后面的空位。",
+  checkers_sum_step3: "如果可以跳，必须跳。能跳就跳。",
+  checkers_pic_step: "向前走一步。",
+  checkers_pic_jump: "被跳过的棋子被移除。",
+  checkers_sum_end: "棋子走到最后一排变成王。王也可以斜向后跳。",
+  checkers_pic_king: "王得到一个圆环。"
 });
 I18n.markTextLoaded("zh");

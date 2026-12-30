@@ -22,6 +22,13 @@ Object.assign(STRINGS.en, {
     sternhalma_history_legacy_p1: "Chinese Checkers caught on quickly and remains popular worldwide to this day. Its full form supports two, three, four, or six players at once, each starting in their own point of the star - a sociable variant that's especially popular as a family game, with a wider choice of player counts than its ancestor Halma, which is usually played by two or four.",
     sternhalma_history_legacy_p2: "The name has stuck in English-speaking countries ever since, even though it's widely acknowledged to be a marketing invention rather than a description of the game's actual origin.",
     sternhalma_history_version_title: "This Version",
-    sternhalma_history_version_p1: "PaperGames plays the standard two-player game on the full 121-hole star board: ten marbles per side start in one point and race to fill the point directly opposite - the same movement and chained-hop rules as the full multiplayer game, just for two."
+    sternhalma_history_version_p1: "PaperGames plays the standard two-player game on the full 121-hole star board: ten marbles per side start in one point and race to fill the point directly opposite - the same movement and chained-hop rules as the full multiplayer game, just for two.",
+    sternhalma_sum_goal: "Bring all your marbles into the opposite point of the star.",
+    sternhalma_sum_step1: "Move a marble one hole to a neighbour.",
+    sternhalma_sum_step2: "Or jump over a neighbouring marble into the empty hole behind it.",
+    sternhalma_sum_step3: "Several jumps in one turn are allowed. Nothing is taken.",
+    sternhalma_pic_start: "The start on the star.",
+    sternhalma_pic_jump: "The black marble jumps over the white one.",
+    sternhalma_sum_end: "The first with all ten marbles across wins.",
 });
 I18n.markTextLoaded("en");

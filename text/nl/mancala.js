@@ -38,6 +38,13 @@ Object.assign(STRINGS.nl, {
     mancala_history_spread_p2: "Die verscheidenheid is mede de reden waarom mancalaspellen zo diep verankerd zijn gebleven in het dagelijks leven van grote delen van Afrika en Azië, vaak informeel gespeeld op markten en binnenplaatsen met niet meer dan een in de grond gekrast bord en een handvol zaadjes of kiezelstenen.",
     mancala_history_modern_title: "Kalaha: Een Gestandaardiseerd Regelwerk",
     mancala_history_modern_p1: "Het specifieke regelwerk dat PaperGames gebruikt - twee rijen van zes kuilen, aan elk uiteinde een kalaha, slaan in een lege kuil, en een extra beurt bij landen in je eigen kalaha - is Kalaha, een mancalavariant die halverwege de 20e eeuw in de Verenigde Staten als merk werd vastgelegd en populair werd gemaakt als massaproduceerbaar bordspel.",
-    mancala_history_modern_p2: "De heldere, precies gedefinieerde regels van Kalaha maakten het al vroeg een natuurlijke kandidaat voor computers, en het is nu een van de meest gebruikte mancala-regelwerken in digitale spellen en apps wereldwijd, ook in deze."
+    mancala_history_modern_p2: "De heldere, precies gedefinieerde regels van Kalaha maakten het al vroeg een natuurlijke kandidaat voor computers, en het is nu een van de meest gebruikte mancala-regelwerken in digitale spellen en apps wereldwijd, ook in deze.",
+  mancala_sum_goal: "Verzamel de meeste zaadjes in je kalaha.",
+  mancala_sum_step1: "Kies een van je kuilen.",
+  mancala_sum_step2: "Leg de zaadjes één voor één in de volgende kuilen. Sla de andere kalaha over.",
+  mancala_sum_step3: "Laatste zaadje in je kalaha: je mag nog een keer.",
+  mancala_pic_sow: "Derde kuil: vier zaadjes gaan naar rechts, het laatste in je kalaha.",
+  mancala_pic_take: "Laatste zaadje in je lege kuil: je pakt het en de zaadjes ertegenover.",
+  mancala_sum_end: "Het spel eindigt als de kuilen van één kant leeg zijn. De meeste zaadjes winnen."
 });
 I18n.markTextLoaded("nl");

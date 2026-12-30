@@ -22,6 +22,13 @@ Object.assign(STRINGS.fr, {
     sternhalma_history_legacy_p1: "Les Dames chinoises se sont rapidement imposées et restent populaires dans le monde entier aujourd'hui. Sous sa forme complète, le jeu prend en charge deux, trois, quatre ou six joueurs à la fois, chacun démarrant dans sa propre pointe de l'étoile - une variante conviviale particulièrement appréciée comme jeu familial, qui admet plus de nombres de joueurs que son ancêtre le Halma, joué le plus souvent à deux ou à quatre.",
     sternhalma_history_legacy_p2: "Le nom est resté dans les pays anglophones depuis lors, même s'il est reconnu qu'il s'agit d'une invention marketing plutôt que d'une description de l'origine réelle du jeu.",
     sternhalma_history_version_title: "Cette version",
-    sternhalma_history_version_p1: "PaperGames joue la partie classique à deux joueurs sur le plateau complet de 121 trous : dix billes par côté partent d'une pointe et s'affrontent pour remplir la pointe exactement opposée - les mêmes règles de déplacement et de sauts enchaînés que le jeu multijoueur complet, mais à deux."
+    sternhalma_history_version_p1: "PaperGames joue la partie classique à deux joueurs sur le plateau complet de 121 trous : dix billes par côté partent d'une pointe et s'affrontent pour remplir la pointe exactement opposée - les mêmes règles de déplacement et de sauts enchaînés que le jeu multijoueur complet, mais à deux.",
+  sternhalma_sum_goal: "Amène toutes tes billes dans le point opposé de l'étoile.",
+  sternhalma_sum_step1: "Déplace une bille d'un trou à un voisin.",
+  sternhalma_sum_step2: "Ou saute par-dessus une bille adjacente dans le trou vide derrière elle.",
+  sternhalma_sum_step3: "Plusieurs sauts dans un tour sont permis. Rien n'est pris.",
+  sternhalma_pic_start: "Le début sur l'étoile.",
+  sternhalma_pic_jump: "La bille noire saute par-dessus la blanche.",
+  sternhalma_sum_end: "Le premier avec toutes ses dix billes de l'autre côté gagne."
 });
 I18n.markTextLoaded("fr");

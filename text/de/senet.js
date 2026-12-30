@@ -27,6 +27,14 @@ Object.assign(STRINGS.de, {
     senet_history_spread_p2: "Die berühmteste Darstellung ist ein Wandgemälde aus dem Grab von Königin Nefertari (13. Jahrhundert v. Chr.), das sie allein Senet spielend zeigt – eine Szene, die als Sicherung einer sicheren Reise durchs Jenseits verstanden wird, nicht als bloßer Zeitvertreib.",
     senet_history_modern_title: "Ein Brett ohne Regelbuch",
     senet_history_modern_p1: "Kein antiker Text, der die genauen Regeln von Senet beschreibt, wurde je gefunden. Alles, was heute gespielt wird, einschließlich der Version von PaperGames, ist eine moderne Rekonstruktion, zusammengesetzt aus Brettlayouts, der Anzahl der in Gräbern gefundenen Spielsteine und späteren griechisch-römischen Brettern, die verwandte Spiele mit überlieferten Regeln zeigen.",
-    senet_history_modern_p2: "Die Rekonstruktion des Ägyptologen Timothy Kendall von 1978 ist einer der meistgenutzten Ausgangspunkte für diese modernen Regelwerke – anders als bei einem gelösten Spiel wie Connect Four lässt sich jedoch nicht feststellen, wie genau eines von ihnen dem entspricht, wie Senet vor dreitausend Jahren tatsächlich gespielt wurde."
+    senet_history_modern_p2: "Die Rekonstruktion des Ägyptologen Timothy Kendall von 1978 ist einer der meistgenutzten Ausgangspunkte für diese modernen Regelwerke – anders als bei einem gelösten Spiel wie Connect Four lässt sich jedoch nicht feststellen, wie genau eines von ihnen dem entspricht, wie Senet vor dreitausend Jahren tatsächlich gespielt wurde.",
+    senet_sum_goal: "Bring zuerst alle deine 5 Steine aus der Bahn.",
+    senet_sum_step1: "Wirf vier Stäbchen. Zähl die markierten Seiten; keine zählt 6.",
+    senet_sum_step2: "Zieh einen Stein so viele Felder.",
+    senet_sum_step3: "Ein einzelner Gegner kann geschlagen werden. Zwei zusammen sind sicher.",
+    senet_pic_track: "Die Bahn läuft in drei Reihen. 15 und 26 sind besonders.",
+    senet_pic_sticks: "Drei markierte Seiten sind 3. Keine ist 6.",
+    senet_pic_hit: "Der weiße Stein wandert dorthin, wo der schwarze herkam.",
+    senet_sum_end: "Zum Hinausziehen brauchst du die genaue Zahl. Alle 5 draußen gewinnt.",
 });
 I18n.markTextLoaded("de");

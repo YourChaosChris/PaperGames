@@ -38,6 +38,13 @@ Object.assign(STRINGS.fr, {
     mancala_history_spread_p2: "Cette diversité explique en partie pourquoi les jeux de mancala restent profondément ancrés dans la culture quotidienne d'une grande partie de l'Afrique et de l'Asie, souvent pratiqués de façon informelle sur les marchés et dans les cours, avec pour tout matériel un plateau griffonné dans le sol et une poignée de graines ou de cailloux.",
     mancala_history_modern_title: "Le Kalaha : un règlement standardisé",
     mancala_history_modern_p1: "Le règlement précis qu'utilise PaperGames - deux rangées de six cases, un grenier à chaque extrémité, une capture dans une case vide, et un tour supplémentaire en atterrissant dans son propre grenier - est le Kalaha, une variante du mancala qui a été déposée comme marque et popularisée comme jeu de plateau produit en série aux États-Unis au milieu du 20e siècle.",
-    mancala_history_modern_p2: "Les règles claires et précisément définies du Kalaha en ont fait tôt un candidat naturel pour les ordinateurs, et c'est aujourd'hui l'un des règlements de mancala les plus courants dans les jeux et applications numériques du monde entier, y compris celle-ci."
+    mancala_history_modern_p2: "Les règles claires et précisément définies du Kalaha en ont fait tôt un candidat naturel pour les ordinateurs, et c'est aujourd'hui l'un des règlements de mancala les plus courants dans les jeux et applications numériques du monde entier, y compris celle-ci.",
+  mancala_sum_goal: "Récolte le plus de graines dans ton grenier.",
+  mancala_sum_step1: "Choisis l'une de tes cases.",
+  mancala_sum_step2: "Sème ses graines une par une dans les cases suivantes. Saute l'autre grenier.",
+  mancala_sum_step3: "Dernière graine dans ton grenier : rejoue.",
+  mancala_pic_sow: "Troisième case : quatre graines vont à droite, la dernière dans ton grenier.",
+  mancala_pic_take: "Dernière graine dans ta case vide : tu la prends avec les graines d'en face.",
+  mancala_sum_end: "La partie finit quand les cases d'un côté sont vides. Le plus de graines gagne."
 });
 I18n.markTextLoaded("fr");

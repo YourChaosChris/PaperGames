@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_hex_desc">Connect your two sides of a hexagonal board before your opponent connects theirs. Local 2-player or vs. the built-in engine.</p>
       <p data-i18n="hex_rules_intro">A quick reference for how PaperGames plays Hex - useful if you're rusty, or learning.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="hex_sum_goal">Connect your two edges with an unbroken chain.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="hex_sum_step1">Black joins top and bottom, White left and right.</li>
+          <li data-i18n="hex_sum_step2">Place one stone on any empty hexagon.</li>
+          <li data-i18n="hex_sum_step3">Stones never move. White may swap sides after the first stone.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="hex-stone"></div>
+          <figcaption data-i18n="hex_pic_stone">Thick edges belong to Black, double lines to White.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="hex_sum_end">The first finished chain wins. There is no draw.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="hex-win"></div>
+          <figcaption data-i18n="hex_pic_win">Black has joined top and bottom.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="hex_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt><span class="hex-icon-piece hex-icon-piece-r" aria-hidden="true"></span> <span data-i18n="hex_term_setup">The setup</span></dt>
@@ -120,5 +142,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/hex.js"></script>
 </body>
 </html>

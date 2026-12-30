@@ -27,6 +27,14 @@ Object.assign(STRINGS.en, {
     senet_history_spread_p2: "The most famous depiction is a wall painting from the tomb of Queen Nefertari (13th century BCE), showing her playing Senet alone - a scene understood as ensuring safe passage through the afterlife rather than simple leisure.",
     senet_history_modern_title: "A Board Without a Rulebook",
     senet_history_modern_p1: "No ancient text describing Senet's exact rules has ever been found. Everything played today, including PaperGames's version, is a modern reconstruction pieced together from board layouts, the number of pieces found in burials, and later Greco-Roman boards that show related games with recorded rules.",
-    senet_history_modern_p2: "Egyptologist Timothy Kendall's 1978 reconstruction is one of the most widely used starting points for these modern rule sets, though - unlike a solved game such as Connect Four - there's no way to know how closely any of them match how Senet was actually played three thousand years ago."
+    senet_history_modern_p2: "Egyptologist Timothy Kendall's 1978 reconstruction is one of the most widely used starting points for these modern rule sets, though - unlike a solved game such as Connect Four - there's no way to know how closely any of them match how Senet was actually played three thousand years ago.",
+    senet_sum_goal: "Move all your 5 pieces off the track first.",
+    senet_sum_step1: "Throw four sticks. Count the marked sides; none counts 6.",
+    senet_sum_step2: "Move one piece that many squares.",
+    senet_sum_step3: "A lone enemy can be hit. Two together are safe.",
+    senet_pic_track: "The track winds in three rows. 15 and 26 are special.",
+    senet_pic_sticks: "Three marked sides are 3. None is 6.",
+    senet_pic_hit: "The white piece swaps back to where black came from.",
+    senet_sum_end: "You need the exact number to leave. All 5 off wins.",
 });
 I18n.markTextLoaded("en");

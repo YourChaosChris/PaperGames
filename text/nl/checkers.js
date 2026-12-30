@@ -51,6 +51,14 @@ Object.assign(STRINGS.nl, {
     checkers_history_spread_p2: "Sinds de 19e eeuw worden nationale en wereldkampioenschappen georganiseerd; georganiseerde competitie in Groot-Brittannië, de VS en daarbuiten bracht generaties gevierde spelers en grondig bestudeerde openingen voort.",
     checkers_history_modern_title: "Een Opgelost Spel",
     checkers_history_modern_p1: "Dammen neemt een unieke plaats in de speltheorie in: in 2007 bewees Jonathan Schaeffers programma Chinook, na bijna twee decennia rekenwerk, dat dammen bij perfect spel van beide kanten op remise uitkomt - het meest complexe spel dat op dat moment ooit zo grondig was opgelost.",
-    checkers_history_modern_p2: "Dat maakt dammen niet minder leuk om te spelen - net als bij een opgelost eindspel in schaken verandert het weten van het theoretische resultaat niets aan de vaardigheid die een echte partij aan het bord vereist."
+    checkers_history_modern_p2: "Dat maakt dammen niet minder leuk om te spelen - net als bij een opgelost eindspel in schaken verandert het weten van het theoretische resultaat niets aan de vaardigheid die een echte partij aan het bord vereist.",
+  checkers_sum_goal: "Sla alle stenen van de ander, of laat hem geen zet.",
+  checkers_sum_step1: "Zwart begint. Verplaats één vak diagonaal vooruit.",
+  checkers_sum_step2: "Spring diagonaal over een vijand naar het lege vak erachter.",
+  checkers_sum_step3: "Als je kunt springen, moet je. Spring als je kunt.",
+  checkers_pic_step: "Een gewone stap vooruit.",
+  checkers_pic_jump: "De gesprongen steen wordt verwijderd.",
+  checkers_sum_end: "Een steen in de laatste rij wordt een koning. Hij beweegt ook diagonaal naar achteren.",
+  checkers_pic_king: "De koning krijgt een ring."
 });
 I18n.markTextLoaded("nl");

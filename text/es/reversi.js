@@ -28,6 +28,13 @@ Object.assign(STRINGS.es, {
     reversi_history_modern_p1: "El Othello resultó ser un tema inusualmente bueno para la investigación en juegos por ordenador: sus reglas son sencillas, pero la enorme cantidad de posiciones alcanzables durante mucho tiempo impidió que funcionaran bien las estrategias ingenuas.",
     reversi_history_modern_p2: "En agosto de 1997, el programa Logistello de Michael Buro derrotó al campeón mundial humano en activo, Takeshi Murakami, por 6 partidas a 0: un resultado histórico que llegó el mismo año que la victoria de Deep Blue en el ajedrez. Los motores de Othello no han dejado de fortalecerse desde entonces, y hoy se considera el juego resuelto, o casi, desde una amplia variedad de posiciones.",
     reversi_history_names_title: "Por qué Reversi",
-    reversi_history_names_p1: "El Reversi en sí data del siglo XIX y es de dominio público. Othello es una marca registrada. PaperGames no tiene relación con los titulares de esta marca y por eso usa el nombre más antiguo, Reversi."
+    reversi_history_names_p1: "El Reversi en sí data del siglo XIX y es de dominio público. Othello es una marca registrada. PaperGames no tiene relación con los titulares de esta marca y por eso usa el nombre más antiguo, Reversi.",
+  reversi_sum_goal: "Ten más discos que el otro lado al final.",
+  reversi_sum_step1: "Negro empieza.",
+  reversi_sum_step2: "Coloca un disco para que los discos enemigos queden entre él y otro tuyo.",
+  reversi_sum_step3: "Esos discos cambian a tu color. Si no puedes, pasas turno.",
+  reversi_pic_start: "El inicio: dos discos cada uno.",
+  reversi_pic_flip: "Negro juega a la derecha: ambos discos blancos se vuelven negros.",
+  reversi_sum_end: "El juego termina cuando nadie puede mover. Más discos gana."
 });
 I18n.markTextLoaded("es");

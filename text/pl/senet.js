@@ -27,6 +27,14 @@ Object.assign(STRINGS.pl, {
     senet_history_spread_p2: "Najsłynniejszym przedstawieniem jest malowidło ścienne z grobowca królowej Nefertari (XIII wiek p.n.e.), pokazujące ją graną samotnie w Senet - scena rozumiana jako zapewnienie bezpiecznego przejścia przez zaświaty, a nie zwykły wypoczynek.",
     senet_history_modern_title: "Plansza bez podręcznika zasad",
     senet_history_modern_p1: "Nie odnaleziono żadnego starożytnego tekstu opisującego dokładne zasady Senetu. Wszystko, w co gra się dzisiaj, w tym wersja z PaperGames, jest współczesną rekonstrukcją poskładaną z układów plansz, liczby pionków znajdowanych w grobowcach oraz późniejszych plansz grecko-rzymskich, pokazujących pokrewne gry z zapisanymi zasadami.",
-    senet_history_modern_p2: "Rekonstrukcja egiptologa Timothy'ego Kendalla z 1978 roku jest jednym z najczęściej wykorzystywanych punktów wyjścia dla tych współczesnych zestawów zasad, choć - w przeciwieństwie do rozwiązanej gry, takiej jak Czwórki - nie ma sposobu, by stwierdzić, jak dokładnie którakolwiek z nich odpowiada temu, jak naprawdę grano w Senet trzy tysiące lat temu."
+    senet_history_modern_p2: "Rekonstrukcja egiptologa Timothy'ego Kendalla z 1978 roku jest jednym z najczęściej wykorzystywanych punktów wyjścia dla tych współczesnych zestawów zasad, choć - w przeciwieństwie do rozwiązanej gry, takiej jak Czwórki - nie ma sposobu, by stwierdzić, jak dokładnie którakolwiek z nich odpowiada temu, jak naprawdę grano w Senet trzy tysiące lat temu.",
+  senet_sum_goal: "Wyprowadź najpierw wszystkie swoje 5 bierek z toru.",
+  senet_sum_step1: "Rzuć czterema patyczkami. Policz zaznaczone strony; gdy nie ma żadnej, to 6.",
+  senet_sum_step2: "Przesuń jedną bierkę o tę liczbę pól.",
+  senet_sum_step3: "Samotny wróg może zostać zbity. Dwa razem są bezpieczne.",
+  senet_pic_track: "Tor wije się w trzech rzędach. 15 i 26 są specjalne.",
+  senet_pic_sticks: "Trzy zaznaczone strony dają 3. Brak zaznaczeń daje 6.",
+  senet_pic_hit: "Biała bierka zamienia się z powrotem tam, skąd przyszły czarne.",
+  senet_sum_end: "Aby wyjść, potrzebujesz dokładnej liczby. Wszystkie 5 zdjętych wygrywa."
 });
 I18n.markTextLoaded("pl");

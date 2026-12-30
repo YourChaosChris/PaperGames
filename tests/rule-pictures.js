@@ -494,5 +494,109 @@ for (const [core, d, name] of [["calcudoku", P.CALCUDOKU, "calcudoku"], ["killer
   }
 }
 
+// ---- group 5: board games, checked against their cores ----
+{
+  const load = (g) => { require("../rule-pics/" + g + ".js"); return P[g.toUpperCase()]; };
+  global.RulePictures = P;
+  const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+  const empty = (n, m) => Array.from({ length: n }, () => Array(m || n).fill(null));
+
+  const Ch = require("../checkers-core.js"), ch = load("checkers");
+  for (const [k, dr] of [["step", 4], ["jump", 4], ["king", 0]]) {
+    const p = ch[k], b = empty(8);
+    p.before.forEach((row, r) => row.split("").forEach((v, c) => { if (v !== ".") b[r + dr][c] = v; }));
+    const m = Ch.getLegalMoves(b, "w").find((x) => same([x.from[0] - dr, x.from[1]], p.from) && same([x.to[0] - dr, x.to[1]], p.to));
+    ok(!!m, "checkers: " + k + " is legal");
+    if (!m) continue;
+    const a = Ch.applyMove(b, m), v = (a.board || a)[p.to[0] + dr][p.to[1]];
+    ok(Ch.colorOf(v) === "w" && Ch.isKing(v) === (k === "king"), "checkers: " + k + " result");
+  }
+
+  const Rv = require("../reversi-core.js"), rv = load("reversi");
+  {
+    const b = empty(8);
+    rv.row.split("").forEach((v, c) => { if (v !== ".") b[0][c] = v; });
+    ok(Rv.flipsForMove(b, "b", 0, rv.move).length === 2, "reversi: two discs turn");
+  }
+
+  const Hx = require("../hex-core.js"), hx = load("hex");
+  {
+    const b = empty(hx.size);
+    hx.win.forEach(([r, c, p]) => { b[r][c] = p; });
+    ok(Hx.checkWin(b, "r") && !Hx.checkWin(b, "b"), "hex: black has won");
+  }
+
+  const Mo = require("../morris-core.js"), mo = load("morris");
+  {
+    const st = Mo.createInitialState();
+    mo.before.b.forEach((i) => { st.board[i] = "b"; });
+    mo.before.w.forEach((i) => { st.board[i] = "w"; });
+    st.toPlace = { b: 7, w: 7 };
+    ok(Mo.getLegalMoves(st, "b").some((m) => m.to === mo.place && m.remove === mo.remove), "morris: mill takes the stone");
+  }
+
+  const Wm = require("../wallmaze-core.js"), wm = load("wallmaze");
+  {
+    const st = Wm.createInitialState();
+    ok(same([st.pawns.p1, st.pawns.p2], [wm.pawns.p1, wm.pawns.p2]), "wallmaze: start");
+    ok(Wm.canPlaceWallShape(st, wm.wall.o, wm.wall.r, wm.wall.c), "wallmaze: the wall fits");
+    st.pawns = { p1: wm.jump.p1, p2: wm.jump.p2 };
+    ok(Wm.getLegalMoves(st, "p1").some((m) => same(m.to, wm.jump.to)), "wallmaze: the jump");
+  }
+
+  const Hm = require("../halma-core.js"), hm = load("halma");
+  {
+    const st = Hm.createInitialState(), j = hm.jump;
+    st.board = empty(10);
+    st.board[j.from[0]][j.from[1]] = "p1";
+    j.over.forEach(([r, c]) => { st.board[r][c] = "p2"; });
+    ok(Hm.getLegalMoves(st, "p1").some((m) => same(m.from, j.from) && same(m.to, j.to)), "halma: two jumps");
+  }
+
+  const St = require("../sternhalma-core.js"), sh = load("sternhalma");
+  {
+    const st = St.createInitialState(), l = sh.line;
+    st.board = {};
+    st.board[St.key(...l.own)] = "p1";
+    st.board[St.key(...l.other)] = "p2";
+    ok(St.getLegalMoves(st, "p1").some((m) => same([].concat(m.to).slice(0, 2), l.to.slice(0, 2))), "sternhalma: the jump");
+  }
+
+  const Ur = require("../ur-core.js"), ur = load("ur");
+  {
+    ok(ur.rosettes.every((n) => Ur.isRosette(n)) && !Ur.isRosette(1), "ur: the stars");
+    const st = Ur.createInitialState();
+    st.positions.b[0] = ur.hit.from;
+    st.positions.w[0] = ur.hit.to;
+    const q = createMove(Ur, st, ur);
+    ok(q === false, "ur: the middle star is safe");
+    st.positions.w[0] = 7; st.positions.b[0] = 5;
+    ok(Ur.getLegalMoves(st, "b", 2).some((m) => m.to === 7 && m.captured), "ur: hitting");
+  }
+  function createMove(U, st, d) { return U.getLegalMoves(st, "b", d.hit.roll).some((m) => m.from === d.hit.from && m.captured); }
+
+  const Se = require("../senet-core.js"), se = load("senet");
+  {
+    const st = Se.createInitialState();
+    st.board = st.board.map(() => ({ owner: null, count: 0 }));
+    st.board[0] = { owner: "a", count: 1 };
+    st.board[2] = { owner: "b", count: 1 };
+    ok(Se.isLegalMove(st, "a", 0, 2), "senet: the hit is legal");
+    const a = Se.applyMove(st, "a", 0, 2).state.board;
+    ok(a[2].owner === "a" && a[0].owner === "b", "senet: the pieces swap");
+    ok(se.special[0] === Se.HOUSE_OF_REBIRTH + 1 && se.special[1] === Se.HOUSE_OF_BEAUTY + 1, "senet: special squares");
+    ok(Se.rollSticks(() => 0.9).value === 6, "senet: no side counts six");
+  }
+
+  const Ma = require("../mancala-core.js"), ma = load("mancala");
+  for (const k of ["sow", "take"]) {
+    const st = Ma.createInitialState();
+    st.board = ma[k].before.slice();
+    const r = Ma.applyMove(st, "a", ma[k].from);
+    const after = (r.state || r).board;
+    ok(same(after, ma[k].after), "mancala: " + k + " " + JSON.stringify(after));
+  }
+}
+
 console.log("rule-pictures: " + fails + " failures");
 process.exit(fails ? 1 : 0);

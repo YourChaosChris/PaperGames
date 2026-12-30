@@ -24,6 +24,14 @@ Object.assign(STRINGS.it, {
     wallmaze_history_names_title: "Perché un altro nome",
     wallmaze_history_names_p1: "Lo stesso principio di gioco è venduto anche con il nome Quoridor, un marchio registrato di Gigamic. PaperGames non ha alcun legame con Gigamic né con quel gioco e usa quindi il proprio nome, Labirinto di Muri.",
     wallmaze_history_version_title: "Questa versione",
-    wallmaze_history_version_p1: "PaperGames gioca su un tavoliere 9x9 con dieci muri per giocatore. Piazzare un muro è una piccola modalità a sé: tocca \"Piazza un muro\", tocca un punto qualsiasi del tavoliere per vedere in anteprima il muro legale più vicino lì, e conferma - un bersaglio deliberatamente tollerante su uno schermo touch, invece di dover colpire un punto preciso."
+    wallmaze_history_version_p1: "PaperGames gioca su un tavoliere 9x9 con dieci muri per giocatore. Piazzare un muro è una piccola modalità a sé: tocca \"Piazza un muro\", tocca un punto qualsiasi del tavoliere per vedere in anteprima il muro legale più vicino lì, e conferma - un bersaglio deliberatamente tollerante su uno schermo touch, invece di dover colpire un punto preciso.",
+  wallmaze_sum_goal: "Raggiungi l'altro lato della scacchiera per primo.",
+  wallmaze_sum_step1: "Sposta il tuo pedone di una casella: su, giù, sinistra o destra.",
+  wallmaze_sum_step2: "O posiziona uno dei tuoi 10 muri.",
+  wallmaze_sum_step3: "Un muro non deve mai chiudere completamente il percorso.",
+  wallmaze_pic_start: "Entrambi i pedoni iniziano al centro del loro bordo.",
+  wallmaze_pic_wall: "Un muro è lungo due caselle.",
+  wallmaze_pic_jump: "Pedoni l'uno accanto all'altro: puoi saltare sopra.",
+  wallmaze_sum_end: "Il primo pedone sull'ultima fila vince."
 });
 I18n.markTextLoaded("it");

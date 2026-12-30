@@ -28,6 +28,14 @@ Object.assign(STRINGS.de, {
     ur_history_spread_p2: "Erst in den 1980er-Jahren gelang es dem Kurator des British Museum, Irving Finkel, diese Tafel zu übersetzen und daraus, zusammen mit der Form der Bretter, ein spielbares Regelwerk zu rekonstruieren – die Grundlage der Regeln, die auch diese App verwendet, mehr als 4400 Jahre nachdem das Spiel zum ersten Mal begraben wurde.",
     ur_history_modern_title: "Eine überraschende Wiederentdeckung im 21. Jahrhundert",
     ur_history_modern_p1: "Das Königliche Spiel von Ur blieb lange eine Randnotiz für Historiker, bis es 2017 ein großes neues Publikum fand: Irving Finkel spielte es gegen den populären YouTuber Tom Scott, in einem Video des British Museum, das seither sehr oft angesehen wurde.",
-    ur_history_modern_p2: "Dieses Video löste eine kleine Renaissance aus: Fanseiten, Turniere und digitale Umsetzungen (auch diese hier) lassen heute jeden ein Spiel spielen, das etwa so alt ist wie die Pyramiden von Gizeh."
+    ur_history_modern_p2: "Dieses Video löste eine kleine Renaissance aus: Fanseiten, Turniere und digitale Umsetzungen (auch diese hier) lassen heute jeden ein Spiel spielen, das etwa so alt ist wie die Pyramiden von Gizeh.",
+    ur_sum_goal: "Bring zuerst alle deine 7 Steine ins Ziel.",
+    ur_sum_step1: "Wirf vier Würfel: Es zählen die markierten Spitzen, 0 bis 4.",
+    ur_sum_step2: "Zieh einen Stein so viele Felder. Bei 0 ist der Zug vorbei.",
+    ur_sum_step3: "Triffst du in der Mitte einen Gegner, muss er zurück an den Start.",
+    ur_pic_track: "Dein Weg. Auf einem Stern bist du sicher und wirfst noch einmal.",
+    ur_pic_dice: "Zwei markierte Spitzen: Du ziehst 2.",
+    ur_pic_hit: "Der weiße Stein muss zurück an den Start.",
+    ur_sum_end: "Zum Hinausziehen brauchst du die genaue Zahl. Alle 7 im Ziel gewinnt.",
 });
 I18n.markTextLoaded("de");

@@ -24,6 +24,14 @@ Object.assign(STRINGS.es, {
     wallmaze_history_names_title: "Por qué otro nombre",
     wallmaze_history_names_p1: "El mismo principio de juego también se vende con el nombre de Quoridor, una marca registrada de Gigamic. PaperGames no tiene relación con Gigamic ni con ese juego y por eso usa su propio nombre, Laberinto de Muros.",
     wallmaze_history_version_title: "Esta versión",
-    wallmaze_history_version_p1: "PaperGames juega en un tablero de 9x9 con diez muros por jugador. Colocar un muro es un pequeño modo propio: toca \"Colocar un muro\", toca en cualquier lugar del tablero para previsualizar el muro legal más cercano a ese punto, y confirma; un objetivo deliberadamente permisivo en una pantalla táctil, en lugar de tener que acertar en un punto exacto."
+    wallmaze_history_version_p1: "PaperGames juega en un tablero de 9x9 con diez muros por jugador. Colocar un muro es un pequeño modo propio: toca \"Colocar un muro\", toca en cualquier lugar del tablero para previsualizar el muro legal más cercano a ese punto, y confirma; un objetivo deliberadamente permisivo en una pantalla táctil, en lugar de tener que acertar en un punto exacto.",
+  wallmaze_sum_goal: "Alcanza el otro lado del tablero primero.",
+  wallmaze_sum_step1: "Mueve tu peón una casilla: arriba, abajo, izquierda o derecha.",
+  wallmaze_sum_step2: "O coloca uno de tus 10 muros.",
+  wallmaze_sum_step3: "Un muro nunca puede cerrar el camino por completo.",
+  wallmaze_pic_start: "Ambos peones empiezan en el medio de su borde.",
+  wallmaze_pic_wall: "Un muro mide dos casillas de largo.",
+  wallmaze_pic_jump: "Peones uno junto al otro: puedes saltar por encima.",
+  wallmaze_sum_end: "El primer peón en la fila final gana."
 });
 I18n.markTextLoaded("es");

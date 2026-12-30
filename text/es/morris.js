@@ -39,6 +39,13 @@ Object.assign(STRINGS.es, {
     morris_history_spread_p2: "Incluso llegó a la literatura: en El sueño de una noche de verano de Shakespeare, Titania se queja de que \"el molino de nueve piezas está lleno de barro\", describiendo un tablero al aire libre cortado en la hierba, encharcado e imposible de usar.",
     morris_history_modern_title: "Todavía se juega en todo el mundo",
     morris_history_modern_p1: "El juego sobrevive hoy bajo docenas de nombres regionales —Mühle en Alemania, Merels en partes de Gran Bretaña, y muchas variantes locales en otros lugares— y es lo bastante popular como para que se haya calculado su valor completo desde la teoría de juegos: con un juego perfecto, el Molino termina en tablas.",
-    morris_history_modern_p2: "Ese resultado, establecido mediante análisis informático en la década de 1990, lo sitúa en la misma rara compañía que las damas: un juego lo bastante antiguo como para haber sido jugado por reyes medievales, y resuelto con precisión por ordenadores modernos."
+    morris_history_modern_p2: "Ese resultado, establecido mediante análisis informático en la década de 1990, lo sitúa en la misma rara compañía que las damas: un juego lo bastante antiguo como para haber sido jugado por reyes medievales, y resuelto con precisión por ordenadores modernos.",
+  morris_sum_goal: "Deja al otro lado solo dos piedras, o sin movimiento.",
+  morris_sum_step1: "Primero coloca tus 9 piedras una por una.",
+  morris_sum_step2: "Luego mueve una piedra a lo largo de una línea al siguiente punto.",
+  morris_sum_step3: "Tres en línea es un molino: toma una piedra enemiga.",
+  morris_pic_mill: "Negro cierra un molino y toma una piedra blanca.",
+  morris_sum_end: "Con solo tres piedras puedes saltar. Con dos has perdido.",
+  morris_pic_end: "Blanco solo tiene dos piedras: Negro gana."
 });
 I18n.markTextLoaded("es");

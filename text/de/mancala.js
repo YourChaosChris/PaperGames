@@ -38,6 +38,13 @@ Object.assign(STRINGS.de, {
     mancala_history_spread_p2: "Diese Vielfalt ist mit ein Grund, warum Mancala-Spiele in weiten Teilen Afrikas und Asiens tief im Alltag verwurzelt geblieben sind, oft beiläufig auf Märkten und in Innenhöfen gespielt, mit nichts weiter als einem in den Boden gekratzten Brett und ein paar Samen oder Kieseln.",
     mancala_history_modern_title: "Kalaha: Ein standardisiertes Regelwerk",
     mancala_history_modern_p1: "Das konkrete Regelwerk, das PaperGames verwendet – zwei Reihen mit je sechs Mulden, ein Kalaha an jedem Ende, Schlagen in eine leere Mulde und ein Extra-Zug beim Landen im eigenen Kalaha – ist Kalaha, eine Mancala-Variante, die Mitte des 20. Jahrhunderts in den USA als Markenname geschützt und als massenproduziertes Brettspiel populär gemacht wurde.",
-    mancala_history_modern_p2: "Kalahas klare, präzise definierte Regeln machten es früh zu einem naheliegenden Fall für Computer, und es ist heute eines der verbreitetsten Mancala-Regelwerke in digitalen Spielen und Apps weltweit – auch in diesem hier."
+    mancala_history_modern_p2: "Kalahas klare, präzise definierte Regeln machten es früh zu einem naheliegenden Fall für Computer, und es ist heute eines der verbreitetsten Mancala-Regelwerke in digitalen Spielen und Apps weltweit – auch in diesem hier.",
+    mancala_sum_goal: "Sammle die meisten Steine in deiner Kalaha.",
+    mancala_sum_step1: "Wähle eine deiner Mulden.",
+    mancala_sum_step2: "Verteil ihre Steine einzeln in die folgenden Mulden. Die fremde Kalaha überspringst du.",
+    mancala_sum_step3: "Landet der letzte Stein in deiner Kalaha, bist du noch einmal dran.",
+    mancala_pic_sow: "Dritte Mulde: Vier Steine wandern nach rechts, der letzte in deine Kalaha.",
+    mancala_pic_take: "Letzter Stein in deiner leeren Mulde: Du holst ihn und die Steine gegenüber.",
+    mancala_sum_end: "Sind die Mulden einer Seite leer, ist Schluss. Mehr Steine gewinnt.",
 });
 I18n.markTextLoaded("de");

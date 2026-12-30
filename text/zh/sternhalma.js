@@ -22,6 +22,13 @@ Object.assign(STRINGS.zh, {
     sternhalma_history_legacy_p1: "跳棋很快流行开来，直到今天依然风靡世界。完整版本可供二、三、四或六人同时游玩，每人从星形棋盘上属于自己的一个角开始——这种适合多人同乐的玩法，尤其作为家庭游戏广受欢迎；其前身哈尔玛跳棋通常为二人或四人对局，而跳棋可选的人数更多。",
     sternhalma_history_legacy_p2: "“Chinese Checkers”这个名字自那以后一直沿用在英语国家，尽管人们普遍承认它只是一个营销噱头，并不能说明这款游戏真正的起源；这也是为什么在中文里，这款游戏通常干脆就叫“跳棋”，并不带“中国”二字。",
     sternhalma_history_version_title: "本版本说明",
-    sternhalma_history_version_p1: "PaperGames 采用标准的双人对局，使用完整的 121 孔星形棋盘：每方十枚珠子从一个角出发，比赛谁先占满正对面的角——移动和连跳规则与完整的多人原版相同，只是简化为双人对战。"
+    sternhalma_history_version_p1: "PaperGames 采用标准的双人对局，使用完整的 121 孔星形棋盘：每方十枚珠子从一个角出发，比赛谁先占满正对面的角——移动和连跳规则与完整的多人原版相同，只是简化为双人对战。",
+  sternhalma_sum_goal: "把你所有的弹珠带到星星对面的点。",
+  sternhalma_sum_step1: "移动一个弹珠一个洞到相邻位置。",
+  sternhalma_sum_step2: "或跳过一个相邻的弹珠到它后面的空洞。",
+  sternhalma_sum_step3: "一个回合中可以进行多次跳跃。不涉及抓取。",
+  sternhalma_pic_start: "星星上的开始。",
+  sternhalma_pic_jump: "黑弹珠跳过白弹珠。",
+  sternhalma_sum_end: "第一个把所有10个弹珠带到对面的人赢。"
 });
 I18n.markTextLoaded("zh");

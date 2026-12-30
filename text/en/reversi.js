@@ -28,6 +28,13 @@ Object.assign(STRINGS.en, {
     reversi_history_modern_p1: "Othello turned out to be an unusually good subject for computer game-playing research: its rules are simple, but the sheer number of reachable positions long kept naive strategies from working well.",
     reversi_history_modern_p2: "In August 1997, Michael Buro's program Logistello defeated reigning human world champion Takeshi Murakami 6 games to 0 - a landmark result that arrived the same year as chess's Deep Blue victory. Othello engines have only grown stronger since, and the game is now considered solved, or very nearly so, from a wide range of positions.",
     reversi_history_names_title: "Why Reversi",
-    reversi_history_names_p1: "Reversi itself dates from the 19th century and is in the public domain. Othello is a registered trademark. PaperGames is not affiliated with the owners of this trademark and therefore uses the older name, Reversi."
+    reversi_history_names_p1: "Reversi itself dates from the 19th century and is in the public domain. Othello is a registered trademark. PaperGames is not affiliated with the owners of this trademark and therefore uses the older name, Reversi.",
+    reversi_sum_goal: "Have more discs than the other side at the end.",
+    reversi_sum_step1: "Black begins.",
+    reversi_sum_step2: "Place a disc so that enemy discs lie between it and another of yours.",
+    reversi_sum_step3: "Those discs turn to your colour. No such move: you skip.",
+    reversi_pic_start: "The start: two discs each.",
+    reversi_pic_flip: "Black plays on the right: both white discs turn black.",
+    reversi_sum_end: "The game ends when nobody can move. More discs wins.",
 });
 I18n.markTextLoaded("en");

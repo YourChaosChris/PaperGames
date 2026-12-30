@@ -39,6 +39,13 @@ Object.assign(STRINGS.fr, {
     morris_history_spread_p2: "Il s'est même invité dans la littérature : dans Le Songe d'une nuit d'été de Shakespeare, Titania se plaint que « le jeu du moulin des neuf hommes est envahi de boue », décrivant un plateau extérieur creusé dans l'herbe, laissé détrempé et injouable.",
     morris_history_modern_title: "Toujours pratiqué dans le monde entier",
     morris_history_modern_p1: "Le jeu survit aujourd'hui sous des dizaines de noms régionaux - Mühle en Allemagne, Merels dans certaines régions de Grande-Bretagne, et d'innombrables variantes locales ailleurs - et il est assez populaire pour que sa valeur game-théorique complète ait été calculée : avec un jeu parfait, le jeu du moulin est une partie nulle.",
-    morris_history_modern_p2: "Ce résultat, établi par analyse informatique dans les années 1990, le place dans la même compagnie restreinte que les dames : un jeu assez ancien pour avoir été pratiqué par des rois médiévaux, et résolu avec précision par des ordinateurs modernes."
+    morris_history_modern_p2: "Ce résultat, établi par analyse informatique dans les années 1990, le place dans la même compagnie restreinte que les dames : un jeu assez ancien pour avoir été pratiqué par des rois médiévaux, et résolu avec précision par des ordinateurs modernes.",
+  morris_sum_goal: "Laisse à l'autre côté seulement deux pierres, ou pas de coup.",
+  morris_sum_step1: "Place d'abord tes 9 pierres une par une.",
+  morris_sum_step2: "Puis déplace une pierre le long d'une ligne au point suivant.",
+  morris_sum_step3: "Trois en ligne forment un moulin : prends une pierre ennemie.",
+  morris_pic_mill: "Noir forme un moulin et prend une pierre blanche.",
+  morris_sum_end: "Avec seulement trois pierres tu peux sauter. Avec deux, tu as perdu.",
+  morris_pic_end: "Blanc n'a plus que deux pierres : Noir gagne."
 });
 I18n.markTextLoaded("fr");

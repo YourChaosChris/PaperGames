@@ -51,6 +51,14 @@ Object.assign(STRINGS.en, {
     checkers_history_spread_p2: "National and world championships have been held since the 19th century, with organized competitive play in Britain, the US and beyond producing generations of celebrated players and deeply studied openings.",
     checkers_history_modern_title: "A Game Solved",
     checkers_history_modern_p1: "Checkers holds a unique place in game theory: in 2007, after nearly two decades of computation, Jonathan Schaeffer's program Chinook proved that checkers is a draw with perfect play by both sides - the most complex game solved this thoroughly at the time.",
-    checkers_history_modern_p2: "That doesn't make checkers any less fun to play - like a solved endgame in chess, knowing the theoretical result changes nothing about the skill needed to navigate a real game over the board."
+    checkers_history_modern_p2: "That doesn't make checkers any less fun to play - like a solved endgame in chess, knowing the theoretical result changes nothing about the skill needed to navigate a real game over the board.",
+    checkers_sum_goal: "Take all the other side's pieces, or leave them no move.",
+    checkers_sum_step1: "Black begins. Move one square diagonally forward.",
+    checkers_sum_step2: "Jump diagonally over an enemy to the empty square behind it.",
+    checkers_sum_step3: "If you can jump, you must. Jump on if you can.",
+    checkers_pic_step: "A plain step forward.",
+    checkers_pic_jump: "The jumped piece is removed.",
+    checkers_sum_end: "A piece on the far row becomes a king. It moves diagonally backward too.",
+    checkers_pic_king: "The king gets a ring.",
 });
 I18n.markTextLoaded("en");

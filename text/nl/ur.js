@@ -28,6 +28,14 @@ Object.assign(STRINGS.nl, {
     ur_history_spread_p2: "Het duurde tot de jaren 1980 voordat conservator Irving Finkel van het British Museum die tablet kon vertalen en er, samen met de vorm van de borden, een speelbaar regelwerk uit kon reconstrueren - de basis van de regels die deze app gebruikt, meer dan 4400 jaar nadat het spel voor het eerst werd begraven.",
     ur_history_modern_title: "Een Verrassende Heropleving in de 21e Eeuw",
     ur_history_modern_p1: "Het Koninklijk Spel van Ur bleef lange tijd een niche-curiositeit onder historici, tot het in 2017 een groot nieuw publiek vond: Irving Finkel speelde het tegen de populaire YouTuber Tom Scott, in een video van het British Museum die sindsdien heel vaak is bekeken.",
-    ur_history_modern_p2: "Die video ontketende een kleine renaissance: toegewijde fansites, toernooien en digitale versies (waaronder deze) laten nu iedereen een spel spelen dat ongeveer even oud is als de piramides van Gizeh."
+    ur_history_modern_p2: "Die video ontketende een kleine renaissance: toegewijde fansites, toernooien en digitale versies (waaronder deze) laten nu iedereen een spel spelen dat ongeveer even oud is als de piramides van Gizeh.",
+  ur_sum_goal: "Breng al je 7 stukken als eerste naar huis.",
+  ur_sum_step1: "Gooi vier dobbelstenen: de gemarkeerde toppen tellen, 0 tot 4.",
+  ur_sum_step2: "Beweeg één stuk dat aantal vakken. Met 0 is je beurt voorbij.",
+  ur_sum_step3: "Land op een vijand op de middelste rij: hij gaat terug naar het begin.",
+  ur_pic_track: "Je eigen weg. Op een ster ben je veilig en gooi je opnieuw.",
+  ur_pic_dice: "Twee gemarkeerde toppen: je beweegt 2.",
+  ur_pic_hit: "Het witte stuk gaat terug naar het begin.",
+  ur_sum_end: "Je hebt het exacte nummer nodig om te vertrekken. Alle 7 thuis wint."
 });
 I18n.markTextLoaded("nl");

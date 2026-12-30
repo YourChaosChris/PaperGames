@@ -22,6 +22,13 @@ Object.assign(STRINGS.it, {
     halma_history_legacy_p1: "Halma è di solito citato come antenato diretto della Dama Cinese, un gioco successivo che ha sostituito il tavoliere quadrato di Halma e la sua disposizione rettangolare adatta a 4 giocatori con un tavoliere a stella a sei punte - nonostante il nome, la Dama Cinese non ha alcun legame particolare con la Cina e non è stata inventata lì.",
     halma_history_legacy_p2: "Il gioco originale supporta due o quattro giocatori e si gioca tradizionalmente su un tavoliere 16x16, con campi di 19 pezzi ciascuno in due giocatori e di 13 in quattro; esistono anche varianti più piccole e veloci per due giocatori.",
     halma_history_version_title: "Questa versione",
-    halma_history_version_p1: "PaperGames gioca una variante più piccola per due giocatori: un tavoliere 10x10 con dieci pezzi e un campo triangolare a quattro file per parte, mantenendo le stesse regole di movimento e di salto concatenato pur rendendo le partite notevolmente più brevi rispetto all'originale completo 16x16."
+    halma_history_version_p1: "PaperGames gioca una variante più piccola per due giocatori: un tavoliere 10x10 con dieci pezzi e un campo triangolare a quattro file per parte, mantenendo le stesse regole di movimento e di salto concatenato pur rendendo le partite notevolmente più brevi rispetto all'originale completo 16x16.",
+  halma_sum_goal: "Porta tutti i tuoi pezzi nell'angolo opposto.",
+  halma_sum_step1: "Sposta un pezzo di una casella in una delle 8 direzioni.",
+  halma_sum_step2: "O salta sopra un pezzo adiacente sulla casella vuota dietro di esso.",
+  halma_sum_step3: "Sono consentiti più salti in un turno. Nulla viene preso.",
+  halma_pic_start: "Ogni lato inizia nel suo angolo.",
+  halma_pic_jump: "Due salti in un turno.",
+  halma_sum_end: "Il primo con tutti i dieci pezzi dall'altra parte vince."
 });
 I18n.markTextLoaded("it");

@@ -26,6 +26,13 @@ Object.assign(STRINGS.de, {
     hex_history_math_p1: "Hex ist ein beliebtes Thema in Spieltheorie und Topologie wegen einer klaren, beweisbaren Tatsache: Das Spiel kann nie unentschieden enden – eine Folge derselben Mathematik, die auch dem Brouwerschen Fixpunktsatz zugrunde liegt –, was zugleich über ein Strategie-Diebstahl-Argument beweist, dass der erste Spieler eine Gewinnstrategie haben muss, obwohl niemand weiß, wie diese Strategie für größere Bretter tatsächlich aussieht.",
     hex_history_math_p2: "Hex vollständig zu lösen wird mit wachsendem Brett dramatisch schwerer: Per Computersuche wurden alle Bretter bis 9x9 vollständig gelöst, auf 10x10 erst einzelne Eröffnungen, aber die Standard-Turniergröße 11x11 und größere Bretter bleiben ungelöst, weshalb Hex ein fortlaufendes Ziel sowohl für die Spiel-KI-Forschung als auch für die kombinatorische Spieltheorie bleibt.",
     hex_history_version_title: "Diese Version",
-    hex_history_version_p1: "PaperGames spielt auf einem 9x9-Brett, einer Größe, die Partien angenehm kürzer hält und dabei sowohl der Verbindungs- als auch der Blockierstrategie noch echten Raum lässt. In den Einstellungen kann auch ein Brett mit 11 × 11 gewählt werden."
+    hex_history_version_p1: "PaperGames spielt auf einem 9x9-Brett, einer Größe, die Partien angenehm kürzer hält und dabei sowohl der Verbindungs- als auch der Blockierstrategie noch echten Raum lässt. In den Einstellungen kann auch ein Brett mit 11 × 11 gewählt werden.",
+    hex_sum_goal: "Verbinde deine zwei Kanten mit einer Kette ohne Lücke.",
+    hex_sum_step1: "Schwarz verbindet oben und unten, Weiß links und rechts.",
+    hex_sum_step2: "Setz einen Stein auf ein beliebiges freies Sechseck.",
+    hex_sum_step3: "Steine bewegen sich nie. Weiß darf nach dem ersten Stein die Seiten tauschen.",
+    hex_pic_stone: "Die dicken Kanten gehören Schwarz, die doppelten Weiß.",
+    hex_sum_end: "Die erste fertige Kette gewinnt. Unentschieden gibt es nicht.",
+    hex_pic_win: "Schwarz hat oben und unten verbunden.",
 });
 I18n.markTextLoaded("de");

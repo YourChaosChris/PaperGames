@@ -22,6 +22,13 @@ Object.assign(STRINGS.es, {
     sternhalma_history_legacy_p1: "Las Damas Chinas se popularizaron rápidamente y siguen siendo populares en todo el mundo hoy en día. En su forma completa admite dos, tres, cuatro o seis jugadores a la vez, cada uno empezando en su propia punta de la estrella; una variante social especialmente popular como juego familiar, que admite más números de jugadores que su antecesor, el Halma, al que se suele jugar entre dos o cuatro.",
     sternhalma_history_legacy_p2: "El nombre se ha mantenido en los países de habla inglesa desde entonces, aunque se reconoce ampliamente que es una invención de marketing y no una descripción del verdadero origen del juego.",
     sternhalma_history_version_title: "Esta versión",
-    sternhalma_history_version_p1: "PaperGames juega la partida clásica de dos jugadores en el tablero completo de 121 agujeros: diez canicas por bando parten de una punta y compiten por llenar la punta exactamente opuesta, con las mismas reglas de movimiento y saltos encadenados que el juego multijugador completo, pero para dos."
+    sternhalma_history_version_p1: "PaperGames juega la partida clásica de dos jugadores en el tablero completo de 121 agujeros: diez canicas por bando parten de una punta y compiten por llenar la punta exactamente opuesta, con las mismas reglas de movimiento y saltos encadenados que el juego multijugador completo, pero para dos.",
+  sternhalma_sum_goal: "Lleva todas tus bolitas al punto opuesto de la estrella.",
+  sternhalma_sum_step1: "Mueve una bolita un agujero a un vecino.",
+  sternhalma_sum_step2: "O salta por encima de una bolita vecina al agujero vacío detrás de ella.",
+  sternhalma_sum_step3: "Se permiten varios saltos en un turno. Nada se toma.",
+  sternhalma_pic_start: "El inicio en la estrella.",
+  sternhalma_pic_jump: "La bolita negra salta por encima de la blanca.",
+  sternhalma_sum_end: "El primero con todas sus diez bolitas al otro lado gana."
 });
 I18n.markTextLoaded("es");

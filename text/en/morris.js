@@ -39,6 +39,13 @@ Object.assign(STRINGS.en, {
     morris_history_spread_p2: "It even made it into literature: in Shakespeare's A Midsummer Night's Dream, Titania complains that \"the nine men's morris is filled up with mud,\" describing an outdoor board cut into the grass, left waterlogged and unplayable.",
     morris_history_modern_title: "Still Played Worldwide",
     morris_history_modern_p1: "The game survives today under dozens of regional names - Mühle in Germany, Merels in parts of Britain, and countless local variants elsewhere - and it's popular enough that its complete game-theoretic value has been computed: with perfect play, Nine Men's Morris is a draw.",
-    morris_history_modern_p2: "That result, established by computer analysis in the 1990s, puts it in the same rare company as checkers: a game old enough to have been played by medieval kings, and precisely solved by modern computers."
+    morris_history_modern_p2: "That result, established by computer analysis in the 1990s, puts it in the same rare company as checkers: a game old enough to have been played by medieval kings, and precisely solved by modern computers.",
+    morris_sum_goal: "Leave the other side only two stones, or no move.",
+    morris_sum_step1: "First place your 9 stones one by one.",
+    morris_sum_step2: "Then move a stone along a line to the next point.",
+    morris_sum_step3: "Three in a line is a mill: take an enemy stone.",
+    morris_pic_mill: "Black closes a mill and takes a white stone.",
+    morris_sum_end: "With only three stones you may jump. With two you have lost.",
+    morris_pic_end: "White has only two stones left: Black wins.",
 });
 I18n.markTextLoaded("en");

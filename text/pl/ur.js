@@ -28,6 +28,14 @@ Object.assign(STRINGS.pl, {
     ur_history_spread_p2: "Dopiero w latach 80. XX wieku kurator Muzeum Brytyjskiego Irving Finkel przetłumaczył tę tabliczkę i na jej podstawie, wraz z kształtem plansz, zrekonstruował grywalny zestaw zasad - podstawę zasad, których używa ta aplikacja, ponad 4400 lat po tym, jak grę po raz pierwszy pochowano.",
     ur_history_modern_title: "Zaskakujący renesans w XXI wieku",
     ur_history_modern_p1: "Królewska Gra z Ur pozostawała niszową ciekawostką wśród historyków, aż w 2017 roku zyskała dużą nową publiczność, gdy Irving Finkel zagrał w nią z popularnym youtuberem Tomem Scottem w filmie British Museum, który od tamtej pory obejrzało bardzo wielu widzów.",
-    ur_history_modern_p2: "Ten film wywołał mały renesans: dedykowane strony fanowskie, turnieje i wersje cyfrowe (w tym ta) pozwalają dziś każdemu zagrać w grę mniej więcej tak starą jak piramidy w Gizie."
+    ur_history_modern_p2: "Ten film wywołał mały renesans: dedykowane strony fanowskie, turnieje i wersje cyfrowe (w tym ta) pozwalają dziś każdemu zagrać w grę mniej więcej tak starą jak piramidy w Gizie.",
+  ur_sum_goal: "Wprowadź najpierw wszystkie swoje 7 bierek do domu.",
+  ur_sum_step1: "Rzuć czterema kośćmi: liczą się zaznaczone końce, od 0 do 4.",
+  ur_sum_step2: "Przesuń jedną bierkę o tę liczbę pól. Przy wyniku 0 Twoja tura się kończy.",
+  ur_sum_step3: "Wyląduj na przeciwniku w środkowym rzędzie: wraca na start.",
+  ur_pic_track: "Twoja własna droga. Na gwieździe jesteś bezpieczny i rzucasz ponownie.",
+  ur_pic_dice: "Dwa zaznaczone końce: przesuwasz się o 2.",
+  ur_pic_hit: "Biała bierka wraca na swój start.",
+  ur_sum_end: "Aby wyjść, potrzebujesz dokładnie takiej liczby. Wszystkie 7 w domu wygrywa."
 });
 I18n.markTextLoaded("pl");

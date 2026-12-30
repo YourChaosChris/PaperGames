@@ -39,6 +39,13 @@ Object.assign(STRINGS.nl, {
     morris_history_spread_p2: "Het haalde zelfs de literatuur: in Shakespeares Een Midzomernachtsdroom klaagt Titania dat \"the nine men's morris is filled up with mud\" - ze beschrijft daarmee een buiten in het gras uitgesneden speelbord, dat vol water is gelopen en onbespeelbaar is geworden.",
     morris_history_modern_title: "Nog Steeds Wereldwijd Gespeeld",
     morris_history_modern_p1: "Het spel overleeft vandaag onder tientallen regionale namen - Mühle in Duitsland, Merels in delen van Groot-Brittannië, en talloze lokale varianten elders - en het is populair genoeg dat zijn volledige speltheoretische waarde is berekend: bij perfect spel eindigt het Molenspel remise.",
-    morris_history_modern_p2: "Dat resultaat, in de jaren 90 vastgesteld door computeranalyse, plaatst het in hetzelfde zeldzame gezelschap als dammen: een spel oud genoeg om door middeleeuwse koningen te zijn gespeeld, en precies opgelost door moderne computers."
+    morris_history_modern_p2: "Dat resultaat, in de jaren 90 vastgesteld door computeranalyse, plaatst het in hetzelfde zeldzame gezelschap als dammen: een spel oud genoeg om door middeleeuwse koningen te zijn gespeeld, en precies opgelost door moderne computers.",
+  morris_sum_goal: "Laat de andere kant alleen twee stenen, of geen zet.",
+  morris_sum_step1: "Plaats eerst je 9 stenen één voor één.",
+  morris_sum_step2: "Beweg daarna een steen langs een lijn naar het volgende punt.",
+  morris_sum_step3: "Drie in een rij is een molen: neem een vijandelijke steen.",
+  morris_pic_mill: "Zwart sluit een molen en neemt een witte steen.",
+  morris_sum_end: "Met alleen drie stenen mag je springen. Met twee heb je verloren.",
+  morris_pic_end: "Wit heeft alleen nog twee stenen: Zwart wint."
 });
 I18n.markTextLoaded("nl");

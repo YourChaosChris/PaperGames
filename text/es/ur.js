@@ -28,6 +28,14 @@ Object.assign(STRINGS.es, {
     ur_history_spread_p2: "No fue hasta la década de 1980 que Irving Finkel, conservador del Museo Británico, logró traducir esa tablilla y, junto con la forma de los tableros, reconstruir a partir de ella un reglamento jugable: la base de las reglas que usa esta app, más de 4400 años después de que el juego fuera enterrado por primera vez.",
     ur_history_modern_title: "Un sorprendente renacimiento en el siglo XXI",
     ur_history_modern_p1: "El Juego Real de Ur siguió siendo una curiosidad marginal entre historiadores hasta que encontró un amplio público nuevo en 2017, cuando Irving Finkel jugó una partida contra el popular youtuber Tom Scott en un vídeo del Museo Británico que desde entonces se ha visto muchísimo.",
-    ur_history_modern_p2: "Ese vídeo desató un pequeño renacimiento: sitios web dedicados a los aficionados, torneos y versiones digitales (incluida esta) permiten hoy a cualquiera jugar un juego más o menos tan antiguo como las pirámides de Guiza."
+    ur_history_modern_p2: "Ese vídeo desató un pequeño renacimiento: sitios web dedicados a los aficionados, torneos y versiones digitales (incluida esta) permiten hoy a cualquiera jugar un juego más o menos tan antiguo como las pirámides de Guiza.",
+  ur_sum_goal: "Lleva tus 7 piezas a casa primero.",
+  ur_sum_step1: "Lanza cuatro dados: las puntas marcadas cuentan, 0 a 4.",
+  ur_sum_step2: "Mueve una pieza esas casillas. Con 0 termina tu turno.",
+  ur_sum_step3: "Si caes sobre un enemigo en la fila central, vuelve al inicio.",
+  ur_pic_track: "Tu propio camino. En una estrella estás a salvo y tiras de nuevo.",
+  ur_pic_dice: "Dos puntas marcadas: te mueves 2.",
+  ur_pic_hit: "La pieza blanca vuelve a su inicio.",
+  ur_sum_end: "Necesitas el número exacto para salir. Las 7 en casa ganan."
 });
 I18n.markTextLoaded("es");

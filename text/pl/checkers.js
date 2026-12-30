@@ -51,6 +51,14 @@ Object.assign(STRINGS.pl, {
     checkers_history_spread_p2: "Od XIX wieku odbywają się mistrzostwa krajowe i światowe, a zorganizowane rozgrywki turniejowe w Wielkiej Brytanii, USA i innych krajach wykształciły pokolenia znanych zawodników i dogłębnie zbadanych debiutów.",
     checkers_history_modern_title: "Gra rozwiązana",
     checkers_history_modern_p1: "Warcaby zajmują wyjątkowe miejsce w teorii gier: w 2007 roku, po niemal dwóch dekadach obliczeń, program Chinook autorstwa Jonathana Schaeffera udowodnił, że przy doskonałej grze obu stron warcaby kończą się remisem - najbardziej złożona gra rozwiązana wówczas z taką dokładnością.",
-    checkers_history_modern_p2: "To wcale nie sprawia, że gra w warcaby jest mniej przyjemna - podobnie jak w przypadku rozwiązanej końcówki szachowej, znajomość teoretycznego wyniku niczego nie zmienia w umiejętnościach potrzebnych do rozegrania prawdziwej partii przy planszy."
+    checkers_history_modern_p2: "To wcale nie sprawia, że gra w warcaby jest mniej przyjemna - podobnie jak w przypadku rozwiązanej końcówki szachowej, znajomość teoretycznego wyniku niczego nie zmienia w umiejętnościach potrzebnych do rozegrania prawdziwej partii przy planszy.",
+  checkers_sum_goal: "Zbierz wszystkie bierki przeciwnika lub pozbaw go możliwości ruchu.",
+  checkers_sum_step1: "Czarne zaczynają. Wykonaj ruch o jedno pole po przekątnej do przodu.",
+  checkers_sum_step2: "Przeskocz po przekątnej nad bierką przeciwnika na wolne pole za nią.",
+  checkers_sum_step3: "Jeśli możesz skakać, musisz to zrobić. Kontynuuj skoki, jeśli to możliwe.",
+  checkers_pic_step: "Zwykły krok do przodu.",
+  checkers_pic_jump: "Przeskoczona bierka jest usuwana.",
+  checkers_sum_end: "Bierka w ostatnim rzędzie staje się damką. Porusza się również po przekątnej do tyłu.",
+  checkers_pic_king: "Damka otrzymuje pierścień."
 });
 I18n.markTextLoaded("pl");

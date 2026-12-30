@@ -22,6 +22,13 @@ Object.assign(STRINGS.pl, {
     sternhalma_history_legacy_p1: "Warcaby chińskie szybko zyskały popularność i do dziś cieszą się nią na całym świecie. W pełnej formie obsługują dwóch, trzech, czterech lub sześciu graczy jednocześnie, z których każdy zaczyna we własnym ramieniu gwiazdy - towarzyska odmiana szczególnie lubiana jako gra rodzinna, pozwalająca na więcej wariantów liczby graczy niż jej poprzedniczka, Halma, w którą gra się zwykle we dwoje lub we czworo.",
     sternhalma_history_legacy_p2: "Nazwa utrzymała się od tamtej pory w krajach anglojęzycznych, mimo że powszechnie wiadomo, iż jest to wymysł marketingowy, a nie opis rzeczywistego pochodzenia gry.",
     sternhalma_history_version_title: "Ta wersja",
-    sternhalma_history_version_p1: "PaperGames rozgrywa klasyczną partię dla dwóch graczy na pełnej planszy ze 121 dziurkami: dziesięć kulek na stronę zaczyna w jednym ramieniu i rywalizuje o wypełnienie dokładnie przeciwległego ramienia - te same zasady ruchu i łańcuchowych skoków co w pełnej wersji wieloosobowej, tylko dla dwóch graczy."
+    sternhalma_history_version_p1: "PaperGames rozgrywa klasyczną partię dla dwóch graczy na pełnej planszy ze 121 dziurkami: dziesięć kulek na stronę zaczyna w jednym ramieniu i rywalizuje o wypełnienie dokładnie przeciwległego ramienia - te same zasady ruchu i łańcuchowych skoków co w pełnej wersji wieloosobowej, tylko dla dwóch graczy.",
+  sternhalma_sum_goal: "Wprowadź wszystkie swoje kulki do przeciwległego wierzchołka gwiazdy.",
+  sternhalma_sum_step1: "Przesuń kulkę o jeden otwór do sąsiada.",
+  sternhalma_sum_step2: "Lub przeskocz nad sąsiednią kulką w wolny otwór za nią.",
+  sternhalma_sum_step3: "Dozwolonych jest kilka skoków w jednej turze. Nic nie jest zbijane.",
+  sternhalma_pic_start: "Początek na gwieździe.",
+  sternhalma_pic_jump: "Czarna kulka przeskakuje nad białą.",
+  sternhalma_sum_end: "Wygrywa ten, kto pierwszy przeprowadzi wszystkie dziesięć kulek."
 });
 I18n.markTextLoaded("pl");

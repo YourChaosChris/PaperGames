@@ -22,6 +22,13 @@ Object.assign(STRINGS.es, {
     halma_history_legacy_p1: "El Halma suele citarse como el antecesor directo de las Damas Chinas, un juego posterior que sustituyó el tablero cuadrado del Halma y su disposición rectangular apta para 4 jugadores por un tablero en forma de estrella de seis puntas; a pesar del nombre, las Damas Chinas no tienen ninguna relación particular con China ni se inventaron allí.",
     halma_history_legacy_p2: "El juego original admite dos o cuatro jugadores y tradicionalmente se juega en un tablero de 16x16, con campamentos de 19 piezas cada uno para dos jugadores y de 13 para cuatro; también existen variantes más pequeñas y rápidas para dos jugadores.",
     halma_history_version_title: "Esta versión",
-    halma_history_version_p1: "PaperGames juega una variante más pequeña para dos jugadores: un tablero de 10x10 con diez piezas y un campamento triangular de cuatro filas por bando, manteniendo las mismas reglas de movimiento y de saltos encadenados, pero con partidas notablemente más cortas que el original completo de 16x16."
+    halma_history_version_p1: "PaperGames juega una variante más pequeña para dos jugadores: un tablero de 10x10 con diez piezas y un campamento triangular de cuatro filas por bando, manteniendo las mismas reglas de movimiento y de saltos encadenados, pero con partidas notablemente más cortas que el original completo de 16x16.",
+  halma_sum_goal: "Lleva todas tus piezas al esquina opuesta.",
+  halma_sum_step1: "Mueve una pieza una casilla en cualquiera de las 8 direcciones.",
+  halma_sum_step2: "O salta por encima de una pieza vecina a la casilla vacía detrás de ella.",
+  halma_sum_step3: "Se permiten varios saltos en un turno. Nada se toma.",
+  halma_pic_start: "Cada lado empieza en su esquina.",
+  halma_pic_jump: "Dos saltos en un turno.",
+  halma_sum_end: "El primero con todas sus diez piezas al otro lado gana."
 });
 I18n.markTextLoaded("es");

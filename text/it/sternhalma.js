@@ -22,6 +22,13 @@ Object.assign(STRINGS.it, {
     sternhalma_history_legacy_p1: "La Dama Cinese si affermò rapidamente e resta popolare in tutto il mondo ancora oggi. Nella sua forma completa supporta due, tre, quattro o sei giocatori contemporaneamente, ciascuno a partire dalla propria punta della stella - una variante conviviale particolarmente amata come gioco di famiglia, che ammette più numeri di giocatori rispetto alla sua antenata, l'Halma, che si gioca di solito in due o in quattro.",
     sternhalma_history_legacy_p2: "Il nome è rimasto in uso nei paesi anglofoni da allora, anche se è ampiamente risaputo che si tratta di un'invenzione di marketing e non di una descrizione della vera origine del gioco.",
     sternhalma_history_version_title: "Questa versione",
-    sternhalma_history_version_p1: "PaperGames gioca la partita classica a due giocatori sul tavoliere completo da 121 buchi: dieci biglie per parte partono da una punta e gareggiano per riempire la punta esattamente opposta - le stesse regole di movimento e di salto concatenato del gioco multigiocatore completo, ma in due."
+    sternhalma_history_version_p1: "PaperGames gioca la partita classica a due giocatori sul tavoliere completo da 121 buchi: dieci biglie per parte partono da una punta e gareggiano per riempire la punta esattamente opposta - le stesse regole di movimento e di salto concatenato del gioco multigiocatore completo, ma in due.",
+  sternhalma_sum_goal: "Porta tutte le tue biglie al punto opposto della stella.",
+  sternhalma_sum_step1: "Sposta una biglia di un buco a un vicino.",
+  sternhalma_sum_step2: "O salta sopra una biglia adiacente nel buco vuoto dietro di essa.",
+  sternhalma_sum_step3: "Sono consentiti più salti in un turno. Nulla viene preso.",
+  sternhalma_pic_start: "L'inizio sulla stella.",
+  sternhalma_pic_jump: "La biglia nera salta sopra quella bianca.",
+  sternhalma_sum_end: "Il primo con tutte le dieci biglie dall'altra parte vince."
 });
 I18n.markTextLoaded("it");

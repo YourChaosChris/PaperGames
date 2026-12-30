@@ -39,6 +39,13 @@ Object.assign(STRINGS.de, {
     morris_history_spread_p2: "Es schaffte es sogar in die Literatur: In Shakespeares Ein Sommernachtstraum beklagt Titania, „the nine men's morris is filled up with mud“ – sie beschreibt damit ein im Freien in den Rasen geschnittenes Spielfeld, das vollgeregnet und unbespielbar geworden ist.",
     morris_history_modern_title: "Weltweit noch immer gespielt",
     morris_history_modern_p1: "Das Spiel überlebt heute unter Dutzenden regionalen Namen – Mühle in Deutschland, Merels in Teilen Großbritanniens und unzählige lokale Varianten anderswo – und ist populär genug, dass sein spieltheoretischer Wert vollständig berechnet wurde: Bei perfektem Spiel endet Mühle remis.",
-    morris_history_modern_p2: "Dieses in den 1990er-Jahren durch Computeranalyse ermittelte Ergebnis stellt es in dieselbe seltene Kategorie wie Dame: ein Spiel, alt genug, um von mittelalterlichen Königen gespielt worden zu sein, und exakt gelöst von modernen Computern."
+    morris_history_modern_p2: "Dieses in den 1990er-Jahren durch Computeranalyse ermittelte Ergebnis stellt es in dieselbe seltene Kategorie wie Dame: ein Spiel, alt genug, um von mittelalterlichen Königen gespielt worden zu sein, und exakt gelöst von modernen Computern.",
+    morris_sum_goal: "Lass dem Gegner nur zwei Steine oder keinen Zug.",
+    morris_sum_step1: "Zuerst setzt ihr eure 9 Steine einzeln.",
+    morris_sum_step2: "Dann zieh einen Stein entlang einer Linie zum Nachbarpunkt.",
+    morris_sum_step3: "Drei in einer Linie sind eine Mühle: Nimm einen gegnerischen Stein.",
+    morris_pic_mill: "Schwarz schließt eine Mühle und nimmt einen weißen Stein.",
+    morris_sum_end: "Mit nur drei Steinen darfst du springen. Mit zwei hast du verloren.",
+    morris_pic_end: "Weiß hat nur noch zwei Steine: Schwarz gewinnt.",
 });
 I18n.markTextLoaded("de");

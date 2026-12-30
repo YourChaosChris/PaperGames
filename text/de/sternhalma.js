@@ -22,6 +22,13 @@ Object.assign(STRINGS.de, {
     sternhalma_history_legacy_p1: "Sternhalma setzte sich schnell durch und ist bis heute weltweit beliebt. In seiner vollen Form unterstützt es zwei, drei, vier oder sechs Spieler gleichzeitig, jeder beginnend in seiner eigenen Spitze des Sterns – eine gesellige Variante, die sich besonders als Familienspiel großer Beliebtheit erfreut und mehr Spielerzahlen zulässt als sein Vorgänger Halma, der meist zu zweit oder zu viert gespielt wird.",
     sternhalma_history_legacy_p2: "Der englische Name \"Chinese Checkers\" hat sich seither in englischsprachigen Ländern gehalten, obwohl allgemein bekannt ist, dass er eine Marketingerfindung ist und nichts über den tatsächlichen Ursprung des Spiels aussagt.",
     sternhalma_history_version_title: "Diese Version",
-    sternhalma_history_version_p1: "PaperGames spielt die klassische Zweispieler-Partie auf dem vollen Brett mit 121 Löchern: zehn Murmeln pro Seite starten in einer Spitze und wetteifern darum, die genau gegenüberliegende Spitze zu füllen – dieselben Zug- und Sprungkettenregeln wie im vollen Mehrspieler-Original, nur zu zweit."
+    sternhalma_history_version_p1: "PaperGames spielt die klassische Zweispieler-Partie auf dem vollen Brett mit 121 Löchern: zehn Murmeln pro Seite starten in einer Spitze und wetteifern darum, die genau gegenüberliegende Spitze zu füllen – dieselben Zug- und Sprungkettenregeln wie im vollen Mehrspieler-Original, nur zu zweit.",
+    sternhalma_sum_goal: "Bring alle deine Murmeln in die gegenüberliegende Sternspitze.",
+    sternhalma_sum_step1: "Zieh eine Murmel in ein Nachbarloch.",
+    sternhalma_sum_step2: "Oder spring über eine Nachbarmurmel in das freie Loch dahinter.",
+    sternhalma_sum_step3: "Mehrere Sprünge in einem Zug sind erlaubt. Geschlagen wird nichts.",
+    sternhalma_pic_start: "Der Anfang auf dem Stern.",
+    sternhalma_pic_jump: "Die schwarze Murmel springt über die weiße.",
+    sternhalma_sum_end: "Wer zuerst alle zehn Murmeln drüben hat, gewinnt.",
 });
 I18n.markTextLoaded("de");

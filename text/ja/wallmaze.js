@@ -24,6 +24,14 @@ Object.assign(STRINGS.ja, {
     wallmaze_history_names_title: "別の名前を使う理由",
     wallmaze_history_names_p1: "同じ遊び方のゲームは、Quoridorという名前でも販売されています。QuoridorはGigamicの登録商標です。PaperGamesはGigamicともそのゲームとも関係がないため、壁の迷路という独自の名前を使っています。",
     wallmaze_history_version_title: "このバージョンについて",
-    wallmaze_history_version_p1: "PaperGamesでは、9×9の盤で、1人あたり10枚の壁を使って遊びます。壁を置く操作はそれ専用の小さなモードになっています。「壁を置く」をタップし、盤上のどこかをタップすると、そこに置ける一番近い合法な壁が表示され、確定できます。正確な場所を狙わなくてもよい、タッチスクリーンにやさしい仕様です。"
+    wallmaze_history_version_p1: "PaperGamesでは、9×9の盤で、1人あたり10枚の壁を使って遊びます。壁を置く操作はそれ専用の小さなモードになっています。「壁を置く」をタップし、盤上のどこかをタップすると、そこに置ける一番近い合法な壁が表示され、確定できます。正確な場所を狙わなくてもよい、タッチスクリーンにやさしい仕様です。",
+  wallmaze_sum_goal: "最初にボードの反対側に到達する。",
+  wallmaze_sum_step1: "ポーンを上下左右に1マス動かす。",
+  wallmaze_sum_step2: "または10枚ある壁を1枚置く。",
+  wallmaze_sum_step3: "壁で道を完全に塞いではならない。",
+  wallmaze_pic_start: "両方のポーンはそれぞれの端の中央からスタートする。",
+  wallmaze_pic_wall: "壁の長さは2マス分。",
+  wallmaze_pic_jump: "ポーンが隣り合っている場合、飛び越えることができる。",
+  wallmaze_sum_end: "一番奥の列に最初に到達したポーンの勝ち。"
 });
 I18n.markTextLoaded("ja");

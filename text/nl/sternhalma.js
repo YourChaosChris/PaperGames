@@ -22,6 +22,13 @@ Object.assign(STRINGS.nl, {
     sternhalma_history_legacy_p1: "Sterrendam sloeg snel aan en is tot op de dag van vandaag wereldwijd populair. In de volledige vorm ondersteunt het twee, drie, vier of zes spelers tegelijk, elk startend in zijn eigen punt van de ster - een gezellige variant die vooral populair is als familiespel, met meer keuze in het aantal spelers dan bij zijn voorganger Halma, dat meestal met twee of vier wordt gespeeld.",
     sternhalma_history_legacy_p2: "De naam is sindsdien blijven hangen in Engelstalige landen, ook al wordt algemeen erkend dat het een marketinguitvinding is en geen beschrijving van de werkelijke oorsprong van het spel.",
     sternhalma_history_version_title: "Deze Versie",
-    sternhalma_history_version_p1: "PaperGames speelt de klassieke tweespelerspartij op het volledige bord met 121 gaatjes: tien knikkers per kant beginnen in één punt en strijden om de precies tegenoverliggende punt te vullen - dezelfde beweeg- en sprongkettenregels als het volledige spel voor meerdere spelers, maar dan met z'n tweeën."
+    sternhalma_history_version_p1: "PaperGames speelt de klassieke tweespelerspartij op het volledige bord met 121 gaatjes: tien knikkers per kant beginnen in één punt en strijden om de precies tegenoverliggende punt te vullen - dezelfde beweeg- en sprongkettenregels als het volledige spel voor meerdere spelers, maar dan met z'n tweeën.",
+  sternhalma_sum_goal: "Breng al je knikkers naar het tegenoverliggende punt van de ster.",
+  sternhalma_sum_step1: "Beweeg een knikker één gat naar een buur.",
+  sternhalma_sum_step2: "Of spring over een naburige knikker naar het lege gat erachter.",
+  sternhalma_sum_step3: "Meerdere sprongen in een beurt zijn toegestaan. Er wordt niets genomen.",
+  sternhalma_pic_start: "Het begin op de ster.",
+  sternhalma_pic_jump: "De zwarte knikker springt over de witte.",
+  sternhalma_sum_end: "De eerste met alle tien knikkers over wint."
 });
 I18n.markTextLoaded("nl");

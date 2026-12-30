@@ -28,6 +28,13 @@ Object.assign(STRINGS.nl, {
     reversi_history_modern_p1: "Othello bleek een ongewoon geschikt onderwerp voor computeronderzoek naar spelen: de regels zijn eenvoudig, maar het enorme aantal bereikbare stellingen hield naïeve strategieën lange tijd tegen.",
     reversi_history_modern_p2: "In augustus 1997 versloeg Michael Buro's programma Logistello de regerend menselijk wereldkampioen Takeshi Murakami met 6 tegen 0 - een historisch resultaat dat in hetzelfde jaar viel als Deep Blues overwinning in het schaken. Othello-engines zijn sindsdien alleen maar sterker geworden, en het spel wordt nu voor een breed scala aan stellingen als opgelost, of vrijwel opgelost, beschouwd.",
     reversi_history_names_title: "Waarom Reversi",
-    reversi_history_names_p1: "Reversi zelf stamt uit de 19e eeuw en is vrij van rechten. Othello is een geregistreerd merk. PaperGames heeft geen band met de houders van dit merk en gebruikt daarom de oudere naam Reversi."
+    reversi_history_names_p1: "Reversi zelf stamt uit de 19e eeuw en is vrij van rechten. Othello is een geregistreerd merk. PaperGames heeft geen band met de houders van dit merk en gebruikt daarom de oudere naam Reversi.",
+  reversi_sum_goal: "Heb meer schijven dan de andere kant aan het einde.",
+  reversi_sum_step1: "Zwart begint.",
+  reversi_sum_step2: "Plaats een schijf zo dat vijandelijke schijven tussen deze en een andere van jou liggen.",
+  reversi_sum_step3: "Die schijven worden jouw kleur. Geen zulke zet: je slaat over.",
+  reversi_pic_start: "Het begin: twee schijven elk.",
+  reversi_pic_flip: "Zwart speelt rechts: beide witte schijven worden zwart.",
+  reversi_sum_end: "Het spel eindigt wanneer niemand kan bewegen. Meer schijven wint."
 });
 I18n.markTextLoaded("nl");

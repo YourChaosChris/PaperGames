@@ -26,6 +26,13 @@ Object.assign(STRINGS.it, {
     hex_history_math_p1: "Hex è un soggetto prediletto nella teoria dei giochi e nella topologia grazie a un fatto pulito e dimostrabile: il gioco non può mai finire in patta - una conseguenza della stessa matematica alla base del teorema del punto fisso di Brouwer - il che significa anche che un argomento di \"furto di strategia\" dimostra che il primo giocatore deve avere una strategia vincente, anche se nessuno sa quale sia effettivamente quella strategia per tavolieri più grandi.",
     hex_history_math_p2: "Risolvere completamente Hex diventa drammaticamente più difficile man mano che il tavoliere cresce: la ricerca computerizzata ha risolto completamente tutti i tavolieri fino a 9x9 e solo alcune aperture sul 10x10, ma la dimensione standard da torneo 11x11 e quelle più grandi restano irrisolte, il che rende Hex un obiettivo continuo sia per la ricerca sull'IA nei giochi sia per la teoria dei giochi combinatoria.",
     hex_history_version_title: "Questa versione",
-    hex_history_version_p1: "PaperGames gioca su un tavoliere 9x9, una dimensione che mantiene le partite comodamente più brevi pur lasciando comunque un margine reale sia alla strategia di collegamento sia a quella di blocco. Nelle impostazioni si può scegliere anche un tavoliere 11 × 11."
+    hex_history_version_p1: "PaperGames gioca su un tavoliere 9x9, una dimensione che mantiene le partite comodamente più brevi pur lasciando comunque un margine reale sia alla strategia di collegamento sia a quella di blocco. Nelle impostazioni si può scegliere anche un tavoliere 11 × 11.",
+  hex_sum_goal: "Collega i tuoi due bordi con una catena ininterrotta.",
+  hex_sum_step1: "Nero unisce alto e basso, Bianco sinistra e destra.",
+  hex_sum_step2: "Posiziona una pietra su qualsiasi esagono vuoto.",
+  hex_sum_step3: "Le pietre non si muovono mai. Bianco può scambiare i lati dopo la prima pietra.",
+  hex_pic_stone: "I bordi spessi appartengono a Nero, le linee doppie a Bianco.",
+  hex_sum_end: "La prima catena finita vince. Non c'è pareggio.",
+  hex_pic_win: "Nero ha unito alto e basso."
 });
 I18n.markTextLoaded("it");

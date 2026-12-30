@@ -51,6 +51,14 @@ Object.assign(STRINGS.es, {
     checkers_history_spread_p2: "Se han celebrado campeonatos nacionales y mundiales desde el siglo XIX, y el juego competitivo organizado en Gran Bretaña, Estados Unidos y otros lugares ha producido generaciones de jugadores célebres y aperturas muy estudiadas.",
     checkers_history_modern_title: "Un juego resuelto",
     checkers_history_modern_p1: "Las damas ocupan un lugar único en la teoría de juegos: en 2007, tras casi dos décadas de cálculo, el programa Chinook de Jonathan Schaeffer demostró que las damas terminan en tablas con un juego perfecto por ambos bandos: el juego más complejo resuelto de forma tan exhaustiva hasta la fecha.",
-    checkers_history_modern_p2: "Eso no hace que las damas sean menos divertidas de jugar: al igual que un final resuelto en ajedrez, conocer el resultado teórico no cambia en nada la habilidad necesaria para llevar una partida real sobre el tablero."
+    checkers_history_modern_p2: "Eso no hace que las damas sean menos divertidas de jugar: al igual que un final resuelto en ajedrez, conocer el resultado teórico no cambia en nada la habilidad necesaria para llevar una partida real sobre el tablero.",
+  checkers_sum_goal: "Toma todas las piezas del otro lado, o déjalos sin movimiento.",
+  checkers_sum_step1: "Negro empieza. Muévete una casilla en diagonal hacia adelante.",
+  checkers_sum_step2: "Salta en diagonal por encima de un enemigo a la casilla vacía detrás.",
+  checkers_sum_step3: "Si puedes saltar, tienes que hacerlo. Sigue saltando si puedes.",
+  checkers_pic_step: "Un paso simple hacia adelante.",
+  checkers_pic_jump: "La pieza saltada se retira.",
+  checkers_sum_end: "Una pieza en la fila final se convierte en rey. También se mueve en diagonal hacia atrás.",
+  checkers_pic_king: "El rey recibe un anillo."
 });
 I18n.markTextLoaded("es");

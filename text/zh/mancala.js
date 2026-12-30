@@ -38,6 +38,13 @@ Object.assign(STRINGS.zh, {
     mancala_history_spread_p2: "正是这种多样性，让曼卡拉游戏至今仍深深扎根于非洲和亚洲许多地区的日常生活之中，人们常常就在集市或庭院里随意对弈，工具不过是地上刻出的一块棋盘和一把种子或小石子。",
     mancala_history_modern_title: "卡拉哈棋：一套标准化规则",
     mancala_history_modern_p1: "PaperGames 采用的这套具体规则——两排各六个坑、两端各一个粮仓、吃子落入空坑、落入自己粮仓可获得额外回合——正是卡拉哈棋（Kalaha）。这一曼卡拉变体在 20 世纪中期的美国被注册为商标，并作为量产的桌面游戏而广为流行。",
-    mancala_history_modern_p2: "卡拉哈棋规则清晰、定义精确，很早就自然而然地适合被搬上计算机，如今它也是数字游戏与应用中最常见的曼卡拉规则之一，本应用也不例外。"
+    mancala_history_modern_p2: "卡拉哈棋规则清晰、定义精确，很早就自然而然地适合被搬上计算机，如今它也是数字游戏与应用中最常见的曼卡拉规则之一，本应用也不例外。",
+  mancala_sum_goal: "收集最多的种子进入你的仓库。",
+  mancala_sum_step1: "选你的一个坑。",
+  mancala_sum_step2: "将它的种子逐个投入接下来的坑。跳过其他仓库。",
+  mancala_sum_step3: "最后一个种子在你的仓库：再玩一次。",
+  mancala_pic_sow: "第三个坑：四颗种子向右，最后一颗进你的仓库。",
+  mancala_pic_take: "最后一颗落在你的空坑里：拿走它和对面的种子。",
+  mancala_sum_end: "当一方的坑空时游戏结束。种子多者胜。"
 });
 I18n.markTextLoaded("zh");

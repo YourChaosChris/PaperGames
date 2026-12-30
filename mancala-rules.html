@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_mancala_desc">One of the world's oldest game families: sow seeds around the board to fill your own store. Local 2-player or vs. the built-in engine, with captures and extra turns.</p>
       <p data-i18n="mancala_rules_intro">A quick reference for PaperGames's version of Mancala.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="mancala_sum_goal">Collect the most seeds in your store.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="mancala_sum_step1">Pick one of your pits.</li>
+          <li data-i18n="mancala_sum_step2">Drop its seeds one by one into the next pits. Skip the other store.</li>
+          <li data-i18n="mancala_sum_step3">Last seed in your store: go again.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="mancala-sow"></div>
+          <figcaption data-i18n="mancala_pic_sow">Third pit: four seeds go to the right, the last into your store.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="mancala-take"></div>
+          <figcaption data-i18n="mancala_pic_take">Last seed in your empty pit: you take it and the seeds opposite.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="mancala_sum_end">The game ends when one side's pits are empty. More seeds wins.</p>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="mancala_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt><span class="mancala-seed-icon" aria-hidden="true"></span> <span data-i18n="mancala_term_board">Pits and stores</span></dt>
@@ -139,5 +161,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/mancala.js"></script>
 </body>
 </html>

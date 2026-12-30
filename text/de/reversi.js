@@ -28,6 +28,13 @@ Object.assign(STRINGS.de, {
     reversi_history_modern_p1: "Othello erwies sich als ungewöhnlich ergiebiges Feld für die Computerspiel-Forschung: Die Regeln sind einfach, doch die schiere Zahl erreichbarer Stellungen ließ naive Strategien lange scheitern.",
     reversi_history_modern_p2: "Im August 1997 besiegte Michael Buros Programm Logistello den amtierenden menschlichen Weltmeister Takeshi Murakami mit 6:0 – ein historisches Ergebnis, das im selben Jahr wie Deep Blues Sieg im Schach fiel. Othello-Engines sind seitdem nur noch stärker geworden, und das Spiel gilt für einen weiten Bereich von Stellungen inzwischen als gelöst oder nahezu gelöst.",
     reversi_history_names_title: "Warum Reversi",
-    reversi_history_names_p1: "Reversi selbst stammt aus dem 19. Jahrhundert und ist gemeinfrei. Othello ist eine eingetragene Marke. PaperGames steht in keiner Verbindung zu den Inhabern dieser Marke und verwendet deshalb den älteren Namen Reversi."
+    reversi_history_names_p1: "Reversi selbst stammt aus dem 19. Jahrhundert und ist gemeinfrei. Othello ist eine eingetragene Marke. PaperGames steht in keiner Verbindung zu den Inhabern dieser Marke und verwendet deshalb den älteren Namen Reversi.",
+    reversi_sum_goal: "Hab am Ende mehr Steine als der Gegner.",
+    reversi_sum_step1: "Schwarz beginnt.",
+    reversi_sum_step2: "Setz einen Stein so, dass gegnerische Steine zwischen ihm und einem eigenen liegen.",
+    reversi_sum_step3: "Diese Steine bekommen deine Farbe. Geht das nirgends, setzt du aus.",
+    reversi_pic_start: "Der Anfang: je zwei Steine.",
+    reversi_pic_flip: "Schwarz setzt rechts: Beide weißen Steine werden schwarz.",
+    reversi_sum_end: "Kann niemand mehr ziehen, ist Schluss. Mehr Steine gewinnt.",
 });
 I18n.markTextLoaded("de");

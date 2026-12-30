@@ -28,6 +28,13 @@ Object.assign(STRINGS.pl, {
     reversi_history_modern_p1: "Othello okazało się niezwykle dobrym tematem dla badań nad komputerowym graniem w gry: jego zasady są proste, ale sama liczba osiągalnych pozycji przez długi czas uniemożliwiała działanie naiwnych strategii.",
     reversi_history_modern_p2: "W sierpniu 1997 roku program Logistello Michaela Buro pokonał panującego mistrza świata wśród ludzi, Takeshiego Murakamiego, 6:0 - przełomowy wynik, który przypadł na ten sam rok, co zwycięstwo Deep Blue w szachach. Od tamtej pory silniki do Othello stały się jeszcze silniejsze, a grę uznaje się dziś za rozwiązaną, albo niemal rozwiązaną, dla szerokiego zakresu pozycji.",
     reversi_history_names_title: "Dlaczego Reversi",
-    reversi_history_names_p1: "Samo Reversi pochodzi z XIX wieku i należy do domeny publicznej. Othello to zarejestrowany znak towarowy. PaperGames nie ma żadnego związku z właścicielami tego znaku i dlatego używa starszej nazwy Reversi."
+    reversi_history_names_p1: "Samo Reversi pochodzi z XIX wieku i należy do domeny publicznej. Othello to zarejestrowany znak towarowy. PaperGames nie ma żadnego związku z właścicielami tego znaku i dlatego używa starszej nazwy Reversi.",
+  reversi_sum_goal: "Na koniec miej więcej dysków niż przeciwnik.",
+  reversi_sum_step1: "Czarne zaczynają.",
+  reversi_sum_step2: "Umieść dysk tak, aby dyski przeciwnika znajdowały się między nim a innym Twoim dyskiem.",
+  reversi_sum_step3: "Te dyski zmieniają kolor na Twój. Brak takiego ruchu: pomijasz kolejkę.",
+  reversi_pic_start: "Początek: po dwa dyski dla każdego.",
+  reversi_pic_flip: "Czarne grają po prawej: oba białe dyski stają się czarne.",
+  reversi_sum_end: "Gra kończy się, gdy nikt nie może wykonać ruchu. Wygrywa większa liczba dysków."
 });
 I18n.markTextLoaded("pl");

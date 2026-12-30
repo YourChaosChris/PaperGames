@@ -27,6 +27,14 @@ Object.assign(STRINGS.fr, {
     senet_history_spread_p2: "La représentation la plus célèbre est une peinture murale de la tombe de la reine Néfertari (13e siècle avant notre ère), la montrant jouant seule au Senet - une scène comprise comme assurant un passage sûr vers l'au-delà plutôt qu'un simple loisir.",
     senet_history_modern_title: "Un plateau sans règlement",
     senet_history_modern_p1: "Aucun texte ancien décrivant les règles exactes du Senet n'a jamais été retrouvé. Tout ce qui se joue aujourd'hui, y compris la version d'PaperGames, est une reconstitution moderne assemblée à partir de plans de plateaux, du nombre de pièces retrouvées dans des sépultures, et de plateaux gréco-romains plus tardifs montrant des jeux apparentés dont les règles ont été conservées.",
-    senet_history_modern_p2: "La reconstitution de 1978 de l'égyptologue Timothy Kendall est l'un des points de départ les plus utilisés pour ces règlements modernes, mais - contrairement à un jeu résolu comme le Puissance 4 - il n'existe aucun moyen de savoir à quel point l'un ou l'autre se rapproche de la façon dont le Senet était réellement joué il y a trois mille ans."
+    senet_history_modern_p2: "La reconstitution de 1978 de l'égyptologue Timothy Kendall est l'un des points de départ les plus utilisés pour ces règlements modernes, mais - contrairement à un jeu résolu comme le Puissance 4 - il n'existe aucun moyen de savoir à quel point l'un ou l'autre se rapproche de la façon dont le Senet était réellement joué il y a trois mille ans.",
+  senet_sum_goal: "Amène toutes tes 5 pièces hors du tracé en premier.",
+  senet_sum_step1: "Lance quatre bâtons. Compte les côtés marqués ; aucun vaut 6.",
+  senet_sum_step2: "Déplace une pièce de ce nombre de cases.",
+  senet_sum_step3: "Un ennemi seul peut être frappé. Deux ensemble sont en sécurité.",
+  senet_pic_track: "Le tracé serpente en trois rangées. 15 et 26 sont spéciaux.",
+  senet_pic_sticks: "Trois côtés marqués valent 3. Aucun vaut 6.",
+  senet_pic_hit: "La pièce blanche va là d'où venait la noire.",
+  senet_sum_end: "Il te faut le nombre exact pour sortir. Les 5 hors du tracé gagnent."
 });
 I18n.markTextLoaded("fr");

@@ -22,6 +22,13 @@ Object.assign(STRINGS.zh, {
     halma_history_legacy_p1: "哈尔玛跳棋通常被视为“中国跳棋”的直接祖先，后者把哈尔玛的方形棋盘、以及支持四人对局的矩形布局，换成了一块六角星形棋盘——尽管名字里带着“中国”，中国跳棋其实与中国并无特别关联，也并非在中国发明。",
     halma_history_legacy_p2: "原版哈尔玛跳棋支持二人或四人对局，传统上在 16x16 的棋盘上进行，二人对局时每方营地各有 19 枚棋子，四人对局时各有 13 枚；此外也有更小巧、节奏更快的双人变体。",
     halma_history_version_title: "本应用的版本",
-    halma_history_version_p1: "PaperGames 采用一种更小巧的双人变体：10x10 的棋盘、每方十枚棋子、四排三角形营地，保留了与原版相同的移动和连跳规则，但对局明显比完整的 16x16 原版要短得多。"
+    halma_history_version_p1: "PaperGames 采用一种更小巧的双人变体：10x10 的棋盘、每方十枚棋子、四排三角形营地，保留了与原版相同的移动和连跳规则，但对局明显比完整的 16x16 原版要短得多。",
+  halma_sum_goal: "把你所有的棋子带到对面的角落。",
+  halma_sum_step1: "移动一个棋子一格，8个方向都可选。",
+  halma_sum_step2: "或跳过一个相邻的棋子到它后面的空位。",
+  halma_sum_step3: "一个回合中可以进行多次跳跃。不涉及抓取。",
+  halma_pic_start: "每一边都从自己的角落开始。",
+  halma_pic_jump: "一个回合中两次跳跃。",
+  halma_sum_end: "第一个把所有10个棋子带到对面的人赢。"
 });
 I18n.markTextLoaded("zh");

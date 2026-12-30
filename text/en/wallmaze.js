@@ -24,6 +24,14 @@ Object.assign(STRINGS.en, {
     wallmaze_history_names_title: "Why a Different Name",
     wallmaze_history_names_p1: "The same game principle is also sold under the name Quoridor, a registered trademark of Gigamic. PaperGames is not affiliated with Gigamic or that game and therefore uses its own name, Wall Maze.",
     wallmaze_history_version_title: "This Version",
-    wallmaze_history_version_p1: "PaperGames plays on a 9x9 board with ten walls per player. Placing a wall is a small mode of its own: tap \"Place a wall\", tap anywhere on the board to preview the nearest legal wall there, and confirm - a deliberately forgiving target on a touchscreen, rather than needing to hit a precise spot."
+    wallmaze_history_version_p1: "PaperGames plays on a 9x9 board with ten walls per player. Placing a wall is a small mode of its own: tap \"Place a wall\", tap anywhere on the board to preview the nearest legal wall there, and confirm - a deliberately forgiving target on a touchscreen, rather than needing to hit a precise spot.",
+    wallmaze_sum_goal: "Reach the other side of the board first.",
+    wallmaze_sum_step1: "Move your pawn one square: up, down, left or right.",
+    wallmaze_sum_step2: "Or place one of your 10 walls.",
+    wallmaze_sum_step3: "A wall may never shut the way completely.",
+    wallmaze_pic_start: "Both pawns start in the middle of their edge.",
+    wallmaze_pic_wall: "A wall is two squares long.",
+    wallmaze_pic_jump: "Pawns side by side: you may jump over.",
+    wallmaze_sum_end: "The first pawn on the far row wins.",
 });
 I18n.markTextLoaded("en");

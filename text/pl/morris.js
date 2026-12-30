@@ -39,6 +39,13 @@ Object.assign(STRINGS.pl, {
     morris_history_spread_p2: "Gra trafiła nawet do literatury: w \"Śnie nocy letniej\" Szekspira Tytania skarży się, że \"młynek zarósł błotem\", opisując zewnętrzną planszę wyciętą w trawie, zalaną wodą i nienadającą się do gry.",
     morris_history_modern_title: "Wciąż grana na całym świecie",
     morris_history_modern_p1: "Gra przetrwała do dziś pod dziesiątkami regionalnych nazw - Mühle w Niemczech, Merels w części Wielkiej Brytanii i niezliczone lokalne warianty gdzie indziej - i jest na tyle popularna, że obliczono jej pełną wartość teoriogrową: przy doskonałej grze młynek kończy się remisem.",
-    morris_history_modern_p2: "Ten wynik, ustalony dzięki analizie komputerowej w latach 90. XX wieku, stawia ją w tym samym rzadkim gronie co warcaby: gra na tyle stara, że grali w nią średniowieczni królowie, a mimo to precyzyjnie rozwiązana przez współczesne komputery."
+    morris_history_modern_p2: "Ten wynik, ustalony dzięki analizie komputerowej w latach 90. XX wieku, stawia ją w tym samym rzadkim gronie co warcaby: gra na tyle stara, że grali w nią średniowieczni królowie, a mimo to precyzyjnie rozwiązana przez współczesne komputery.",
+  morris_sum_goal: "Zostaw przeciwnikowi tylko dwa kamienie lub brak ruchów.",
+  morris_sum_step1: "Najpierw ułóż swoje 9 kamieni jeden po drugim.",
+  morris_sum_step2: "Następnie przesuń kamień wzdłuż linii do następnego punktu.",
+  morris_sum_step3: "Trzy w linii to młynek: zabierz kamień przeciwnika.",
+  morris_pic_mill: "Czarne zamykają młynek i zabierają biały kamień.",
+  morris_sum_end: "Mając tylko trzy kamienie, możesz skakać. Z dwoma przegrałeś.",
+  morris_pic_end: "Białe mają tylko dwa kamienie: czarne wygrywają."
 });
 I18n.markTextLoaded("pl");

@@ -24,6 +24,14 @@ Object.assign(STRINGS.zh, {
     wallmaze_history_names_title: "为什么用另一个名字",
     wallmaze_history_names_p1: "同样的玩法也以 Quoridor 之名出售，Quoridor 是 Gigamic 的注册商标。PaperGames 与 Gigamic 及该游戏没有任何关联，因此使用自己的名称“墙壁迷宫”。",
     wallmaze_history_version_title: "本应用的版本",
-    wallmaze_history_version_p1: "PaperGames 使用 9x9 棋盘，每人十面木墙。放置木墙自成一种独立的操作模式：点击“放置木墙”，在棋盘上任意位置点击即可预览最近的合法放置位置，再点击确认——这是特意为触屏设备设计的、更为宽容的操作方式，而不需要精确点中某个特定位置。"
+    wallmaze_history_version_p1: "PaperGames 使用 9x9 棋盘，每人十面木墙。放置木墙自成一种独立的操作模式：点击“放置木墙”，在棋盘上任意位置点击即可预览最近的合法放置位置，再点击确认——这是特意为触屏设备设计的、更为宽容的操作方式，而不需要精确点中某个特定位置。",
+  wallmaze_sum_goal: "第一个到达棋盘另一边。",
+  wallmaze_sum_step1: "把你的棋子移动一格：上、下、左或右。",
+  wallmaze_sum_step2: "或放置你的10面墙之一。",
+  wallmaze_sum_step3: "一面墙永远不能完全封住路。",
+  wallmaze_pic_start: "双方棋子都从自己那条边的中间出发。",
+  wallmaze_pic_wall: "一面墙长两格。",
+  wallmaze_pic_jump: "两个棋子相邻时，可以跳过去。",
+  wallmaze_sum_end: "先到达对面最后一排的一方获胜。"
 });
 I18n.markTextLoaded("zh");

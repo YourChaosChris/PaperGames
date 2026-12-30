@@ -38,6 +38,13 @@ Object.assign(STRINGS.pl, {
     mancala_history_spread_p2: "Ta różnorodność to jeden z powodów, dla których gry z rodziny mancali pozostają głęboko wrośnięte w codzienną kulturę znacznej części Afryki i Azji, często rozgrywane od niechcenia na targowiskach i podwórkach, z niczym więcej niż planszą wydrapaną w ziemi i garścią ziaren lub kamyków.",
     mancala_history_modern_title: "Kalaha: ujednolicony zestaw zasad",
     mancala_history_modern_p1: "Konkretny zestaw zasad, którego używa PaperGames - dwa rzędy po sześć dołków, skarbiec na każdym końcu, zbijanie do pustego dołka i dodatkowy ruch za wylądowanie we własnym skarbcu - to Kalaha, wariant mancali opatentowany i spopularyzowany jako masowo produkowana gra planszowa w połowie XX wieku w Stanach Zjednoczonych.",
-    mancala_history_modern_p2: "Przejrzyste, precyzyjnie zdefiniowane zasady Kalahy sprawiły, że od wczesnych lat naturalnie nadawała się do komputerów, i dziś jest to jeden z najczęściej spotykanych zestawów zasad mancali w cyfrowych grach i aplikacjach na całym świecie, w tym w tej."
+    mancala_history_modern_p2: "Przejrzyste, precyzyjnie zdefiniowane zasady Kalahy sprawiły, że od wczesnych lat naturalnie nadawała się do komputerów, i dziś jest to jeden z najczęściej spotykanych zestawów zasad mancali w cyfrowych grach i aplikacjach na całym świecie, w tym w tej.",
+  mancala_sum_goal: "Zbierz najwięcej nasion w swoim magazynie.",
+  mancala_sum_step1: "Wybierz jeden ze swoich dołków.",
+  mancala_sum_step2: "Wrzucaj jego nasiona po kolei do następnych dołków. Pomiń drugi magazyn.",
+  mancala_sum_step3: "Ostatnie nasiono w Twoim magazynie: grasz ponownie.",
+  mancala_pic_sow: "Trzeci dołek: cztery nasiona idą w prawo, ostatnie do Twojego magazynu.",
+  mancala_pic_take: "Ostatnie nasiono w Twoim pustym dołku: zabierasz je oraz nasiona naprzeciwko.",
+  mancala_sum_end: "Gra kończy się, gdy dołki jednej strony są puste. Więcej nasion wygrywa."
 });
 I18n.markTextLoaded("pl");

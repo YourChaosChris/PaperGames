@@ -38,6 +38,13 @@ Object.assign(STRINGS.es, {
     mancala_history_spread_p2: "Esa variedad es parte de la razón por la que los juegos de mancala siguen profundamente arraigados en la cultura cotidiana de gran parte de África y Asia, jugados a menudo de forma casual en mercados y patios con nada más que un tablero rayado en el suelo y un puñado de semillas o piedrecitas.",
     mancala_history_modern_title: "Kalaha: un conjunto de reglas estandarizado",
     mancala_history_modern_p1: "El conjunto de reglas concreto que usa PaperGames —dos filas de seis hoyos, un almacén en cada extremo, capturar en un hoyo vacío, y un turno extra por caer en tu propio almacén— es el Kalaha, una variante de mancala que fue registrada como marca y popularizada como juego de mesa producido en masa en Estados Unidos a mediados del siglo XX.",
-    mancala_history_modern_p2: "Las reglas limpias y precisamente definidas del Kalaha lo convirtieron pronto en algo natural para los ordenadores, y hoy es uno de los conjuntos de reglas de mancala más comunes en juegos y apps digitales de todo el mundo, incluido este."
+    mancala_history_modern_p2: "Las reglas limpias y precisamente definidas del Kalaha lo convirtieron pronto en algo natural para los ordenadores, y hoy es uno de los conjuntos de reglas de mancala más comunes en juegos y apps digitales de todo el mundo, incluido este.",
+  mancala_sum_goal: "Reúne la mayoría de las semillas en tu almacén.",
+  mancala_sum_step1: "Elige uno de tus hoyos.",
+  mancala_sum_step2: "Siembra sus semillas una por una en los hoyos siguientes. Salta el otro almacén.",
+  mancala_sum_step3: "Última semilla en tu almacén: juega de nuevo.",
+  mancala_pic_sow: "Tercer hoyo: cuatro semillas van a la derecha, la última a tu almacén.",
+  mancala_pic_take: "Última semilla en tu hoyo vacío: la tomas con las semillas de enfrente.",
+  mancala_sum_end: "El juego termina cuando los hoyos de un lado están vacíos. Gana quien tiene más semillas."
 });
 I18n.markTextLoaded("es");

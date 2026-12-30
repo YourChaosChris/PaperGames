@@ -27,6 +27,14 @@ Object.assign(STRINGS.es, {
     senet_history_spread_p2: "La representación más famosa es una pintura mural de la tumba de la reina Nefertari (siglo XIII a. C.), que la muestra jugando al Senet sola: una escena entendida como una forma de asegurar un tránsito seguro por el más allá, más que un simple ocio.",
     senet_history_modern_title: "Un tablero sin libro de reglas",
     senet_history_modern_p1: "Nunca se ha encontrado ningún texto antiguo que describa las reglas exactas del Senet. Todo lo que se juega hoy, incluida la versión de PaperGames, es una reconstrucción moderna elaborada a partir de disposiciones de tableros, el número de piezas halladas en enterramientos, y tableros grecorromanos posteriores que muestran juegos emparentados con reglas registradas.",
-    senet_history_modern_p2: "La reconstrucción de 1978 del egiptólogo Timothy Kendall es uno de los puntos de partida más usados para estos conjuntos de reglas modernos, aunque —a diferencia de un juego resuelto como el Conecta 4— no hay forma de saber cuán fielmente coincide alguno de ellos con la forma en que realmente se jugaba al Senet hace tres mil años."
+    senet_history_modern_p2: "La reconstrucción de 1978 del egiptólogo Timothy Kendall es uno de los puntos de partida más usados para estos conjuntos de reglas modernos, aunque —a diferencia de un juego resuelto como el Conecta 4— no hay forma de saber cuán fielmente coincide alguno de ellos con la forma en que realmente se jugaba al Senet hace tres mil años.",
+  senet_sum_goal: "Mueve todas tus 5 piezas fuera de la pista primero.",
+  senet_sum_step1: "Lanza cuatro palos. Cuenta los lados marcados; ninguno vale 6.",
+  senet_sum_step2: "Mueve una pieza esas casillas.",
+  senet_sum_step3: "Un enemigo solo puede ser golpeado. Dos juntos están a salvo.",
+  senet_pic_track: "La pista serpentea en tres filas. 15 y 26 son especiales.",
+  senet_pic_sticks: "Tres lados marcados son 3. Ninguno es 6.",
+  senet_pic_hit: "La pieza blanca intercambia de vuelta a donde vino el negro.",
+  senet_sum_end: "Necesitas el número exacto para salir. Las 5 fuera ganan."
 });
 I18n.markTextLoaded("es");

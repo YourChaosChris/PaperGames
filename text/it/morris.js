@@ -39,6 +39,13 @@ Object.assign(STRINGS.it, {
     morris_history_spread_p2: "Fece perfino la sua comparsa in letteratura: nel Sogno di una notte di mezza estate di Shakespeare, Titania si lamenta che \"il filetto è pieno di fango\", descrivendo un tavoliere all'aperto tagliato nell'erba, rimasto allagato e ingiocabile.",
     morris_history_modern_title: "Ancora giocato in tutto il mondo",
     morris_history_modern_p1: "Il gioco sopravvive oggi sotto decine di nomi regionali - Mühle in Germania, Merels in alcune parti della Gran Bretagna, e innumerevoli varianti locali altrove - ed è abbastanza popolare da aver visto calcolato il suo valore teorico completo: con gioco perfetto, il Filetto è patta.",
-    morris_history_modern_p2: "Quel risultato, stabilito da un'analisi al computer negli anni '90, lo colloca nella stessa rara compagnia della dama: un gioco abbastanza antico da essere stato giocato dai re medievali, e risolto con precisione dai computer moderni."
+    morris_history_modern_p2: "Quel risultato, stabilito da un'analisi al computer negli anni '90, lo colloca nella stessa rara compagnia della dama: un gioco abbastanza antico da essere stato giocato dai re medievali, e risolto con precisione dai computer moderni.",
+  morris_sum_goal: "Lascia all'altro lato solo due pietre, o nessuna mossa.",
+  morris_sum_step1: "Prima posiziona le tue 9 pietre una alla volta.",
+  morris_sum_step2: "Poi muovi una pietra lungo una linea al punto successivo.",
+  morris_sum_step3: "Tre in linea è un mulino: prendi una pietra nemica.",
+  morris_pic_mill: "Nero chiude un mulino e prende una pietra bianca.",
+  morris_sum_end: "Con solo tre pietre puoi saltare. Con due hai perso.",
+  morris_pic_end: "Bianco ha solo due pietre rimaste: Nero vince."
 });
 I18n.markTextLoaded("it");

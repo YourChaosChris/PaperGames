@@ -24,6 +24,14 @@ Object.assign(STRINGS.de, {
     wallmaze_history_names_title: "Warum ein anderer Name",
     wallmaze_history_names_p1: "Dasselbe Spielprinzip wird auch unter dem Namen Quoridor verkauft, einer eingetragenen Marke von Gigamic. PaperGames steht in keiner Verbindung zu Gigamic oder zu diesem Spiel und verwendet deshalb den eigenen Namen Mauerlabyrinth.",
     wallmaze_history_version_title: "Diese Version",
-    wallmaze_history_version_p1: "PaperGames spielt auf einem 9x9-Brett mit zehn Mauern pro Spieler. Eine Mauer zu platzieren ist ein eigener kleiner Modus: \"Mauer platzieren\" antippen, irgendwo auf dem Brett antippen, um die nächstgelegene erlaubte Mauer dort in der Vorschau zu sehen, und bestätigen – ein auf einem Touchscreen bewusst großzügiges Ziel, statt eine genaue Stelle treffen zu müssen."
+    wallmaze_history_version_p1: "PaperGames spielt auf einem 9x9-Brett mit zehn Mauern pro Spieler. Eine Mauer zu platzieren ist ein eigener kleiner Modus: \"Mauer platzieren\" antippen, irgendwo auf dem Brett antippen, um die nächstgelegene erlaubte Mauer dort in der Vorschau zu sehen, und bestätigen – ein auf einem Touchscreen bewusst großzügiges Ziel, statt eine genaue Stelle treffen zu müssen.",
+    wallmaze_sum_goal: "Erreiche zuerst die andere Seite des Bretts.",
+    wallmaze_sum_step1: "Zieh deine Figur ein Feld: hoch, runter, links oder rechts.",
+    wallmaze_sum_step2: "Oder setz eine deiner 10 Mauern.",
+    wallmaze_sum_step3: "Eine Mauer darf den Weg nie ganz versperren.",
+    wallmaze_pic_start: "Beide Figuren starten in der Mitte ihrer Kante.",
+    wallmaze_pic_wall: "Eine Mauer ist zwei Felder lang.",
+    wallmaze_pic_jump: "Stehen die Figuren nebeneinander, darfst du springen.",
+    wallmaze_sum_end: "Wer zuerst die gegenüberliegende Reihe erreicht, gewinnt.",
 });
 I18n.markTextLoaded("de");

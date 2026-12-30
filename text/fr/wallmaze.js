@@ -24,6 +24,14 @@ Object.assign(STRINGS.fr, {
     wallmaze_history_names_title: "Pourquoi un autre nom",
     wallmaze_history_names_p1: "Le même principe de jeu existe dans le commerce sous le nom de Quoridor, une marque déposée de Gigamic. PaperGames n'a aucun lien avec Gigamic ni avec ce jeu et utilise donc son propre nom, Labyrinthe de Murs.",
     wallmaze_history_version_title: "Cette version",
-    wallmaze_history_version_p1: "PaperGames joue sur un plateau de 9x9 avec dix murs par joueur. Poser un mur est un petit mode à part entière : appuyez sur « Poser un mur », touchez n'importe où sur le plateau pour prévisualiser le mur légal le plus proche à cet endroit, puis confirmez - une cible délibérément tolérante sur un écran tactile, plutôt que d'exiger de viser un point précis."
+    wallmaze_history_version_p1: "PaperGames joue sur un plateau de 9x9 avec dix murs par joueur. Poser un mur est un petit mode à part entière : appuyez sur « Poser un mur », touchez n'importe où sur le plateau pour prévisualiser le mur légal le plus proche à cet endroit, puis confirmez - une cible délibérément tolérante sur un écran tactile, plutôt que d'exiger de viser un point précis.",
+  wallmaze_sum_goal: "Atteins l'autre côté du plateau en premier.",
+  wallmaze_sum_step1: "Déplace ton pion d'une case : haut, bas, gauche ou droite.",
+  wallmaze_sum_step2: "Ou place l'un de tes 10 murs.",
+  wallmaze_sum_step3: "Un mur ne doit jamais bloquer complètement le chemin.",
+  wallmaze_pic_start: "Les deux pions commencent au milieu de leur bord.",
+  wallmaze_pic_wall: "Un mur fait deux cases de long.",
+  wallmaze_pic_jump: "Pions côte à côte : tu peux sauter par-dessus.",
+  wallmaze_sum_end: "Le premier pion sur la dernière rangée gagne."
 });
 I18n.markTextLoaded("fr");

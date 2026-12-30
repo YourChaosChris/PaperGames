@@ -28,6 +28,14 @@ Object.assign(STRINGS.fr, {
     ur_history_spread_p2: "Il a fallu attendre les années 1980 pour qu'Irving Finkel, conservateur au British Museum, traduise cette tablette et en tire, avec l'aide de la forme des plateaux, un règlement jouable - la base des règles qu'utilise cette application, plus de 4 400 ans après que le jeu a été enterré pour la première fois.",
     ur_history_modern_title: "Une renaissance surprise au 21e siècle",
     ur_history_modern_p1: "Le Jeu royal d'Ur est resté une curiosité de niche parmi les historiens jusqu'à ce qu'il trouve un large nouveau public en 2017, quand Irving Finkel l'a joué contre le populaire YouTubeur Tom Scott dans une vidéo du British Museum, très largement regardée depuis.",
-    ur_history_modern_p2: "Cette vidéo a déclenché une petite renaissance : sites de passionnés dédiés, tournois et versions numériques (dont celle-ci) permettent aujourd'hui à quiconque de jouer à un jeu à peu près aussi vieux que les pyramides de Gizeh."
+    ur_history_modern_p2: "Cette vidéo a déclenché une petite renaissance : sites de passionnés dédiés, tournois et versions numériques (dont celle-ci) permettent aujourd'hui à quiconque de jouer à un jeu à peu près aussi vieux que les pyramides de Gizeh.",
+  ur_sum_goal: "Amène tes 7 pièces à la maison en premier.",
+  ur_sum_step1: "Lance quatre dés : les pointes marquées comptent, 0 à 4.",
+  ur_sum_step2: "Déplace une pièce de ce nombre de cases. Avec 0, ton tour est fini.",
+  ur_sum_step3: "Si tu tombes sur un ennemi dans la rangée du milieu, il retourne au début.",
+  ur_pic_track: "Ton propre chemin. Sur une étoile tu es à l'abri et tu rejoues.",
+  ur_pic_dice: "Deux pointes marquées : tu bouges de 2.",
+  ur_pic_hit: "La pièce blanche revient à son point de départ.",
+  ur_sum_end: "Il te faut le nombre exact pour sortir. Les 7 à la maison gagnent."
 });
 I18n.markTextLoaded("fr");

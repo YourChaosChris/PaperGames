@@ -51,6 +51,14 @@ Object.assign(STRINGS.de, {
     checkers_history_spread_p2: "Seit dem 19. Jahrhundert werden nationale und Weltmeisterschaften ausgetragen; organisierter Wettkampfsport in Großbritannien, den USA und darüber hinaus brachte Generationen gefeierter Spieler und intensiv erforschter Eröffnungen hervor.",
     checkers_history_modern_title: "Ein gelöstes Spiel",
     checkers_history_modern_p1: "Dame nimmt in der Spieltheorie eine besondere Stellung ein: 2007 bewies Jonathan Schaeffers Programm Chinook nach fast zwei Jahrzehnten Rechenarbeit, dass Dame bei beidseitig perfektem Spiel remis endet – das komplexeste Spiel, das zu diesem Zeitpunkt derart vollständig gelöst war.",
-    checkers_history_modern_p2: "Das macht Dame nicht weniger unterhaltsam – wie ein gelöstes Endspiel im Schach ändert das Wissen um das theoretische Ergebnis nichts an dem Können, das eine echte Partie am Brett verlangt."
+    checkers_history_modern_p2: "Das macht Dame nicht weniger unterhaltsam – wie ein gelöstes Endspiel im Schach ändert das Wissen um das theoretische Ergebnis nichts an dem Können, das eine echte Partie am Brett verlangt.",
+    checkers_sum_goal: "Schlag alle gegnerischen Steine oder lass dem Gegner keinen Zug.",
+    checkers_sum_step1: "Schwarz beginnt. Zieh ein Feld schräg nach vorn.",
+    checkers_sum_step2: "Spring schräg über einen gegnerischen Stein auf das freie Feld dahinter.",
+    checkers_sum_step3: "Wer schlagen kann, muss. Geht ein weiterer Sprung, spring weiter.",
+    checkers_pic_step: "Ein normaler Schritt nach vorn.",
+    checkers_pic_jump: "Der übersprungene Stein kommt weg.",
+    checkers_sum_end: "Ein Stein auf der letzten Reihe wird Dame. Sie zieht auch schräg rückwärts.",
+    checkers_pic_king: "Die Dame bekommt einen Ring.",
 });
 I18n.markTextLoaded("de");

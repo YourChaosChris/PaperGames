@@ -24,6 +24,14 @@ Object.assign(STRINGS.nl, {
     wallmaze_history_names_title: "Waarom een andere naam",
     wallmaze_history_names_p1: "Hetzelfde spelprincipe wordt ook verkocht onder de naam Quoridor, een geregistreerd merk van Gigamic. PaperGames heeft geen band met Gigamic of dat spel en gebruikt daarom de eigen naam Muurlabyrint.",
     wallmaze_history_version_title: "Deze Versie",
-    wallmaze_history_version_p1: "PaperGames speelt op een 9x9-bord met tien muren per speler. Een muur plaatsen is een eigen kleine modus: tik op \"Muur plaatsen\", tik ergens op het bord om de dichtstbijzijnde toegestane muur daar in voorbeeld te zien, en bevestig - een op een touchscreen bewust ruim doelvlak, in plaats van een precieze plek te moeten raken."
+    wallmaze_history_version_p1: "PaperGames speelt op een 9x9-bord met tien muren per speler. Een muur plaatsen is een eigen kleine modus: tik op \"Muur plaatsen\", tik ergens op het bord om de dichtstbijzijnde toegestane muur daar in voorbeeld te zien, en bevestig - een op een touchscreen bewust ruim doelvlak, in plaats van een precieze plek te moeten raken.",
+  wallmaze_sum_goal: "Bereik als eerste de andere kant van het bord.",
+  wallmaze_sum_step1: "Beweeg je pion één vak: omhoog, omlaag, links of rechts.",
+  wallmaze_sum_step2: "Of plaats een van je 10 muren.",
+  wallmaze_sum_step3: "Een muur mag de weg nooit helemaal afsluiten.",
+  wallmaze_pic_start: "Beide pionen starten in het midden van hun rand.",
+  wallmaze_pic_wall: "Een muur is twee vakken lang.",
+  wallmaze_pic_jump: "Pionnen naast elkaar: je mag erover springen.",
+  wallmaze_sum_end: "De eerste pion aan de overkant wint."
 });
 I18n.markTextLoaded("nl");

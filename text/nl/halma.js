@@ -22,6 +22,13 @@ Object.assign(STRINGS.nl, {
     halma_history_legacy_p1: "Halma wordt meestal aangehaald als de directe voorloper van Chinese Checkers (Sterrendam), een later spel dat Halma's vierkante bord met zijn rechthoekige, voor 4 spelers geschikte indeling verruilde voor een zespuntig sterbord - ondanks de naam heeft Chinese Checkers geen bijzondere band met China en is het daar ook niet uitgevonden.",
     halma_history_legacy_p2: "Het originele spel ondersteunt twee of vier spelers en wordt traditioneel gespeeld op een 16x16-bord, met kampen van elk 19 stukken bij twee spelers en elk 13 bij vier; er bestaan ook kleinere en snellere varianten voor twee spelers.",
     halma_history_version_title: "Deze Versie",
-    halma_history_version_p1: "PaperGames speelt een kleinere tweespelersvariant: een 10x10-bord met tien stukken en een vierrijig driehoekig kamp per kant, met dezelfde beweeg- en sprongkettenregels, maar met merkbaar kortere partijen dan het volledige 16x16-origineel."
+    halma_history_version_p1: "PaperGames speelt een kleinere tweespelersvariant: een 10x10-bord met tien stukken en een vierrijig driehoekig kamp per kant, met dezelfde beweeg- en sprongkettenregels, maar met merkbaar kortere partijen dan het volledige 16x16-origineel.",
+  halma_sum_goal: "Breng al je stukken naar de tegenoverliggende hoek.",
+  halma_sum_step1: "Beweeg één stuk één vak in één van de 8 richtingen.",
+  halma_sum_step2: "Of spring over een naburig stuk naar het lege vak erachter.",
+  halma_sum_step3: "Meerdere sprongen in een beurt zijn toegestaan. Er wordt niets genomen.",
+  halma_pic_start: "Elke kant start in zijn hoek.",
+  halma_pic_jump: "Twee sprongen in één beurt.",
+  halma_sum_end: "De eerste met alle tien stukken over wint."
 });
 I18n.markTextLoaded("nl");

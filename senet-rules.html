@@ -79,6 +79,32 @@
       <p class="game-lead" data-i18n="home_senet_desc">One of the oldest known board games, from ancient Egypt. Local 2-player or vs. the built-in engine.</p>
       <p data-i18n="senet_rules_intro">A quick reference for how PaperGames plays Senet - a modern reconstruction of a game whose original rules were lost, so consider this one interpretation rather than the definitive one.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="senet_sum_goal">Move all your 5 pieces off the track first.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="senet_sum_step1">Throw four sticks. Count the marked sides; none counts 6.</li>
+          <li data-i18n="senet_sum_step2">Move one piece that many squares.</li>
+          <li data-i18n="senet_sum_step3">A lone enemy can be hit. Two together are safe.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="senet-track"></div>
+          <figcaption data-i18n="senet_pic_track">The track winds in three rows. 15 and 26 are special.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="senet-sticks"></div>
+          <figcaption data-i18n="senet_pic_sticks">Three marked sides are 3. None is 6.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="senet-hit"></div>
+          <figcaption data-i18n="senet_pic_hit">The white piece swaps back to where black came from.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="senet_sum_end">You need the exact number to leave. All 5 off wins.</p>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="senet_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt><span class="senet-icon-disc senet-icon-disc-a" aria-hidden="true"></span> <span data-i18n="senet_term_pieces">Pieces and the path</span></dt>
@@ -122,5 +148,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/senet.js"></script>
 </body>
 </html>

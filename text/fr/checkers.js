@@ -51,6 +51,14 @@ Object.assign(STRINGS.fr, {
     checkers_history_spread_p2: "Des championnats nationaux et mondiaux sont organisés depuis le 19e siècle, et une pratique compétitive structurée en Grande-Bretagne, aux États-Unis et au-delà a produit des générations de joueurs célèbres et d'ouvertures profondément étudiées.",
     checkers_history_modern_title: "Un jeu résolu",
     checkers_history_modern_p1: "Les dames occupent une place unique en théorie des jeux : en 2007, après près de deux décennies de calcul, le programme Chinook de Jonathan Schaeffer a prouvé que les dames sont une partie nulle si les deux camps jouent parfaitement - le jeu le plus complexe résolu aussi complètement à l'époque.",
-    checkers_history_modern_p2: "Cela ne rend pas les dames moins amusantes à jouer pour autant - comme pour une finale résolue aux échecs, connaître le résultat théorique ne change rien à l'habileté nécessaire pour mener une vraie partie sur le plateau."
+    checkers_history_modern_p2: "Cela ne rend pas les dames moins amusantes à jouer pour autant - comme pour une finale résolue aux échecs, connaître le résultat théorique ne change rien à l'habileté nécessaire pour mener une vraie partie sur le plateau.",
+  checkers_sum_goal: "Prends toutes les pièces de l'autre côté, ou laisse-le sans coup.",
+  checkers_sum_step1: "Noir commence. Avance d'une case en diagonale.",
+  checkers_sum_step2: "Saute un ennemi en diagonale sur la case vide derrière.",
+  checkers_sum_step3: "Si tu peux sauter, tu dois. Saute dès que possible.",
+  checkers_pic_step: "Un pas simple en avant.",
+  checkers_pic_jump: "La pièce sautée est retirée.",
+  checkers_sum_end: "Une pièce sur la dernière rangée devient roi. Elle se déplace aussi en diagonale vers l'arrière.",
+  checkers_pic_king: "Le roi reçoit un anneau."
 });
 I18n.markTextLoaded("fr");

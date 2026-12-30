@@ -28,6 +28,14 @@ Object.assign(STRINGS.it, {
     ur_history_spread_p2: "Ci vollero fino agli anni '80 perché il curatore del British Museum Irving Finkel traducesse quella tavoletta e, insieme alla forma dei tavolieri, ne ricavasse un regolamento giocabile - la base delle regole usate in questa app, più di 4.400 anni dopo che il gioco fu sepolto per la prima volta.",
     ur_history_modern_title: "Un'inattesa rinascita nel XXI secolo",
     ur_history_modern_p1: "Il Gioco Reale di Ur rimase una curiosità di nicchia tra gli storici finché non trovò un ampio nuovo pubblico nel 2017, quando Irving Finkel lo giocò contro il noto youtuber Tom Scott in un video del British Museum che da allora è stato visto moltissimo.",
-    ur_history_modern_p2: "Quel video innescò una piccola rinascita: siti di appassionati dedicati, tornei e versioni digitali (compresa questa) permettono oggi a chiunque di giocare a un gioco antico all'incirca quanto le piramidi di Giza."
+    ur_history_modern_p2: "Quel video innescò una piccola rinascita: siti di appassionati dedicati, tornei e versioni digitali (compresa questa) permettono oggi a chiunque di giocare a un gioco antico all'incirca quanto le piramidi di Giza.",
+  ur_sum_goal: "Porta tutti i tuoi 7 pezzi a casa per primo.",
+  ur_sum_step1: "Lancia quattro dadi: contano le punte segnate, da 0 a 4.",
+  ur_sum_step2: "Sposta un pezzo di quelle caselle. Con 0 il tuo turno è finito.",
+  ur_sum_step3: "Atterra su un nemico nella fila centrale: torna all'inizio.",
+  ur_pic_track: "La tua via. Su una stella sei al sicuro e rilanci.",
+  ur_pic_dice: "Due punte segnate: muovi di 2.",
+  ur_pic_hit: "Il pezzo bianco torna al suo inizio.",
+  ur_sum_end: "Hai bisogno del numero esatto per uscire. Tutti e 7 a casa vincono."
 });
 I18n.markTextLoaded("it");

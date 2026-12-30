@@ -39,6 +39,13 @@ Object.assign(STRINGS.zh, {
     morris_history_spread_p2: "它甚至出现在文学作品中：在莎士比亚的《仲夏夜之梦》里，泰坦妮亚抱怨“九子棋盘已被泥泞填满”，描述的正是一块刻在草地上的户外棋盘，因积水而无法再用来对弈。",
     morris_history_modern_title: "至今仍在全世界流行",
     morris_history_modern_p1: "这款游戏如今仍以数十个地方名称流传于世——在德国叫 Mühle，在英国部分地区叫 Merels，各地还有无数本地变体——它的完整博弈论价值也已经被计算出来：在双方都下出最佳着法的情况下，九子棋必和。",
-    morris_history_modern_p2: "这一结果由计算机分析在 20 世纪 90 年代确立，使它与西洋跳棋一样跻身一个稀有的行列：一款古老到曾被中世纪君王对弈过的游戏，如今却被现代计算机精确破解。"
+    morris_history_modern_p2: "这一结果由计算机分析在 20 世纪 90 年代确立，使它与西洋跳棋一样跻身一个稀有的行列：一款古老到曾被中世纪君王对弈过的游戏，如今却被现代计算机精确破解。",
+  morris_sum_goal: "只给对方留两枚棋子，或无路可走。",
+  morris_sum_step1: "先将你的9枚棋子逐个放置。",
+  morris_sum_step2: "然后沿直线将一枚棋子移动到下一个点。",
+  morris_sum_step3: "三子连成一线就是“磨”：拿走对方一个棋子。",
+  morris_pic_mill: "黑方连成磨，拿走一个白棋。",
+  morris_sum_end: "只有三枚棋子时可以跳。两枚时你输了。",
+  morris_pic_end: "白只剩两枚棋子：黑赢。"
 });
 I18n.markTextLoaded("zh");

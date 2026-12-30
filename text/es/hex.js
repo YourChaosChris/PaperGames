@@ -26,6 +26,13 @@ Object.assign(STRINGS.es, {
     hex_history_math_p1: "El Hex es un tema favorito en la teoría de juegos y la topología por un hecho limpio y demostrable: el juego nunca puede terminar en tablas —una consecuencia de las mismas matemáticas que hay detrás del teorema del punto fijo de Brouwer—, lo que también significa que un argumento de robo de estrategia demuestra que el primer jugador debe tener una estrategia ganadora, aunque nadie sepa en qué consiste realmente esa estrategia para tableros más grandes.",
     hex_history_math_p2: "Resolver el Hex por completo se vuelve dramáticamente más difícil a medida que crece el tablero: la búsqueda informática ha resuelto por completo todos los tableros hasta 9x9 y solo algunas aperturas en 10x10, pero el tamaño de torneo estándar de 11x11 y los mayores siguen sin resolver, lo que convierte al Hex en un objetivo continuo tanto para la investigación en IA de juegos como para la teoría combinatoria de juegos.",
     hex_history_version_title: "Esta versión",
-    hex_history_version_p1: "PaperGames juega en un tablero de 9x9, un tamaño que mantiene las partidas cómodamente más cortas sin dejar de dar a las estrategias de conexión y de bloqueo un margen real para importar. En los ajustes también se puede elegir un tablero de 11 × 11."
+    hex_history_version_p1: "PaperGames juega en un tablero de 9x9, un tamaño que mantiene las partidas cómodamente más cortas sin dejar de dar a las estrategias de conexión y de bloqueo un margen real para importar. En los ajustes también se puede elegir un tablero de 11 × 11.",
+  hex_sum_goal: "Conecta tus dos bordes con una cadena ininterrumpida.",
+  hex_sum_step1: "Negro une arriba y abajo, Blanco izquierda y derecha.",
+  hex_sum_step2: "Coloca una piedra en cualquier hexágono vacío.",
+  hex_sum_step3: "Las piedras nunca se mueven. Blanco puede cambiar los lados después de la primera piedra.",
+  hex_pic_stone: "Los bordes gruesos pertenecen a Negro, las líneas dobles a Blanco.",
+  hex_sum_end: "La primera cadena completada gana. No hay empate.",
+  hex_pic_win: "Negro ha unido arriba y abajo."
 });
 I18n.markTextLoaded("es");
