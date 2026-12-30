@@ -33,6 +33,14 @@ Object.assign(STRINGS.en, {
     fanorona_history_legend_p1: "According to a well-known Malagasy legend, King Ralambo once tested his two sons to see who was more fit to succeed him: he pretended to be gravely ill and had them summoned, to see which would arrive first. The elder son, absorbed in a difficult Fanorona position, is said to have stayed to finish the game - so his younger brother arrived first and, by the story's telling, went on to inherit the throne. As with most oral histories passed down over centuries, the details vary between retellings and the episode can't be verified as historical fact, but it's still cited today as evidence of just how seriously Fanorona has long been taken in Madagascar.",
     fanorona_history_modern_title: "Still Madagascar's Game",
     fanorona_history_modern_p1: "Fanorona remains widely played across Madagascar today and is often described as the country's national board game, played casually in villages and towns and also studied competitively. Smaller variants exist too - a 3x3 version (Fanoron-Telo, roughly as deep as tic-tac-toe) and a 5x5 version (Fanoron-Dimy) - but the 5x9 board described on this page (Fanoron-Tsivy) is the standard, best-known form.",
-    fanorona_history_modern_p2: "The game has also drawn real academic interest: computer analysis published in 2008 weakly solved Fanorona, establishing that a perfectly-played game ends in a draw - putting it in the same rare company as checkers, another ancient game precisely solved by modern computers."
+    fanorona_history_modern_p2: "The game has also drawn real academic interest: computer analysis published in 2008 weakly solved Fanorona, establishing that a perfectly-played game ends in a draw - putting it in the same rare company as checkers, another ancient game precisely solved by modern computers.",
+    fanorona_sum_goal: "Capture all enemy stones.",
+    fanorona_sum_step1: "Tap your stone, then a neighbouring point along a line.",
+    fanorona_sum_step2: "Moving towards or away from enemy stones captures the whole row of them.",
+    fanorona_sum_step3: "After a capture you may go on with the same stone.",
+    fanorona_pic_board: "The board at the start. White begins.",
+    fanorona_pic_approach: "Approach: White steps up to two black stones and takes both.",
+    fanorona_pic_withdraw: "Withdrawal: White steps away and takes both.",
+    fanorona_sum_end: "You win when your opponent has no stone or no move left.",
 });
 I18n.markTextLoaded("en");

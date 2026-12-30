@@ -33,6 +33,14 @@ Object.assign(STRINGS.fr, {
     fanorona_history_legend_p1: "Selon une légende malgache bien connue, le roi Ralambo aurait un jour mis ses deux fils à l'épreuve pour voir lequel était le plus apte à lui succéder : il feignit une grave maladie et les fit appeler, pour voir lequel arriverait le premier. Le fils aîné, absorbé par une position difficile de Fanorona, serait resté pour terminer la partie - si bien que son frère cadet arriva le premier et, selon le récit, hérita ensuite du trône. Comme pour la plupart des récits transmis oralement pendant des siècles, les détails varient selon les versions et l'épisode ne peut être vérifié comme un fait historique - il est pourtant encore cité aujourd'hui pour montrer à quel point le Fanorona a toujours été pris au sérieux à Madagascar.",
     fanorona_history_modern_title: "Toujours le jeu de Madagascar",
     fanorona_history_modern_p1: "Le Fanorona reste largement joué à travers Madagascar aujourd'hui et est souvent décrit comme le jeu de plateau national du pays, pratiqué de façon informelle dans les villages et les villes, mais aussi étudié dans un cadre compétitif. Il existe aussi des variantes plus petites - une version 3x3 (Fanoron-Telo, à peu près aussi profonde que le morpion) et une version 5x5 (Fanoron-Dimy) - mais le plateau 5x9 décrit sur cette page (Fanoron-Tsivy) en est la forme standard, la plus connue.",
-    fanorona_history_modern_p2: "Le jeu a aussi suscité un véritable intérêt académique : une analyse informatique publiée en 2008 a faiblement résolu le Fanorona, établissant qu'une partie jouée parfaitement se termine par un match nul - le plaçant dans la même rare compagnie que les dames, un autre jeu ancien précisément résolu par des ordinateurs modernes."
+    fanorona_history_modern_p2: "Le jeu a aussi suscité un véritable intérêt académique : une analyse informatique publiée en 2008 a faiblement résolu le Fanorona, établissant qu'une partie jouée parfaitement se termine par un match nul - le plaçant dans la même rare compagnie que les dames, un autre jeu ancien précisément résolu par des ordinateurs modernes.",
+  fanorona_sum_goal: "Capture tous les pions ennemis.",
+  fanorona_sum_step1: "Touche ton pion, puis un point voisin le long d'une ligne.",
+  fanorona_sum_step2: "Avancer ou reculer par rapport à des pions ennemis capture toute la rangée.",
+  fanorona_sum_step3: "Après une capture, tu peux continuer avec le même pion.",
+  fanorona_pic_board: "La position de départ. Les blancs commencent.",
+  fanorona_pic_approach: "Approche : le pion blanc avance vers deux pions noirs et les prend tous les deux.",
+  fanorona_pic_withdraw: "Retraite : le pion blanc recule et les prend tous les deux.",
+  fanorona_sum_end: "Tu gagnes quand ton adversaire n'a plus de pion ou plus de coup."
 });
 I18n.markTextLoaded("fr");

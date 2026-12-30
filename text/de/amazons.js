@@ -24,6 +24,14 @@ Object.assign(STRINGS.de, {
     amazons_history_design_p1: "Amazonen kennt weder Remis noch Schlagzüge und bietet in jeder Runde eine riesige Zahl möglicher Züge – zu Beginn einer Partie sogar mehr als Go –, was das Spiel zu einem naheliegenden Gegenstand für Forscher der kombinatorischen Spieltheorie machte und seit den späten 1990er-Jahren zu einem festen Programmpunkt bei Computerspiel-Wettbewerben und Olympiaden.",
     amazons_history_design_p2: "Starkes Computerspiel erwies sich als eigene, ernsthafte Herausforderung: Mit Dutzenden legalen Figurenzügen und für jeden davon wiederum Dutzenden legalen Pfeilschüssen kann ein einziger Zug weit über tausend legale Möglichkeiten haben – deutlich mehr als bei Schach –, was Amazonen-Programme zu aufwendiger Zugsortierung und Endspiel-Gebietsanalyse statt reiner Brute-Force-Suche zwang.",
     amazons_history_version_title: "Diese Version",
-    amazons_history_version_p1: "PaperGames spielt die Standardregeln auf dem Standard-10x10-Brett mit vier Amazonen pro Spieler. Jeder Zug ist eine einfache Drei-Tipp-Folge: eine Amazone antippen, ihr Ziel antippen, dann antippen, von wo aus sie ihren Pfeil abschießt."
+    amazons_history_version_p1: "PaperGames spielt die Standardregeln auf dem Standard-10x10-Brett mit vier Amazonen pro Spieler. Jeder Zug ist eine einfache Drei-Tipp-Folge: eine Amazone antippen, ihr Ziel antippen, dann antippen, von wo aus sie ihren Pfeil abschießt.",
+    amazons_sum_goal: "Wer als Letzter noch ziehen kann, gewinnt.",
+    amazons_sum_step1: "Tippe eine deiner Amazonen an, dann ein Feld: Sie zieht wie eine Schachdame.",
+    amazons_sum_step2: "Danach schießt dieselbe Amazone einen Pfeil, auch wie eine Dame.",
+    amazons_sum_step3: "Das getroffene Feld ist verbrannt. Niemand darf mehr darüber.",
+    amazons_pic_move: "Zuerst der Zug: gerade oder schräg über leere Felder.",
+    amazons_pic_shoot: "Dann der Pfeil. Das schraffierte Feld bleibt verbrannt.",
+    amazons_sum_end: "Kann keine deiner Amazonen ziehen, hast du verloren.",
+    amazons_pic_stuck: "Diese Amazone ist von verbrannten Feldern eingeschlossen.",
 });
 I18n.markTextLoaded("de");

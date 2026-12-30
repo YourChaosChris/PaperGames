@@ -34,6 +34,14 @@ Object.assign(STRINGS.ja, {
     alquerque_history_checkers_title: "アルケルケからチェッカーへ",
     alquerque_history_checkers_p1: "チェッカーは一般にアルケルケの子孫とみなされています。飛び越えて取る方法と、取れるときは取らなければならないというルールが、チェス盤のマス目へと持ち込まれたのです。アルケルケ自体もその後も遊ばれ続け、似たゲームが多くの地域で知られています。",
     alquerque_history_modern_title: "PaperGamesでは",
-    alquerque_history_modern_p1: "PaperGamesでは、5x5の盤で12対12、取るのが義務のルールで遊びます。盤の線はすべて描かれています。どの斜めの動きが可能かは、線でしか分からないからです。"
+    alquerque_history_modern_p1: "PaperGamesでは、5x5の盤で12対12、取るのが義務のルールで遊びます。盤の線はすべて描かれています。どの斜めの動きが可能かは、線でしか分からないからです。",
+  alquerque_sum_goal: "相手の駒を全部取るか、相手を動けなくしよう。",
+  alquerque_sum_step1: "自分の駒をタップし、次に印の点をタップ。白が先手。",
+  alquerque_sum_step2: "線に沿って1歩。前か横だけで、後ろはだめ。",
+  alquerque_sum_step3: "取れるときは、必ず取る。",
+  alquerque_pic_setup: "はじめの盤。真ん中の点は空いている。",
+  alquerque_pic_jump: "相手の駒を飛び越えて、その先の空いた点へ。",
+  alquerque_sum_end: "相手の駒がなくなるか、動けなくなれば勝ち。",
+  alquerque_pic_double: "同じ駒がまた飛べるなら、同じ手番で続ける。"
 });
 I18n.markTextLoaded("ja");

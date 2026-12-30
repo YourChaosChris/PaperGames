@@ -35,6 +35,14 @@ Object.assign(STRINGS.pl, {
     animalchess_history_modern_title: "Na PaperGames",
     animalchess_history_modern_p1: "PaperGames rysuje własne zwierzęta w czerni i bieli, aby grę dało się czytać na ekranie e-ink, i umieszcza rangę na każdym pionku.",
     animalchess_history_modern_p1_store: ".",
-    animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html"
+    animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html",
+  animalchess_sum_goal: "Wejdź zwierzęciem do nory przeciwnika albo zbij wszystkie jego zwierzęta.",
+  animalchess_sum_step1: "Przesuń jedno zwierzę o jedno pole: w górę, w dół, w lewo lub w prawo.",
+  animalchess_sum_step2: "Bij zwierzę o takim samym lub niższym numerze. Szczur (1) bije też słonia (8).",
+  animalchess_sum_step3: "Tylko szczur pływa. Lew i tygrys skaczą przez wodę.",
+  animalchess_pic_board: "1 szczur, 2 kot, 3 pies, 4 wilk, 5 lampart, 6 tygrys, 7 lew, 8 słoń. Fale: woda. Przekreślone koła: pułapki. Domki: nory.",
+  animalchess_pic_jump: "Lew (7) przeskakuje rzekę i zbija wilka (4).",
+  animalchess_sum_end: "We wrogiej pułapce zwierzę nie ma siły. Kto dotrze do drugiej nory, wygrywa.",
+  animalchess_pic_den: "Pies wchodzi do nory przeciwnika: wygrana."
 });
 I18n.markTextLoaded("pl");

@@ -27,6 +27,13 @@ Object.assign(STRINGS.en, {
     surakarta_history_unique_title: "A Favorite Example of a \"Non-Obvious\" Capture Rule",
     surakarta_history_unique_p1: "Surakarta is unusual, even among traditional games, for splitting movement and capture into two completely different mechanics: an ordinary quiet move is just a single step to a neighboring point, while every capture instead depends entirely on the board's distinctive looping corner tracks - a stone that has no loop-eligible line available simply cannot capture that turn, no matter how it's surrounded. That sharp separation, and the fact that a stone can lie right next to an enemy piece in perfect safety, is exactly what makes the game click once it's understood - and exactly what makes it a frequently cited example in game-design discussions of capture mechanics that aren't immediately obvious from looking at the board.",
     surakarta_history_modern_title: "Still Played Today",
-    surakarta_history_modern_p1: "Surakarta remains a living part of traditional Indonesian games culture and has also travelled well beyond it: it's a recurring subject in abstract-games hobbyist circles and computer game research precisely because its capture rule is so distinctive, and it has appeared in general board-game compilations and game-programming exercises as a compact, self-contained example of a mechanic unlike almost anything else in the traditional board game canon."
+    surakarta_history_modern_p1: "Surakarta remains a living part of traditional Indonesian games culture and has also travelled well beyond it: it's a recurring subject in abstract-games hobbyist circles and computer game research precisely because its capture rule is so distinctive, and it has appeared in general board-game compilations and game-programming exercises as a compact, self-contained example of a mechanic unlike almost anything else in the traditional board game canon.",
+    surakarta_sum_goal: "Capture all enemy stones.",
+    surakarta_sum_step1: "Tap your stone, then a marked point. Black begins.",
+    surakarta_sum_step2: "Without capturing, move one step in any direction.",
+    surakarta_sum_step3: "You capture only by travelling round at least one loop.",
+    surakarta_pic_step: "A quiet step: to one of the free neighbouring points.",
+    surakarta_pic_loop: "The white stone runs to the edge, round the loop and hits the black stone.",
+    surakarta_sum_end: "You win when your opponent has no stone or no move left.",
 });
 I18n.markTextLoaded("en");

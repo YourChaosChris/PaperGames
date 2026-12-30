@@ -34,6 +34,14 @@ Object.assign(STRINGS.en, {
     alquerque_history_checkers_title: "From Alquerque to Checkers",
     alquerque_history_checkers_p1: "Checkers is generally seen as a descendant of alquerque: its jumping capture and the rule that a capture must be taken were carried over to the squares of the chessboard. Alquerque itself kept being played, and similar games are known from many regions.",
     alquerque_history_modern_title: "On PaperGames",
-    alquerque_history_modern_p1: "PaperGames plays the 12-against-12 game on the 5x5 board with compulsory capture. The board's lines are drawn in full, because only they show which diagonal moves exist."
+    alquerque_history_modern_p1: "PaperGames plays the 12-against-12 game on the 5x5 board with compulsory capture. The board's lines are drawn in full, because only they show which diagonal moves exist.",
+    alquerque_sum_goal: "Take all enemy stones, or leave your opponent without a move.",
+    alquerque_sum_step1: "Tap your stone, then a marked point. White begins.",
+    alquerque_sum_step2: "Move one step along a line: forwards or sideways, never back.",
+    alquerque_sum_step3: "If you can capture, you must.",
+    alquerque_pic_setup: "The board at the start. The middle point is free.",
+    alquerque_pic_jump: "Jump over an enemy stone onto the empty point behind it.",
+    alquerque_sum_end: "You win when your opponent has no stone or no move left.",
+    alquerque_pic_double: "If the same stone can jump again, it goes on in the same turn.",
 });
 I18n.markTextLoaded("en");

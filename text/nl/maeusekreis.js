@@ -21,6 +21,13 @@ Object.assign(STRINGS.nl, {
     maeusekreis_history_maths_title: "Een achtervolging op punten en lijnen",
     maeusekreis_history_maths_p1: "Vanaf eind jaren zeventig onderzochten wiskundigen achtervolgingen op netwerken van punten en lijnen: op welke netwerken kan een jager een vluchter altijd vangen? Het spel heet vaak politie en boef. Op een gewone cirkel ontsnapt de renner altijd; sluiproutes dwars door de cirkel veranderen dat.",
     maeusekreis_history_here_title: "Muizencirkel hier",
-    maeusekreis_history_here_p1: "Het idee van een kat en muis op een cirkel kwam van een speler. De PaperGames-regels zijn eigen: de muis blijft op de cirkel, de kat mag afsnijden en een zoekactie langs alle posities bepaalt hoeveel stappen de kat krijgt."
+    maeusekreis_history_here_p1: "Het idee van een kat en muis op een cirkel kwam van een speler. De PaperGames-regels zijn eigen: de muis blijft op de cirkel, de kat mag afsnijden en een zoekactie langs alle posities bepaalt hoeveel stappen de kat krijgt.",
+  maeusekreis_sum_goal: "De kat vangt de muis. De muis blijft vrij tot de kat al zijn stappen heeft gebruikt.",
+  maeusekreis_sum_step1: "Muis en kat om de beurt, de muis eerst. Eén stap per beurt; niemand blijft staan.",
+  maeusekreis_sum_step2: "De muis loopt alleen langs de cirkel.",
+  maeusekreis_sum_step3: "De kat mag ook de gestippelde lijnen gebruiken.",
+  maeusekreis_pic_moves: "De grote stippen laten zien waar deze kat heen kan.",
+  maeusekreis_sum_end: "De kat stapt op de muis: gevangen. Als alle stappen van de kat op zijn, wint de muis.",
+  maeusekreis_pic_caught: "De kat neemt de stippellijn: gevangen."
 });
 I18n.markTextLoaded("nl");

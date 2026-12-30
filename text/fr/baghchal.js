@@ -32,6 +32,14 @@ Object.assign(STRINGS.fr, {
     baghchal_history_family_p2: "Au Népal, le Bagh-Chal est depuis longtemps associé à Dashain, la plus grande et la plus importante fête hindoue du pays : une célébration automnale de plusieurs semaines pendant laquelle les familles élargies se réunissent, et les jeux de plateau - le Bagh-Chal en particulier - sont une manière traditionnelle de passer les longues heures de visite, aux côtés des cartes et d'autres jeux. Cette association festive a contribué à maintenir le jeu vivant à travers les générations, même à mesure que d'autres formes de divertissement sont apparues.",
     baghchal_history_modern_title: "Le jeu de plateau du Népal aujourd'hui - et un sujet d'étude informatique",
     baghchal_history_modern_p1: "Le Bagh-Chal reste largement reconnu comme le jeu de plateau national ou le plus emblématique du Népal ; il se joue de manière informelle, avec des plateaux dessinés à la main et des capsules de bouteille ou des cailloux en guise de pièces aussi souvent qu'avec des jeux en bois sculpté, et il a suivi la diaspora népalaise à l'étranger. Il a également fait son entrée dans les applications mobiles et le jeu en ligne, le faisant découvrir à des joueurs qui n'ont jamais tenu un plateau physique.",
-    baghchal_history_modern_p2: "Le jeu a aussi suscité un véritable intérêt académique : il a été étudié en théorie combinatoire des jeux et faiblement résolu par analyse informatique, certains résultats pour certaines variantes de règles montrant que le camp des chèvres peut au moins forcer le nul avec un jeu parfait - une certitude rare et durement acquise sur un jeu dont la stratégie profonde a longtemps fait débat parmi les joueurs humains."
+    baghchal_history_modern_p2: "Le jeu a aussi suscité un véritable intérêt académique : il a été étudié en théorie combinatoire des jeux et faiblement résolu par analyse informatique, certains résultats pour certaines variantes de règles montrant que le camp des chèvres peut au moins forcer le nul avec un jeu parfait - une certitude rare et durement acquise sur un jeu dont la stratégie profonde a longtemps fait débat parmi les joueurs humains.",
+  baghchal_sum_goal: "Les tigres capturent cinq chèvres. Les chèvres coincent les quatre tigres.",
+  baghchal_sum_step1: "Les chèvres commencent : elles placent une chèvre sur un point libre à chaque tour.",
+  baghchal_sum_step2: "Les tigres bougent d'une case le long d'une ligne ou sautent une chèvre.",
+  baghchal_sum_step3: "Quand les 20 chèvres sont placées, elles bougent aussi d'une case.",
+  baghchal_pic_start: "Quatre tigres dans les coins (triangles), puis la première chèvre (cercle).",
+  baghchal_pic_jump: "Le tigre saute par-dessus la chèvre sur le point libre. La chèvre est partie.",
+  baghchal_sum_end: "Cinq chèvres capturées : les tigres gagnent. Aucun tigre ne peut bouger : les chèvres gagnent.",
+  baghchal_pic_blocked: "Les quatre tigres sont coincés : les chèvres gagnent."
 });
 I18n.markTextLoaded("fr");

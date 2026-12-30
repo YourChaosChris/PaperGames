@@ -34,6 +34,14 @@ Object.assign(STRINGS.nl, {
     alquerque_history_checkers_title: "Van Alquerque naar dammen",
     alquerque_history_checkers_p1: "Dammen wordt algemeen gezien als een afstammeling van alquerque: het slaan door te springen en de regel dat een slag genomen moet worden, werden overgebracht naar de velden van het schaakbord. Alquerque zelf bleef gespeeld worden, en vergelijkbare spellen zijn uit veel streken bekend.",
     alquerque_history_modern_title: "Op PaperGames",
-    alquerque_history_modern_p1: "PaperGames speelt het spel 12 tegen 12 op het 5x5-bord met slagplicht. De lijnen van het bord zijn volledig getekend, omdat alleen zij laten zien welke diagonale zetten er bestaan."
+    alquerque_history_modern_p1: "PaperGames speelt het spel 12 tegen 12 op het 5x5-bord met slagplicht. De lijnen van het bord zijn volledig getekend, omdat alleen zij laten zien welke diagonale zetten er bestaan.",
+  alquerque_sum_goal: "Pak alle vijandige stenen, of laat je tegenstander zonder zet.",
+  alquerque_sum_step1: "Tik op je steen, dan op een gemarkeerd punt. Wit begint.",
+  alquerque_sum_step2: "Verplaats één stap langs een lijn: vooruit of opzij, nooit achteruit.",
+  alquerque_sum_step3: "Als je kunt slaan, moet je dat doen.",
+  alquerque_pic_setup: "Het bord bij de start. Het middelste punt is vrij.",
+  alquerque_pic_jump: "Spring over een vijandige steen naar het lege punt erachter.",
+  alquerque_sum_end: "Je wint als je tegenstander geen steen of geen zet meer heeft.",
+  alquerque_pic_double: "Als dezelfde steen nog een sprong kan maken, mag hij in dezelfde beurt doorgaan."
 });
 I18n.markTextLoaded("nl");

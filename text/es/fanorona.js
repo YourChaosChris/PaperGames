@@ -33,6 +33,14 @@ Object.assign(STRINGS.es, {
     fanorona_history_legend_p1: "Según una conocida leyenda malgache, el rey Ralambo puso a prueba a sus dos hijos para ver cuál era más apto para sucederlo: fingió estar gravemente enfermo y los mandó llamar, para ver cuál llegaba primero. Se dice que el hijo mayor, absorto en una difícil posición de Fanorona, se quedó a terminar la partida, de modo que su hermano menor llegó primero y, según la historia, acabó heredando el trono. Como ocurre con la mayoría de las tradiciones orales transmitidas durante siglos, los detalles varían según la versión y el episodio no puede verificarse como hecho histórico, pero todavía se cita hoy como muestra de lo en serio que se ha tomado siempre el Fanorona en Madagascar.",
     fanorona_history_modern_title: "Todavía el juego de Madagascar",
     fanorona_history_modern_p1: "El Fanorona se sigue jugando ampliamente en Madagascar hoy en día y a menudo se describe como el juego de mesa nacional del país, practicado de forma casual en pueblos y ciudades y también estudiado de manera competitiva. Existen variantes más pequeñas - una versión 3x3 (Fanoron-Telo, con una profundidad similar al tres en raya) y una versión 5x5 (Fanoron-Dimy) -, pero el tablero de 5x9 descrito en esta página (Fanoron-Tsivy) es la forma estándar y más conocida.",
-    fanorona_history_modern_p2: "El juego también ha despertado interés académico real: un análisis por ordenador publicado en 2008 resolvió débilmente el Fanorona, estableciendo que una partida jugada a la perfección termina en tablas - situándolo en la misma compañía poco frecuente que las damas, otro juego antiguo resuelto con precisión por ordenadores modernos."
+    fanorona_history_modern_p2: "El juego también ha despertado interés académico real: un análisis por ordenador publicado en 2008 resolvió débilmente el Fanorona, estableciendo que una partida jugada a la perfección termina en tablas - situándolo en la misma compañía poco frecuente que las damas, otro juego antiguo resuelto con precisión por ordenadores modernos.",
+  fanorona_sum_goal: "Captura todas las fichas enemigas.",
+  fanorona_sum_step1: "Toca tu ficha, luego un punto vecino a lo largo de una línea.",
+  fanorona_sum_step2: "Moverse hacia o alejarse de fichas enemigas captura toda la fila.",
+  fanorona_sum_step3: "Después de una captura puedes continuar con la misma ficha.",
+  fanorona_pic_board: "La posición inicial. Empiezan las blancas.",
+  fanorona_pic_approach: "Acercamiento: Blanco avanza hacia dos fichas negras y las toma a ambas.",
+  fanorona_pic_withdraw: "Retirada: Blanco se aleja y las toma a ambas.",
+  fanorona_sum_end: "Ganas cuando tu oponente no tiene ninguna ficha o ningún movimiento."
 });
 I18n.markTextLoaded("es");

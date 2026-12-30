@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_surakarta_desc">The Indonesian looping-track capture game: quiet steps never capture, only a slide that rides one of the board's 4 corner loop tracks does. Local 2-player or vs. the built-in engine.</p>
       <p data-i18n="surakarta_rules_intro">A quick reference for how PaperGames plays Surakarta - useful if you're rusty, or learning. The looping-track capture is the one part almost everyone finds confusing at first, so there's a full worked example below.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="surakarta_sum_goal">Capture all enemy stones.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="surakarta_sum_step1">Tap your stone, then a marked point. Black begins.</li>
+          <li data-i18n="surakarta_sum_step2">Without capturing, move one step in any direction.</li>
+          <li data-i18n="surakarta_sum_step3">You capture only by travelling round at least one loop.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="surakarta-step"></div>
+          <figcaption data-i18n="surakarta_pic_step">A quiet step: to one of the free neighbouring points.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="surakarta-loop"></div>
+          <figcaption data-i18n="surakarta_pic_loop">The white stone runs to the edge, round the loop and hits the black stone.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="surakarta_sum_end">You win when your opponent has no stone or no move left.</p>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="surakarta_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt><span class="surakarta-icon-disc surakarta-icon-disc-black" aria-hidden="true"></span> <span data-i18n="surakarta_term_board">The board</span></dt>
@@ -148,5 +170,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/surakarta.js"></script>
 </body>
 </html>

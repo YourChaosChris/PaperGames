@@ -23,6 +23,13 @@ Object.assign(STRINGS.en, {
     dreitafeln_history_more_title: "More than one board",
     dreitafeln_history_more_p1: "On a single board, two careful players always reach a draw. That is why people have long added boards, numbers or chance to the old game. Playing on several boards at once and drawing numbered cards are ideas that many families and classrooms use; nobody owns them.",
     dreitafeln_history_here_title: "Three Grids here",
-    dreitafeln_history_here_p1: "The PaperGames version came from an idea a player sent in. Its rules are its own: 27 cards that always fit, three cards to choose from, and boards that stay open after they are won."
+    dreitafeln_history_here_p1: "The PaperGames version came from an idea a player sent in. Its rules are its own: 27 cards that always fit, three cards to choose from, and boards that stay open after they are won.",
+    dreitafeln_sum_goal: "Win two of the three boards.",
+    dreitafeln_sum_step1: "Tap one of the three face-up cards.",
+    dreitafeln_sum_step2: "Then tap the free field with that number on any board.",
+    dreitafeln_sum_step3: "Your mark goes there and a new card is turned up.",
+    dreitafeln_pic_card: "Card 5: you choose on which board field 5 gets your cross.",
+    dreitafeln_sum_end: "Three in a line win a board. After all 27 cards, more boards win.",
+    dreitafeln_pic_won: "Crosses have a line on the first and on the third board: two boards, won.",
 });
 I18n.markTextLoaded("en");

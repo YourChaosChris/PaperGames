@@ -24,6 +24,14 @@ Object.assign(STRINGS.fr, {
     amazons_history_design_p1: "Les Amazones ne connaissent ni match nul ni capture, et offrent à chaque tour un nombre immense de coups possibles - en début de partie, plus encore qu'au Go - ce qui en a fait un sujet naturel pour les chercheurs en théorie des jeux combinatoire, et un rendez-vous régulier des compétitions et olympiades de jeux sur ordinateur depuis la fin des années 1990.",
     amazons_history_design_p2: "Faire jouer un ordinateur à un haut niveau s'est révélé un défi à part entière : avec des dizaines de déplacements de pièces légaux et, pour chacun, des dizaines de tirs de flèche légaux, un seul tour peut compter bien plus d'un millier de coups légaux - bien plus qu'aux échecs - ce qui a poussé les programmes joueurs d'Amazones vers un tri de coups poussé et une analyse du territoire en fin de partie plutôt que la seule recherche par force brute.",
     amazons_history_version_title: "Cette version",
-    amazons_history_version_p1: "PaperGames applique les règles standard sur le plateau standard de 10x10 avec quatre amazones par joueur. Chaque tour se joue en une simple séquence de trois appuis : touchez une amazone, touchez sa destination, puis touchez l'endroit d'où elle tire sa flèche."
+    amazons_history_version_p1: "PaperGames applique les règles standard sur le plateau standard de 10x10 avec quatre amazones par joueur. Chaque tour se joue en une simple séquence de trois appuis : touchez une amazone, touchez sa destination, puis touchez l'endroit d'où elle tire sa flèche.",
+  amazons_sum_goal: "Sois le dernier à pouvoir bouger.",
+  amazons_sum_step1: "Touche l'une de tes amazones, puis une case : elle bouge comme une dame aux échecs.",
+  amazons_sum_step2: "Ensuite, la même amazone tire une flèche, aussi comme une dame.",
+  amazons_sum_step3: "La case touchée est brûlée. Personne ne peut la traverser.",
+  amazons_pic_move: "D'abord le déplacement : droit ou en diagonale sur des cases vides.",
+  amazons_pic_shoot: "Ensuite la flèche. La case hachurée reste brûlée.",
+  amazons_sum_end: "Si aucune de tes amazones ne peut bouger, tu perds.",
+  amazons_pic_stuck: "Cette amazone est coincée par des cases brûlées."
 });
 I18n.markTextLoaded("fr");

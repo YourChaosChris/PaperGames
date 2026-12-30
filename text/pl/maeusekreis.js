@@ -21,6 +21,13 @@ Object.assign(STRINGS.pl, {
     maeusekreis_history_maths_title: "Pościg po punktach i liniach",
     maeusekreis_history_maths_p1: "Od końca lat 70. matematycy zaczęli badać pościgi na sieciach punktów i linii: na jakich sieciach łowca zawsze może złapać uciekającego? Grę często nazywa się policjanci i złodzieje. Na zwykłym okręgu uciekający zawsze ucieknie; skróty przez środek to zmieniają.",
     maeusekreis_history_here_title: "Krąg myszy tutaj",
-    maeusekreis_history_here_p1: "Pomysł kota i myszy na okręgu przysłał gracz. Zasady PaperGames są własne: mysz trzyma się okręgu, kot może przecinać go na skróty, a przeszukanie wszystkich pozycji wyznacza liczbę ruchów kota."
+    maeusekreis_history_here_p1: "Pomysł kota i myszy na okręgu przysłał gracz. Zasady PaperGames są własne: mysz trzyma się okręgu, kot może przecinać go na skróty, a przeszukanie wszystkich pozycji wyznacza liczbę ruchów kota.",
+  maeusekreis_sum_goal: "Kot łapie mysz. Mysz jest wolna, dopóki kot nie zużyje swoich kroków.",
+  maeusekreis_sum_step1: "Mysz i kot ruszają się na zmianę, mysz pierwsza. Po jednym kroku; nikt nie stoi w miejscu.",
+  maeusekreis_sum_step2: "Mysz chodzi tylko po kole.",
+  maeusekreis_sum_step3: "Kot może też chodzić po przerywanych liniach.",
+  maeusekreis_pic_moves: "Duże kropki pokazują, gdzie może iść ten kot.",
+  maeusekreis_sum_end: "Kot staje na myszy: złapana. Wszystkie kroki zużyte: wygrywa mysz.",
+  maeusekreis_pic_caught: "Kot idzie przerywaną linią: mysz złapana."
 });
 I18n.markTextLoaded("pl");

@@ -27,6 +27,13 @@ Object.assign(STRINGS.it, {
     surakarta_history_unique_title: "Un esempio molto citato di regola di cattura \"non ovvia\"",
     surakarta_history_unique_p1: "Surakarta è insolito, persino tra i giochi tradizionali, per il modo in cui separa completamente il movimento dalla cattura in due meccaniche del tutto diverse: una normale mossa silenziosa è solo un passo verso un punto vicino, mentre ogni cattura dipende interamente dai caratteristici anelli d'angolo della plancia - una pedina senza alcuna linea idonea a un anello semplicemente non può catturare in quel turno, per quanto sia circondata. Questa netta separazione, e il fatto che una pedina possa trovarsi proprio accanto a un pezzo nemico in totale sicurezza, è esattamente ciò che rende il gioco chiaro una volta compreso - ed esattamente ciò che lo rende un esempio spesso citato nelle discussioni di game design sulle meccaniche di cattura non immediatamente evidenti guardando la plancia.",
     surakarta_history_modern_title: "Ancora giocato oggi",
-    surakarta_history_modern_p1: "Surakarta resta una parte viva della cultura ludica tradizionale indonesiana e ha viaggiato anche ben oltre: è un argomento ricorrente negli ambienti appassionati di giochi astratti e nella ricerca sui giochi al computer proprio perché la sua regola di cattura è così particolare, ed è comparso in raccolte generali di giochi da tavolo e in esercizi di programmazione di giochi come esempio compatto e autonomo di una meccanica quasi senza equivalenti nel canone dei giochi da tavolo tradizionali."
+    surakarta_history_modern_p1: "Surakarta resta una parte viva della cultura ludica tradizionale indonesiana e ha viaggiato anche ben oltre: è un argomento ricorrente negli ambienti appassionati di giochi astratti e nella ricerca sui giochi al computer proprio perché la sua regola di cattura è così particolare, ed è comparso in raccolte generali di giochi da tavolo e in esercizi di programmazione di giochi come esempio compatto e autonomo di una meccanica quasi senza equivalenti nel canone dei giochi da tavolo tradizionali.",
+  surakarta_sum_goal: "Cattura tutte le pedine nemiche.",
+  surakarta_sum_step1: "Tocca la tua pedina, poi un punto segnato. Inizia il nero.",
+  surakarta_sum_step2: "Senza catturare, sposta di una casella in qualsiasi direzione.",
+  surakarta_sum_step3: "Catturi solo percorrendo almeno un anello.",
+  surakarta_pic_step: "Fai un passo tranquillo: su uno dei punti liberi vicini.",
+  surakarta_pic_loop: "La pedina bianca corre fino al bordo, percorre l'anello e colpisce la pedina nera.",
+  surakarta_sum_end: "Vinci quando l’avversario non ha più pedine o mosse."
 });
 I18n.markTextLoaded("it");

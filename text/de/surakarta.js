@@ -27,6 +27,13 @@ Object.assign(STRINGS.de, {
     surakarta_history_unique_title: "Ein beliebtes Beispiel für eine „nicht offensichtliche” Schlagregel",
     surakarta_history_unique_p1: "Surakarta ist selbst unter traditionellen Spielen ungewöhnlich, weil es Ziehen und Schlagen in zwei völlig getrennte Mechaniken aufteilt: Ein gewöhnlicher stiller Zug ist nur ein einzelner Schritt zu einem Nachbarpunkt, während jedes Schlagen vollständig von den charakteristischen Eckschleifen des Bretts abhängt - ein Stein ohne verfügbare schleifentaugliche Linie kann in diesem Zug schlicht nicht schlagen, egal wie sehr er umzingelt ist. Genau diese scharfe Trennung, und die Tatsache, dass ein Stein völlig sicher direkt neben einem gegnerischen liegen kann, macht das Spiel aus, sobald man es verstanden hat - und macht es zu einem oft zitierten Beispiel in Spieldesign-Diskussionen über Schlagmechaniken, die auf den ersten Blick nicht offensichtlich sind.",
     surakarta_history_modern_title: "Bis heute gespielt",
-    surakarta_history_modern_p1: "Surakarta ist bis heute lebendiger Teil der traditionellen indonesischen Spielkultur und hat sich auch weit darüber hinaus verbreitet: Es ist ein wiederkehrendes Thema in Kreisen von Abstract-Games-Enthusiasten und in der Computerspielforschung, gerade weil seine Schlagregel so eigenständig ist, und es taucht in allgemeinen Brettspielsammlungen und Programmierübungen als kompaktes, in sich geschlossenes Beispiel für eine Mechanik auf, die kaum etwas anderem im traditionellen Brettspielkanon gleicht."
+    surakarta_history_modern_p1: "Surakarta ist bis heute lebendiger Teil der traditionellen indonesischen Spielkultur und hat sich auch weit darüber hinaus verbreitet: Es ist ein wiederkehrendes Thema in Kreisen von Abstract-Games-Enthusiasten und in der Computerspielforschung, gerade weil seine Schlagregel so eigenständig ist, und es taucht in allgemeinen Brettspielsammlungen und Programmierübungen als kompaktes, in sich geschlossenes Beispiel für eine Mechanik auf, die kaum etwas anderem im traditionellen Brettspielkanon gleicht.",
+    surakarta_sum_goal: "Schlage alle gegnerischen Steine.",
+    surakarta_sum_step1: "Tippe deinen Stein an, dann einen markierten Punkt. Schwarz beginnt.",
+    surakarta_sum_step2: "Ohne zu schlagen ziehst du einen Schritt in jede Richtung.",
+    surakarta_sum_step3: "Schlagen geht nur über mindestens eine Schleife.",
+    surakarta_pic_step: "Ein stiller Schritt: auf einen freien Nachbarpunkt.",
+    surakarta_pic_loop: "Der weiße Stein läuft zum Rand, um die Schleife und schlägt den schwarzen.",
+    surakarta_sum_end: "Du gewinnst, wenn der Gegner keinen Stein oder keinen Zug mehr hat.",
 });
 I18n.markTextLoaded("de");

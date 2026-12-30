@@ -21,6 +21,13 @@ Object.assign(STRINGS.it, {
     maeusekreis_history_maths_title: "Un inseguimento su punti e linee",
     maeusekreis_history_maths_p1: "Dalla fine degli anni Settanta i matematici hanno iniziato a studiare gli inseguimenti su reti di punti e linee: su quali reti un cacciatore può sempre prendere chi fugge? Spesso il gioco si chiama guardie e ladri. Su un semplice cerchio chi corre scappa sempre; le scorciatoie che attraversano il cerchio cambiano le cose.",
     maeusekreis_history_here_title: "Il Cerchio del topo qui",
-    maeusekreis_history_here_p1: "L’idea di un gatto e un topo su un cerchio è arrivata da un giocatore. Le regole di PaperGames sono originali: il topo resta sul cerchio, il gatto può tagliare attraverso e una ricerca di tutte le posizioni stabilisce quanti passi ha il gatto."
+    maeusekreis_history_here_p1: "L’idea di un gatto e un topo su un cerchio è arrivata da un giocatore. Le regole di PaperGames sono originali: il topo resta sul cerchio, il gatto può tagliare attraverso e una ricerca di tutte le posizioni stabilisce quanti passi ha il gatto.",
+  maeusekreis_sum_goal: "Il gatto prende il topo. Il topo resta libero finché il gatto non usa tutti i suoi passi.",
+  maeusekreis_sum_step1: "Topo e gatto si alternano, prima il topo. Un passo a testa; nessuno resta fermo.",
+  maeusekreis_sum_step2: "Il topo cammina solo lungo il cerchio.",
+  maeusekreis_sum_step3: "Il gatto può anche usare le linee tratteggiate.",
+  maeusekreis_pic_moves: "I puntini grandi mostrano dove può andare questo gatto.",
+  maeusekreis_sum_end: "Il gatto arriva sul topo: preso. Finiti tutti i passi, vince il topo.",
+  maeusekreis_pic_caught: "Il gatto prende la linea tratteggiata: topo preso."
 });
 I18n.markTextLoaded("it");

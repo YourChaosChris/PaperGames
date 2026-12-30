@@ -23,6 +23,13 @@ Object.assign(STRINGS.fr, {
     dreitafeln_history_more_title: "Plusieurs plateaux",
     dreitafeln_history_more_p1: "Sur un seul plateau, deux personnes attentives font toujours match nul. C’est pourquoi on a depuis longtemps ajouté des plateaux, des nombres ou du hasard à ce vieux jeu. Jouer sur plusieurs plateaux à la fois et tirer des cartes numérotées sont des idées utilisées par de nombreuses familles et classes ; personne ne les possède.",
     dreitafeln_history_here_title: "Trois grilles ici",
-    dreitafeln_history_here_p1: "La version PaperGames vient d’une idée envoyée par une personne qui joue. Ses règles sont propres au jeu : 27 cartes qui conviennent toujours, trois cartes au choix et des plateaux qui restent ouverts après leur victoire."
+    dreitafeln_history_here_p1: "La version PaperGames vient d’une idée envoyée par une personne qui joue. Ses règles sont propres au jeu : 27 cartes qui conviennent toujours, trois cartes au choix et des plateaux qui restent ouverts après leur victoire.",
+  dreitafeln_sum_goal: "Gagne deux des trois plateaux.",
+  dreitafeln_sum_step1: "Touche l'une des trois cartes face visible.",
+  dreitafeln_sum_step2: "Ensuite, touche la case libre avec ce numéro sur n'importe quel plateau.",
+  dreitafeln_sum_step3: "Ton signe va là et une nouvelle carte est retournée.",
+  dreitafeln_pic_card: "Carte 5 : tu choisis sur quel plateau la case 5 reçoit ta croix.",
+  dreitafeln_sum_end: "Trois alignés gagnent un plateau. Après les 27 cartes, celui qui a le plus de plateaux gagne.",
+  dreitafeln_pic_won: "Les croix ont une ligne sur le premier et le troisième plateau : deux plateaux, gagné."
 });
 I18n.markTextLoaded("fr");

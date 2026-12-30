@@ -21,6 +21,13 @@ Object.assign(STRINGS.zh, {
     maeusekreis_history_maths_title: "点与线上的追逐",
     maeusekreis_history_maths_p1: "从20世纪70年代末开始，数学家研究点和线组成的网络上的追逐：在什么样的网络中，追捕者总能抓到逃跑者？这种游戏常叫作警察与强盗。在简单的圆圈上，逃跑者总能逃脱；穿过圆圈的捷径会改变结果。",
     maeusekreis_history_here_title: "这里的鼠圈",
-    maeusekreis_history_here_p1: "猫和老鼠在圆圈上追逐的点子来自一位玩家。PaperGames有自己的规则：老鼠沿圆圈走，猫可以抄近路；程序会搜索所有位置来确定猫的步数。"
+    maeusekreis_history_here_p1: "猫和老鼠在圆圈上追逐的点子来自一位玩家。PaperGames有自己的规则：老鼠沿圆圈走，猫可以抄近路；程序会搜索所有位置来确定猫的步数。",
+  maeusekreis_sum_goal: "猫抓住老鼠。在猫的步数用完之前，老鼠保持自由。",
+  maeusekreis_sum_step1: "老鼠和猫轮流走，老鼠先走。各走一步；没人可以停着不动。",
+  maeusekreis_sum_step2: "老鼠只沿着圆圈走。",
+  maeusekreis_sum_step3: "猫也可以走横跨的虚线。",
+  maeusekreis_pic_moves: "大圆点显示这只猫可以去哪里。",
+  maeusekreis_sum_end: "猫踩在老鼠身上：抓住了。所有步数用完：老鼠获胜。",
+  maeusekreis_pic_caught: "猫走横跨的线：抓住了。"
 });
 I18n.markTextLoaded("zh");

@@ -23,6 +23,13 @@ Object.assign(STRINGS.pl, {
     dreitafeln_history_more_title: "Więcej niż jedna plansza",
     dreitafeln_history_more_p1: "Na jednej planszy dwie uważne osoby zawsze remisują. Dlatego od dawna dodawano do tej starej gry plansze, liczby lub losowość. Gra na kilku planszach naraz i dobieranie ponumerowanych kart to pomysły używane przez wiele rodzin i klas; nikt nie jest ich właścicielem.",
     dreitafeln_history_here_title: "Trzy plansze tutaj",
-    dreitafeln_history_here_p1: "Wersja PaperGames powstała z pomysłu nadesłanego przez gracza. Jej zasady są własne: 27 kart, które zawsze pasują, trzy karty do wyboru i plansze, które pozostają otwarte po wygranej."
+    dreitafeln_history_here_p1: "Wersja PaperGames powstała z pomysłu nadesłanego przez gracza. Jej zasady są własne: 27 kart, które zawsze pasują, trzy karty do wyboru i plansze, które pozostają otwarte po wygranej.",
+  dreitafeln_sum_goal: "Wygraj dwie z trzech plansz.",
+  dreitafeln_sum_step1: "Dotknij jednej z trzech odkrytych kart.",
+  dreitafeln_sum_step2: "Potem dotknij wolnego pola z tym numerem na dowolnej planszy.",
+  dreitafeln_sum_step3: "Tam trafia twój znak i odkrywa się nowa karta.",
+  dreitafeln_pic_card: "Karta 5: wybierasz, na której planszy pole 5 dostaje krzyżyk.",
+  dreitafeln_sum_end: "Trzy w rzędzie wygrywają planszę. Po 27 kartach wygrywa ten, kto ma więcej plansz.",
+  dreitafeln_pic_won: "Krzyżyki mają linię na pierwszej i trzeciej planszy: dwie plansze, wygrana."
 });
 I18n.markTextLoaded("pl");

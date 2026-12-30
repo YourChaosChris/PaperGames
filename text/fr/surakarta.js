@@ -27,6 +27,13 @@ Object.assign(STRINGS.fr, {
     surakarta_history_unique_title: "Un exemple favori de règle de capture « non évidente »",
     surakarta_history_unique_p1: "Le Surakarta est inhabituel, même parmi les jeux traditionnels, car il sépare complètement le déplacement et la capture en deux mécaniques distinctes : un déplacement simple n'est qu'un pas vers un point voisin, tandis que toute capture dépend entièrement des boucles d'angle caractéristiques du plateau - un pion sans ligne éligible à une boucle ne peut tout simplement pas capturer ce tour-ci, quel que soit le nombre d'ennemis qui l'entourent. Cette séparation nette, et le fait qu'un pion puisse se trouver juste à côté d'un pion ennemi en toute sécurité, est précisément ce qui rend le jeu limpide une fois compris - et ce qui en fait un exemple souvent cité dans les discussions de game design sur les mécaniques de capture qui ne sont pas immédiatement évidentes au premier regard sur le plateau.",
     surakarta_history_modern_title: "Toujours joué aujourd'hui",
-    surakarta_history_modern_p1: "Le Surakarta reste une partie vivante de la culture traditionnelle des jeux indonésiens et a aussi voyagé bien au-delà : c'est un sujet récurrent dans les cercles d'amateurs de jeux abstraits et dans la recherche en jeux informatiques, précisément parce que sa règle de capture est si singulière, et il apparaît dans des compilations générales de jeux de plateau et des exercices de programmation de jeux comme un exemple compact et autonome d'une mécanique presque sans équivalent dans le canon des jeux de plateau traditionnels."
+    surakarta_history_modern_p1: "Le Surakarta reste une partie vivante de la culture traditionnelle des jeux indonésiens et a aussi voyagé bien au-delà : c'est un sujet récurrent dans les cercles d'amateurs de jeux abstraits et dans la recherche en jeux informatiques, précisément parce que sa règle de capture est si singulière, et il apparaît dans des compilations générales de jeux de plateau et des exercices de programmation de jeux comme un exemple compact et autonome d'une mécanique presque sans équivalent dans le canon des jeux de plateau traditionnels.",
+  surakarta_sum_goal: "Capture tous les pions ennemis.",
+  surakarta_sum_step1: "Touche ton pion, puis un point marqué. Les noirs commencent.",
+  surakarta_sum_step2: "Sans capturer, avance d'une case dans n'importe quelle direction.",
+  surakarta_sum_step3: "Tu ne captures qu'en faisant le tour au moins d'une boucle.",
+  surakarta_pic_step: "Un pas calme : vers un des points voisins libres.",
+  surakarta_pic_loop: "Le pion blanc court vers le bord, fait le tour de la boucle et frappe le pion noir.",
+  surakarta_sum_end: "Tu gagnes quand ton adversaire n'a plus de pion ou plus de coup."
 });
 I18n.markTextLoaded("fr");

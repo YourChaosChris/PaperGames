@@ -33,6 +33,14 @@ Object.assign(STRINGS.de, {
     fanorona_history_legend_p1: "Einer bekannten madagassischen Legende zufolge stellte König Ralambo seine beiden Söhne einst auf die Probe, um zu sehen, wer eher zur Nachfolge geeignet war: Er täuschte eine schwere Krankheit vor und ließ sie zu sich rufen, um zu sehen, wer zuerst erscheinen würde. Der ältere Sohn, vertieft in eine schwierige Fanorona-Stellung, soll geblieben sein, um die Partie zu Ende zu spielen - sodass sein jüngerer Bruder zuerst eintraf und der Erzählung nach später den Thron erbte. Wie bei den meisten über Jahrhunderte mündlich überlieferten Geschichten unterscheiden sich die Details je nach Version, und die Episode lässt sich nicht als historische Tatsache belegen - dennoch wird sie bis heute als Beleg dafür zitiert, wie ernst Fanorona in Madagaskar seit jeher genommen wird.",
     fanorona_history_modern_title: "Immer noch Madagaskars Spiel",
     fanorona_history_modern_p1: "Fanorona wird in Madagaskar bis heute vielerorts gespielt und gilt oft als das Nationalbrettspiel des Landes - beiläufig in Dörfern und Städten ebenso wie in ernsthaftem, wettkampfmäßigem Spiel. Es gibt auch kleinere Varianten - eine 3x3-Version (Fanoron-Telo, etwa so tiefgründig wie Tic-Tac-Toe) und eine 5x5-Version (Fanoron-Dimy) -, doch das auf dieser Seite beschriebene 5x9-Brett (Fanoron-Tsivy) ist die bekannteste Standardform.",
-    fanorona_history_modern_p2: "Das Spiel hat auch echtes wissenschaftliches Interesse geweckt: Eine 2008 veröffentlichte Computeranalyse hat Fanorona schwach gelöst und gezeigt, dass eine perfekt gespielte Partie remis endet - womit es in derselben seltenen Gesellschaft wie Dame steht, einem weiteren uralten Spiel, das von modernen Computern exakt gelöst wurde."
+    fanorona_history_modern_p2: "Das Spiel hat auch echtes wissenschaftliches Interesse geweckt: Eine 2008 veröffentlichte Computeranalyse hat Fanorona schwach gelöst und gezeigt, dass eine perfekt gespielte Partie remis endet - womit es in derselben seltenen Gesellschaft wie Dame steht, einem weiteren uralten Spiel, das von modernen Computern exakt gelöst wurde.",
+    fanorona_sum_goal: "Schlage alle gegnerischen Steine.",
+    fanorona_sum_step1: "Tippe deinen Stein an, dann einen Nachbarpunkt auf einer Linie.",
+    fanorona_sum_step2: "Wer auf Gegner zuzieht oder von ihnen wegzieht, schlägt die ganze Reihe.",
+    fanorona_sum_step3: "Nach einem Schlag darfst du mit demselben Stein weiterschlagen.",
+    fanorona_pic_board: "Das Brett am Anfang. Weiß beginnt.",
+    fanorona_pic_approach: "Annäherung: Weiß rückt an zwei schwarze Steine heran und schlägt beide.",
+    fanorona_pic_withdraw: "Rückzug: Weiß zieht von ihnen weg und schlägt beide.",
+    fanorona_sum_end: "Du gewinnst, wenn der Gegner keinen Stein oder keinen Zug mehr hat.",
 });
 I18n.markTextLoaded("de");

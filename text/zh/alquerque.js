@@ -34,6 +34,14 @@ Object.assign(STRINGS.zh, {
     alquerque_history_checkers_title: "从阿尔盖克到西洋跳棋",
     alquerque_history_checkers_p1: "西洋跳棋通常被视为阿尔盖克的后代：它的跳吃方式以及必须吃子的规则，被移植到了国际象棋棋盘的方格上。阿尔盖克本身也一直有人在玩，许多地区都有类似的游戏。",
     alquerque_history_modern_title: "在 PaperGames 上",
-    alquerque_history_modern_p1: "PaperGames 采用在 5x5 棋盘上、12 对 12 并强制吃子的玩法。棋盘上的线全部画出，因为只有这些线才能表明存在哪些斜向走法。"
+    alquerque_history_modern_p1: "PaperGames 采用在 5x5 棋盘上、12 对 12 并强制吃子的玩法。棋盘上的线全部画出，因为只有这些线才能表明存在哪些斜向走法。",
+  alquerque_sum_goal: "吃掉所有敌方棋子，或者让对手无路可走。",
+  alquerque_sum_step1: "点击你的棋子，然后点击一个标记点。白棋先走。",
+  alquerque_sum_step2: "沿着线走一步：只能向前或向侧面，绝不能后退。",
+  alquerque_sum_step3: "如果能吃子，就必须吃。",
+  alquerque_pic_setup: "开局棋盘。中间的点是空的。",
+  alquerque_pic_jump: "跳过一个敌子，落在它后面的空格上。",
+  alquerque_sum_end: "当对手没有棋子或没有路可走时，你就赢了。",
+  alquerque_pic_double: "如果同一枚棋子还能继续跳，它在同一回合内继续跳。"
 });
 I18n.markTextLoaded("zh");

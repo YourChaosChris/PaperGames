@@ -79,6 +79,36 @@
       <p class="game-lead" data-i18n="home_konane_desc">Hawaiian checkers: a full board of alternating stones and orthogonal jump chains, opening with a unique two-stone removal ritual. Local 2-player or vs. the built-in engine.</p>
       <p data-i18n="konane_rules_intro">A quick reference for how PaperGames plays Konane (Hawaiian checkers) - useful if you're rusty, or learning.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="konane_sum_goal">Make the last jump.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="konane_sum_step1">The board starts full. Black takes one own stone away, then White takes one next to the gap.</li>
+          <li data-i18n="konane_sum_step2">From then on every turn is a jump: up, down, left or right.</li>
+          <li data-i18n="konane_sum_step3">The jumped stone is removed. You may jump on with the same stone.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="konane-open"></div>
+          <figcaption data-i18n="konane_pic_open">Black may take one of the framed stones first.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="konane-jump"></div>
+          <figcaption data-i18n="konane_pic_jump">Over one enemy stone onto the empty square behind it.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="konane-chain"></div>
+          <figcaption data-i18n="konane_pic_chain">Two jumps in one turn, with a turn in between.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="konane_sum_end">If you cannot jump on your turn, you lose.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="konane-stuck"></div>
+          <figcaption data-i18n="konane_pic_stuck">No stone touches another: nobody can jump.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="konane_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt><span class="konane-icon-disc konane-icon-disc-black" aria-hidden="true"></span> <span data-i18n="konane_term_board">The board</span></dt>
@@ -137,5 +167,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/konane.js"></script>
 </body>
 </html>

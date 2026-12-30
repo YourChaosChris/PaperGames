@@ -35,6 +35,14 @@ Object.assign(STRINGS.de, {
     animalchess_history_modern_title: "Bei PaperGames",
     animalchess_history_modern_p1: "PaperGames zeichnet eigene Tiere in Schwarz-Weiß, damit man das Spiel auf E-Ink lesen kann, und schreibt den Rang auf jeden Stein.",
     animalchess_history_modern_p1_store: "PaperGames zeichnet eigene Tiere in Schwarz-Weiß und schreibt den Rang auf jeden Stein.",
-    animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html"
+    animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html",
+    animalchess_sum_goal: "Zieh ein Tier in die gegnerische Höhle oder schlag alle Tiere.",
+    animalchess_sum_step1: "Zieh ein Tier ein Feld: hoch, runter, links oder rechts.",
+    animalchess_sum_step2: "Schlag ein Tier mit gleicher oder kleinerer Zahl. Die Ratte (1) schlägt auch den Elefanten (8).",
+    animalchess_sum_step3: "Nur die Ratte schwimmt. Löwe und Tiger springen über das Wasser.",
+    animalchess_pic_board: "1 Ratte, 2 Katze, 3 Hund, 4 Wolf, 5 Leopard, 6 Tiger, 7 Löwe, 8 Elefant. Wellen: Wasser. Durchkreuzte Kreise: Fallen. Häuser: Höhlen.",
+    animalchess_pic_jump: "Der Löwe (7) springt über den Fluss und schlägt den Wolf (4).",
+    animalchess_sum_end: "In einer gegnerischen Falle hat ein Tier keine Stärke. Wer die andere Höhle erreicht, gewinnt.",
+    animalchess_pic_den: "Der Hund zieht in die gegnerische Höhle: gewonnen.",
 });
 I18n.markTextLoaded("de");

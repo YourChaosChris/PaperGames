@@ -36,6 +36,13 @@ Object.assign(STRINGS.ja, {
     seega_history_sinai_title: "シナイ山の近くで",
     seega_history_sinai_p1: "1890年、H. キャリントン・ボルトンは、このゲームがシナイ山の近くで遊ばれていると報告しました。石は kelb と呼ばれていました。",
     seega_history_modern_title: "PaperGames では",
-    seega_history_modern_p1: "PaperGames では5x5の版を各12個の石で遊びます。まず1手番2個ずつ配置し、次に動かして挟んで取ります。いまのフェーズは常に盤の下に表示されます。"
+    seega_history_modern_p1: "PaperGames では5x5の版を各12個の石で遊びます。まず1手番2個ずつ配置し、次に動かして挟んで取ります。いまのフェーズは常に盤の下に表示されます。",
+  seega_sum_goal: "相手の駒を全部取ろう。",
+  seega_sum_step1: "まず、盤がいっぱいになるまで交互に2個ずつ置く。真ん中は空けておく。",
+  seega_sum_step2: "それから駒を1つ、上下左右に1マス動かす。",
+  seega_sum_step3: "取った後、同じ駒でもう一度取れる。",
+  seega_pic_place: "置くとき：斜線の真ん中は空けておく。",
+  seega_pic_take: "相手の駒を自分の2つの駒で挟むと、取れる。",
+  seega_sum_end: "相手の駒がなくなれば勝ち。40手取りがなければ、駒の多い方が勝ち。"
 });
 I18n.markTextLoaded("ja");

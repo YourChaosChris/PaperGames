@@ -36,6 +36,13 @@ Object.assign(STRINGS.it, {
     seega_history_sinai_title: "Vicino al monte Sinai",
     seega_history_sinai_p1: "Nel 1890 H. Carrington Bolton riferì che il gioco si praticava vicino al monte Sinai; le pedine si chiamavano kelb.",
     seega_history_modern_title: "Su PaperGames",
-    seega_history_modern_p1: "PaperGames gioca la versione 5x5 con 12 pedine ciascuno: prima il piazzamento, due pedine per turno, poi il movimento e la cattura per accerchiamento. La fase in corso è sempre indicata sotto il tavoliere."
+    seega_history_modern_p1: "PaperGames gioca la versione 5x5 con 12 pedine ciascuno: prima il piazzamento, due pedine per turno, poi il movimento e la cattura per accerchiamento. La fase in corso è sempre indicata sotto il tavoliere.",
+  seega_sum_goal: "Cattura tutte le pedine nemiche.",
+  seega_sum_step1: "Per prima cosa i due giocatori mettono a turno due pedine finché il tabellone è pieno. Il centro resta libero.",
+  seega_sum_step2: "Poi muovi una pedina di una casella: su, giù, sinistra o destra.",
+  seega_sum_step3: "Dopo una cattura la stessa pedina può catturare di nuovo.",
+  seega_pic_place: "Posizionamento: il centro tratteggiato resta vuoto.",
+  seega_pic_take: "Intrappola una pedina nemica tra due tue: la togli dal gioco.",
+  seega_sum_end: "Vinci quando l'altra parte non ha più pedine. Dopo 40 mosse senza catture vince chi ha più pedine."
 });
 I18n.markTextLoaded("it");

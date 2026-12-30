@@ -79,6 +79,32 @@
       <p class="game-lead" data-i18n="home_fanorona_desc">Madagascar's national board game: slide pieces along a 5x9 grid of lines to capture by approach or withdrawal. Local 2-player or vs. the built-in engine.</p>
       <p data-i18n="fanorona_rules_intro">A quick reference for how PaperGames plays Fanorona - useful if you're rusty, or learning.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="fanorona_sum_goal">Capture all enemy stones.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="fanorona_sum_step1">Tap your stone, then a neighbouring point along a line.</li>
+          <li data-i18n="fanorona_sum_step2">Moving towards or away from enemy stones captures the whole row of them.</li>
+          <li data-i18n="fanorona_sum_step3">After a capture you may go on with the same stone.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="fanorona-board"></div>
+          <figcaption data-i18n="fanorona_pic_board">The board at the start. White begins.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="fanorona-approach"></div>
+          <figcaption data-i18n="fanorona_pic_approach">Approach: White steps up to two black stones and takes both.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="fanorona-withdraw"></div>
+          <figcaption data-i18n="fanorona_pic_withdraw">Withdrawal: White steps away and takes both.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="fanorona_sum_end">You win when your opponent has no stone or no move left.</p>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="fanorona_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt><span class="fanorona-icon-disc fanorona-icon-disc-white" aria-hidden="true"></span> <span data-i18n="fanorona_term_board">The board</span></dt>
@@ -174,5 +200,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/fanorona.js"></script>
 </body>
 </html>

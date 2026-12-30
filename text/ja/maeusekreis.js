@@ -21,6 +21,13 @@ Object.assign(STRINGS.ja, {
     maeusekreis_history_maths_title: "点と線の追いかけっこ",
     maeusekreis_history_maths_p1: "1970年代後半から、数学者たちは点と線のネットワーク上の追いかけっこを研究し始めました。どんなネットワークなら、追う側は必ず逃げる側を捕まえられるのでしょう。この遊びは「警官と泥棒」と呼ばれることもあります。単純な輪では逃げる側がいつも逃げ切りますが、輪を横切る近道があると変わります。",
     maeusekreis_history_here_title: "ここで遊ぶねずみの輪",
-    maeusekreis_history_here_p1: "輪の上の猫とねずみというアイデアは、プレイヤーから届きました。PaperGames独自のルールでは、ねずみは輪の上だけを進み、猫は横切ることができます。すべての位置を調べて猫の歩数を決めています。"
+    maeusekreis_history_here_p1: "輪の上の猫とねずみというアイデアは、プレイヤーから届きました。PaperGames独自のルールでは、ねずみは輪の上だけを進み、猫は横切ることができます。すべての位置を調べて猫の歩数を決めています。",
+  maeusekreis_sum_goal: "ネコはネズミを捕まえる。ネコの歩数がなくなるまで逃げ切ればネズミの勝ち。",
+  maeusekreis_sum_step1: "ネズミとネコは交互に、ネズミが先。1歩ずつで、とどまれない。",
+  maeusekreis_sum_step2: "ネズミは円に沿ってだけ動く。",
+  maeusekreis_sum_step3: "ネコは点線の近道も通れる。",
+  maeusekreis_pic_moves: "大きな点は、このネコが行ける場所。",
+  maeusekreis_sum_end: "ネコがネズミの点に乗れば捕まえた。歩数を使い切ればネズミの勝ち。",
+  maeusekreis_pic_caught: "ネコが点線を通る：捕まえた。"
 });
 I18n.markTextLoaded("ja");

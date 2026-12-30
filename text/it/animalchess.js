@@ -35,6 +35,14 @@ Object.assign(STRINGS.it, {
     animalchess_history_modern_title: "Su PaperGames",
     animalchess_history_modern_p1: "PaperGames disegna i propri animali in bianco e nero, perché il gioco si legga su uno schermo e-ink, e scrive il rango su ogni pedina.",
     animalchess_history_modern_p1_store: ".",
-    animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html"
+    animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html",
+  animalchess_sum_goal: "Muovi un animale nella tana avversaria, o cattura tutti gli animali avversari.",
+  animalchess_sum_step1: "Muovi un animale di una casella: su, giù, sinistra o destra.",
+  animalchess_sum_step2: "Cattura un animale con lo stesso o con un numero più basso. Il topo (1) batte anche l’elefante (8).",
+  animalchess_sum_step3: "Solo il topo nuota. Leone e tigre saltano sull’acqua.",
+  animalchess_pic_board: "1 topo, 2 gatto, 3 cane, 4 lupo, 5 leopardo, 6 tigre, 7 leone, 8 elefante. Onde: acqua. Cerchi incrociati: trappole. Case: tane.",
+  animalchess_pic_jump: "Il leone (7) salta il fiume e cattura il lupo (4).",
+  animalchess_sum_end: "In una trappola nemica un animale non ha forza. Raggiungere l’altra tana fa vincere.",
+  animalchess_pic_den: "Il cane entra nella tana avversaria: vinto."
 });
 I18n.markTextLoaded("it");

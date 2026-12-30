@@ -33,6 +33,14 @@ Object.assign(STRINGS.nl, {
     fanorona_history_legend_p1: "Volgens een bekende Malagassische legende stelde koning Ralambo ooit zijn twee zonen op de proef om te zien wie het meest geschikt was om hem op te volgen: hij deed alsof hij ernstig ziek was en liet hen bij zich roepen, om te zien wie het eerst zou komen. De oudste zoon, verdiept in een lastige Fanorona-stelling, zou zijn gebleven om de partij af te maken - waardoor zijn jongere broer als eerste aankwam en, volgens het verhaal, later de troon erfde. Zoals bij de meeste eeuwenlang mondeling overgeleverde verhalen verschillen de details per versie, en het voorval kan niet als historisch feit worden geverifieerd - toch wordt het vandaag de dag nog aangehaald als bewijs van hoe serieus Fanorona in Madagaskar altijd al werd genomen.",
     fanorona_history_modern_title: "Nog altijd het spel van Madagaskar",
     fanorona_history_modern_p1: "Fanorona wordt tegenwoordig nog altijd op grote schaal gespeeld in Madagaskar en wordt vaak omschreven als het nationale bordspel van het land - terloops gespeeld in dorpen en steden, maar ook serieus bestudeerd in competitieverband. Er bestaan ook kleinere varianten - een 3x3-versie (Fanoron-Telo, ongeveer zo diepgaand als boter-kaas-en-eieren) en een 5x5-versie (Fanoron-Dimy) - maar het 5x9-bord dat op deze pagina wordt beschreven (Fanoron-Tsivy) is de bekendste standaardvorm.",
-    fanorona_history_modern_p2: "Het spel heeft ook echte academische belangstelling gewekt: een in 2008 gepubliceerde computeranalyse heeft Fanorona zwak opgelost en aangetoond dat een perfect gespeelde partij op remise eindigt - waarmee het in hetzelfde zeldzame gezelschap komt als dammen, een ander eeuwenoud spel dat door moderne computers exact is opgelost."
+    fanorona_history_modern_p2: "Het spel heeft ook echte academische belangstelling gewekt: een in 2008 gepubliceerde computeranalyse heeft Fanorona zwak opgelost en aangetoond dat een perfect gespeelde partij op remise eindigt - waarmee het in hetzelfde zeldzame gezelschap komt als dammen, een ander eeuwenoud spel dat door moderne computers exact is opgelost.",
+  fanorona_sum_goal: "Sla alle vijandige stenen.",
+  fanorona_sum_step1: "Tik op je steen, dan op een punt ernaast langs een lijn.",
+  fanorona_sum_step2: "Trek je naar vijandige stenen toe of van ze weg, dan sla je de hele rij.",
+  fanorona_sum_step3: "Na een slag mag je doorgaan met dezelfde steen.",
+  fanorona_pic_board: "Het bord bij de start. Wit begint.",
+  fanorona_pic_approach: "Benaderen: wit loopt naar twee zwarte stenen en pakt ze allebei.",
+  fanorona_pic_withdraw: "Terugtrekken: wit loopt terug en pakt ze beide.",
+  fanorona_sum_end: "Je wint als je tegenstander geen steen of geen zet meer heeft."
 });
 I18n.markTextLoaded("nl");

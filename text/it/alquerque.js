@@ -34,6 +34,14 @@ Object.assign(STRINGS.it, {
     alquerque_history_checkers_title: "Dall'Alquerque alla dama",
     alquerque_history_checkers_p1: "La dama è generalmente considerata una discendente dell'alquerque: la cattura per salto e la regola secondo cui una cattura va eseguita sono state trasferite sulle caselle della scacchiera. L'alquerque stesso ha continuato a essere giocato, e giochi simili sono noti in molte regioni.",
     alquerque_history_modern_title: "Su PaperGames",
-    alquerque_history_modern_p1: "PaperGames propone la partita 12 contro 12 sul tabellone 5x5 con cattura obbligatoria. Le linee del tabellone sono tracciate per intero, perché solo esse mostrano quali mosse diagonali esistono."
+    alquerque_history_modern_p1: "PaperGames propone la partita 12 contro 12 sul tabellone 5x5 con cattura obbligatoria. Le linee del tabellone sono tracciate per intero, perché solo esse mostrano quali mosse diagonali esistono.",
+  alquerque_sum_goal: "Prendi tutte le pedine nemiche, o lascia l’avversario senza mosse.",
+  alquerque_sum_step1: "Tocca la tua pedina, poi un punto segnato. Inizia il bianco.",
+  alquerque_sum_step2: "Sposta di una casella lungo una linea: avanti o di lato, mai indietro.",
+  alquerque_sum_step3: "Se puoi catturare, devi farlo.",
+  alquerque_pic_setup: "Il tabellone all’inizio. Il punto centrale è libero.",
+  alquerque_pic_jump: "Salta sopra una pedina nemica e atterra sul punto vuoto dietro di essa.",
+  alquerque_sum_end: "Vinci quando l’avversario non ha più pedine o mosse.",
+  alquerque_pic_double: "Se la stessa pedina può saltare ancora, continua nello stesso turno."
 });
 I18n.markTextLoaded("it");

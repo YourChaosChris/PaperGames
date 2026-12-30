@@ -34,6 +34,14 @@ Object.assign(STRINGS.pl, {
     alquerque_history_checkers_title: "Od Alquerque do warcabów",
     alquerque_history_checkers_p1: "Warcaby są powszechnie uważane za potomka alquerque: bicie przez przeskok i zasada, że bicie trzeba wykonać, zostały przeniesione na pola szachownicy. Samo alquerque nadal było rozgrywane, a podobne gry znane są z wielu regionów.",
     alquerque_history_modern_title: "W PaperGames",
-    alquerque_history_modern_p1: "PaperGames rozgrywa partię 12 na 12 na planszy 5x5 z obowiązkiem bicia. Linie planszy są narysowane w całości, bo tylko one pokazują, jakie ruchy po przekątnej istnieją."
+    alquerque_history_modern_p1: "PaperGames rozgrywa partię 12 na 12 na planszy 5x5 z obowiązkiem bicia. Linie planszy są narysowane w całości, bo tylko one pokazują, jakie ruchy po przekątnej istnieją.",
+  alquerque_sum_goal: "Zbij wszystkie pionki przeciwnika albo zablokuj mu każdy ruch.",
+  alquerque_sum_step1: "Dotknij swojego pionka, a potem zaznaczonego punktu. Zaczynają białe.",
+  alquerque_sum_step2: "Zrób krok wzdłuż linii: do przodu lub w bok, nigdy do tyłu.",
+  alquerque_sum_step3: "Jeśli możesz bić, musisz.",
+  alquerque_pic_setup: "Plansza na początku. Środkowy punkt jest wolny.",
+  alquerque_pic_jump: "Przeskocz pionek przeciwnika na wolny punkt za nim.",
+  alquerque_sum_end: "Wygrywasz, gdy przeciwnik nie ma już pionków ani ruchu.",
+  alquerque_pic_double: "Ten sam kamień może skakać dalej w tej samej turze."
 });
 I18n.markTextLoaded("pl");

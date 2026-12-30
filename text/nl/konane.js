@@ -36,6 +36,15 @@ Object.assign(STRINGS.nl, {
     konane_history_kinship_p2: "Wat typisch van Konane zelf is, zijn het volledig gevulde bord met afwisselende stenen en het openingsritueel met het verwijderen van twee stenen dat de regelpagina van deze app doorneemt - geen van beide heeft een echt equivalent bij dammen of Alquerque, en beide geven Konane zijn heel eigen karakter als een spel van pure sprongketen-tactiek, zonder enig ander soort zet beschikbaar.",
     konane_history_modern_title: "Levend Hawaiiaans erfgoed",
     konane_history_modern_p1: "Konane blijft vandaag een belangrijk onderdeel van het levende culturele erfgoed van de oorspronkelijke Hawaiianen, geen loutere historische curiositeit. Het wordt onderwezen en gespeeld als onderdeel van culturele educatieprogramma's, gedemonstreerd op culturele festivals en erfgoedlocaties, en de overgebleven stenen borden worden actief behouden en op sommige plekken beschermd als historische en culturele locaties op eigen recht.",
-    konane_history_modern_p2: "Vandaag een partij spelen - zelfs op een scherm, met een vereenvoudigd 8x8-bord in plaats van een buiten uitgehouwen papamū - verbindt je met een strategische traditie die eeuwen ouder is dan het geschreven contact met het Westen, en die Hawaiianen sindsdien levend hebben gehouden en doorgegeven."
+    konane_history_modern_p2: "Vandaag een partij spelen - zelfs op een scherm, met een vereenvoudigd 8x8-bord in plaats van een buiten uitgehouwen papamū - verbindt je met een strategische traditie die eeuwen ouder is dan het geschreven contact met het Westen, en die Hawaiianen sindsdien levend hebben gehouden en doorgegeven.",
+  konane_sum_goal: "Maak de laatste sprong.",
+  konane_sum_step1: "Het bord start vol. Zwart haalt één eigen steen weg, dan haalt wit één naast het gat.",
+  konane_sum_step2: "Vanaf nu is elke beurt een sprong: omhoog, omlaag, links of rechts.",
+  konane_sum_step3: "De gesprongen steen wordt weggehaald. Je mag met dezelfde steen opnieuw springen.",
+  konane_pic_open: "Zwart mag eerst een van de omlijnde stenen nemen.",
+  konane_pic_jump: "Spring over één vijandige steen naar het lege vak erachter.",
+  konane_pic_chain: "Twee sprongen in één beurt, met een bocht ertussen.",
+  konane_sum_end: "Als je niet kunt springen in je beurt, verlies je.",
+  konane_pic_stuck: "Geen steen raakt een andere: niemand kan springen."
 });
 I18n.markTextLoaded("nl");

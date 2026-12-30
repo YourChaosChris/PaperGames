@@ -36,6 +36,15 @@ Object.assign(STRINGS.fr, {
     konane_history_kinship_p2: "Ce qui appartient en propre au Konane, c'est le plateau entièrement rempli de pions alternés et le rituel d'ouverture par retrait de deux pions que détaille la page des règles de cette application - ni l'un ni l'autre n'a de véritable équivalent aux dames ou à l'Alquerque, et tous deux donnent au Konane son caractère propre de jeu de pure tactique de chaînes de sauts, sans aucun autre type de coup possible.",
     konane_history_modern_title: "Un patrimoine hawaïen vivant",
     konane_history_modern_p1: "Le Konane demeure aujourd'hui un élément important du patrimoine culturel vivant des autochtones hawaïens, et non une simple curiosité historique. Il est enseigné et joué dans le cadre de programmes d'éducation culturelle, présenté lors de festivals culturels et sur des sites patrimoniaux, et les plateaux de pierre survivants sont activement préservés et, par endroits, protégés en tant que sites historiques et culturels à part entière.",
-    konane_history_modern_p2: "Jouer une partie aujourd'hui - même sur un écran, avec un plateau simplifié en 8x8 plutôt qu'un papamū gravé en extérieur - renoue avec une tradition stratégique antérieure de plusieurs siècles au contact écrit avec l'Occident, que les Hawaïens ont maintenue vivante et transmise depuis lors."
+    konane_history_modern_p2: "Jouer une partie aujourd'hui - même sur un écran, avec un plateau simplifié en 8x8 plutôt qu'un papamū gravé en extérieur - renoue avec une tradition stratégique antérieure de plusieurs siècles au contact écrit avec l'Occident, que les Hawaïens ont maintenue vivante et transmise depuis lors.",
+  konane_sum_goal: "Fais le dernier saut.",
+  konane_sum_step1: "Le plateau est plein au départ. Les noirs retirent un de leurs pions, puis les blancs en retirent un à côté de la case vide.",
+  konane_sum_step2: "Dès lors, chaque tour est un saut : haut, bas, gauche ou droite.",
+  konane_sum_step3: "Le pion sauté est retiré. Tu peux continuer avec le même pion.",
+  konane_pic_open: "Les noirs peuvent d'abord retirer un des pions encadrés.",
+  konane_pic_jump: "Par-dessus un pion ennemi sur la case vide derrière.",
+  konane_pic_chain: "Deux sauts dans un tour, avec un tournant entre les deux.",
+  konane_sum_end: "Si tu ne peux plus sauter à ton tour, tu perds.",
+  konane_pic_stuck: "Aucun pion ne touche un autre : personne ne peut sauter."
 });
 I18n.markTextLoaded("fr");

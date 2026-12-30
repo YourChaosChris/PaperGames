@@ -32,6 +32,14 @@ Object.assign(STRINGS.pl, {
     baghchal_history_family_p2: "W Nepalu Bagh-Chal od dawna kojarzy się z Dashain, największym i najważniejszym świętem hinduistycznym w kraju: wielotygodniowym jesiennym świętowaniem, podczas którego zbierają się dalsze rodziny, a gry planszowe - zwłaszcza Bagh-Chal - są tradycyjnym sposobem spędzania długich godzin wizyt, obok kart i innych gier. To skojarzenie ze świętem pomogło utrzymać grę przy życiu przez pokolenia, nawet gdy pojawiały się inne formy rozrywki.",
     baghchal_history_modern_title: "Gra planszowa Nepalu dzisiaj - i przedmiot badań komputerowych",
     baghchal_history_modern_p1: "Bagh-Chal wciąż jest powszechnie uznawana za narodową lub najbardziej rozpoznawalną tradycyjną grę planszową Nepalu, rozgrywaną swobodnie z ręcznie rysowanymi planszami i kapslami od butelek lub kamykami jako pionkami równie często, jak z rzeźbionymi drewnianymi zestawami, i towarzyszyła nepalskiej diasporze za granicą. Trafiła też do aplikacji mobilnych i gry online, docierając do graczy, którzy nigdy nie mieli w rękach fizycznej planszy.",
-    baghchal_history_modern_p2: "Gra wzbudziła też prawdziwe zainteresowanie naukowe: była badana w teorii gier kombinatorycznych i słabo rozwiązana za pomocą analizy komputerowej, a wyniki dla niektórych wariantów zasad pokazują, że strona kóz może przy doskonałej grze wymusić przynajmniej remis - rzadka, ciężko wypracowana pewność co do gry, której głębsza strategia była przez długi czas przedmiotem sporów wśród graczy."
+    baghchal_history_modern_p2: "Gra wzbudziła też prawdziwe zainteresowanie naukowe: była badana w teorii gier kombinatorycznych i słabo rozwiązana za pomocą analizy komputerowej, a wyniki dla niektórych wariantów zasad pokazują, że strona kóz może przy doskonałej grze wymusić przynajmniej remis - rzadka, ciężko wypracowana pewność co do gry, której głębsza strategia była przez długi czas przedmiotem sporów wśród graczy.",
+  baghchal_sum_goal: "Tygrysy zbijają pięć kóz. Kozy blokują wszystkie cztery tygrysy.",
+  baghchal_sum_step1: "Zaczynają kozy: w każdej turze postaw jedną kozę na wolnym punkcie.",
+  baghchal_sum_step2: "Tygrysy robią krok po linii albo przeskakują kozę.",
+  baghchal_sum_step3: "Gdy stoi już 20 kóz, one też robią po kroku.",
+  baghchal_pic_start: "Cztery tygrysy w rogach (trójkąty), potem pierwsza koza (kółko).",
+  baghchal_pic_jump: "Tygrys przeskakuje kozę na wolny punkt. Koza znika.",
+  baghchal_sum_end: "Pięć zbitych kóz: wygrywają tygrysy. Żaden tygrys nie może się ruszyć: wygrywają kozy.",
+  baghchal_pic_blocked: "Wszystkie cztery tygrysy są zablokowane: wygrywają kozy."
 });
 I18n.markTextLoaded("pl");

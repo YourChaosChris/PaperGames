@@ -36,6 +36,13 @@ Object.assign(STRINGS.fr, {
     seega_history_sinai_title: "Près du mont Sinaï",
     seega_history_sinai_p1: "En 1890, H. Carrington Bolton rapporta que le jeu se pratiquait près du mont Sinaï ; les pierres s'appelaient kelb.",
     seega_history_modern_title: "Sur PaperGames",
-    seega_history_modern_p1: "PaperGames joue la version 5x5 avec 12 pierres chacun : d'abord la pose, deux pierres par tour, puis le déplacement et la prise par encadrement. La phase en cours est toujours indiquée sous le plateau."
+    seega_history_modern_p1: "PaperGames joue la version 5x5 avec 12 pierres chacun : d'abord la pose, deux pierres par tour, puis le déplacement et la prise par encadrement. La phase en cours est toujours indiquée sous le plateau.",
+  seega_sum_goal: "Capture tous les pions ennemis.",
+  seega_sum_step1: "D'abord, chacun place deux pions à tour de rôle jusqu'à ce que le plateau soit plein. Le milieu reste libre.",
+  seega_sum_step2: "Ensuite, déplace un pion d'une case : haut, bas, gauche ou droite.",
+  seega_sum_step3: "Après une capture, le même pion peut capturer encore.",
+  seega_pic_place: "Placement : le milieu hachuré reste vide.",
+  seega_pic_take: "Coince un pion ennemi entre deux des tiens : il est retiré.",
+  seega_sum_end: "Tu gagnes quand l'autre côté n'a plus de pion. Après 40 coups sans capture, celui qui en a le plus gagne."
 });
 I18n.markTextLoaded("fr");

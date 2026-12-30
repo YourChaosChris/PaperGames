@@ -24,6 +24,14 @@ Object.assign(STRINGS.en, {
     amazons_history_design_p1: "Amazons has no draws, no captures, and an enormous number of possible moves per turn - at the start of a game even more than in Go - which made it a natural subject for combinatorial game theory researchers, and a regular event at computer-game competitions and olympiads since the late 1990s.",
     amazons_history_design_p2: "Strong computer play turned out to be a serious challenge of its own: with dozens of legal piece-moves and, for each, dozens of legal arrow-shots, a single turn can have well over a thousand legal moves - far more than chess - which pushed Amazons-playing programs toward heavy move-ordering and endgame territory analysis rather than brute-force search alone.",
     amazons_history_version_title: "This Version",
-    amazons_history_version_p1: "PaperGames plays the standard rules on the standard 10x10 board with four amazons per side. Each turn is a simple three-tap sequence: tap an amazon, tap where it moves to, then tap where it shoots its arrow from there."
+    amazons_history_version_p1: "PaperGames plays the standard rules on the standard 10x10 board with four amazons per side. Each turn is a simple three-tap sequence: tap an amazon, tap where it moves to, then tap where it shoots its arrow from there.",
+    amazons_sum_goal: "Be the last who can still move.",
+    amazons_sum_step1: "Tap one of your amazons, then a square: it moves like a chess queen.",
+    amazons_sum_step2: "Then the same amazon shoots an arrow, also like a queen.",
+    amazons_sum_step3: "The square hit is burnt. Nobody may pass it.",
+    amazons_pic_move: "First the move: straight or diagonal over empty squares.",
+    amazons_pic_shoot: "Then the arrow. The hatched square stays burnt.",
+    amazons_sum_end: "If none of your amazons can move, you lose.",
+    amazons_pic_stuck: "This amazon is shut in by burnt squares.",
 });
 I18n.markTextLoaded("en");

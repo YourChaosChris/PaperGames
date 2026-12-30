@@ -21,6 +21,13 @@ Object.assign(STRINGS.en, {
     maeusekreis_history_maths_title: "A chase on points and lines",
     maeusekreis_history_maths_p1: "From the late 1970s, mathematicians began to study chases on networks of points and lines in general: on which networks can a hunter always catch the one who runs? The game is often called cops and robbers. On a plain circle the runner always escapes; shortcuts across the circle change that.",
     maeusekreis_history_here_title: "Mouse Ring here",
-    maeusekreis_history_here_p1: "The idea of a cat and a mouse on a circle came from a player. The PaperGames rules are their own: the mouse keeps to the circle, the cat may cut across, and a search through every position sets how many steps the cat has."
+    maeusekreis_history_here_p1: "The idea of a cat and a mouse on a circle came from a player. The PaperGames rules are their own: the mouse keeps to the circle, the cat may cut across, and a search through every position sets how many steps the cat has.",
+    maeusekreis_sum_goal: "The cat catches the mouse. The mouse stays free until the cat's steps are used up.",
+    maeusekreis_sum_step1: "Mouse and cat take turns, the mouse first. One step each; nobody stays.",
+    maeusekreis_sum_step2: "The mouse walks only along the circle.",
+    maeusekreis_sum_step3: "The cat may also take the dashed lines across.",
+    maeusekreis_pic_moves: "The large dots show where this cat can go.",
+    maeusekreis_sum_end: "The cat steps onto the mouse: caught. All steps used: the mouse wins.",
+    maeusekreis_pic_caught: "The cat takes the line across: caught.",
 });
 I18n.markTextLoaded("en");

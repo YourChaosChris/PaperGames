@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_maeusekreis_desc">A cat chases a mouse around a circle of points. The mouse keeps to the circle, the cat may cut across the dashed lines, and it has only so many steps. Local 2-player or vs. the built-in engine as cat or mouse, three boards, a hint and undo.</p>
       <p data-i18n="maeusekreis_rules_intro">A cat and a mouse on a circle of points. The mouse runs only along the circle, the cat may also take the straight lines across. Can the cat catch the mouse before its steps run out?</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="maeusekreis_sum_goal">The cat catches the mouse. The mouse stays free until the cat's steps are used up.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="maeusekreis_sum_step1">Mouse and cat take turns, the mouse first. One step each; nobody stays.</li>
+          <li data-i18n="maeusekreis_sum_step2">The mouse walks only along the circle.</li>
+          <li data-i18n="maeusekreis_sum_step3">The cat may also take the dashed lines across.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="maeusekreis-moves"></div>
+          <figcaption data-i18n="maeusekreis_pic_moves">The large dots show where this cat can go.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="maeusekreis_sum_end">The cat steps onto the mouse: caught. All steps used: the mouse wins.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="maeusekreis-caught"></div>
+          <figcaption data-i18n="maeusekreis_pic_caught">The cat takes the line across: caught.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="maeusekreis_rules_basics_title">The rules</h2>
       <dl class="rule-list">
         <dt data-i18n="maeusekreis_term_board">The board</dt>
@@ -116,5 +138,8 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="cake-icons.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/maeusekreis.js"></script>
 </body>
 </html>

@@ -79,6 +79,32 @@
       <p class="game-lead" data-i18n="home_amazons_desc">Move a queen-like amazon, then shoot a permanent arrow from its new square to slowly wall off the board. Local 2-player or vs. the built-in engine.</p>
       <p data-i18n="amazons_rules_intro">A quick reference for how PaperGames plays The Game of the Amazons - useful if you're rusty, or learning.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="amazons_sum_goal">Be the last who can still move.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="amazons_sum_step1">Tap one of your amazons, then a square: it moves like a chess queen.</li>
+          <li data-i18n="amazons_sum_step2">Then the same amazon shoots an arrow, also like a queen.</li>
+          <li data-i18n="amazons_sum_step3">The square hit is burnt. Nobody may pass it.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="amazons-move"></div>
+          <figcaption data-i18n="amazons_pic_move">First the move: straight or diagonal over empty squares.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="amazons-shoot"></div>
+          <figcaption data-i18n="amazons_pic_shoot">Then the arrow. The hatched square stays burnt.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="amazons_sum_end">If none of your amazons can move, you lose.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="amazons-stuck"></div>
+          <figcaption data-i18n="amazons_pic_stuck">This amazon is shut in by burnt squares.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="amazons_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt><span class="amazons-icon-piece amazons-icon-piece-p1" aria-hidden="true"></span> <span data-i18n="amazons_term_setup">The setup</span></dt>
@@ -120,5 +146,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/amazons.js"></script>
 </body>
 </html>

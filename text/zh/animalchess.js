@@ -35,6 +35,14 @@ Object.assign(STRINGS.zh, {
     animalchess_history_modern_title: "在 PaperGames",
     animalchess_history_modern_p1: "PaperGames 用黑白两色画了自己的动物，便于在墨水屏上辨认，并在每个棋子上标出等级。",
     animalchess_history_modern_p1_store: "。",
-    animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html"
+    animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html",
+  animalchess_sum_goal: "把一个动物移到对方的兽穴，或者吃掉它们所有的动物。",
+  animalchess_sum_step1: "移动一个动物一格：上、下、左或右。",
+  animalchess_sum_step2: "用相同或较低编号的动物吃掉对方。老鼠（1）也能击败大象（8）。",
+  animalchess_sum_step3: "只有老鼠会游泳。狮子和老虎可以跳过水面。",
+  animalchess_pic_board: "1老鼠，2猫，3狗，4狼，5豹，6老虎，7狮子，8大象。波浪：水。交叉圆圈：陷阱。房子：兽穴。",
+  animalchess_pic_jump: "狮子（7）跳过河流，吃掉狼（4）。",
+  animalchess_sum_end: "在敌人的陷阱里，动物没有力量。到达对方的兽穴获胜。",
+  animalchess_pic_den: "狗踏入对方的兽穴：获胜。"
 });
 I18n.markTextLoaded("zh");

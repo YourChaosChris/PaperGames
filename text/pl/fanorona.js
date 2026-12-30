@@ -33,6 +33,14 @@ Object.assign(STRINGS.pl, {
     fanorona_history_legend_p1: "Według znanej malgaskiej legendy król Ralambo wystawił kiedyś na próbę swoich dwóch synów, aby sprawdzić, który z nich lepiej nadaje się na następcę: udawał ciężko chorego i kazał ich wezwać, żeby zobaczyć, który przybędzie pierwszy. Starszy syn, pochłonięty trudną pozycją w Fanoronie, miał podobno zostać, by dokończyć partię - dzięki czemu jego młodszy brat przybył pierwszy i, jak głosi opowieść, odziedziczył potem tron. Jak w przypadku większości przekazów ustnych powtarzanych przez wieki, szczegóły różnią się w zależności od wersji, a epizodu nie można potwierdzić jako faktu historycznego - mimo to do dziś przytacza się go jako dowód, jak poważnie od zawsze traktowano Fanoronę na Madagaskarze.",
     fanorona_history_modern_title: "Wciąż gra Madagaskaru",
     fanorona_history_modern_p1: "Fanorona jest do dziś powszechnie grana na całym Madagaskarze i często określana jako narodowa gra planszowa tego kraju - grywana zarówno swobodnie w wioskach i miastach, jak i studiowana na poważnie w rywalizacji. Istnieją też mniejsze warianty - wersja 3x3 (Fanoron-Telo, mniej więcej tak głęboka jak kółko i krzyżyk) oraz wersja 5x5 (Fanoron-Dimy) - lecz opisana na tej stronie plansza 5x9 (Fanoron-Tsivy) jest standardową i najbardziej znaną formą.",
-    fanorona_history_modern_p2: "Gra wzbudziła też prawdziwe zainteresowanie naukowe: opublikowana w 2008 roku analiza komputerowa słabo rozwiązała Fanoronę, ustalając, że partia rozegrana bezbłędnie kończy się remisem - stawiając ją w tym samym rzadkim gronie co warcaby, inną starożytną grę precyzyjnie rozwiązaną przez współczesne komputery."
+    fanorona_history_modern_p2: "Gra wzbudziła też prawdziwe zainteresowanie naukowe: opublikowana w 2008 roku analiza komputerowa słabo rozwiązała Fanoronę, ustalając, że partia rozegrana bezbłędnie kończy się remisem - stawiając ją w tym samym rzadkim gronie co warcaby, inną starożytną grę precyzyjnie rozwiązaną przez współczesne komputery.",
+  fanorona_sum_goal: "Zbij wszystkie pionki przeciwnika.",
+  fanorona_sum_step1: "Dotknij swojego pionka, a potem sąsiedniego punktu na linii.",
+  fanorona_sum_step2: "Ruch w stronę pionków przeciwnika lub od nich zbija cały rząd.",
+  fanorona_sum_step3: "Po zjedzeniu możesz ruszać nadal tym samym pionkiem.",
+  fanorona_pic_board: "Plansza na start. Białe zaczyna.",
+  fanorona_pic_approach: "Zbliżenie: biały pionek podchodzi do dwóch czarnych i zbija oba.",
+  fanorona_pic_withdraw: "Odejście: biały pionek odsuwa się od nich i zbija oba.",
+  fanorona_sum_end: "Wygrywasz, gdy przeciwnik nie ma już pionków ani ruchu."
 });
 I18n.markTextLoaded("pl");

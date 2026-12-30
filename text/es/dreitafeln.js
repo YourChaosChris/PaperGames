@@ -23,6 +23,13 @@ Object.assign(STRINGS.es, {
     dreitafeln_history_more_title: "Más de un tablero",
     dreitafeln_history_more_p1: "En un solo tablero, dos personas cuidadosas siempre llegan a tablas. Por eso, desde hace mucho, la gente añade tableros, números o azar al juego antiguo. Jugar en varios tableros a la vez y sacar cartas numeradas son ideas que usan muchas familias y aulas; no pertenecen a nadie.",
     dreitafeln_history_here_title: "Tres tableros aquí",
-    dreitafeln_history_here_p1: "La versión de PaperGames nació de una idea que envió una persona jugadora. Sus reglas son propias: 27 cartas que siempre sirven, tres cartas entre las que elegir y tableros que siguen abiertos tras ganarlos."
+    dreitafeln_history_here_p1: "La versión de PaperGames nació de una idea que envió una persona jugadora. Sus reglas son propias: 27 cartas que siempre sirven, tres cartas entre las que elegir y tableros que siguen abiertos tras ganarlos.",
+  dreitafeln_sum_goal: "Gana dos de los tres tableros.",
+  dreitafeln_sum_step1: "Toca una de las tres cartas boca arriba.",
+  dreitafeln_sum_step2: "Luego toca la casilla libre con ese número en cualquier tablero.",
+  dreitafeln_sum_step3: "Tu marca va allí y se voltea una carta nueva.",
+  dreitafeln_pic_card: "Carta 5: eliges en qué tablero recibe tu cruz la casilla 5.",
+  dreitafeln_sum_end: "Tres en línea ganan un tablero. Después de las 27 cartas, gana quien tenga más tableros.",
+  dreitafeln_pic_won: "Las cruces tienen una línea en el primer y en el tercer tablero: dos tableros, ganado."
 });
 I18n.markTextLoaded("es");

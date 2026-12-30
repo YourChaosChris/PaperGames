@@ -32,6 +32,14 @@ Object.assign(STRINGS.en, {
     baghchal_history_family_p2: "In Nepal, Bagh-Chal has long been associated with Dashain, the country's largest and most important Hindu festival: a multi-week autumn celebration during which extended families gather, and board games - Bagh-Chal especially - are a traditional way to pass the long visiting hours, alongside cards and other games. That festival association has helped keep the game alive across generations even as other forms of entertainment have arrived.",
     baghchal_history_modern_title: "Nepal's Board Game Today - and a Subject of Computer Study",
     baghchal_history_modern_p1: "Bagh-Chal remains widely recognized as Nepal's national or most iconic traditional board game, played casually with hand-drawn boards and bottle caps or pebbles as pieces just as often as with carved wooden sets, and it has followed the Nepali diaspora abroad. It has also crossed over into mobile apps and online play, introducing it to players who have never held a physical board.",
-    baghchal_history_modern_p2: "The game has drawn real academic attention too: it has been studied in combinatorial game theory and weakly solved by computer analysis, with results for some rule variants showing that the goat side can force at least a draw with perfect play - a rare, hard-won piece of certainty about a game whose deeper strategy had been argued over by human players for a very long time."
+    baghchal_history_modern_p2: "The game has drawn real academic attention too: it has been studied in combinatorial game theory and weakly solved by computer analysis, with results for some rule variants showing that the goat side can force at least a draw with perfect play - a rare, hard-won piece of certainty about a game whose deeper strategy had been argued over by human players for a very long time.",
+    baghchal_sum_goal: "Tigers capture five goats. Goats shut in all four tigers.",
+    baghchal_sum_step1: "Goats begin: place one goat on a free point each turn.",
+    baghchal_sum_step2: "Tigers move one step along a line or jump a goat.",
+    baghchal_sum_step3: "When all 20 goats are placed, goats move one step too.",
+    baghchal_pic_start: "Four tigers in the corners (triangles), then the first goat (ring).",
+    baghchal_pic_jump: "The tiger jumps over the goat onto the free point. The goat is gone.",
+    baghchal_sum_end: "Five captured goats: the tigers win. No tiger can move: the goats win.",
+    baghchal_pic_blocked: "All four tigers are shut in: the goats win.",
 });
 I18n.markTextLoaded("en");

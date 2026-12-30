@@ -24,6 +24,14 @@ Object.assign(STRINGS.pl, {
     amazons_history_design_p1: "Amazonki nie znają remisów ani bić, a w każdej turze oferują ogromną liczbę możliwych ruchów - na początku partii nawet więcej niż Go - co uczyniło je naturalnym przedmiotem badań dla naukowców zajmujących się kombinatoryczną teorią gier oraz stałym punktem zawodów i olimpiad gier komputerowych od końca lat 90.",
     amazons_history_design_p2: "Nauczenie komputera dobrej gry okazało się osobnym, poważnym wyzwaniem: przy dziesiątkach legalnych ruchów pionków, a dla każdego z nich dziesiątkach legalnych strzałów, pojedyncza tura może mieć znacznie ponad tysiąc legalnych ruchów - dużo więcej niż w szachach - co zmusiło programy grające w Amazonki do intensywnego porządkowania ruchów i analizy terytorium w końcówce zamiast czystego przeszukiwania siłowego.",
     amazons_history_version_title: "Ta wersja",
-    amazons_history_version_p1: "PaperGames rozgrywa standardowe zasady na standardowej planszy 10x10 z czterema amazonkami na stronę. Każda tura to prosta sekwencja trzech dotknięć: dotknij amazonki, dotknij jej celu, a potem dotknij miejsca, z którego wystrzeli strzałę."
+    amazons_history_version_p1: "PaperGames rozgrywa standardowe zasady na standardowej planszy 10x10 z czterema amazonkami na stronę. Każda tura to prosta sekwencja trzech dotknięć: dotknij amazonki, dotknij jej celu, a potem dotknij miejsca, z którego wystrzeli strzałę.",
+  amazons_sum_goal: "Bądź ostatni, kto może się jeszcze ruszać.",
+  amazons_sum_step1: "Dotknij jednej ze swoich amazonek, potem pola: porusza się jak hetman w szachach.",
+  amazons_sum_step2: "Potem ta sama amazonka strzela strzałą, też jak hetman.",
+  amazons_sum_step3: "Trafione pole jest spalone. Nikt nie może przez nie przejść.",
+  amazons_pic_move: "Najpierw ruch: prosto lub po skosie przez puste pola.",
+  amazons_pic_shoot: "Potem strzała. Zakreskowane pole zostaje spalone.",
+  amazons_sum_end: "Jeśli żadna z twoich amazonek nie może się ruszyć, przegrywasz.",
+  amazons_pic_stuck: "Ta amazonka jest zamknięta przez spalone pola."
 });
 I18n.markTextLoaded("pl");

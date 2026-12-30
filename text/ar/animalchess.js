@@ -35,6 +35,14 @@ Object.assign(STRINGS.ar, {
     animalchess_history_modern_title: "على PaperGames",
     animalchess_history_modern_p1: "ترسم PaperGames حيواناتها الخاصة بالأبيض والأسود ليمكن قراءة اللعبة على شاشة الحبر الإلكتروني، وتكتب الرتبة على كل قطعة.",
     animalchess_history_modern_p1_store: "ترسم PaperGames حيواناتها الخاصة بالأبيض والأسود ليمكن قراءة اللعبة، وتكتب الرتبة على كل قطعة.",
-    animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html"
+    animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html",
+  animalchess_sum_goal: "أدخل حيوانًا إلى عرين الخصم، أو خذ جميع حيواناته.",
+  animalchess_sum_step1: "حرّك حيوانًا مربعًا واحدًا: أعلى، أسفل، يمين أو يسار.",
+  animalchess_sum_step2: "خذ حيوانًا برقم مساوٍ أو أقل. الجرذ (1) يغلب الفيل (8) أيضًا.",
+  animalchess_sum_step3: "الجرذ وحده يسبح. الأسد والنمر يقفزان فوق الماء.",
+  animalchess_pic_board: "1 جرذ، 2 قط، 3 كلب، 4 ذئب، 5 فهد، 6 نمر، 7 أسد، 8 فيل. الأمواج: ماء. الدوائر المشطوبة: فخاخ. البيوت: عرائن.",
+  animalchess_pic_jump: "يقفز الأسد (7) على النهر ويلتقط الذئب (4).",
+  animalchess_sum_end: "في فح العدو، الحيوان بلا قوة. الوصول إلى العرين الآخر يفوز.",
+  animalchess_pic_den: "يدخل الكلب العرين الآخر: فاز."
 });
 I18n.markTextLoaded("ar");

@@ -21,6 +21,13 @@ Object.assign(STRINGS.de, {
     maeusekreis_history_maths_title: "Eine Jagd auf Punkten und Linien",
     maeusekreis_history_maths_p1: "Seit dem Ende der 1970er Jahre untersuchen Mathematiker solche Jagden auf Netzen aus Punkten und Linien ganz allgemein: Auf welchen Netzen kann ein Jäger den Flüchtenden immer fangen? Das Spiel heißt dort oft „Räuber und Gendarm“. Auf einem bloßen Kreis entkommt der Flüchtende immer; Abkürzungen quer über den Kreis ändern das.",
     maeusekreis_history_here_title: "Mäusekreis hier",
-    maeusekreis_history_here_p1: "Die Idee mit Katze und Maus auf einem Kreis kam von einer Spielerin. Die Regeln in PaperGames sind eigene: Die Maus bleibt am Kreis, die Katze darf abkürzen, und eine Suche durch alle Stellungen legt fest, wie viele Schritte die Katze hat."
+    maeusekreis_history_here_p1: "Die Idee mit Katze und Maus auf einem Kreis kam von einer Spielerin. Die Regeln in PaperGames sind eigene: Die Maus bleibt am Kreis, die Katze darf abkürzen, und eine Suche durch alle Stellungen legt fest, wie viele Schritte die Katze hat.",
+    maeusekreis_sum_goal: "Die Katze fängt die Maus. Die Maus bleibt frei, bis die Schritte der Katze verbraucht sind.",
+    maeusekreis_sum_step1: "Maus und Katze ziehen abwechselnd, die Maus zuerst. Je ein Schritt, stehen bleiben gilt nicht.",
+    maeusekreis_sum_step2: "Die Maus läuft nur am Kreis entlang.",
+    maeusekreis_sum_step3: "Die Katze darf auch die gestrichelten Linien quer nehmen.",
+    maeusekreis_pic_moves: "Die großen Punkte zeigen, wohin diese Katze gehen kann.",
+    maeusekreis_sum_end: "Tritt die Katze auf die Maus, ist sie gefangen. Sind alle Schritte verbraucht, gewinnt die Maus.",
+    maeusekreis_pic_caught: "Die Katze nimmt die Linie quer: gefangen.",
 });
 I18n.markTextLoaded("de");

@@ -23,6 +23,13 @@ Object.assign(STRINGS.ja, {
     dreitafeln_history_more_title: "盤を増やす",
     dreitafeln_history_more_p1: "1つの盤では、注意深い2人が遊ぶと必ず引き分けになります。そのため昔から、盤や数字、運の要素を加えてきました。複数の盤で同時に遊ぶことや番号付きカードを引くことは、多くの家庭や教室で使われている工夫で、誰かの所有物ではありません。",
     dreitafeln_history_here_title: "ここで遊ぶ三つの盤",
-    dreitafeln_history_here_p1: "PaperGames版は、あるプレイヤーから届いたアイデアをもとに作られました。独自のルールとして、必ず使える27枚のカード、選べる3枚のカード、勝った後も開いたままの盤があります。"
+    dreitafeln_history_here_p1: "PaperGames版は、あるプレイヤーから届いたアイデアをもとに作られました。独自のルールとして、必ず使える27枚のカード、選べる3枚のカード、勝った後も開いたままの盤があります。",
+  dreitafeln_sum_goal: "3つの盤のうち2つで勝とう。",
+  dreitafeln_sum_step1: "表向きの3枚のカードから1枚をタップ。",
+  dreitafeln_sum_step2: "次に、どれかの盤でその数の空きマスをタップ。",
+  dreitafeln_sum_step3: "そこに自分の印が入り、新しいカードがめくられる。",
+  dreitafeln_pic_card: "カード5：どの盤の5に×を入れるか選ぶ。",
+  dreitafeln_sum_end: "3つ並べるとその盤の勝ち。27枚すべて使ったら、勝った盤が多い方が勝ち。",
+  dreitafeln_pic_won: "×は1番目と3番目の盤で並んだ：2つの盤で、勝ち。"
 });
 I18n.markTextLoaded("ja");

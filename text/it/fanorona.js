@@ -33,6 +33,14 @@ Object.assign(STRINGS.it, {
     fanorona_history_legend_p1: "Secondo una nota leggenda malgascia, il re Ralambo mise alla prova i suoi due figli per vedere chi fosse più adatto a succedergli: finse una grave malattia e li fece chiamare, per vedere chi sarebbe arrivato per primo. Si narra che il figlio maggiore, assorto in una difficile posizione di Fanorona, sia rimasto a finire la partita - così il fratello minore arrivò per primo e, secondo il racconto, ereditò poi il trono. Come per la maggior parte delle tradizioni orali tramandate nei secoli, i dettagli variano da una versione all'altra e l'episodio non può essere verificato come fatto storico, ma viene ancora citato oggi come prova di quanto sia sempre stato preso sul serio il Fanorona in Madagascar.",
     fanorona_history_modern_title: "Ancora il gioco del Madagascar",
     fanorona_history_modern_p1: "Il Fanorona è ancora oggi ampiamente giocato in tutto il Madagascar e viene spesso descritto come il gioco da tavolo nazionale del paese, praticato informalmente nei villaggi e nelle città e studiato anche a livello competitivo. Esistono anche varianti più piccole - una versione 3x3 (Fanoron-Telo, profonda quanto il tris) e una versione 5x5 (Fanoron-Dimy) - ma il tabellone 5x9 descritto in questa pagina (Fanoron-Tsivy) è la forma standard e più conosciuta.",
-    fanorona_history_modern_p2: "Il gioco ha suscitato anche un reale interesse accademico: un'analisi al computer pubblicata nel 2008 ha risolto debolmente il Fanorona, stabilendo che una partita giocata alla perfezione finisce in parità - collocandolo nella stessa rara compagnia della dama, un altro gioco antico risolto con precisione dai computer moderni."
+    fanorona_history_modern_p2: "Il gioco ha suscitato anche un reale interesse accademico: un'analisi al computer pubblicata nel 2008 ha risolto debolmente il Fanorona, stabilendo che una partita giocata alla perfezione finisce in parità - collocandolo nella stessa rara compagnia della dama, un altro gioco antico risolto con precisione dai computer moderni.",
+  fanorona_sum_goal: "Cattura tutte le pedine nemiche.",
+  fanorona_sum_step1: "Tocca la tua pedina, poi un punto vicino lungo una linea.",
+  fanorona_sum_step2: "Muoversi verso o via dalle pedine nemiche cattura tutta la fila di esse.",
+  fanorona_sum_step3: "Dopo una cattura puoi continuare con la stessa pedina.",
+  fanorona_pic_board: "Il tabellone all’inizio. Inizia il bianco.",
+  fanorona_pic_approach: "Avvicinamento: il bianco avanza fino a due pedine nere e le prende entrambe.",
+  fanorona_pic_withdraw: "Ritiro: il bianco indietreggia e prende entrambe.",
+  fanorona_sum_end: "Vinci quando l’avversario non ha più pedine o mosse."
 });
 I18n.markTextLoaded("it");

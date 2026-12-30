@@ -34,6 +34,14 @@ Object.assign(STRINGS.fr, {
     alquerque_history_checkers_title: "De l'Alquerque au jeu de dames",
     alquerque_history_checkers_p1: "Le jeu de dames est généralement considéré comme un descendant de l'alquerque : sa capture par saut et la règle selon laquelle une capture doit être jouée ont été transposées sur les cases de l'échiquier. L'alquerque lui-même a continué d'être joué, et des jeux similaires sont connus dans de nombreuses régions.",
     alquerque_history_modern_title: "Sur PaperGames",
-    alquerque_history_modern_p1: "PaperGames propose la partie à 12 contre 12 sur le plateau de 5x5 avec prise obligatoire. Les lignes du plateau sont entièrement tracées, car elles seules montrent quels déplacements en diagonale existent."
+    alquerque_history_modern_p1: "PaperGames propose la partie à 12 contre 12 sur le plateau de 5x5 avec prise obligatoire. Les lignes du plateau sont entièrement tracées, car elles seules montrent quels déplacements en diagonale existent.",
+  alquerque_sum_goal: "Prends tous les pions ennemis ou laisse ton adversaire sans coup possible.",
+  alquerque_sum_step1: "Touche ton pion, puis un point marqué. Les blancs commencent.",
+  alquerque_sum_step2: "Avance d'une case le long d'une ligne : vers l'avant ou sur le côté, jamais en arrière.",
+  alquerque_sum_step3: "Si tu peux capturer, tu dois le faire.",
+  alquerque_pic_setup: "La position de départ. Le point du milieu est libre.",
+  alquerque_pic_jump: "Saute par-dessus un pion ennemi sur le point vide derrière.",
+  alquerque_sum_end: "Tu gagnes quand ton adversaire n'a plus de pion ou plus de coup.",
+  alquerque_pic_double: "Si le même pion peut sauter encore, il continue dans le même tour."
 });
 I18n.markTextLoaded("fr");

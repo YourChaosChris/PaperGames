@@ -35,6 +35,14 @@ Object.assign(STRINGS.ja, {
     animalchess_history_modern_title: "PaperGamesでは",
     animalchess_history_modern_p1: "PaperGamesは電子ペーパーで読めるように独自の動物を白黒で描き、すべての駒に順位を表示しています。",
     animalchess_history_modern_p1_store: "。",
-    animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html"
+    animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html",
+  animalchess_sum_goal: "相手の巣穴に動物を入れるか、相手の動物を全部取ろう。",
+  animalchess_sum_step1: "動物を1匹、上下左右に1マス動かす。",
+  animalchess_sum_step2: "同じか小さい数の動物を取れる。ネズミ(1)はゾウ(8)も取れる。",
+  animalchess_sum_step3: "泳げるのはネズミだけ。ライオンとトラは水を飛び越える。",
+  animalchess_pic_board: "1ネズミ、2ネコ、3イヌ、4オオカミ、5ヒョウ、6トラ、7ライオン、8ゾウ。波：水。×のついた丸：わな。家：巣穴。",
+  animalchess_pic_jump: "ライオン(7)が川を飛び越えて、オオカミ(4)を取る。",
+  animalchess_sum_end: "相手のわなにいる動物は力を失う。相手の巣穴に着けば勝ち。",
+  animalchess_pic_den: "イヌが相手の巣穴に入る：勝ち。"
 });
 I18n.markTextLoaded("ja");

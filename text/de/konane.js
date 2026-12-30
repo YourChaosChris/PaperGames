@@ -36,6 +36,15 @@ Object.assign(STRINGS.de, {
     konane_history_kinship_p2: "Was Konane wirklich eigen ist, sind das volle Brett aus abwechselnden Steinen und das Zwei-Stein-Eröffnungsritual, das die Regelseite dieser App erklärt - beides hat in Dame oder Alquerque kein echtes Gegenstück und verleiht Konane seinen ganz eigenen Charakter als Spiel reiner Sprungketten-Taktik ohne jede andere Zugart.",
     konane_history_modern_title: "Lebendiges hawaiianisches Kulturerbe",
     konane_history_modern_p1: "Konane ist bis heute ein wichtiger Teil des lebendigen kulturellen Erbes der Ureinwohner Hawaiis, keine bloße historische Kuriosität. Es wird im Rahmen kultureller Bildungsprogramme gelehrt und gespielt, bei Kulturfesten und an historischen Stätten vorgeführt, und die erhaltenen Steinbretter werden aktiv erhalten und mancherorts als historische und kulturelle Stätten eigenen Rechts geschützt.",
-    konane_history_modern_p2: "Eine Partie heute zu spielen - selbst auf einem Bildschirm, mit einem vereinfachten 8x8-Brett statt einem im Freien in Stein gehauenen papamū - knüpft an eine strategische Tradition an, die den schriftlichen Kontakt mit dem Westen um Jahrhunderte vorwegnimmt und die Hawaiianer seither lebendig gehalten und weitergegeben haben."
+    konane_history_modern_p2: "Eine Partie heute zu spielen - selbst auf einem Bildschirm, mit einem vereinfachten 8x8-Brett statt einem im Freien in Stein gehauenen papamū - knüpft an eine strategische Tradition an, die den schriftlichen Kontakt mit dem Westen um Jahrhunderte vorwegnimmt und die Hawaiianer seither lebendig gehalten und weitergegeben haben.",
+    konane_sum_goal: "Mach den letzten Sprung.",
+    konane_sum_step1: "Am Anfang ist das Brett voll. Schwarz nimmt einen eigenen Stein weg, dann Weiß einen neben der Lücke.",
+    konane_sum_step2: "Danach ist jeder Zug ein Sprung: hoch, runter, links oder rechts.",
+    konane_sum_step3: "Der übersprungene Stein wird entfernt. Mit demselben Stein darfst du weiterspringen.",
+    konane_pic_open: "Schwarz darf zuerst einen der umrahmten Steine nehmen.",
+    konane_pic_jump: "Über einen gegnerischen Stein auf das leere Feld dahinter.",
+    konane_pic_chain: "Zwei Sprünge in einem Zug, mit Richtungswechsel.",
+    konane_sum_end: "Kannst du am Zug nicht springen, hast du verloren.",
+    konane_pic_stuck: "Kein Stein berührt einen anderen: Niemand kann springen.",
 });
 I18n.markTextLoaded("de");

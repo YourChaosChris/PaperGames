@@ -36,6 +36,15 @@ Object.assign(STRINGS.it, {
     konane_history_kinship_p2: "Ciò che è distintamente proprio del Konane è la plancia completamente piena di pedine alternate e il rituale di apertura con rimozione di due pedine spiegato nella pagina delle regole di questa app - nessuno dei due ha un vero equivalente nella dama o nell'Alquerque, ed entrambi danno al Konane il suo carattere particolare di gioco di pura tattica a catene di salti, senza nessun altro tipo di mossa disponibile.",
     konane_history_modern_title: "Patrimonio hawaiano vivo",
     konane_history_modern_p1: "Il Konane resta oggi una parte importante del patrimonio culturale vivo dei nativi hawaiani, non una semplice curiosità storica. Viene insegnato e giocato nell'ambito di programmi di educazione culturale, mostrato in festival culturali e siti del patrimonio, e le plance di pietra sopravvissute vengono attivamente preservate e, in alcuni luoghi, protette come siti storici e culturali a pieno titolo.",
-    konane_history_modern_p2: "Giocare una partita oggi - anche su uno schermo, con una plancia semplificata 8x8 invece di un papamū scolpito all'aperto - si ricollega a una tradizione strategica precedente di secoli al contatto scritto con l'Occidente, che gli hawaiani hanno mantenuto viva e tramandato da allora."
+    konane_history_modern_p2: "Giocare una partita oggi - anche su uno schermo, con una plancia semplificata 8x8 invece di un papamū scolpito all'aperto - si ricollega a una tradizione strategica precedente di secoli al contatto scritto con l'Occidente, che gli hawaiani hanno mantenuto viva e tramandato da allora.",
+  konane_sum_goal: "Fai l’ultimo salto.",
+  konane_sum_step1: "Il tabellone parte pieno. Il nero rimuove una sua pedina, poi il bianco ne rimuove una accanto al buco.",
+  konane_sum_step2: "Da lì in poi ogni turno è un salto: su, giù, sinistra o destra.",
+  konane_sum_step3: "La pedina saltata viene rimossa. Puoi continuare a saltare con la stessa pedina.",
+  konane_pic_open: "Il nero può togliere per primo una delle pedine incorniciate.",
+  konane_pic_jump: "Salta sopra una pedina nemica e atterra sulla casella vuota dietro di essa.",
+  konane_pic_chain: "Due salti in un turno, cambiando direzione.",
+  konane_sum_end: "Se non puoi saltare nel tuo turno, perdi.",
+  konane_pic_stuck: "Nessuna pedina tocca un’altra: nessuno può saltare."
 });
 I18n.markTextLoaded("it");

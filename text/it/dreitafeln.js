@@ -23,6 +23,13 @@ Object.assign(STRINGS.it, {
     dreitafeln_history_more_title: "Più di un tavolo",
     dreitafeln_history_more_p1: "Su un solo tavolo, due persone attente arrivano sempre al pareggio. Per questo da tempo si aggiungono tavoli, numeri o un po’ di fortuna al vecchio gioco. Giocare su più tavoli insieme e pescare carte numerate sono idee usate da tante famiglie e classi; non appartengono a nessuno.",
     dreitafeln_history_here_title: "Tre griglie qui",
-    dreitafeln_history_here_p1: "La versione PaperGames nasce da un’idea inviata da una persona che gioca. Le regole sono originali: 27 carte sempre utilizzabili, tre carte tra cui scegliere e tavoli che restano aperti dopo la vittoria."
+    dreitafeln_history_here_p1: "La versione PaperGames nasce da un’idea inviata da una persona che gioca. Le regole sono originali: 27 carte sempre utilizzabili, tre carte tra cui scegliere e tavoli che restano aperti dopo la vittoria.",
+  dreitafeln_sum_goal: "Vinci due dei tre tabelloni.",
+  dreitafeln_sum_step1: "Tocca una delle tre carte scoperte.",
+  dreitafeln_sum_step2: "Poi tocca la casella libera con quel numero su qualsiasi tabellone.",
+  dreitafeln_sum_step3: "Il tuo segno va lì e si gira una nuova carta.",
+  dreitafeln_pic_card: "Carta 5: scegli su quale tabellone la casella 5 riceve la tua croce.",
+  dreitafeln_sum_end: "Tre in fila vincono un tabellone. Dopo tutte le 27 carte vince chi ha più tabelloni.",
+  dreitafeln_pic_won: "Le croci hanno una linea sul primo e sul terzo tabellone: due tabelloni, vinti."
 });
 I18n.markTextLoaded("it");

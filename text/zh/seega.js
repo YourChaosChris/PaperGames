@@ -36,6 +36,13 @@ Object.assign(STRINGS.zh, {
     seega_history_sinai_title: "西奈山附近",
     seega_history_sinai_p1: "1890年，H. 卡林顿·博尔顿报告说，这种游戏在西奈山附近流行；棋子被称为 kelb。",
     seega_history_modern_title: "在 PaperGames 上",
-    seega_history_modern_p1: "PaperGames 进行每方12枚棋子的5x5版本：先布子，每回合两枚，再移动并通过夹击吃子。当前阶段始终显示在棋盘下方。"
+    seega_history_modern_p1: "PaperGames 进行每方12枚棋子的5x5版本：先布子，每回合两枚，再移动并通过夹击吃子。当前阶段始终显示在棋盘下方。",
+  seega_sum_goal: "吃掉所有敌方棋子。",
+  seega_sum_step1: "首先，双方轮流在棋盘上各放两枚棋子，直到棋盘放满。中间保持空缺。",
+  seega_sum_step2: "然后每次移动一枚棋子一格：上、下、左或右。",
+  seega_sum_step3: "吃子之后，同一枚棋子可能再次吃子。",
+  seega_pic_place: "摆放阶段：带阴影的中间区域保持空白。",
+  seega_pic_take: "用你两枚棋子夹住一枚敌方棋子：该敌子被移除。",
+  seega_sum_end: "当另一方没有棋子剩余时，你获胜。如果40回合没有吃子，棋子多的一方获胜。"
 });
 I18n.markTextLoaded("zh");

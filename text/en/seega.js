@@ -36,6 +36,13 @@ Object.assign(STRINGS.en, {
     seega_history_sinai_title: "Near Mount Sinai",
     seega_history_sinai_p1: "In 1890 H. Carrington Bolton reported that the game was played near Mount Sinai; the pieces were called kelb.",
     seega_history_modern_title: "On PaperGames",
-    seega_history_modern_p1: "PaperGames plays the 5x5 game with 12 stones each: first placing, two stones per turn, then moving and capturing by enclosure. The phase is always shown under the board."
+    seega_history_modern_p1: "PaperGames plays the 5x5 game with 12 stones each: first placing, two stones per turn, then moving and capturing by enclosure. The phase is always shown under the board.",
+    seega_sum_goal: "Capture all enemy stones.",
+    seega_sum_step1: "First both sides place two stones in turn until the board is full. The middle stays free.",
+    seega_sum_step2: "Then move one stone one square: up, down, left or right.",
+    seega_sum_step3: "After a capture the same stone may capture again.",
+    seega_pic_place: "Placing: the hatched middle stays empty.",
+    seega_pic_take: "Trap an enemy stone between two of yours: it is removed.",
+    seega_sum_end: "You win when the other side has no stone left. After 40 moves without a capture, more stones win.",
 });
 I18n.markTextLoaded("en");

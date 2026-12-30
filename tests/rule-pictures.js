@@ -300,5 +300,108 @@ for (const [core, d, name] of [["calcudoku", P.CALCUDOKU, "calcudoku"], ["killer
   ok(C.meldOf(c.take.meld.concat(c.take.card).map(f)), "concan: the taken card fits");
 }
 
+// ---- group 3: line boards and others, each step replayed by the game's core ----
+{
+  const names = ["alquerque", "seega", "surakarta", "konane", "baghchal", "fanorona", "amazons", "animalchess", "maeusekreis", "dreitafeln"];
+  for (const n of names) require("../rule-pics/" + n + ".js");
+  for (const k in P.PICTURES) if (names.indexOf(k.split("-")[0]) >= 0) {
+    const html = P.PICTURES[k]();
+    ok(html && !/undefined|NaN/.test(html), k + " draws cleanly");
+  }
+  const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+  // Puts a cut-out into an otherwise empty board (flat array or 2D).
+  const flat = (rows, W, at, map, empty, size) => {
+    const b = new Array(size).fill(empty);
+    rows.forEach((l, r) => l.split("").forEach((ch, c) => { if (ch in map) b[(r + at[0]) * W + c + at[1]] = map[ch]; }));
+    return b;
+  };
+  const square = (rows, n, map) => {
+    const b = Array.from({ length: n }, () => new Array(n).fill(null));
+    rows.forEach((l, r) => l.split("").forEach((ch, c) => { if (ch in map) b[r][c] = map[ch]; }));
+    return b;
+  };
+  const wb = { w: "w", b: "b" };
+
+  const A = require("../alquerque-core.js"), a = P.ALQUERQUE;
+  ok(same(flat(a.setup, 5, [0, 0], wb, null, 25), A.createInitialBoard()), "alquerque: setup is the game's");
+  for (const [s, at] of [[a.jump, [1, 0]], [a.double, [0, 0]]]) {
+    const before = flat(s.before, 5, at, wb, null, 25);
+    ok(A.getLegalMoves(before, "w").some((m) => same(A.applyMove(before, m), flat(s.after, 5, at, wb, null, 25)) && m.captured.length === s.gone.length), "alquerque: jump");
+  }
+
+  const E = require("../seega-core.js"), e = P.SEEGA.take, ad = { A: "b", D: "w" };
+  {
+    const b = flat(e.before, 5, [0, 0], ad, null, 25), to = e.move[1][0] * 5 + e.move[1][1];
+    b[e.move[0][0] * 5 + e.move[0][1]] = null; b[to] = "w";
+    ok(same(E.capturesFor(b, to, "w"), [e.gone[0] * 5 + e.gone[1]]), "seega: the stone is trapped");
+    ok(E.createInitialState("w").board.length === 25 && E.CENTER === 12, "seega: centre");
+  }
+
+  const S = require("../surakarta-core.js"), su = P.SURAKARTA.loop;
+  {
+    const b = new Array(36).fill(null), w = S.idx(su.white[0], su.white[1]), bl = S.idx(su.black[0], su.black[1]);
+    b[w] = "w"; b[bl] = "b";
+    ok(S.getCaptureMovesForPiece(b, w, "w").some((m) => m.to === bl && m.loopsUsed === 1), "surakarta: the loop capture");
+  }
+
+  const K = require("../konane-core.js"), k = P.KONANE, kad = { A: "b", D: "w" };
+  {
+    ok(same(K.openingRemovalOptions(K.createInitialBoard(6), "b").sort(), k.open.gone.slice().sort()), "konane: opening stones");
+    const jb = square(k.jump.before, 3, kad);
+    ok(K.getLegalMoves(jb, "b").some((m) => same(m.to, k.jump.move[1])), "konane: jump");
+    const cb = square(k.chain.before, 3, kad);
+    ok(K.enumerateFullMoves(cb, "b").some((m) => m.captured.length === 2 && same(m.to, [2, 2])), "konane: two jumps");
+    const st = square(k.stuck, 4, kad);
+    ok(!K.getLegalMoves(st, "b").length && !K.getLegalMoves(st, "w").length, "konane: nobody can jump");
+  }
+
+  const B = require("../baghchal-core.js"), bg = P.BAGHCHAL, tg = { T: "tiger", g: "goat" };
+  {
+    const st = B.createInitialState();
+    st.board[12] = "goat";
+    ok(same(flat(bg.start, 5, [0, 0], tg, null, 25), st.board), "baghchal: start");
+    const j = B.createInitialState(); j.board = flat(bg.jump.before, 5, [0, 0], tg, null, 25);
+    ok(B.getLegalMoves(j, "tiger").some((m) => m.type === "capture" && m.from === 0 && m.to === 2), "baghchal: jump");
+    const z = B.createInitialState(); z.board = flat(bg.blocked, 5, [0, 0], tg, null, 25);
+    ok(z.board.filter((v) => v === "goat").length <= 20 && !B.getLegalMoves(z, "tiger").length, "baghchal: tigers shut in");
+  }
+
+  const F = require("../fanorona-core.js"), fa = P.FANORONA;
+  for (const s of [fa.approach, fa.withdraw]) {
+    const b = flat(s.before, 9, s.at, wb, null, 45);
+    ok(F.getLegalMoves(b, "w").some((m) => same(F.applyStep(b, m.from, m.to, m.captured), flat(s.after, 9, s.at, wb, null, 45)) && m.captured.length === 2), "fanorona: capture");
+  }
+
+  const Z = require("../amazons-core.js"), z = P.AMAZONS;
+  {
+    const big = (rows) => square(rows, 10, { D: "p1", A: "p2", "#": "burned" });
+    const st = Z.createInitialState(); st.board = big(z.move.before);
+    const m = Z.getLegalMoves(st, "p1").find((x) => same(x.from, z.move.move[0]) && same(x.to, z.move.move[1]) && same(x.arrow, z.shoot.move[1]));
+    ok(m, "amazons: move and arrow are legal");
+    const shut = Array.from({ length: 10 }, () => new Array(10).fill(null));
+    z.stuck.forEach((l, r) => l.split("").forEach((ch, c) => { shut[r][c] = ch === "#" ? "burned" : ch === "A" ? "p2" : null; }));
+    ok(!Z.playerHasAnyMove(shut, "p2"), "amazons: shut in");
+  }
+
+  const C = require("../animalchess-core.js"), an = P.ANIMALCHESS;
+  {
+    const st = C.createInitialState(), at = (p) => p[0] * 7 + p[1];
+    st.board.fill(0); st.board[at(an.jump.lion)] = 7; st.board[at(an.jump.wolf)] = -4;
+    ok(C.movesFor(st.board, "w").some((m) => m.from === at(an.jump.lion) && m.to === at(an.jump.wolf)), "animalchess: lion jumps and captures");
+    ok(C.DEN.b === at(an.den.to), "animalchess: den");
+  }
+
+  const M = require("../maeusekreis-core.js"), ma = P.MAEUSEKREIS;
+  ok(same(M.neighbours(1, "cat", ma.moves.cat).sort(), [1, 2, 7]), "maeusekreis: the cat's points");
+  ok(M.neighbours(1, "cat", ma.caught.cat).indexOf(ma.caught.mouse) >= 0 && M.neighbours(1, "mouse", ma.caught.cat).indexOf(ma.caught.mouse) < 0, "maeusekreis: caught over the line");
+
+  const D = require("../dreitafeln-core.js"), dr = P.DREITAFELN;
+  {
+    const lines = dr.won.map((b) => D.lineOf(b, 1) ? 1 : D.lineOf(b, 2) ? 2 : 0);
+    ok(same(lines, [1, 0, 1]), "dreitafeln: two boards won");
+    ok(dr.after[1][dr.card - 1] === 1, "dreitafeln: the card's field");
+  }
+}
+
 console.log("rule-pictures: " + fails + " failures");
 process.exit(fails ? 1 : 0);

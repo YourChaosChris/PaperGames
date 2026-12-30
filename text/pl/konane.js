@@ -36,6 +36,15 @@ Object.assign(STRINGS.pl, {
     konane_history_kinship_p2: "To, co jest wyłącznie cechą samego Konane, to w pełni zapełniona plansza z na przemian ułożonymi pionkami oraz rytuał otwarcia polegający na zdjęciu dwóch pionków, omówiony na stronie zasad tej aplikacji - żadne z nich nie ma prawdziwego odpowiednika w warcabach ani w Alquerque, i oba nadają Konane jego szczególny charakter gry opartej wyłącznie na taktyce łańcuchów skoków, bez żadnego innego dostępnego rodzaju ruchu.",
     konane_history_modern_title: "Żywe hawajskie dziedzictwo",
     konane_history_modern_p1: "Konane pozostaje dziś ważną częścią żywego dziedzictwa kulturowego rdzennych Hawajczyków, a nie tylko historyczną ciekawostką. Jest nauczane i rozgrywane w ramach programów edukacji kulturalnej, prezentowane na festiwalach kulturalnych i w miejscach dziedzictwa, a zachowane kamienne plansze są aktywnie chronione, a w niektórych miejscach objęte ochroną jako samodzielne stanowiska historyczne i kulturowe.",
-    konane_history_modern_p2: "Rozegranie dziś partii - nawet na ekranie, na uproszczonej planszy 8x8 zamiast wykutego na zewnątrz papamū - łączy z tradycją strategiczną poprzedzającą pisemny kontakt z Zachodem o stulecia, którą Hawajczycy utrzymywali przy życiu i przekazywali od tamtej pory."
+    konane_history_modern_p2: "Rozegranie dziś partii - nawet na ekranie, na uproszczonej planszy 8x8 zamiast wykutego na zewnątrz papamū - łączy z tradycją strategiczną poprzedzającą pisemny kontakt z Zachodem o stulecia, którą Hawajczycy utrzymywali przy życiu i przekazywali od tamtej pory.",
+  konane_sum_goal: "Zrób ostatni skok.",
+  konane_sum_step1: "Na początku plansza jest pełna. Czarne zdejmują jeden swój pionek, potem białe jeden obok luki.",
+  konane_sum_step2: "Od tej pory każda tura to skok: góra, dół, lewo albo prawo.",
+  konane_sum_step3: "Przeskoczony pionek znika. Możesz skakać nadal tym samym pionkiem.",
+  konane_pic_open: "Czarne mogą najpierw zdjąć jeden z obramowanych pionków.",
+  konane_pic_jump: "Przez jednego wrogiego pionka na wolne pole za nim.",
+  konane_pic_chain: "Dwa skoki w jednym ruchu, ze zmianą kierunku.",
+  konane_sum_end: "Jeśli nie możesz skoczyć w swojej turze, przegrywasz.",
+  konane_pic_stuck: "Żaden pionek nie dotyka drugiego: nikt nie może skakać."
 });
 I18n.markTextLoaded("pl");

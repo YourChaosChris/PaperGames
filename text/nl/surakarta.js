@@ -27,6 +27,13 @@ Object.assign(STRINGS.nl, {
     surakarta_history_unique_title: "Een geliefd voorbeeld van een \"niet-voor-de-hand-liggende\" slagregel",
     surakarta_history_unique_p1: "Surakarta is zelfs onder traditionele spellen ongewoon omdat het zetten doen en slaan opsplitst in twee volledig verschillende mechanismen: een gewone stille zet is slechts één stap naar een naburig punt, terwijl elke slag volledig afhangt van de kenmerkende hoeklussen van het bord - een steen zonder beschikbare lusgeschikte lijn kan die beurt simpelweg niet slaan, hoe omsingeld hij ook is. Die scherpe scheiding, en het feit dat een steen vlak naast een vijandelijk stuk kan liggen in volledige veiligheid, is precies wat het spel doet klikken zodra je het begrijpt - en precies wat het tot een veelgenoemd voorbeeld maakt in gamedesign-discussies over slagmechanismen die niet meteen voor de hand liggen als je naar het bord kijkt.",
     surakarta_history_modern_title: "Nog steeds gespeeld",
-    surakarta_history_modern_p1: "Surakarta blijft een levend onderdeel van de traditionele Indonesische spelcultuur en heeft ook ver daarbuiten gereisd: het is een terugkerend onderwerp in kringen van liefhebbers van abstracte spellen en in computerspelonderzoek, juist omdat de slagregel zo bijzonder is, en het duikt op in algemene bordspelverzamelingen en programmeeroefeningen als een compact, op zichzelf staand voorbeeld van een mechanisme dat bijna nergens anders in de traditionele bordspelcanon een equivalent heeft."
+    surakarta_history_modern_p1: "Surakarta blijft een levend onderdeel van de traditionele Indonesische spelcultuur en heeft ook ver daarbuiten gereisd: het is een terugkerend onderwerp in kringen van liefhebbers van abstracte spellen en in computerspelonderzoek, juist omdat de slagregel zo bijzonder is, en het duikt op in algemene bordspelverzamelingen en programmeeroefeningen als een compact, op zichzelf staand voorbeeld van een mechanisme dat bijna nergens anders in de traditionele bordspelcanon een equivalent heeft.",
+  surakarta_sum_goal: "Sla alle vijandige stenen.",
+  surakarta_sum_step1: "Tik op je steen, dan op een gemarkeerd punt. Zwart begint.",
+  surakarta_sum_step2: "Zonder slaan, verplaats één stap in elke richting.",
+  surakarta_sum_step3: "Je slaat alleen door minstens één lus rond te gaan.",
+  surakarta_pic_step: "Een rustige stap: naar een van de vrije buurpunten.",
+  surakarta_pic_loop: "De witte steen rent naar de rand, door de lus en slaat de zwarte steen.",
+  surakarta_sum_end: "Je wint als je tegenstander geen steen of geen zet meer heeft."
 });
 I18n.markTextLoaded("nl");

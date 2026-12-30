@@ -78,6 +78,32 @@
       <h1 data-i18n="animalchess_rules_title">Animal Chess Rules</h1>
       <p class="game-lead" data-i18n="home_animalchess_desc">Eight animals a side race for the other den: the stronger takes the weaker, but the little rat beats the elephant. Two players or against the computer.</p>
       <p data-i18n="animalchess_rules_intro">How PaperGames plays Animal Chess (Dou Shou Qi).</p>
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="animalchess_sum_goal">Move an animal into the other den, or capture all their animals.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="animalchess_sum_step1">Move one animal one square: up, down, left or right.</li>
+          <li data-i18n="animalchess_sum_step2">Capture an animal with the same or a lower number. The rat (1) also beats the elephant (8).</li>
+          <li data-i18n="animalchess_sum_step3">Only the rat swims. Lion and tiger jump across the water.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="animalchess-board"></div>
+          <figcaption data-i18n="animalchess_pic_board">1 rat, 2 cat, 3 dog, 4 wolf, 5 leopard, 6 tiger, 7 lion, 8 elephant. Waves: water. Crossed circles: traps. Houses: dens.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="animalchess-jump"></div>
+          <figcaption data-i18n="animalchess_pic_jump">The lion (7) jumps the river and captures the wolf (4).</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="animalchess_sum_end">In an enemy trap an animal has no strength. Reaching the other den wins.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="animalchess-den"></div>
+          <figcaption data-i18n="animalchess_pic_den">The dog steps into the other den: won.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="animalchess_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt data-i18n="animalchess_term_board">The board</dt>
@@ -130,5 +156,8 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="animalchess-core.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/animalchess.js"></script>
 </body>
 </html>

@@ -23,6 +23,13 @@ Object.assign(STRINGS.de, {
     dreitafeln_history_more_title: "Mehr als eine Tafel",
     dreitafeln_history_more_p1: "Auf einer einzigen Tafel enden zwei aufmerksame Spieler immer unentschieden. Deshalb hat man dem alten Spiel schon lange Tafeln, Zahlen oder Glück hinzugefügt. Auf mehreren Tafeln zugleich zu spielen und Zahlenkarten zu ziehen sind Ideen, die viele Familien und Schulklassen nutzen; sie gehören niemandem.",
     dreitafeln_history_here_title: "Drei Tafeln hier",
-    dreitafeln_history_here_p1: "Die Fassung in PaperGames geht auf eine Idee zurück, die eine Spielerin geschickt hat. Die Regeln sind eigene: 27 Karten, die immer passen, drei Karten zur Wahl und Tafeln, die nach dem Gewinn offen bleiben."
+    dreitafeln_history_here_p1: "Die Fassung in PaperGames geht auf eine Idee zurück, die eine Spielerin geschickt hat. Die Regeln sind eigene: 27 Karten, die immer passen, drei Karten zur Wahl und Tafeln, die nach dem Gewinn offen bleiben.",
+    dreitafeln_sum_goal: "Gewinne zwei der drei Tafeln.",
+    dreitafeln_sum_step1: "Tippe eine der drei offenen Karten an.",
+    dreitafeln_sum_step2: "Dann tippe auf einer Tafel das freie Feld mit dieser Zahl an.",
+    dreitafeln_sum_step3: "Dort steht dein Zeichen, und eine neue Karte wird aufgedeckt.",
+    dreitafeln_pic_card: "Karte 5: Du wählst, auf welcher Tafel Feld 5 dein Kreuz bekommt.",
+    dreitafeln_sum_end: "Drei in einer Linie gewinnen eine Tafel. Nach allen 27 Karten gewinnt, wer mehr Tafeln hat.",
+    dreitafeln_pic_won: "Kreuz hat eine Reihe auf der ersten und der dritten Tafel: zwei Tafeln, gewonnen.",
 });
 I18n.markTextLoaded("de");

@@ -36,6 +36,13 @@ Object.assign(STRINGS.pl, {
     seega_history_sinai_title: "Pod górą Synaj",
     seega_history_sinai_p1: "W 1890 roku H. Carrington Bolton donosił, że w grę grano w pobliżu góry Synaj; kamienie nazywano kelb.",
     seega_history_modern_title: "W PaperGames",
-    seega_history_modern_p1: "PaperGames gra w wersję 5x5 z 12 kamieniami na stronę: najpierw rozstawianie, po dwa kamienie na turę, potem ruchy i bicie przez zamknięcie. Bieżąca faza jest zawsze pokazana pod planszą."
+    seega_history_modern_p1: "PaperGames gra w wersję 5x5 z 12 kamieniami na stronę: najpierw rozstawianie, po dwa kamienie na turę, potem ruchy i bicie przez zamknięcie. Bieżąca faza jest zawsze pokazana pod planszą.",
+  seega_sum_goal: "Zbij wszystkie pionki przeciwnika.",
+  seega_sum_step1: "Najpierw obie strony stawiają na zmianę po dwa pionki, aż plansza się zapełni. Środek zostaje wolny.",
+  seega_sum_step2: "Potem przesuń jeden pionek o jedno pole: w górę, w dół, w lewo lub w prawo.",
+  seega_sum_step3: "Po biciu ten sam pionek może bić jeszcze raz.",
+  seega_pic_place: "Ustawianie: zakreskowany środek zostaje pusty.",
+  seega_pic_take: "Weź pionek przeciwnika między dwa swoje: zostaje zdjęty.",
+  seega_sum_end: "Wygrywasz, gdy przeciwnik nie ma już pionków. Po 40 ruchach bez bicia wygrywa ten, kto ma więcej pionków."
 });
 I18n.markTextLoaded("pl");

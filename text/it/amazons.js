@@ -24,6 +24,14 @@ Object.assign(STRINGS.it, {
     amazons_history_design_p1: "Le Amazzoni non prevedono patte né catture, e offrono a ogni turno un numero enorme di mosse possibili - all'inizio della partita persino più del Go - il che ne ha fatto un soggetto naturale per i ricercatori di teoria dei giochi combinatoria, e un appuntamento fisso nelle competizioni e olimpiadi di giochi per computer sin dalla fine degli anni '90.",
     amazons_history_design_p2: "Far giocare bene un computer si è rivelata una sfida seria a sé stante: con decine di mosse di pezzo legali e, per ciascuna, decine di tiri di freccia legali, un solo turno può avere ben oltre mille mosse legali - molte più che negli scacchi - il che ha spinto i programmi per le Amazzoni verso un ordinamento delle mosse molto curato e un'analisi del territorio di fine partita, piuttosto che la sola ricerca a forza bruta.",
     amazons_history_version_title: "Questa versione",
-    amazons_history_version_p1: "PaperGames gioca con le regole standard sul tavoliere standard 10x10 con quattro amazzoni per lato. Ogni turno è una semplice sequenza di tre tocchi: tocca un'amazzone, tocca la sua destinazione, poi tocca il punto da cui scocca la freccia."
+    amazons_history_version_p1: "PaperGames gioca con le regole standard sul tavoliere standard 10x10 con quattro amazzoni per lato. Ogni turno è una semplice sequenza di tre tocchi: tocca un'amazzone, tocca la sua destinazione, poi tocca il punto da cui scocca la freccia.",
+  amazons_sum_goal: "Sii l’ultimo che può ancora muovere.",
+  amazons_sum_step1: "Tocca una delle tue amazzoni, poi una casella: si muove come la regina degli scacchi.",
+  amazons_sum_step2: "Poi la stessa amazzona spara una freccia, anche come una regina.",
+  amazons_sum_step3: "La casella colpita brucia. Nessuno può passarla.",
+  amazons_pic_move: "Prima il movimento: dritto o in diagonale su caselle vuote.",
+  amazons_pic_shoot: "Poi la freccia. La casella tratteggiata resta bruciata.",
+  amazons_sum_end: "Se nessuna delle tue amazzoni può muoversi, perdi.",
+  amazons_pic_stuck: "Questa amazzona è bloccata dalle caselle bruciate."
 });
 I18n.markTextLoaded("it");

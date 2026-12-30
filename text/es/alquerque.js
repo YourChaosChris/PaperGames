@@ -34,6 +34,14 @@ Object.assign(STRINGS.es, {
     alquerque_history_checkers_title: "Del Alquerque a las damas",
     alquerque_history_checkers_p1: "Las damas se consideran en general descendientes del alquerque: su captura por salto y la regla de que una captura debe realizarse se trasladaron a las casillas del tablero de ajedrez. El propio alquerque se siguió jugando, y se conocen juegos similares de muchas regiones.",
     alquerque_history_modern_title: "En PaperGames",
-    alquerque_history_modern_p1: "PaperGames juega la partida de 12 contra 12 en el tablero de 5x5 con captura obligatoria. Las líneas del tablero están dibujadas por completo, porque solo ellas muestran qué movimientos diagonales existen."
+    alquerque_history_modern_p1: "PaperGames juega la partida de 12 contra 12 en el tablero de 5x5 con captura obligatoria. Las líneas del tablero están dibujadas por completo, porque solo ellas muestran qué movimientos diagonales existen.",
+  alquerque_sum_goal: "Captura todas las fichas enemigas o deja a tu oponente sin un movimiento posible.",
+  alquerque_sum_step1: "Toca tu ficha y luego un punto marcado. Empiezan las blancas.",
+  alquerque_sum_step2: "Mueve un paso a lo largo de una línea: hacia adelante o de lado, nunca hacia atrás.",
+  alquerque_sum_step3: "Si puedes capturar, debes hacerlo.",
+  alquerque_pic_setup: "La posición inicial. El punto del centro está libre.",
+  alquerque_pic_jump: "Salta por encima de una ficha enemiga al punto vacío detrás.",
+  alquerque_sum_end: "Ganas cuando tu oponente no tiene ninguna ficha o ningún movimiento.",
+  alquerque_pic_double: "Si la misma ficha puede saltar de nuevo, continúa en el mismo turno."
 });
 I18n.markTextLoaded("es");

@@ -36,6 +36,13 @@ Object.assign(STRINGS.nl, {
     seega_history_sinai_title: "Bij de berg Sinaï",
     seega_history_sinai_p1: "In 1890 meldde H. Carrington Bolton dat het spel bij de berg Sinaï werd gespeeld; de stenen heetten kelb.",
     seega_history_modern_title: "Op PaperGames",
-    seega_history_modern_p1: "PaperGames speelt de 5x5-versie met elk 12 stenen: eerst plaatsen, twee stenen per beurt, daarna zetten en slaan door insluiten. De fase staat altijd onder het bord."
+    seega_history_modern_p1: "PaperGames speelt de 5x5-versie met elk 12 stenen: eerst plaatsen, twee stenen per beurt, daarna zetten en slaan door insluiten. De fase staat altijd onder het bord.",
+  seega_sum_goal: "Sla alle vijandige stenen.",
+  seega_sum_step1: "Eerst plaatsen beide spelers om beurten twee stenen tot het bord vol is. Het midden blijft leeg.",
+  seega_sum_step2: "Dan verplaats je één steen één vak: omhoog, omlaag, links of rechts.",
+  seega_sum_step3: "Na een slag mag dezelfde steen opnieuw slaan.",
+  seega_pic_place: "Plaatsen: het gearceerde midden blijft leeg.",
+  seega_pic_take: "Zet een vijandige steen tussen twee van jouw stenen: hij wordt weggenomen.",
+  seega_sum_end: "Je wint als de andere kant geen steen meer heeft. Na 40 zetten zonder slaan wint wie de meeste stenen heeft."
 });
 I18n.markTextLoaded("nl");

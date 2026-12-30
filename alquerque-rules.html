@@ -79,6 +79,32 @@
       <p class="game-lead" data-i18n="home_alquerque_desc">The medieval ancestor of checkers: 12 pieces each on a 5x5 board of lines, jump to capture, and capturing is compulsory. Local 2-player or vs. the built-in engine.</p>
       <p data-i18n="alquerque_rules_intro">A quick reference for how PaperGames plays Alquerque, the jumping game described in the Book of Games of Alfonso X of Castile.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="alquerque_sum_goal">Take all enemy stones, or leave your opponent without a move.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="alquerque_sum_step1">Tap your stone, then a marked point. White begins.</li>
+          <li data-i18n="alquerque_sum_step2">Move one step along a line: forwards or sideways, never back.</li>
+          <li data-i18n="alquerque_sum_step3">If you can capture, you must.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="alquerque-setup"></div>
+          <figcaption data-i18n="alquerque_pic_setup">The board at the start. The middle point is free.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="alquerque-jump"></div>
+          <figcaption data-i18n="alquerque_pic_jump">Jump over an enemy stone onto the empty point behind it.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="alquerque-double"></div>
+          <figcaption data-i18n="alquerque_pic_double">If the same stone can jump again, it goes on in the same turn.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="alquerque_sum_end">You win when your opponent has no stone or no move left.</p>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="alquerque_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt data-i18n="alquerque_term_board">The board</dt>
@@ -132,5 +158,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/alquerque.js"></script>
 </body>
 </html>

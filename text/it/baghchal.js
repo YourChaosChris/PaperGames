@@ -32,6 +32,14 @@ Object.assign(STRINGS.it, {
     baghchal_history_family_p2: "In Nepal, il Bagh-Chal è da tempo associato al Dashain, la festa induista più grande e importante del paese: una celebrazione autunnale di più settimane durante la quale le famiglie allargate si riuniscono, e i giochi da tavolo - il Bagh-Chal in particolare - sono un modo tradizionale di trascorrere le lunghe ore di visita, insieme alle carte e ad altri giochi. Questa associazione festiva ha contribuito a mantenere vivo il gioco attraverso le generazioni, anche con l'arrivo di altre forme di intrattenimento.",
     baghchal_history_modern_title: "Il gioco da tavolo del Nepal oggi - e oggetto di studio informatico",
     baghchal_history_modern_p1: "Il Bagh-Chal resta ampiamente riconosciuto come il gioco da tavolo nazionale, o comunque più iconico, del Nepal, giocato in modo informale con tavolieri disegnati a mano e tappi di bottiglia o sassolini come pedine tanto spesso quanto con set intagliati nel legno, e ha seguito la diaspora nepalese all'estero. È anche approdato su app per cellulari e nel gioco online, facendolo conoscere a giocatori che non hanno mai avuto in mano un tavoliere fisico.",
-    baghchal_history_modern_p2: "Il gioco ha anche suscitato un vero interesse accademico: è stato studiato nella teoria combinatoria dei giochi e debolmente risolto tramite analisi al computer, con risultati per alcune varianti di regole che mostrano come lo schieramento delle capre possa almeno forzare la patta con un gioco perfetto - una certezza rara e faticosamente conquistata su un gioco la cui strategia più profonda è stata a lungo dibattuta tra i giocatori umani."
+    baghchal_history_modern_p2: "Il gioco ha anche suscitato un vero interesse accademico: è stato studiato nella teoria combinatoria dei giochi e debolmente risolto tramite analisi al computer, con risultati per alcune varianti di regole che mostrano come lo schieramento delle capre possa almeno forzare la patta con un gioco perfetto - una certezza rara e faticosamente conquistata su un gioco la cui strategia più profonda è stata a lungo dibattuta tra i giocatori umani.",
+  baghchal_sum_goal: "Le tigri catturano cinque capre. Le capre racchiudono le quattro tigri.",
+  baghchal_sum_step1: "Le capre cominciano: metti una capra su un punto libero ogni turno.",
+  baghchal_sum_step2: "Le tigri si muovono di una casella lungo una linea o saltano una capra.",
+  baghchal_sum_step3: "Quando tutte le 20 capre sono piazzate, anche le capre si muovono di una casella.",
+  baghchal_pic_start: "Quattro tigri negli angoli (triangoli), poi la prima capra (anello).",
+  baghchal_pic_jump: "La tigre salta sopra la capra e atterra sul punto libero. La capra sparisce.",
+  baghchal_sum_end: "Cinque capre catturate: le tigri vincono. Nessuna tigre può muoversi: le capre vincono.",
+  baghchal_pic_blocked: "Tutte e quattro le tigri sono intrappolate: le capre vincono."
 });
 I18n.markTextLoaded("it");

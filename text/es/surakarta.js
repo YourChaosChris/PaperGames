@@ -27,6 +27,13 @@ Object.assign(STRINGS.es, {
     surakarta_history_unique_title: "Un ejemplo favorito de regla de captura «no evidente»",
     surakarta_history_unique_p1: "Surakarta es inusual, incluso entre los juegos tradicionales, por separar el movimiento y la captura en dos mecánicas completamente distintas: un movimiento silencioso normal es solo un paso a un punto vecino, mientras que toda captura depende por completo de los característicos bucles de las esquinas del tablero - una ficha sin ninguna línea apta para un bucle simplemente no puede capturar ese turno, por muy rodeada que esté. Esa separación tan marcada, y el hecho de que una ficha pueda estar justo al lado de una pieza enemiga con total seguridad, es exactamente lo que hace que el juego encaje una vez se entiende - y exactamente lo que lo convierte en un ejemplo citado con frecuencia en los debates de diseño de juegos sobre mecánicas de captura que no son evidentes a simple vista.",
     surakarta_history_modern_title: "Todavía se juega hoy",
-    surakarta_history_modern_p1: "Surakarta sigue siendo parte viva de la cultura tradicional de juegos indonesia y también ha viajado mucho más allá: es un tema recurrente en los círculos aficionados a los juegos abstractos y en la investigación de juegos por computadora precisamente porque su regla de captura es tan distintiva, y ha aparecido en recopilaciones generales de juegos de mesa y en ejercicios de programación de juegos como un ejemplo compacto y autocontenido de una mecánica sin apenas equivalente en el canon de los juegos de tablero tradicionales."
+    surakarta_history_modern_p1: "Surakarta sigue siendo parte viva de la cultura tradicional de juegos indonesia y también ha viajado mucho más allá: es un tema recurrente en los círculos aficionados a los juegos abstractos y en la investigación de juegos por computadora precisamente porque su regla de captura es tan distintiva, y ha aparecido en recopilaciones generales de juegos de mesa y en ejercicios de programación de juegos como un ejemplo compacto y autocontenido de una mecánica sin apenas equivalente en el canon de los juegos de tablero tradicionales.",
+  surakarta_sum_goal: "Captura todas las fichas enemigas.",
+  surakarta_sum_step1: "Toca tu ficha y luego un punto marcado. Empiezan las negras.",
+  surakarta_sum_step2: "Sin capturar, mueve un paso en cualquier dirección.",
+  surakarta_sum_step3: "Solo capturas recorriendo al menos un bucle.",
+  surakarta_pic_step: "Un paso tranquilo: a uno de los puntos vecinos libres.",
+  surakarta_pic_loop: "La ficha blanca corre al borde, da la vuelta al bucle y golpea a la ficha negra.",
+  surakarta_sum_end: "Ganas cuando tu oponente no tiene ninguna ficha o ningún movimiento."
 });
 I18n.markTextLoaded("es");

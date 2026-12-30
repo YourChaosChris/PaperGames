@@ -35,6 +35,14 @@ Object.assign(STRINGS.ru, {
     animalchess_history_modern_title: "На PaperGames",
     animalchess_history_modern_p1: "PaperGames рисует своих зверей в чёрно-белом, чтобы игру было видно на e-ink экране, и ставит ранг на каждую фишку.",
     animalchess_history_modern_p1_store: ".",
-    animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html"
+    animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html",
+  animalchess_sum_goal: "Заведи зверя в чужое логово или забери всех зверей соперника.",
+  animalchess_sum_step1: "Передвинь одного зверя на клетку: вверх, вниз, влево или вправо.",
+  animalchess_sum_step2: "Бей зверя с таким же или меньшим числом. Крыса (1) бьёт и слона (8).",
+  animalchess_sum_step3: "Плавает только крыса. Лев и тигр перепрыгивают воду.",
+  animalchess_pic_board: "1 крыса, 2 кошка, 3 собака, 4 волк, 5 леопард, 6 тигр, 7 лев, 8 слон. Волны: вода. Перечёркнутые круги: ловушки. Домики: логова.",
+  animalchess_pic_jump: "Лев (7) перепрыгивает реку и бьёт волка (4).",
+  animalchess_sum_end: "В чужой ловушке у зверя нет силы. Кто дошёл до чужого логова, победил.",
+  animalchess_pic_den: "Собака входит в чужое логово: победа."
 });
 I18n.markTextLoaded("ru");

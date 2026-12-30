@@ -36,6 +36,15 @@ Object.assign(STRINGS.en, {
     konane_history_kinship_p2: "What is distinctly Konane's own is the full board of alternating stones and the two-stone opening removal ritual this app's rules page walks through - neither has a real equivalent in checkers or Alquerque, and both give Konane its own particular character as a game of pure jump-chain tactics with no other kind of move available.",
     konane_history_modern_title: "Living Hawaiian Heritage",
     konane_history_modern_p1: "Konane remains an important part of living Native Hawaiian cultural heritage today, not simply a historical curiosity. It's taught and played as part of cultural education programs, demonstrated at cultural festivals and heritage sites, and the surviving stone boards are actively preserved and, in places, protected as historic and cultural sites in their own right.",
-    konane_history_modern_p2: "Playing a round today - even on a screen, with a simplified 8x8 board rather than a carved outdoor papamū - connects to a strategic tradition that predates written contact with the West by centuries, and that Hawaiians have kept alive and passed down ever since."
+    konane_history_modern_p2: "Playing a round today - even on a screen, with a simplified 8x8 board rather than a carved outdoor papamū - connects to a strategic tradition that predates written contact with the West by centuries, and that Hawaiians have kept alive and passed down ever since.",
+    konane_sum_goal: "Make the last jump.",
+    konane_sum_step1: "The board starts full. Black takes one own stone away, then White takes one next to the gap.",
+    konane_sum_step2: "From then on every turn is a jump: up, down, left or right.",
+    konane_sum_step3: "The jumped stone is removed. You may jump on with the same stone.",
+    konane_pic_open: "Black may take one of the framed stones first.",
+    konane_pic_jump: "Over one enemy stone onto the empty square behind it.",
+    konane_pic_chain: "Two jumps in one turn, with a turn in between.",
+    konane_sum_end: "If you cannot jump on your turn, you lose.",
+    konane_pic_stuck: "No stone touches another: nobody can jump.",
 });
 I18n.markTextLoaded("en");

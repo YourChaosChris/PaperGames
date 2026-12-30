@@ -24,6 +24,14 @@ Object.assign(STRINGS.es, {
     amazons_history_design_p1: "Amazonas no tiene tablas ni capturas, y ofrece en cada turno una cantidad enorme de jugadas posibles - al comienzo de la partida, incluso más que el Go -, lo que lo convirtió en un tema natural para los investigadores de la teoría de juegos combinatoria y en una cita habitual en competiciones y olimpiadas de juegos por ordenador desde finales de los años 90.",
     amazons_history_design_p2: "Conseguir que un ordenador jugara bien resultó ser un reto propio y serio: con decenas de movimientos de pieza legales y, para cada uno, decenas de disparos de flecha legales, un solo turno puede tener bastante más de mil movimientos legales - muchos más que en el ajedrez -, lo que empujó a los programas de Amazonas hacia una ordenación de movimientos exhaustiva y un análisis del territorio de final de partida en lugar de la simple fuerza bruta.",
     amazons_history_version_title: "Esta versión",
-    amazons_history_version_p1: "PaperGames juega con las reglas estándar en el tablero estándar de 10x10 con cuatro amazonas por bando. Cada turno es una simple secuencia de tres toques: toca una amazona, toca su destino y luego toca el lugar desde el que dispara su flecha."
+    amazons_history_version_p1: "PaperGames juega con las reglas estándar en el tablero estándar de 10x10 con cuatro amazonas por bando. Cada turno es una simple secuencia de tres toques: toca una amazona, toca su destino y luego toca el lugar desde el que dispara su flecha.",
+  amazons_sum_goal: "Sé el último que todavía pueda moverse.",
+  amazons_sum_step1: "Toca una de tus amazonas, luego una casilla: se mueve como una dama de ajedrez.",
+  amazons_sum_step2: "Luego la misma amazona dispara una flecha, también como una dama.",
+  amazons_sum_step3: "La casilla golpeada se quema. Nadie puede cruzarla.",
+  amazons_pic_move: "Primero el movimiento: recto o en diagonal por casillas vacías.",
+  amazons_pic_shoot: "Luego la flecha. La casilla rayada se queda quemada.",
+  amazons_sum_end: "Si ninguna de tus amazonas puede moverse, pierdes.",
+  amazons_pic_stuck: "Esta amazona está encerrada por casillas quemadas."
 });
 I18n.markTextLoaded("es");

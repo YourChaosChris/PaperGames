@@ -27,6 +27,13 @@ Object.assign(STRINGS.pl, {
     surakarta_history_unique_title: "Ulubiony przykład „nieoczywistej” zasady bicia",
     surakarta_history_unique_p1: "Surakarta jest niezwykła nawet wśród tradycyjnych gier, ponieważ całkowicie rozdziela ruch i bicie na dwa zupełnie odrębne mechanizmy: zwykły cichy ruch to tylko jeden krok na sąsiednie pole, podczas gdy każde bicie zależy wyłącznie od charakterystycznych narożnych pętli planszy - pionek bez żadnej dostępnej linii nadającej się do pętli po prostu nie może w tym ruchu bić, niezależnie od tego, jak jest otoczony. To wyraźne rozdzielenie, oraz fakt, że pionek może leżeć tuż obok pionka przeciwnika w całkowitym bezpieczeństwie, to właśnie to, co sprawia, że gra „klika” po jej zrozumieniu - i to, co czyni ją często przywoływanym przykładem w dyskusjach o projektowaniu gier na temat mechanik bicia, które nie są od razu oczywiste po spojrzeniu na planszę.",
     surakarta_history_modern_title: "Wciąż grana dzisiaj",
-    surakarta_history_modern_p1: "Surakarta pozostaje żywą częścią tradycyjnej indonezyjskiej kultury gier, a jednocześnie rozprzestrzeniła się daleko poza nią: to powracający temat w kręgach entuzjastów gier abstrakcyjnych i w badaniach nad grami komputerowymi właśnie dlatego, że jej zasada bicia jest tak wyjątkowa, a także pojawia się w ogólnych zbiorach gier planszowych i ćwiczeniach programistycznych jako zwarty, samodzielny przykład mechaniki niemal niemającej odpowiednika w kanonie tradycyjnych gier planszowych."
+    surakarta_history_modern_p1: "Surakarta pozostaje żywą częścią tradycyjnej indonezyjskiej kultury gier, a jednocześnie rozprzestrzeniła się daleko poza nią: to powracający temat w kręgach entuzjastów gier abstrakcyjnych i w badaniach nad grami komputerowymi właśnie dlatego, że jej zasada bicia jest tak wyjątkowa, a także pojawia się w ogólnych zbiorach gier planszowych i ćwiczeniach programistycznych jako zwarty, samodzielny przykład mechaniki niemal niemającej odpowiednika w kanonie tradycyjnych gier planszowych.",
+  surakarta_sum_goal: "Zbij wszystkie pionki przeciwnika.",
+  surakarta_sum_step1: "Dotknij swojego pionka, a potem zaznaczonego punktu. Zaczynają czarne.",
+  surakarta_sum_step2: "Bez bicia zrób krok w dowolnym kierunku.",
+  surakarta_sum_step3: "Bić można tylko, przechodząc przez co najmniej jedną pętlę.",
+  surakarta_pic_step: "Ruch spokojny: na jedno z sąsiednich wolnych miejsc.",
+  surakarta_pic_loop: "Biały pionek biegnie do brzegu, przez pętlę i zbija czarny.",
+  surakarta_sum_end: "Wygrywasz, gdy przeciwnik nie ma już pionków ani ruchu."
 });
 I18n.markTextLoaded("pl");

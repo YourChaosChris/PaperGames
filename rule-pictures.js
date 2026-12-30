@@ -73,6 +73,33 @@ const RulePictures = (function () {
     }
     return svg(w * c + 6, h * c + 6, b);
   }
+  // A board of points on lines. rows: "w" ring, "b" disc, "T" tiger
+  // (triangle), "g" goat (ring), "x" a point the piece can reach, "." empty.
+  // o: at = [row, col] of the cut-out (diagonals run through even points),
+  // diag (the board has diagonals), arrow = [[r, c], [r, c]], gone = [[r, c]].
+  function points(rows, o) {
+    const p = o || {}, C = 34, h = rows.length, w = rows[0].length, at = p.at || [0, 0];
+    const mid = (i) => i * C + 16;
+    let b = "";
+    for (let r = 0; r < h; r++) b += line(mid(0), mid(r), mid(w - 1), mid(r), 1.2);
+    for (let c = 0; c < w; c++) b += line(mid(c), mid(0), mid(c), mid(h - 1), 1.2);
+    if (p.diag) for (let r = 0; r < h - 1; r++) for (let c = 0; c < w - 1; c++) {
+      if ((r + c + at[0] + at[1]) % 2 === 0) b += line(mid(c), mid(r), mid(c + 1), mid(r + 1), 1.2);
+      else b += line(mid(c + 1), mid(r), mid(c), mid(r + 1), 1.2);
+    }
+    rows.forEach((row, r) => row.split("").forEach((ch, c) => {
+      const x = mid(c), y = mid(r);
+      if (ch === "x") b += disc(x, y, 4, true);
+      if (ch === "w" || ch === "g" || ch === "b") b += disc(x, y, 11, ch === "b");
+      if (ch === "T") b += '<path d="M' + x + " " + (y - 13) + "L" + (x + 13) + " " + (y + 10) + "H" + (x - 13) + 'Z" fill="' + INK + '"/>';
+    }));
+    if (p.arrow) {
+      const [a, z] = p.arrow, x1 = mid(a[1]), y1 = mid(a[0]), x2 = mid(z[1]), y2 = mid(z[0]), len = Math.hypot(x2 - x1, y2 - y1), ux = (x2 - x1) / len, uy = (y2 - y1) / len;
+      b += arrow(x1 + ux * 13, y1 + uy * 13, x2, y2);
+    }
+    (p.gone || []).forEach((g) => { b += cross(mid(g[1]), mid(g[0]), 6); });
+    return svg((w - 1) * C + 32, (h - 1) * C + 32, b);
+  }
   // Puts a finished <svg ...> drawing (a game's own piece) into a cell.
   function nest(markup, x, y, size) { return markup.replace(/<svg[^>]*?viewBox="([^"]*)"/, (m, box) => m.replace("<svg", '<svg x="' + x + '" y="' + y + '" width="' + size + '" height="' + size + '"')); }
   function disc(x, y, r, black, width) { return '<circle cx="' + x + '" cy="' + y + '" r="' + r + '" fill="' + (black ? INK : "#fff") + '" stroke="' + INK + '" stroke-width="' + (width || 2.5) + '"/>'; }
@@ -196,6 +223,6 @@ const RulePictures = (function () {
 
   // The kit for the games in rule-pics/<slug>.js.
   return { TABLUT: TABLUT, ROMME: ROMME, ROW: ROW, SOLVED: SOLVED, PICTURES: PICTURES,
-    INK: INK, svg: svg, grid: grid, nest: nest, disc: disc, cross: cross, arrow: arrow, times: times, gtile: gtile, french: french, stack: stack, line: line, text: text, pair: pair, group: group, mark: mark, board: board, tile: tile, cards: cards, next: next };
+    INK: INK, points: points, svg: svg, grid: grid, nest: nest, disc: disc, cross: cross, arrow: arrow, times: times, gtile: gtile, french: french, stack: stack, line: line, text: text, pair: pair, group: group, mark: mark, board: board, tile: tile, cards: cards, next: next };
 })();
 if (typeof module !== "undefined") module.exports = RulePictures;

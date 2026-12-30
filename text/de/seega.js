@@ -36,6 +36,13 @@ Object.assign(STRINGS.de, {
     seega_history_sinai_title: "Am Berg Sinai",
     seega_history_sinai_p1: "1890 berichtete H. Carrington Bolton, dass das Spiel in der Nähe des Bergs Sinai gespielt wurde; die Steine hießen kelb.",
     seega_history_modern_title: "Auf PaperGames",
-    seega_history_modern_p1: "PaperGames spielt die 5x5-Fassung mit je 12 Steinen: erst setzen, zwei Steine pro Zug, dann ziehen und durch Einklemmen schlagen. Die Phase steht immer unter dem Brett."
+    seega_history_modern_p1: "PaperGames spielt die 5x5-Fassung mit je 12 Steinen: erst setzen, zwei Steine pro Zug, dann ziehen und durch Einklemmen schlagen. Die Phase steht immer unter dem Brett.",
+    seega_sum_goal: "Schlage alle gegnerischen Steine.",
+    seega_sum_step1: "Erst setzen beide abwechselnd je zwei Steine, bis das Brett voll ist. Die Mitte bleibt frei.",
+    seega_sum_step2: "Dann zieh einen Stein ein Feld: hoch, runter, links oder rechts.",
+    seega_sum_step3: "Nach einem Schlag darf derselbe Stein noch einmal schlagen.",
+    seega_pic_place: "Setzen: Die schraffierte Mitte bleibt leer.",
+    seega_pic_take: "Klemm einen gegnerischen Stein zwischen zwei eigene: Er ist geschlagen.",
+    seega_sum_end: "Du gewinnst, wenn die andere Seite keinen Stein mehr hat. Nach 40 Zügen ohne Schlag gewinnt, wer mehr Steine hat.",
 });
 I18n.markTextLoaded("de");

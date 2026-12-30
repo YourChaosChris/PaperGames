@@ -36,6 +36,13 @@ Object.assign(STRINGS.es, {
     seega_history_sinai_title: "Cerca del monte Sinaí",
     seega_history_sinai_p1: "En 1890, H. Carrington Bolton informó de que el juego se practicaba cerca del monte Sinaí; las piedras se llamaban kelb.",
     seega_history_modern_title: "En PaperGames",
-    seega_history_modern_p1: "PaperGames juega la versión de 5x5 con 12 piedras cada uno: primero colocar, dos piedras por turno, y luego mover y capturar encerrando. La fase en curso se muestra siempre bajo el tablero."
+    seega_history_modern_p1: "PaperGames juega la versión de 5x5 con 12 piedras cada uno: primero colocar, dos piedras por turno, y luego mover y capturar encerrando. La fase en curso se muestra siempre bajo el tablero.",
+  seega_sum_goal: "Captura todas las fichas enemigas.",
+  seega_sum_step1: "Primero, los dos bandos colocan por turnos dos fichas hasta llenar el tablero. El centro queda libre.",
+  seega_sum_step2: "Luego mueve una ficha una casilla: arriba, abajo, izquierda o derecha.",
+  seega_sum_step3: "Después de una captura, la misma ficha puede capturar otra vez.",
+  seega_pic_place: "Colocación: el centro rayado queda vacío.",
+  seega_pic_take: "Encierra una ficha enemiga entre dos de las tuyas: se retira.",
+  seega_sum_end: "Ganas cuando el otro lado no tenga fichas. Después de 40 movimientos sin captura, gana quien tenga más."
 });
 I18n.markTextLoaded("es");

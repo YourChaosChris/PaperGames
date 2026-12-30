@@ -35,6 +35,14 @@ Object.assign(STRINGS.en, {
     animalchess_history_age_p1: "Nobody knows for certain. It is often said to date from around 1900. Some writers think it grew out of older Chinese board games, but there is no clear proof.",
     animalchess_history_modern_title: "On PaperGames",
     animalchess_history_modern_p1: "PaperGames draws its own animals in black and white, so the game can be read on an e-ink screen, and puts the rank on every piece.",
-    animalchess_history_modern_p1_store: "PaperGames draws its own animals in black and white and puts the rank on every piece."
+    animalchess_history_modern_p1_store: "PaperGames draws its own animals in black and white and puts the rank on every piece.",
+    animalchess_sum_goal: "Move an animal into the other den, or capture all their animals.",
+    animalchess_sum_step1: "Move one animal one square: up, down, left or right.",
+    animalchess_sum_step2: "Capture an animal with the same or a lower number. The rat (1) also beats the elephant (8).",
+    animalchess_sum_step3: "Only the rat swims. Lion and tiger jump across the water.",
+    animalchess_pic_board: "1 rat, 2 cat, 3 dog, 4 wolf, 5 leopard, 6 tiger, 7 lion, 8 elephant. Waves: water. Crossed circles: traps. Houses: dens.",
+    animalchess_pic_jump: "The lion (7) jumps the river and captures the wolf (4).",
+    animalchess_sum_end: "In an enemy trap an animal has no strength. Reaching the other den wins.",
+    animalchess_pic_den: "The dog steps into the other den: won.",
 });
 I18n.markTextLoaded("en");

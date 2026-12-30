@@ -23,6 +23,13 @@ Object.assign(STRINGS.zh, {
     dreitafeln_history_more_title: "不止一块棋盘",
     dreitafeln_history_more_p1: "在一块棋盘上，两位谨慎的玩家总会打成平局。因此，人们很早就给这个老游戏加入更多棋盘、数字或运气。多块棋盘同时进行、抽取数字牌，都是许多家庭和课堂会用的点子，没有人拥有它们。",
     dreitafeln_history_here_title: "这里的三块棋盘",
-    dreitafeln_history_here_p1: "PaperGames版本源自一位玩家提交的点子。它有自己的规则：27张总能用上的牌、三张可选牌，以及赢下后仍保持开放的棋盘。"
+    dreitafeln_history_here_p1: "PaperGames版本源自一位玩家提交的点子。它有自己的规则：27张总能用上的牌、三张可选牌，以及赢下后仍保持开放的棋盘。",
+  dreitafeln_sum_goal: "赢得三个棋盘中的两个。",
+  dreitafeln_sum_step1: "点击三张朝上的卡片之一。",
+  dreitafeln_sum_step2: "然后点击任意棋盘上带有该数字的空格。",
+  dreitafeln_sum_step3: "你的标记放在那里，然后翻新一张新卡片。",
+  dreitafeln_pic_card: "卡片5：你选择在哪个棋盘的5号格画上你的叉。",
+  dreitafeln_sum_end: "三子连珠赢得一个棋盘。所有27张卡片用完后，赢得更多棋盘者胜。",
+  dreitafeln_pic_won: "叉在第一个和第三个棋盘上连成一线：赢得两个棋盘。"
 });
 I18n.markTextLoaded("zh");

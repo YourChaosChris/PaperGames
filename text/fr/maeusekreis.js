@@ -21,6 +21,13 @@ Object.assign(STRINGS.fr, {
     maeusekreis_history_maths_title: "Une poursuite sur des points et des lignes",
     maeusekreis_history_maths_p1: "À partir de la fin des années 1970, des mathématiciens ont commencé à étudier les poursuites sur des réseaux de points et de lignes : sur quels réseaux un chasseur peut-il toujours attraper le fuyard ? Ce jeu est souvent appelé les policiers et les voleurs. Sur un cercle simple, le fuyard s’échappe toujours ; les raccourcis qui traversent le cercle changent la donne.",
     maeusekreis_history_here_title: "Le Cercle de la souris ici",
-    maeusekreis_history_here_p1: "L’idée d’un chat et d’une souris sur un cercle vient d’un joueur. Les règles de PaperGames sont originales : la souris reste sur le cercle, le chat peut couper à travers, et une recherche de toutes les positions détermine le nombre de pas du chat."
+    maeusekreis_history_here_p1: "L’idée d’un chat et d’une souris sur un cercle vient d’un joueur. Les règles de PaperGames sont originales : la souris reste sur le cercle, le chat peut couper à travers, et une recherche de toutes les positions détermine le nombre de pas du chat.",
+  maeusekreis_sum_goal: "Le chat attrape la souris. La souris reste libre tant que le chat n'a pas utilisé tous ses pas.",
+  maeusekreis_sum_step1: "La souris et le chat jouent à tour de rôle, la souris d'abord. Un pas chacun ; personne ne reste en place.",
+  maeusekreis_sum_step2: "La souris marche seulement le long du cercle.",
+  maeusekreis_sum_step3: "Le chat peut aussi prendre les lignes pointillées en travers.",
+  maeusekreis_pic_moves: "Les grands points montrent où ce chat peut aller.",
+  maeusekreis_sum_end: "Le chat marche sur la souris : attrapée. Tous les pas utilisés : la souris gagne.",
+  maeusekreis_pic_caught: "Le chat prend la ligne en travers : attrapée."
 });
 I18n.markTextLoaded("fr");

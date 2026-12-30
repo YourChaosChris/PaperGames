@@ -32,6 +32,14 @@ Object.assign(STRINGS.es, {
     baghchal_history_family_p2: "En Nepal, el Bagh-Chal lleva mucho tiempo asociado al Dashain, la fiesta hindú más grande e importante del país: una celebración otoñal de varias semanas durante la cual las familias extensas se reúnen, y los juegos de tablero - el Bagh-Chal especialmente - son una forma tradicional de pasar las largas horas de visita, junto con las cartas y otros juegos. Esa asociación festiva ha ayudado a mantener vivo el juego a través de generaciones, incluso cuando han llegado otras formas de entretenimiento.",
     baghchal_history_modern_title: "El juego de tablero de Nepal hoy - y objeto de estudio informático",
     baghchal_history_modern_p1: "El Bagh-Chal sigue siendo ampliamente reconocido como el juego de tablero nacional o más emblemático de Nepal, jugado de forma casual con tableros dibujados a mano y tapones de botella o piedrecitas como piezas tan a menudo como con juegos de madera tallada, y ha seguido a la diáspora nepalí en el extranjero. También ha dado el salto a las aplicaciones móviles y al juego en línea, dándolo a conocer a jugadores que nunca han tenido un tablero físico en sus manos.",
-    baghchal_history_modern_p2: "El juego también ha despertado un interés académico real: se ha estudiado en la teoría combinatoria de juegos y se ha resuelto débilmente mediante análisis informático, con resultados para algunas variantes de reglas que muestran que el bando de las cabras puede forzar al menos un empate con un juego perfecto - una certeza rara y muy trabajada sobre un juego cuya estrategia más profunda llevaba mucho tiempo siendo discutida entre jugadores humanos."
+    baghchal_history_modern_p2: "El juego también ha despertado un interés académico real: se ha estudiado en la teoría combinatoria de juegos y se ha resuelto débilmente mediante análisis informático, con resultados para algunas variantes de reglas que muestran que el bando de las cabras puede forzar al menos un empate con un juego perfecto - una certeza rara y muy trabajada sobre un juego cuya estrategia más profunda llevaba mucho tiempo siendo discutida entre jugadores humanos.",
+  baghchal_sum_goal: "Los tigres capturan cinco cabras. Las cabras encierran a los cuatro tigres.",
+  baghchal_sum_step1: "Las cabras empiezan: colocan una cabra en un punto libre por turno.",
+  baghchal_sum_step2: "Los tigres se mueven un paso a lo largo de una línea o saltan una cabra.",
+  baghchal_sum_step3: "Cuando las 20 cabras están colocadas, ellas también se mueven un paso.",
+  baghchal_pic_start: "Cuatro tigres en las esquinas (triángulos), luego la primera cabra (aro).",
+  baghchal_pic_jump: "El tigre salta sobre la cabra al punto libre. La cabra desaparece.",
+  baghchal_sum_end: "Cinco cabras capturadas: ganan los tigres. Ningún tigre puede moverse: ganan las cabras.",
+  baghchal_pic_blocked: "Los cuatro tigres están encerrados: ganan las cabras."
 });
 I18n.markTextLoaded("es");

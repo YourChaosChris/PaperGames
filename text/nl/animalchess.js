@@ -35,6 +35,14 @@ Object.assign(STRINGS.nl, {
     animalchess_history_modern_title: "Op PaperGames",
     animalchess_history_modern_p1: "PaperGames tekent eigen dieren in zwart-wit, zodat het spel op een e-inkscherm leesbaar is, en zet de rang op elk stuk.",
     animalchess_history_modern_p1_store: "PaperGames tekent eigen dieren in zwart-wit, zodat het spel leesbaar is, en zet de rang op elk stuk.",
-    animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html"
+    animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html",
+  animalchess_sum_goal: "Verplaats een dier naar de tegenstanders hol, of vang al hun dieren.",
+  animalchess_sum_step1: "Verplaats één dier één vak: omhoog, omlaag, links of rechts.",
+  animalchess_sum_step2: "Vang een dier met dezelfde of een lagere nummer. De rat (1) verslaat ook de olifant (8).",
+  animalchess_sum_step3: "Alleen de rat kan zwemmen. Leeuw en tijger springen over het water.",
+  animalchess_pic_board: "1 rat, 2 kat, 3 hond, 4 wolf, 5 luipaard, 6 tijger, 7 leeuw, 8 olifant. Golven: water. Gekruiste cirkels: vallen. Huizen: holen.",
+  animalchess_pic_jump: "De leeuw (7) springt over de rivier en vangt de wolf (4).",
+  animalchess_sum_end: "In een vijandige val heeft een dier geen kracht. Het andere hol bereiken is winnen.",
+  animalchess_pic_den: "De hond loopt naar het hol van de tegenstander: gewonnen."
 });
 I18n.markTextLoaded("nl");

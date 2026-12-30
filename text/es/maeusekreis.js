@@ -21,6 +21,13 @@ Object.assign(STRINGS.es, {
     maeusekreis_history_maths_title: "Una persecución por puntos y líneas",
     maeusekreis_history_maths_p1: "Desde finales de los años setenta, los matemáticos empezaron a estudiar persecuciones en redes de puntos y líneas: ¿en qué redes puede un cazador atrapar siempre a quien huye? A menudo se llama policías y ladrones. En un círculo sencillo, quien corre siempre escapa; los atajos que cruzan el círculo lo cambian todo.",
     maeusekreis_history_here_title: "El círculo del ratón aquí",
-    maeusekreis_history_here_p1: "La idea del gato y el ratón en un círculo la envió una persona jugadora. Las reglas de PaperGames son propias: el ratón sigue el círculo, el gato puede cruzarlo y una búsqueda de todas las posiciones fija cuántos pasos tiene el gato."
+    maeusekreis_history_here_p1: "La idea del gato y el ratón en un círculo la envió una persona jugadora. Las reglas de PaperGames son propias: el ratón sigue el círculo, el gato puede cruzarlo y una búsqueda de todas las posiciones fija cuántos pasos tiene el gato.",
+  maeusekreis_sum_goal: "El gato atrapa al ratón. El ratón sigue libre hasta que el gato use todos sus pasos.",
+  maeusekreis_sum_step1: "El ratón y el gato se turnan, el ratón primero. Un paso cada uno; nadie se queda quieto.",
+  maeusekreis_sum_step2: "El ratón camina solo a lo largo del círculo.",
+  maeusekreis_sum_step3: "El gato también puede tomar las líneas discontinuas transversales.",
+  maeusekreis_pic_moves: "Los puntos grandes muestran a dónde puede ir este gato.",
+  maeusekreis_sum_end: "El gato pisa al ratón: atrapado. Todos los pasos usados: gana el ratón.",
+  maeusekreis_pic_caught: "El gato toma la línea transversal: atrapado."
 });
 I18n.markTextLoaded("es");

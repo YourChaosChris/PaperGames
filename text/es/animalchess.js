@@ -35,6 +35,14 @@ Object.assign(STRINGS.es, {
     animalchess_history_modern_title: "En PaperGames",
     animalchess_history_modern_p1: "PaperGames dibuja sus propios animales en blanco y negro, para que el juego se lea en una pantalla de tinta electrónica, y pone el rango en cada pieza.",
     animalchess_history_modern_p1_store: "PaperGames dibuja sus propios animales en blanco y negro,, y pone el rango en cada pieza.",
-    animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html"
+    animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html",
+  animalchess_sum_goal: "Mueve un animal a la otra guarida o captura todos sus animales.",
+  animalchess_sum_step1: "Mueve un animal una casilla: arriba, abajo, izquierda o derecha.",
+  animalchess_sum_step2: "Captura un animal con el mismo o un número más bajo. La rata (1) también vence al elefante (8).",
+  animalchess_sum_step3: "Solo la rata nada. El león y el tigre saltan por encima del agua.",
+  animalchess_pic_board: "1 rata, 2 gato, 3 perro, 4 lobo, 5 leopardo, 6 tigre, 7 león, 8 elefante. Olas: agua. Círculos cruzados: trampas. Casas: guaridas.",
+  animalchess_pic_jump: "El león (7) salta el río y captura al lobo (4).",
+  animalchess_sum_end: "En una trampa enemiga, un animal no tiene fuerza. Llegar a la otra guarida gana.",
+  animalchess_pic_den: "El perro entra en la otra guarida: ganado."
 });
 I18n.markTextLoaded("es");

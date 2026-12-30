@@ -23,6 +23,13 @@ Object.assign(STRINGS.nl, {
     dreitafeln_history_more_title: "Meer dan één bord",
     dreitafeln_history_more_p1: "Op één bord komen twee oplettende spelers altijd gelijk uit. Daarom voegden mensen al lang extra borden, getallen of kans toe aan het oude spel. Op meerdere borden tegelijk spelen en genummerde kaarten trekken zijn ideeën die veel gezinnen en klassen gebruiken; niemand is de eigenaar ervan.",
     dreitafeln_history_here_title: "Drie borden hier",
-    dreitafeln_history_here_p1: "De PaperGames-versie kwam voort uit een idee van een speler. De regels zijn eigen: 27 kaarten die altijd passen, drie kaarten om uit te kiezen en borden die open blijven nadat ze zijn gewonnen."
+    dreitafeln_history_here_p1: "De PaperGames-versie kwam voort uit een idee van een speler. De regels zijn eigen: 27 kaarten die altijd passen, drie kaarten om uit te kiezen en borden die open blijven nadat ze zijn gewonnen.",
+  dreitafeln_sum_goal: "Win twee van de drie borden.",
+  dreitafeln_sum_step1: "Tik op een van de drie open kaarten.",
+  dreitafeln_sum_step2: "Tik daarna op het vrije vak met dat getal op welk bord dan ook.",
+  dreitafeln_sum_step3: "Daar komt jouw teken, en er wordt een nieuwe kaart omgedraaid.",
+  dreitafeln_pic_card: "Kaart 5: jij kiest op welk bord vakje 5 jouw kruis krijgt.",
+  dreitafeln_sum_end: "Drie op een rij winnen een bord. Na alle 27 kaarten wint wie de meeste borden heeft.",
+  dreitafeln_pic_won: "Kruisen hebben een lijn op het eerste en het derde bord: twee borden gewonnen."
 });
 I18n.markTextLoaded("nl");

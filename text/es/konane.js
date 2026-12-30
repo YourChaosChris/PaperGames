@@ -36,6 +36,15 @@ Object.assign(STRINGS.es, {
     konane_history_kinship_p2: "Lo que es propiamente del Konane es el tablero completo de fichas alternadas y el ritual de apertura de retirada de dos fichas que explica la página de reglas de esta aplicación - ninguno tiene un equivalente real en las damas o el Alquerque, y ambos le dan al Konane su carácter particular como juego de pura táctica de cadenas de saltos, sin ningún otro tipo de movimiento disponible.",
     konane_history_modern_title: "Patrimonio hawaiano vivo",
     konane_history_modern_p1: "El Konane sigue siendo hoy una parte importante del patrimonio cultural vivo de los nativos hawaianos, no una simple curiosidad histórica. Se enseña y se juega como parte de programas de educación cultural, se muestra en festivales culturales y sitios patrimoniales, y los tableros de piedra que sobreviven se conservan activamente y, en algunos lugares, están protegidos como sitios históricos y culturales por derecho propio.",
-    konane_history_modern_p2: "Jugar una partida hoy - incluso en una pantalla, con un tablero simplificado de 8x8 en lugar de un papamū tallado al aire libre - conecta con una tradición estratégica anterior en siglos al contacto escrito con Occidente, que los hawaianos han mantenido viva y transmitido desde entonces."
+    konane_history_modern_p2: "Jugar una partida hoy - incluso en una pantalla, con un tablero simplificado de 8x8 en lugar de un papamū tallado al aire libre - conecta con una tradición estratégica anterior en siglos al contacto escrito con Occidente, que los hawaianos han mantenido viva y transmitido desde entonces.",
+  konane_sum_goal: "Haz el último salto.",
+  konane_sum_step1: "El tablero empieza lleno. Las negras retiran una de sus fichas y las blancas una junto al hueco.",
+  konane_sum_step2: "Desde ese momento, cada turno es un salto: arriba, abajo, izquierda o derecha.",
+  konane_sum_step3: "La ficha saltada se retira. Puedes continuar con la misma ficha.",
+  konane_pic_open: "Las negras pueden retirar primero una de las fichas enmarcadas.",
+  konane_pic_jump: "Sobre una ficha enemiga a la casilla vacía detrás.",
+  konane_pic_chain: "Dos saltos en un turno, con un giro en medio.",
+  konane_sum_end: "Si no puedes saltar en tu turno, pierdes.",
+  konane_pic_stuck: "Ninguna ficha toca a otra: nadie puede saltar."
 });
 I18n.markTextLoaded("es");

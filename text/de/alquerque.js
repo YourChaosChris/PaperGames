@@ -34,6 +34,14 @@ Object.assign(STRINGS.de, {
     alquerque_history_checkers_title: "Von Alquerque zu Dame",
     alquerque_history_checkers_p1: "Dame gilt allgemein als Nachfahre von Alquerque: Das Schlagen durch Überspringen und die Regel, dass ein Schlag ausgeführt werden muss, wurden auf die Felder des Schachbretts übertragen. Alquerque selbst wurde weiter gespielt, und ähnliche Spiele kennt man aus vielen Regionen.",
     alquerque_history_modern_title: "Auf PaperGames",
-    alquerque_history_modern_p1: "PaperGames spielt die Partie 12 gegen 12 auf dem 5x5-Brett mit Schlagzwang. Die Linien des Bretts sind vollständig eingezeichnet, denn nur sie zeigen, welche diagonalen Züge es gibt."
+    alquerque_history_modern_p1: "PaperGames spielt die Partie 12 gegen 12 auf dem 5x5-Brett mit Schlagzwang. Die Linien des Bretts sind vollständig eingezeichnet, denn nur sie zeigen, welche diagonalen Züge es gibt.",
+    alquerque_sum_goal: "Schlage alle gegnerischen Steine oder nimm dem Gegner jeden Zug.",
+    alquerque_sum_step1: "Tippe deinen Stein an, dann einen markierten Punkt. Weiß beginnt.",
+    alquerque_sum_step2: "Zieh einen Schritt auf einer Linie: vorwärts oder seitwärts, nie zurück.",
+    alquerque_sum_step3: "Wenn du schlagen kannst, musst du es tun.",
+    alquerque_pic_setup: "Das Brett am Anfang. Der Mittelpunkt ist frei.",
+    alquerque_pic_jump: "Spring über einen gegnerischen Stein auf den leeren Punkt dahinter.",
+    alquerque_sum_end: "Du gewinnst, wenn der Gegner keinen Stein oder keinen Zug mehr hat.",
+    alquerque_pic_double: "Kann derselbe Stein wieder springen, macht er im selben Zug weiter.",
 });
 I18n.markTextLoaded("de");

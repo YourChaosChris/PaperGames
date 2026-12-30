@@ -35,6 +35,14 @@ Object.assign(STRINGS.fr, {
     animalchess_history_modern_title: "Sur PaperGames",
     animalchess_history_modern_p1: "PaperGames dessine ses propres animaux en noir et blanc, pour que le jeu soit lisible sur un écran e-ink, et inscrit le rang sur chaque pièce.",
     animalchess_history_modern_p1_store: ".",
-    animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html"
+    animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html",
+  animalchess_sum_goal: "Amène un animal dans l'autre tanière ou capture tous leurs animaux.",
+  animalchess_sum_step1: "Bouge un animal d'une case : haut, bas, gauche ou droite.",
+  animalchess_sum_step2: "Capture un animal de même numéro ou plus petit. Le rat (1) bat aussi l'éléphant (8).",
+  animalchess_sum_step3: "Seul le rat nage. Le lion et le tigre sautent par-dessus l'eau.",
+  animalchess_pic_board: "1 rat, 2 chat, 3 chien, 4 loup, 5 léopard, 6 tigre, 7 lion, 8 éléphant. Vagues : eau. Cercles croisés : pièges. Maisons : tanières.",
+  animalchess_pic_jump: "Le lion (7) saute par-dessus la rivière et capture le loup (4).",
+  animalchess_sum_end: "Dans un piège ennemi, un animal n'a plus de force. Atteindre l'autre tanière gagne.",
+  animalchess_pic_den: "Le chien entre dans l'autre tanière : gagné."
 });
 I18n.markTextLoaded("fr");

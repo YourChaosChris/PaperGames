@@ -32,6 +32,14 @@ Object.assign(STRINGS.de, {
     baghchal_history_family_p2: "In Nepal wird Bagh-Chal seit langem mit Dashain in Verbindung gebracht, dem größten und wichtigsten Hindu-Fest des Landes: einem mehrwöchigen Herbstfest, zu dem sich Großfamilien versammeln, und Brettspiele - Bagh-Chal ganz besonders - sind eine traditionelle Art, die langen Besuchsstunden zu verbringen, neben Kartenspielen und anderen Spielen. Diese Verbindung zum Fest hat mit dazu beigetragen, das Spiel über Generationen hinweg lebendig zu halten, auch als andere Formen der Unterhaltung aufkamen.",
     baghchal_history_modern_title: "Nepals Brettspiel heute - und Gegenstand der Computerforschung",
     baghchal_history_modern_p1: "Bagh-Chal gilt bis heute weithin als Nepals Nationalspiel oder bekanntestes traditionelles Brettspiel; es wird beiläufig gespielt, mit handgezeichneten Brettern und Flaschendeckeln oder Kieselsteinen als Figuren ebenso oft wie mit geschnitzten Holzsets, und es ist der nepalesischen Diaspora ins Ausland gefolgt. Es hat auch den Sprung in mobile Apps und ins Online-Spiel geschafft und erreicht damit Spieler, die nie ein reales Brett in der Hand hatten.",
-    baghchal_history_modern_p2: "Das Spiel hat auch echtes wissenschaftliches Interesse geweckt: Es wurde in der kombinatorischen Spieltheorie untersucht und durch Computeranalyse schwach gelöst; Ergebnisse für manche Regelvarianten zeigen, dass die Ziegenseite bei perfektem Spiel mindestens ein Remis erzwingen kann - eine seltene, hart erarbeitete Gewissheit über ein Spiel, dessen tiefere Strategie unter menschlichen Spielern lange Zeit umstritten war."
+    baghchal_history_modern_p2: "Das Spiel hat auch echtes wissenschaftliches Interesse geweckt: Es wurde in der kombinatorischen Spieltheorie untersucht und durch Computeranalyse schwach gelöst; Ergebnisse für manche Regelvarianten zeigen, dass die Ziegenseite bei perfektem Spiel mindestens ein Remis erzwingen kann - eine seltene, hart erarbeitete Gewissheit über ein Spiel, dessen tiefere Strategie unter menschlichen Spielern lange Zeit umstritten war.",
+    baghchal_sum_goal: "Die Tiger schlagen fünf Ziegen. Die Ziegen schließen alle vier Tiger ein.",
+    baghchal_sum_step1: "Die Ziegen beginnen: Setz in jedem Zug eine Ziege auf einen freien Punkt.",
+    baghchal_sum_step2: "Tiger ziehen einen Schritt auf einer Linie oder überspringen eine Ziege.",
+    baghchal_sum_step3: "Sind alle 20 Ziegen gesetzt, ziehen auch sie einen Schritt.",
+    baghchal_pic_start: "Vier Tiger in den Ecken (Dreiecke), dann die erste Ziege (Ring).",
+    baghchal_pic_jump: "Der Tiger springt über die Ziege auf den freien Punkt. Die Ziege ist geschlagen.",
+    baghchal_sum_end: "Fünf geschlagene Ziegen: Die Tiger gewinnen. Kann kein Tiger ziehen, gewinnen die Ziegen.",
+    baghchal_pic_blocked: "Alle vier Tiger sind eingeschlossen: Die Ziegen gewinnen.",
 });
 I18n.markTextLoaded("de");

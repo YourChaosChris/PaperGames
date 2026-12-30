@@ -24,6 +24,14 @@ Object.assign(STRINGS.nl, {
     amazons_history_design_p1: "Amazones kent geen remises en geen slagzetten, en biedt per beurt een enorm aantal mogelijke zetten - aan het begin van een partij zelfs meer dan Go - waardoor het een voor de hand liggend onderwerp werd voor onderzoekers in de combinatorische speltheorie, en sinds eind jaren 90 een vast onderdeel van computerspel-competities en -olympiades.",
     amazons_history_design_p2: "Sterk computerspel bleek een serieuze uitdaging op zich: met tientallen geldige stukzetten en voor elk daarvan weer tientallen geldige pijlschoten, kan een enkele beurt ruim duizend geldige zetten hebben - veel meer dan bij schaken - wat Amazones-programma's dwong tot zware zetvolgorde-optimalisatie en eindspel-gebiedsanalyse in plaats van pure brute-force-zoektocht.",
     amazons_history_version_title: "Deze versie",
-    amazons_history_version_p1: "PaperGames speelt de standaardregels op het standaard 10x10-bord met vier amazones per kant. Elke beurt is een simpele reeks van drie tikken: tik op een amazone, tik op haar bestemming, en tik dan op de plek van waaruit ze haar pijl afschiet."
+    amazons_history_version_p1: "PaperGames speelt de standaardregels op het standaard 10x10-bord met vier amazones per kant. Elke beurt is een simpele reeks van drie tikken: tik op een amazone, tik op haar bestemming, en tik dan op de plek van waaruit ze haar pijl afschiet.",
+  amazons_sum_goal: "Wees de laatste die nog een zet kan doen.",
+  amazons_sum_step1: "Tik op een van je amazones, dan op een vak: ze beweegt als een dame bij schaken.",
+  amazons_sum_step2: "Daarna schiet dezelfde amazone een pijl, ook als een dame.",
+  amazons_sum_step3: "Het geraakte vak is verbrand. Niemand mag eroverheen.",
+  amazons_pic_move: "Eerst de zet: recht of diagonaal over lege vakken.",
+  amazons_pic_shoot: "Dan de pijl. Het gearceerde vak blijft verbrand.",
+  amazons_sum_end: "Als geen van je amazonen kan bewegen, verlies je.",
+  amazons_pic_stuck: "Deze amazone zit vast door verbrande vakken."
 });
 I18n.markTextLoaded("nl");

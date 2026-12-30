@@ -35,6 +35,14 @@ Object.assign(STRINGS.uk, {
     animalchess_history_modern_title: "На PaperGames",
     animalchess_history_modern_p1: "PaperGames малює власних звірів у чорно-білому, щоб гру було видно на e-ink екрані, і ставить ранг на кожну фішку.",
     animalchess_history_modern_p1_store: ".",
-    animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html"
+    animalchess_rules_sources: "Wikipedia, \"Jungle (board game)\": https://en.wikipedia.org/wiki/Jungle_(board_game) · Leiden University, \"Dou Shou Qi\": https://liacs.leidenuniv.nl/~visjk/doushouqi/about.html",
+  animalchess_sum_goal: "Заведи тварину в чуже лігво або забери всіх тварин суперника.",
+  animalchess_sum_step1: "Рухай одну тварину на одну клітинку: вгору, вниз, ліво або право.",
+  animalchess_sum_step2: "Бий тварину з таким самим або меншим номером. Щур (1) б'є й слона (8).",
+  animalchess_sum_step3: "Тільки щур плаває. Лев і тигр перестрибують воду.",
+  animalchess_pic_board: "1 щур, 2 кіт, 3 собака, 4 вовк, 5 леопард, 6 тигр, 7 лев, 8 слон. Хвилі: вода. Перекреслені кола: пастки. Будиночки: лігва.",
+  animalchess_pic_jump: "Лев (7) перестрибує річку і захоплює вовка (4).",
+  animalchess_sum_end: "У чужій пастці тварина не має сили. Хто дістанеться чужого лігва, перемагає.",
+  animalchess_pic_den: "Собака заходить у чуже лігво: перемога."
 });
 I18n.markTextLoaded("uk");

@@ -32,6 +32,14 @@ Object.assign(STRINGS.nl, {
     baghchal_history_family_p2: "In Nepal wordt Bagh-Chal al lang geassocieerd met Dashain, het grootste en belangrijkste hindoefeest van het land: een meerdere weken durend herfstfeest waarbij uitgebreide families samenkomen, en bordspellen - Bagh-Chal in het bijzonder - zijn een traditionele manier om de lange bezoekuren door te brengen, naast kaartspellen en andere spellen. Die feestassociatie heeft ertoe bijgedragen dat het spel generatie na generatie levend is gebleven, ook toen er andere vormen van vermaak bijkwamen.",
     baghchal_history_modern_title: "Nepals bordspel vandaag - en onderwerp van computeronderzoek",
     baghchal_history_modern_p1: "Bagh-Chal wordt nog altijd algemeen erkend als Nepals nationale of meest iconische traditionele bordspel, net zo vaak losjes gespeeld met met de hand getekende borden en flessendoppen of kiezelstenen als stukken, als met houtgesneden sets, en het is de Nepalese diaspora naar het buitenland gevolgd. Het heeft ook de overstap gemaakt naar mobiele apps en online spel, waardoor het bekend is geworden bij spelers die nog nooit een fysiek bord in handen hebben gehad.",
-    baghchal_history_modern_p2: "Het spel heeft ook echte academische belangstelling getrokken: het is bestudeerd in de combinatorische speltheorie en zwak opgelost door computeranalyse, met resultaten voor sommige regelvarianten die laten zien dat de geitenkant bij perfect spel minstens een remise kan afdwingen - een zeldzame, hard bevochten zekerheid over een spel waarvan de diepere strategie lange tijd onderwerp van discussie is geweest onder menselijke spelers."
+    baghchal_history_modern_p2: "Het spel heeft ook echte academische belangstelling getrokken: het is bestudeerd in de combinatorische speltheorie en zwak opgelost door computeranalyse, met resultaten voor sommige regelvarianten die laten zien dat de geitenkant bij perfect spel minstens een remise kan afdwingen - een zeldzame, hard bevochten zekerheid over een spel waarvan de diepere strategie lange tijd onderwerp van discussie is geweest onder menselijke spelers.",
+  baghchal_sum_goal: "Tijgers vangen vijf geiten. Geiten omsluiten alle vier de tijgers.",
+  baghchal_sum_step1: "Geiten beginnen: zet elke beurt één geit op een vrij punt.",
+  baghchal_sum_step2: "Tijgers verplaatsen één stap langs een lijn of springen over een geit.",
+  baghchal_sum_step3: "Als alle 20 geiten staan, mogen geiten ook één stap verplaatsen.",
+  baghchal_pic_start: "Vier tijgers in de hoeken (driehoeken), dan de eerste geit (ring).",
+  baghchal_pic_jump: "De tijger springt over de geit naar het vrije punt. De geit verdwijnt.",
+  baghchal_sum_end: "Vijf gevangen geiten: de tijgers winnen. Als geen tijger kan bewegen, winnen de geiten.",
+  baghchal_pic_blocked: "Alle vier de tijgers zitten vast: de geiten winnen."
 });
 I18n.markTextLoaded("nl");
