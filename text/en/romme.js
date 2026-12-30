@@ -25,7 +25,7 @@ Object.assign(STRINGS.en, {
     romme_rules_joker: "A joker stands for any card. If a joker lies in a meld and you hold the card it stands for, you may exchange them - but the joker must be laid out again at once in a new meld. Example: in Spade-6, Heart-6, Joker the joker stands for Club-6 or Diamond-6. PaperGames rule: only a player who has made the first meld may swap a joker.",
     romme_rules_end_title: "End of a round",
     romme_term_out: "Going out",
-    romme_rules_out: "Whoever has no cards left ends the round - by laying out or by discarding the last card. Everyone else scores the cards left in their hand as penalty points; they add up from round to round.",
+    romme_rules_out: "Whoever has no cards left ends the round - by laying out or by discarding the last card. Everyone else scores the cards left in their hand as penalty points; they add up from round to round. Whoever had not laid out yet and gets rid of the whole hand in one turn (one last card may be discarded) always scores the round double, also without Hand-Rommé.",
     romme_term_stock: "When the stock runs out",
     romme_rules_stock: "PaperGames rule, not from the source: if the stock is used up, the discard pile except its top card is shuffled and becomes the new stock. This happens at most twice per round; when the stock runs out a third time, the round ends without a winner and everyone scores the cards in their hand.",
     romme_term_resignation: "Resignation",

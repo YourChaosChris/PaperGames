@@ -801,7 +801,8 @@ function renderRomme() {
   } else {
     I18n.setAria(discard, "Discard pile empty");
   }
-  // Task 266: Hand-Rommé as a switch for this round, until somebody lays out.
+  // Task 266: Hand-Rommé as a switch for this round, until somebody lays out
+  // (staged melds are not laid out yet).
   const handSwitchable = myTurn && RommeCore.canSwitchHand(s);
   document.getElementById("romme-hand-row").classList.toggle("hidden", !handSwitchable);
   if (handSwitchable) {

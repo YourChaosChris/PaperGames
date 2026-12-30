@@ -25,7 +25,7 @@ Object.assign(STRINGS.pl, {
     romme_rules_joker: "Joker zastępuje dowolną kartę. Jeśli w układzie leży joker, a ty masz kartę, którą on zastępuje, możesz je wymienić – ale jokera musisz od razu wyłożyć w nowym układzie. Przykład: w szóstce pik, szóstce kier i jokerze joker zastępuje szóstkę trefl albo szóstkę karo. Ustalenie PaperGames: jokera może wymienić tylko ten, kto zrobił już pierwsze wyłożenie.",
     romme_rules_end_title: "Koniec rozdania",
     romme_term_out: "Wyjście",
-    romme_rules_out: "Kto nie ma już kart, kończy rozdanie – wykładając albo odrzucając ostatnią kartę. Pozostali liczą karty na ręce jako punkty karne; sumują się one z rozdania na rozdanie.",
+    romme_rules_out: "Kto nie ma już kart, kończy rozdanie – wykładając albo odrzucając ostatnią kartę. Pozostali liczą karty na ręce jako punkty karne; sumują się one z rozdania na rozdanie. Kto nic jeszcze nie wyłożył i pozbywa się całej ręki w jednej turze (ostatnią kartę można odrzucić), zawsze liczy rozdanie podwójnie, także bez Hand-Rommé.",
     romme_term_stock: "Gdy stos się skończy",
     romme_rules_stock: "Ustalenie PaperGames, nie ze źródła: gdy stos się skończy, stos odrzuconych bez wierzchniej karty zostaje potasowany i staje się nowym stosem. Dzieje się tak najwyżej dwa razy w rozdaniu; gdy stos skończy się po raz trzeci, rozdanie kończy się bez zwycięzcy, a każdy liczy karty na ręce.",
     romme_term_resignation: "Poddanie",

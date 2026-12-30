@@ -25,7 +25,7 @@ Object.assign(STRINGS.fr, {
     romme_rules_joker: "Un joker remplace n'importe quelle carte. Si un joker est dans une combinaison et que vous avez la carte qu'il remplace, vous pouvez les échanger – mais vous devez aussitôt reposer le joker dans une nouvelle combinaison. Exemple : dans 6 de pique, 6 de cœur, joker, le joker remplace le 6 de trèfle ou le 6 de carreau. Règle de PaperGames : seul un joueur qui a déjà fait sa première pose peut échanger un joker.",
     romme_rules_end_title: "Fin d'une manche",
     romme_term_out: "Terminer",
-    romme_rules_out: "Celui qui n'a plus de cartes termine la manche – en posant ou en défaussant sa dernière carte. Les autres comptent les cartes restées en main comme points de pénalité ; ils s'additionnent de manche en manche.",
+    romme_rules_out: "Celui qui n'a plus de cartes termine la manche – en posant ou en défaussant sa dernière carte. Les autres comptent les cartes restées en main comme points de pénalité ; ils s'additionnent de manche en manche. Celui qui n'avait encore rien posé et se débarrasse de toute sa main en un seul tour (une dernière carte peut être défaussée) fait toujours compter la manche double, même sans Hand-Rommé.",
     romme_term_stock: "Quand la pioche est épuisée",
     romme_rules_stock: "Règle de PaperGames, absente de la source : si la pioche est épuisée, la défausse, sauf sa carte du dessus, est mélangée et devient la nouvelle pioche. Cela arrive au plus deux fois par manche ; si la pioche est épuisée une troisième fois, la manche se termine sans vainqueur et chacun compte les cartes de sa main.",
     romme_term_resignation: "Abandon",

@@ -25,7 +25,7 @@ Object.assign(STRINGS.nl, {
     romme_rules_joker: "Een joker vervangt elke kaart. Ligt er een joker in een combinatie en heb jij de kaart die hij vervangt, dan mag je ze ruilen – maar de joker moet je meteen in een nieuwe combinatie uitleggen. Voorbeeld: bij schoppen-6, harten-6, joker vervangt de joker klaveren-6 of ruiten-6. Afspraak van PaperGames: alleen wie zijn eerste uitleg al heeft gedaan, mag een joker ruilen.",
     romme_rules_end_title: "Einde van een ronde",
     romme_term_out: "Uitgaan",
-    romme_rules_out: "Wie geen kaarten meer heeft, beëindigt de ronde – door uit te leggen of door de laatste kaart af te leggen. Alle anderen tellen de kaarten in hun hand als strafpunten; die worden per ronde opgeteld.",
+    romme_rules_out: "Wie geen kaarten meer heeft, beëindigt de ronde – door uit te leggen of door de laatste kaart af te leggen. Alle anderen tellen de kaarten in hun hand als strafpunten; die worden per ronde opgeteld. Wie nog niets had uitgelegd en in één beurt de hele hand kwijtraakt (een laatste kaart mag worden afgelegd), telt de ronde altijd dubbel, ook zonder Hand-Rommé.",
     romme_term_stock: "Als de stapel op is",
     romme_rules_stock: "Afspraak van PaperGames, niet uit de bron: is de stapel op, dan wordt de aflegstapel op de bovenste kaart na geschud en wordt de nieuwe stapel. Dat gebeurt hoogstens twee keer per ronde; is de stapel een derde keer op, dan eindigt de ronde zonder winnaar en telt iedereen de kaarten in zijn hand.",
     romme_term_resignation: "Opgeven",

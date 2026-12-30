@@ -84,6 +84,10 @@
 //     one turn (staged like a first meld); one last card may go on the
 //     discard pile. That ends the round and the losers' penalty points
 //     count double.
+//   - Laying out from the hand (30.12.2026): whoever had not laid out
+//     before and goes out in the turn of the first meld (one last card may
+//     be discarded) always counts the round double, with or without
+//     handRule. The minimum of the first meld stays.
 //   - knockRule, "knocking" (default off, 3 or 4 players; asked for by a
 //     player on 24.10.2026): after a discard a player who is neither the
 //     discarder nor next to move may knock on that card before the next
@@ -376,7 +380,8 @@ const RommeCore = (function () {
       discardTakenId: null, // variant: id of the discard taken this turn, to be laid out
       knockable: null,   // knocking: { id, from } - the discard others may knock on
       knocker: null,     // knocking: who knocked (phase "knocked"), or null
-      doubled: false,    // Hand-Rommé: the penalties of this round count double
+      opening: false,    // the player to move made the first meld in this turn
+      doubled: false,    // the penalties of this round count double
       over: false,
       winner: null,
       penalties: null,
@@ -456,11 +461,11 @@ const RommeCore = (function () {
 
   // Task 266: may the player to move switch Hand-Rommé for this round? Not
   // when it is a house rule of the whole game, and only before anybody has
-  // laid out, staged, taken or swapped anything (a drawn card is fine).
+  // laid out, taken or swapped anything (a drawn or staged card is fine).
   function canSwitchHand(s) {
     if (s.over || handHouseOf(s)) return false;
     if (s.phase !== "draw" && s.phase !== "play") return false;
-    if (s.players.some((p) => p.opened) || s.melds.length || s.pending.length) return false;
+    if (s.players.some((p) => p.opened) || s.melds.length) return false;
     if ((s.takenIds && s.takenIds.length) || s.pendingJoker !== null || discardCardOpen(s)) return false;
     return true;
   }
@@ -487,8 +492,8 @@ const RommeCore = (function () {
     s.over = true;
     s.phase = "over";
     s.winner = winner;
-    // Hand-Rommé: a round won by laying out everything at once counts double.
-    s.doubled = !!s.handRule && winner !== null;
+    // A round won by laying out everything in one turn counts double.
+    s.doubled = winner !== null && (!!s.handRule || !!s.opening);
     const factor = s.doubled ? 2 : 1;
     s.penalties = s.players.map((p, i) => (i === winner ? 0 : factor * p.hand.reduce((t, c) => t + handValue(c), 0)));
     s.penalties.forEach((v, i) => { s.scores[i] += v; });
@@ -551,7 +556,7 @@ const RommeCore = (function () {
 
     if (move.type === "handRule") {
       // Task 266: the player to move switches Hand-Rommé on or off for this
-      // round, as long as nobody has laid out or staged anything.
+      // round, as long as nobody has laid out anything.
       if (!canSwitchHand(s)) return { ok: false, state, reason: "hand-switch-locked" };
       s.handRule = !!move.on;
       s.lastEvent = { type: "handSwitch", player: p, on: s.handRule };
@@ -655,6 +660,7 @@ const RommeCore = (function () {
       s.pending = [];
       laid.forEach((m) => s.melds.push(m));
       pl.opened = true;
+      s.opening = true;
       s.lastEvent = { type: "open", player: p, points: laid.reduce((t, m) => t + meldValue(m), 0), melds: laid.length };
       if (!pl.hand.length) return { ok: true, state: endRound(s, p) };
       return { ok: true, state: s };
@@ -812,6 +818,7 @@ const RommeCore = (function () {
       if (!pl.hand.length) return { ok: true, state: endRound(s, p) };
       s.turn = (p + 1) % s.n;
       s.phase = "draw";
+      s.opening = false;
       s.knockable = s.knockRule ? { id: card.id, from: p } : null;
       s.knocker = null;
       if (!s.stock.length && !canRefill(s)) {

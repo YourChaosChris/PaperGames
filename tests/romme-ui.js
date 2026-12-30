@@ -331,6 +331,25 @@ const overflow = (page) => page.evaluate(() => document.documentElement.scrollWi
     await setState(page, { players: 2, dealer: 1, handRule: true }, `s.turn = 0; s.phase = "draw"; s.firstTurn = false;`);
     check(w + "266: no switch with the house rule", !(await visible(page, "#romme-hand-switch")));
     check(w + "266: no sideways scroll", (await overflow(page)) <= 0);
+    // Laying out from the hand counts double without the switch; staged melds keep it visible.
+    await setState(page, { players: 2, dealer: 1 }, `
+      s.players[0].hand = [card(13, "S"), card(13, "H"), card(13, "D"), card(12, "S"), card(12, "H"), card(12, "D"), card(9, "C")];
+      s.players[1].hand = [card(5, "S"), card(6, "S")];
+      s.turn = 0; s.phase = "play"; s.firstTurn = false;`);
+    for (const rank of [13, 12]) {
+      const ids = await page.evaluate((r) => AppStateRomme.state.players[0].hand.filter((c) => c.rank === r).map((c) => c.id), rank);
+      for (const id of ids) await tapCard(page, id);
+      await page.click("#romme-meld-button");
+    }
+    check(w + "double: switch still there while only staged", await visible(page, "#romme-hand-switch"));
+    await page.click("#romme-confirm-button");
+    check(w + "double: no switch once laid out", !(await visible(page, "#romme-hand-switch")));
+    const nine = await page.evaluate(() => AppStateRomme.state.players[0].hand[0].id);
+    await tapCard(page, nine);
+    await page.click("#romme-discard-button");
+    check(w + "double: round list says x2: " + await text(page, "#romme-round-scores"), /x2 Hand-Rommé/.test(await text(page, "#romme-round-scores")) && await page.evaluate(() => AppStateRomme.state.over && AppStateRomme.state.penalties[1] === 22));
+    check(w + "double: no sideways scroll", (await overflow(page)) <= 0);
+    await page.evaluate(() => window.ResultModal && window.ResultModal.hide());
     // Task 266: Kirsten's Q♠ case on the page: take it from four queens, lay it out with a queen and a joker.
     await setState(page, { players: 2, dealer: 1, takeRule: true }, `
       const queens = C.buildMeld([card(12, "S"), card(12, "H"), card(12, "D"), card(12, "C")]); queens.owner = 1;

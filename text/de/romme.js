@@ -25,7 +25,7 @@ Object.assign(STRINGS.de, {
     romme_rules_joker: "Ein Joker vertritt jede Karte. Liegt in einer Meldung ein Joker und hast du die Karte, die er vertritt, darfst du sie gegen den Joker tauschen – den Joker musst du aber sofort in einer neuen Meldung auslegen. Beispiel: Bei Pik-6, Herz-6, Joker vertritt der Joker Kreuz-6 oder Karo-6. PaperGames-Festlegung: Tauschen darf nur, wer seine Erstauslage schon gemacht hat.",
     romme_rules_end_title: "Ende einer Runde",
     romme_term_out: "Fertig werden",
-    romme_rules_out: "Wer keine Karten mehr hat, beendet die Runde – durch Auslegen oder durch Ablegen der letzten Karte. Alle anderen zählen die Karten auf ihrer Hand als Strafpunkte; sie werden von Runde zu Runde zusammengezählt.",
+    romme_rules_out: "Wer keine Karten mehr hat, beendet die Runde – durch Auslegen oder durch Ablegen der letzten Karte. Alle anderen zählen die Karten auf ihrer Hand als Strafpunkte; sie werden von Runde zu Runde zusammengezählt. Wer noch nichts ausgelegt hatte und in einem Zug die ganze Hand loswird (eine letzte Karte darf auf den Ablagestapel), bekommt die Runde immer doppelt gezählt, auch ohne Hand-Rommé.",
     romme_term_stock: "Wenn der Stapel aufgebraucht ist",
     romme_rules_stock: "PaperGames-Festlegung, nicht aus der Quelle: Ist der Stapel aufgebraucht, wird der Ablagestapel bis auf die oberste Karte gemischt und wird zum neuen Stapel. Das geschieht höchstens zweimal je Runde; ist der Stapel ein drittes Mal leer, endet die Runde ohne Sieger, und alle zählen ihre Handkarten als Strafpunkte.",
     romme_term_resignation: "Aufgeben",

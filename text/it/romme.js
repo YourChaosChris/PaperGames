@@ -25,7 +25,7 @@ Object.assign(STRINGS.it, {
     romme_rules_joker: "Un jolly sostituisce qualsiasi carta. Se in una combinazione c'è un jolly e hai la carta che sostituisce, puoi scambiarle, ma devi calare subito il jolly in una nuova combinazione. Esempio: in 6 di picche, 6 di cuori, jolly, il jolly sostituisce il 6 di fiori o il 6 di quadri. Regola di PaperGames: può scambiare un jolly solo chi ha già fatto l'apertura.",
     romme_rules_end_title: "Fine di una mano",
     romme_term_out: "Chiudere",
-    romme_rules_out: "Chi resta senza carte chiude la mano, calando o scartando l'ultima carta. Gli altri contano le carte rimaste in mano come punti di penalità, che si sommano di mano in mano.",
+    romme_rules_out: "Chi resta senza carte chiude la mano, calando o scartando l'ultima carta. Gli altri contano le carte rimaste in mano come punti di penalità, che si sommano di mano in mano. Chi non aveva ancora calato nulla e si libera di tutta la mano in un solo turno (un'ultima carta si può scartare) fa sempre valere doppia la mano, anche senza Hand-Rommé.",
     romme_term_stock: "Quando il mazzo finisce",
     romme_rules_stock: "Regola di PaperGames, non della fonte: se il mazzo finisce, gli scarti tranne la carta in cima vengono mescolati e diventano il nuovo mazzo. Succede al massimo due volte per mano; se il mazzo finisce una terza volta, la mano termina senza vincitore e ognuno conta le carte che ha in mano.",
     romme_term_resignation: "Abbandono",

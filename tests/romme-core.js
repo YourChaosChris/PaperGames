@@ -417,8 +417,8 @@ function knockState(extra) {
   const mv = (() => { for (let a = 0; a < hand.length; a++) for (let b = a + 1; b < hand.length; b++) for (let c = b + 1; c < hand.length; c++) if (C.buildMeld([hand[a], hand[b], hand[c]])) return [hand[a].id, hand[b].id, hand[c].id]; return null; })();
   if (mv) {
     const t = apply(s, { type: "meld", ids: mv }, "266: stage a meld");
-    const r = C.applyMove(t, { type: "handRule", on: false });
-    ok(!r.ok && r.reason === "hand-switch-locked", "266: locked once a meld is staged: " + r.reason);
+    // Staged is not laid out: the switch stays (30.12.2026).
+    ok(C.canSwitchHand(t) && C.applyMove(t, { type: "handRule", on: false }).ok, "auto double: switch offered while only staged");
   }
   // A house rule from the start can't be switched off, and the round switch does not carry over.
   const h = C.createInitialState({ players: 2, dealer: 1, handRule: true, rng: rng(3) });
@@ -466,6 +466,73 @@ function knockState(extra) {
   const q2 = withJ.entries.find((e) => e.suit === "S").card;
   t = apply(t, { type: "take", meld: 0, id: q2.id }, "266: take Q♠ from queens + joker");
   t = apply(t, { type: "meld", ids: [q2.id, t.players[0].hand.find((c) => c.rank === 12 && c.suit === "C").id, 9102] }, "266: Q♠ + Q♣ + hand joker");
+}
+
+// ---- Laying out everything at once counts double, always (30.12.2026) -------
+{
+  // Not opened, the whole hand but one card goes out in one turn; threshold 40.
+  const fresh = (hand, extra) => {
+    const s = playState(hand, [], extra);
+    s.players[0].opened = false;
+    s.threshold = 30;
+    s.players[1].hand = [card(5, "S"), card(6, "S")];       // 11 points
+    return s;
+  };
+  const kings = () => [card(13, "S"), card(13, "H"), card(13, "D")];
+  const low = () => [card(2, "H"), card(3, "H"), card(4, "H")];
+  const stage = (s, cards) => apply(s, { type: "meld", ids: cards.map((c) => c.id) }, "auto double: stage");
+
+  // (a) lay out, then discard the last card.
+  let a = kings(), b = low(), last = card(9, "C");
+  let s = stage(stage(fresh(a.concat(b, [last])), a), b);
+  s = apply(s, { type: "confirmOpen" }, "auto double a: first meld");
+  ok(!s.over, "auto double a: the last card is still to be discarded");
+  s = apply(s, { type: "discard", id: last.id }, "auto double a: last discard");
+  ok(s.over && s.winner === 0 && s.doubled && s.penalties[1] === 22 && !s.handRule, "auto double a: counts double without the switch: " + s.penalties);
+
+  // (b) nothing left after laying out.
+  a = kings(); b = low();
+  s = stage(stage(fresh(a.concat(b)), a), b);
+  s = apply(s, { type: "confirmOpen" }, "auto double b: first meld");
+  ok(s.over && s.doubled && s.penalties[1] === 22, "auto double b: empty hand by the first meld: " + s.penalties);
+
+  // (c) first meld, then the rest added to another meld in the same turn.
+  a = kings(); const add = card(8, "C");
+  const run = C.buildMeld([card(5, "C"), card(6, "C"), card(7, "C")]); run.owner = 1;
+  s = fresh(a.concat([add, card(2, "D")]));
+  s.melds = [run]; s.players[1].opened = true;
+  s = stage(s, a);
+  s = apply(s, { type: "confirmOpen" }, "auto double c: first meld");
+  s = apply(s, { type: "extend", meld: 0, id: add.id }, "auto double c: add in the same turn");
+  s = apply(s, { type: "discard", id: s.players[0].hand[0].id }, "auto double c: discard");
+  ok(s.over && s.doubled && s.penalties[1] === 22, "auto double c: adding in the same turn still counts double: " + s.penalties);
+
+  // (d) first meld in one turn, going out in a later one: single.
+  a = kings(); b = low(); const keep = card(9, "C"), keep2 = card(11, "D");
+  s = stage(fresh(a.concat([keep, keep2])), a);
+  s = apply(s, { type: "confirmOpen" }, "auto double d: first meld");
+  s = apply(s, { type: "discard", id: keep.id }, "auto double d: end of the turn");
+  s = apply(s, { type: "draw" }, "auto double d: other player draws");
+  s = apply(s, { type: "discard", id: s.players[1].hand[0].id }, "auto double d: other player discards");
+  s = apply(s, { type: "draw" }, "auto double d: draw");
+  s.players[0].hand = [keep2];
+  s = apply(s, { type: "discard", id: keep2.id }, "auto double d: goes out");
+  ok(s.over && s.winner === 0 && !s.doubled, "auto double d: a later turn counts single");
+
+  // (e) the minimum of the first meld stays.
+  b = low();
+  s = stage(fresh(b.concat([card(9, "C")])), b);
+  const r = C.applyMove(s, { type: "confirmOpen" });
+  ok(!r.ok && r.reason === "below-threshold", "auto double e: minimum unchanged: " + r.reason);
+
+  // (f) the computer counts the same way.
+  for (let level = 1; level <= 3; level++) {
+    a = kings(); b = low();
+    let c = fresh(a.concat(b, [card(9, "C")]));
+    let n = 0;
+    while (!c.over && c.turn === 0 && n++ < 10) c = apply(c, AI.chooseMove(c, level), "auto double f: computer move");
+    ok(c.over && c.winner === 0 && c.doubled && c.penalties[1] === 22, "auto double f: computer level " + level + " counts double: " + c.penalties);
+  }
 }
 
 // ---- Computer games with every option ------------------------------------

@@ -25,7 +25,7 @@ Object.assign(STRINGS.es, {
     romme_rules_joker: "Un comodín sustituye a cualquier carta. Si en una combinación hay un comodín y tienes la carta que sustituye, puedes cambiarlas, pero debes bajar el comodín enseguida en una combinación nueva. Ejemplo: en 6 de picas, 6 de corazones, comodín, el comodín sustituye al 6 de tréboles o al 6 de diamantes. Norma de PaperGames: solo puede cambiar un comodín quien ya hizo su primera bajada.",
     romme_rules_end_title: "Fin de una ronda",
     romme_term_out: "Terminar",
-    romme_rules_out: "Quien se queda sin cartas termina la ronda, bajando o descartando su última carta. Los demás cuentan las cartas que tienen en la mano como puntos de penalización, que se suman de ronda en ronda.",
+    romme_rules_out: "Quien se queda sin cartas termina la ronda, bajando o descartando su última carta. Los demás cuentan las cartas que tienen en la mano como puntos de penalización, que se suman de ronda en ronda. Quien aún no había bajado nada y se deshace de toda la mano en un solo turno (puede descartar una última carta) cuenta siempre la ronda doble, también sin Hand-Rommé.",
     romme_term_stock: "Cuando se acaba el mazo",
     romme_rules_stock: "Norma de PaperGames, no de la fuente: si el mazo se acaba, el descarte, salvo su carta superior, se baraja y pasa a ser el nuevo mazo. Esto ocurre como mucho dos veces por ronda; si el mazo se acaba por tercera vez, la ronda termina sin ganador y cada uno cuenta las cartas de su mano.",
     romme_term_resignation: "Abandono",
