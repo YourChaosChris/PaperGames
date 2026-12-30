@@ -5454,3 +5454,15 @@ select,
 #settings-menu-button {
   min-height: 44px;
 }
+
+/* Task 289: short summary with example pictures at the top of a rules page. */
+.rule-summary ol { padding-inline-start: 1.4em; }
+.rule-summary ol li { margin-bottom: var(--space-2); }
+.rule-figure { margin: var(--space-3) 0; }
+.rule-figure figcaption { margin-top: var(--space-2); }
+[data-rule-pic] { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; direction: ltr; }
+.rule-pic-pair { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 6px; max-width: 100%; }
+.rule-pic { max-width: 100%; height: auto; }
+.rule-pic-hand { display: inline-flex; flex-wrap: wrap; gap: 2px; }
+.rule-pic-discard { display: inline-flex; flex-direction: column; align-items: center; gap: 2px; font-size: 0.8em; }
+.rule-pic-times { font-weight: 700; font-size: 1.3em; padding: 0 4px; }

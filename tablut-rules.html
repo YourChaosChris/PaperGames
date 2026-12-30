@@ -78,6 +78,35 @@
       <h1 data-i18n="tablut_rules_title">Tablut Rules</h1>
       <p class="game-lead" data-i18n="home_tablut_desc">The largest and best-documented Tafl game: a 9x9 board where the king must reach a corner and the attackers must trap him first.</p>
       <p data-i18n="tablut_rules_intro">A quick reference for how PaperGames plays Tablut, the 9x9 member of the Tafl family - useful if you're rusty, or learning.</p>
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="tablut_sum_goal">Two unequal sides. White wants to bring its king (crown) to a corner. Black wants to surround the king.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="tablut_sum_step1">Tap one of your pieces.</li>
+          <li data-i18n="tablut_sum_step2">Tap a free square in a straight line, sideways or up and down, as far as you like. You cannot jump over pieces.</li>
+          <li data-i18n="tablut_sum_step3">If an enemy piece is now caught between your moved piece and another of yours, it is taken off the board.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="tablut-capture"></div>
+          <figcaption data-i18n="tablut_pic_capture">Black moves next to the white piece. It is caught between two black pieces and is taken.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="tablut-safe"></div>
+          <figcaption data-i18n="tablut_pic_safe">Moving between two enemies yourself is safe. Only the piece that just moved captures.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="tablut_sum_end">White wins when the king reaches a corner. Black wins when the king has enemies on all four sides. A side that cannot move loses.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="tablut-escape"></div>
+          <figcaption data-i18n="tablut_pic_escape">The king reaches the corner: White wins.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="tablut-surround"></div>
+          <figcaption data-i18n="tablut_pic_surround">The fourth black piece closes in: Black wins.</figcaption>
+        </figure>
+      </section>
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
 
       <h2 data-i18n="tablut_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
@@ -119,6 +148,8 @@
 </div>
 <script src="error-banner.js"></script>
 <script src="i18n.js"></script>
+<script src="howto.js"></script>
+<script src="rule-pictures.js"></script>
 <script src="font-size-toggle.js"></script>
 <script src="high-contrast.js"></script>
 <script src="ai-pacing.js"></script>

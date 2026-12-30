@@ -78,6 +78,31 @@
       <h1 data-i18n="skyscrapers_rules_title">Skyscrapers Rules</h1>
       <p class="game-lead" data-i18n="home_skyscrapers_desc">Fill an NxN grid with building heights 1-N so every row and column has each height once, matching how many are visible from the numbered clues around the edge. Freshly generated, in three difficulty levels.</p>
       <p data-i18n="skyscrapers_rules_intro">A quick reference for how PaperGames plays Skyscrapers - useful if you're rusty, or learning.</p>
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="skyscrapers_sum_goal">Fill every square with a number. Each number is a house with that many floors. Every row and column has each height exactly once.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="skyscrapers_sum_step1">Tap a square.</li>
+          <li data-i18n="skyscrapers_sum_step2">Tap a number below the board.</li>
+          <li data-i18n="skyscrapers_sum_step3">Check the numbers at the edge: they say how many houses you see from there. A taller house hides lower ones behind it.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="skyscrapers-view"></div>
+          <figcaption data-i18n="skyscrapers_pic_view">Seen from the left you see only two houses: the 3 and the 4. The 1 and the 2 are hidden.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="skyscrapers-step"></div>
+          <figcaption data-i18n="skyscrapers_pic_step">Two safe starts: next to a 1 stands the tallest house. Next to a 4 the houses rise 1, 2, 3, 4.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="skyscrapers_sum_end">The puzzle is solved when every square is filled, no height repeats in a row or column, and all edge numbers fit.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="skyscrapers-solved"></div>
+          <figcaption data-i18n="skyscrapers_pic_solved">A solved puzzle.</figcaption>
+        </figure>
+      </section>
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
 
       <h2 data-i18n="skyscrapers_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
@@ -117,6 +142,8 @@
 </div>
 <script src="error-banner.js"></script>
 <script src="i18n.js"></script>
+<script src="howto.js"></script>
+<script src="rule-pictures.js"></script>
 <script src="font-size-toggle.js"></script>
 <script src="high-contrast.js"></script>
 <script src="ai-pacing.js"></script>

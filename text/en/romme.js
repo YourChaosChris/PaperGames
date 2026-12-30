@@ -3,6 +3,14 @@
 
 Object.assign(STRINGS.en, {
     romme_rules_title: "Rummy (Rommé) Rules",
+    romme_sum_goal: "Get rid of all your cards. What you still hold when a round ends counts as penalty points; fewest points wins.",
+    romme_sum_step1: "Draw one card: from the face-down stock or the top discarded card.",
+    romme_sum_step2: "If you can, lay out groups of at least three cards: a set (same rank, different suits) or a run (one suit in order).",
+    romme_sum_step3: "Discard one card. Then the next player moves.",
+    romme_pic_melds: "A set and a run are fine. The same suit twice is not a set.",
+    romme_pic_first: "The first time, your groups must be worth at least 40 points together. Picture cards count 10, others their number.",
+    romme_sum_end: "The round ends as soon as someone has no cards left.",
+    romme_pic_all: "Above: your hand. Below: the groups on the table and your last card on the discard pile. Laying out your whole hand in one turn scores the round double.",
     romme_rules_intro: "A quick reference for how PaperGames plays Rommé, the German rummy with two packs of cards and jokers.",
     romme_rules_basics_title: "The basic idea",
     romme_term_cards: "The cards",

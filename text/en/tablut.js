@@ -3,6 +3,15 @@
 
 Object.assign(STRINGS.en, {
     tablut_rules_title: "Tablut Rules",
+    tablut_sum_goal: "Two unequal sides. White wants to bring its king (crown) to a corner. Black wants to surround the king.",
+    tablut_sum_step1: "Tap one of your pieces.",
+    tablut_sum_step2: "Tap a free square in a straight line, sideways or up and down, as far as you like. You cannot jump over pieces.",
+    tablut_sum_step3: "If an enemy piece is now caught between your moved piece and another of yours, it is taken off the board.",
+    tablut_pic_capture: "Black moves next to the white piece. It is caught between two black pieces and is taken.",
+    tablut_pic_safe: "Moving between two enemies yourself is safe. Only the piece that just moved captures.",
+    tablut_sum_end: "White wins when the king reaches a corner. Black wins when the king has enemies on all four sides. A side that cannot move loses.",
+    tablut_pic_escape: "The king reaches the corner: White wins.",
+    tablut_pic_surround: "The fourth black piece closes in: Black wins.",
     tablut_rules_intro: "A quick reference for how PaperGames plays Tablut, the 9x9 member of the Tafl family - useful if you're rusty, or learning.",
     tablut_rules_basics_title: "The basic idea",
     tablut_term_setup: "The setup",

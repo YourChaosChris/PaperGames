@@ -3,6 +3,15 @@
 
 Object.assign(STRINGS.de, {
     tablut_rules_title: "Tablut-Regeln",
+    tablut_sum_goal: "Zwei ungleiche Seiten. Weiß will den König (Krone) auf ein Eckfeld bringen. Schwarz will den König umstellen.",
+    tablut_sum_step1: "Tippe eine eigene Figur an.",
+    tablut_sum_step2: "Tippe ein freies Feld in gerader Linie an, waagrecht oder senkrecht, beliebig weit. Über Figuren springen darfst du nicht.",
+    tablut_sum_step3: "Steht jetzt eine gegnerische Figur zwischen deiner gezogenen und einer zweiten eigenen, ist sie geschlagen und kommt vom Brett.",
+    tablut_pic_capture: "Schwarz zieht neben die weiße Figur. Sie steht nun zwischen zwei schwarzen und ist geschlagen.",
+    tablut_pic_safe: "Selbst zwischen zwei Gegner ziehen ist sicher. Schlagen kann nur die Figur, die gerade gezogen hat.",
+    tablut_sum_end: "Weiß gewinnt, wenn der König ein Eckfeld erreicht. Schwarz gewinnt, wenn der König an allen vier Seiten eingeschlossen ist. Wer nicht mehr ziehen kann, verliert.",
+    tablut_pic_escape: "Der König erreicht die Ecke: Weiß gewinnt.",
+    tablut_pic_surround: "Die vierte schwarze Figur schließt ihn ein: Schwarz gewinnt.",
     tablut_rules_intro: "Eine kurze Übersicht darüber, wie PaperGames Tablut spielt, das 9x9-Mitglied der Tafl-Familie – nützlich, wenn man aus der Übung ist oder es gerade lernt.",
     tablut_rules_basics_title: "Die Grundidee",
     tablut_term_setup: "Der Aufbau",

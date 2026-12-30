@@ -78,6 +78,31 @@
       <h1 data-i18n="romme_rules_title">Rummy (Rommé) Rules</h1>
       <p class="game-lead" data-i18n="home_romme_desc">The German rummy with two packs and six jokers: lay out sets and runs, add to any meld on the table, and get rid of all your cards. 2 to 4 players, vs. the computer or on one device.</p>
       <p data-i18n="romme_rules_intro">A quick reference for how PaperGames plays Rommé, the German rummy with two packs of cards and jokers.</p>
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="romme_sum_goal">Get rid of all your cards. What you still hold when a round ends counts as penalty points; fewest points wins.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="romme_sum_step1">Draw one card: from the face-down stock or the top discarded card.</li>
+          <li data-i18n="romme_sum_step2">If you can, lay out groups of at least three cards: a set (same rank, different suits) or a run (one suit in order).</li>
+          <li data-i18n="romme_sum_step3">Discard one card. Then the next player moves.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="romme-melds"></div>
+          <figcaption data-i18n="romme_pic_melds">A set and a run are fine. The same suit twice is not a set.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="romme-first"></div>
+          <figcaption data-i18n="romme_pic_first">The first time, your groups must be worth at least 40 points together. Picture cards count 10, others their number.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="romme_sum_end">The round ends as soon as someone has no cards left.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="romme-all"></div>
+          <figcaption data-i18n="romme_pic_all">Above: your hand. Below: the groups on the table and your last card on the discard pile. Laying out your whole hand in one turn scores the round double.</figcaption>
+        </figure>
+      </section>
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="romme_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt data-i18n="romme_term_cards">The cards</dt>
@@ -141,6 +166,9 @@
 </div>
 <script src="error-banner.js"></script>
 <script src="i18n.js"></script>
+<script src="howto.js"></script>
+<script src="card-faces.js"></script>
+<script src="rule-pictures.js"></script>
 <script src="font-size-toggle.js"></script>
 <script src="high-contrast.js"></script>
 <script src="ai-pacing.js"></script>

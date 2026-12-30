@@ -3,6 +3,14 @@
 
 Object.assign(STRINGS.de, {
     skyscrapers_rules_title: "Skyscrapers-Regeln",
+    skyscrapers_sum_goal: "Fülle jedes Feld mit einer Zahl. Jede Zahl ist ein Haus mit so vielen Stockwerken. In jeder Zeile und Spalte kommt jede Höhe genau einmal vor.",
+    skyscrapers_sum_step1: "Tippe ein Feld an.",
+    skyscrapers_sum_step2: "Tippe unter dem Brett eine Zahl an.",
+    skyscrapers_sum_step3: "Prüfe die Zahlen am Rand: So viele Häuser sieht man von dort aus. Ein höheres Haus verdeckt die niedrigeren dahinter.",
+    skyscrapers_pic_view: "Von links sieht man nur zwei Häuser: die 3 und die 4. Die 1 und die 2 sind verdeckt.",
+    skyscrapers_pic_step: "Zwei sichere Anfänge: Neben einer 1 steht gleich das höchste Haus. Neben einer 4 steigen die Häuser 1, 2, 3, 4.",
+    skyscrapers_sum_end: "Das Rätsel ist gelöst, wenn jedes Feld gefüllt ist, keine Höhe in einer Zeile oder Spalte doppelt steht und alle Randzahlen stimmen.",
+    skyscrapers_pic_solved: "Ein gelöstes Rätsel.",
     skyscrapers_rules_intro: "Eine kurze Übersicht, wie PaperGames Skyscrapers spielt - nützlich, wenn du aus der Übung bist oder es gerade lernst.",
     skyscrapers_rules_basics_title: "Die Grundidee",
     skyscrapers_term_board: "Das Gitter",

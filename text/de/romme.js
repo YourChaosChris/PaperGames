@@ -3,6 +3,14 @@
 
 Object.assign(STRINGS.de, {
     romme_rules_title: "Regeln für Rommé",
+    romme_sum_goal: "Werde alle deine Karten los. Was am Ende einer Runde noch auf deiner Hand ist, zählt als Strafpunkte. Wer am wenigsten hat, gewinnt.",
+    romme_sum_step1: "Zieh eine Karte: vom verdeckten Stapel oder die oberste abgelegte Karte.",
+    romme_sum_step2: "Wenn du kannst, leg Gruppen aus mindestens drei Karten aus: einen Satz (gleicher Wert, verschiedene Farben) oder eine Folge (eine Farbe der Reihe nach).",
+    romme_sum_step3: "Leg eine Karte ab. Dann ist der Nächste dran.",
+    romme_pic_melds: "Satz und Folge gelten. Zweimal dieselbe Farbe ist kein Satz.",
+    romme_pic_first: "Beim ersten Auslegen müssen deine Gruppen zusammen mindestens 40 Punkte wert sein. Bildkarten zählen 10, die anderen ihre Zahl.",
+    romme_sum_end: "Die Runde endet, sobald jemand keine Karte mehr hat.",
+    romme_pic_all: "Oben: deine Hand. Darunter: die Gruppen auf dem Tisch und deine letzte Karte auf dem Ablagestapel. Wer die ganze Hand in einem Zug auslegt, bekommt die Runde doppelt gezählt.",
     romme_rules_intro: "Eine kurze Übersicht, wie PaperGames Rommé spielt, das deutsche Rommé mit zwei Blatt und Jokern.",
     romme_rules_basics_title: "Die Grundidee",
     romme_term_cards: "Die Karten",

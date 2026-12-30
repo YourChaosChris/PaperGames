@@ -3,6 +3,14 @@
 
 Object.assign(STRINGS.en, {
     skyscrapers_rules_title: "Skyscrapers Rules",
+    skyscrapers_sum_goal: "Fill every square with a number. Each number is a house with that many floors. Every row and column has each height exactly once.",
+    skyscrapers_sum_step1: "Tap a square.",
+    skyscrapers_sum_step2: "Tap a number below the board.",
+    skyscrapers_sum_step3: "Check the numbers at the edge: they say how many houses you see from there. A taller house hides lower ones behind it.",
+    skyscrapers_pic_view: "Seen from the left you see only two houses: the 3 and the 4. The 1 and the 2 are hidden.",
+    skyscrapers_pic_step: "Two safe starts: next to a 1 stands the tallest house. Next to a 4 the houses rise 1, 2, 3, 4.",
+    skyscrapers_sum_end: "The puzzle is solved when every square is filled, no height repeats in a row or column, and all edge numbers fit.",
+    skyscrapers_pic_solved: "A solved puzzle.",
     skyscrapers_rules_intro: "A quick reference for how PaperGames plays Skyscrapers - useful if you're rusty, or learning.",
     skyscrapers_rules_basics_title: "The basic idea",
     skyscrapers_term_board: "The grid",
