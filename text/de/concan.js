@@ -24,6 +24,13 @@ Object.assign(STRINGS.de, {
     concan_history_origins_p2: "Woher das Spiel selbst stammt, ist nicht sicher. Manche Historiker verweisen auf ältere asiatische Kartenspiele, andere auf spanische; klar ist, dass die Idee, Figuren zu bilden und auszulegen, von Spielen wie Concan in die vielen heutigen Rommé-Spiele gewandert ist.",
     concan_history_names_title: "Der Name und die Regeln",
     concan_history_names_p1: "Der Name wird oft mit der spanischen Wendung „con quién“ („mit wem?“) in Verbindung gebracht, aber diese Erklärung ist nicht belegt. In englischen Quellen wird das Spiel auch Conquian oder Coon Can geschrieben.",
-    concan_history_names_p2: "Weil das Spiel durchs Spielen und nicht durch Regelbücher weitergegeben wurde, gibt es mehrere Fassungen. PaperGames hält sich an eine einfache, gut spielbare und erklärt sie auf der Regelseite."
+    concan_history_names_p2: "Weil das Spiel durchs Spielen und nicht durch Regelbücher weitergegeben wurde, gibt es mehrere Fassungen. PaperGames hält sich an eine einfache, gut spielbare und erklärt sie auf der Regelseite.",
+    concan_sum_goal: "Lege als Erster elf Karten aus.",
+    concan_sum_step1: "Nimm die oberste Ablagekarte nur, wenn du sie sofort auslegen kannst, sonst ziehe.",
+    concan_sum_step2: "Lege Sätze oder Folgen aus oder lege an deine eigenen an.",
+    concan_sum_step3: "Wirf eine Karte ab.",
+    concan_pic_melds: "8, 9 und 10 fehlen: Auf die 7 folgt der Bube. Das Ass zählt nur unten.",
+    concan_pic_take: "Kannst du eine abgeworfene Karte brauchen, musst du sie nehmen.",
+    concan_sum_end: "Wer zuerst elf Karten auf dem Tisch hat, gewinnt sofort.",
 });
 I18n.markTextLoaded("de");

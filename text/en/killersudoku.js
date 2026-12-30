@@ -25,6 +25,13 @@ Object.assign(STRINGS.en, {
     killersudoku_history_origins_p2: "The name is descriptive, not a brand: 'killer' simply promised a harder challenge than an ordinary Sudoku, since there are few or no digits to start from.",
     killersudoku_history_names_title: "How the Puzzles Here Are Made",
     killersudoku_history_names_p1: "Every Killer Sudoku here starts as a freshly generated, completely solved Sudoku grid, which is then cut into connected cages without a repeated digit in any cage.",
-    killersudoku_history_names_p2: "A built-in solver then checks whether the cage sums allow only one solution. If not, a digit where two possible solutions differ is revealed as a given, and the check repeats until exactly one solution remains."
+    killersudoku_history_names_p2: "A built-in solver then checks whether the cage sums allow only one solution. If not, a digit where two possible solutions differ is revealed as a given, and the check repeats until exactly one solution remains.",
+    killersudoku_sum_goal: "Fill the grid like a Sudoku so that every cage has its sum.",
+    killersudoku_sum_step1: "Tap a cell, then a digit below the board.",
+    killersudoku_sum_step2: "1 to 9 once in every row, column and box.",
+    killersudoku_sum_step3: "No digit twice inside a dashed cage.",
+    killersudoku_pic_cage: "Sum 4 in two cells: only 3 and 1, because 2 and 2 is not allowed.",
+    killersudoku_sum_end: "Solved when all cells are filled and every rule holds.",
+    killersudoku_pic_solved: "One finished box: each of 1 to 9 once.",
 });
 I18n.markTextLoaded("en");

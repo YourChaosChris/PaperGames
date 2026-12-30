@@ -30,5 +30,12 @@ Object.assign(STRINGS.es, {
     cd_history_today_p1: "Desde muy pronto hubo mazos de inicio listos para jugar sin coleccionar. Desde la década de 2010, este tipo de juegos se juega a menudo en pantalla, donde el ordenador lleva la cuenta del poder, la vida y el daño.",
     cd_history_here_title: "El duelo de cartas en PaperGames",
     cd_history_here_p1: "El duelo de cartas mantiene la idea básica –dos magos, criaturas y hechizos que cuestan poder–, pero tiene reglas propias para el poder, la mano y el mazo, además de cuatro mazos fijos con sus propias figuras, nombres y términos. No hay que comprar ni coleccionar nada. Los mazos se ajustaron en miles de partidas del ordenador para que cada uno gane aproximadamente la mitad de sus partidas contra cada otro mazo.",
+  cardduel_sum_goal: "Reduce la vida del otro mago a 0.",
+  cardduel_sum_step1: "Roba una carta. Ganas 3 de poder más cada turno.",
+  cardduel_sum_step2: "Juega cartas: cada una cuesta el poder mostrado en su círculo.",
+  cardduel_sum_step3: "Ataca con tus criaturas y luego termina tu turno.",
+  cardduel_pic_card: "Cuesta 2 de poder. Ataque 2, vida 3.",
+  cardduel_pic_fight: "Ambos golpean a la vez: cada uno pierde tanta vida como el ataque del otro.",
+  cardduel_sum_end: "El mago solo puede ser atacado por criaturas cuando ese lado no tiene ninguna criatura. Los hechizos siempre llegan al mago."
 });
 I18n.markTextLoaded("es");

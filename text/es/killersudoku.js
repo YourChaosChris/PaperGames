@@ -25,6 +25,13 @@ Object.assign(STRINGS.es, {
     killersudoku_history_origins_p2: "El nombre es descriptivo, no una marca: «killer» simplemente prometía un reto más duro que un Sudoku corriente, ya que hay pocas cifras, o ninguna, para empezar.",
     killersudoku_history_names_title: "Cómo se crean aquí los puzles",
     killersudoku_history_names_p1: "Cada Sudoku Killer empieza como una cuadrícula de Sudoku recién generada y completamente resuelta, que luego se divide en jaulas contiguas sin cifras repetidas en ninguna jaula.",
-    killersudoku_history_names_p2: "Después, un solucionador integrado comprueba si las sumas de las jaulas solo permiten una solución. Si no, se revela como pista una cifra en la que dos soluciones posibles difieren, y la comprobación se repite hasta que queda exactamente una solución."
+    killersudoku_history_names_p2: "Después, un solucionador integrado comprueba si las sumas de las jaulas solo permiten una solución. Si no, se revela como pista una cifra en la que dos soluciones posibles difieren, y la comprobación se repite hasta que queda exactamente una solución.",
+  killersudoku_sum_goal: "Rellena la cuadrícula como un Sudoku para que cada jaula tenga su suma.",
+  killersudoku_sum_step1: "Toca una celda y luego una cifra bajo el tablero.",
+  killersudoku_sum_step2: "1 a 9 una vez en cada fila, columna y caja.",
+  killersudoku_sum_step3: "Ninguna cifra dos veces dentro de una jaula de línea punteada.",
+  killersudoku_pic_cage: "Suma 4 en dos celdas: solo 3 y 1, porque 2 y 2 no está permitido.",
+  killersudoku_sum_end: "Resuelto cuando todas las celdas están llenas y cada regla se cumple.",
+  killersudoku_pic_solved: "Una caja terminada: cada uno de 1 a 9 una vez."
 });
 I18n.markTextLoaded("es");

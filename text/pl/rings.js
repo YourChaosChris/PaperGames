@@ -23,6 +23,12 @@ Object.assign(STRINGS.pl, {
     rg_history_disk_title: "Tarcza szyfrująca Albertiego",
     rg_history_disk_p1: "W 1467 roku włoski uczony Leon Battista Alberti opisał w traktacie o szyfrach tarczę z dwóch pierścieni połączonych sworzniem: stały pierścień zewnętrzny z literami i obrotowy pierścień wewnętrzny z innymi znakami. Obracając pierścień wewnętrzny, przypisywało się każdej literze inny znak. Uważa się ją za pierwszy przykład szyfru z wieloma alfabetami.",
     rg_history_game_title: "Pierścienie jako łamigłówka",
-    rg_history_game_p1: "Łamigłówki, w których obraca się pierścienie lub tarcze z obrazkami, aż wszystko do siebie pasuje, istnieją dziś w wielu postaciach, jako zabawki i w książkach z zagadkami. Wersja tutaj - z najwyżej pięcioma pierścieniami i, na poziomie trudnym, pierścieniami obracającymi sąsiada - powstała dla PaperGames. Komputer sprawdza każdą łamigłówkę i liczy najmniejszą liczbę ruchów."
+    rg_history_game_p1: "Łamigłówki, w których obraca się pierścienie lub tarcze z obrazkami, aż wszystko do siebie pasuje, istnieją dziś w wielu postaciach, jako zabawki i w książkach z zagadkami. Wersja tutaj - z najwyżej pięcioma pierścieniami i, na poziomie trudnym, pierścieniami obracającymi sąsiada - powstała dla PaperGames. Komputer sprawdza każdą łamigłówkę i liczy najmniejszą liczbę ruchów.",
+  rings_sum_goal: "Obracaj pierścienie, aż każdy promień pokaże jeden kształt.",
+  rings_sum_step1: "Każdy pierścień ma dwa przyciski: jedno pole w lewo lub w prawo.",
+  rings_sum_step2: "Promień to jeden wycinek między dwoma liniami przerywanymi.",
+  rings_sum_step3: "Na poziomie trudnym pierścień obraca także kolejny na zewnątrz.",
+  rings_sum_end: "Rozwiązane, gdy każdy promień pokazuje ten sam kształt na każdym pierścieniu.",
+  rings_pic_turn: "Jeden obrót zewnętrznego pierścienia w prawo to rozwiązuje."
 });
 I18n.markTextLoaded("pl");

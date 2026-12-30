@@ -25,6 +25,13 @@ Object.assign(STRINGS.es, {
     linienwaechter_history_origins_p2: "Una dama se mueve a lo largo de filas, columnas y diagonales, exactamente las líneas que vigila un guardia aquí. Los guardias de este puzle nunca se mueven; solo hay que colocarlos.",
     linienwaechter_history_names_title: "Áreas",
     linienwaechter_history_names_p1: "Guardias de línea añade áreas al antiguo puzle: de las muchas formas de colocar los guardias, solo una coloca un guardia en cada área. Las áreas te indican por dónde empezar.",
-    linienwaechter_history_names_p2: "Cada puzle aquí se crea desde cero en tu dispositivo: se elige una colocación válida, se expanden áreas a su alrededor y el puzle solo se conserva si un solucionador integrado encuentra exactamente una solución."
+    linienwaechter_history_names_p2: "Cada puzle aquí se crea desde cero en tu dispositivo: se elige una colocación válida, se expanden áreas a su alrededor y el puzle solo se conserva si un solucionador integrado encuentra exactamente una solución.",
+  linienwaechter_sum_goal: "Pon exactamente un guardián en cada zona.",
+  linienwaechter_sum_step1: "Toca una celda para poner un guardián, toca otra vez para quitarlo.",
+  linienwaechter_sum_step2: "Un guardián vigila su fila, columna y ambas diagonales.",
+  linienwaechter_sum_step3: "Ningún guardián debe estar en una línea vigilada.",
+  linienwaechter_pic_watch: "Las cruces muestran cada celda que este guardián vigila.",
+  linienwaechter_sum_end: "Resuelto cuando cada zona tiene un guardián y ninguno se ve entre sí.",
+  linienwaechter_pic_solved: "Un tablero resuelto: un guardián por zona."
 });
 I18n.markTextLoaded("es");

@@ -36,5 +36,13 @@ Object.assign(STRINGS.nl, {
     backgammon_rules_mahbousa: "De start is identiek: 15 schijven opgestapeld op het verste punt. Een enkele schijf van de tegenstander wordt niet geslagen maar vastgezet: je plaatst een van jouw schijven erbovenop. De vastgezette schijf (zichtbaar onder die van jou) kan niet bewegen totdat jouw laatste schijf dat punt heeft verlaten, en niemand anders mag er landen. Je mag pas beginnen met uitspelen wanneer al je 15 schijven, ook een vastgezette, in je thuisvak staan. Een ronde levert 1 punt op, of 2 als de verliezer geen enkele schijf heeft uitgespeeld; drie punten winnen de set. Als niemand meer kan zetten, eindigt de ronde en wint degene met de meeste uitgespeelde schijven.",
     backgammon_term_tawla31: "Tawla 31",
     backgammon_term_mahbousa: "Mahbousa",
+  backgammon_sum_goal: "Wees de eerste die al je stenen van het bord haalt.",
+  backgammon_sum_step1: "Gooi twee dobbelstenen. Elke dobbelsteen is één zet; een dubbel telt vier keer.",
+  backgammon_sum_step2: "Beweeg naar je thuisveld. Een punt met twee vijandelijke stenen is gesloten.",
+  backgammon_sum_step3: "Een enkele vijandelijke steen kan worden geslagen. Die moet opnieuw beginnen.",
+  backgammon_pic_move: "Met 3 en 2 gaat één steen van 8 naar 5 naar 3.",
+  backgammon_pic_hit: "Punt 5 is gesloten. Met een 2 sla je de enkele steen op 4.",
+  backgammon_sum_end: "Als al je stenen thuis zijn, haal je ze van het bord. Wie het eerst klaar is, wint.",
+  backgammon_pic_off: "Alle stenen zijn thuis: een 6 haalt er een van punt 6."
 });
 I18n.markTextLoaded("nl");

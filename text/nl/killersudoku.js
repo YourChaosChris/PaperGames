@@ -25,6 +25,13 @@ Object.assign(STRINGS.nl, {
     killersudoku_history_origins_p2: "De naam is beschrijvend, geen merk: 'killer' beloofde gewoon een zwaardere uitdaging dan een gewone Sudoku, omdat er weinig of geen cijfers zijn om mee te beginnen.",
     killersudoku_history_names_title: "Hoe de puzzels hier ontstaan",
     killersudoku_history_names_p1: "Elke Killer Sudoku begint als een vers gemaakt, volledig opgelost Sudoku-rooster, dat daarna in aaneengesloten kooien wordt verdeeld zonder herhaald cijfer in een kooi.",
-    killersudoku_history_names_p2: "Een ingebouwde oplosser controleert daarna of de kooisommen maar één oplossing toelaten. Zo niet, dan wordt een cijfer waarin twee mogelijke oplossingen verschillen als gegeven onthuld, en de controle herhaalt zich tot er precies één oplossing over is."
+    killersudoku_history_names_p2: "Een ingebouwde oplosser controleert daarna of de kooisommen maar één oplossing toelaten. Zo niet, dan wordt een cijfer waarin twee mogelijke oplossingen verschillen als gegeven onthuld, en de controle herhaalt zich tot er precies één oplossing over is.",
+  killersudoku_sum_goal: "Vul het rooster in als een Sudoku zodat elke kooi zijn som heeft.",
+  killersudoku_sum_step1: "Tik op een vak, daarna op een cijfer onder het bord.",
+  killersudoku_sum_step2: "1 tot 9 één keer in elke rij, kolom en vak.",
+  killersudoku_sum_step3: "Geen cijfer twee keer in een gestippelde kooi.",
+  killersudoku_pic_cage: "Som 4 in twee vakken: alleen 3 en 1, want 2 en 2 is niet toegestaan.",
+  killersudoku_sum_end: "Opgelost wanneer alle vakken zijn gevuld en elke regel geldt.",
+  killersudoku_pic_solved: "Eén voltooid vak: elk van 1 tot 9 één keer."
 });
 I18n.markTextLoaded("nl");

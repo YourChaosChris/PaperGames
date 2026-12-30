@@ -29,6 +29,13 @@ Object.assign(STRINGS.de, {
     cd_history_today_title: "Fertige Decks und Bildschirme",
     cd_history_today_p1: "Schon früh gab es fertige Einsteigerdecks, mit denen man ohne Sammeln sofort spielen kann. Seit den 2010er-Jahren werden Spiele dieser Art oft am Bildschirm gespielt, wo der Computer Kraft, Leben und Schaden mitzählt.",
     cd_history_here_title: "Das Kartenduell bei PaperGames",
-    cd_history_here_p1: "Das Kartenduell übernimmt die Grundidee – zwei Magier, Wesen und Zauber, die Kraft kosten –, hat aber eigene Regeln für Kraft, Hand und Stapel und vier feste Decks mit eigenen Figuren, Namen und Begriffen. Nichts muss gekauft oder gesammelt werden. Die Decks wurden in Tausenden Computerpartien so abgestimmt, dass jedes gegen jedes andere etwa die Hälfte seiner Partien gewinnt."
+    cd_history_here_p1: "Das Kartenduell übernimmt die Grundidee – zwei Magier, Wesen und Zauber, die Kraft kosten –, hat aber eigene Regeln für Kraft, Hand und Stapel und vier feste Decks mit eigenen Figuren, Namen und Begriffen. Nichts muss gekauft oder gesammelt werden. Die Decks wurden in Tausenden Computerpartien so abgestimmt, dass jedes gegen jedes andere etwa die Hälfte seiner Partien gewinnt.",
+    cardduel_sum_goal: "Bringe das Leben des anderen Magiers auf 0.",
+    cardduel_sum_step1: "Ziehe eine Karte. In jedem Zug bekommst du 3 Kraft dazu.",
+    cardduel_sum_step2: "Spiele Karten aus: Jede kostet die Kraft, die in ihrem Kreis steht.",
+    cardduel_sum_step3: "Greife mit deinen Wesen an, dann beende den Zug.",
+    cardduel_pic_card: "Kostet 2 Kraft. Angriff 2, Leben 3.",
+    cardduel_pic_fight: "Beide schlagen gleichzeitig: Jedes verliert so viel Leben, wie das andere Angriff hat.",
+    cardduel_sum_end: "Wesen können den Magier erst angreifen, wenn seine Seite kein Wesen mehr hat. Zauber treffen ihn immer.",
 });
 I18n.markTextLoaded("de");

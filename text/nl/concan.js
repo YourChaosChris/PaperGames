@@ -24,6 +24,13 @@ Object.assign(STRINGS.nl, {
     concan_history_origins_p2: "Waar het spel zelf vandaan komt, is niet zeker. Sommige historici kijken naar oudere Aziatische kaartspellen, anderen naar Spaanse; duidelijk is wel dat het idee van combinaties vormen en uitleggen zich van spellen als Concan verspreidde naar de vele rummyspellen van nu.",
     concan_history_names_title: "De naam en de regels",
     concan_history_names_p1: "De naam wordt vaak in verband gebracht met de Spaanse uitdrukking 'con quién' ('met wie?'), maar die verklaring is niet bewezen. In Engelse bronnen wordt het spel ook Conquian of Coon Can genoemd.",
-    concan_history_names_p2: "Omdat het spel werd doorgegeven door te spelen en niet via regelboeken, bestaan er verschillende versies. PaperGames houdt het bij een eenvoudige, speelbare versie en legt die uit op de regelpagina."
+    concan_history_names_p2: "Omdat het spel werd doorgegeven door te spelen en niet via regelboeken, bestaan er verschillende versies. PaperGames houdt het bij een eenvoudige, speelbare versie en legt die uit op de regelpagina.",
+  concan_sum_goal: "Wees de eerste die elf kaarten neerlegt.",
+  concan_sum_step1: "Neem de bovenste afleg alleen als je hem direct kunt spelen, anders trek je.",
+  concan_sum_step2: "Leg sets of reeksen neer, of voeg toe aan je eigen combinaties.",
+  concan_sum_step3: "Leg één kaart af.",
+  concan_pic_melds: "Er zijn geen 8, 9 of 10: de boer volgt op de 7. De aas is alleen laag.",
+  concan_pic_take: "Als je een afgelegde kaart kunt gebruiken, moet je die nemen.",
+  concan_sum_end: "Degene die als eerste elf kaarten op tafel heeft, wint meteen."
 });
 I18n.markTextLoaded("nl");

@@ -21,6 +21,14 @@ Object.assign(STRINGS.fr, {
     poch_history_origins_title: "Un très vieux jeu",
     poch_history_origins_p1: "La Poque a au moins cinq cents ans et apparaît pour la première fois au XVe siècle. On y jouait en Allemagne sous le nom de Pochen ou Pochspiel et en France sous celui de La Poque, avec un plateau spécial qui contient les jetons. La Poque compte parmi les ancêtres du poker, et des jeux de plateau semblables se jouent encore dans de nombreux pays.",
     poch_history_here_title: "La Poque ici",
-    poch_history_here_p1: "PaperGames fait de la Poque un jeu pour une personne contre un à trois ordinateurs. Il a son propre plateau de neuf cases et ses propres formulations, se joue en six donnes sans argent, et les ordinateurs attendent entre leurs coups."
+    poch_history_here_p1: "PaperGames fait de la Poque un jeu pour une personne contre un à trois ordinateurs. Il a son propre plateau de neuf cases et ses propres formulations, se joue en six donnes sans argent, et les ordinateurs attendent entre leurs coups.",
+  poch_sum_goal: "Avoir le plus de jetons après six mains.",
+  poch_sum_step1: "Étape 1 : les hautes cartes de la couleur payante prennent leur mise.",
+  poch_sum_step2: "Étape 2 : avec des cartes égales, tu mises, suis ou passes.",
+  poch_sum_step3: "Étape 3 : joue les cartes dans une suite de la même couleur.",
+  poch_pic_pay: "Les cœurs paient : le roi et la reine prennent leurs mises et le mariage.",
+  poch_pic_sets: "Quatre battent trois, trois battent une paire.",
+  poch_pic_run: "Après le 7 vient le 8, puis le 9, jusqu'à l'as.",
+  poch_sum_end: "Celui qui se débarrasse de toutes ses cartes en premier gagne le pot."
 });
 I18n.markTextLoaded("fr");

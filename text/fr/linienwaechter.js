@@ -25,6 +25,13 @@ Object.assign(STRINGS.fr, {
     linienwaechter_history_origins_p2: "Une dame se déplace le long des lignes, colonnes et diagonales – exactement les lignes qu'un gardien surveille ici. Les gardiens de ce puzzle ne bougent jamais ; ils doivent seulement être placés.",
     linienwaechter_history_names_title: "Zones",
     linienwaechter_history_names_p1: "Gardes de lignes ajoute des zones au vieux puzzle : parmi les nombreuses façons de placer les gardiens, une seule met un gardien dans chaque zone. Les zones t'indiquent où commencer.",
-    linienwaechter_history_names_p2: "Chaque puzzle est créé à neuf sur ton appareil : un placement valide est choisi, des zones grandissent autour, et le puzzle n'est conservé que si un solveur intégré trouve exactement une solution."
+    linienwaechter_history_names_p2: "Chaque puzzle est créé à neuf sur ton appareil : un placement valide est choisi, des zones grandissent autour, et le puzzle n'est conservé que si un solveur intégré trouve exactement une solution.",
+  linienwaechter_sum_goal: "Mets exactement un garde dans chaque zone.",
+  linienwaechter_sum_step1: "Touche une case pour placer un garde, touche encore pour le retirer.",
+  linienwaechter_sum_step2: "Un garde surveille sa ligne, sa colonne et les deux diagonales.",
+  linienwaechter_sum_step3: "Aucun garde ne doit se tenir sur une ligne surveillée.",
+  linienwaechter_pic_watch: "Les croix montrent chaque case que ce garde surveille.",
+  linienwaechter_sum_end: "Résolu quand chaque zone a un garde et qu'aucun n'en voit un autre.",
+  linienwaechter_pic_solved: "Un plateau résolu : un garde par zone."
 });
 I18n.markTextLoaded("fr");

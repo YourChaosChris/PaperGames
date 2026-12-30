@@ -45,6 +45,14 @@ Object.assign(STRINGS.de, {
     xiangqi_history_evolution_p2: "Die Kanone ist Xiangqis einzige wirklich eigenständige Figur, ohne Entsprechung im Schach oder dessen anderen Nachfahren – passenderweise, denn sie wurde eigens hinzugefügt, um die Einführung früher Schwarzpulverwaffen in die chinesische Kriegsführung widerzuspiegeln, Jahrhunderte nachdem die anderen Figuren ihre Rollen bereits gefunden hatten.",
     xiangqi_history_modern_title: "Hunderte Millionen Spieler",
     xiangqi_history_modern_p1: "Xiangqi zählt bis heute zu den weltweit meistgespielten Brettspielen, besonders in China, Vietnam und chinesischen Gemeinschaften rund um den Globus, mit professionellen Ligen, im Fernsehen übertragenen Turnieren und Sponsoring, nicht unähnlich dem Schach im Westen.",
-    xiangqi_history_modern_p2: "Wie beim internationalen Schach haben Computer das Spitzenspiel verändert: Starke Xiangqi-Engines analysieren das Spiel heute auf einem Niveau weit über jedem Menschen, und Xiangqi ist – neben Schach, Go und Shogi – zu einem Standard-Testfeld für allgemeine spielende KI geworden."
+    xiangqi_history_modern_p2: "Wie beim internationalen Schach haben Computer das Spitzenspiel verändert: Starke Xiangqi-Engines analysieren das Spiel heute auf einem Niveau weit über jedem Menschen, und Xiangqi ist – neben Schach, Go und Shogi – zu einem Standard-Testfeld für allgemeine spielende KI geworden.",
+    xiangqi_sum_goal: "Setze den gegnerischen General matt.",
+    xiangqi_sum_step1: "Tippe deine Figur an, dann einen markierten Punkt. Rot beginnt.",
+    xiangqi_sum_step2: "Das Pferd geht einen Schritt gerade, dann einen schräg. Eine Figur direkt daneben versperrt diesen Weg.",
+    xiangqi_sum_step3: "Die Kanone zieht wie ein Wagen, schlägt aber nur, indem sie über genau eine Figur springt.",
+    xiangqi_pic_horse: "Die Punkte zeigen, wohin das Pferd darf. Die Figur rechts daneben versperrt zwei Punkte.",
+    xiangqi_pic_cannon: "Die Kanone kann über den Soldaten springen und den Wagen dahinter schlagen.",
+    xiangqi_sum_end: "Du gewinnst durch Matt oder wenn dein Gegner keinen Zug mehr hat.",
+    xiangqi_pic_generals: "Die beiden Generäle dürfen sich nie ansehen. Die Figur dazwischen darf die Linie nicht verlassen.",
 });
 I18n.markTextLoaded("de");

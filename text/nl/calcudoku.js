@@ -25,6 +25,13 @@ Object.assign(STRINGS.nl, {
     calcudoku_history_origins_p2: "Onder het rekenwerk ligt het Latijnse vierkant - een rooster waarin elk teken precies één keer per rij en kolom voorkomt - dat wiskundigen als Leonhard Euler in de 18e eeuw bestudeerden en dat ook de kern van Sudoku vormt.",
     calcudoku_history_names_title: "Veel namen, één puzzel",
     calcudoku_history_names_p1: "Hetzelfde soort puzzel verschijnt commercieel ook onder de naam KenKen. KenKen is een geregistreerd handelsmerk van Nextoy LLC. PaperGames heeft geen enkele band met Nextoy LLC en gebruikt in plaats daarvan de algemene naam Calcudoku.",
-    calcudoku_history_names_p2: "Elke Calcudoku wordt vers op je apparaat gemaakt: een willekeurig Latijns vierkant wordt in kooien verdeeld, elke kooi krijgt een bewerking met een geheel getal als uitkomst, en een ingebouwde oplosser houdt alleen verdelingen met precies één oplossing over."
+    calcudoku_history_names_p2: "Elke Calcudoku wordt vers op je apparaat gemaakt: een willekeurig Latijns vierkant wordt in kooien verdeeld, elke kooi krijgt een bewerking met een geheel getal als uitkomst, en een ingebouwde oplosser houdt alleen verdelingen met precies één oplossing over.",
+  calcudoku_sum_goal: "Elk cijfer één keer in elke rij en kolom, en elke kooi geeft zijn doel.",
+  calcudoku_sum_step1: "Tik op een vak, daarna op een cijfer onder het bord.",
+  calcudoku_sum_step2: "Het kleine label geeft het doel en hoe te berekenen.",
+  calcudoku_sum_step3: "Bij min of delen neem je eerst het grotere cijfer.",
+  calcudoku_pic_cage: "3× in twee vakken: alleen 3 en 1 passen.",
+  calcudoku_sum_end: "Opgelost wanneer alle vakken zijn gevuld en elke regel geldt.",
+  calcudoku_pic_solved: "Een opgeloste puzzel."
 });
 I18n.markTextLoaded("nl");

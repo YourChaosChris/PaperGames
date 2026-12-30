@@ -42,6 +42,14 @@ Object.assign(STRINGS.nl, {
     pk_history_holdem_title: "Texas Hold'em",
     pk_history_holdem_p1: "Het parlement van Texas erkent Robstown in Texas officieel als geboorteplaats van Texas Hold'em en dateert het spel in het begin van de 20e eeuw. In 1963 bracht Corky McCorquodale het spel naar Las Vegas. In 1970 hielden Benny Binion en zijn zoon Jack een bijeenkomst van spelers onder de naam World Series of Poker. In de jaren 2000 werd het spel veel populairder, onder meer door televisiecamera's die de eigen kaarten van de spelers lieten zien.",
     pk_history_modern_title: "Poker bij PaperGames",
-    pk_history_modern_p1: "PaperGames speelt Limit Hold'em: inzetten en verhogen zijn vóór de flop en op de flop zo groot als de grote blind, en het dubbele op de turn en de river – zo hoeft er nooit een bedrag te worden ingetypt. De fiches zijn alleen punten in het spel. De computers zien jouw kaarten nooit; ze beoordelen hun eigen handen alleen op wat ze kunnen zien."
+    pk_history_modern_p1: "PaperGames speelt Limit Hold'em: inzetten en verhogen zijn vóór de flop en op de flop zo groot als de grote blind, en het dubbele op de turn en de river – zo hoeft er nooit een bedrag te worden ingetypt. De fiches zijn alleen punten in het spel. De computers zien jouw kaarten nooit; ze beoordelen hun eigen handen alleen op wat ze kunnen zien.",
+  poker_sum_goal: "Win de fiches: met de beste hand of omdat de anderen opgeven.",
+  poker_sum_step1: "Elke speler krijgt twee kaarten die alleen hij ziet.",
+  poker_sum_step2: "Om beurten: checken, callen, raisen of folden.",
+  poker_sum_step3: "Tot vijf kaarten worden in het midden gelegd. Ze tellen voor iedereen.",
+  poker_pic_table: "Boven: de kaarten in het midden. Onder: jouw twee kaarten.",
+  poker_sum_end: "Bij de showdown winnen de beste vijf kaarten van de zeven.",
+  poker_pic_high: "Sterkste eerst: 1 royal flush, 2 carré, 3 full house, 4 flush.",
+  poker_pic_low: "5 straat, 6 drie gelijke, 7 twee paren, 8 één paar, 9 hoge kaart."
 });
 I18n.markTextLoaded("nl");

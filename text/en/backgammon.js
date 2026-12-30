@@ -36,5 +36,13 @@ Object.assign(STRINGS.en, {
     backgammon_rules_mahbousa: "The start is the same: 15 checkers stacked on the farthest point. A single opposing checker is not hit but pinned: you put one of your checkers on it. The pinned checker (it is shown under yours) cannot move until your last checker has left that point, and nobody else can land there. You may only start bearing off when all 15 of your checkers, a pinned one too, are in your home board. A round is worth 1 point, or 2 if the loser has not borne off a single checker; three points win the set. If neither side can move any more, the round ends and the side with more checkers borne off wins it.",
     backgammon_term_tawla31: "Tawla 31",
     backgammon_term_mahbousa: "Mahbousa",
+    backgammon_sum_goal: "Be first to take all your checkers off the board.",
+    backgammon_sum_step1: "Roll two dice. Each die is one move; a double counts four times.",
+    backgammon_sum_step2: "Move towards your home. A point with two enemy checkers is closed.",
+    backgammon_sum_step3: "A single enemy checker can be hit. It has to start again.",
+    backgammon_pic_move: "With 3 and 2 one checker moves from 8 to 5 to 3.",
+    backgammon_pic_hit: "Point 5 is closed. With a 2 you hit the single checker on 4.",
+    backgammon_sum_end: "When all your checkers are home, you take them off. Whoever is first wins.",
+    backgammon_pic_off: "All checkers are home: a 6 takes one off from point 6.",
 });
 I18n.markTextLoaded("en");

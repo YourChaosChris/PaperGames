@@ -79,6 +79,32 @@
       <p class="game-lead" data-i18n="home_poker_desc">Texas Hold'em against 1 to 3 computers: two cards of your own, five shared cards, and fixed bet steps - fold, call or raise. The best five-card hand wins. Played with chips, which are only points in the game.</p>
       <p data-i18n="pk_rules_intro">Texas Hold'em with fixed bet steps: two cards of your own, five shared cards, and the best hand of five wins. Played with chips, which are only points.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="poker_sum_goal">Win the chips: with the best hand or because the others give up.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="poker_sum_step1">Each player gets two cards that only they see.</li>
+          <li data-i18n="poker_sum_step2">In turns: check, call, raise or fold.</li>
+          <li data-i18n="poker_sum_step3">Up to five cards are laid in the middle. They count for everyone.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="poker-table"></div>
+          <figcaption data-i18n="poker_pic_table">Above: the cards in the middle. Below: your two cards.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="poker_sum_end">At the showdown the best five cards out of the seven win.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="poker-high"></div>
+          <figcaption data-i18n="poker_pic_high">Strongest first: 1 royal flush, 2 four of a kind, 3 full house, 4 flush.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="poker-low"></div>
+          <figcaption data-i18n="poker_pic_low">5 straight, 6 three of a kind, 7 two pairs, 8 one pair, 9 high card.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="pk_rules_basics_title">The rules</h2>
       <dl class="rule-list">
         <dt data-i18n="pk_term_deal">The deal</dt>
@@ -144,5 +170,8 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="card-faces.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/poker.js"></script>
 </body>
 </html>

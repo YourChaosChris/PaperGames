@@ -42,6 +42,14 @@ Object.assign(STRINGS.it, {
     pk_history_holdem_title: "Texas Hold'em",
     pk_history_holdem_p1: "Il parlamento del Texas riconosce ufficialmente Robstown, in Texas, come luogo di nascita del Texas Hold'em e lo data all'inizio del XX secolo. Nel 1963 Corky McCorquodale portò il gioco a Las Vegas. Nel 1970 Benny Binion e suo figlio Jack organizzarono un raduno di giocatori con il nome di World Series of Poker. Negli anni Duemila il gioco divenne molto più popolare, anche grazie alle telecamere televisive che mostravano le carte proprie dei giocatori.",
     pk_history_modern_title: "Il Poker su PaperGames",
-    pk_history_modern_p1: "PaperGames gioca a Limit Hold'em: puntate e rilanci valgono il buio grande prima del flop e sul flop, e il doppio sul turn e sul river, così non si deve mai digitare un importo. Le fiches sono solo punti del gioco. I computer non vedono mai le tue carte; giudicano le proprie mani solo da ciò che possono vedere."
+    pk_history_modern_p1: "PaperGames gioca a Limit Hold'em: puntate e rilanci valgono il buio grande prima del flop e sul flop, e il doppio sul turn e sul river, così non si deve mai digitare un importo. Le fiches sono solo punti del gioco. I computer non vedono mai le tue carte; giudicano le proprie mani solo da ciò che possono vedere.",
+  poker_sum_goal: "Vinci le fiches: con la mano migliore o se gli altri si arrendono.",
+  poker_sum_step1: "Ogni giocatore riceve due carte visibili solo a lui.",
+  poker_sum_step2: "A turno: controlla, chiama, rilancia o passa.",
+  poker_sum_step3: "Fino a cinque carte vengono messe in centro. Contano per tutti.",
+  poker_pic_table: "Sopra: le carte in centro. Sotto: le tue due carte.",
+  poker_sum_end: "Allo showdown vincono le migliori cinque carte su sette.",
+  poker_pic_high: "Dalla più forte: 1 scala reale, 2 poker, 3 full, 4 colore.",
+  poker_pic_low: "5 scala, 6 tris, 7 due coppie, 8 una coppia, 9 carta alta."
 });
 I18n.markTextLoaded("it");

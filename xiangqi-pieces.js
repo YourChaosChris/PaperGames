@@ -39,3 +39,4 @@ Object.keys(XQ_SYMBOL_PARTS).forEach(function (type) {
   XQ_SYMBOL_SVG.r[type] = svg;
   XQ_SYMBOL_SVG.b[type] = svg;
 });
+if (typeof module !== "undefined") module.exports = XQ_SYMBOL_SVG;

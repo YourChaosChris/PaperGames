@@ -25,6 +25,13 @@ Object.assign(STRINGS.de, {
     linienwaechter_history_origins_p2: "Eine Dame zieht entlang von Reihen, Spalten und Diagonalen – genau die Linien, die ein Wächter hier überwacht. Die Wächter dieses Rätsels bewegen sich nie; sie müssen nur gesetzt werden.",
     linienwaechter_history_names_title: "Gebiete",
     linienwaechter_history_names_p1: "Linienwächter fügt dem alten Rätsel Gebiete hinzu: Von den vielen Möglichkeiten, die Wächter zu setzen, bringt nur eine in jedes Gebiet einen Wächter. Die Gebiete zeigen dir, wo du anfangen kannst.",
-    linienwaechter_history_names_p2: "Jedes Rätsel wird hier frisch auf deinem Gerät erstellt: Eine gültige Aufstellung wird gewählt, die Gebiete wachsen darum herum, und das Rätsel wird nur behalten, wenn ein eingebauter Löser genau eine Lösung findet."
+    linienwaechter_history_names_p2: "Jedes Rätsel wird hier frisch auf deinem Gerät erstellt: Eine gültige Aufstellung wird gewählt, die Gebiete wachsen darum herum, und das Rätsel wird nur behalten, wenn ein eingebauter Löser genau eine Lösung findet.",
+    linienwaechter_sum_goal: "Setze in jedes Gebiet genau eine Wache.",
+    linienwaechter_sum_step1: "Tippe ein Feld an, um eine Wache zu setzen, noch einmal, um sie zu entfernen.",
+    linienwaechter_sum_step2: "Eine Wache überwacht ihre Zeile, Spalte und beide Schrägen.",
+    linienwaechter_sum_step3: "Keine Wache darf auf einer überwachten Linie stehen.",
+    linienwaechter_pic_watch: "Die Kreuze zeigen alle Felder, die diese Wache überwacht.",
+    linienwaechter_sum_end: "Gelöst, wenn jedes Gebiet eine Wache hat und keine eine andere sieht.",
+    linienwaechter_pic_solved: "Ein gelöstes Brett: je Gebiet eine Wache.",
 });
 I18n.markTextLoaded("de");

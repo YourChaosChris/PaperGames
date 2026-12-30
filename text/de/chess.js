@@ -41,6 +41,14 @@ Object.assign(STRINGS.de, {
     chess_history_spread_p2: "Die größte Umgestaltung erlebte das Spiel im späten 15. Jahrhundert in Spanien und Italien, als Dame und Läufer plötzlich ihre heutigen, weitreichenden Zugmöglichkeiten erhielten. Die Änderung war so drastisch, dass man vom „Schach der tollen Dame“ sprach – und genau dieses Schach wird seither weltweit gespielt.",
     chess_history_modern_title: "Die Moderne",
     chess_history_modern_p1: "Die Regeln wurden im Laufe des 19. Jahrhunderts schrittweise vereinheitlicht, und 1886 fand die erste offizielle Schachweltmeisterschaft statt. Der Weltschachbund FIDE wurde 1924 gegründet und richtet die Weltmeisterschaft seit 1948 aus.",
-    chess_history_modern_p2: "Computer veränderten das Spiel ein weiteres Mal grundlegend: 1997 besiegte IBMs Deep Blue Weltmeister Garry Kasparov, und heute spielen Engines wie Stockfish und AlphaZero weit über menschlichem Niveau – das verändert, wie selbst die Weltspitze das Spiel heute studiert."
+    chess_history_modern_p2: "Computer veränderten das Spiel ein weiteres Mal grundlegend: 1997 besiegte IBMs Deep Blue Weltmeister Garry Kasparov, und heute spielen Engines wie Stockfish und AlphaZero weit über menschlichem Niveau – das verändert, wie selbst die Weltspitze das Spiel heute studiert.",
+    chess_sum_goal: "Setze den gegnerischen König matt.",
+    chess_sum_step1: "Tippe deine Figur an, dann ein markiertes Feld. Weiß beginnt.",
+    chess_sum_step2: "Jede Figurenart zieht auf ihre Weise. Nur der Springer springt.",
+    chess_sum_step3: "Dein König darf nie im Schach stehen bleiben.",
+    chess_pic_knight: "Der Springer geht zwei Felder in eine Richtung und eines zur Seite.",
+    chess_pic_castle: "Rochade: Der König geht zwei Felder, der Turm springt neben ihn.",
+    chess_sum_end: "Der König steht im Schach und kann nicht entkommen: matt. Ohne Schach und ohne Zug ist es unentschieden.",
+    chess_pic_mate: "Der Turm zieht auf die letzte Reihe. Die eigenen Bauern versperren dem König den Weg: matt.",
 });
 I18n.markTextLoaded("de");

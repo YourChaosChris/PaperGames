@@ -27,6 +27,14 @@ Object.assign(STRINGS.nl, {
     cardtactics_history_origins_p1: "Je eigen stukken naar de overkant van het bord brengen is een oud doel in bordspellen. Halma, in 1883 of 1884 bedacht door de Amerikaanse chirurg George Howard Monks, win je door als eerste al je stukken naar het kamp in de tegenoverliggende hoek te verplaatsen.",
     cardtactics_history_origins_p2: "Bij Halma en schaken beweegt elk stuk altijd op dezelfde manier. In Kaarttactiek heeft een steen geen eigen bewegingspatroon: je open kaarten bepalen welke zetten mogelijk zijn en elke kant heeft eigen kaarten.",
     cardtactics_history_version_title: "Deze versie",
-    cardtactics_history_version_p1: "PaperGames herschreef de regels in oktober 2026: een bord van 7 rijen bij 6 kolommen, zes identieke stenen per kant, zes eigen kaarten voor elke kant (drie open, drie op een gedekte stapel) en als doel twee stenen thuis te brengen. De twaalf kaarten, hun pijlen en hun namen zijn van PaperGames zelf."
+    cardtactics_history_version_p1: "PaperGames herschreef de regels in oktober 2026: een bord van 7 rijen bij 6 kolommen, zes identieke stenen per kant, zes eigen kaarten voor elke kant (drie open, drie op een gedekte stapel) en als doel twee stenen thuis te brengen. De twaalf kaarten, hun pijlen en hun namen zijn van PaperGames zelf.",
+  cardtactics_sum_goal: "Breng twee van je stenen naar de andere kant.",
+  cardtactics_sum_step1: "Kies een van je drie open kaarten.",
+  cardtactics_sum_step2: "Tik op een van je stenen, daarna op een vakje dat de kaart toestaat.",
+  cardtactics_sum_step3: "De gebruikte kaart gaat terug naar je stapel en er wordt een nieuwe omgedraaid.",
+  cardtactics_pic_cards: "Twee kaarten: de stippen laten de vakjes zien die je steen kan bereiken.",
+  cardtactics_pic_move: "Met de tweede kaart beweegt je steen diagonaal en slaat.",
+  cardtactics_sum_end: "Een steen op de verste rij verlaat het bord en telt. Twee zo'n stenen winnen.",
+  cardtactics_pic_home: "Je steen bereikt de verste rij: één van de twee is thuis."
 });
 I18n.markTextLoaded("nl");

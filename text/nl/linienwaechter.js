@@ -25,6 +25,13 @@ Object.assign(STRINGS.nl, {
     linienwaechter_history_origins_p2: "Een dame beweegt langs rijen, kolommen en diagonalen - precies de lijnen die een wachter hier bewaakt. De wachters in deze puzzel bewegen nooit; ze hoeven alleen maar te worden geplaatst.",
     linienwaechter_history_names_title: "Gebieden",
     linienwaechter_history_names_p1: "Lijnwachters voegt gebieden toe aan de oude puzzel: van de vele manieren om de wachters te plaatsen, is er slechts één waarbij elk gebied een wachter krijgt. De gebieden vertellen je waar je moet beginnen.",
-    linienwaechter_history_names_p2: "Elke puzzel hier wordt vers op je apparaat gemaakt: er wordt een geldige plaatsing gekozen, er worden gebieden omheen gegroeid, en de puzzel wordt alleen behouden als een ingebouwde oplosser precies één oplossing vindt."
+    linienwaechter_history_names_p2: "Elke puzzel hier wordt vers op je apparaat gemaakt: er wordt een geldige plaatsing gekozen, er worden gebieden omheen gegroeid, en de puzzel wordt alleen behouden als een ingebouwde oplosser precies één oplossing vindt.",
+  linienwaechter_sum_goal: "Plaats precies één bewaker in elk gebied.",
+  linienwaechter_sum_step1: "Tik op een vakje om een bewaker te plaatsen, tik nog eens om hem te verwijderen.",
+  linienwaechter_sum_step2: "Een bewaker kijkt over zijn rij, kolom en beide diagonalen.",
+  linienwaechter_sum_step3: "Geen bewaker mag op een bewaakte lijn staan.",
+  linienwaechter_pic_watch: "De kruisen laten alle vakjes zien die deze bewaker in de gaten houdt.",
+  linienwaechter_sum_end: "Opgelost wanneer elk gebied een bewaker heeft en geen twee elkaar zien.",
+  linienwaechter_pic_solved: "Een opgeloste tafel: één bewaker per gebied."
 });
 I18n.markTextLoaded("nl");

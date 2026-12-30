@@ -25,6 +25,13 @@ Object.assign(STRINGS.it, {
     calcudoku_history_origins_p2: "Sotto l'aritmetica c'è il quadrato latino - una griglia in cui ogni simbolo compare esattamente una volta per riga e per colonna - studiato da matematici come Leonhard Euler nel XVIII secolo, e che è anche il cuore del Sudoku.",
     calcudoku_history_names_title: "Molti nomi, un solo rompicapo",
     calcudoku_history_names_p1: "Lo stesso tipo di rompicapo è pubblicato commercialmente anche con il nome KenKen. KenKen è un marchio registrato di Nextoy LLC. PaperGames non ha alcun legame con Nextoy LLC e usa invece il nome generico Calcudoku.",
-    calcudoku_history_names_p2: "Ogni Calcudoku viene creato sul tuo dispositivo: un quadrato latino casuale viene diviso in gabbie, ogni gabbia riceve un'operazione con risultato intero e un risolutore integrato tiene solo le suddivisioni con esattamente una soluzione."
+    calcudoku_history_names_p2: "Ogni Calcudoku viene creato sul tuo dispositivo: un quadrato latino casuale viene diviso in gabbie, ogni gabbia riceve un'operazione con risultato intero e un risolutore integrato tiene solo le suddivisioni con esattamente una soluzione.",
+  calcudoku_sum_goal: "Ogni cifra una volta in ogni riga e colonna, e ogni gabbia ha il suo totale.",
+  calcudoku_sum_step1: "Tocca una casella, poi una cifra sotto il tavolo.",
+  calcudoku_sum_step2: "L’etichetta piccola indica il totale e il calcolo.",
+  calcudoku_sum_step3: "Con meno o divisione, prendi prima la cifra più grande.",
+  calcudoku_pic_cage: "3× in due caselle: solo 3 e 1 vanno.",
+  calcudoku_sum_end: "Risolto quando tutte le caselle sono piene e tutte le regole valgono.",
+  calcudoku_pic_solved: "Un puzzle risolto."
 });
 I18n.markTextLoaded("it");

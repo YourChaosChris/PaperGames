@@ -204,5 +204,101 @@ for (const name of Object.keys(P.PICTURES)) if (!name.startsWith("romme")) ok(P.
   }
 }
 
+// ---- group 2 ----
+global.PieceIcons = require("../pieces.js");
+global.XQ_SYMBOL_SVG = require("../xiangqi-pieces.js");
+global.CakeIcons = require("../cake-icons.js");
+for (const s of "chess xiangqi backgammon cardtactics cardduel adventurebook poker poch concan trix rings linienwaechter cake calcudoku killersudoku".split(" ")) {
+  require("../rule-pics/" + s + ".js");
+  const names = Object.keys(P.PICTURES).filter((n) => n.startsWith(s + "-"));
+  ok(names.length > 0, s + ": has pictures");
+  for (const n of names) ok(!/undefined|NaN/.test(P.PICTURES[n]()), n + ": draws cleanly");
+}
+{
+  const X = require("../xiangqi-core.js");
+  const put = (cut) => {
+    const b = X.createInitialBoard().map((row) => row.map(() => null));
+    cut.rows.forEach((line, r) => line.split("").forEach((ch, c) => {
+      if (ch !== "." && ch !== "x") b[r + cut.at[0]][c + cut.at[1]] = { color: ch === ch.toLowerCase() ? "b" : "r", type: ch.toUpperCase() };
+    }));
+    return b;
+  };
+  const h = P.XIANGQI.horse, moves = X.pieceMoves(put(h), h.at[0] + 2, h.at[1] + 2).map((m) => String(m.to)).sort();
+  const marked = [];
+  h.rows.forEach((l, r) => l.split("").forEach((ch, c) => { if (ch === "x") marked.push((r + h.at[0]) + "," + (c + h.at[1])); }));
+  ok(String(moves) === String(marked.sort()), "xiangqi: the horse reaches the marked points: " + moves);
+  const can = P.XIANGQI.cannon, shots = X.pieceMoves(put(can), can.at[0], can.at[1]).filter((m) => m.captured);
+  ok(shots.length === 1 && String(shots[0].to) === "3,5", "xiangqi: the cannon captures over the screen");
+  const kept = X.getLegalMoves(put(P.XIANGQI.generals), "r").filter((m) => String(m.from) === "3,4");
+  ok(kept.length > 0 && kept.every((m) => m.to[1] === 4), "xiangqi: the piece between the generals may not leave the file");
+}
+{
+  const B = require("../backgammon-core.js"), d = P.BACKGAMMON;
+  const state = () => { const s = B.createInitialState(); s.points = s.points.map(() => ({ color: null, count: 0 })); return s; };
+  let s = state(); s.points[8] = { color: "w", count: 1 };
+  for (let i = 0; i < 2; i++) {
+    const m = B.getLegalMovesForDie(s, "w", d.move.dice[i]);
+    ok(m.length === 1, "backgammon: one move for the " + d.move.dice[i]);
+    s = B.applyMove(s, "w", m[0]).state || B.applyMove(s, "w", m[0]);
+  }
+  ok(s.points[d.move.path[2]].color === "w", "backgammon: the checker ends on point " + d.move.path[2]);
+  s = state(); s.points[6] = { color: "w", count: 1 }; s.points[4] = { color: "b", count: 1 }; s.points[5] = { color: "b", count: 2 };
+  ok(B.getLegalMovesForDie(s, "w", 1).length === 0, "backgammon: two checkers block");
+  const hit = B.getLegalMovesForDie(s, "w", 2)[0], after = B.applyMove(s, "w", hit).state || B.applyMove(s, "w", hit);
+  ok(after.bar.b === 1, "backgammon: a single checker is hit");
+  s = state(); for (const k in d.off.w) s.points[k] = { color: "w", count: d.off.w[k] };
+  ok(B.getLegalMovesForDie(s, "w", d.off.die).length > 0 && B.allCheckersHome(s, "w"), "backgammon: bearing off with a " + d.off.die);
+}
+{
+  const C = require("../cardtactics-core.js");
+  for (const id of P.CARDTACTICS.cards) ok(C.CARDS[id].moves.length === 2, "cardtactics: card " + id);
+  ok(String(C.CARDS.arrow.moves) === "-1,0,-2,0" && String(C.CARDS.fork.moves) === "-1,-1,-1,1", "cardtactics: the drawn arrows are the cards");
+}
+{
+  const D = require("../cardduel-core.js"), f = P.CARDDUEL.fight;
+  const s = D.createGame(["forest", "stone"], 0, D.makeRng(1));
+  const mk = (m, uid) => ({ id: "x", uid, atk: m.atk, hp: m.hp, max: m.hp, abil: [], ready: true });
+  s.players[s.current].board = [mk(f.before[0], 901)]; s.players[1 - s.current].board = [mk(f.before[1], 902)];
+  const me = s.current, act = D.legalActions(s).find((x) => x.type === "attack");
+  D.apply(s, act);
+  ok(s.players[me].board[0].hp === f.after[0].hp && s.players[1 - me].board[0].hp === f.after[1].hp, "cardduel: both creatures strike at once");
+}
+{
+  const K = require("../poker-core.js");
+  const card = (n) => P.french(n);
+  const cats = P.POKER.hands.map((h) => K.evaluate(h.map(card)));
+  for (let i = 1; i < cats.length; i++) ok(cats[i - 1] > cats[i], "poker: hand " + i + " beats hand " + (i + 1));
+}
+{
+  const R2 = require("../rings-core.js"), d = P.RINGS;
+  const after = R2.turn(d, d.before, 1, 1);
+  ok(String(after) === String(d.after) && !R2.isSolved(d, d.before) && R2.isSolved(d, after), "rings: one turn solves the picture");
+}
+{
+  const L = require("../linienwaechter-core.js"), d = P.GUARDS;
+  const regions = "ABCDEF".split("").map((a) => [].concat(...d.areas.map((l, r) => l.split("").map((ch, c) => (ch === a ? r * 6 + c : -1)))).filter((i) => i >= 0));
+  const grid = [].concat(...d.solved.map((l) => l.split("").map((ch) => (ch === "G" ? 1 : 0))));
+  ok(L.findConflicts(6, 6, regions, grid).size === 0 && grid.filter(Boolean).length === 6, "linienwaechter: the solved board is solved");
+}
+for (const [core, d, name] of [["calcudoku", P.CALCUDOKU, "calcudoku"], ["killersudoku", P.KILLERSUDOKU, "killersudoku"]]) {
+  const p = d.solved, sum = {};
+  p.rows.forEach((l, r) => l.split("").forEach((ch, c) => { (sum[p.areas[r][c]] = sum[p.areas[r][c]] || []).push(Number(ch)); }));
+  for (const a in p.labels) {
+    const v = sum[a], label = p.labels[a], n = parseInt(label, 10), op = label.replace(/^\d+/, "");
+    const got = op === "×" ? v.reduce((x, y) => x * y, 1) : op === "−" ? Math.abs(v[0] - v[1]) : v.reduce((x, y) => x + y, 0);
+    ok(got === n, name + ": cage " + a + " " + label + " holds " + v);
+    if (core === "killersudoku") ok(new Set(v).size === v.length, name + ": no digit twice in cage " + a);
+  }
+  const lines = p.rows.concat(p.rows[0].split("").map((_, c) => p.rows.map((r) => r[c]).join("")));
+  if (core === "calcudoku") for (const l of lines) ok(new Set(l).size === l.length, name + ": no digit twice in a line");
+  else ok(new Set(p.rows.join("")).size === 9, name + ": the box holds 1 to 9");
+}
+{
+  const c = P.CONCAN, C = require("../concan-core.js"), f = (n) => P.french(n), ace = (x) => (x.rank === 14 ? { rank: 1, suit: x.suit } : x);
+  for (const m of c.good) ok(C.meldOf(m.map(f).map(ace)), "concan: meld " + m);
+  ok(!C.meldOf(c.bad.map(f).map(ace)), "concan: no meld " + c.bad);
+  ok(C.meldOf(c.take.meld.concat(c.take.card).map(f)), "concan: the taken card fits");
+}
+
 console.log("rule-pictures: " + fails + " failures");
 process.exit(fails ? 1 : 0);

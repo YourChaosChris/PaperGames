@@ -29,6 +29,13 @@ Object.assign(STRINGS.en, {
     cd_history_today_title: "Ready-made decks and screens",
     cd_history_today_p1: "Ready-made starter decks, which can be played straight away without collecting, existed early on. Since the 2010s, games of this kind are often played on screens, where the computer keeps track of power, life and damage.",
     cd_history_here_title: "Card Duel in PaperGames",
-    cd_history_here_p1: "Card Duel keeps the basic idea – two mages, creatures and spells that cost power – but has its own rules for power, the hand and the deck, and four fixed decks with its own figures, names and terms. Nothing has to be bought or collected. The decks were balanced in thousands of computer games so that each wins about half of its games against every other deck."
+    cd_history_here_p1: "Card Duel keeps the basic idea – two mages, creatures and spells that cost power – but has its own rules for power, the hand and the deck, and four fixed decks with its own figures, names and terms. Nothing has to be bought or collected. The decks were balanced in thousands of computer games so that each wins about half of its games against every other deck.",
+    cardduel_sum_goal: "Bring the other mage's life down to 0.",
+    cardduel_sum_step1: "Draw a card. You get 3 more power each turn.",
+    cardduel_sum_step2: "Play cards: each one costs the power shown in its circle.",
+    cardduel_sum_step3: "Attack with your creatures, then end your turn.",
+    cardduel_pic_card: "Costs 2 power. Attack 2, life 3.",
+    cardduel_pic_fight: "Both strike at once: each loses as much life as the other's attack.",
+    cardduel_sum_end: "The mage can only be attacked by creatures when that side has no creature left. Spells always reach the mage.",
 });
 I18n.markTextLoaded("en");

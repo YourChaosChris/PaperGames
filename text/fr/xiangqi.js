@@ -45,6 +45,14 @@ Object.assign(STRINGS.fr, {
     xiangqi_history_evolution_p2: "Le Canon est la seule pièce véritablement originale du Xiangqi, sans équivalent aux échecs ou dans ses autres descendants - à juste titre, puisqu'il a été ajouté spécifiquement pour refléter l'introduction des premières armes à poudre dans la guerre chinoise, des siècles après que les autres pièces avaient déjà trouvé leur rôle.",
     xiangqi_history_modern_title: "Des centaines de millions de joueurs",
     xiangqi_history_modern_p1: "Le Xiangqi reste l'un des jeux de plateau les plus pratiqués sur Terre, en particulier en Chine, au Vietnam et dans les communautés chinoises du monde entier, avec des ligues professionnelles, des tournois télévisés et un parrainage dédié, un peu comme les échecs en Occident.",
-    xiangqi_history_modern_p2: "Comme pour les échecs internationaux, les ordinateurs ont transformé le jeu au plus haut niveau : de puissants moteurs de Xiangqi analysent désormais le jeu à un niveau bien au-delà de tout être humain, et le Xiangqi est devenu une référence standard - aux côtés des échecs, du Go et du Shogi - pour tester les IA de jeu à usage général."
+    xiangqi_history_modern_p2: "Comme pour les échecs internationaux, les ordinateurs ont transformé le jeu au plus haut niveau : de puissants moteurs de Xiangqi analysent désormais le jeu à un niveau bien au-delà de tout être humain, et le Xiangqi est devenu une référence standard - aux côtés des échecs, du Go et du Shogi - pour tester les IA de jeu à usage général.",
+  xiangqi_sum_goal: "Mets le général ennemi échec et mat.",
+  xiangqi_sum_step1: "Touche ta pièce, puis un point marqué. Le rouge commence.",
+  xiangqi_sum_step2: "Le cheval va d'un pas droit, puis d'un pas en diagonale. Une pièce juste à côté bloque ce chemin.",
+  xiangqi_sum_step3: "Le canon bouge comme le char, mais ne capture qu'en sautant par-dessus exactement une pièce.",
+  xiangqi_pic_horse: "Les points montrent où le cheval peut aller. La pièce à sa droite bloque deux points.",
+  xiangqi_pic_cannon: "Le canon peut sauter par-dessus le soldat et capture le char derrière.",
+  xiangqi_sum_end: "Tu gagnes par échec et mat, ou quand ton adversaire n'a plus de coup possible.",
+  xiangqi_pic_generals: "Les deux généraux ne doivent jamais se faire face. La pièce entre les deux ne doit pas quitter la ligne."
 });
 I18n.markTextLoaded("fr");

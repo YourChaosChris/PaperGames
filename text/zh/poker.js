@@ -42,6 +42,14 @@ Object.assign(STRINGS.zh, {
     pk_history_holdem_title: "德州扑克",
     pk_history_holdem_p1: "得克萨斯州议会正式承认得州罗布斯敦为德州扑克的发源地，并把它的起源定在20世纪初。1963年，科基·麦考科代尔把这个游戏带到了拉斯维加斯。1970年，本尼·比尼恩和他的儿子杰克以世界扑克大赛（World Series of Poker）之名举办了一次玩家聚会。21世纪头十年，这个游戏变得更加流行，原因之一是能拍到玩家底牌的电视摄像机。",
     pk_history_modern_title: "PaperGames中的扑克",
-    pk_history_modern_p1: "PaperGames玩限注德州扑克：翻牌前和翻牌时的下注和加注等于大盲，转牌和河牌时为其两倍，所以从不需要输入数额。筹码只是游戏中的分数。电脑永远看不到你的牌；它们只根据自己能看到的牌来判断自己的牌力。"
+    pk_history_modern_p1: "PaperGames玩限注德州扑克：翻牌前和翻牌时的下注和加注等于大盲，转牌和河牌时为其两倍，所以从不需要输入数额。筹码只是游戏中的分数。电脑永远看不到你的牌；它们只根据自己能看到的牌来判断自己的牌力。",
+  poker_sum_goal: "赢得筹码：牌最好，或其他人弃牌。",
+  poker_sum_step1: "每位玩家得到两张只能自己看的卡。",
+  poker_sum_step2: "轮流：检查、跟注、加注或弃牌。",
+  poker_sum_step3: "最多五张公共卡放在桌面，所有人都算。",
+  poker_pic_table: "上面是公共卡，下面是你的两张卡。",
+  poker_sum_end: "摊牌时，从七张卡中选出最好的五张获胜。",
+  poker_pic_high: "排名顺序：1 皇家同花顺，2 四条，3 葫芦，4 同花。",
+  poker_pic_low: "5 顺子，6 三条，7 两对，8 一对，9 高牌。"
 });
 I18n.markTextLoaded("zh");

@@ -28,6 +28,13 @@ Object.assign(STRINGS.en, {
     ab_history_screen_p1: "Around 1980, computer games took up the idea: a new set of rooms for every game, a hero who grows stronger, and turns that wait until you decide. Such games are still popular today because no two adventures are the same.",
     ab_history_here_title: "The Adventure Book in PaperGames",
     ab_history_here_p1: "The Adventure Book brings this together in a calm form for e-ink: no time pressure, every throw shown as a sum, three places with their own rooms, enemies and treasures, and a family-friendly tone – defeated enemies give up and run away. All names and texts are its own.",
-    ab_history_here_p1_store: "The Adventure Book brings this together in a calm form: no time pressure, every throw shown as a sum, three places with their own rooms, enemies and treasures, and a family-friendly tone – defeated enemies give up and run away. All names and texts are its own."
+    ab_history_here_p1_store: "The Adventure Book brings this together in a calm form: no time pressure, every throw shown as a sum, three places with their own rooms, enemies and treasures, and a family-friendly tone – defeated enemies give up and run away. All names and texts are its own.",
+    adventurebook_sum_goal: "Find the treasure and bring it back to the entrance.",
+    adventurebook_sum_step1: "Read the room, then tap one of the buttons.",
+    adventurebook_sum_step2: "A check: two dice plus your value must reach the number needed.",
+    adventurebook_sum_step3: "In a fight you attack, defend, use an item or flee. Then the enemy strikes.",
+    adventurebook_pic_check: "4 and 3 on the dice plus Agility 2 make 9. 8 were needed: success.",
+    adventurebook_sum_end: "You win back at the entrance with the treasure. With 0 life points the adventure is over.",
+    adventurebook_pic_map: "Circle: the entrance. Star: the treasure, farthest away. You can always go back.",
 });
 I18n.markTextLoaded("en");

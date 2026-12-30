@@ -31,6 +31,13 @@ Object.assign(STRINGS.nl, {
     trix_history_origins_p2: "Het is opgebouwd als een verzamelspel, een familie waartoe ook Europese spellen als Barbu behoren: de spelers kiezen om de beurt uit een vaste lijst contracten – meerdere negatieve, waarin je bepaalde kaarten of slagen wilt ontwijken, en één positief, waarin je kaarten in rijen uitlegt.",
     trix_history_names_title: "Koninkrijken, partners en apps",
     trix_history_names_p1: "Het woord ‘koninkrijk’ voor de reeks van vijf contracten van elke speler hoort bij de taal van het spel, en de bijzondere rol van de harten heer zorgt voor veel spanning. Naast het spel voor losse spelers bestaat er een zeer populaire partnerversie, en veel groepen voegen verdubbelingsregels toe.",
-    trix_history_names_p2: "De laatste jaren is Trix ook een favoriet op de telefoon geworden, waar vrienden en families op grote afstand samen spelen. PaperGames biedt de eenvoudige versie voor losse spelers en legt op de regelpagina precies uit hoe die gespeeld wordt."
+    trix_history_names_p2: "De laatste jaren is Trix ook een favoriet op de telefoon geworden, waar vrienden en families op grote afstand samen spelen. PaperGames biedt de eenvoudige versie voor losse spelers en legt op de regelpagina precies uit hoe die gespeeld wordt.",
+  trix_sum_goal: "Heb de meeste punten na alle rondes.",
+  trix_sum_step1: "De eigenaar van het koninkrijk kiest een van de vijf contracten.",
+  trix_sum_step2: "In slagspellen moet je kleur bekennen. Neem geen strafkaarten.",
+  trix_sum_step3: "In Trix leg je kaarten in rijen en wil je ze kwijt.",
+  trix_pic_penalty: "Strafkaarten: hartenkoning 75, elke vrouw 25, elke ruiten 10.",
+  trix_pic_row: "Trix: een rij begint met de boer en groeit omhoog en omlaag.",
+  trix_sum_end: "Het spel eindigt wanneer elke speler alle vijf contracten heeft gedaan."
 });
 I18n.markTextLoaded("nl");

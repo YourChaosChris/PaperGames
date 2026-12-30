@@ -31,6 +31,13 @@ Object.assign(STRINGS.es, {
     trix_history_origins_p2: "Su estructura es la de un juego de contratos múltiples, una familia que incluye también juegos europeos como el Barbu: los jugadores eligen por turnos de una lista fija de contratos, varios negativos en los que se intenta evitar ciertas cartas o bazas y uno positivo en el que se colocan cartas en filas.",
     trix_history_names_title: "Reinos, parejas y aplicaciones",
     trix_history_names_p1: "La palabra «reino» para la serie de cinco contratos de cada jugador forma parte del lenguaje del juego, y el papel destacado del rey de corazones le da buena parte de su tensión. Además del juego individual existe una versión por parejas muy popular, y muchos grupos añaden reglas para doblar.",
-    trix_history_names_p2: "En los últimos años el Trix también se ha convertido en un favorito en el móvil, donde amigos y familias lejanos juegan juntos. PaperGames ofrece la versión individual sencilla y explica en la página de reglas exactamente cómo se juega."
+    trix_history_names_p2: "En los últimos años el Trix también se ha convertido en un favorito en el móvil, donde amigos y familias lejanos juegan juntos. PaperGames ofrece la versión individual sencilla y explica en la página de reglas exactamente cómo se juega.",
+  trix_sum_goal: "Ten más puntos que nadie después de todos los repartos.",
+  trix_sum_step1: "El dueño del reino elige uno de cinco contratos.",
+  trix_sum_step2: "En los contratos de bazas debes seguir el palo. No tomes cartas de castigo.",
+  trix_sum_step3: "En Trix pones cartas en filas y quieres deshacerte de ellas.",
+  trix_pic_penalty: "Cartas de castigo: rey de corazones 75, cada reina 25, cada diamante 10.",
+  trix_pic_row: "Trix: una fila empieza con la jota y crece hacia arriba y hacia abajo.",
+  trix_sum_end: "El juego termina cuando cada jugador ha tenido los cinco contratos."
 });
 I18n.markTextLoaded("es");

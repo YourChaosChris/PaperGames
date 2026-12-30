@@ -41,6 +41,14 @@ Object.assign(STRINGS.it, {
     chess_history_spread_p2: "La revisione più grande del gioco avvenne nella Spagna e nell'Italia di fine Quattrocento, quando la donna e l'alfiere acquisirono improvvisamente i loro ampi movimenti moderni. Il cambiamento fu così drastico che il nuovo gioco venne soprannominato \"scacchi della donna pazza\" - ed è essenzialmente il gioco che si pratica in tutto il mondo da allora.",
     chess_history_modern_title: "L'era moderna",
     chess_history_modern_p1: "Le regole vennero gradualmente standardizzate nel corso dell'Ottocento, e il primo Campionato del Mondo di scacchi ufficiale si tenne nel 1886. La FIDE, la federazione scacchistica internazionale, fu fondata nel 1924 e organizza il campionato dal 1948.",
-    chess_history_modern_p2: "I computer hanno rimodellato ancora una volta il gioco: il Deep Blue di IBM sconfisse il campione del mondo Garry Kasparov nel 1997, e oggi motori come Stockfish e AlphaZero giocano ben oltre il livello umano, cambiando il modo in cui il gioco viene studiato anche ai massimi livelli."
+    chess_history_modern_p2: "I computer hanno rimodellato ancora una volta il gioco: il Deep Blue di IBM sconfisse il campione del mondo Garry Kasparov nel 1997, e oggi motori come Stockfish e AlphaZero giocano ben oltre il livello umano, cambiando il modo in cui il gioco viene studiato anche ai massimi livelli.",
+  chess_sum_goal: "Dai scacco matto al re nemico.",
+  chess_sum_step1: "Tocca il tuo pezzo, poi una casella contrassegnata. Inizia il bianco.",
+  chess_sum_step2: "Ogni tipo di pezzo si muove a modo suo. Solo il cavallo salta.",
+  chess_sum_step3: "Il tuo re non può mai stare sotto scacco.",
+  chess_pic_knight: "Il cavallo va due caselle in una direzione e una di lato.",
+  chess_pic_castle: "Arrocco: il re va due caselle, la torre salta accanto a lui.",
+  chess_sum_end: "Il re è sotto scacco e non può scappare: scacco matto. Se non è sotto scacco e non ha mosse, è patta.",
+  chess_pic_mate: "La torre arriva all’ultima fila. I pedoni del re la bloccano: matto."
 });
 I18n.markTextLoaded("it");

@@ -27,3 +27,4 @@ const PieceIcons = {
 if (typeof window !== "undefined") {
   window.PieceIcons = PieceIcons;
 }
+if (typeof module !== "undefined") module.exports = PieceIcons;

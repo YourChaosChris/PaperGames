@@ -41,6 +41,14 @@ Object.assign(STRINGS.en, {
     chess_history_spread_p2: "The game's biggest overhaul came in late-15th-century Spain and Italy, when the queen and bishop suddenly gained their sweeping modern moves. The change was so dramatic the new game was nicknamed \"Mad Queen chess\" - and it's essentially the chess played worldwide ever since.",
     chess_history_modern_title: "The Modern Era",
     chess_history_modern_p1: "Rules were gradually standardized through the 19th century, and the first official World Chess Championship was held in 1886. FIDE, the international chess federation, was founded in 1924 and has organized the championship since 1948.",
-    chess_history_modern_p2: "Computers reshaped the game once again: IBM's Deep Blue defeated world champion Garry Kasparov in 1997, and today engines like Stockfish and AlphaZero play far beyond human level, changing how the game is studied even at the very top."
+    chess_history_modern_p2: "Computers reshaped the game once again: IBM's Deep Blue defeated world champion Garry Kasparov in 1997, and today engines like Stockfish and AlphaZero play far beyond human level, changing how the game is studied even at the very top.",
+    chess_sum_goal: "Checkmate the enemy king.",
+    chess_sum_step1: "Tap your piece, then a marked square. White begins.",
+    chess_sum_step2: "Each kind of piece moves its own way. Only the knight jumps.",
+    chess_sum_step3: "Your king may never stand in check.",
+    chess_pic_knight: "The knight goes two squares one way and one to the side.",
+    chess_pic_castle: "Castling: the king goes two squares, the rook jumps beside it.",
+    chess_sum_end: "The king is in check and cannot escape: checkmate. Without check and without a move it is a draw.",
+    chess_pic_mate: "The rook goes to the last row. The king's own pawns block it: mate.",
 });
 I18n.markTextLoaded("en");

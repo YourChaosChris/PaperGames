@@ -24,6 +24,13 @@ Object.assign(STRINGS.pl, {
     concan_history_origins_p2: "Skąd pochodzi sama gra, nie wiadomo na pewno. Niektórzy historycy wskazują na starsze gry azjatyckie, inni na hiszpańskie; jasne jest jednak, że pomysł tworzenia i wykładania układów przeszedł z gier takich jak Concan do wielu dzisiejszych odmian remika.",
     concan_history_names_title: "Nazwa i zasady",
     concan_history_names_p1: "Nazwę często łączy się z hiszpańskim wyrażeniem \"con quién\" (\"z kim?\"), ale to wyjaśnienie nie jest udowodnione. W źródłach angielskich gra występuje też jako Conquian lub Coon Can.",
-    concan_history_names_p2: "Ponieważ grę przekazywano przez granie, a nie przez podręczniki, istnieje kilka jej wersji. PaperGames trzyma się prostej, grywalnej wersji i objaśnia ją na stronie z zasadami."
+    concan_history_names_p2: "Ponieważ grę przekazywano przez granie, a nie przez podręczniki, istnieje kilka jej wersji. PaperGames trzyma się prostej, grywalnej wersji i objaśnia ją na stronie z zasadami.",
+  concan_sum_goal: "Bądź pierwszy, który wyłoży jedenaście kart.",
+  concan_sum_step1: "Weź wierzchnią odrzuconą kartę tylko wtedy, gdy możesz ją od razu wyłożyć, w przeciwnym razie dobierz.",
+  concan_sum_step2: "Wykładaj układy lub sekwensy, albo dokładaj do własnych meldunków.",
+  concan_sum_step3: "Odrzuć jedną kartę.",
+  concan_pic_melds: "Nie ma 8, 9 ani 10: po 7 następuje walet. As jest tylko niski.",
+  concan_pic_take: "Jeśli możesz użyć odrzuconej karty, musisz ją wziąć.",
+  concan_sum_end: "Pierwszy z jedenastoma kartami na stole wygrywa od razu."
 });
 I18n.markTextLoaded("pl");

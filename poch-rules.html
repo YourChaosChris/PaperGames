@@ -79,6 +79,32 @@
       <p class="game-lead" data-i18n="home_poch_desc">Poch, the old German card game, against 1 to 3 computers: every hand starts with chips on nine pools, the cards of the pay suit win them, then you bet on your best pair or set and finally play your cards out in runs. Six hands, three levels, and a hint. Played with chips that are only points.</p>
       <p data-i18n="poch_rules_intro">Poch is an old card game played with 32 cards and chips. Every hand has three stages: pools are paid out for certain cards, players bet on their best set of equal cards, and finally everyone plays their cards out in runs. After six hands the most chips win.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="poch_sum_goal">Have the most chips after six hands.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="poch_sum_step1">Stage 1: high cards of the pay suit take their pool.</li>
+          <li data-i18n="poch_sum_step2">Stage 2: with equal cards you bet, call or fold.</li>
+          <li data-i18n="poch_sum_step3">Stage 3: play the cards out in a row of one suit.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="poch-pay"></div>
+          <figcaption data-i18n="poch_pic_pay">Hearts pay: king and queen take their pools and the marriage.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="poch-sets"></div>
+          <figcaption data-i18n="poch_pic_sets">Four beat three, three beat a pair.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="poch-run"></div>
+          <figcaption data-i18n="poch_pic_run">After the 7 comes the 8, then the 9, up to the ace.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="poch_sum_end">Whoever gets rid of all cards first wins the centre pot.</p>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="poch_rules_basics_title">The rules</h2>
       <dl class="rule-list">
         <dt data-i18n="poch_term_pools">The pools</dt>
@@ -118,5 +144,8 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="card-faces.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/poch.js"></script>
 </body>
 </html>

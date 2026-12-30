@@ -28,6 +28,13 @@ Object.assign(STRINGS.zh, {
     ab_history_screen_p1: "1980 年前后，电脑游戏采用了这个想法：每局都有新的房间，英雄会越来越强，回合会一直等到你做出决定。这类游戏至今仍受欢迎，因为没有两次冒险是一样的。",
     ab_history_here_title: "PaperGames 中的冒险之书",
     ab_history_here_p1: "冒险之书以平静的方式把这些带到电子阅读器上：没有时间压力，每次掷骰都显示算式，三个地点各有自己的房间、敌人和宝物，风格适合全家——被打败的敌人会认输逃走。所有名称和文字都是原创。",
-    ab_history_here_p1_store: "冒险之书以平静的方式呈现这些内容：没有时间压力，每次掷骰都显示算式，三个地点各有自己的房间、敌人和宝物，风格适合全家——被打败的敌人会认输逃走。所有名称和文字都是原创。"
+    ab_history_here_p1_store: "冒险之书以平静的方式呈现这些内容：没有时间压力，每次掷骰都显示算式，三个地点各有自己的房间、敌人和宝物，风格适合全家——被打败的敌人会认输逃走。所有名称和文字都是原创。",
+  adventurebook_sum_goal: "找到宝藏并把它带回入口。",
+  adventurebook_sum_step1: "先阅读房间，然后点一个按钮。",
+  adventurebook_sum_step2: "检查：两枚骰子加上你的数值必须达到所需数字。",
+  adventurebook_sum_step3: "战斗时可以攻击、防御、使用道具或逃跑。然后敌人攻击。",
+  adventurebook_pic_check: "骰子点数4和3加上敏捷2等于9。需要8点：成功。",
+  adventurebook_sum_end: "你把宝藏带回入口即获胜。生命值为0时冒险结束。",
+  adventurebook_pic_map: "圆圈：入口。星星：最远的宝藏。你随时可以回去。"
 });
 I18n.markTextLoaded("zh");

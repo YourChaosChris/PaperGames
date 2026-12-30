@@ -42,6 +42,13 @@ Object.assign(STRINGS.de, {
     cake_history_spread_p2: "Die Regeln fürs Setzen stammen aus einer anderen Familie von Papier-und-Stift-Rätseln. Bei Star Battle, das Hans Eendebak für die Rätsel-Weltmeisterschaft 2003 in den Niederlanden entwarf, werden Sterne in die Gebiete eines Gitters gesetzt, und keine zwei Sterne dürfen sich berühren, auch nicht schräg. Dieses Spiel nutzt eine solche Regel für Räume und Verdächtige und fügt einen kleinen Fall zum Lösen hinzu.",
     cake_history_modern_title: "Wie PaperGames jeden Fall baut",
     cake_history_modern_p1: "Jeder Fall hier stammt aus dem eigenen Generator von PaperGames. Er zeichnet zufällige Räume, setzt in jeden Raum einen Verdächtigen, ohne dass sich zwei berühren, legt den Kuchen mit einer kurzen Krümelspur, die im Raum eines Verdächtigen endet, auf den Grundriss, fügt dann wahre Hinweise hinzu, bis genau eine Lösung passt, und entfernt jeden Hinweis, der nicht gebraucht wird.",
-    cake_history_modern_p2: "Ein zweiter Löser, der Schritt für Schritt schließt, prüft dann, dass sich der Fall ohne Raten lösen lässt; bei Schwer muss er manchmal einen Schritt vorausdenken. Je nach Motiv sind die Verdächtigen Tiere oder Menschen, und es geht um einen verschwundenen Kuchen oder einen versteckten Schatz, damit das Rätsel kindgerecht bleibt."
+    cake_history_modern_p2: "Ein zweiter Löser, der Schritt für Schritt schließt, prüft dann, dass sich der Fall ohne Raten lösen lässt; bei Schwer muss er manchmal einen Schritt vorausdenken. Je nach Motiv sind die Verdächtigen Tiere oder Menschen, und es geht um einen verschwundenen Kuchen oder einen versteckten Schatz, damit das Rätsel kindgerecht bleibt.",
+    cake_sum_goal: "Finde heraus, welches Tier den Kuchen genommen hat.",
+    cake_sum_step1: "Lies die Hinweise unter dem Plan.",
+    cake_sum_step2: "Wähle ein Tier und tippe auf sein Feld. In jedem Raum genau ein Tier.",
+    cake_sum_step3: "Tiere stehen nie direkt nebeneinander, auch nicht schräg.",
+    cake_pic_side: "Schräg nebeneinander ist nicht erlaubt.",
+    cake_sum_end: "Das Tier in dem Raum, in dem die Krümel enden, war es.",
+    cake_pic_trail: "Die Krümel enden im Raum des Hundes: Der Hund war es.",
 });
 I18n.markTextLoaded("de");

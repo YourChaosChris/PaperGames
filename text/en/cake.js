@@ -42,6 +42,13 @@ Object.assign(STRINGS.en, {
     cake_history_spread_p2: "The placing rules here come from another family of pen-and-paper puzzles. In Star Battle, created by Hans Eendebak for the 2003 World Puzzle Championship in the Netherlands, stars are placed in the regions of a grid, and no two stars may touch, not even diagonally. This game uses that kind of rule for rooms and suspects and adds a small case to solve.",
     cake_history_modern_title: "How PaperGames Builds Each Case",
     cake_history_modern_p1: "Every case here comes from PaperGames's own generator. It draws random rooms, places one suspect in each room so that no two touch, lays the cake with a short trail of crumbs that ends in one suspect's room and shows it on the floor plan, then adds true clues until exactly one placement fits, and removes every clue that is not needed.",
-    cake_history_modern_p2: "A second solver that reasons step by step then checks that the case can be solved without guessing; on Hard it sometimes has to think one step ahead. Depending on the theme, the suspects are animals or people and the case is a missing cake or a hidden treasure, so the puzzle stays friendly for children."
+    cake_history_modern_p2: "A second solver that reasons step by step then checks that the case can be solved without guessing; on Hard it sometimes has to think one step ahead. Depending on the theme, the suspects are animals or people and the case is a missing cake or a hidden treasure, so the puzzle stays friendly for children.",
+    cake_sum_goal: "Find out which animal took the cake.",
+    cake_sum_step1: "Read the clues below the board.",
+    cake_sum_step2: "Choose an animal, then tap its square. One animal per room.",
+    cake_sum_step3: "Animals never stand side by side, not even diagonally.",
+    cake_pic_side: "Diagonal neighbours are not allowed.",
+    cake_sum_end: "The animal in the room where the crumbs end took the cake.",
+    cake_pic_trail: "The crumbs end in the dog's room: the dog took the cake.",
 });
 I18n.markTextLoaded("en");

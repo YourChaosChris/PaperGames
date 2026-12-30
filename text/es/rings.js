@@ -23,6 +23,12 @@ Object.assign(STRINGS.es, {
     rg_history_disk_title: "El disco de cifrado de Alberti",
     rg_history_disk_p1: "En 1467 el erudito italiano Leon Battista Alberti describió en su tratado sobre cifras un disco de dos anillos unidos por un eje: un anillo exterior fijo con letras y un anillo interior giratorio con otros signos. Al girar el anillo interior, cada letra se emparejaba con otro signo. Se considera el primer ejemplo de cifrado con varios alfabetos.",
     rg_history_game_title: "Anillos como acertijo",
-    rg_history_game_p1: "Los acertijos en los que se giran anillos o discos con dibujos hasta que todo encaja existen hoy de muchas formas, como juguetes y en libros de pasatiempos. La versión de aquí, con hasta cinco anillos y, en Difícil, anillos que arrastran a su vecino, está hecha para PaperGames. El ordenador comprueba cada acertijo y cuenta su mínimo de movimientos."
+    rg_history_game_p1: "Los acertijos en los que se giran anillos o discos con dibujos hasta que todo encaja existen hoy de muchas formas, como juguetes y en libros de pasatiempos. La versión de aquí, con hasta cinco anillos y, en Difícil, anillos que arrastran a su vecino, está hecha para PaperGames. El ordenador comprueba cada acertijo y cuenta su mínimo de movimientos.",
+  rings_sum_goal: "Gira los anillos hasta que cada rayo muestre una forma.",
+  rings_sum_step1: "Cada anillo tiene dos botones: un campo a la izquierda o a la derecha.",
+  rings_sum_step2: "Un rayo es un trozo entre dos líneas cortadas.",
+  rings_sum_step3: "En Difícil, un anillo también gira el siguiente hacia afuera.",
+  rings_sum_end: "Resuelto cuando cada rayo muestra la misma forma en cada anillo.",
+  rings_pic_turn: "Una vuelta del anillo exterior a la derecha lo resuelve."
 });
 I18n.markTextLoaded("es");

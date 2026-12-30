@@ -36,5 +36,13 @@ Object.assign(STRINGS.pl, {
     backgammon_rules_mahbousa: "Początek jest taki sam: 15 pionków na najdalszym punkcie. Pojedynczy pionek rywala nie jest zbijany, lecz blokowany: kładziesz na nim swój pionek. Zablokowany pionek (widoczny pod Twoim) nie może się poruszyć, dopóki Twój ostatni pionek nie opuści tego punktu, i nikt inny nie może tam stanąć. Możesz zacząć wyprowadzać pionki dopiero wtedy, gdy wszystkie 15 Twoich pionków, w tym zablokowany, znajdzie się w Twojej bazie. Runda jest warta 1 punkt lub 2 punkty, jeśli przegrany nie wyprowadził ani jednego pionka; trzy punkty dają wygraną w secie. Jeśli nikt nie może się ruszyć, runda się kończy i wygrywa strona z większą liczbą wyprowadzonych pionków.",
     backgammon_term_tawla31: "Tawla 31",
     backgammon_term_mahbousa: "Mahbousa",
+  backgammon_sum_goal: "Bądź pierwszy i zdejmij wszystkie swoje piony z planszy.",
+  backgammon_sum_step1: "Rzuć dwiema kośćmi. Każda kość to jeden ruch; dublet liczy się cztery razy.",
+  backgammon_sum_step2: "Poruszaj się w stronę swojego domu. Pole z dwoma wrogimi pionami jest zablokowane.",
+  backgammon_sum_step3: "Pojedynczy wrogi pion może zostać zbity. Musi zaczynać od nowa.",
+  backgammon_pic_move: "Z 3 i 2 jeden pion porusza się z 8 na 5 i na 3.",
+  backgammon_pic_hit: "Pole 5 jest zablokowane. Z 2 bijesz pojedynczy pion na 4.",
+  backgammon_sum_end: "Kiedy wszystkie twoje piony są w domu, zdejmujesz je. Kto pierwszy, ten wygrywa.",
+  backgammon_pic_off: "Wszystkie piony w domu: szóstka zdejmuje jeden z pola 6."
 });
 I18n.markTextLoaded("pl");

@@ -36,5 +36,13 @@ Object.assign(STRINGS.es, {
     backgammon_rules_mahbousa: "El inicio es el mismo: 15 fichas apiladas en el punto más alejado. Una ficha rival solitaria no se captura, sino que se inmoviliza: colocas una de tus fichas encima de ella. La ficha inmovilizada (se muestra debajo de la tuya) no puede moverse hasta que tu última ficha abandone ese punto, y nadie más puede aterrizar allí. Solo puedes empezar a sacar fichas cuando tus 15 fichas, incluida cualquier inmovilizada, estén en tu tablero interno. Una ronda vale 1 punto, o 2 si el perdedor no ha sacado ninguna ficha; ganar tres puntos otorga el set. Si ningún bando puede mover más, la ronda termina y gana quien haya sacado más fichas.",
     backgammon_term_tawla31: "Tawla 31",
     backgammon_term_mahbousa: "Mahbousa",
+  backgammon_sum_goal: "Sé el primero en retirar todas tus fichas del tablero.",
+  backgammon_sum_step1: "Lanza dos dados. Cada dado es un movimiento; un doble cuenta cuatro veces.",
+  backgammon_sum_step2: "Muévete hacia tu casa. Un punto con dos fichas enemigas está cerrado.",
+  backgammon_sum_step3: "Se puede golpear una ficha enemiga sola. Debe volver a empezar.",
+  backgammon_pic_move: "Con 3 y 2, una ficha se mueve de 8 a 5 a 3.",
+  backgammon_pic_hit: "El punto 5 está cerrado. Con un 2 golpeas la ficha sola en 4.",
+  backgammon_sum_end: "Cuando todas tus fichas están en casa, las retiras. El primero gana.",
+  backgammon_pic_off: "Todas las fichas están en casa: un 6 retira una del punto 6."
 });
 I18n.markTextLoaded("es");

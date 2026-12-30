@@ -42,6 +42,14 @@ Object.assign(STRINGS.pl, {
     pk_history_holdem_title: "Texas Hold'em",
     pk_history_holdem_p1: "Parlament Teksasu oficjalnie uznaje Robstown w Teksasie za miejsce narodzin Texas Hold'em i datuje grę na początek XX wieku. W 1963 roku Corky McCorquodale przywiózł grę do Las Vegas. W 1970 roku Benny Binion i jego syn Jack zorganizowali spotkanie graczy pod nazwą World Series of Poker. W latach 2000 gra stała się znacznie popularniejsza, między innymi dzięki kamerom telewizyjnym pokazującym własne karty graczy.",
     pk_history_modern_title: "Poker w PaperGames",
-    pk_history_modern_p1: "PaperGames gra w Limit Hold'em: postawienia i podbicia przed flopem i na flopie są równe dużej ciemnej, a na turnie i riverze dwa razy większe – dzięki temu nigdy nie trzeba wpisywać kwoty. Żetony są tylko punktami w grze. Komputery nigdy nie widzą twoich kart; oceniają swoje układy tylko na podstawie tego, co same widzą."
+    pk_history_modern_p1: "PaperGames gra w Limit Hold'em: postawienia i podbicia przed flopem i na flopie są równe dużej ciemnej, a na turnie i riverze dwa razy większe – dzięki temu nigdy nie trzeba wpisywać kwoty. Żetony są tylko punktami w grze. Komputery nigdy nie widzą twoich kart; oceniają swoje układy tylko na podstawie tego, co same widzą.",
+  poker_sum_goal: "Wygraj żetony: z najlepszym układem lub dlatego, że inni spasowali.",
+  poker_sum_step1: "Każdy gracz dostaje dwie karty, które widzi tylko on.",
+  poker_sum_step2: "Po kolei: czekaj, sprawdź, podbij lub spasuj.",
+  poker_sum_step3: "Na środek trafia do pięciu kart. Są wspólne dla wszystkich.",
+  poker_pic_table: "U góry: karty na środku. Na dole: Twoje dwie karty.",
+  poker_sum_end: "Przy wyłożeniu kart wygrywa pięć najlepszych spośród siedmiu.",
+  poker_pic_high: "Najpierw najsilniejsze: 1 poker królewski, 2 kareta, 3 ful, 4 kolor.",
+  poker_pic_low: "5 strit, 6 trójka, 7 dwie pary, 8 jedna para, 9 wysoka karta."
 });
 I18n.markTextLoaded("pl");

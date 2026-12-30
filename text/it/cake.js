@@ -42,6 +42,13 @@ Object.assign(STRINGS.it, {
     cake_history_spread_p2: "Le regole di disposizione di questo gioco derivano da un'altra famiglia di rompicapi con carta e penna. In Star Battle, creato da Hans Eendebak per il Campionato mondiale di enigmistica del 2003 nei Paesi Bassi, si collocano stelle nelle regioni di una griglia e due stelle non possono mai toccarsi, nemmeno in diagonale. Questo gioco applica la stessa regola alle stanze e ai sospettati e aggiunge un piccolo caso da risolvere.",
     cake_history_modern_title: "Come PaperGames costruisce ogni caso",
     cake_history_modern_p1: "Ogni caso qui proviene dal generatore di PaperGames. Estrae stanze casuali, posiziona un sospettato in ogni stanza in modo che nessuno si tocchi, mette la torta con una breve scia di briciole che finisce nella stanza di un sospettato e la mostra sulla piantina, poi aggiunge indizi veri finché una sola disposizione quadra, rimuovendo ogni indizio non necessario.",
-    cake_history_modern_p2: "Un secondo risolutore, che ragiona passo dopo passo, verifica che il caso si possa risolvere senza tentativi; nei livelli difficili a volte deve anche ragionare un passo in anticipo. A seconda del tema, i sospettati sono animali o persone e il caso riguarda una torta scomparsa o un tesoro nascosto: così il rompicapo è adatto ai bambini."
+    cake_history_modern_p2: "Un secondo risolutore, che ragiona passo dopo passo, verifica che il caso si possa risolvere senza tentativi; nei livelli difficili a volte deve anche ragionare un passo in anticipo. A seconda del tema, i sospettati sono animali o persone e il caso riguarda una torta scomparsa o un tesoro nascosto: così il rompicapo è adatto ai bambini.",
+  cake_sum_goal: "Scopri quale animale ha preso la torta.",
+  cake_sum_step1: "Leggi gli indizi sotto il tavolo.",
+  cake_sum_step2: "Scegli un animale, poi tocca la sua casella. Un animale per stanza.",
+  cake_sum_step3: "Gli animali non stanno mai accanto, nemmeno in diagonale.",
+  cake_pic_side: "I vicini diagonali non sono permessi.",
+  cake_sum_end: "L'animale nella stanza dove finiscono le briciole ha preso la torta.",
+  cake_pic_trail: "Le briciole finiscono nella stanza del cane: il cane ha preso la torta."
 });
 I18n.markTextLoaded("it");

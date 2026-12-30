@@ -31,6 +31,13 @@ Object.assign(STRINGS.en, {
     trix_history_origins_p2: "Its structure is that of a compendium game, a family that also includes European games such as Barbu: the players take turns choosing from a fixed list of contracts - several negative ones in which you try to avoid certain cards or tricks, and one positive one in which you lay out cards in rows.",
     trix_history_names_title: "Kingdoms, Partners and Apps",
     trix_history_names_p1: "The word \"kingdom\" for each player's round of five contracts is part of how the game is talked about, and the strong position of the King of Hearts gives the game much of its tension. Besides the single-player game there is a very popular partnership version, and many groups add doubling rules.",
-    trix_history_names_p2: "In recent years Trix has also become a favourite on phones, where friends and families far apart play together. PaperGames offers the plain single-player version and explains on the rules page exactly how it is played."
+    trix_history_names_p2: "In recent years Trix has also become a favourite on phones, where friends and families far apart play together. PaperGames offers the plain single-player version and explains on the rules page exactly how it is played.",
+    trix_sum_goal: "Have the most points after all the deals.",
+    trix_sum_step1: "The owner of the kingdom picks one of five contracts.",
+    trix_sum_step2: "In trick contracts you must follow suit. Take no penalty cards.",
+    trix_sum_step3: "In Trix you lay cards in rows and want to get rid of them.",
+    trix_pic_penalty: "Penalty cards: king of hearts 75, each queen 25, each diamond 10.",
+    trix_pic_row: "Trix: a row starts with the jack and grows up and down.",
+    trix_sum_end: "The game ends when every player has had all five contracts.",
 });
 I18n.markTextLoaded("en");

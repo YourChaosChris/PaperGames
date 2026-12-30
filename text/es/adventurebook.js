@@ -28,6 +28,13 @@ Object.assign(STRINGS.es, {
     ab_history_screen_p1: "Hacia 1980, los videojuegos retomaron la idea: salas nuevas en cada partida, un héroe que se hace más fuerte y turnos que esperan a que decidas. Estos juegos siguen siendo populares porque ninguna aventura es igual a otra.",
     ab_history_here_title: "El Libro de aventuras en PaperGames",
     ab_history_here_p1: "El Libro de aventuras lo reúne de forma tranquila para el lector electrónico: sin prisa, cada tirada mostrada como cuenta, tres lugares con salas, enemigos y tesoros propios, y un tono familiar: los enemigos vencidos se rinden y huyen. Todos los nombres y textos son propios.",
-    ab_history_here_p1_store: "El Libro de aventuras lo reúne de forma tranquila: sin prisa, cada tirada mostrada como cuenta, tres lugares con salas, enemigos y tesoros propios, y un tono familiar: los enemigos vencidos se rinden y huyen. Todos los nombres y textos son propios."
+    ab_history_here_p1_store: "El Libro de aventuras lo reúne de forma tranquila: sin prisa, cada tirada mostrada como cuenta, tres lugares con salas, enemigos y tesoros propios, y un tono familiar: los enemigos vencidos se rinden y huyen. Todos los nombres y textos son propios.",
+  adventurebook_sum_goal: "Encuentra el tesoro y tráelo de vuelta a la entrada.",
+  adventurebook_sum_step1: "Lee la sala y luego toca uno de los botones.",
+  adventurebook_sum_step2: "Una prueba: dos dados más tu valor deben alcanzar el número necesario.",
+  adventurebook_sum_step3: "En una pelea atacas, te defiendes, usas un objeto o huyes. Luego el enemigo golpea.",
+  adventurebook_pic_check: "4 y 3 en los dados más Agilidad 2 dan 9. Se necesitaban 8: éxito.",
+  adventurebook_sum_end: "Ganas en la entrada con el tesoro. Con 0 puntos de vida, la aventura termina.",
+  adventurebook_pic_map: "Círculo: la entrada. Estrella: el tesoro, el más lejano. Siempre puedes volver."
 });
 I18n.markTextLoaded("es");

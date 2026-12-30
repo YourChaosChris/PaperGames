@@ -79,6 +79,32 @@
       <p class="game-lead" data-i18n="home_chess_desc">The classic game. Local 2-player, vs. the built-in engine, or online via Lichess.</p>
       <p data-i18n="chess_rules_intro">A quick reference for how PaperGames plays the game.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="chess_sum_goal">Checkmate the enemy king.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="chess_sum_step1">Tap your piece, then a marked square. White begins.</li>
+          <li data-i18n="chess_sum_step2">Each kind of piece moves its own way. Only the knight jumps.</li>
+          <li data-i18n="chess_sum_step3">Your king may never stand in check.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="chess-knight"></div>
+          <figcaption data-i18n="chess_pic_knight">The knight goes two squares one way and one to the side.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="chess-castle"></div>
+          <figcaption data-i18n="chess_pic_castle">Castling: the king goes two squares, the rook jumps beside it.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="chess_sum_end">The king is in check and cannot escape: checkmate. Without check and without a move it is a draw.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="chess-mate"></div>
+          <figcaption data-i18n="chess_pic_mate">The rook goes to the last row. The king's own pawns block it: mate.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="chess_rules_movement_title">How the pieces move</h2>
       <dl class="rule-list">
         <dt>&#9817; <span data-i18n="chess_piece_pawn">Pawn</span></dt>
@@ -149,5 +175,8 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="pieces.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/chess.js"></script>
 </body>
 </html>

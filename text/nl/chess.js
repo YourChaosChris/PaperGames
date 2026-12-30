@@ -41,6 +41,14 @@ Object.assign(STRINGS.nl, {
     chess_history_spread_p2: "De grootste verbouwing onderging het spel eind 15e eeuw in Spanje en Italië, toen de dame en de loper plotseling hun huidige, verstrekkende zetmogelijkheden kregen. De verandering was zo drastisch dat het nieuwe spel de bijnaam \"Schaak van de Dolle Dame\" kreeg - en precies dat schaken wordt sindsdien wereldwijd gespeeld.",
     chess_history_modern_title: "De Moderne Tijd",
     chess_history_modern_p1: "De regels werden in de loop van de 19e eeuw geleidelijk gestandaardiseerd, en in 1886 vond het eerste officiële wereldkampioenschap schaken plaats. FIDE, de internationale schaakbond, werd in 1924 opgericht en organiseert het wereldkampioenschap sinds 1948.",
-    chess_history_modern_p2: "Computers hebben het spel opnieuw ingrijpend veranderd: IBM's Deep Blue versloeg wereldkampioen Garry Kasparov in 1997, en tegenwoordig spelen engines als Stockfish en AlphaZero ver boven menselijk niveau - dat verandert hoe zelfs de wereldtop het spel tegenwoordig bestudeert."
+    chess_history_modern_p2: "Computers hebben het spel opnieuw ingrijpend veranderd: IBM's Deep Blue versloeg wereldkampioen Garry Kasparov in 1997, en tegenwoordig spelen engines als Stockfish en AlphaZero ver boven menselijk niveau - dat verandert hoe zelfs de wereldtop het spel tegenwoordig bestudeert.",
+  chess_sum_goal: "Schaakmat de vijandelijke koning.",
+  chess_sum_step1: "Tik op je stuk, daarna op een gemarkeerd vak. Wit begint.",
+  chess_sum_step2: "Elk stuk beweegt op zijn eigen manier. Alleen het paard springt.",
+  chess_sum_step3: "Je koning mag nooit in schaak staan.",
+  chess_pic_knight: "Het paard gaat twee velden in één richting en één naar de zijkant.",
+  chess_pic_castle: "Rokade: de koning gaat twee velden, de toren springt naast hem.",
+  chess_sum_end: "De koning staat schaak en kan niet ontsnappen: schaakmat. Zonder schaak en zonder zet is het remise.",
+  chess_pic_mate: "De toren gaat naar de laatste rij. De eigen pionnen van de koning blokkeren hem: mat."
 });
 I18n.markTextLoaded("nl");

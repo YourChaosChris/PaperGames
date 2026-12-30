@@ -31,6 +31,13 @@ Object.assign(STRINGS.fr, {
     trix_history_origins_p2: "Sa structure est celle d'un jeu à contrats multiples, une famille qui comprend aussi des jeux européens comme le Barbu : les joueurs choisissent à tour de rôle dans une liste fixe de contrats – plusieurs contrats négatifs où l'on essaie d'éviter certaines cartes ou levées, et un contrat positif où l'on pose des cartes en rangées.",
     trix_history_names_title: "Royaumes, équipes et applis",
     trix_history_names_p1: "Le mot « royaume » pour la série de cinq contrats de chaque joueur fait partie du langage du jeu, et la place particulière du roi de cœur lui donne une bonne part de son suspense. À côté du jeu individuel existe une version par équipes très populaire, et beaucoup de tablées ajoutent des règles de doublement.",
-    trix_history_names_p2: "Ces dernières années, le Trix est aussi devenu un favori sur téléphone, où amis et familles éloignés jouent ensemble. PaperGames propose la version individuelle simple et explique précisément sur la page des règles comment elle se joue."
+    trix_history_names_p2: "Ces dernières années, le Trix est aussi devenu un favori sur téléphone, où amis et familles éloignés jouent ensemble. PaperGames propose la version individuelle simple et explique précisément sur la page des règles comment elle se joue.",
+  trix_sum_goal: "Avoir le plus de points après toutes les parties.",
+  trix_sum_step1: "Le propriétaire du royaume choisit l'un des cinq contrats.",
+  trix_sum_step2: "Dans les contrats de levées, tu dois suivre la couleur. Prends pas de cartes de pénalité.",
+  trix_sum_step3: "Dans Trix, tu poses des cartes en lignes et tu veux t'en débarrasser.",
+  trix_pic_penalty: "Cartes de pénalité : roi de cœur 75, chaque dame 25, chaque carreau 10.",
+  trix_pic_row: "Trix : une ligne commence par le valet et grandit en haut et en bas.",
+  trix_sum_end: "Le jeu se termine quand chaque joueur a eu les cinq contrats."
 });
 I18n.markTextLoaded("fr");

@@ -25,6 +25,13 @@ Object.assign(STRINGS.zh, {
     calcudoku_history_origins_p2: "计算的背后是拉丁方阵——一种每个符号在每行每列都恰好出现一次的方格。莱昂哈德·欧拉等数学家在18世纪研究过它，它也是数独的核心。",
     calcudoku_history_names_title: "名字不同，谜题相同",
     calcudoku_history_names_p1: "同样的谜题也以KenKen的名字进行商业出版。KenKen是Nextoy LLC的注册商标。PaperGames与Nextoy LLC没有任何关系，而是使用通用名称Calcudoku。",
-    calcudoku_history_names_p2: "这里的每道Calcudoku都在你的设备上新生成：随机的拉丁方阵被分成笼子，每个笼子得到一个结果为整数的运算，内置的求解器只保留恰好有唯一解的分法。"
+    calcudoku_history_names_p2: "这里的每道Calcudoku都在你的设备上新生成：随机的拉丁方阵被分成笼子，每个笼子得到一个结果为整数的运算，内置的求解器只保留恰好有唯一解的分法。",
+  calcudoku_sum_goal: "每行每列每个数字只能出现一次，每个笼子满足目标数字。",
+  calcudoku_sum_step1: "点格子，然后点棋盘下方的数字。",
+  calcudoku_sum_step2: "小标签显示目标以及计算方法。",
+  calcudoku_sum_step3: "用减法或除法时，先取较大的数字。",
+  calcudoku_pic_cage: "两格为3×：只能是3和1。",
+  calcudoku_sum_end: "当所有格子填满且规则全部满足时即为解。",
+  calcudoku_pic_solved: "已解的谜题。"
 });
 I18n.markTextLoaded("zh");

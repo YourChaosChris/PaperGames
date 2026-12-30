@@ -45,6 +45,14 @@ Object.assign(STRINGS.nl, {
     xiangqi_history_evolution_p2: "Het kanon is Xiangqi's enige werkelijk originele stuk, zonder equivalent in schaken of diens andere afstammelingen - toepasselijk, want het werd specifiek toegevoegd om de introductie van vroeg buskruit in de Chinese oorlogsvoering te weerspiegelen, eeuwen nadat de andere stukken hun rol al hadden gevonden.",
     xiangqi_history_modern_title: "Honderden Miljoenen Spelers",
     xiangqi_history_modern_p1: "Xiangqi blijft een van de meest gespeelde bordspellen ter wereld, vooral in China, Vietnam en Chinese gemeenschappen wereldwijd, met professionele competities, op televisie uitgezonden toernooien en toegewijde sponsoring, niet ongelijk aan schaken in het Westen.",
-    xiangqi_history_modern_p2: "Net als bij internationaal schaken hebben computers het topniveau veranderd: sterke Xiangqi-engines analyseren het spel nu op een niveau ver boven elke mens, en Xiangqi is - naast schaken, Go en Shogi - een standaard benchmark geworden voor het testen van algemene spel-AI."
+    xiangqi_history_modern_p2: "Net als bij internationaal schaken hebben computers het topniveau veranderd: sterke Xiangqi-engines analyseren het spel nu op een niveau ver boven elke mens, en Xiangqi is - naast schaken, Go en Shogi - een standaard benchmark geworden voor het testen van algemene spel-AI.",
+  xiangqi_sum_goal: "Schaakmat de vijandelijke generaal.",
+  xiangqi_sum_step1: "Tik op je stuk, daarna op een gemarkeerd punt. Rood begint.",
+  xiangqi_sum_step2: "Het paard gaat één stap rechtuit, dan één diagonaal. Een stuk direct naast hem blokkeert die route.",
+  xiangqi_sum_step3: "Het kanon beweegt als een wagen, maar slaat alleen door over precies één stuk te springen.",
+  xiangqi_pic_horse: "De stippen laten zien waar het paard kan gaan. Het stuk rechts blokkeert twee velden.",
+  xiangqi_pic_cannon: "Het kanon kan over de soldaat springen en de wagen erachter slaan.",
+  xiangqi_sum_end: "Je wint door schaakmat, of als je tegenstander geen zet meer kan doen.",
+  xiangqi_pic_generals: "De twee generaals mogen elkaar nooit recht aankijken. Het stuk tussen hen mag de lijn niet verlaten."
 });
 I18n.markTextLoaded("nl");

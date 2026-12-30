@@ -25,6 +25,13 @@ Object.assign(STRINGS.fr, {
     killersudoku_history_origins_p2: "Le nom est descriptif, ce n'est pas une marque : « killer » promettait simplement un défi plus rude qu'un Sudoku ordinaire, puisqu'il n'y a que peu ou pas de chiffres pour commencer.",
     killersudoku_history_names_title: "Comment les grilles sont créées ici",
     killersudoku_history_names_p1: "Chaque Sudoku Killer commence par une grille de Sudoku entièrement résolue et générée à l'instant, puis découpée en cages voisines sans chiffre répété dans une cage.",
-    killersudoku_history_names_p2: "Un solveur intégré vérifie ensuite si les sommes des cages ne permettent qu'une seule solution. Sinon, un chiffre où deux solutions possibles diffèrent est dévoilé, et la vérification recommence jusqu'à ce qu'il ne reste qu'une solution."
+    killersudoku_history_names_p2: "Un solveur intégré vérifie ensuite si les sommes des cages ne permettent qu'une seule solution. Sinon, un chiffre où deux solutions possibles diffèrent est dévoilé, et la vérification recommence jusqu'à ce qu'il ne reste qu'une solution.",
+  killersudoku_sum_goal: "Remplis la grille comme un Sudoku pour que chaque cage ait sa somme.",
+  killersudoku_sum_step1: "Touche une case, puis un chiffre sous le plateau.",
+  killersudoku_sum_step2: "1 à 9 une fois dans chaque ligne, colonne et boîte.",
+  killersudoku_sum_step3: "Pas de chiffre deux fois dans une cage en pointillés.",
+  killersudoku_pic_cage: "Somme 4 dans deux cases : seulement 3 et 1, car 2 et 2 n'est pas autorisé.",
+  killersudoku_sum_end: "Résolu quand toutes les cases sont remplies et chaque règle tient.",
+  killersudoku_pic_solved: "Une boîte finie : chacun de 1 à 9 une fois."
 });
 I18n.markTextLoaded("fr");

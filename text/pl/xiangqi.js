@@ -45,6 +45,14 @@ Object.assign(STRINGS.pl, {
     xiangqi_history_evolution_p2: "Działo to jedyna prawdziwie oryginalna bierka Xiangqi, niemająca odpowiednika w szachach ani ich innych potomkach - trafnie, bo dodano ją specjalnie, by odzwierciedlić pojawienie się wczesnej broni prochowej w chińskich wojnach, wieki po tym, jak pozostałe bierki ustaliły już swoje role.",
     xiangqi_history_modern_title: "Setki milionów graczy",
     xiangqi_history_modern_p1: "Xiangqi pozostaje jedną z najczęściej granych gier planszowych na Ziemi, zwłaszcza w Chinach, Wietnamie i wśród chińskich społeczności na całym świecie, z profesjonalnymi ligami, transmitowanymi turniejami i dedykowanym sponsoringiem, niewiele różniącym się od szachów na Zachodzie.",
-    xiangqi_history_modern_p2: "Podobnie jak w szachach międzynarodowych, komputery odmieniły grę na najwyższym poziomie: silne silniki Xiangqi analizują dziś tę grę na poziomie daleko przewyższającym każdego człowieka, a Xiangqi stało się standardowym testem - obok szachów, Go i shogi - do sprawdzania uniwersalnej sztucznej inteligencji do gier."
+    xiangqi_history_modern_p2: "Podobnie jak w szachach międzynarodowych, komputery odmieniły grę na najwyższym poziomie: silne silniki Xiangqi analizują dziś tę grę na poziomie daleko przewyższającym każdego człowieka, a Xiangqi stało się standardowym testem - obok szachów, Go i shogi - do sprawdzania uniwersalnej sztucznej inteligencji do gier.",
+  xiangqi_sum_goal: "Zmatuj wrogiego generała.",
+  xiangqi_sum_step1: "Stuknij swoją figurę, a potem zaznaczony punkt. Zaczynają czerwone.",
+  xiangqi_sum_step2: "Koń idzie jeden krok prosto, a potem jeden po skosie. Figura tuż obok blokuje tę drogę.",
+  xiangqi_sum_step3: "Działo porusza się jak rydwan, ale bije tylko przeskakując nad dokładnie jedną figurą.",
+  xiangqi_pic_horse: "Kropki pokazują, gdzie koń może pójść. Figura po jego prawej stronie blokuje dwa punkty.",
+  xiangqi_pic_cannon: "Działo może przeskoczyć nad żołnierzem i zbić rydwan za nim.",
+  xiangqi_sum_end: "Wygrywasz przez mat lub gdy przeciwnik nie ma już ruchu.",
+  xiangqi_pic_generals: "Dwaj generałowie nigdy nie mogą stać naprzeciwko siebie. Figura pomiędzy nimi nie może opuścić linii."
 });
 I18n.markTextLoaded("pl");

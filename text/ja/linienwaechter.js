@@ -25,6 +25,13 @@ Object.assign(STRINGS.ja, {
     linienwaechter_history_origins_p2: "クイーンは行、列、対角線に沿って移動します。これはまさにここでのガードが監視するラインと同じです。このパズルのガードは移動せず、配置するだけです。",
     linienwaechter_history_names_title: "エリア",
     linienwaechter_history_names_p1: "ラインガードでは、古いパズルにエリアが追加されています。ガードを配置する多くの方法のうち、すべてのエリアにガードを配置できるのは1通りだけです。エリアはどこから始めるべきかを示してくれます。",
-    linienwaechter_history_names_p2: "ここでのすべてのパズルはお使いのデバイス上で新しく作成されます。有効な配置が選ばれ、その周囲にエリアが成長し、内蔵のソルバーによって解がちょうど1つ見つかった場合のみ、そのパズルが採用されます。"
+    linienwaechter_history_names_p2: "ここでのすべてのパズルはお使いのデバイス上で新しく作成されます。有効な配置が選ばれ、その周囲にエリアが成長し、内蔵のソルバーによって解がちょうど1つ見つかった場合のみ、そのパズルが採用されます。",
+  linienwaechter_sum_goal: "各エリアに見張りをちょうど1人置く。",
+  linienwaechter_sum_step1: "マスをタップして見張りを置き、もう一度タップで取る。",
+  linienwaechter_sum_step2: "見張りは同じ行、列、両方の斜めを見張る。",
+  linienwaechter_sum_step3: "見張られている線上に見張りを置いてはいけない。",
+  linienwaechter_pic_watch: "×はこの見張りが見ているマス。",
+  linienwaechter_sum_end: "全エリアに見張りがいて、互いに見えなければ完成。",
+  linienwaechter_pic_solved: "完成した盤：エリアごとに見張り1人。"
 });
 I18n.markTextLoaded("ja");

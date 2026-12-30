@@ -25,6 +25,13 @@ Object.assign(STRINGS.de, {
     killersudoku_history_origins_p2: "Der Name ist beschreibend, keine Marke: „Killer“ versprach einfach eine schwerere Aufgabe als ein gewöhnliches Sudoku, weil es kaum oder gar keine Ziffern zum Anfangen gibt.",
     killersudoku_history_names_title: "Wie die Rätsel hier entstehen",
     killersudoku_history_names_p1: "Jedes Killer-Sudoku hier beginnt als frisch erzeugtes, vollständig gelöstes Sudoku-Gitter, das dann in zusammenhängende Käfige zerlegt wird, in denen sich keine Ziffer wiederholt.",
-    killersudoku_history_names_p2: "Ein eingebauter Löser prüft dann, ob die Käfigsummen nur eine einzige Lösung zulassen. Wenn nicht, wird eine Ziffer, in der sich zwei mögliche Lösungen unterscheiden, als Vorgabe aufgedeckt, und die Prüfung wiederholt sich, bis genau eine Lösung übrig bleibt."
+    killersudoku_history_names_p2: "Ein eingebauter Löser prüft dann, ob die Käfigsummen nur eine einzige Lösung zulassen. Wenn nicht, wird eine Ziffer, in der sich zwei mögliche Lösungen unterscheiden, als Vorgabe aufgedeckt, und die Prüfung wiederholt sich, bis genau eine Lösung übrig bleibt.",
+    killersudoku_sum_goal: "Fülle das Gitter wie ein Sudoku, so dass jeder Käfig seine Summe hat.",
+    killersudoku_sum_step1: "Tippe ein Feld an, dann eine Ziffer unter dem Gitter.",
+    killersudoku_sum_step2: "1 bis 9 je einmal in jeder Zeile, Spalte und jedem Block.",
+    killersudoku_sum_step3: "In einem gestrichelten Käfig steht keine Ziffer doppelt.",
+    killersudoku_pic_cage: "Summe 4 in zwei Feldern: nur 3 und 1, denn 2 und 2 ist verboten.",
+    killersudoku_sum_end: "Gelöst, wenn alle Felder gefüllt sind und alles stimmt.",
+    killersudoku_pic_solved: "Ein fertiger Block: jede Ziffer von 1 bis 9 einmal.",
 });
 I18n.markTextLoaded("de");

@@ -79,6 +79,24 @@
       <p class="game-lead" data-i18n="home_rings_desc">Three to five rings, one inside the other, with shapes on them. Turn the rings until every ray from the middle shows the same shape - on Hard a ring turns its neighbour along. Fewest moves shown, with a hint button.</p>
       <p data-i18n="rg_rules_intro">Turn the rings until every ray shows one shape.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="rings_sum_goal">Turn the rings until every ray shows one shape.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="rings_sum_step1">Each ring has two buttons: one field left or right.</li>
+          <li data-i18n="rings_sum_step2">A ray is one slice between two dashed lines.</li>
+          <li data-i18n="rings_sum_step3">On Hard a ring also turns the next one outwards.</li>
+        </ol>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="rings_sum_end">Solved when each ray shows the same shape on every ring.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="rings-turn"></div>
+          <figcaption data-i18n="rings_pic_turn">One turn of the outer ring to the right solves it.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="rg_rules_basics_title">The rules</h2>
       <dl class="rule-list">
         <dt data-i18n="rg_term_rings">The rings</dt>
@@ -123,5 +141,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/rings.js"></script>
 </body>
 </html>

@@ -30,5 +30,12 @@ Object.assign(STRINGS.it, {
     cd_history_today_p1: "Molto presto esistevano mazzi introduttivi pronti, con cui giocare subito senza collezionare. Dagli anni 2010 giochi di questo tipo si giocano spesso sullo schermo, dove il computer tiene il conto di potere, vita e danni.",
     cd_history_here_title: "Il duello di carte in PaperGames",
     cd_history_here_p1: "Il duello di carte riprende l’idea di base – due maghi, creature e incantesimi che costano potere – ma ha regole proprie per potere, mano e mazzo, oltre a quattro mazzi fissi con personaggi, nomi e termini propri. Non si deve comprare né collezionare nulla. I mazzi sono stati bilanciati in migliaia di partite al computer, così che ciascuno vinca circa metà delle partite contro ogni altro mazzo.",
+  cardduel_sum_goal: "Porta la vita dell’altro mago a 0.",
+  cardduel_sum_step1: "Pesca una carta. Ogni turno ricevi 3 di potere in più.",
+  cardduel_sum_step2: "Gioca le carte: ognuna costa il potere indicato nel suo cerchio.",
+  cardduel_sum_step3: "Attacca con le tue creature, poi termina il turno.",
+  cardduel_pic_card: "Costa 2 di potere. Attacco 2, vita 3.",
+  cardduel_pic_fight: "Colpiscono insieme: ognuno perde tanta vita quanto l'attacco dell'altro.",
+  cardduel_sum_end: "Le creature possono attaccare il mago solo quando la sua parte non ha più creature. Gli incantesimi colpiscono sempre il mago."
 });
 I18n.markTextLoaded("it");

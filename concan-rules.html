@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_concan_desc">The old Mexican card game at the root of the rummy family: 40 cards, sets and runs, and a discard you must take if you can use it. First to lay out eleven cards wins. 2 players or vs. the computer.</p>
       <p data-i18n="concan_rules_intro">How PaperGames plays Concan (also written Conquian). The game has come down in several versions that differ in details; the version played here is described below.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="concan_sum_goal">Be first to lay out eleven cards.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="concan_sum_step1">Take the top discard only if you can lay it out at once, else draw.</li>
+          <li data-i18n="concan_sum_step2">Lay out sets or runs, or add to your own melds.</li>
+          <li data-i18n="concan_sum_step3">Discard one card.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="concan-melds"></div>
+          <figcaption data-i18n="concan_pic_melds">There are no 8, 9 or 10: the jack follows the 7. The ace is only low.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="concan-take"></div>
+          <figcaption data-i18n="concan_pic_take">If you can use a discarded card, you must take it.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="concan_sum_end">The first with eleven cards on the table wins at once.</p>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="sudoku_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt data-i18n="concan_term_setup">Cards and players</dt>
@@ -119,5 +141,8 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="card-faces.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/concan.js"></script>
 </body>
 </html>

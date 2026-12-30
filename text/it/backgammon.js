@@ -36,5 +36,13 @@ Object.assign(STRINGS.it, {
     backgammon_rules_mahbousa: "La partenza è uguale: 15 pedine impilate sulla punta più lontana. Una pedina avversaria isolata non viene catturata ma bloccata: vi si posiziona sopra una delle proprie pedine. La pedina bloccata (visibile sotto la propria) non può muoversi finché l'ultima pedina avversaria non lascia quella punta, e nessun altro può fermarsi lì. Si può iniziare a portare fuori le pedine solo quando tutte le 15 pedine, compresa una bloccata, sono nella propria casa. Un round vale 1 punto, oppure 2 se lo sconfitto non ha portato fuori alcuna pedina; con 3 punti si vince il set. Se nessuno può più muovere, il round termina e vince chi ha portato fuori più pedine.",
     backgammon_term_tawla31: "Tawla 31",
     backgammon_term_mahbousa: "Mahbousa",
+  backgammon_sum_goal: "Sii il primo a togliere tutte le tue pedine dal tavoliere.",
+  backgammon_sum_step1: "Lancia due dadi. Ogni dado è una mossa; un doppio conta quattro volte.",
+  backgammon_sum_step2: "Muoviti verso casa. Un punto con due pedine nemiche è chiuso.",
+  backgammon_sum_step3: "Puoi colpire una pedina nemica singola. Deve ricominciare da capo.",
+  backgammon_pic_move: "Con 3 e 2 una pedina va da 8 a 5 a 3.",
+  backgammon_pic_hit: "Il punto 5 è chiuso. Con un 2 colpisci la pedina singola sul 4.",
+  backgammon_sum_end: "Quando tutte le tue pedine sono a casa, le togli. Chi è primo vince.",
+  backgammon_pic_off: "Tutte le pedine sono a casa: un 6 ne toglie una dal punto 6."
 });
 I18n.markTextLoaded("it");

@@ -25,6 +25,13 @@ Object.assign(STRINGS.es, {
     calcudoku_history_origins_p2: "Bajo la aritmética está el cuadrado latino - una cuadrícula en la que cada símbolo aparece exactamente una vez por fila y columna -, que estudiaron matemáticos como Leonhard Euler en el siglo XVIII y que también es el núcleo del Sudoku.",
     calcudoku_history_names_title: "Muchos nombres, un solo puzle",
     calcudoku_history_names_p1: "El mismo tipo de puzle se publica también comercialmente con el nombre KenKen. KenKen es una marca registrada de Nextoy LLC. PaperGames no tiene ninguna relación con Nextoy LLC y usa en su lugar el nombre genérico Calcudoku.",
-    calcudoku_history_names_p2: "Cada Calcudoku se crea en tu dispositivo: un cuadrado latino aleatorio se divide en jaulas, cada jaula recibe una operación con resultado entero y un solucionador integrado solo conserva las divisiones que dejan exactamente una solución."
+    calcudoku_history_names_p2: "Cada Calcudoku se crea en tu dispositivo: un cuadrado latino aleatorio se divide en jaulas, cada jaula recibe una operación con resultado entero y un solucionador integrado solo conserva las divisiones que dejan exactamente una solución.",
+  calcudoku_sum_goal: "Cada cifra una vez en cada fila y columna, y cada jaula da su objetivo.",
+  calcudoku_sum_step1: "Toca una celda y luego una cifra bajo el tablero.",
+  calcudoku_sum_step2: "La pequeña etiqueta dice el objetivo y cómo calcular.",
+  calcudoku_sum_step3: "Con menos o dividir, toma la cifra más grande primero.",
+  calcudoku_pic_cage: "3x en dos celdas: solo 3 y 1 entran.",
+  calcudoku_sum_end: "Resuelto cuando todas las celdas están llenas y cada regla se cumple.",
+  calcudoku_pic_solved: "Un rompecabezas resuelto."
 });
 I18n.markTextLoaded("es");

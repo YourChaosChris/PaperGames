@@ -27,6 +27,14 @@ Object.assign(STRINGS.zh, {
     cardtactics_history_origins_p1: "把自己的棋子移到棋盘另一侧，是棋盘游戏中一个古老的目标。Halma 由美国外科医生 George Howard Monks 于1883或1884年发明，先把所有棋子移到对角营地的一方获胜。",
     cardtactics_history_origins_p2: "在 Halma 和国际象棋中，每种棋子都有固定走法。在卡牌战术中，棋子没有自己的走法：自己的明牌决定可走的步法，双方各有自己的牌。",
     cardtactics_history_version_title: "此版本",
-    cardtactics_history_version_p1: "PaperGames 于2026年10月重写了规则：棋盘为7行6列，双方各有六颗相同的棋子，各有六张自己的牌（三张明牌、三张在盖放牌堆中），目标是让两颗棋子回家。十二张牌、牌上的箭头及其名称均为 PaperGames 自有。"
+    cardtactics_history_version_p1: "PaperGames 于2026年10月重写了规则：棋盘为7行6列，双方各有六颗相同的棋子，各有六张自己的牌（三张明牌、三张在盖放牌堆中），目标是让两颗棋子回家。十二张牌、牌上的箭头及其名称均为 PaperGames 自有。",
+  cardtactics_sum_goal: "把你的两颗石子搬到对面。",
+  cardtactics_sum_step1: "从你的三张公开卡里选一张。",
+  cardtactics_sum_step2: "先点一颗石子，再点卡牌允许的格子。",
+  cardtactics_sum_step3: "用过的卡放回你的牌堆，翻开一张新卡。",
+  cardtactics_pic_cards: "两张卡：点显示从你的石子可以到达的格子。",
+  cardtactics_pic_move: "用第二张卡你的石子斜走并吃子。",
+  cardtactics_sum_end: "到达最远一行的石子离开棋盘并计分。两颗即获胜。",
+  cardtactics_pic_home: "你的石子到达最远一行：两颗中有一颗到家。"
 });
 I18n.markTextLoaded("zh");

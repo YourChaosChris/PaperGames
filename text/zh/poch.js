@@ -21,6 +21,14 @@ Object.assign(STRINGS.zh, {
     poch_history_origins_title: "非常古老的游戏",
     poch_history_origins_p1: "波赫牌至少有五百年历史，最早见于15世纪的记载。在德国叫Pochen或Pochspiel，在法国叫La Poque，用一块专门放筹码的盘来玩。波赫牌被视为扑克的前身之一，类似的带筹码盘的游戏至今仍在许多国家流行。",
     poch_history_here_title: "这里的波赫牌",
-    poch_history_here_p1: "PaperGames把波赫牌做成一人对战一至三个电脑的游戏。它有自己的九个池的盘面和自己的文字，共六局，不涉及金钱，电脑在两步之间会停顿。"
+    poch_history_here_p1: "PaperGames把波赫牌做成一人对战一至三个电脑的游戏。它有自己的九个池的盘面和自己的文字，共六局，不涉及金钱，电脑在两步之间会停顿。",
+  poch_sum_goal: "六局结束后拥有最多筹码者获胜。",
+  poch_sum_step1: "第一步：支付花色的高牌获得相应奖池。",
+  poch_sum_step2: "第二步：若牌相同则可以下注、跟注或弃牌。",
+  poch_sum_step3: "第三步：按一种花色的顺序依次出牌。",
+  poch_pic_pay: "红桃付费：K和Q拿走各自的奖池和“婚姻”。",
+  poch_pic_sets: "四条胜三条，三条胜一对。",
+  poch_pic_run: "7后是8，然后是9，直至A。",
+  poch_sum_end: "第一个把所有牌出完的人赢得中心奖池。"
 });
 I18n.markTextLoaded("zh");

@@ -31,6 +31,13 @@ Object.assign(STRINGS.it, {
     trix_history_origins_p2: "La sua struttura è quella di un gioco a contratti multipli, una famiglia che comprende anche giochi europei come il Barbu: i giocatori scelgono a turno da un elenco fisso di contratti, diversi negativi in cui si cerca di evitare certe carte o prese e uno positivo in cui si mettono le carte in file.",
     trix_history_names_title: "Regni, coppie e app",
     trix_history_names_p1: "La parola «regno» per la serie di cinque contratti di ogni giocatore fa parte del linguaggio del gioco, e il ruolo speciale del re di cuori gli dà buona parte della sua tensione. Oltre al gioco individuale esiste una versione a coppie molto popolare, e molti gruppi aggiungono regole di raddoppio.",
-    trix_history_names_p2: "Negli ultimi anni il Trix è diventato un preferito anche sul telefono, dove amici e famiglie lontani giocano insieme. PaperGames offre la versione individuale semplice e spiega esattamente nella pagina delle regole come si gioca."
+    trix_history_names_p2: "Negli ultimi anni il Trix è diventato un preferito anche sul telefono, dove amici e famiglie lontani giocano insieme. PaperGames offre la versione individuale semplice e spiega esattamente nella pagina delle regole come si gioca.",
+  trix_sum_goal: "Avere più punti dopo tutti i turni.",
+  trix_sum_step1: "Il padrone del regno sceglie uno dei cinque contratti.",
+  trix_sum_step2: "Nei giochi di prese devi rispondere al seme. Non prendere carte penalità.",
+  trix_sum_step3: "In Trix metti le carte in file e vuoi liberartene.",
+  trix_pic_penalty: "Carte penalità: re di cuori 75, ogni regina 25, ogni quadri 10.",
+  trix_pic_row: "Trix: una fila parte dal fante e cresce su e giù.",
+  trix_sum_end: "Il gioco finisce quando ogni giocatore ha svolto tutti e cinque i contratti."
 });
 I18n.markTextLoaded("it");

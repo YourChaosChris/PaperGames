@@ -25,6 +25,13 @@ Object.assign(STRINGS.fr, {
     calcudoku_history_origins_p2: "Sous les calculs se cache le carré latin - une grille où chaque symbole apparaît exactement une fois par ligne et par colonne - étudié par des mathématiciens comme Leonhard Euler au XVIIIe siècle, et qui est aussi au cœur du Sudoku.",
     calcudoku_history_names_title: "Plusieurs noms, un seul jeu",
     calcudoku_history_names_p1: "Le même type de casse-tête est aussi publié commercialement sous le nom KenKen. KenKen est une marque déposée de Nextoy LLC. PaperGames n'a aucun lien avec Nextoy LLC et utilise à la place le nom générique Calcudoku.",
-    calcudoku_history_names_p2: "Chaque Calcudoku est créé sur votre appareil : un carré latin aléatoire est découpé en cages, chaque cage reçoit une opération au résultat entier, et un solveur intégré ne garde que les découpages qui laissent exactement une solution."
+    calcudoku_history_names_p2: "Chaque Calcudoku est créé sur votre appareil : un carré latin aléatoire est découpé en cages, chaque cage reçoit une opération au résultat entier, et un solveur intégré ne garde que les découpages qui laissent exactement une solution.",
+  calcudoku_sum_goal: "Chaque chiffre une fois dans chaque ligne et colonne, et chaque cage donne sa cible.",
+  calcudoku_sum_step1: "Touche une case, puis un chiffre sous le plateau.",
+  calcudoku_sum_step2: "Le petit label dit la cible et comment calculer.",
+  calcudoku_sum_step3: "Avec moins ou division, prends le plus grand chiffre d'abord.",
+  calcudoku_pic_cage: "3× dans deux cases : seulement 3 et 1 s'y prêtent.",
+  calcudoku_sum_end: "Résolu quand toutes les cases sont remplies et chaque règle tient.",
+  calcudoku_pic_solved: "Une énigme résolue."
 });
 I18n.markTextLoaded("fr");

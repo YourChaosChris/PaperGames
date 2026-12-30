@@ -23,6 +23,12 @@ Object.assign(STRINGS.de, {
     rg_history_disk_title: "Albertis Chiffrierscheibe",
     rg_history_disk_p1: "1467 beschrieb der italienische Gelehrte Leon Battista Alberti in seiner Schrift über Geheimschriften eine Scheibe aus zwei Ringen, die ein Stift zusammenhält: einen festen äußeren Ring mit Buchstaben und einen drehbaren inneren Ring mit anderen Zeichen. Durch Drehen des inneren Rings bekam jeder Buchstabe ein anderes Zeichen. Sie gilt als erstes Beispiel einer Verschlüsselung mit mehreren Alphabeten.",
     rg_history_game_title: "Ringe als Rätsel",
-    rg_history_game_p1: "Rätsel, bei denen Ringe oder Scheiben mit Bildern gedreht werden, bis alles zusammenpasst, gibt es heute in vielen Formen, als Spielzeug und in Rätselheften. Die Version hier – mit bis zu fünf Ringen und auf Schwer mit Ringen, die ihren Nachbarn mitdrehen – ist für PaperGames gemacht. Der Computer prüft jedes Rätsel und zählt die Mindestzahl der Züge."
+    rg_history_game_p1: "Rätsel, bei denen Ringe oder Scheiben mit Bildern gedreht werden, bis alles zusammenpasst, gibt es heute in vielen Formen, als Spielzeug und in Rätselheften. Die Version hier – mit bis zu fünf Ringen und auf Schwer mit Ringen, die ihren Nachbarn mitdrehen – ist für PaperGames gemacht. Der Computer prüft jedes Rätsel und zählt die Mindestzahl der Züge.",
+    rings_sum_goal: "Drehe die Ringe, bis jeder Strahl nur eine Form zeigt.",
+    rings_sum_step1: "Jeder Ring hat zwei Knöpfe: ein Feld nach links oder rechts.",
+    rings_sum_step2: "Ein Strahl ist ein Stück zwischen zwei gestrichelten Linien.",
+    rings_sum_step3: "Bei Schwer dreht ein Ring den nächsten außen mit.",
+    rings_sum_end: "Gelöst, wenn auf jedem Strahl alle Ringe dieselbe Form zeigen.",
+    rings_pic_turn: "Eine Drehung des äußeren Rings nach rechts löst es.",
 });
 I18n.markTextLoaded("de");

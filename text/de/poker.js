@@ -42,6 +42,14 @@ Object.assign(STRINGS.de, {
     pk_history_holdem_title: "Texas Hold'em",
     pk_history_holdem_p1: "Das Parlament von Texas erkennt Robstown in Texas offiziell als Geburtsort von Texas Hold'em an und datiert das Spiel ins frühe 20. Jahrhundert. 1963 brachte Corky McCorquodale das Spiel nach Las Vegas. 1970 veranstalteten Benny Binion und sein Sohn Jack ein Treffen von Spielern unter dem Namen World Series of Poker. In den 2000er-Jahren wurde das Spiel viel bekannter, unter anderem durch Fernsehkameras, die die eigenen Karten der Spieler zeigten.",
     pk_history_modern_title: "Poker bei PaperGames",
-    pk_history_modern_p1: "PaperGames spielt Limit Hold'em: Setzen und Erhöhen haben vor dem Flop und auf dem Flop die Größe des großen Blinds, auf Turn und River das Doppelte – so muss nie ein Betrag eingetippt werden. Die Chips sind nur Punkte im Spiel. Die Computer sehen deine Karten nie; sie beurteilen ihre eigenen Hände nur nach dem, was sie sehen können."
+    pk_history_modern_p1: "PaperGames spielt Limit Hold'em: Setzen und Erhöhen haben vor dem Flop und auf dem Flop die Größe des großen Blinds, auf Turn und River das Doppelte – so muss nie ein Betrag eingetippt werden. Die Chips sind nur Punkte im Spiel. Die Computer sehen deine Karten nie; sie beurteilen ihre eigenen Hände nur nach dem, was sie sehen können.",
+    poker_sum_goal: "Gewinne die Chips: mit dem besten Blatt oder weil die anderen aussteigen.",
+    poker_sum_step1: "Jeder bekommt zwei Karten, die nur er selbst sieht.",
+    poker_sum_step2: "Reihum: schieben, mitgehen, erhöhen oder aussteigen.",
+    poker_sum_step3: "In die Mitte kommen nach und nach fünf Karten. Sie gelten für alle.",
+    poker_pic_table: "Oben: die Karten in der Mitte. Unten: deine zwei Karten.",
+    poker_sum_end: "Beim Aufdecken gewinnen die besten fünf der sieben Karten.",
+    poker_pic_high: "Das Stärkste zuerst: 1 Royal Flush, 2 Vierling, 3 Full House, 4 Flush.",
+    poker_pic_low: "5 Straße, 6 Drilling, 7 Zwei Paare, 8 ein Paar, 9 höchste Karte.",
 });
 I18n.markTextLoaded("de");

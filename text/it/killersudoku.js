@@ -25,6 +25,13 @@ Object.assign(STRINGS.it, {
     killersudoku_history_origins_p2: "Il nome è descrittivo, non un marchio: «killer» prometteva semplicemente una sfida più dura di un Sudoku normale, dato che ci sono poche o nessuna cifra da cui partire.",
     killersudoku_history_names_title: "Come nascono qui i rompicapi",
     killersudoku_history_names_p1: "Ogni Killer Sudoku parte da una griglia di Sudoku appena generata e completamente risolta, che viene poi divisa in gabbie adiacenti senza cifre ripetute in nessuna gabbia.",
-    killersudoku_history_names_p2: "Un risolutore integrato controlla poi se le somme delle gabbie permettono una sola soluzione. Se no, viene svelata una cifra in cui due soluzioni possibili differiscono, e il controllo si ripete finché resta esattamente una soluzione."
+    killersudoku_history_names_p2: "Un risolutore integrato controlla poi se le somme delle gabbie permettono una sola soluzione. Se no, viene svelata una cifra in cui due soluzioni possibili differiscono, e il controllo si ripete finché resta esattamente una soluzione.",
+  killersudoku_sum_goal: "Riempi la griglia come un Sudoku così che ogni gabbia abbia la sua somma.",
+  killersudoku_sum_step1: "Tocca una casella, poi una cifra sotto il tavolo.",
+  killersudoku_sum_step2: "Da 1 a 9 una volta in ogni riga, colonna e riquadro.",
+  killersudoku_sum_step3: "Nessuna cifra due volte dentro una gabbia tratteggiata.",
+  killersudoku_pic_cage: "Somma 4 in due caselle: solo 3 e 1, perché 2 e 2 non è permesso.",
+  killersudoku_sum_end: "Risolto quando tutte le caselle sono piene e tutte le regole valgono.",
+  killersudoku_pic_solved: "Un riquadro finito: ogni cifra da 1 a 9 una volta."
 });
 I18n.markTextLoaded("it");

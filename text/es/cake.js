@@ -42,6 +42,13 @@ Object.assign(STRINGS.es, {
     cake_history_spread_p2: "Las reglas para colocar las piezas vienen de otra familia de rompecabezas de papel y lápiz. En Star Battle, creado por Hans Eendebak para el Campeonato Mundial de Puzles de 2003 en los Países Bajos, se colocan estrellas en las regiones de una cuadrícula, y ninguna puede tocar a otra, ni siquiera en diagonal. Este juego aplica esa regla a las habitaciones y los sospechosos, y añade un pequeño caso que resolver.",
     cake_history_modern_title: "Cómo crea PaperGames cada caso",
     cake_history_modern_p1: "Cada caso aquí proviene del propio generador de PaperGames. Dibuja habitaciones al azar, coloca un sospechoso en cada habitación para que ninguno se toque, pone el pastel con un corto rastro de migas que termina en la habitación de un sospechoso y lo muestra en el plano, luego añade pistas verdaderas hasta que solo una colocación encaje, y elimina toda pista innecesaria.",
-    cake_history_modern_p2: "Después, un segundo solucionador comprueba, razonando paso a paso, que el caso puede resolverse sin adivinar; en el nivel difícil, a veces tiene que pensar un paso por adelantado. Según el tema, los sospechosos son animales o personas, y el caso trata de un pastel desaparecido o un tesoro escondido, así que el rompecabezas es adecuado para niños."
+    cake_history_modern_p2: "Después, un segundo solucionador comprueba, razonando paso a paso, que el caso puede resolverse sin adivinar; en el nivel difícil, a veces tiene que pensar un paso por adelantado. Según el tema, los sospechosos son animales o personas, y el caso trata de un pastel desaparecido o un tesoro escondido, así que el rompecabezas es adecuado para niños.",
+  cake_sum_goal: "Descubre qué animal tomó el pastel.",
+  cake_sum_step1: "Lee las pistas bajo el tablero.",
+  cake_sum_step2: "Elige un animal y luego toca su casilla. Un animal por sala.",
+  cake_sum_step3: "Los animales nunca están uno al lado del otro, ni siquiera en diagonal.",
+  cake_pic_side: "Los vecinos en diagonal no están permitidos.",
+  cake_sum_end: "El animal en la sala donde terminan las migas tomó el pastel.",
+  cake_pic_trail: "Las migas terminan en la sala del perro: el perro tomó el pastel."
 });
 I18n.markTextLoaded("es");

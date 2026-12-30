@@ -28,6 +28,13 @@ Object.assign(STRINGS.pl, {
     ab_history_screen_p1: "Około 1980 roku gry komputerowe przejęły ten pomysł: nowe komnaty w każdej grze, bohater, który staje się silniejszy, i tury czekające na twoją decyzję. Takie gry są popularne do dziś, bo żadna przygoda nie jest taka sama.",
     ab_history_here_title: "Księga przygód w PaperGames",
     ab_history_here_p1: "Księga przygód łączy to w spokojnej formie na czytnik: bez presji czasu, każdy rzut pokazany jako rachunek, trzy miejsca z własnymi komnatami, wrogami i skarbami oraz rodzinny ton – pokonani wrogowie poddają się i uciekają. Wszystkie nazwy i teksty są własne.",
-    ab_history_here_p1_store: ". Wszystkie nazwy i teksty są własne."
+    ab_history_here_p1_store: ". Wszystkie nazwy i teksty są własne.",
+  adventurebook_sum_goal: "Znajdź skarb i przynieś go z powrotem do wejścia.",
+  adventurebook_sum_step1: "Przeczytaj opis pokoju, a potem stuknij jeden z przycisków.",
+  adventurebook_sum_step2: "Test: dwa kości plus twoja wartość muszą osiągnąć wymaganą liczbę.",
+  adventurebook_sum_step3: "W walce atakujesz, bronisz się, używasz przedmiotu lub uciekasz. Potem uderza wróg.",
+  adventurebook_pic_check: "4 i 3 na kościach plus Zręczność 2 dają 9. Wymagano 8: sukces.",
+  adventurebook_sum_end: "Wygrywasz z powrotem przy wejściu ze skarbem. Z 0 punktów życia przygoda dobiega końca.",
+  adventurebook_pic_map: "Okrąg: wejście. Gwiazda: skarb, najdalej stąd. Zawsze możesz wracać."
 });
 I18n.markTextLoaded("pl");

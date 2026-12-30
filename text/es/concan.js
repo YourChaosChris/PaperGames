@@ -24,6 +24,13 @@ Object.assign(STRINGS.es, {
     concan_history_origins_p2: "El origen del juego en sí no es seguro. Algunos historiadores miran hacia antiguos juegos de cartas asiáticos, otros hacia juegos españoles; lo que está claro es que la idea de formar y bajar combinaciones pasó de juegos como el Concan a los muchos juegos de rummy actuales.",
     concan_history_names_title: "El nombre y las reglas",
     concan_history_names_p1: "El nombre se relaciona a menudo con la expresión española «¿con quién?», pero esa explicación no está demostrada. En fuentes inglesas el juego también aparece como Conquian o Coon Can.",
-    concan_history_names_p2: "Como el juego se transmitió jugando y no mediante libros de reglas, existen varias versiones. PaperGames se ciñe a una sencilla y jugable, y la explica en la página de reglas."
+    concan_history_names_p2: "Como el juego se transmitió jugando y no mediante libros de reglas, existen varias versiones. PaperGames se ciñe a una sencilla y jugable, y la explica en la página de reglas.",
+  concan_sum_goal: "Sé el primero en poner once cartas.",
+  concan_sum_step1: "Toma la carta de arriba solo si puedes ponerla de inmediato, si no roba.",
+  concan_sum_step2: "Pon grupos o escaleras, o agrega a tus juegos propios.",
+  concan_sum_step3: "Descarta una carta.",
+  concan_pic_melds: "No hay 8, 9 ni 10: la jota sigue al 7. El as solo es bajo.",
+  concan_pic_take: "Si puedes usar una carta descartada, debes tomarla.",
+  concan_sum_end: "El primero con once cartas sobre la mesa gana al instante."
 });
 I18n.markTextLoaded("es");

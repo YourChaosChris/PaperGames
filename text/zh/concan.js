@@ -24,6 +24,13 @@ Object.assign(STRINGS.zh, {
     concan_history_origins_p2: "这个游戏本身从哪里来并不确定。有些史学家认为源于更古老的亚洲纸牌游戏，另一些则认为源于西班牙游戏；可以肯定的是，组成并亮出牌组的想法从康坎这样的游戏传到了今天的许多拉米游戏中。",
     concan_history_names_title: "名字和规则",
     concan_history_names_p1: "这个名字常被和西班牙语短语“con quién”（“和谁？”）联系在一起，但这种解释并未得到证实。在英文资料中，它也写作 Conquian 或 Coon Can。",
-    concan_history_names_p2: "由于这个游戏是靠玩而不是靠规则书传承的，所以存在多种版本。PaperGames 采用简单好玩的版本，并在规则页面上加以说明。"
+    concan_history_names_p2: "由于这个游戏是靠玩而不是靠规则书传承的，所以存在多种版本。PaperGames 采用简单好玩的版本，并在规则页面上加以说明。",
+  concan_sum_goal: "第一个铺出十一张卡的人获胜。",
+  concan_sum_step1: "只有在可以立即使用时才取顶部的弃牌，否则抽牌。",
+  concan_sum_step2: "铺出套组或顺子，或加入已有的组合。",
+  concan_sum_step3: "弃掉一张卡。",
+  concan_pic_melds: "没有8、9、10：J在7后，A只能作低牌。",
+  concan_pic_take: "若可以使用弃掉的卡，你必须拿走。",
+  concan_sum_end: "第一个桌上有十一张卡的人立即获胜。"
 });
 I18n.markTextLoaded("zh");

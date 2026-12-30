@@ -28,6 +28,13 @@ Object.assign(STRINGS.it, {
     ab_history_screen_p1: "Intorno al 1980 i videogiochi ripresero l’idea: stanze nuove a ogni partita, un eroe che diventa più forte e turni che aspettano la tua decisione. Questi giochi sono ancora amati perché nessuna avventura è uguale a un’altra.",
     ab_history_here_title: "Il Libro d’avventura in PaperGames",
     ab_history_here_p1: "Il Libro d’avventura porta tutto questo in forma tranquilla sull’e-reader: nessuna fretta, ogni lancio mostrato come calcolo, tre luoghi con stanze, nemici e tesori propri e un tono adatto alle famiglie – i nemici sconfitti si arrendono e scappano. Tutti i nomi e i testi sono originali.",
-    ab_history_here_p1_store: ". Tutti i nomi e i testi sono originali."
+    ab_history_here_p1_store: ". Tutti i nomi e i testi sono originali.",
+  adventurebook_sum_goal: "Trova il tesoro e riportalo all’ingresso.",
+  adventurebook_sum_step1: "Leggi la stanza, poi tocca uno dei bottoni.",
+  adventurebook_sum_step2: "Un controllo: due dadi più il tuo valore devono arrivare al numero richiesto.",
+  adventurebook_sum_step3: "In un combattimento attacchi, difendi, usi un oggetto o fuggi. Poi l’avversario colpisce.",
+  adventurebook_pic_check: "4 e 3 sui dadi più Agilità 2 fanno 9. Ne servivano 8: successo.",
+  adventurebook_sum_end: "Vinci tornando all’ingresso con il tesoro. Se hai 0 punti vita l’avventura finisce.",
+  adventurebook_pic_map: "Cerchio: l’ingresso. Stella: il tesoro, più lontano. Puoi sempre tornare indietro."
 });
 I18n.markTextLoaded("it");

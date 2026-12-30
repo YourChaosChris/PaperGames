@@ -27,6 +27,14 @@ Object.assign(STRINGS.ja, {
     cardtactics_history_origins_p1: "自分の駒を盤の反対側へ進めることは、ボードゲームの古くからある目標だ。1883年または1884年にアメリカ人外科医ジョージ・ハワード・モンクスが考案したハルマは、自分の駒をすべて反対側の隅の陣地へ先に移した人が勝つ。",
     cardtactics_history_origins_p2: "ハルマやチェスでは、駒ごとに決まった動き方がある。カード戦術では石に固有の動き方はなく、自分の表向きカードが可能な移動を決め、各側は自分専用のカードを持つ。",
     cardtactics_history_version_title: "このバージョン",
-    cardtactics_history_version_p1: "2026年10月、PaperGamesはルールを書き直した。盤は7行6列、各側に同じ石が6個、各側に専用カードが6枚（3枚は表向き、3枚は裏向きの山札）あり、石を2つホームに届けることが目的。12枚のカード、その矢印と名前はPaperGames独自のもの。"
+    cardtactics_history_version_p1: "2026年10月、PaperGamesはルールを書き直した。盤は7行6列、各側に同じ石が6個、各側に専用カードが6枚（3枚は表向き、3枚は裏向きの山札）あり、石を2つホームに届けることが目的。12枚のカード、その矢印と名前はPaperGames独自のもの。",
+  cardtactics_sum_goal: "自分の石を2つ、向こう側まで運ぶ。",
+  cardtactics_sum_step1: "3枚のオープンカードの1枚を選ぶ。",
+  cardtactics_sum_step2: "自分の石をタップし、カードが許可するマスにタップ。",
+  cardtactics_sum_step3: "使ったカードは山に戻り、新しいカードがめくれる。",
+  cardtactics_pic_cards: "2枚のカード：点は石からの到達マスを示す。",
+  cardtactics_pic_move: "2枚目のカードで、石は斜めに動きを取る。",
+  cardtactics_sum_end: "いちばん奥の列に着いた石は盤を出て数える。2つで勝ち。",
+  cardtactics_pic_home: "石がいちばん奥の列に到着：2つのうち1つがゴール。"
 });
 I18n.markTextLoaded("ja");

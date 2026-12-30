@@ -21,6 +21,14 @@ Object.assign(STRINGS.nl, {
     poch_history_origins_title: "Een heel oud spel",
     poch_history_origins_p1: "Poch is minstens vijfhonderd jaar oud en wordt voor het eerst vermeld in de 15e eeuw. In Duitsland heette het Pochen of Pochspiel en in Frankrijk La Poque, gespeeld met een speciaal bord voor de fiches. Poch geldt als een voorloper van poker, en vergelijkbare spellen met een fichebord worden in veel landen nog steeds gespeeld.",
     poch_history_here_title: "Poch hier",
-    poch_history_here_p1: "PaperGames maakt van Poch een spel voor één persoon tegen één tot drie computers. Het heeft een eigen bord met negen vakken en eigen formuleringen, duurt zes rondes en vraagt geen geld, en de computers wachten tussen hun zetten."
+    poch_history_here_p1: "PaperGames maakt van Poch een spel voor één persoon tegen één tot drie computers. Het heeft een eigen bord met negen vakken en eigen formuleringen, duurt zes rondes en vraagt geen geld, en de computers wachten tussen hun zetten.",
+  poch_sum_goal: "Heb de meeste fiches na zes rondes.",
+  poch_sum_step1: "Fase 1: hoge kaarten van de betaalkleur nemen hun pot.",
+  poch_sum_step2: "Fase 2: bij gelijke kaarten zet je, call je of fold je.",
+  poch_sum_step3: "Fase 3: speel de kaarten uit in een rij van één kleur.",
+  poch_pic_pay: "Harten betalen: koning en vrouw nemen hun potten en het huwelijk.",
+  poch_pic_sets: "Vier (poker) verslaat drie, drie verslaat een paar.",
+  poch_pic_run: "Na de 7 komt de 8, daarna de 9, tot aan de aas.",
+  poch_sum_end: "Wie als eerste alle kaarten kwijtraakt, wint de centrale pot."
 });
 I18n.markTextLoaded("nl");

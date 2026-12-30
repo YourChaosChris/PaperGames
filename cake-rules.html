@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_cake_desc">A detective logic puzzle: one suspect in every room, never two side by side. Use the clues to place them all, then follow the crumb trail to the one who took the cake.</p>
       <p data-i18n="cake_rules_intro">A detective puzzle with a friendly case: one of the animals took the cake, and the clues tell you which one.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="cake_sum_goal">Find out which animal took the cake.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="cake_sum_step1">Read the clues below the board.</li>
+          <li data-i18n="cake_sum_step2">Choose an animal, then tap its square. One animal per room.</li>
+          <li data-i18n="cake_sum_step3">Animals never stand side by side, not even diagonally.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="cake-side"></div>
+          <figcaption data-i18n="cake_pic_side">Diagonal neighbours are not allowed.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="cake_sum_end">The animal in the room where the crumbs end took the cake.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="cake-trail"></div>
+          <figcaption data-i18n="cake_pic_trail">The crumbs end in the dog's room: the dog took the cake.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="cake_rules_basics_title">The rules</h2>
       <dl class="rule-list">
         <dt data-i18n="cake_term_board">The floor plan</dt>
@@ -142,5 +164,8 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="cake-icons.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/cake.js"></script>
 </body>
 </html>

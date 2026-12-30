@@ -30,5 +30,12 @@ Object.assign(STRINGS.pl, {
     cd_history_today_p1: "Już wcześnie istniały gotowe talie startowe, którymi można grać od razu, bez kolekcjonowania. Od lat 2010. gry tego rodzaju często toczy się na ekranie, gdzie komputer liczy moc, życie i obrażenia.",
     cd_history_here_title: "Pojedynek kart w PaperGames",
     cd_history_here_p1: "Pojedynek kart przejmuje podstawową ideę – dwóch magów, istoty i czary kosztujące moc – ale ma własne zasady dotyczące mocy, ręki i talii oraz cztery stałe talie z własnymi postaciami, nazwami i pojęciami. Nic nie trzeba kupować ani zbierać. Talie wyważono w tysiącach partii komputerowych tak, by każda wygrywała około połowy partii z każdą inną.",
+  cardduel_sum_goal: "Zbij życie drugiego maga do 0.",
+  cardduel_sum_step1: "Dobierz kartę. W każdej turze zyskujesz 3 dodatkowe punkty mocy.",
+  cardduel_sum_step2: "Zagrywaj karty: każda kosztuje moc pokazaną w jej okręgu.",
+  cardduel_sum_step3: "Atakuj swoimi stworami, a potem zakończ turę.",
+  cardduel_pic_card: "Kosztuje 2 mocy. Atak 2, życie 3.",
+  cardduel_pic_fight: "Obaj uderzają naraz: każdy traci tyle życia, ile wynosi atak drugiego.",
+  cardduel_sum_end: "Mag może być atakowany przez stwory tylko wtedy, gdy po tej stronie nie ma już stworów. Czary zawsze docierają do maga."
 });
 I18n.markTextLoaded("pl");

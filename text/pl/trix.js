@@ -31,6 +31,13 @@ Object.assign(STRINGS.pl, {
     trix_history_origins_p2: "Ma budowę gry zbiorczej, rodziny, do której należą też europejskie gry takie jak Barbu: gracze na zmianę wybierają ze stałej listy kontraktów – kilku ujemnych, w których unika się określonych kart lub lew, i jednego dodatniego, w którym wykłada się karty w rzędy.",
     trix_history_names_title: "Królestwa, pary i aplikacje",
     trix_history_names_p1: "Słowo „królestwo” na serię pięciu kontraktów każdego gracza należy do języka tej gry, a szczególna rola króla kier daje jej wiele napięcia. Obok gry indywidualnej istnieje bardzo popularna wersja dla par, a wiele grup dodaje zasady podwajania.",
-    trix_history_names_p2: "W ostatnich latach Trix stał się też ulubioną grą na telefonie, gdzie przyjaciele i rodziny z daleka grają razem. PaperGames oferuje prostą wersję indywidualną i dokładnie wyjaśnia na stronie zasad, jak się w nią gra."
+    trix_history_names_p2: "W ostatnich latach Trix stał się też ulubioną grą na telefonie, gdzie przyjaciele i rodziny z daleka grają razem. PaperGames oferuje prostą wersję indywidualną i dokładnie wyjaśnia na stronie zasad, jak się w nią gra.",
+  trix_sum_goal: "Miej najwięcej punktów po wszystkich rozdaniach.",
+  trix_sum_step1: "Właściciel królestwa wybiera jeden z pięciu kontraktów.",
+  trix_sum_step2: "W kontraktach na lewy musisz dokładać do koloru. Nie bierz kart karnych.",
+  trix_sum_step3: "W Trixie układasz karty w rzędach i chcesz się ich pozbyć.",
+  trix_pic_penalty: "Karty karne: król kier 75, każda dama 25, każde karo 10.",
+  trix_pic_row: "Trix: rząd zaczyna się od waleta i rośnie w górę oraz w dół.",
+  trix_sum_end: "Gra kończy się, gdy każdy gracz rozegrał wszystkie pięć kontraktów."
 });
 I18n.markTextLoaded("pl");

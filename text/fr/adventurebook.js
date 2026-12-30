@@ -28,6 +28,13 @@ Object.assign(STRINGS.fr, {
     ab_history_screen_p1: "Vers 1980, des jeux vidéo ont repris l’idée : de nouvelles salles à chaque partie, un héros qui devient plus fort et des tours qui attendent ta décision. Ces jeux restent populaires, car aucune aventure ne ressemble à une autre.",
     ab_history_here_title: "Le Livre d’aventure dans PaperGames",
     ab_history_here_p1: "Le Livre d’aventure réunit tout cela sous une forme calme pour la liseuse : pas de pression du temps, chaque lancer affiché en calcul, trois lieux avec leurs salles, ennemis et trésors, et un ton familial – les ennemis vaincus abandonnent et s’enfuient. Tous les noms et textes sont originaux.",
-    ab_history_here_p1_store: ". Tous les noms et textes sont originaux."
+    ab_history_here_p1_store: ". Tous les noms et textes sont originaux.",
+  adventurebook_sum_goal: "Trouve le trésor et rapporte-le à l'entrée.",
+  adventurebook_sum_step1: "Lis la pièce, puis touche un des boutons.",
+  adventurebook_sum_step2: "Un test : deux dés plus ta valeur doivent atteindre le nombre requis.",
+  adventurebook_sum_step3: "Dans un combat, tu attaques, te défends, utilises un objet ou fuis. Puis l'ennemi frappe.",
+  adventurebook_pic_check: "4 et 3 aux dés plus Agilité 2 font 9. 8 étaient nécessaires : succès.",
+  adventurebook_sum_end: "Tu gagnes en revenant à l'entrée avec le trésor. À 0 point de vie, l'aventure est terminée.",
+  adventurebook_pic_map: "Cercle : l'entrée. Étoile : le trésor, le plus loin. Tu peux toujours revenir."
 });
 I18n.markTextLoaded("fr");

@@ -42,6 +42,13 @@ Object.assign(STRINGS.fr, {
     cake_history_spread_p2: "Les règles de placement de ce jeu viennent d’une autre famille d’énigmes papier-crayon. Dans Star Battle, créé par Hans Eendebak pour le Championnat du monde de puzzles 2003 aux Pays-Bas, on place des étoiles dans les régions d’une grille, et deux étoiles ne peuvent jamais se toucher, même en diagonale. Ce jeu reprend cette règle pour les pièces et les suspects, et ajoute une petite affaire à résoudre.",
     cake_history_modern_title: "Comment PaperGames construit chaque affaire",
     cake_history_modern_p1: "Chaque cas ici provient du générateur de PaperGames. Il tire des pièces au hasard, place un suspect dans chaque pièce de sorte qu'aucun ne se touche, pose le gâteau avec une courte piste de miettes se terminant dans la pièce d'un suspect et l'affiche sur le plan, puis ajoute de vrais indices jusqu'à ce qu'un seul placement convienne, et supprime les indices superflus.",
-    cake_history_modern_p2: "Un deuxième solveur vérifie ensuite que l’affaire peut se résoudre sans deviner, en raisonnant étape par étape ; au niveau difficile, il doit parfois réfléchir un coup à l’avance. Selon le thème, les suspects sont des animaux ou des personnes, et l’affaire porte sur un gâteau disparu ou un trésor caché : l’énigme reste ainsi adaptée aux enfants."
+    cake_history_modern_p2: "Un deuxième solveur vérifie ensuite que l’affaire peut se résoudre sans deviner, en raisonnant étape par étape ; au niveau difficile, il doit parfois réfléchir un coup à l’avance. Selon le thème, les suspects sont des animaux ou des personnes, et l’affaire porte sur un gâteau disparu ou un trésor caché : l’énigme reste ainsi adaptée aux enfants.",
+  cake_sum_goal: "Découvre quel animal a pris le gâteau.",
+  cake_sum_step1: "Lis les indices sous le plateau.",
+  cake_sum_step2: "Choisis un animal, puis touche sa case. Un animal par pièce.",
+  cake_sum_step3: "Les animaux ne se tiennent jamais côte à côte, pas même en diagonale.",
+  cake_pic_side: "Les voisins en diagonale ne sont pas autorisés.",
+  cake_sum_end: "L'animal dans la pièce où finissent les miettes a pris le gâteau.",
+  cake_pic_trail: "Les miettes finissent dans la pièce du chien : le chien a pris le gâteau."
 });
 I18n.markTextLoaded("fr");

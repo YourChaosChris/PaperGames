@@ -36,5 +36,13 @@ Object.assign(STRINGS.fr, {
     backgammon_rules_mahbousa: "Le départ est identique : 15 pions empilés sur la flèche la plus éloignée. Un pion adverse isolé n'est pas frappé mais bloqué : vous posez un de vos pions dessus. Le pion bloqué (affiché sous le vôtre) ne peut plus bouger jusqu'à ce que votre dernier pion quitte cette flèche, et personne d'autre ne peut s'y poser. Vous ne pouvez commencer à sortir vos pions que lorsque vos 15 pions, y compris un pion bloqué, sont dans votre jan intérieur. Une manche vaut 1 point, ou 2 si le perdant n'a sorti aucun pion ; trois points remportent le set. Si plus personne ne peut bouger, la manche se termine et le joueur ayant sorti le plus de pions la remporte.",
     backgammon_term_tawla31: "Tawla 31",
     backgammon_term_mahbousa: "Mahbousa",
+  backgammon_sum_goal: "Sois le premier à retirer tous tes pions du plateau.",
+  backgammon_sum_step1: "Lance deux dés. Chaque dé est un coup ; un double compte quatre fois.",
+  backgammon_sum_step2: "Va vers ton camp. Un point avec deux pions ennemis est fermé.",
+  backgammon_sum_step3: "Un pion ennemi seul peut être frappé. Il doit repartir du début.",
+  backgammon_pic_move: "Avec 3 et 2, un pion bouge de 8 à 5 à 3.",
+  backgammon_pic_hit: "La case 5 est fermée. Avec un 2, tu frappes le pion seul sur 4.",
+  backgammon_sum_end: "Quand tous tes pions sont à la maison, tu les retires. Le premier gagne.",
+  backgammon_pic_off: "Tous les pions sont à la maison : un 6 en retire un du point 6."
 });
 I18n.markTextLoaded("fr");

@@ -28,6 +28,13 @@ Object.assign(STRINGS.nl, {
     ab_history_screen_p1: "Rond 1980 namen computerspellen het idee over: voor elk spel nieuwe kamers, een held die sterker wordt en beurten die wachten tot je beslist. Zulke spellen zijn nog steeds geliefd, omdat geen avontuur hetzelfde is.",
     ab_history_here_title: "Het Avonturenboek in PaperGames",
     ab_history_here_p1: "Het Avonturenboek brengt dit rustig naar de e-reader: geen tijdsdruk, elke worp als som, drie plekken met eigen kamers, vijanden en schatten, en een gezinsvriendelijke toon – verslagen vijanden geven op en rennen weg. Alle namen en teksten zijn eigen.",
-    ab_history_here_p1_store: ". Alle namen en teksten zijn eigen."
+    ab_history_here_p1_store: ". Alle namen en teksten zijn eigen.",
+  adventurebook_sum_goal: "Vind de schat en breng hem terug naar de ingang.",
+  adventurebook_sum_step1: "Lees de kamer, tik daarna op een van de knoppen.",
+  adventurebook_sum_step2: "Een check: twee dobbelstenen plus je waarde moeten het benodigde getal bereiken.",
+  adventurebook_sum_step3: "In een gevecht kun je aanvallen, verdedigen, een voorwerp gebruiken of vluchten. Daarna slaat de vijand.",
+  adventurebook_pic_check: "4 en 3 op de dobbelstenen plus Behendigheid 2 geven 9. 8 was nodig: geslaagd.",
+  adventurebook_sum_end: "Je wint terug bij de ingang met de schat. Bij 0 levenspunten is het avontuur voorbij.",
+  adventurebook_pic_map: "Cirkel: de ingang. Ster: de schat, het verst weg. Je kunt altijd teruggaan."
 });
 I18n.markTextLoaded("nl");

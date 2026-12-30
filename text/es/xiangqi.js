@@ -45,6 +45,14 @@ Object.assign(STRINGS.es, {
     xiangqi_history_evolution_p2: "El cañón es la única pieza verdaderamente original del Xiangqi, sin equivalente en el ajedrez ni en sus otros descendientes; de forma bastante apropiada, ya que se añadió específicamente para reflejar la introducción de las primeras armas de pólvora en la guerra china, siglos después de que las demás piezas ya se hubieran asentado en sus papeles.",
     xiangqi_history_modern_title: "Cientos de millones de jugadores",
     xiangqi_history_modern_p1: "El Xiangqi sigue siendo uno de los juegos de mesa más practicados del planeta, especialmente en China, Vietnam y las comunidades chinas de todo el mundo, con ligas profesionales, torneos televisados y patrocinios dedicados no muy distintos de los del ajedrez en Occidente.",
-    xiangqi_history_modern_p2: "Al igual que con el ajedrez internacional, los ordenadores han transformado el juego de élite: los motores fuertes de Xiangqi analizan hoy el juego a un nivel muy superior al de cualquier humano, y el Xiangqi se ha convertido en un referente estándar —junto al ajedrez, el Go y el shogi— para poner a prueba la IA de juegos de propósito general."
+    xiangqi_history_modern_p2: "Al igual que con el ajedrez internacional, los ordenadores han transformado el juego de élite: los motores fuertes de Xiangqi analizan hoy el juego a un nivel muy superior al de cualquier humano, y el Xiangqi se ha convertido en un referente estándar —junto al ajedrez, el Go y el shogi— para poner a prueba la IA de juegos de propósito general.",
+  xiangqi_sum_goal: "Da jaque mate al general enemigo.",
+  xiangqi_sum_step1: "Toca tu pieza y luego un punto marcado. Empieza el rojo.",
+  xiangqi_sum_step2: "El caballo va un paso recto, luego uno en diagonal. Una pieza justo al lado bloquea ese camino.",
+  xiangqi_sum_step3: "El cañón se mueve como el carro, pero solo captura al saltar sobre una pieza.",
+  xiangqi_pic_horse: "Los puntos muestran adónde puede ir el caballo. La pieza a su derecha bloquea dos puntos.",
+  xiangqi_pic_cannon: "El cañón puede saltar por encima del soldado y capturar el carro detrás.",
+  xiangqi_sum_end: "Ganas por jaque mate o cuando tu oponente ya no tiene movimientos.",
+  xiangqi_pic_generals: "Los dos generales nunca deben mirarse. La pieza del medio no puede salir de la línea."
 });
 I18n.markTextLoaded("es");

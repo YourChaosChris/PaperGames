@@ -21,6 +21,14 @@ Object.assign(STRINGS.es, {
     poch_history_origins_title: "Un juego muy antiguo",
     poch_history_origins_p1: "El Poch tiene al menos quinientos años y aparece por primera vez en el siglo XV. En Alemania se jugaba como Pochen o Pochspiel y en Francia como La Poque, con un tablero especial para las fichas. El Poch se cuenta entre los antecesores del póker, y juegos parecidos con tablero de fichas se siguen jugando en muchos países.",
     poch_history_here_title: "Poch aquí",
-    poch_history_here_p1: "PaperGames convierte el Poch en un juego para una persona contra uno a tres ordenadores. Tiene su propio tablero de nueve casillas y su propia redacción, dura seis manos y no necesita dinero, y los ordenadores esperan entre sus jugadas."
+    poch_history_here_p1: "PaperGames convierte el Poch en un juego para una persona contra uno a tres ordenadores. Tiene su propio tablero de nueve casillas y su propia redacción, dura seis manos y no necesita dinero, y los ordenadores esperan entre sus jugadas.",
+  poch_sum_goal: "Termina con más fichas que nadie tras seis manos.",
+  poch_sum_step1: "Etapa 1: las cartas altas del palo pagador se llevan su bote.",
+  poch_sum_step2: "Etapa 2: con cartas iguales apuestas, igualas o te retiras.",
+  poch_sum_step3: "Etapa 3: juega las cartas en una fila del mismo palo.",
+  poch_pic_pay: "Los corazones pagan: rey y reina se llevan sus botes y el matrimonio.",
+  poch_pic_sets: "Cuatro ganan a tres, tres ganan a una pareja.",
+  poch_pic_run: "Después del 7 viene el 8, luego el 9, hasta el as.",
+  poch_sum_end: "Quien se deshaga de todas sus cartas primero gana el bote central."
 });
 I18n.markTextLoaded("es");

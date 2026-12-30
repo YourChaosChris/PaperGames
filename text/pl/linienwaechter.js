@@ -25,6 +25,13 @@ Object.assign(STRINGS.pl, {
     linienwaechter_history_origins_p2: "Hetman porusza się wzdłuż wierszy, kolumn i przekątnych – dokładnie po tych liniach, które obserwuje tu strażnik. Strażnicy w tej łamigłówce nigdy się nie poruszają; trzeba ich jedynie odpowiednio rozmieścić.",
     linienwaechter_history_names_title: "Obszary",
     linienwaechter_history_names_p1: "Strażnicy linii dodają obszary do starej łamigłówki: spośród wielu sposobów umieszczania strażników tylko jeden umieszcza strażnika w każdym obszarze. Obszary podpowiadają, od czego zacząć.",
-    linienwaechter_history_names_p2: "Każda łamigłówka tutaj jest tworzona na świeżo na Twoim urządzeniu: wybierane jest prawidłowe rozmieszczenie, wokół niego rosną obszary, a łamigłówka jest zachowywana tylko wtedy, gdy wbudowany algorytm znajdzie dokładnie jedno rozwiązanie."
+    linienwaechter_history_names_p2: "Każda łamigłówka tutaj jest tworzona na świeżo na Twoim urządzeniu: wybierane jest prawidłowe rozmieszczenie, wokół niego rosną obszary, a łamigłówka jest zachowywana tylko wtedy, gdy wbudowany algorytm znajdzie dokładnie jedno rozwiązanie.",
+  linienwaechter_sum_goal: "Umieść dokładnie jednego strażnika w każdym obszarze.",
+  linienwaechter_sum_step1: "Stuknij komórkę, aby postawić strażnika, stuknij ponownie, aby go usunąć.",
+  linienwaechter_sum_step2: "Strażnik widzi swój wiersz, kolumnę i oba skosy.",
+  linienwaechter_sum_step3: "Żaden strażnik nie może stać na obserwowanej linii.",
+  linienwaechter_pic_watch: "Krzyżyki pokazują każde pole, które ten strażnik obserwuje.",
+  linienwaechter_sum_end: "Rozwiązane, gdy każdy obszar ma strażnika i żaden nie widzi innego.",
+  linienwaechter_pic_solved: "Rozwiązana plansza: jeden strażnik na obszar."
 });
 I18n.markTextLoaded("pl");

@@ -42,6 +42,13 @@ Object.assign(STRINGS.nl, {
     cake_history_spread_p2: "De plaatsingsregels van dit spel komen uit een andere familie puzzels met papier en pen. Bij Star Battle, bedacht door Hans Eendebak voor het Wereldkampioenschap Puzzelen van 2003 in Nederland, plaats je sterren in de gebieden van een rooster. Twee sterren mogen elkaar nooit raken, ook niet diagonaal. Dit spel gebruikt die regel voor kamers en verdachten en voegt er een kleine zaak aan toe om op te lossen.",
     cake_history_modern_title: "Hoe PaperGames elke zaak maakt",
     cake_history_modern_p1: "Elke zaak hier komt van de generator van PaperGames zelf. Deze tekent willekeurige kamers, plaatst één verdachte in elke kamer zodat geen twee elkaar raken, legt de taart neer met een kort kruimelspoor dat eindigt in de kamer van één verdachte en toont dit op de plattegrond, voegt dan ware aanwijzingen toe tot precies één plaatsing klopt, en verwijdert elke onnodige aanwijzing.",
-    cake_history_modern_p2: "Een tweede oplosser die stap voor stap redeneert, controleert of de zaak zonder gokken kan worden opgelost; bij moeilijk moet die soms ook één stap vooruitdenken. Afhankelijk van het thema zijn de verdachten dieren of mensen en gaat het om een verdwenen taart of een verborgen schat. Zo blijft de puzzel geschikt voor kinderen."
+    cake_history_modern_p2: "Een tweede oplosser die stap voor stap redeneert, controleert of de zaak zonder gokken kan worden opgelost; bij moeilijk moet die soms ook één stap vooruitdenken. Afhankelijk van het thema zijn de verdachten dieren of mensen en gaat het om een verdwenen taart of een verborgen schat. Zo blijft de puzzel geschikt voor kinderen.",
+  cake_sum_goal: "Ontdek welk dier de cake heeft genomen.",
+  cake_sum_step1: "Lees de aanwijzingen onder het bord.",
+  cake_sum_step2: "Kies een dier, tik dan op zijn vakje. Eén dier per kamer.",
+  cake_sum_step3: "Dieren staan nooit naast elkaar, zelfs niet diagonaal.",
+  cake_pic_side: "Diagonale buren zijn niet toegestaan.",
+  cake_sum_end: "Het dier in de kamer waar de kruimels eindigen, heeft de cake genomen.",
+  cake_pic_trail: "De kruimels eindigen in de kamer van de hond: de hond nam de cake."
 });
 I18n.markTextLoaded("nl");

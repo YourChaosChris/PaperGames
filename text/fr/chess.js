@@ -41,6 +41,14 @@ Object.assign(STRINGS.fr, {
     chess_history_spread_p2: "La plus grande refonte du jeu est survenue à la fin du 15e siècle en Espagne et en Italie, quand la dame et le fou ont soudainement acquis leurs déplacements modernes bien plus amples. Le changement était si radical que le nouveau jeu a été surnommé « les échecs de la dame folle » - et c'est essentiellement le jeu pratiqué partout dans le monde depuis.",
     chess_history_modern_title: "L'ère moderne",
     chess_history_modern_p1: "Les règles ont été progressivement standardisées au cours du 19e siècle, et le premier championnat du monde officiel a eu lieu en 1886. La FIDE, la fédération internationale des échecs, a été fondée en 1924 et organise le championnat depuis 1948.",
-    chess_history_modern_p2: "Les ordinateurs ont une nouvelle fois transformé le jeu : Deep Blue, d'IBM, a battu le champion du monde Garry Kasparov en 1997, et aujourd'hui des moteurs comme Stockfish et AlphaZero jouent bien au-delà du niveau humain, changeant la façon même dont le jeu est étudié au plus haut niveau."
+    chess_history_modern_p2: "Les ordinateurs ont une nouvelle fois transformé le jeu : Deep Blue, d'IBM, a battu le champion du monde Garry Kasparov en 1997, et aujourd'hui des moteurs comme Stockfish et AlphaZero jouent bien au-delà du niveau humain, changeant la façon même dont le jeu est étudié au plus haut niveau.",
+  chess_sum_goal: "Mets échec et mat au roi ennemi.",
+  chess_sum_step1: "Touche ta pièce, puis une case marquée. Le blanc commence.",
+  chess_sum_step2: "Chaque type de pièce bouge à sa manière. Seul le cavalier saute.",
+  chess_sum_step3: "Ton roi ne doit jamais rester en échec.",
+  chess_pic_knight: "Le cavalier va de deux cases dans une direction et une sur le côté.",
+  chess_pic_castle: "Roque : le roi avance de deux cases, la tour saute à côté de lui.",
+  chess_sum_end: "Le roi est en échec et ne peut pas fuir : échec et mat. Sans échec et sans coup, c'est un nul.",
+  chess_pic_mate: "La tour va sur la dernière rangée. Les pions du roi le bloquent : mat."
 });
 I18n.markTextLoaded("fr");

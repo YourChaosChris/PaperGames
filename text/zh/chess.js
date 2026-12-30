@@ -41,6 +41,14 @@ Object.assign(STRINGS.zh, {
     chess_history_spread_p2: "这款游戏最大的一次变革发生在 15 世纪末的西班牙和意大利，王后与象突然获得了如今我们熟悉的、纵横驰骋般的走法。这一变化如此剧烈，以至于新版规则一度被戏称为“疯后国际象棋”——而它基本上就是自那以后全世界通行的国际象棋。",
     chess_history_modern_title: "现代时期",
     chess_history_modern_p1: "19 世纪，国际象棋的规则逐步走向标准化，首届官方世界国际象棋锦标赛于 1886 年举行。国际棋联（FIDE）成立于 1924 年，自 1948 年起一直负责组织世界锦标赛。",
-    chess_history_modern_p2: "计算机再一次重塑了这项运动：IBM 的“深蓝”于 1997 年击败了世界冠军加里·卡斯帕罗夫，如今 Stockfish、AlphaZero 等引擎的棋力早已远超人类，甚至改变了顶尖棋手研究这项运动的方式。"
+    chess_history_modern_p2: "计算机再一次重塑了这项运动：IBM 的“深蓝”于 1997 年击败了世界冠军加里·卡斯帕罗夫，如今 Stockfish、AlphaZero 等引擎的棋力早已远超人类，甚至改变了顶尖棋手研究这项运动的方式。",
+  chess_sum_goal: "将死对方国王。",
+  chess_sum_step1: "先点选你的棋子，再点标记的格子。白方先走。",
+  chess_sum_step2: "每种棋子都有自己的走法。只有马会跳。",
+  chess_sum_step3: "你的王不能处于被将军状态。",
+  chess_pic_knight: "马走两格，再向旁边走一格。",
+  chess_pic_castle: "王车易位：王走两格，车跳到王旁边。",
+  chess_sum_end: "王被将军且无法逃脱：将死。没有被将军又无棋可走则和棋。",
+  chess_pic_mate: "车走到最后一排。自己的兵挡住了王：将死。"
 });
 I18n.markTextLoaded("zh");

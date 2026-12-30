@@ -27,6 +27,14 @@ Object.assign(STRINGS.fr, {
     cardtactics_history_origins_p1: "Amener ses propres pièces de l’autre côté du plateau est un vieux but des jeux de société. Halma, inventé en 1883 ou 1884 par le chirurgien américain George Howard Monks, se gagne en étant le premier à déplacer toutes ses pièces dans le camp du coin opposé.",
     cardtactics_history_origins_p2: "Dans Halma et aux échecs, chaque pièce se déplace toujours de la même façon. Dans Tactique de Cartes, une pierre n’a pas de mouvement propre : tes cartes visibles déterminent les déplacements possibles, et chaque camp a ses propres cartes.",
     cardtactics_history_version_title: "Cette version",
-    cardtactics_history_version_p1: "PaperGames a réécrit les règles en octobre 2026 : un plateau de 7 rangées sur 6 colonnes, six pierres identiques par camp, six cartes propres à chaque camp (trois visibles, trois dans une pile face cachée) et l’objectif d’amener deux pierres à la maison. Les douze cartes, leurs flèches et leurs noms sont propres à PaperGames."
+    cardtactics_history_version_p1: "PaperGames a réécrit les règles en octobre 2026 : un plateau de 7 rangées sur 6 colonnes, six pierres identiques par camp, six cartes propres à chaque camp (trois visibles, trois dans une pile face cachée) et l’objectif d’amener deux pierres à la maison. Les douze cartes, leurs flèches et leurs noms sont propres à PaperGames.",
+  cardtactics_sum_goal: "Amène deux de tes pions de l'autre côté.",
+  cardtactics_sum_step1: "Choisis l'une de tes trois cartes ouvertes.",
+  cardtactics_sum_step2: "Touche l'un de tes pions, puis une case que la carte autorise.",
+  cardtactics_sum_step3: "La carte utilisée retourne dans ta pile et une nouvelle est retournée.",
+  cardtactics_pic_cards: "Deux cartes : les points montrent les cases atteintes depuis ton pion.",
+  cardtactics_pic_move: "Avec la deuxième carte, ton pion bouge en diagonale et capture.",
+  cardtactics_sum_end: "Un pion sur la dernière rangée quitte le plateau et compte. Deux pions ainsi gagnent.",
+  cardtactics_pic_home: "Ton pion atteint la dernière rangée : un sur deux est arrivé."
 });
 I18n.markTextLoaded("fr");

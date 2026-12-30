@@ -45,6 +45,14 @@ Object.assign(STRINGS.it, {
     xiangqi_history_evolution_p2: "Il Cannone è l'unico pezzo veramente originale dello Xiangqi, senza equivalenti negli scacchi o negli altri suoi discendenti - il che è appropriato, dato che fu aggiunto proprio per riflettere l'introduzione delle prime armi da fuoco a polvere da sparo nella guerra cinese, secoli dopo che gli altri pezzi avevano già assunto i loro ruoli.",
     xiangqi_history_modern_title: "Centinaia di milioni di giocatori",
     xiangqi_history_modern_p1: "Lo Xiangqi resta uno dei giochi da tavolo più praticati al mondo, specialmente in Cina, Vietnam e nelle comunità cinesi in tutto il mondo, con leghe professionistiche, tornei televisivi e sponsorizzazioni dedicate, non diversamente dagli scacchi in Occidente.",
-    xiangqi_history_modern_p2: "Come per gli scacchi internazionali, i computer hanno trasformato il gioco d'élite: potenti motori di Xiangqi analizzano oggi il gioco a un livello ben oltre quello di qualsiasi umano, e lo Xiangqi è diventato un banco di prova standard - insieme a scacchi, Go e shogi - per testare intelligenze artificiali generaliste da gioco."
+    xiangqi_history_modern_p2: "Come per gli scacchi internazionali, i computer hanno trasformato il gioco d'élite: potenti motori di Xiangqi analizzano oggi il gioco a un livello ben oltre quello di qualsiasi umano, e lo Xiangqi è diventato un banco di prova standard - insieme a scacchi, Go e shogi - per testare intelligenze artificiali generaliste da gioco.",
+  xiangqi_sum_goal: "Dai scacco matto al generale nemico.",
+  xiangqi_sum_step1: "Tocca il tuo pezzo, poi un punto segnato. Inizia il rosso.",
+  xiangqi_sum_step2: "Il cavallo va una casella dritta, poi una in diagonale. Un pezzo subito accanto lo blocca.",
+  xiangqi_sum_step3: "Il cannone si muove come il carro, ma cattura solo saltando esattamente un pezzo.",
+  xiangqi_pic_horse: "I puntini indicano dove può andare il cavallo. Il pezzo a destra gli blocca due caselle.",
+  xiangqi_pic_cannon: "Il cannone può saltare sopra il soldato e catturare il carro dietro di lui.",
+  xiangqi_sum_end: "Vinci facendo scacco matto, o quando l’avversario non ha più mosse.",
+  xiangqi_pic_generals: "I due generali non possono mai guardarsi in faccia. Il pezzo tra loro non può uscire dalla linea."
 });
 I18n.markTextLoaded("it");

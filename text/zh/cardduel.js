@@ -30,5 +30,12 @@ Object.assign(STRINGS.zh, {
     cd_history_today_p1: "很早就有了无需收集、拿来就能玩的现成入门牌组。自 2010 年代起，这类游戏常在屏幕上进行，由电脑计算法力、生命和伤害。",
     cd_history_here_title: "PaperGames 中的卡牌对决",
     cd_history_here_p1: "卡牌对决保留了基本思路——两位法师、生物与消耗法力的法术——但对法力、手牌和牌库设有自己的规则，并采用四套固定牌组，各有自己的角色、名称和术语。无需购买或收集。这些牌组经过数千局电脑对局调整，使每套牌组对其他任何一套都能赢下大约一半的对局。",
+  cardduel_sum_goal: "把另一位法师的生命降到0。",
+  cardduel_sum_step1: "抽一张卡。每回合你额外获得3点力量。",
+  cardduel_sum_step2: "打出卡牌：每张卡的圆圈内显示所需力量。",
+  cardduel_sum_step3: "用你的生物攻击，然后结束你的回合。",
+  cardduel_pic_card: "费用2点力量。攻击力2，生命3。",
+  cardduel_pic_fight: "双方同时攻击：各失去对方的攻击力相同的生命。",
+  cardduel_sum_end: "只有当该方没有生物时，法师才会被生物攻击。法术总能直接击中法师。"
 });
 I18n.markTextLoaded("zh");

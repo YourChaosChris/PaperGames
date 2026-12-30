@@ -24,6 +24,13 @@ Object.assign(STRINGS.en, {
     concan_history_origins_p2: "Where the game itself came from is not certain. Some historians look to older Asian card games, others to Spanish ones; what is clear is that the idea of building and laying out melds spread from games like Concan into the many rummy games played today.",
     concan_history_names_title: "The Name and the Rules",
     concan_history_names_p1: "The name is often connected with the Spanish phrase 'con quién' ('with whom?'), but that explanation is not proven. The game is also written Conquian or Coon Can in English sources.",
-    concan_history_names_p2: "Because the game was passed on by playing rather than by rule books, several versions exist. PaperGames keeps to a simple, playable one and explains it on the rules page."
+    concan_history_names_p2: "Because the game was passed on by playing rather than by rule books, several versions exist. PaperGames keeps to a simple, playable one and explains it on the rules page.",
+    concan_sum_goal: "Be first to lay out eleven cards.",
+    concan_sum_step1: "Take the top discard only if you can lay it out at once, else draw.",
+    concan_sum_step2: "Lay out sets or runs, or add to your own melds.",
+    concan_sum_step3: "Discard one card.",
+    concan_pic_melds: "There are no 8, 9 or 10: the jack follows the 7. The ace is only low.",
+    concan_pic_take: "If you can use a discarded card, you must take it.",
+    concan_sum_end: "The first with eleven cards on the table wins at once.",
 });
 I18n.markTextLoaded("en");

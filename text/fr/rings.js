@@ -23,6 +23,12 @@ Object.assign(STRINGS.fr, {
     rg_history_disk_title: "Le disque de chiffrement d'Alberti",
     rg_history_disk_p1: "En 1467, le savant italien Leon Battista Alberti a décrit dans son traité sur les chiffres un disque de deux anneaux réunis par une goupille : un anneau extérieur fixe portant des lettres et un anneau intérieur tournant portant d'autres signes. En tournant l'anneau intérieur, chaque lettre recevait un autre signe. On le considère comme le premier exemple de chiffre à plusieurs alphabets.",
     rg_history_game_title: "Des anneaux en énigme",
-    rg_history_game_p1: "Les énigmes où l'on tourne des anneaux ou des disques illustrés jusqu'à ce que tout s'aligne existent aujourd'hui sous bien des formes, en jouets comme dans les livres d'énigmes. La version d'ici, avec jusqu'à cinq anneaux et, en Difficile, des anneaux qui entraînent leur voisin, est faite pour PaperGames. L'ordinateur vérifie chaque énigme et compte son nombre minimal de coups."
+    rg_history_game_p1: "Les énigmes où l'on tourne des anneaux ou des disques illustrés jusqu'à ce que tout s'aligne existent aujourd'hui sous bien des formes, en jouets comme dans les livres d'énigmes. La version d'ici, avec jusqu'à cinq anneaux et, en Difficile, des anneaux qui entraînent leur voisin, est faite pour PaperGames. L'ordinateur vérifie chaque énigme et compte son nombre minimal de coups.",
+  rings_sum_goal: "Tourne les anneaux jusqu'à ce que chaque rayon montre une forme.",
+  rings_sum_step1: "Chaque anneau a deux boutons : un champ à gauche ou à droite.",
+  rings_sum_step2: "Un rayon est une tranche entre deux lignes pointillées.",
+  rings_sum_step3: "En Difficile, un anneau fait aussi tourner le suivant vers l'extérieur.",
+  rings_sum_end: "Résolu quand chaque rayon montre la même forme sur chaque anneau.",
+  rings_pic_turn: "Un tour de l'anneau extérieur vers la droite le résout."
 });
 I18n.markTextLoaded("fr");

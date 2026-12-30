@@ -79,6 +79,32 @@
       <p class="game-lead" data-i18n="home_card_tactics_desc">Race your stones across the board - each side plays its own move cards, three open, the rest face down.</p>
       <p data-i18n="cardtactics_rules_intro">A quick reference for how PaperGames plays this card-driven race across the board.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="cardtactics_sum_goal">Bring two of your stones to the other side.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="cardtactics_sum_step1">Pick one of your three open cards.</li>
+          <li data-i18n="cardtactics_sum_step2">Tap one of your stones, then a square the card allows.</li>
+          <li data-i18n="cardtactics_sum_step3">The used card goes back to your pile and a new one is turned up.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="cardtactics-cards"></div>
+          <figcaption data-i18n="cardtactics_pic_cards">Two cards: the dots show the squares reached from your stone.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="cardtactics-move"></div>
+          <figcaption data-i18n="cardtactics_pic_move">With the second card your stone moves diagonally and captures.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="cardtactics_sum_end">A stone on the far row leaves the board and counts. Two such stones win.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="cardtactics-home"></div>
+          <figcaption data-i18n="cardtactics_pic_home">Your stone reaches the far row: one of two is home.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="cardtactics_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt><span class="cardtactics-icon-piece cardtactics-icon-piece-black" aria-hidden="true"></span> <span data-i18n="cardtactics_term_setup">The setup</span></dt>
@@ -126,5 +152,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/cardtactics.js"></script>
 </body>
 </html>

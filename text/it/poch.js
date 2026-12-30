@@ -21,6 +21,14 @@ Object.assign(STRINGS.it, {
     poch_history_origins_title: "Un gioco antichissimo",
     poch_history_origins_p1: "Il Poch ha almeno cinquecento anni ed è attestato per la prima volta nel XV secolo. In Germania si chiamava Pochen o Pochspiel e in Francia La Poque, e si giocava con una tavola speciale per i gettoni. Il Poch è considerato tra i precursori del poker, e giochi simili con una tavola per i gettoni si giocano ancora in molti paesi.",
     poch_history_here_title: "Il Poch qui",
-    poch_history_here_p1: "PaperGames trasforma il Poch in un gioco per una persona contro da uno a tre computer. Ha una propria tavola con nove buche e una formulazione propria, dura sei mani e non richiede denaro, e i computer aspettano tra una mossa e l’altra."
+    poch_history_here_p1: "PaperGames trasforma il Poch in un gioco per una persona contro da uno a tre computer. Ha una propria tavola con nove buche e una formulazione propria, dura sei mani e non richiede denaro, e i computer aspettano tra una mossa e l’altra.",
+  poch_sum_goal: "Avere più fiches dopo sei mani.",
+  poch_sum_step1: "Fase 1: le carte alte del seme di pagamento prendono il loro piatto.",
+  poch_sum_step2: "Fase 2: con carte uguali scommetti, chiami o passi.",
+  poch_sum_step3: "Fase 3: gioca le carte in fila di un seme.",
+  poch_pic_pay: "I cuori pagano: re e regina prendono i loro piatti e il matrimonio.",
+  poch_pic_sets: "Il poker batte il tris, il tris batte una coppia.",
+  poch_pic_run: "Dopo il 7 viene l’8, poi il 9, fino all’asso.",
+  poch_sum_end: "Chi elimina tutte le carte per primo vince il piatto centrale."
 });
 I18n.markTextLoaded("it");

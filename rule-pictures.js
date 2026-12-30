@@ -55,6 +55,33 @@ const RulePictures = (function () {
     return svg(w * CELL + 4, h * CELL + 4, b);
   }
 
+  // A square grid for any board: draw(ch, x, y, c, r, col) fills a cell.
+  // opts: size, thick(r, c) -> area id for thick area borders, dashed.
+  function grid(rows, draw, opts) {
+    const o = opts || {}, c = o.size || CELL, h = rows.length, w = rows[0].length;
+    let b = "";
+    for (let r = 0; r < h; r++) for (let k = 0; k < w; k++) {
+      const x = k * c + 3, y = r * c + 3;
+      b += '<rect x="' + x + '" y="' + y + '" width="' + c + '" height="' + c + '" fill="#fff" stroke="' + INK + '" stroke-width="1"/>';
+      b += draw(rows[r][k], x, y, c, r, k);
+    }
+    if (o.areas) {
+      const id = (r, k) => (r < 0 || k < 0 || r >= h || k >= w) ? null : o.areas[r][k];
+      const extra = o.dashed ? ' stroke-dasharray="4 3"' : "", width = o.dashed ? 2 : 3.5;
+      for (let r = 0; r <= h; r++) for (let k = 0; k < w; k++) if (id(r - 1, k) !== id(r, k)) b += line(k * c + 3, r * c + 3, (k + 1) * c + 3, r * c + 3, width, extra);
+      for (let r = 0; r < h; r++) for (let k = 0; k <= w; k++) if (id(r, k - 1) !== id(r, k)) b += line(k * c + 3, r * c + 3, k * c + 3, (r + 1) * c + 3, width, extra);
+    }
+    return svg(w * c + 6, h * c + 6, b);
+  }
+  // Puts a finished <svg ...> drawing (a game's own piece) into a cell.
+  function nest(markup, x, y, size) { return markup.replace(/<svg[^>]*?viewBox="([^"]*)"/, (m, box) => m.replace("<svg", '<svg x="' + x + '" y="' + y + '" width="' + size + '" height="' + size + '"')); }
+  function disc(x, y, r, black, width) { return '<circle cx="' + x + '" cy="' + y + '" r="' + r + '" fill="' + (black ? INK : "#fff") + '" stroke="' + INK + '" stroke-width="' + (width || 2.5) + '"/>'; }
+  function cross(x, y, r) { return line(x - r, y - r, x + r, y + r, 3) + line(x + r, y - r, x - r, y + r, 3); }
+  function arrow(x1, y1, x2, y2) {
+    const len = Math.hypot(x2 - x1, y2 - y1), ux = (x2 - x1) / len, uy = (y2 - y1) / len;
+    return line(x1, y1, x2, y2, 3) + '<path d="M' + x2 + " " + y2 + "L" + (x2 - ux * 8 - uy * 6) + " " + (y2 - uy * 8 + ux * 6) + "L" + (x2 - ux * 8 + uy * 6) + " " + (y2 - uy * 8 - ux * 6) + 'Z" fill="' + INK + '"/>';
+  }
+  const times = (t) => '<span class="rule-pic-times">' + t + "</span>";
   // The positions, also checked against TablutCore by tests/rule-pictures.js.
   // at: where the cut-out sits on the 9 x 9 board.
   const TABLUT = {
@@ -169,6 +196,6 @@ const RulePictures = (function () {
 
   // The kit for the games in rule-pics/<slug>.js.
   return { TABLUT: TABLUT, ROMME: ROMME, ROW: ROW, SOLVED: SOLVED, PICTURES: PICTURES,
-    INK: INK, svg: svg, gtile: gtile, french: french, stack: stack, line: line, text: text, pair: pair, group: group, mark: mark, board: board, tile: tile, cards: cards, next: next };
+    INK: INK, svg: svg, grid: grid, nest: nest, disc: disc, cross: cross, arrow: arrow, times: times, gtile: gtile, french: french, stack: stack, line: line, text: text, pair: pair, group: group, mark: mark, board: board, tile: tile, cards: cards, next: next };
 })();
 if (typeof module !== "undefined") module.exports = RulePictures;

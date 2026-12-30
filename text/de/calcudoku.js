@@ -25,6 +25,13 @@ Object.assign(STRINGS.de, {
     calcudoku_history_origins_p2: "Unter der Rechnerei liegt das lateinische Quadrat – ein Gitter, in dem jedes Zeichen in jeder Zeile und Spalte genau einmal vorkommt. Mathematiker wie Leonhard Euler untersuchten es im 18. Jahrhundert, und es steckt auch im Kern des Sudoku.",
     calcudoku_history_names_title: "Viele Namen, ein Rätsel",
     calcudoku_history_names_p1: "Dieselbe Rätselart erscheint kommerziell auch unter dem Namen KenKen. KenKen ist eine eingetragene Marke der Nextoy LLC. PaperGames steht in keiner Verbindung zur Nextoy LLC und verwendet stattdessen den allgemeinen Namen Calcudoku.",
-    calcudoku_history_names_p2: "Jedes Calcudoku hier entsteht frisch auf deinem Gerät: Ein zufälliges lateinisches Quadrat wird in Käfige zerlegt, jeder Käfig bekommt ein Rechenzeichen mit ganzzahligem Ergebnis, und ein eingebauter Löser behält nur Zerlegungen mit genau einer Lösung."
+    calcudoku_history_names_p2: "Jedes Calcudoku hier entsteht frisch auf deinem Gerät: Ein zufälliges lateinisches Quadrat wird in Käfige zerlegt, jeder Käfig bekommt ein Rechenzeichen mit ganzzahligem Ergebnis, und ein eingebauter Löser behält nur Zerlegungen mit genau einer Lösung.",
+    calcudoku_sum_goal: "Jede Ziffer einmal je Zeile und Spalte, und jeder Käfig ergibt seine Zahl.",
+    calcudoku_sum_step1: "Tippe ein Feld an, dann eine Ziffer unter dem Gitter.",
+    calcudoku_sum_step2: "Die kleine Angabe nennt die Zielzahl und die Rechenart.",
+    calcudoku_sum_step3: "Bei minus und geteilt rechnest du von der größeren Ziffer aus.",
+    calcudoku_pic_cage: "3× in zwei Feldern: Nur 3 und 1 passen.",
+    calcudoku_sum_end: "Gelöst, wenn alle Felder gefüllt sind und alles stimmt.",
+    calcudoku_pic_solved: "Ein gelöstes Rätsel.",
 });
 I18n.markTextLoaded("de");

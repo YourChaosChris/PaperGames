@@ -24,6 +24,13 @@ Object.assign(STRINGS.ja, {
     concan_history_origins_p2: "ゲームそのものの起源ははっきりしません。より古いアジアのカードゲームに求める歴史家もいれば、スペインのゲームに求める歴史家もいます。確かなのは、組を作って場に出すという考え方が、コンキアンのようなゲームから今日の多くのラミー系ゲームへ広まったことです。",
     concan_history_names_title: "名前とルール",
     concan_history_names_p1: "名前はスペイン語の「con quién」（「誰と？」）と結びつけられることが多いですが、この説明は証明されていません。英語の資料ではConquianやCoon Canとも書かれます。",
-    concan_history_names_p2: "ルールブックではなく遊ぶことで伝えられたため、いくつかの形があります。PaperGamesはシンプルで遊びやすい形を採用し、ルールのページで説明しています。"
+    concan_history_names_p2: "ルールブックではなく遊ぶことで伝えられたため、いくつかの形があります。PaperGamesはシンプルで遊びやすい形を採用し、ルールのページで説明しています。",
+  concan_sum_goal: "先に11枚を場に出そう。",
+  concan_sum_step1: "捨て札の一番上は、すぐ場に出せるときだけ取れる。それ以外は山札から引く。",
+  concan_sum_step2: "セットや連番を出すか、自分の組に付け足す。",
+  concan_sum_step3: "1枚捨てる。",
+  concan_pic_melds: "8、9、10はない：7の次はJ。Aは一番下だけ。",
+  concan_pic_take: "捨て札が使えるなら、必ず取る。",
+  concan_sum_end: "最初に11枚を場に出した人がすぐに勝ち。"
 });
 I18n.markTextLoaded("ja");

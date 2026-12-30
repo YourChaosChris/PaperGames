@@ -30,5 +30,12 @@ Object.assign(STRINGS.fr, {
     cd_history_today_p1: "Très tôt, il exista des decks d’initiation prêts à jouer, utilisables tout de suite sans collectionner. Depuis les années 2010, ce genre de jeu se joue souvent sur écran, où l’ordinateur compte la puissance, la vie et les dégâts.",
     cd_history_here_title: "Le duel de cartes dans PaperGames",
     cd_history_here_p1: "Le duel de cartes garde l’idée de base – deux mages, des créatures et des sorts qui coûtent de la puissance – mais a ses propres règles pour la puissance, la main et la pioche, ainsi que quatre decks fixes avec leurs propres personnages, noms et termes. Rien à acheter ni à collectionner. Les decks ont été équilibrés sur des milliers de parties d’ordinateur, de sorte que chacun gagne environ la moitié de ses parties contre chaque autre deck.",
+  cardduel_sum_goal: "Réduis la vie de l'autre mage à 0.",
+  cardduel_sum_step1: "Tire une carte. Tu reçois 3 de puissance de plus à chaque tour.",
+  cardduel_sum_step2: "Joue des cartes : chacune coûte la puissance montrée dans son cercle.",
+  cardduel_sum_step3: "Attaque avec tes créatures, puis termine ton tour.",
+  cardduel_pic_card: "Coûte 2 de puissance. Attaque 2, vie 3.",
+  cardduel_pic_fight: "Les deux frappent en même temps : chacune perd autant de vie que l'attaque de l'autre.",
+  cardduel_sum_end: "Les créatures ne peuvent attaquer le mage que si son camp n'a plus de créature. Les sorts atteignent toujours le mage."
 });
 I18n.markTextLoaded("fr");

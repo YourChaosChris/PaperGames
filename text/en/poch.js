@@ -21,6 +21,14 @@ Object.assign(STRINGS.en, {
     poch_history_origins_title: "A very old game",
     poch_history_origins_p1: "Poch is at least five hundred years old and is first recorded in the 15th century. It was played in Germany as Pochen or Pochspiel and in France as La Poque, with a special board that holds the chips. Poch is counted among the forerunners of Poker, and similar chip-board games are still played in many countries.",
     poch_history_here_title: "Poch here",
-    poch_history_here_p1: "PaperGames turns Poch into a game for one person against one to three computers. It has its own board of nine pools and its own wording, plays six hands and needs no money, and the computers wait between their moves."
+    poch_history_here_p1: "PaperGames turns Poch into a game for one person against one to three computers. It has its own board of nine pools and its own wording, plays six hands and needs no money, and the computers wait between their moves.",
+    poch_sum_goal: "Have the most chips after six hands.",
+    poch_sum_step1: "Stage 1: high cards of the pay suit take their pool.",
+    poch_sum_step2: "Stage 2: with equal cards you bet, call or fold.",
+    poch_sum_step3: "Stage 3: play the cards out in a row of one suit.",
+    poch_pic_pay: "Hearts pay: king and queen take their pools and the marriage.",
+    poch_pic_sets: "Four beat three, three beat a pair.",
+    poch_pic_run: "After the 7 comes the 8, then the 9, up to the ace.",
+    poch_sum_end: "Whoever gets rid of all cards first wins the centre pot.",
 });
 I18n.markTextLoaded("en");

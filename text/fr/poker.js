@@ -42,6 +42,14 @@ Object.assign(STRINGS.fr, {
     pk_history_holdem_title: "Texas Hold'em",
     pk_history_holdem_p1: "Le parlement du Texas reconnaît officiellement Robstown, au Texas, comme lieu de naissance du Texas Hold'em et le date du début du XXe siècle. Le jeu a été introduit à Las Vegas en 1963 par Corky McCorquodale. En 1970, Benny Binion et son fils Jack ont organisé une réunion de joueurs sous le nom de World Series of Poker. Dans les années 2000, le jeu est devenu bien plus populaire, notamment grâce aux caméras de télévision qui montraient les cartes privées des joueurs.",
     pk_history_modern_title: "Le Poker sur PaperGames",
-    pk_history_modern_p1: "PaperGames joue au Limit Hold'em : les mises et relances valent la grosse blinde avant le flop et au flop, et le double au turn et à la river – il n'y a donc jamais de montant à taper. Les jetons ne sont que des points du jeu. Les ordinateurs ne voient jamais vos cartes ; ils jugent leurs propres mains uniquement d'après ce qu'ils peuvent voir."
+    pk_history_modern_p1: "PaperGames joue au Limit Hold'em : les mises et relances valent la grosse blinde avant le flop et au flop, et le double au turn et à la river – il n'y a donc jamais de montant à taper. Les jetons ne sont que des points du jeu. Les ordinateurs ne voient jamais vos cartes ; ils jugent leurs propres mains uniquement d'après ce qu'ils peuvent voir.",
+  poker_sum_goal: "Gagne les jetons : avec la meilleure main ou parce que les autres abandonnent.",
+  poker_sum_step1: "Chaque joueur reçoit deux cartes que seul lui voit.",
+  poker_sum_step2: "À tour de rôle : checker, suivre, relancer ou se coucher.",
+  poker_sum_step3: "Jusqu'à cinq cartes sont posées au milieu. Elles comptent pour tout le monde.",
+  poker_pic_table: "En haut : les cartes au milieu. En bas : tes deux cartes.",
+  poker_sum_end: "À l'abattage, les cinq meilleures cartes sur les sept gagnent.",
+  poker_pic_high: "Le plus fort d'abord : 1 quinte flush royale, 2 carré, 3 full, 4 couleur.",
+  poker_pic_low: "5 quinte, 6 brelan, 7 double paire, 8 une paire, 9 carte haute."
 });
 I18n.markTextLoaded("fr");

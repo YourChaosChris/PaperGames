@@ -42,6 +42,14 @@ Object.assign(STRINGS.en, {
     pk_history_holdem_title: "Texas Hold'em",
     pk_history_holdem_p1: "The Texas Legislature officially recognizes Robstown, Texas, as the birthplace of Texas Hold'em, dating it to the early 20th century. The game was introduced to Las Vegas in 1963 by Corky McCorquodale. In 1970 Benny Binion and his son Jack held a gathering of players under the name World Series of Poker. In the 2000s the game became much more popular, helped among other things by television cameras that showed the players' own cards.",
     pk_history_modern_title: "Poker at PaperGames",
-    pk_history_modern_p1: "PaperGames plays Limit Hold'em: bets and raises are the size of the big blind before the flop and on the flop, and twice that on the turn and the river - so there is never an amount to type in. The chips are only points in the game. The computers never see your cards; they judge their own hands only from what they can see."
+    pk_history_modern_p1: "PaperGames plays Limit Hold'em: bets and raises are the size of the big blind before the flop and on the flop, and twice that on the turn and the river - so there is never an amount to type in. The chips are only points in the game. The computers never see your cards; they judge their own hands only from what they can see.",
+    poker_sum_goal: "Win the chips: with the best hand or because the others give up.",
+    poker_sum_step1: "Each player gets two cards that only they see.",
+    poker_sum_step2: "In turns: check, call, raise or fold.",
+    poker_sum_step3: "Up to five cards are laid in the middle. They count for everyone.",
+    poker_pic_table: "Above: the cards in the middle. Below: your two cards.",
+    poker_sum_end: "At the showdown the best five cards out of the seven win.",
+    poker_pic_high: "Strongest first: 1 royal flush, 2 four of a kind, 3 full house, 4 flush.",
+    poker_pic_low: "5 straight, 6 three of a kind, 7 two pairs, 8 one pair, 9 high card.",
 });
 I18n.markTextLoaded("en");

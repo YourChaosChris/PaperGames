@@ -42,6 +42,13 @@ Object.assign(STRINGS.pl, {
     cake_history_spread_p2: "Zasady rozmieszczania w tej grze pochodzą z innej rodziny papierowych łamigłówek. W Star Battle, stworzonej przez Hansa Eendebaka na Mistrzostwa Świata w Łamigłówkach w Holandii w 2003 roku, gwiazdy umieszcza się w obszarach siatki i żadna para nie może się stykać, nawet po skosie. Ta gra wykorzystuje podobną zasadę dla pokoi i podejrzanych, dodając do niej małą zagadkę do rozwiązania.",
     cake_history_modern_title: "Jak PaperGames buduje każdą sprawę",
     cake_history_modern_p1: "Każdy przypadek pochodzi z własnego generatora PaperGames. Losuje on pokoje, umieszcza po jednym podejrzanym w każdym pokoju tak, aby się nie stykali, kładzie ciasto z krótkim śladem okruchów kończącym się w pokoju jednego podejrzanego i pokazuje to na planie, a następnie dodaje prawdziwe wskazówki, aż pasuje dokładnie jedno ustawienie, po czym usuwa wszystkie niepotrzebne wskazówki.",
-    cake_history_modern_p2: "Drugi program rozwiązujący analizuje zadanie krok po kroku, nie próbując niczego na chybił trafił, a potem sprawdza, czy da się je rozwiązać bez zgadywania; na trudnym poziomie czasem musi wybiec myślą o krok naprzód. Zależnie od motywu podejrzanymi są zwierzęta lub ludzie, a sprawa dotyczy zaginionego ciasta albo ukrytego skarbu, dzięki czemu łamigłówka jest odpowiednia dla dzieci."
+    cake_history_modern_p2: "Drugi program rozwiązujący analizuje zadanie krok po kroku, nie próbując niczego na chybił trafił, a potem sprawdza, czy da się je rozwiązać bez zgadywania; na trudnym poziomie czasem musi wybiec myślą o krok naprzód. Zależnie od motywu podejrzanymi są zwierzęta lub ludzie, a sprawa dotyczy zaginionego ciasta albo ukrytego skarbu, dzięki czemu łamigłówka jest odpowiednia dla dzieci.",
+  cake_sum_goal: "Dowiedz się, które zwierzę zjadło ciastko.",
+  cake_sum_step1: "Przeczytaj wskazówki pod planszą.",
+  cake_sum_step2: "Wybierz zwierzę, a potem stuknij jego pole. Jedno zwierzę na pokój.",
+  cake_sum_step3: "Zwierzęta nigdy nie stoją obok siebie, nawet po skosie.",
+  cake_pic_side: "Sąsiedzi po skosie są zabronieni.",
+  cake_sum_end: "Zwierzę w pokoju, w którym kończą się okruchy, zjadło ciastko.",
+  cake_pic_trail: "Okruchy kończą się w pokoju psa: pies zjadł ciastko."
 });
 I18n.markTextLoaded("pl");

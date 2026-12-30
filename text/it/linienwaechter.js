@@ -25,6 +25,13 @@ Object.assign(STRINGS.it, {
     linienwaechter_history_origins_p2: "Una regina si muove lungo righe, colonne e diagonali, esattamente le linee che un guardiano sorveglia qui. I guardiani di questo rompicapo non si muovono mai; devono solo essere posizionati.",
     linienwaechter_history_names_title: "Aree",
     linienwaechter_history_names_p1: "Guardiani di linea aggiunge le aree al vecchio rompicapo: tra i molti modi di posizionare i guardiani, uno solo mette un guardiano in ogni area. Le aree ti dicono da dove cominciare.",
-    linienwaechter_history_names_p2: "Ogni rompicapo qui viene creato da zero sul tuo dispositivo: viene scelta una disposizione valida, le aree vengono fatte crescere attorno ad essa e il rompicapo viene conservato solo se un risolutore integrato trova esattamente una soluzione."
+    linienwaechter_history_names_p2: "Ogni rompicapo qui viene creato da zero sul tuo dispositivo: viene scelta una disposizione valida, le aree vengono fatte crescere attorno ad essa e il rompicapo viene conservato solo se un risolutore integrato trova esattamente una soluzione.",
+  linienwaechter_sum_goal: "Metti esattamente una guardia in ogni zona.",
+  linienwaechter_sum_step1: "Tocca una casella per mettere una guardia, tocca di nuovo per toglierla.",
+  linienwaechter_sum_step2: "Una guardia controlla la sua riga, colonna e entrambe le diagonali.",
+  linienwaechter_sum_step3: "Nessuna guardia può stare su una linea sorvegliata.",
+  linienwaechter_pic_watch: "Le croci mostrano tutte le caselle che questa guardia controlla.",
+  linienwaechter_sum_end: "Risolto quando ogni zona ha una guardia e nessuna ne vede un’altra.",
+  linienwaechter_pic_solved: "Una tavola risolta: una guardia per zona."
 });
 I18n.markTextLoaded("it");

@@ -36,5 +36,13 @@ Object.assign(STRINGS.de, {
     backgammon_rules_mahbousa: "Der Start ist derselbe: 15 Steine gestapelt auf dem weitesten Punkt. Ein einzelner gegnerischer Stein wird nicht geschlagen, sondern festgesetzt: Du stellst einen eigenen Stein darauf. Der festgesetzte Stein (er wird unter deinem gezeigt) kann nicht ziehen, bis dein letzter Stein den Punkt verlassen hat, und niemand sonst darf dort landen. Herausspielen darfst du erst, wenn alle 15 deiner Steine, auch ein festgesetzter, im Heimfeld stehen. Eine Runde zählt 1 Punkt, oder 2, wenn der Verlierer noch keinen Stein herausgespielt hat; drei Punkte gewinnen den Satz. Kann keine Seite mehr ziehen, endet die Runde, und es gewinnt, wer mehr Steine herausgespielt hat.",
     backgammon_term_tawla31: "Tawla 31",
     backgammon_term_mahbousa: "Mahbousa",
+    backgammon_sum_goal: "Nimm als Erster alle deine Steine vom Brett.",
+    backgammon_sum_step1: "Würfle mit zwei Würfeln. Jeder Würfel ist ein Zug; ein Pasch zählt viermal.",
+    backgammon_sum_step2: "Ziehe in Richtung deines Heimfelds. Ein Feld mit zwei gegnerischen Steinen ist gesperrt.",
+    backgammon_sum_step3: "Ein einzelner gegnerischer Stein kann geschlagen werden. Er muss neu beginnen.",
+    backgammon_pic_move: "Mit 3 und 2 zieht ein Stein von 8 über 5 nach 3.",
+    backgammon_pic_hit: "Feld 5 ist gesperrt. Mit einer 2 schlägst du den einzelnen Stein auf 4.",
+    backgammon_sum_end: "Sind alle deine Steine daheim, nimmst du sie heraus. Wer zuerst fertig ist, gewinnt.",
+    backgammon_pic_off: "Alle Steine sind daheim: Eine 6 nimmt einen Stein von Feld 6 heraus.",
 });
 I18n.markTextLoaded("de");

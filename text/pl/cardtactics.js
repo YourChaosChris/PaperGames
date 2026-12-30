@@ -27,6 +27,14 @@ Object.assign(STRINGS.pl, {
     cardtactics_history_origins_p1: "Przeprowadzanie własnych pionów na drugą stronę planszy to stary cel gier planszowych. W Halma, wymyślonej w 1883 lub 1884 roku przez amerykańskiego chirurga George’a Howarda Monksa, wygrywa osoba, która jako pierwsza przeniesie wszystkie swoje piony do obozu w przeciwległym rogu.",
     cardtactics_history_origins_p2: "W Halma i szachach każda figura zawsze porusza się tak samo. W Taktyce Kart kamień nie ma własnego sposobu ruchu: twoje odkryte karty określają możliwe kroki, a każda strona ma własne karty.",
     cardtactics_history_version_title: "Ta wersja",
-    cardtactics_history_version_p1: "W październiku 2026 PaperGames przepisało zasady: plansza o wymiarach 7 rzędów na 6 kolumn, sześć identycznych kamieni na stronę, sześć własnych kart dla każdej strony (trzy odkryte, trzy w zakrytym stosie) oraz cel polegający na doprowadzeniu dwóch kamieni do domu. Dwanaście kart, ich strzałki i ich nazwy są własnością PaperGames."
+    cardtactics_history_version_p1: "W październiku 2026 PaperGames przepisało zasady: plansza o wymiarach 7 rzędów na 6 kolumn, sześć identycznych kamieni na stronę, sześć własnych kart dla każdej strony (trzy odkryte, trzy w zakrytym stosie) oraz cel polegający na doprowadzeniu dwóch kamieni do domu. Dwanaście kart, ich strzałki i ich nazwy są własnością PaperGames.",
+  cardtactics_sum_goal: "Doprowadź dwa swoje kamienie na drugą stronę.",
+  cardtactics_sum_step1: "Wybierz jedną ze swoich trzech odkrytych kart.",
+  cardtactics_sum_step2: "Stuknij jeden ze swoich kamieni, a potem pole, na które pozwala karta.",
+  cardtactics_sum_step3: "Użyta karta wraca na twój stos, a nowa zostaje odsłonięta.",
+  cardtactics_pic_cards: "Dwie karty: kropki pokazują pola osiągalne z twojego kamienia.",
+  cardtactics_pic_move: "Drugą kartą twój kamień porusza się po skosie i bije.",
+  cardtactics_sum_end: "Kamień w ostatnim rzędzie schodzi z planszy i liczy się. Dwa takie kamienie wygrywają.",
+  cardtactics_pic_home: "Twój kamień dociera do ostatniego rzędu: jeden z dwóch jest w domu."
 });
 I18n.markTextLoaded("pl");

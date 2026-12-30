@@ -45,6 +45,14 @@ Object.assign(STRINGS.en, {
     xiangqi_history_evolution_p2: "The Cannon is Xiangqi's one truly original piece, with no equivalent in chess or its other descendants - fittingly, since it was added specifically to reflect the introduction of early gunpowder weapons into Chinese warfare, centuries after the other pieces had already settled into their roles.",
     xiangqi_history_modern_title: "Hundreds of Millions of Players",
     xiangqi_history_modern_p1: "Xiangqi remains one of the most widely played board games on Earth, especially across China, Vietnam and Chinese communities worldwide, with professional leagues, televised tournaments, and dedicated sponsorship not unlike chess in the West.",
-    xiangqi_history_modern_p2: "As with international chess, computers have transformed elite play: strong Xiangqi engines now analyze the game at a level far beyond any human, and Xiangqi has become a standard benchmark - alongside chess, Go, and shogi - for testing general-purpose game-playing AI."
+    xiangqi_history_modern_p2: "As with international chess, computers have transformed elite play: strong Xiangqi engines now analyze the game at a level far beyond any human, and Xiangqi has become a standard benchmark - alongside chess, Go, and shogi - for testing general-purpose game-playing AI.",
+    xiangqi_sum_goal: "Checkmate the enemy general.",
+    xiangqi_sum_step1: "Tap your piece, then a marked point. Red begins.",
+    xiangqi_sum_step2: "The horse goes one step straight, then one diagonally. A piece right beside it blocks that way.",
+    xiangqi_sum_step3: "The cannon moves like a chariot, but captures only by jumping over exactly one piece.",
+    xiangqi_pic_horse: "The dots show where the horse can go. The piece on its right blocks two points.",
+    xiangqi_pic_cannon: "The cannon can jump over the soldier and capture the chariot behind it.",
+    xiangqi_sum_end: "You win by checkmate, or when your opponent has no move left.",
+    xiangqi_pic_generals: "The two generals may never face each other. The piece in between may not leave the line.",
 });
 I18n.markTextLoaded("en");

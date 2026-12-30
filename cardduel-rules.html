@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_cardduel_desc">A fantasy card game for two mages: creatures and spells, four ready-made decks of forest, fire, water and stone. Against the computer in three levels or with two players on one device.</p>
       <p data-i18n="cd_rules_intro">Two mages duel with creatures and spells. Whoever brings the other mage's life down to 0 wins.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="cardduel_sum_goal">Bring the other mage's life down to 0.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="cardduel_sum_step1">Draw a card. You get 3 more power each turn.</li>
+          <li data-i18n="cardduel_sum_step2">Play cards: each one costs the power shown in its circle.</li>
+          <li data-i18n="cardduel_sum_step3">Attack with your creatures, then end your turn.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="cardduel-card"></div>
+          <figcaption data-i18n="cardduel_pic_card">Costs 2 power. Attack 2, life 3.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="cardduel-fight"></div>
+          <figcaption data-i18n="cardduel_pic_fight">Both strike at once: each loses as much life as the other's attack.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="cardduel_sum_end">The mage can only be attacked by creatures when that side has no creature left. Spells always reach the mage.</p>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="cd_rules_basics_title">The rules</h2>
       <dl class="rule-list">
         <dt data-i18n="cd_term_decks">Decks</dt>
@@ -138,5 +160,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/cardduel.js"></script>
 </body>
 </html>

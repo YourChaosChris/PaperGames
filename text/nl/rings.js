@@ -23,6 +23,12 @@ Object.assign(STRINGS.nl, {
     rg_history_disk_title: "De codeerschijf van Alberti",
     rg_history_disk_p1: "In 1467 beschreef de Italiaanse geleerde Leon Battista Alberti in zijn verhandeling over geheimschrift een schijf van twee ringen die door een pen bijeen worden gehouden: een vaste buitenring met letters en een draaibare binnenring met andere tekens. Door de binnenring te draaien kreeg elke letter een ander teken. Ze geldt als het eerste voorbeeld van een versleuteling met meerdere alfabetten.",
     rg_history_game_title: "Ringen als puzzel",
-    rg_history_game_p1: "Puzzels waarbij ringen of schijven met plaatjes worden gedraaid tot alles klopt, bestaan tegenwoordig in vele vormen, als speelgoed en in puzzelboekjes. De versie hier - met tot vijf ringen en op Moeilijk ringen die hun buur meedraaien - is gemaakt voor PaperGames. De computer controleert elke puzzel en telt het minste aantal zetten."
+    rg_history_game_p1: "Puzzels waarbij ringen of schijven met plaatjes worden gedraaid tot alles klopt, bestaan tegenwoordig in vele vormen, als speelgoed en in puzzelboekjes. De versie hier - met tot vijf ringen en op Moeilijk ringen die hun buur meedraaien - is gemaakt voor PaperGames. De computer controleert elke puzzel en telt het minste aantal zetten.",
+  rings_sum_goal: "Draai de ringen totdat elke straal één vorm toont.",
+  rings_sum_step1: "Elke ring heeft twee knoppen: één veld links of rechts.",
+  rings_sum_step2: "Een straal is één segment tussen twee gestippelde lijnen.",
+  rings_sum_step3: "Op Hard draait een ring ook de volgende naar buiten.",
+  rings_sum_end: "Opgelost als elke straal dezelfde vorm op elke ring toont.",
+  rings_pic_turn: "Eén draai van de buitenring naar rechts lost het op."
 });
 I18n.markTextLoaded("nl");

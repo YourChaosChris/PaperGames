@@ -25,6 +25,13 @@ Object.assign(STRINGS.ja, {
     calcudoku_history_origins_p2: "計算の下にあるのはラテン方陣、つまりどの記号も各行・各列にちょうど1回ずつ現れる表です。18世紀にはレオンハルト・オイラーら数学者が研究し、ナンプレの中心にもなっています。",
     calcudoku_history_names_title: "名前は違っても同じパズル",
     calcudoku_history_names_p1: "同じ種類のパズルは、KenKenという名前でも商業的に出版されています。KenKenはNextoy LLCの登録商標です。PaperGamesはNextoy LLCとは一切関係がなく、代わりに一般的な名前であるCalcudokuを使っています。",
-    calcudoku_history_names_p2: "ここのCalcudokuはすべてお使いの端末で新しく作られます。ランダムなラテン方陣をケージに分け、各ケージに答えが整数になる演算を割り当て、内蔵のソルバーが答えがちょうど1通りになる分け方だけを残します。"
+    calcudoku_history_names_p2: "ここのCalcudokuはすべてお使いの端末で新しく作られます。ランダムなラテン方陣をケージに分け、各ケージに答えが整数になる演算を割り当て、内蔵のソルバーが答えがちょうど1通りになる分け方だけを残します。",
+  calcudoku_sum_goal: "各行と列に数字を1回ずつ。各ケージは指定の数になる。",
+  calcudoku_sum_step1: "セルをタップし、盤下の数字をタップ。",
+  calcudoku_sum_step2: "小さなラベルが目標と計算方法を示す。",
+  calcudoku_sum_step3: "引き算と割り算は、大きい数字から計算する。",
+  calcudoku_pic_cage: "2マスで3×：入るのは3と1だけ。",
+  calcudoku_sum_end: "全セルが埋まり、すべてのルールが成り立てば解決。",
+  calcudoku_pic_solved: "解決されたパズル。"
 });
 I18n.markTextLoaded("ja");

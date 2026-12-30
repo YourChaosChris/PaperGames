@@ -25,6 +25,13 @@ Object.assign(STRINGS.en, {
     linienwaechter_history_origins_p2: "A queen moves along rows, columns and diagonals - exactly the lines a guard watches here. The guards of this puzzle never move; they only have to be placed.",
     linienwaechter_history_names_title: "Areas",
     linienwaechter_history_names_p1: "Line Guards adds areas to the old puzzle: of the many ways to place the guards, only one puts a guard in every area. The areas tell you where to start.",
-    linienwaechter_history_names_p2: "Every puzzle here is created fresh on your device: a valid placement is picked, areas are grown around it, and the puzzle is only kept if a built-in solver finds exactly one solution."
+    linienwaechter_history_names_p2: "Every puzzle here is created fresh on your device: a valid placement is picked, areas are grown around it, and the puzzle is only kept if a built-in solver finds exactly one solution.",
+    linienwaechter_sum_goal: "Put exactly one guard in every area.",
+    linienwaechter_sum_step1: "Tap a cell to place a guard, tap again to remove it.",
+    linienwaechter_sum_step2: "A guard watches its row, column and both diagonals.",
+    linienwaechter_sum_step3: "No guard may stand on a watched line.",
+    linienwaechter_pic_watch: "The crosses show every cell this guard watches.",
+    linienwaechter_sum_end: "Solved when every area has a guard and no two see each other.",
+    linienwaechter_pic_solved: "A solved board: one guard per area.",
 });
 I18n.markTextLoaded("en");

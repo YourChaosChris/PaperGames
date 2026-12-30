@@ -41,6 +41,14 @@ Object.assign(STRINGS.es, {
     chess_history_spread_p2: "La mayor reforma del juego llegó a finales del siglo XV en España e Italia, cuando la dama y el alfil ganaron de repente sus modernos movimientos de largo alcance. El cambio fue tan drástico que el nuevo juego recibió el apodo de \"ajedrez de la dama loca\", y es esencialmente el ajedrez que se juega en todo el mundo desde entonces.",
     chess_history_modern_title: "La era moderna",
     chess_history_modern_p1: "Las reglas se fueron estandarizando gradualmente a lo largo del siglo XIX, y el primer Campeonato Mundial de Ajedrez oficial se celebró en 1886. La FIDE, la federación internacional de ajedrez, se fundó en 1924 y organiza el campeonato desde 1948.",
-    chess_history_modern_p2: "Los ordenadores transformaron el juego una vez más: Deep Blue, de IBM, derrotó al campeón del mundo Garry Kasparov en 1997, y hoy motores como Stockfish y AlphaZero juegan muy por encima del nivel humano, cambiando la forma en que se estudia el juego incluso en la élite."
+    chess_history_modern_p2: "Los ordenadores transformaron el juego una vez más: Deep Blue, de IBM, derrotó al campeón del mundo Garry Kasparov en 1997, y hoy motores como Stockfish y AlphaZero juegan muy por encima del nivel humano, cambiando la forma en que se estudia el juego incluso en la élite.",
+  chess_sum_goal: "Da jaque mate al rey enemigo.",
+  chess_sum_step1: "Toca tu pieza y luego una casilla marcada. Empieza el blanco.",
+  chess_sum_step2: "Cada tipo de pieza se mueve a su manera. Solo el caballo salta.",
+  chess_sum_step3: "Tu rey nunca debe estar en jaque.",
+  chess_pic_knight: "El caballo va dos casillas en una dirección y una al lado.",
+  chess_pic_castle: "Enroque: el rey avanza dos casillas y la torre salta a su lado.",
+  chess_sum_end: "El rey está en jaque y no puede escapar: jaque mate. Sin jaque y sin movimientos es tablas.",
+  chess_pic_mate: "La torre va a la última fila. Los peones del rey lo bloquean: mate."
 });
 I18n.markTextLoaded("es");

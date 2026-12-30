@@ -25,6 +25,13 @@ Object.assign(STRINGS.ja, {
     killersudoku_history_origins_p2: "この名前は商標ではなく説明的なものです。「キラー」は、最初の数字がほとんどないため普通のナンプレより手ごわい、という意味を込めたにすぎません。",
     killersudoku_history_names_title: "ここでのパズルの作り方",
     killersudoku_history_names_p1: "ここのサムナンプレはすべて、新しく作った完全に解けたナンプレの盤面から始まり、どのケージにも同じ数字が入らないように、つながったケージに分けられます。",
-    killersudoku_history_names_p2: "次に内蔵のソルバーが、ケージの合計だけで答えが1通りに決まるかを調べます。決まらなければ、2つの答えが食い違うマスの数字を1つ公開し、答えがちょうど1通りになるまで確認を繰り返します。"
+    killersudoku_history_names_p2: "次に内蔵のソルバーが、ケージの合計だけで答えが1通りに決まるかを調べます。決まらなければ、2つの答えが食い違うマスの数字を1つ公開し、答えがちょうど1通りになるまで確認を繰り返します。",
+  killersudoku_sum_goal: "数独のように埋め、各ケージの合計を合わせる。",
+  killersudoku_sum_step1: "セルをタップし、盤下の数字をタップ。",
+  killersudoku_sum_step2: "各行、列、ブロックに1から9を1回ずつ。",
+  killersudoku_sum_step3: "点線のケージ内で同じ数字は使えない。",
+  killersudoku_pic_cage: "2マスで合計4：3と1だけ。2と2は不可。",
+  killersudoku_sum_end: "全セルが埋まり、すべてのルールが成り立てば解決。",
+  killersudoku_pic_solved: "完成したブロック：1から9が1回ずつ。"
 });
 I18n.markTextLoaded("ja");

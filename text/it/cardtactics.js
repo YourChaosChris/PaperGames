@@ -27,6 +27,14 @@ Object.assign(STRINGS.it, {
     cardtactics_history_origins_p1: "Portare i propri pezzi dall’altra parte della tavola è un obiettivo antico nei giochi da tavolo. Halma, inventato nel 1883 o 1884 dal chirurgo americano George Howard Monks, si vince portando per primi tutti i propri pezzi nel campo nell’angolo opposto.",
     cardtactics_history_origins_p2: "In Halma e negli scacchi, ogni pezzo si muove sempre allo stesso modo. In Tattica di Carte, una pietra non ha un movimento proprio: le tue carte scoperte decidono quali passi sono possibili e ogni lato ha le proprie carte.",
     cardtactics_history_version_title: "Questa versione",
-    cardtactics_history_version_p1: "PaperGames ha riscritto le regole in ottobre 2026: una tavola di 7 file per 6 colonne, sei pietre identiche per lato, sei carte proprie per ciascun lato (tre scoperte e tre in un mazzo coperto) e l’obiettivo di portare due pietre a casa. Le dodici carte, le loro frecce e i loro nomi sono proprie di PaperGames."
+    cardtactics_history_version_p1: "PaperGames ha riscritto le regole in ottobre 2026: una tavola di 7 file per 6 colonne, sei pietre identiche per lato, sei carte proprie per ciascun lato (tre scoperte e tre in un mazzo coperto) e l’obiettivo di portare due pietre a casa. Le dodici carte, le loro frecce e i loro nomi sono proprie di PaperGames.",
+  cardtactics_sum_goal: "Porta due dei tuoi pezzi dall’altra parte.",
+  cardtactics_sum_step1: "Scegli una delle tue tre carte scoperte.",
+  cardtactics_sum_step2: "Tocca una tua pietra, poi una casella permessa dalla carta.",
+  cardtactics_sum_step3: "La carta usata torna al tuo mazzo e ne gira una nuova.",
+  cardtactics_pic_cards: "Due carte: i puntini mostrano le caselle che il tuo pezzo può raggiungere.",
+  cardtactics_pic_move: "Con la seconda carta il tuo pezzo si sposta diagonalmente e cattura.",
+  cardtactics_sum_end: "Una pietra sulla fila più lontana esce dal tabellone e conta. Ne servono due per vincere.",
+  cardtactics_pic_home: "Il tuo pezzo arriva alla fila più lontana: è una delle due a casa."
 });
 I18n.markTextLoaded("it");

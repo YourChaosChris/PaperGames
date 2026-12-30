@@ -25,6 +25,13 @@ Object.assign(STRINGS.pl, {
     killersudoku_history_origins_p2: "Nazwa jest opisowa, a nie handlowa: „killer” obiecywał po prostu trudniejsze wyzwanie niż zwykłe Sudoku, bo na start jest mało cyfr albo nie ma ich wcale.",
     killersudoku_history_names_title: "Jak powstają tutaj łamigłówki",
     killersudoku_history_names_p1: "Każde Killer Sudoku zaczyna się od świeżo utworzonego, całkowicie rozwiązanego diagramu Sudoku, który jest potem dzielony na spójne klatki bez powtórzonej cyfry w żadnej z nich.",
-    killersudoku_history_names_p2: "Wbudowany solver sprawdza następnie, czy sumy klatek dopuszczają tylko jedno rozwiązanie. Jeśli nie, odsłaniana jest cyfra, w której różnią się dwa możliwe rozwiązania, a sprawdzanie powtarza się, aż zostanie dokładnie jedno rozwiązanie."
+    killersudoku_history_names_p2: "Wbudowany solver sprawdza następnie, czy sumy klatek dopuszczają tylko jedno rozwiązanie. Jeśli nie, odsłaniana jest cyfra, w której różnią się dwa możliwe rozwiązania, a sprawdzanie powtarza się, aż zostanie dokładnie jedno rozwiązanie.",
+  killersudoku_sum_goal: "Wypełnij siatkę jak sudoku, tak aby każda klatka miała swoją sumę.",
+  killersudoku_sum_step1: "Stuknij komórkę, a potem cyfrę pod planszą.",
+  killersudoku_sum_step2: "1 do 9 raz w każdym wierszu, kolumnie i bloku.",
+  killersudoku_sum_step3: "Żadna cyfra dwa razy wewnątrz klatki z przerywanej linii.",
+  killersudoku_pic_cage: "Suma 4 w dwóch komórkach: tylko 3 i 1, ponieważ 2 i 2 jest zabronione.",
+  killersudoku_sum_end: "Rozwiązane, gdy wszystkie komórki są wypełnione i każda zasada jest spełniona.",
+  killersudoku_pic_solved: "Jeden gotowy blok: każda cyfra od 1 do 9 raz."
 });
 I18n.markTextLoaded("pl");

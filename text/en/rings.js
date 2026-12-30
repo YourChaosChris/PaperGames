@@ -23,6 +23,12 @@ Object.assign(STRINGS.en, {
     rg_history_disk_title: "Alberti's cipher disk",
     rg_history_disk_p1: "In 1467 the Italian scholar Leon Battista Alberti described, in his treatise on ciphers, a disk of two rings joined by a pin: a fixed outer ring with letters and a turning inner ring with other signs. Turning the inner ring paired each letter with a different sign. It is counted as the first example of a cipher with several alphabets.",
     rg_history_game_title: "Rings as a puzzle",
-    rg_history_game_p1: "Puzzles in which rings or disks with pictures are turned until everything lines up are found today in many forms, as toys and in puzzle books. The version here - with up to five rings and, on Hard, rings that turn their neighbour along - is made for PaperGames. The computer checks every puzzle and counts its fewest moves."
+    rg_history_game_p1: "Puzzles in which rings or disks with pictures are turned until everything lines up are found today in many forms, as toys and in puzzle books. The version here - with up to five rings and, on Hard, rings that turn their neighbour along - is made for PaperGames. The computer checks every puzzle and counts its fewest moves.",
+    rings_sum_goal: "Turn the rings until every ray shows one shape.",
+    rings_sum_step1: "Each ring has two buttons: one field left or right.",
+    rings_sum_step2: "A ray is one slice between two dashed lines.",
+    rings_sum_step3: "On Hard a ring also turns the next one outwards.",
+    rings_sum_end: "Solved when each ray shows the same shape on every ring.",
+    rings_pic_turn: "One turn of the outer ring to the right solves it.",
 });
 I18n.markTextLoaded("en");

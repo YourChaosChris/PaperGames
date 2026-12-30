@@ -21,6 +21,14 @@ Object.assign(STRINGS.de, {
     poch_history_origins_title: "Ein sehr altes Spiel",
     poch_history_origins_p1: "Poch ist mindestens fünfhundert Jahre alt und wird erstmals im 15. Jahrhundert erwähnt. In Deutschland hieß es Pochen oder Pochspiel, in Frankreich La Poque, gespielt mit einem besonderen Brett für die Chips. Poch zählt zu den Vorläufern des Pokers, und ähnliche Spiele mit einem Chipbrett werden in vielen Ländern bis heute gespielt.",
     poch_history_here_title: "Poch hier",
-    poch_history_here_p1: "PaperGames macht aus Poch ein Spiel für eine Person gegen einen bis drei Computer. Es hat ein eigenes Brett mit neun Mulden und eigene Formulierungen, dauert sechs Runden und braucht kein Geld, und die Computer warten zwischen ihren Zügen."
+    poch_history_here_p1: "PaperGames macht aus Poch ein Spiel für eine Person gegen einen bis drei Computer. Es hat ein eigenes Brett mit neun Mulden und eigene Formulierungen, dauert sechs Runden und braucht kein Geld, und die Computer warten zwischen ihren Zügen.",
+    poch_sum_goal: "Habe nach sechs Runden die meisten Chips.",
+    poch_sum_step1: "Teil 1: Hohe Karten der Zahlfarbe gewinnen ihr Feld.",
+    poch_sum_step2: "Teil 2: Mit gleichen Karten setzt du, gehst mit oder passt.",
+    poch_sum_step3: "Teil 3: Die Karten werden in einer Folge derselben Farbe ausgespielt.",
+    poch_pic_pay: "Herz zahlt: König und Dame nehmen ihre Felder und die Hochzeit.",
+    poch_pic_sets: "Vier schlagen drei, drei schlagen ein Paar.",
+    poch_pic_run: "Nach der 7 kommt die 8, dann die 9, bis zum Ass.",
+    poch_sum_end: "Wer zuerst alle Karten los ist, bekommt die Mitte.",
 });
 I18n.markTextLoaded("de");

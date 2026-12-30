@@ -24,6 +24,13 @@ Object.assign(STRINGS.fr, {
     concan_history_origins_p2: "L'origine du jeu lui-même n'est pas certaine. Certains historiens regardent vers d'anciens jeux de cartes asiatiques, d'autres vers des jeux espagnols ; ce qui est clair, c'est que l'idée de former et poser des combinaisons est passée de jeux comme le Concan aux nombreux jeux de rami actuels.",
     concan_history_names_title: "Le nom et les règles",
     concan_history_names_p1: "Le nom est souvent rapproché de l'expression espagnole « con quién » (« avec qui ? »), mais cette explication n'est pas prouvée. Dans les sources anglaises, le jeu s'écrit aussi Conquian ou Coon Can.",
-    concan_history_names_p2: "Comme le jeu s'est transmis en jouant plutôt que par des livres de règles, plusieurs versions existent. PaperGames s'en tient à une version simple et jouable, et l'explique sur la page des règles."
+    concan_history_names_p2: "Comme le jeu s'est transmis en jouant plutôt que par des livres de règles, plusieurs versions existent. PaperGames s'en tient à une version simple et jouable, et l'explique sur la page des règles.",
+  concan_sum_goal: "Sois le premier à poser onze cartes.",
+  concan_sum_step1: "Prends la carte du dessus seulement si tu peux la poser tout de suite, sinon tire.",
+  concan_sum_step2: "Pose des brelans ou des suites, ou ajoute à tes combinaisons.",
+  concan_sum_step3: "Jette une carte.",
+  concan_pic_melds: "Il n'y a pas de 8, 9 ou 10 : le valet suit le 7. L'as est seulement bas.",
+  concan_pic_take: "Si tu peux utiliser une carte jetée, tu dois la prendre.",
+  concan_sum_end: "Le premier avec onze cartes sur la table gagne tout de suite."
 });
 I18n.markTextLoaded("fr");

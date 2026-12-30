@@ -30,5 +30,12 @@ Object.assign(STRINGS.nl, {
     cd_history_today_p1: "Al vroeg waren er kant-en-klare starterdecks waarmee je zonder verzamelen meteen kon spelen. Sinds de jaren 2010 worden zulke spellen vaak op een scherm gespeeld, waar de computer kracht, leven en schade bijhoudt.",
     cd_history_here_title: "Het kaartduel bij PaperGames",
     cd_history_here_p1: "Het kaartduel neemt het basisidee over – twee magiërs, wezens en spreuken die kracht kosten – maar heeft eigen regels voor kracht, hand en stapel, plus vier vaste decks met eigen figuren, namen en begrippen. Er hoeft niets gekocht of verzameld te worden. De decks zijn in duizenden computerpartijen zo afgesteld dat elk deck tegen elk ander ongeveer de helft van zijn partijen wint.",
+  cardduel_sum_goal: "Breng de levenspunten van de andere magiër tot 0.",
+  cardduel_sum_step1: "Trek een kaart. Je krijgt elke beurt 3 extra kracht.",
+  cardduel_sum_step2: "Speel kaarten: elke kaart kost de kracht die in zijn cirkel staat.",
+  cardduel_sum_step3: "Val aan met je wezens, beëindig daarna je beurt.",
+  cardduel_pic_card: "Kost 2 kracht. Aanval 2, leven 3.",
+  cardduel_pic_fight: "Beiden slaan tegelijk: elk verliest zoveel leven als de aanval van de ander.",
+  cardduel_sum_end: "De magiër kan alleen door wezens worden aangevallen als die kant geen wezens meer heeft. Spreuken raken altijd de magiër."
 });
 I18n.markTextLoaded("nl");

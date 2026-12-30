@@ -25,6 +25,13 @@ Object.assign(STRINGS.en, {
     calcudoku_history_origins_p2: "Underneath the arithmetic lies the Latin square - a grid in which every symbol appears exactly once in each row and column - which mathematicians such as Leonhard Euler studied in the 18th century and which also sits at the heart of Sudoku.",
     calcudoku_history_names_title: "Many Names, One Puzzle",
     calcudoku_history_names_p1: "The same kind of puzzle is also published commercially under the name KenKen. KenKen is a registered trademark of Nextoy LLC. PaperGames is not affiliated with Nextoy LLC and uses the generic name Calcudoku instead.",
-    calcudoku_history_names_p2: "Every Calcudoku here is created fresh on your device: a random Latin square is cut into cages, each cage gets an operation that yields a whole number, and a built-in solver keeps only cuts that leave exactly one solution."
+    calcudoku_history_names_p2: "Every Calcudoku here is created fresh on your device: a random Latin square is cut into cages, each cage gets an operation that yields a whole number, and a built-in solver keeps only cuts that leave exactly one solution.",
+    calcudoku_sum_goal: "Each digit once in every row and column, and every cage gives its target.",
+    calcudoku_sum_step1: "Tap a cell, then a digit below the board.",
+    calcudoku_sum_step2: "The small label says the target and how to calculate.",
+    calcudoku_sum_step3: "With minus or divide, take the larger digit first.",
+    calcudoku_pic_cage: "3× in two cells: only 3 and 1 fit.",
+    calcudoku_sum_end: "Solved when all cells are filled and every rule holds.",
+    calcudoku_pic_solved: "A solved puzzle.",
 });
 I18n.markTextLoaded("en");

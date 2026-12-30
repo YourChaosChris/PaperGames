@@ -78,6 +78,28 @@
       <p class="game-lead" data-i18n="home_linienwaechter_desc">Put one guard in every area so that no two guards share a row, column or diagonal - not even far apart. Three sizes; every puzzle has one solution.</p>
       <p data-i18n="linienwaechter_rules_intro">A quick reference for how PaperGames plays Line Guards - useful if you're rusty, or learning.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="linienwaechter_sum_goal">Put exactly one guard in every area.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="linienwaechter_sum_step1">Tap a cell to place a guard, tap again to remove it.</li>
+          <li data-i18n="linienwaechter_sum_step2">A guard watches its row, column and both diagonals.</li>
+          <li data-i18n="linienwaechter_sum_step3">No guard may stand on a watched line.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="linienwaechter-watch"></div>
+          <figcaption data-i18n="linienwaechter_pic_watch">The crosses show every cell this guard watches.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="linienwaechter_sum_end">Solved when every area has a guard and no two see each other.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="linienwaechter-solved"></div>
+          <figcaption data-i18n="linienwaechter_pic_solved">A solved board: one guard per area.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="sudoku_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt><span class="rule-term-icon" aria-hidden="true"><svg viewBox="0 0 100 100"><rect x="8" y="8" width="84" height="84" fill="#ffffff" stroke="#141413" stroke-width="6"/><path d="M36 8V92M64 8V92M8 36H92M8 64H92" stroke="#141413" stroke-width="2" fill="none"/><path d="M8 64H36V36H64V92M64 36V8" stroke="#141413" stroke-width="6" fill="none"/><circle cx="22" cy="22" r="9" fill="#141413"/><circle cx="50" cy="78" r="9" fill="#141413"/><circle cx="78" cy="50" r="9" fill="#141413"/></svg></span> <span data-i18n="linienwaechter_term_board">The board</span></dt>
@@ -123,5 +145,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/linienwaechter.js"></script>
 </body>
 </html>

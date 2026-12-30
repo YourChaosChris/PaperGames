@@ -24,6 +24,13 @@ Object.assign(STRINGS.it, {
     concan_history_origins_p2: "Da dove venga il gioco non è certo. Alcuni storici guardano a giochi di carte asiatici più antichi, altri a quelli spagnoli; è chiaro però che l'idea di formare e calare combinazioni è passata da giochi come il Concan ai molti giochi di ramino di oggi.",
     concan_history_names_title: "Il nome e le regole",
     concan_history_names_p1: "Il nome viene spesso collegato all'espressione spagnola \"con quién\" (\"con chi?\"), ma questa spiegazione non è provata. Nelle fonti inglesi il gioco è scritto anche Conquian o Coon Can.",
-    concan_history_names_p2: "Poiché il gioco si è tramandato giocando e non attraverso manuali, ne esistono diverse versioni. PaperGames si attiene a una versione semplice e giocabile e la spiega nella pagina delle regole."
+    concan_history_names_p2: "Poiché il gioco si è tramandato giocando e non attraverso manuali, ne esistono diverse versioni. PaperGames si attiene a una versione semplice e giocabile e la spiega nella pagina delle regole.",
+  concan_sum_goal: "Sii il primo a mettere in tavola undici carte.",
+  concan_sum_step1: "Prendi la prima scartata solo se puoi usarla subito, altrimenti pesca.",
+  concan_sum_step2: "Metti in tavola combinazioni o scale, o aggiungi alle tue combinazioni.",
+  concan_sum_step3: "Scarta una carta.",
+  concan_pic_melds: "Non ci sono 8, 9 o 10: il fante segue il 7. L’asso è solo basso.",
+  concan_pic_take: "Se puoi usare una carta scartata, devi prenderla.",
+  concan_sum_end: "Il primo con undici carte in tavola vince subito."
 });
 I18n.markTextLoaded("it");

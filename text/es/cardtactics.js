@@ -27,6 +27,14 @@ Object.assign(STRINGS.es, {
     cardtactics_history_origins_p1: "Llevar tus propias piezas al otro lado del tablero es un objetivo antiguo en los juegos de mesa. Halma, inventado en 1883 o 1884 por el cirujano estadounidense George Howard Monks, se gana al llevar primero todas tus piezas al campamento de la esquina opuesta.",
     cardtactics_history_origins_p2: "En Halma y en ajedrez, cada pieza siempre se mueve de la misma manera. En Táctica de Cartas, una piedra no tiene movimiento propio: tus cartas visibles determinan los pasos posibles y cada bando tiene sus propias cartas.",
     cardtactics_history_version_title: "Esta versión",
-    cardtactics_history_version_p1: "PaperGames reescribió las reglas en octubre de 2026: un tablero de 7 filas por 6 columnas, seis piedras iguales por bando, seis cartas propias para cada bando (tres visibles y tres en un montón boca abajo) y el objetivo de llevar dos piedras a casa. Las doce cartas, sus flechas y sus nombres son propios de PaperGames."
+    cardtactics_history_version_p1: "PaperGames reescribió las reglas en octubre de 2026: un tablero de 7 filas por 6 columnas, seis piedras iguales por bando, seis cartas propias para cada bando (tres visibles y tres en un montón boca abajo) y el objetivo de llevar dos piedras a casa. Las doce cartas, sus flechas y sus nombres son propios de PaperGames.",
+  cardtactics_sum_goal: "Lleva dos de tus piedras al otro lado.",
+  cardtactics_sum_step1: "Elige una de tus tres cartas abiertas.",
+  cardtactics_sum_step2: "Toca una de tus piedras y luego una casilla que la carta permita.",
+  cardtactics_sum_step3: "La carta usada vuelve a tu pila y se voltea una nueva.",
+  cardtactics_pic_cards: "Dos cartas: los puntos muestran las casillas alcanzadas desde tu piedra.",
+  cardtactics_pic_move: "Con la segunda carta, tu piedra se mueve en diagonal y captura.",
+  cardtactics_sum_end: "Una piedra en la última fila sale del tablero y suma. Dos piedras ganan.",
+  cardtactics_pic_home: "Tu piedra llega a la última fila: una de dos está en casa."
 });
 I18n.markTextLoaded("es");

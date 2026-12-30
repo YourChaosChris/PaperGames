@@ -27,6 +27,14 @@ Object.assign(STRINGS.de, {
     cardtactics_history_origins_p1: "Die eigenen Figuren über das Brett auf die andere Seite zu bringen, ist ein altes Ziel von Brettspielen. Halma, 1883 oder 1884 von dem amerikanischen Chirurgen George Howard Monks erfunden, gewinnt, wer als Erster alle seine Figuren in das Lager in der gegenüberliegenden Ecke gebracht hat.",
     cardtactics_history_origins_p2: "Bei Halma und beim Schach zieht jede Figur immer gleich. Bei Kartentaktik hat ein Stein keinen eigenen Zug: Deine eigenen offenen Karten entscheiden, welche Schritte möglich sind, und jede Seite hat ihre eigenen Karten.",
     cardtactics_history_version_title: "Diese Version",
-    cardtactics_history_version_p1: "PaperGames hat die Regeln im Oktober 2026 neu geschrieben: ein Brett mit 7 Reihen und 6 Spalten, sechs gleiche Steine je Seite, sechs eigene Karten für jede Seite (drei offen, drei in einem verdeckten Stapel) und das Ziel, zwei Steine ins Ziel zu bringen. Die zwölf Karten, ihre Pfeile und ihre Namen stammen von PaperGames."
+    cardtactics_history_version_p1: "PaperGames hat die Regeln im Oktober 2026 neu geschrieben: ein Brett mit 7 Reihen und 6 Spalten, sechs gleiche Steine je Seite, sechs eigene Karten für jede Seite (drei offen, drei in einem verdeckten Stapel) und das Ziel, zwei Steine ins Ziel zu bringen. Die zwölf Karten, ihre Pfeile und ihre Namen stammen von PaperGames.",
+    cardtactics_sum_goal: "Bringe zwei deiner Steine auf die andere Seite.",
+    cardtactics_sum_step1: "Wähle eine deiner drei offenen Karten.",
+    cardtactics_sum_step2: "Tippe einen deiner Steine an, dann ein Feld, das die Karte erlaubt.",
+    cardtactics_sum_step3: "Die benutzte Karte geht in deinen Stapel zurück, eine neue wird aufgedeckt.",
+    cardtactics_pic_cards: "Zwei Karten: Die Punkte zeigen, welche Felder dein Stein erreicht.",
+    cardtactics_pic_move: "Mit der zweiten Karte zieht dein Stein schräg und schlägt.",
+    cardtactics_sum_end: "Ein Stein in der gegnerischen Grundreihe verlässt das Brett und zählt. Zwei solche Steine gewinnen.",
+    cardtactics_pic_home: "Dein Stein erreicht die letzte Reihe: Einer von zwei ist daheim.",
 });
 I18n.markTextLoaded("de");

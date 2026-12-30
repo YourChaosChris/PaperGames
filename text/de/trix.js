@@ -31,6 +31,13 @@ Object.assign(STRINGS.de, {
     trix_history_origins_p2: "Aufgebaut ist es wie ein sogenanntes Sammelspiel, eine Familie, zu der auch europäische Spiele wie Barbu gehören: Die Spieler wählen reihum aus einer festen Liste von Verträgen – mehreren Minusverträgen, in denen man bestimmte Karten oder Stiche vermeiden will, und einem Plusvertrag, in dem man Karten in Reihen auslegt.",
     trix_history_names_title: "Königreiche, Partner und Apps",
     trix_history_names_p1: "Das Wort „Königreich“ für die fünf Verträge eines Spielers gehört fest zur Sprache des Spiels, und die starke Stellung des Herz-Königs sorgt für viel Spannung. Neben dem Spiel für Einzelspieler gibt es eine sehr beliebte Partnerfassung, und viele Runden nehmen Verdoppelungsregeln dazu.",
-    trix_history_names_p2: "In den letzten Jahren ist Trix auch auf dem Handy sehr beliebt geworden, wo Freunde und Familien über große Entfernungen zusammen spielen. PaperGames bietet die einfache Fassung für Einzelspieler und erklärt auf der Regelseite genau, wie sie gespielt wird."
+    trix_history_names_p2: "In den letzten Jahren ist Trix auch auf dem Handy sehr beliebt geworden, wo Freunde und Familien über große Entfernungen zusammen spielen. PaperGames bietet die einfache Fassung für Einzelspieler und erklärt auf der Regelseite genau, wie sie gespielt wird.",
+    trix_sum_goal: "Habe am Ende aller Spiele die meisten Punkte.",
+    trix_sum_step1: "Wer das Königreich besitzt, wählt eine von fünf Aufgaben.",
+    trix_sum_step2: "In den Stichspielen musst du bedienen. Nimm keine Strafkarten.",
+    trix_sum_step3: "Bei Trix legst du Karten in Reihen an und willst sie loswerden.",
+    trix_pic_penalty: "Strafkarten: Herz-König 75, jede Dame 25, jedes Karo 10.",
+    trix_pic_row: "Trix: Eine Reihe beginnt mit dem Buben und wächst nach oben und unten.",
+    trix_sum_end: "Das Spiel endet, wenn jeder alle fünf Aufgaben gespielt hat.",
 });
 I18n.markTextLoaded("de");

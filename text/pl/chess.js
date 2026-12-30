@@ -41,6 +41,14 @@ Object.assign(STRINGS.pl, {
     chess_history_spread_p2: "Największa przebudowa gry nastąpiła pod koniec XV wieku w Hiszpanii i we Włoszech, gdy hetman i goniec nagle zyskali swoje dzisiejsze, dalekosiężne ruchy. Zmiana była na tyle dramatyczna, że nową grę przezwano \"szachami szalonego hetmana\" - i to zasadniczo te same szachy, w które gra się na całym świecie do dziś.",
     chess_history_modern_title: "Epoka nowożytna",
     chess_history_modern_p1: "Zasady były stopniowo standaryzowane przez cały XIX wiek, a pierwsze oficjalne Mistrzostwa Świata w Szachach odbyły się w 1886 roku. FIDE, międzynarodowa federacja szachowa, powstała w 1924 roku i organizuje mistrzostwa od 1948 roku.",
-    chess_history_modern_p2: "Komputery po raz kolejny przekształciły tę grę: Deep Blue firmy IBM pokonał mistrza świata Garriego Kasparowa w 1997 roku, a dziś silniki takie jak Stockfish i AlphaZero grają daleko powyżej poziomu ludzkiego, zmieniając sposób, w jaki bada się tę grę nawet na najwyższym poziomie."
+    chess_history_modern_p2: "Komputery po raz kolejny przekształciły tę grę: Deep Blue firmy IBM pokonał mistrza świata Garriego Kasparowa w 1997 roku, a dziś silniki takie jak Stockfish i AlphaZero grają daleko powyżej poziomu ludzkiego, zmieniając sposób, w jaki bada się tę grę nawet na najwyższym poziomie.",
+  chess_sum_goal: "Zmatuj wrogiego króla.",
+  chess_sum_step1: "Stuknij swoją figurę, a potem zaznaczone pole. Białe zaczynają.",
+  chess_sum_step2: "Każdy rodzaj figury porusza się w swój sposób. Tylko skoczek skacze.",
+  chess_sum_step3: "Twój król nigdy nie może stać w szachu.",
+  chess_pic_knight: "Skoczek idzie o dwa pola w jedną stronę i o jedno w bok.",
+  chess_pic_castle: "Roszada: król idzie o dwa pola, wieża przeskakuje obok niego.",
+  chess_sum_end: "Król jest w szachu i nie może uciec: mat. Bez szachu i bez ruchu to remis.",
+  chess_pic_mate: "Wieża idzie do ostatniego rzędu. Własne pionki króla ją blokują: mat."
 });
 I18n.markTextLoaded("pl");

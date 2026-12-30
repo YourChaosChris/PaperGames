@@ -25,6 +25,13 @@ Object.assign(STRINGS.zh, {
     killersudoku_history_origins_p2: "这个名字是描述性的，并不是商标：“杀手”只是表示它比普通数独更难，因为开始时几乎没有或完全没有数字。",
     killersudoku_history_names_title: "这里的题目如何生成",
     killersudoku_history_names_p1: "这里的每道杀手数独都从一个新生成、完全解开的数独方格开始，然后被分成相连的笼子，每个笼子里都没有重复的数字。",
-    killersudoku_history_names_p2: "接着，内置的求解器检查笼子之和是否只允许一个解。如果不是，就公开两个可能的解不同的某个格子的数字，并重复检查，直到恰好只剩一个解。"
+    killersudoku_history_names_p2: "接着，内置的求解器检查笼子之和是否只允许一个解。如果不是，就公开两个可能的解不同的某个格子的数字，并重复检查，直到恰好只剩一个解。",
+  killersudoku_sum_goal: "像数独一样填满网格，使每个笼子的数字和符合要求。",
+  killersudoku_sum_step1: "点格子，然后点棋盘下方的数字。",
+  killersudoku_sum_step2: "每行每列每个小宫格内1到9各出现一次。",
+  killersudoku_sum_step3: "虚线笼子内不能出现相同数字。",
+  killersudoku_pic_cage: "两格之和为4，只能是3和1，因为2+2不允许。",
+  killersudoku_sum_end: "当所有格子填满且规则全部满足时即为解。",
+  killersudoku_pic_solved: "一个完成的宫：1到9各一次。"
 });
 I18n.markTextLoaded("zh");

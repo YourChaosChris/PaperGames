@@ -36,5 +36,13 @@ Object.assign(STRINGS.zh, {
     backgammon_rules_mahbousa: "开局相同：15枚棋子堆叠在最远点上。孤立的对方棋子不会被吃掉，而是被压制：将你的棋子叠放在其上方。被压制的棋子（显示在你的棋子下方）在你的最后一枚棋子离开该点前无法移动，其他人也不可落子于此。只有当全部15枚棋子（包括被压制的棋子）均进入内圈后，方可开始收子。单局胜出得1分；若负者未收回任何一枚棋子则得2分；先得3分者赢得整赛。若双方均无法走子，本局结束，收子较多的一方获胜。",
     backgammon_term_tawla31: "Tawla 31",
     backgammon_term_mahbousa: "Mahbousa",
+  backgammon_sum_goal: "第一个把所有自己的棋子移出棋盘的人获胜。",
+  backgammon_sum_step1: "掷两颗骰子。每颗骰子代表一次移动；若点数相同则算作四次移动。",
+  backgammon_sum_step2: "向自己的家方向移动。出现两个敌方棋子的位置为封闭点。",
+  backgammon_sum_step3: "单个敌方棋子可以被击中，必须回到起点。",
+  backgammon_pic_move: "用3和2的点数，棋子从8移动到5再到3。",
+  backgammon_pic_hit: "5点已封闭。用2点击中4点上的单个棋子。",
+  backgammon_sum_end: "当所有棋子都在家时，你把它们移走。先完成者获胜。",
+  backgammon_pic_off: "所有棋子在家时，掷到6可以把第6点的棋子移走。"
 });
 I18n.markTextLoaded("zh");

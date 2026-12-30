@@ -27,6 +27,14 @@ Object.assign(STRINGS.en, {
     cardtactics_history_origins_p1: "Bringing your own pieces across the board to the other side is an old goal in board games. Halma, invented in 1883 or 1884 by the American surgeon George Howard Monks, is won by the first player to move all their pieces into the camp in the opposite corner.",
     cardtactics_history_origins_p2: "In Halma and in chess, every piece always moves the same way. In Card Tactics, a stone has no movement of its own: your own open cards decide which steps are possible, and every side has cards of its own.",
     cardtactics_history_version_title: "This Version",
-    cardtactics_history_version_p1: "PaperGames rewrote the rules in October 2026: a board of 7 rows by 6 columns, six identical stones per side, six cards of its own for each side (three open, three in a face-down pile), and the goal of bringing two stones home. The twelve cards, their arrows and their names are PaperGames' own."
+    cardtactics_history_version_p1: "PaperGames rewrote the rules in October 2026: a board of 7 rows by 6 columns, six identical stones per side, six cards of its own for each side (three open, three in a face-down pile), and the goal of bringing two stones home. The twelve cards, their arrows and their names are PaperGames' own.",
+    cardtactics_sum_goal: "Bring two of your stones to the other side.",
+    cardtactics_sum_step1: "Pick one of your three open cards.",
+    cardtactics_sum_step2: "Tap one of your stones, then a square the card allows.",
+    cardtactics_sum_step3: "The used card goes back to your pile and a new one is turned up.",
+    cardtactics_pic_cards: "Two cards: the dots show the squares reached from your stone.",
+    cardtactics_pic_move: "With the second card your stone moves diagonally and captures.",
+    cardtactics_sum_end: "A stone on the far row leaves the board and counts. Two such stones win.",
+    cardtactics_pic_home: "Your stone reaches the far row: one of two is home.",
 });
 I18n.markTextLoaded("en");

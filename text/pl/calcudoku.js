@@ -25,6 +25,13 @@ Object.assign(STRINGS.pl, {
     calcudoku_history_origins_p2: "Pod rachunkami kryje się kwadrat łaciński - diagram, w którym każdy symbol występuje dokładnie raz w każdym wierszu i każdej kolumnie - badany w XVIII wieku przez matematyków takich jak Leonhard Euler, który stanowi też serce Sudoku.",
     calcudoku_history_names_title: "Wiele nazw, jedna łamigłówka",
     calcudoku_history_names_p1: "Ten sam rodzaj łamigłówki ukazuje się komercyjnie także pod nazwą KenKen. KenKen jest zastrzeżonym znakiem towarowym firmy Nextoy LLC. PaperGames nie jest w żaden sposób związany z Nextoy LLC i używa zamiast tego ogólnej nazwy Calcudoku.",
-    calcudoku_history_names_p2: "Każde Calcudoku powstaje na twoim urządzeniu: losowy kwadrat łaciński jest dzielony na klatki, każda klatka dostaje działanie o wyniku całkowitym, a wbudowany solver zostawia tylko podziały z dokładnie jednym rozwiązaniem."
+    calcudoku_history_names_p2: "Każde Calcudoku powstaje na twoim urządzeniu: losowy kwadrat łaciński jest dzielony na klatki, każda klatka dostaje działanie o wyniku całkowitym, a wbudowany solver zostawia tylko podziały z dokładnie jednym rozwiązaniem.",
+  calcudoku_sum_goal: "Każda cyfra raz w każdym wierszu i kolumnie, a każda klatka daje swój wynik.",
+  calcudoku_sum_step1: "Stuknij komórkę, a potem cyfrę pod planszą.",
+  calcudoku_sum_step2: "Mały napis podaje wynik i sposób liczenia.",
+  calcudoku_sum_step3: "Przy minusie lub dzieleniu weź najpierw większą cyfrę.",
+  calcudoku_pic_cage: "3× w dwóch komórkach: pasują tylko 3 i 1.",
+  calcudoku_sum_end: "Rozwiązane, gdy wszystkie komórki są wypełnione i każda zasada jest spełniona.",
+  calcudoku_pic_solved: "Rozwiązana łamigłówka."
 });
 I18n.markTextLoaded("pl");

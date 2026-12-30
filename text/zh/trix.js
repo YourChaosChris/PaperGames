@@ -31,6 +31,13 @@ Object.assign(STRINGS.zh, {
     trix_history_origins_p2: "它的结构属于“合约集合”类游戏，这一类也包括欧洲的 Barbu 等游戏：玩家轮流从固定的合约列表中选择——几个要设法避开某些牌或牌墩的负分合约，以及一个把牌接成列的正分合约。",
     trix_history_names_title: "王国、搭档与应用",
     trix_history_names_p1: "把每名玩家的五个合约称为“王国”是这个游戏特有的说法，而红心 K 的特殊地位给游戏带来了许多紧张感。除了个人赛，还有非常流行的搭档版，许多牌友还会加上加倍规则。",
-    trix_history_names_p2: "近年来，特里克斯在手机上也很受欢迎，相隔遥远的朋友和家人可以一起玩。PaperGames 提供简单的个人版本，并在规则页面详细说明玩法。"
+    trix_history_names_p2: "近年来，特里克斯在手机上也很受欢迎，相隔遥远的朋友和家人可以一起玩。PaperGames 提供简单的个人版本，并在规则页面详细说明玩法。",
+  trix_sum_goal: "所有局结束后分数最高者获胜。",
+  trix_sum_step1: "王国的主人从五个任务中选一个。",
+  trix_sum_step2: "在吃墩任务中必须跟花色。不要拿罚分牌。",
+  trix_sum_step3: "在Trix中你按行摆卡，目标是把卡全部出完。",
+  trix_pic_penalty: "罚牌：红心K 75分，每个Q 25分，每个方块10分。",
+  trix_pic_row: "Trix：每行以J开头，可向上或向下扩展。",
+  trix_sum_end: "每位玩家都做完五个任务后游戏结束。"
 });
 I18n.markTextLoaded("zh");

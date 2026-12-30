@@ -25,6 +25,13 @@ Object.assign(STRINGS.zh, {
     linienwaechter_history_origins_p2: "皇后可以沿行、列和对角线移动——这正是此处守卫所监视的线路。此谜题中的守卫从不移动，只需将它们放置好即可。",
     linienwaechter_history_names_title: "区域",
     linienwaechter_history_names_p1: "守线卫士在老谜题的基础上加入了区域：在众多放置守卫的方法中，只有一种能让每个区域都恰好有一名守卫。区域能指引你从何处开始。",
-    linienwaechter_history_names_p2: "这里的每个谜题都是在您的设备上实时生成的：先选出一个有效的放置方案，在其周围生成区域，只有当内置求解器找到唯一解时，该谜题才会保留。"
+    linienwaechter_history_names_p2: "这里的每个谜题都是在您的设备上实时生成的：先选出一个有效的放置方案，在其周围生成区域，只有当内置求解器找到唯一解时，该谜题才会保留。",
+  linienwaechter_sum_goal: "每个区域恰好放置一名守卫。",
+  linienwaechter_sum_step1: "点格子放置守卫，再点一次移除。",
+  linienwaechter_sum_step2: "守卫监视所在行、列和两条对角线。",
+  linienwaechter_sum_step3: "任何守卫不能站在被其他守卫监视的线上。",
+  linienwaechter_pic_watch: "叉号表示这个守卫监视的所有格子。",
+  linienwaechter_sum_end: "当每个区域都有守卫且没有两位互相看见时即为解。",
+  linienwaechter_pic_solved: "已解的棋盘：每个区域恰有一名守卫。"
 });
 I18n.markTextLoaded("zh");

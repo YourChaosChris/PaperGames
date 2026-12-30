@@ -21,6 +21,14 @@ Object.assign(STRINGS.pl, {
     poch_history_origins_title: "Bardzo stara gra",
     poch_history_origins_p1: "Poch ma co najmniej pięćset lat i po raz pierwszy wzmiankowany jest w XV wieku. W Niemczech nazywano go Pochen lub Pochspiel, we Francji La Poque; grano na specjalnej planszy na żetony. Poch zalicza się do poprzedników pokera, a podobne gry z planszą na żetony nadal grane są w wielu krajach.",
     poch_history_here_title: "Poch tutaj",
-    poch_history_here_p1: "PaperGames robi z Poch grę dla jednej osoby przeciwko jednemu do trzech komputerów. Ma własną planszę z dziewięcioma pulami i własne sformułowania, trwa sześć rozdań, nie wymaga pieniędzy, a komputery czekają między ruchami."
+    poch_history_here_p1: "PaperGames robi z Poch grę dla jednej osoby przeciwko jednemu do trzech komputerów. Ma własną planszę z dziewięcioma pulami i własne sformułowania, trwa sześć rozdań, nie wymaga pieniędzy, a komputery czekają między ruchami.",
+  poch_sum_goal: "Miej najwięcej żetonów po sześciu rozdaniach.",
+  poch_sum_step1: "Etap 1: wysokie karty w kolorze płatnym biorą swoją pulę.",
+  poch_sum_step2: "Etap 2: przy równych kartach licytujesz, sprawdzasz lub pasujesz.",
+  poch_sum_step3: "Etap 3: rozgrywaj karty w rzędzie w jednym kolorze.",
+  poch_pic_pay: "Kier płaci: król i dama biorą swoje pule oraz małżeństwo.",
+  poch_pic_sets: "Cztery biją trzy, trzy biją parę.",
+  poch_pic_run: "Po 7 następuje 8, potem 9, aż do asa.",
+  poch_sum_end: "Kto pierwszy pozbywa się wszystkich kart, wygrywa pulę środkową."
 });
 I18n.markTextLoaded("pl");
