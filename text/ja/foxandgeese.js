@@ -30,6 +30,13 @@ Object.assign(STRINGS.ja, {
     foxandgeese_history_versions_title: "ガチョウを増やす",
     foxandgeese_history_versions_p1: "ガチョウ13羽の最も古い形はキツネに有利です。のちの人々は釣り合いをとるため、ガチョウを15羽、17羽以上に増やしたり、キツネを2匹にしたりしました。19世紀には、ヴィクトリア女王のお気に入りの遊びでした。",
     foxandgeese_history_modern_title: "PaperGames では",
-    foxandgeese_history_modern_p1: "PaperGames では、斜めの線のない十字盤でガチョウ13羽の版を遊びます。コンピューターを相手にどちらの側でも遊べ、1台の端末で2人でも遊べます。"
+    foxandgeese_history_modern_p1: "PaperGames では、斜めの線のない十字盤でガチョウ13羽の版を遊びます。コンピューターを相手にどちらの側でも遊べ、1台の端末で2人でも遊べます。",
+  foxandgeese_sum_goal: "ガチョウがキツネを囲みます。キツネはガチョウを取ります。",
+  foxandgeese_sum_step1: "駒を1つ、線に沿って1マス動かします。",
+  foxandgeese_sum_step2: "ガチョウは前または横に進み、後ろには決して戻りません。",
+  foxandgeese_sum_step3: "キツネはガチョウを飛び越えて、そのすぐ後ろの空いているマスに着地します。",
+  foxandgeese_pic_start: "三角形がキツネ、黒い円盤がガチョウです。",
+  foxandgeese_pic_jump: "ガチョウがいなくなりました。",
+  foxandgeese_sum_end: "キツネが動けなくなったらガチョウの勝ちです。ガチョウが2匹だけになったらキツネの勝ちです。"
 });
 I18n.markTextLoaded("ja");

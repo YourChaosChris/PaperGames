@@ -78,6 +78,28 @@
       <p class="game-lead" data-i18n="home_pentomino_desc">Lay the twelve pieces of five squares into a rectangle - turn and flip them with a tap, no dragging. Free laying in four field sizes, or with start pieces given and exactly one solution.</p>
       <p data-i18n="pt_rules_intro">Fill a rectangle with pieces of five squares.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="pentomino_sum_goal">Fill the shape with the pieces.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="pentomino_sum_step1">Choose a piece below the board.</li>
+          <li data-i18n="pentomino_sum_step2">Turn it or flip it until it fits.</li>
+          <li data-i18n="pentomino_sum_step3">Tap the board to place it. Tap a placed piece to take it back.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="pentomino-turn"></div>
+          <figcaption data-i18n="pentomino_pic_turn">The same piece, turned.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="pentomino_sum_end">Solved when nothing is left empty.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="pentomino-full"></div>
+          <figcaption data-i18n="pentomino_pic_full">Five pieces fill the square.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="pt_rules_basics_title">The rules</h2>
       <dl class="rule-list">
         <dt data-i18n="pt_term_pieces">The pieces</dt>
@@ -124,5 +146,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/pentomino.js"></script>
 </body>
 </html>

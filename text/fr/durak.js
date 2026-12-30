@@ -25,6 +25,13 @@ Object.assign(STRINGS.fr, {
     durak_history_origins_p2: "Contrairement à la plupart des jeux de cartes, il n'a pas de gagnant, seulement un perdant : « durak » signifie « idiot », et c'est ainsi qu'on appelle le dernier à avoir des cartes, jusqu'au début de la partie suivante.",
     durak_history_names_title: "Beaucoup de façons de jouer",
     durak_history_names_p1: "La forme jouée ici, où l'on peut ajouter des cartes, s'appelle podkidnoï durak. Dans une autre forme populaire, perevodnoï durak, le défenseur peut renvoyer l'attaque avec une carte de même valeur - PaperGames le propose en option.",
-    durak_history_names_p2: "S'y ajoutent d'innombrables règles maison, par exemple sur le nombre de cartes qu'on peut ajouter au premier tour. Les familles en débattent volontiers, et cela fait partie du charme du jeu."
+    durak_history_names_p2: "S'y ajoutent d'innombrables règles maison, par exemple sur le nombre de cartes qu'on peut ajouter au premier tour. Les familles en débattent volontiers, et cela fait partie du charme du jeu.",
+  durak_sum_goal: "Débarrasse-toi de tes cartes. Le dernier qui en a perd.",
+  durak_sum_step1: "Un joueur attaque avec une carte.",
+  durak_sum_step2: "Bats-la avec une carte plus forte de la même couleur ou avec un atout.",
+  durak_sum_step3: "Si tu ne peux pas, tu prends toutes les cartes de la table.",
+  durak_pic_higher: "Le valet de cœur bat le 8 de cœur.",
+  durak_pic_trump: "Ici l'atout est carreau : le 6 bat l'as de pique.",
+  durak_sum_end: "Le dernier joueur avec des cartes est le dourak et perd."
 });
 I18n.markTextLoaded("fr");

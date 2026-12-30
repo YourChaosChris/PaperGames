@@ -21,6 +21,14 @@ Object.assign(STRINGS.es, {
     mc_history_magic_title: "El cuadrado mágico",
     mc_history_magic_p1: "El acertijo numérico más conocido con los números del 1 al 9 en una cuadrícula de 3 × 3 es el cuadrado mágico, en el que cada fila, columna y diagonal suma 15. En China se llama Lo Shu (Luoshu) y está ligado a una leyenda sobre una tortuga. Su verdadera antigüedad sigue sin estar clara: las fechas que dan las fuentes están muy alejadas entre sí.",
     mc_history_today_title: "Cuentas en filas y columnas",
-    mc_history_today_p1: "La cuadrícula de cálculo conserva la cuadrícula de 3 × 3 con los números del 1 al 9, pero pide una cuenta distinta en cada fila y columna. Acertijos de este tipo aparecen en cuadernos escolares y colecciones de pasatiempos, a veces con la jerarquía habitual de operaciones. PaperGames no ha podido averiguar dónde apareció esta forma por primera vez; el nombre describe simplemente lo que se ve."
+    mc_history_today_p1: "La cuadrícula de cálculo conserva la cuadrícula de 3 × 3 con los números del 1 al 9, pero pide una cuenta distinta en cada fila y columna. Acertijos de este tipo aparecen en cuadernos escolares y colecciones de pasatiempos, a veces con la jerarquía habitual de operaciones. PaperGames no ha podido averiguar dónde apareció esta forma por primera vez; el nombre describe simplemente lo que se ve.",
+  rechengitter_sum_goal: "Coloca los números 1 a 9 en la cuadrícula para que todos los resultados sean correctos.",
+  rechengitter_sum_step1: "Cada número se usa una vez.",
+  rechengitter_sum_step2: "Calcula filas de izquierda a derecha y columnas de arriba a abajo.",
+  rechengitter_sum_step3: "Toca una caja, luego un número.",
+  rechengitter_pic_row: "Paso a paso: 3 + 4 es 7, luego 7 × 2.",
+  rechengitter_pic_start: "Algunos números están dados.",
+  rechengitter_sum_end: "Resuelto cuando cada fila y columna sean correctas.",
+  rechengitter_pic_done: "Todos los resultados coinciden."
 });
 I18n.markTextLoaded("es");

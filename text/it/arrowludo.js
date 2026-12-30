@@ -17,6 +17,13 @@ Object.assign(STRINGS.it, {
     arrowludo_history_origins_title: "Dal Pachisi al Ludo",
     arrowludo_history_origins_p1: "Il Ludo è la forma moderna e semplice del Pachisi, un gioco di corsa dall'India che si gioca da molti secoli. I giocatori muovono pedine su un tabellone a forma di croce, si mandano a casa le pedine a vicenda e corrono verso il centro. Col tempo famiglie e giocatori di ogni luogo hanno inventato regole di casa, tra cui scorciatoie attraverso il centro.",
     arrowludo_history_modern_title: "Il Ludo con frecce su PaperGames",
-    arrowludo_history_modern_p1: "Il Ludo con frecce è la versione di PaperGames di una vecchia regola di famiglia: le caselle freccia vicino al centro mandano una pedina attraverso il tabellone, a volte avanti e a volte indietro. Il disegno del tabellone e i testi sono nostri. Il Ludo normale resta un gioco a parte."
+    arrowludo_history_modern_p1: "Il Ludo con frecce è la versione di PaperGames di una vecchia regola di famiglia: le caselle freccia vicino al centro mandano una pedina attraverso il tabellone, a volte avanti e a volte indietro. Il disegno del tabellone e i testi sono nostri. Il Ludo normale resta un gioco a parte.",
+  arrowludo_sum_goal: "Porta per primo le tue quattro pedine a casa.",
+  arrowludo_sum_step1: "Lancia il dado e muovi una pedina.",
+  arrowludo_sum_step2: "Una pedina esce solo con un 6.",
+  arrowludo_sum_step3: "Se finisci su un avversario, lui torna indietro.",
+  arrowludo_pic_enter: "Con un 6 la pedina esce.",
+  arrowludo_pic_fly: "Finisci su una casella freccia e vola su quella opposta.",
+  arrowludo_sum_end: "Vince chi porta per primo tutte le pedine a casa."
 });
 I18n.markTextLoaded("it");

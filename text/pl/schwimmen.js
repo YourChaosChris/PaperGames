@@ -25,6 +25,13 @@ Object.assign(STRINGS.pl, {
     schwimmen_history_origins_p2: "Nikt nie wie, kto pierwszy grał w nią w obecnej postaci. Jak większość ludowych gier karcianych rozpowszechniała się przez granie, a nie przez spisywanie, a jej zasady przechodziły od stołu do stołu z drobnymi lokalnymi różnicami.",
     schwimmen_history_names_title: "Pływanie, pukanie, Scat",
     schwimmen_history_names_p1: "W krajach niemieckojęzycznych gra nazywa się Schwimmen, Schnauz, Knack albo po prostu 31; w krajach anglojęzycznych Thirty-One lub Scat. Niemiecka nazwa (\"pływanie\") pochodzi od gracza, który stracił wszystkie życia i \"pływa\" przez ostatnią rundę.",
-    schwimmen_history_names_p2: "Tradycyjnie życia liczono monetami lub zapałkami przed każdym graczem. PaperGames pokazuje je jako pełne i puste kółka, aby stan gry był czytelny na czarno-białym ekranie."
+    schwimmen_history_names_p2: "Tradycyjnie życia liczono monetami lub zapałkami przed każdym graczem. PaperGames pokazuje je jako pełne i puste kółka, aby stan gry był czytelny na czarno-białym ekranie.",
+  schwimmen_sum_goal: "Zbierz rękę z największą liczbą punktów, najlepiej 31.",
+  schwimmen_sum_step1: "Liczą się tylko karty jednego koloru: as 11, walet, dama i król 10.",
+  schwimmen_sum_step2: "W swojej turze wymień jedną kartę lub wszystkie trzy ze środkiem.",
+  schwimmen_sum_step3: "Możesz też spasować albo zapukać: wtedy każdy inny ma jeszcze jedną kolejkę.",
+  schwimmen_pic_score: "Trzy piki: 31 punktów.",
+  schwimmen_pic_swap: "Góra: środek. Potem twoja ręka przed i po wzięciu dziesiątki.",
+  schwimmen_sum_end: "Najsłabsza ręka traci życie. Ostatni ocalały wygrywa."
 });
 I18n.markTextLoaded("pl");

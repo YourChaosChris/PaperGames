@@ -27,6 +27,13 @@ Object.assign(STRINGS.de, {
     pt_history_count_title: "Die Lösungen gezählt",
     pt_history_count_p1: "Wie viele Arten gibt es, 6 × 10 zu füllen? C. B. und Jenifer Haselgrove rechneten es 1960 mit dem Computer aus: 2339, gedrehte oder gespiegelte Kopien einer ganzen Lösung nicht mitgezählt. Für 5 × 12 sind es 1010, für 4 × 15 sind es 368 und für 3 × 20 nur 2.",
     pt_history_blocks_title: "Sperrfelder",
-    pt_history_blocks_p1: "Rätsel, bei denen einige Felder eines Bretts gesperrt sind und der Rest mit Teilen aus Quadraten gefüllt wird, gehen auf die Pentomino-Aufgaben des 20. Jahrhunderts zurück: 1958 ließ Dana Scott einen Computer alle Arten finden, ein Brett 8 × 8 mit den zwölf Pentominos um ein Loch von 2 × 2 in der Mitte zu füllen. Die Variante hier hat ein eigenes Brett 7 × 7, einen eigenen Satz aus zehn Teilen und eine Rätselnummer, die bestimmt, welche neun Felder gesperrt sind."
+    pt_history_blocks_p1: "Rätsel, bei denen einige Felder eines Bretts gesperrt sind und der Rest mit Teilen aus Quadraten gefüllt wird, gehen auf die Pentomino-Aufgaben des 20. Jahrhunderts zurück: 1958 ließ Dana Scott einen Computer alle Arten finden, ein Brett 8 × 8 mit den zwölf Pentominos um ein Loch von 2 × 2 in der Mitte zu füllen. Die Variante hier hat ein eigenes Brett 7 × 7, einen eigenen Satz aus zehn Teilen und eine Rätselnummer, die bestimmt, welche neun Felder gesperrt sind.",
+    pentomino_sum_goal: "Fülle die Form mit den Teilen.",
+    pentomino_sum_step1: "Wähle ein Teil unter dem Feld.",
+    pentomino_sum_step2: "Dreh oder spiegle es, bis es passt.",
+    pentomino_sum_step3: "Tippe aufs Feld, um es zu legen. Tippe ein gelegtes Teil an, um es wegzunehmen.",
+    pentomino_pic_turn: "Dasselbe Teil, gedreht.",
+    pentomino_sum_end: "Gelöst, wenn nichts mehr frei ist.",
+    pentomino_pic_full: "Fünf Teile füllen das Quadrat.",
 });
 I18n.markTextLoaded("de");

@@ -30,5 +30,11 @@ Object.assign(STRINGS.pl, {
     bl_history_modern_p1: "W PaperGames w Zablokowaną drogę gra się na sieci ścieżek z 49 polami i metą na górze, z sześcioma klockami i do sześciu graczy. Trafiony klocek nie jest usuwany, lecz stawiany na nowo, więc droga do mety ciągle się zmienia. Domy wchodzą na planszę przez pola jednakowo oddalone od mety, a pionki różnią się kształtem, a nie kolorem, aby gra działała na czarno-białym e-papierze.",
     bl_history_modern_p1_store: "W PaperGames w Zablokowaną drogę gra się na sieci ścieżek z 49 polami i metą na górze, z sześcioma klockami i do sześciu graczy. Trafiony klocek nie jest usuwany, lecz stawiany na nowo, więc droga do mety ciągle się zmienia. Domy wchodzą na planszę przez pola jednakowo oddalone od mety, a pionki różnią się kształtem, a nie kolorem.",
     bl_history_quick_p: "Szybka plansza to własna, mniejsza plansza PaperGames do krótszych partii; pola odpoczynku, na których pionka nie można odesłać, zastępują tam bezpieczną dolną połowę.",
+  blockers_sum_goal: "Doprowadź pionek do celu na górze.",
+  blockers_sum_step1: "Rzuć kostką i przesuń się dokładnie o tyle.",
+  blockers_sum_step2: "Żaden pionek nie może minąć blokady.",
+  blockers_sum_step3: "Stanij dokładnie na blokadzie, a możesz przesunąć ją na inne pole.",
+  blockers_pic_land: "Trójka ląduje dokładnie na blokadzie i ją zabiera.",
+  blockers_sum_end: "Wybierasz przed grą: jeden pionek lub wszystkie pionki do celu."
 });
 I18n.markTextLoaded("pl");

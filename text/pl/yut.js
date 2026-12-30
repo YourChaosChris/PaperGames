@@ -21,6 +21,13 @@ Object.assign(STRINGS.pl, {
     yut_history_origins_title: "Koreańska gra ludowa",
     yut_history_origins_p1: "Yut Nori (yunnori) to tradycyjna gra z Korei. Rodziny i sąsiedzi grają w nią razem, zwłaszcza podczas Księżycowego Nowego Roku (Seollal). Jej dokładne pochodzenie jest niepewne; powszechnie zalicza się ją do dawnych gier ludowych Korei. Rzuty mają w koreańskiej tradycji nazwy zwierząt: do, gae, geol, yut i mo.",
     yut_history_modern_title: "Yut w PaperGames",
-    yut_history_modern_p1: "PaperGames używa własnego rysunku planszy i własnych tekstów. Zasady opierają się na powszechnej wersji gry: cztery patyki, cztery pionki na gracza, skróty w narożnikach oraz dodatkowy rzut za yut, mo i zbicia."
+    yut_history_modern_p1: "PaperGames używa własnego rysunku planszy i własnych tekstów. Zasady opierają się na powszechnej wersji gry: cztery patyki, cztery pionki na gracza, skróty w narożnikach oraz dodatkowy rzut za yut, mo i zbicia.",
+  yut_sum_goal: "Przeprowadź swoje cztery pionki wokół planszy jako pierwszy.",
+  yut_sum_step1: "Rzuć czterema patyczkami i policz płaskie strony.",
+  yut_sum_step2: "Przesuń jeden pionek o tyle kroków. Brak płaskiej strony liczy się jako 5.",
+  yut_sum_step3: "Przy 4 lub 5 rzucasz ponownie.",
+  yut_pic_throw: "Dwie płaskie strony (z kreską): 2 kroki.",
+  yut_pic_stack: "Twoje pionki na tym samym polu poruszają się razem.",
+  yut_sum_end: "Wygrywa ten, kto jako pierwszy sprowadzi wszystkie cztery pionki do domu."
 });
 I18n.markTextLoaded("pl");

@@ -25,6 +25,13 @@ Object.assign(STRINGS.nl, {
     schwimmen_history_origins_p2: "Niemand weet wie het als eerste in zijn huidige vorm speelde. Zoals de meeste volkskaartspellen verspreidde het zich door te spelen, niet door op te schrijven, en de regels gingen van tafel tot tafel met kleine plaatselijke verschillen.",
     schwimmen_history_names_title: "Zwemmen, kloppen, Scat",
     schwimmen_history_names_p1: "In Duitstalige landen heet het spel Schwimmen, Schnauz, Knack of gewoon 31; in Engelstalige landen Thirty-One of Scat. De Duitse naam ('zwemmen') komt van de speler die al zijn levens kwijt is en nog een laatste ronde 'zwemt'.",
-    schwimmen_history_names_p2: "Vroeger werden levens geteld met munten of lucifers voor elke speler. PaperGames toont ze als gevulde en lege rondjes, zodat de stand van het spel duidelijk blijft op een zwart-wit scherm."
+    schwimmen_history_names_p2: "Vroeger werden levens geteld met munten of lucifers voor elke speler. PaperGames toont ze als gevulde en lege rondjes, zodat de stand van het spel duidelijk blijft op een zwart-wit scherm.",
+  schwimmen_sum_goal: "Verzamel de hand met de meeste punten, max 31.",
+  schwimmen_sum_step1: "Alleen kaarten van één kleur tellen: aas 11, boer, dame en koning 10.",
+  schwimmen_sum_step2: "Op je beurt wissel je een kaart of alle drie met het midden.",
+  schwimmen_sum_step3: "Of je schuift door, of je klopt: dan heeft ieder ander nog één beurt.",
+  schwimmen_pic_score: "Drie schoppen: 31 punten.",
+  schwimmen_pic_swap: "Boven: het midden. Dan je hand vóór en na het nemen van de 10.",
+  schwimmen_sum_end: "De laagste hand verliest een leven. De laatste overlevende wint."
 });
 I18n.markTextLoaded("nl");

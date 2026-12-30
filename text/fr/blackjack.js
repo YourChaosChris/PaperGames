@@ -30,6 +30,13 @@ Object.assign(STRINGS.fr, {
     bj_history_us_p1: "Aux États-Unis, une forme américaine du vingt-et-un est devenue un jeu à part entière et a pris le nom de blackjack vers 1899. L'histoire souvent racontée d'une prime pour un as avec un valet noir est un mythe selon l'historien Thierry Depaulis. Traditionnellement, un blackjack paie 3 contre 2, et en cas d'égalité la mise est rendue.",
     bj_history_modern_title: "Le Blackjack sur PaperGames",
     bj_history_modern_p1: "PaperGames joue uniquement avec des jetons : ce ne sont que des points du jeu, qu'on ne peut échanger contre rien. La banque suit toujours la même règle fixe, les cartes sont mélangées à chaque manche et vos points sont toujours affichés – les cartes se distinguent par des symboles pleins et creux, pour que le jeu fonctionne sur l'encre électronique en noir et blanc.",
-    bj_history_modern_p1_store: "PaperGames joue uniquement avec des jetons : ce ne sont que des points du jeu, qu'on ne peut échanger contre rien. La banque suit toujours la même règle fixe, les cartes sont mélangées à chaque manche et vos points sont toujours affichés – les cartes se distinguent par des symboles pleins et creux,."
+    bj_history_modern_p1_store: "PaperGames joue uniquement avec des jetons : ce ne sont que des points du jeu, qu'on ne peut échanger contre rien. La banque suit toujours la même règle fixe, les cartes sont mélangées à chaque manche et vos points sont toujours affichés – les cartes se distinguent par des symboles pleins et creux,.",
+  blackjack_sum_goal: "Approche-toi de 21 plus que le croupier, sans dépasser.",
+  blackjack_sum_step1: "Choisis ta mise. On te donne deux cartes.",
+  blackjack_sum_step2: "Prends plus de cartes ou reste.",
+  blackjack_sum_step3: "Le croupier tire jusqu'à 16 et s'arrête à partir de 17.",
+  blackjack_pic_hand: "Comptage Blackjack : roi 10 et 9 font 19.",
+  blackjack_sum_end: "Dépasser 21 perd immédiatement. Sinon, la somme la plus haute gagne.",
+  blackjack_pic_best: "As et carte à dix : la meilleure main."
 });
 I18n.markTextLoaded("fr");

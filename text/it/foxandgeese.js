@@ -30,6 +30,13 @@ Object.assign(STRINGS.it, {
     foxandgeese_history_versions_title: "Più oche",
     foxandgeese_history_versions_p1: "La forma più antica con 13 oche dà alla volpe le possibilità migliori. In seguito si aggiunsero oche – 15, 17 o più – o una seconda volpe per pareggiare. Nel XIX secolo il gioco era uno dei passatempi preferiti della regina Vittoria.",
     foxandgeese_history_modern_title: "Su PaperGames",
-    foxandgeese_history_modern_p1: "PaperGames gioca la versione con 13 oche sulla croce senza diagonali. Puoi prendere l'una o l'altra parte contro il computer, oppure giocare in due su un solo dispositivo."
+    foxandgeese_history_modern_p1: "PaperGames gioca la versione con 13 oche sulla croce senza diagonali. Puoi prendere l'una o l'altra parte contro il computer, oppure giocare in due su un solo dispositivo.",
+  foxandgeese_sum_goal: "Le oche intrappolano la volpe. La volpe prende le oche.",
+  foxandgeese_sum_step1: "Muovi un pezzo di un passo lungo una linea.",
+  foxandgeese_sum_step2: "Le oche vanno avanti o di lato, mai indietro.",
+  foxandgeese_sum_step3: "La volpe salta sopra un'oca fino al punto libero dietro.",
+  foxandgeese_pic_start: "Il triangolo è la volpe, i dischi neri sono oche.",
+  foxandgeese_pic_jump: "L'oca è via.",
+  foxandgeese_sum_end: "Le oche vincono se la volpe non può muoversi. La volpe vince quando restano solo 2 oche."
 });
 I18n.markTextLoaded("it");

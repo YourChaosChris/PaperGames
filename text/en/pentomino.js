@@ -27,6 +27,13 @@ Object.assign(STRINGS.en, {
     pt_history_count_title: "Counting the solutions",
     pt_history_count_p1: "How many ways are there to fill 6 × 10? C. B. and Jenifer Haselgrove worked it out by computer in 1960: 2339, not counting turned or flipped copies of a whole solution. For 5 × 12 there are 1010, for 4 × 15 there are 368, and for 3 × 20 only 2.",
     pt_history_blocks_title: "Blocked squares",
-    pt_history_blocks_p1: "Puzzles in which a few squares of a board are blocked and the rest is filled with pieces made of squares go back to the pentomino problems of the 20th century: in 1958 Dana Scott had a computer find every way to fill an 8 × 8 board with the twelve pentominoes around a 2 × 2 hole in the middle. The variant here has its own 7 × 7 board, its own set of ten pieces and a puzzle number that decides which nine squares are blocked."
+    pt_history_blocks_p1: "Puzzles in which a few squares of a board are blocked and the rest is filled with pieces made of squares go back to the pentomino problems of the 20th century: in 1958 Dana Scott had a computer find every way to fill an 8 × 8 board with the twelve pentominoes around a 2 × 2 hole in the middle. The variant here has its own 7 × 7 board, its own set of ten pieces and a puzzle number that decides which nine squares are blocked.",
+    pentomino_sum_goal: "Fill the shape with the pieces.",
+    pentomino_sum_step1: "Choose a piece below the board.",
+    pentomino_sum_step2: "Turn it or flip it until it fits.",
+    pentomino_sum_step3: "Tap the board to place it. Tap a placed piece to take it back.",
+    pentomino_pic_turn: "The same piece, turned.",
+    pentomino_sum_end: "Solved when nothing is left empty.",
+    pentomino_pic_full: "Five pieces fill the square.",
 });
 I18n.markTextLoaded("en");

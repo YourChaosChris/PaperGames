@@ -21,6 +21,13 @@ Object.assign(STRINGS.it, {
     yut_history_origins_title: "Un gioco popolare coreano",
     yut_history_origins_p1: "Yut Nori (yunnori) è un gioco tradizionale della Corea. Famiglie e vicini ci giocano insieme, specialmente durante il Capodanno lunare (Seollal). La sua origine esatta è incerta; è generalmente annoverato tra gli antichi giochi popolari della Corea. I lanci hanno nomi di animali nella tradizione coreana: do, gae, geol, yut e mo.",
     yut_history_modern_title: "Yut su PaperGames",
-    yut_history_modern_p1: "PaperGames utilizza un proprio disegno del tabellone e testi propri. Le regole seguono la versione comune del gioco: quattro bastoncini, quattro pedine per giocatore, scorciatoie agli angoli e un lancio extra per yut, mo e catture."
+    yut_history_modern_p1: "PaperGames utilizza un proprio disegno del tabellone e testi propri. Le regole seguono la versione comune del gioco: quattro bastoncini, quattro pedine per giocatore, scorciatoie agli angoli e un lancio extra per yut, mo e catture.",
+  yut_sum_goal: "Porta i tuoi quattro pezzi intorno alla tavola per primo.",
+  yut_sum_step1: "Lancia quattro bastoncini e conta i lati piatti.",
+  yut_sum_step2: "Muovi un pezzo per quei passi. Niente lato piatto conta 5.",
+  yut_sum_step3: "Con 4 o 5 lanci di nuovo.",
+  yut_pic_throw: "Due lati piatti (con una linea): 2 passi.",
+  yut_pic_stack: "I tuoi pezzi sullo stesso campo si muovono insieme.",
+  yut_sum_end: "Il primo con tutti e quattro i pezzi a casa vince."
 });
 I18n.markTextLoaded("it");

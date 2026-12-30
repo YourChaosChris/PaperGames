@@ -25,6 +25,13 @@ Object.assign(STRINGS.nl, {
     durak_history_origins_p2: "Anders dan de meeste kaartspellen heeft het geen winnaar, alleen een verliezer: 'durak' betekent 'dwaas', en de laatste speler met kaarten wordt zo genoemd tot het volgende spel begint.",
     durak_history_names_title: "Veel manieren van spelen",
     durak_history_names_p1: "De vorm die hier gespeeld wordt, waarin extra kaarten bijgegooid mogen worden, heet podkidnoj durak. In een andere populaire vorm, perevodnoj durak, mag de verdediger de aanval doorschuiven met een kaart van dezelfde waarde - PaperGames biedt dat als optie.",
-    durak_history_names_p2: "Daarbovenop bestaan talloze huisregels, bijvoorbeeld over hoeveel kaarten er in de eerste ronde bijgegooid mogen worden. Families maken er vaak ruzie over, en dat hoort bij de charme van het spel."
+    durak_history_names_p2: "Daarbovenop bestaan talloze huisregels, bijvoorbeeld over hoeveel kaarten er in de eerste ronde bijgegooid mogen worden. Families maken er vaak ruzie over, en dat hoort bij de charme van het spel.",
+  durak_sum_goal: "Raak je kaarten kwijt. Wie als laatste kaarten houdt, verliest.",
+  durak_sum_step1: "Eén speler valt aan met een kaart.",
+  durak_sum_step2: "Versla het met een hogere kaart van dezelfde kleur, of met een troef.",
+  durak_sum_step3: "Als je dat niet kunt, neem je alle kaarten op tafel.",
+  durak_pic_higher: "De hartenboer wint van de hartenacht.",
+  durak_pic_trump: "Ruiten is hier troef: de 6 wint van schoppenaas.",
+  durak_sum_end: "De laatste speler met kaarten is de durak en verliest."
 });
 I18n.markTextLoaded("nl");

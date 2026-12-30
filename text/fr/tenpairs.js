@@ -27,6 +27,13 @@ Object.assign(STRINGS.fr, {
     tp_history_origins_title: "Des cahiers d'écolier",
     tp_history_origins_p1: "L'origine de ce casse-tête n'est pas documentée dans les sources que PaperGames a pu consulter. Un article de 2011 sur le site russe Habr s'en souvient depuis l'école et l'université : on y jouait dans des cahiers à carreaux, sous des noms comme « nombres », « chiffres », « graines » ou « 19 » – il n'y avait pas de nom officiel. Le jeu y commence avec les nombres de 1 à 19 (sans 10) écrits à la suite, les mêmes chiffres que le départ classique ici, et quand il ne reste plus de paire, on recopie les chiffres restants à la fin.",
     tp_history_name_title: "Le nom",
-    tp_history_name_p1: "« Paires de dix » dit simplement de quoi il s'agit. Plusieurs applications reprennent la même idée sous leurs propres noms ; PaperGames ne les utilise pas. Les paires en diagonale et les limites de 5 recopies et de 40 lignes sont des règles de PaperGames."
+    tp_history_name_p1: "« Paires de dix » dit simplement de quoi il s'agit. Plusieurs applications reprennent la même idée sous leurs propres noms ; PaperGames ne les utilise pas. Les paires en diagonale et les limites de 5 recopies et de 40 lignes sont des règles de PaperGames.",
+  tenpairs_sum_goal: "Raie tous les chiffres.",
+  tenpairs_sum_step1: "Prends deux chiffres égaux ou deux qui font 10.",
+  tenpairs_sum_step2: "Ils doivent se voir : côte à côte ou avec seulement des cases rayées entre.",
+  tenpairs_sum_step3: "Bloqué ? Recopie les chiffres restants à la fin.",
+  tenpairs_pic_next: "3 et 7 font 10.",
+  tenpairs_pic_across: "2 et 8 se voient à travers une case rayée.",
+  tenpairs_sum_end: "Tu gagnes quand chaque chiffre est rayé."
 });
 I18n.markTextLoaded("fr");

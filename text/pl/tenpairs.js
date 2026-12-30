@@ -27,6 +27,13 @@ Object.assign(STRINGS.pl, {
     tp_history_origins_title: "Ze szkolnych zeszytów",
     tp_history_origins_p1: "Pochodzenie tej łamigłówki nie jest udokumentowane w źródłach, które PaperGames mogło sprawdzić. Artykuł z 2011 roku w rosyjskim serwisie Habr wspomina ją ze szkoły i studiów: grano w nią w zeszytach w kratkę, pod nazwami takimi jak „liczby”, „cyfry”, „pestki” czy „19” – oficjalnej nazwy nie było. Tam gra zaczyna się od liczb od 1 do 19 (bez 10) zapisanych w rzędzie, czyli od tych samych cyfr co klasyczny start tutaj, a gdy nie ma już pary, pozostałe cyfry przepisuje się na koniec.",
     tp_history_name_title: "Nazwa",
-    tp_history_name_p1: "„Pary do dziesięciu” mówi po prostu, o co chodzi. Kilka aplikacji wykorzystuje ten sam pomysł pod własnymi nazwami; PaperGames ich nie używa. Pary po skosie oraz granice 5 dopisań i 40 wierszy to zasady PaperGames."
+    tp_history_name_p1: "„Pary do dziesięciu” mówi po prostu, o co chodzi. Kilka aplikacji wykorzystuje ten sam pomysł pod własnymi nazwami; PaperGames ich nie używa. Pary po skosie oraz granice 5 dopisań i 40 wierszy to zasady PaperGames.",
+  tenpairs_sum_goal: "Wykreśl wszystkie cyfry.",
+  tenpairs_sum_step1: "Wybierz dwie takie same cyfry lub dwie dające w sumie 10.",
+  tenpairs_sum_step2: "Muszą się \"widzieć\": obok siebie lub z samymi wykreślonymi polami pomiędzy.",
+  tenpairs_sum_step3: "Utknąłeś? Dopisz pozostałe cyfry na końcu.",
+  tenpairs_pic_next: "3 i 7 dają 10.",
+  tenpairs_pic_across: "2 i 8 widzą się przez wykreślone pole.",
+  tenpairs_sum_end: "Wygrywasz, gdy każda cyfra jest wykreślona."
 });
 I18n.markTextLoaded("pl");

@@ -17,6 +17,13 @@ Object.assign(STRINGS.fr, {
     arrowludo_history_origins_title: "Du Pachisi au Ludo",
     arrowludo_history_origins_p1: "Le Ludo est la forme moderne et simple du Pachisi, un jeu de course venu d'Inde, joué depuis de nombreux siècles. Les joueurs déplacent des pions sur un plateau en forme de croix, se renvoient les pions à la maison et courent vers le centre. Avec le temps, des familles et des joueurs du monde entier ont inventé des règles maison, dont des raccourcis par le milieu.",
     arrowludo_history_modern_title: "Le Ludo à flèches sur PaperGames",
-    arrowludo_history_modern_p1: "Le Ludo à flèches est la version de PaperGames d'une vieille règle de famille : des cases flèche près du milieu envoient un pion à travers le plateau, tantôt en avant, tantôt en arrière. Le dessin du plateau et les textes sont les nôtres. Le Ludo ordinaire reste un jeu à part."
+    arrowludo_history_modern_p1: "Le Ludo à flèches est la version de PaperGames d'une vieille règle de famille : des cases flèche près du milieu envoient un pion à travers le plateau, tantôt en avant, tantôt en arrière. Le dessin du plateau et les textes sont les nôtres. Le Ludo ordinaire reste un jeu à part.",
+  arrowludo_sum_goal: "Ramène tes quatre pions à la maison en premier.",
+  arrowludo_sum_step1: "Lance le dé et déplace un pion.",
+  arrowludo_sum_step2: "Un pion ne sort qu'avec un 6.",
+  arrowludo_sum_step3: "Tu tombes sur un adversaire : il retourne au départ.",
+  arrowludo_pic_enter: "Avec un 6, le pion sort.",
+  arrowludo_pic_fly: "Tombe sur une case fléchée et vole vers celle d'en face.",
+  arrowludo_sum_end: "Le premier qui a tous ses pions à la maison gagne."
 });
 I18n.markTextLoaded("fr");

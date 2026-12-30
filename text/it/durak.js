@@ -25,6 +25,13 @@ Object.assign(STRINGS.it, {
     durak_history_origins_p2: "A differenza della maggior parte dei giochi di carte non ha un vincitore, solo un perdente: \"durak\" significa \"sciocco\", e l'ultimo giocatore con carte in mano viene chiamato così fino all'inizio della partita successiva.",
     durak_history_names_title: "Molti modi di giocare",
     durak_history_names_p1: "La forma giocata qui, in cui si possono aggiungere altre carte, è nota come podkidnoy durak. In un'altra forma popolare, il perevodnoy durak, chi difende può passare l'attacco con una carta dello stesso valore: PaperGames la offre come opzione.",
-    durak_history_names_p2: "Oltre a queste esistono innumerevoli regole della casa, per esempio su quante carte si possono aggiungere nel primo giro. Nelle famiglie se ne discute spesso, e anche questo fa parte del fascino del gioco."
+    durak_history_names_p2: "Oltre a queste esistono innumerevoli regole della casa, per esempio su quante carte si possono aggiungere nel primo giro. Nelle famiglie se ne discute spesso, e anche questo fa parte del fascino del gioco.",
+  durak_sum_goal: "Liberati delle tue carte. Chi resta con le carte per ultimo perde.",
+  durak_sum_step1: "Uno attacca con una carta.",
+  durak_sum_step2: "Battila con una carta più alta dello stesso seme o con una briscola.",
+  durak_sum_step3: "Se non puoi, prendi tutte le carte sul tavolo.",
+  durak_pic_higher: "Il fante di cuori batte il 8 di cuori.",
+  durak_pic_trump: "Qui la briscola è quadri: il 6 batte l'asso di picche.",
+  durak_sum_end: "L'ultimo giocatore con le carte è il durak e perde."
 });
 I18n.markTextLoaded("it");

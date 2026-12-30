@@ -17,6 +17,13 @@ Object.assign(STRINGS.zh, {
     arrowludo_history_origins_title: "从帕奇西到飞行棋",
     arrowludo_history_origins_p1: "飞行棋是帕奇西的简单现代形式；帕奇西是来自印度的竞速游戏，已经玩了许多个世纪。玩家在十字形棋盘上移动棋子，互相把对方的棋子送回基地，并赛跑冲向中心。随着时间推移，各地的家庭和玩家想出了自己的家规，其中就有穿过中间的近道。",
     arrowludo_history_modern_title: "PaperGames的箭头飞行棋",
-    arrowludo_history_modern_p1: "箭头飞行棋是PaperGames对一条古老家庭规则的整理：中心旁边的箭头格把棋子送到棋盘另一边，有时向前，有时向后。棋盘图和文字都是我们自己的。普通的飞行棋仍是另一个独立的游戏。"
+    arrowludo_history_modern_p1: "箭头飞行棋是PaperGames对一条古老家庭规则的整理：中心旁边的箭头格把棋子送到棋盘另一边，有时向前，有时向后。棋盘图和文字都是我们自己的。普通的飞行棋仍是另一个独立的游戏。",
+  arrowludo_sum_goal: "最先把你的四个棋子带回家。",
+  arrowludo_sum_step1: "掷骰子，移动一个棋子。",
+  arrowludo_sum_step2: "只有掷出 6，棋子才能出发。",
+  arrowludo_sum_step3: "落在对手身上：对手退回。",
+  arrowludo_pic_enter: "掷出 6，棋子出发。",
+  arrowludo_pic_fly: "落在箭头格上，飞到对面的格子。",
+  arrowludo_sum_end: "第一个把所有棋子带回家的人赢。"
 });
 I18n.markTextLoaded("zh");

@@ -30,5 +30,11 @@ Object.assign(STRINGS.it, {
     bl_history_modern_p1: "Su PaperGames, Strada sbarrata si gioca su una rete di sentieri con 49 caselle e il traguardo in alto, con sei blocchi e fino a sei giocatori. Un blocco colpito non viene tolto ma rimesso, così la strada verso il traguardo cambia di continuo. Le case entrano sul tabellone da caselle ugualmente distanti dal traguardo, e le pedine si distinguono per la forma anziché per il colore, perché il gioco funzioni sull'inchiostro elettronico in bianco e nero.",
     bl_history_modern_p1_store: "Su PaperGames, Strada sbarrata si gioca su una rete di sentieri con 49 caselle e il traguardo in alto, con sei blocchi e fino a sei giocatori. Un blocco colpito non viene tolto ma rimesso, così la strada verso il traguardo cambia di continuo. Le case entrano sul tabellone da caselle ugualmente distanti dal traguardo, e le pedine si distinguono per la forma anziché per il colore,.",
     bl_history_quick_p: "Il tabellone veloce è un tabellone più piccolo, proprio di PaperGames, pensato per partite più brevi; le caselle di riposo, dove una pedina non può essere rimandata a casa, vi sostituiscono la metà inferiore sicura.",
+  blockers_sum_goal: "Porta un pedino al traguardo in alto.",
+  blockers_sum_step1: "Lancia il dado e muoviti esattamente per quella distanza.",
+  blockers_sum_step2: "Nessun pedino può superare un blocco.",
+  blockers_sum_step3: "Atterra esattamente su un blocco e puoi muoverlo a un altro campo.",
+  blockers_pic_land: "Un 3 atterra esattamente sul blocco e lo prende.",
+  blockers_sum_end: "Scegli prima della partita: un pedino o tutti i pedini al traguardo."
 });
 I18n.markTextLoaded("it");

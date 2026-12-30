@@ -17,6 +17,13 @@ Object.assign(STRINGS.en, {
     arrowludo_history_origins_title: "From Pachisi to Ludo",
     arrowludo_history_origins_p1: "Ludo is the simple modern form of Pachisi, a race game from India that has been played for many centuries. Players move tokens around a cross-shaped board, send each other's tokens home and race for the centre. Over time, families and players everywhere have made up house rules, including shortcuts across the middle.",
     arrowludo_history_modern_title: "Arrow Ludo at PaperGames",
-    arrowludo_history_modern_p1: "Arrow Ludo is PaperGames' own version of an old family rule: arrow squares beside the middle send a token across the board, sometimes ahead and sometimes back. The board drawing and the texts are our own. The ordinary Ludo stays as a separate game."
+    arrowludo_history_modern_p1: "Arrow Ludo is PaperGames' own version of an old family rule: arrow squares beside the middle send a token across the board, sometimes ahead and sometimes back. The board drawing and the texts are our own. The ordinary Ludo stays as a separate game.",
+    arrowludo_sum_goal: "Bring your four tokens home first.",
+    arrowludo_sum_step1: "Roll the die and move one token.",
+    arrowludo_sum_step2: "A token comes out only with a 6.",
+    arrowludo_sum_step3: "Land on an opponent: it goes back.",
+    arrowludo_pic_enter: "With a 6 the token comes out.",
+    arrowludo_pic_fly: "Land on an arrow field and fly to the opposite one.",
+    arrowludo_sum_end: "The first with all tokens home wins.",
 });
 I18n.markTextLoaded("en");

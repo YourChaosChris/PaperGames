@@ -30,6 +30,13 @@ Object.assign(STRINGS.en, {
     bj_history_us_p1: "In the United States an American form of twenty-one developed into a game of its own and was named blackjack around 1899. The often-told story of a bonus for an Ace with a black Jack is a myth according to the historian Thierry Depaulis. Traditionally, a blackjack pays 3 to 2, and if the points are equal the bet is returned.",
     bj_history_modern_title: "Blackjack at PaperGames",
     bj_history_modern_p1: "PaperGames plays with chips only: they are simply points in the game and cannot be exchanged for anything. The bank always follows the same fixed rule, the cards are shuffled anew for every round, and your points are always shown - the cards are told apart by filled and hollow suit symbols, so the game works on black-and-white e-ink.",
-    bj_history_modern_p1_store: "PaperGames plays with chips only: they are simply points in the game and cannot be exchanged for anything. The bank always follows the same fixed rule, the cards are shuffled anew for every round, and your points are always shown; the cards are told apart by filled and hollow suit symbols."
+    bj_history_modern_p1_store: "PaperGames plays with chips only: they are simply points in the game and cannot be exchanged for anything. The bank always follows the same fixed rule, the cards are shuffled anew for every round, and your points are always shown; the cards are told apart by filled and hollow suit symbols.",
+    blackjack_sum_goal: "Get closer to 21 than the dealer, but not over it.",
+    blackjack_sum_step1: "Choose your bet. You get two cards.",
+    blackjack_sum_step2: "Take more cards or stand.",
+    blackjack_sum_step3: "The dealer draws up to 16 and stands from 17.",
+    blackjack_pic_hand: "Blackjack counting: king 10 and 9 make 19.",
+    blackjack_sum_end: "Over 21 loses at once. Otherwise the higher total wins.",
+    blackjack_pic_best: "Ace and a ten card: the best hand.",
 });
 I18n.markTextLoaded("en");

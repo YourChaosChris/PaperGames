@@ -21,6 +21,14 @@ Object.assign(STRINGS.zh, {
     mc_history_magic_title: "幻方",
     mc_history_magic_p1: "把1到9放进3 × 3格子的数字谜题中，最有名的是幻方：每行、每列和每条对角线的和都是15。它在中国称为洛书，与一个关于神龟的传说有关。它究竟有多古老并不清楚，各种资料给出的年代相差很远。",
     mc_history_today_title: "行与列中的算式",
-    mc_history_today_p1: "计算网格保留了放1到9的3 × 3格子，但每一行和每一列要求不同的算式。这类谜题见于学校练习册和谜题集，有的按通常的运算顺序计算。这种形式最早出现在哪里，PaperGames没能查到；“计算网格”这个名字只是描述了看到的样子。"
+    mc_history_today_p1: "计算网格保留了放1到9的3 × 3格子，但每一行和每一列要求不同的算式。这类谜题见于学校练习册和谜题集，有的按通常的运算顺序计算。这种形式最早出现在哪里，PaperGames没能查到；“计算网格”这个名字只是描述了看到的样子。",
+  rechengitter_sum_goal: "将数字 1 到 9 填入网格，使所有结果正确。",
+  rechengitter_sum_step1: "每个数字只用一次。",
+  rechengitter_sum_step2: "行从左到右计算，列从上到下计算。",
+  rechengitter_sum_step3: "点击一个格子，然后点击一个数字。",
+  rechengitter_pic_row: "一步一步来：3 + 4 是 7，然后 7 × 2。",
+  rechengitter_pic_start: "有一些数字是已知的。",
+  rechengitter_sum_end: "当每一行和每一列都正确时解出。",
+  rechengitter_pic_done: "所有结果都匹配。"
 });
 I18n.markTextLoaded("zh");

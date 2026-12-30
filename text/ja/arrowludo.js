@@ -17,6 +17,13 @@ Object.assign(STRINGS.ja, {
     arrowludo_history_origins_title: "パチーシからルドへ",
     arrowludo_history_origins_p1: "ルドは、インド生まれで何世紀も遊ばれてきたレースゲーム、パチーシのシンプルな現代版です。プレイヤーは十字形のボード上でコマを進め、互いのコマを陣地に戻しながら中央を目指します。時代とともに、各地の家族やプレイヤーが、中央へのショートカットなど独自のルールを考えてきました。",
     arrowludo_history_modern_title: "PaperGamesの矢印ルド",
-    arrowludo_history_modern_p1: "矢印ルドは、昔からある家庭のルールをPaperGamesなりにまとめたものです。中央のそばの矢印マスがコマをボードの反対側へ送り、進むこともあれば戻ることもあります。ボードの絵も文章も独自のものです。ふつうのルドは別のゲームとしてそのまま残ります。"
+    arrowludo_history_modern_p1: "矢印ルドは、昔からある家庭のルールをPaperGamesなりにまとめたものです。中央のそばの矢印マスがコマをボードの反対側へ送り、進むこともあれば戻ることもあります。ボードの絵も文章も独自のものです。ふつうのルドは別のゲームとしてそのまま残ります。",
+  arrowludo_sum_goal: "4つの自分の駒を最初にゴール（ホーム）に連れて行きます。",
+  arrowludo_sum_step1: "サイコロを振って駒を1つ動かします。",
+  arrowludo_sum_step2: "駒は「6」が出たときだけスタートできます。",
+  arrowludo_sum_step3: "相手の駒に着地すると、相手は戻されます。",
+  arrowludo_pic_enter: "6が出ると駒が出ます。",
+  arrowludo_pic_fly: "矢印のマスに着地すると、反対側の矢印マスへ飛べます。",
+  arrowludo_sum_end: "すべての駒を最初にホームに入れた人の勝ちです。"
 });
 I18n.markTextLoaded("ja");

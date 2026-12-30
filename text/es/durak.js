@@ -25,6 +25,13 @@ Object.assign(STRINGS.es, {
     durak_history_origins_p2: "A diferencia de la mayoría de los juegos de cartas, no tiene ganador, solo un perdedor: «durak» significa «tonto», y así se llama al último que se queda con cartas hasta que empieza la siguiente partida.",
     durak_history_names_title: "Muchas formas de jugar",
     durak_history_names_p1: "La forma que se juega aquí, en la que se pueden echar cartas adicionales, se conoce como podkidnói durak. En otra forma popular, perevodnói durak, el defensor puede pasar el ataque con una carta del mismo valor; PaperGames lo ofrece como opción.",
-    durak_history_names_p2: "A esto se suman innumerables reglas de la casa, por ejemplo sobre cuántas cartas se pueden echar en la primera ronda. En las familias se discute mucho sobre ellas, y eso forma parte del encanto del juego."
+    durak_history_names_p2: "A esto se suman innumerables reglas de la casa, por ejemplo sobre cuántas cartas se pueden echar en la primera ronda. En las familias se discute mucho sobre ellas, y eso forma parte del encanto del juego.",
+  durak_sum_goal: "Deshazte de tus cartas. Quien se quede con cartas al final pierde.",
+  durak_sum_step1: "Uno ataca con una carta.",
+  durak_sum_step2: "Gánale con una carta más alta del mismo palo o con un triunfo.",
+  durak_sum_step3: "Si no puedes, tomas todas las cartas de la mesa.",
+  durak_pic_higher: "La jota de corazones gana al 8 de corazones.",
+  durak_pic_trump: "Aquí los diamantes son triunfo: el 6 gana al as de picas.",
+  durak_sum_end: "El último jugador con cartas es el durak y pierde."
 });
 I18n.markTextLoaded("es");

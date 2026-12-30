@@ -17,6 +17,13 @@ Object.assign(STRINGS.de, {
     arrowludo_history_origins_title: "Von Pachisi zu Ludo",
     arrowludo_history_origins_p1: "Ludo ist die einfache, moderne Form von Pachisi, einem Wettlaufspiel aus Indien, das seit vielen Jahrhunderten gespielt wird. Die Spieler ziehen Figuren um ein kreuzförmiges Brett, schicken sich gegenseitig die Figuren nach Hause und rennen zur Mitte. Mit der Zeit haben Familien und Spieler überall Hausregeln erfunden, darunter Abkürzungen über die Mitte.",
     arrowludo_history_modern_title: "Pfeil-Ludo bei PaperGames",
-    arrowludo_history_modern_p1: "Pfeil-Ludo ist die eigene Fassung von PaperGames zu einer alten Familienregel: Pfeilfelder an der Mitte schicken eine Figur quer über das Brett, mal nach vorn und mal zurück. Brettzeichnung und Texte sind unsere eigenen. Das gewöhnliche Ludo bleibt ein eigenes Spiel."
+    arrowludo_history_modern_p1: "Pfeil-Ludo ist die eigene Fassung von PaperGames zu einer alten Familienregel: Pfeilfelder an der Mitte schicken eine Figur quer über das Brett, mal nach vorn und mal zurück. Brettzeichnung und Texte sind unsere eigenen. Das gewöhnliche Ludo bleibt ein eigenes Spiel.",
+    arrowludo_sum_goal: "Bring zuerst deine vier Figuren ins Ziel.",
+    arrowludo_sum_step1: "Würfle und zieh eine Figur.",
+    arrowludo_sum_step2: "Ins Spiel kommt eine Figur nur mit einer 6.",
+    arrowludo_sum_step3: "Triffst du eine fremde Figur, muss sie zurück.",
+    arrowludo_pic_enter: "Mit einer 6 kommt die Figur heraus.",
+    arrowludo_pic_fly: "Endet dein Zug auf einem Pfeilfeld, fliegst du zum gegenüberliegenden.",
+    arrowludo_sum_end: "Wer zuerst alle Figuren im Ziel hat, gewinnt.",
 });
 I18n.markTextLoaded("de");

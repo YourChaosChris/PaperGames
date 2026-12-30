@@ -674,5 +674,81 @@ for (const [core, d, name] of [["calcudoku", P.CALCUDOKU, "calcudoku"], ["killer
   }
 }
 
+// ---- group 7: medium games, checked against their cores ----
+{
+  const load = (g) => { require("../rule-pics/" + g + ".js"); return P[g.toUpperCase()]; };
+  const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+  const R = { A: 1, J: 11, Q: 12, K: 13 };
+  const card = (n) => ({ rank: R[n.slice(0, -1)] || Number(n.slice(0, -1)), suit: n.slice(-1) });
+  const S = { "♠": "S", "♥": "H", "♦": "D", "♣": "C" };
+
+  const Sw = require("../schwimmen-core.js"), sw = load("schwimmen");
+  {
+    const cv = (list) => list.map(card).map((c) => ({ rank: c.rank, suit: Sw.SUITS[["♠", "♥", "♦", "♣"].indexOf(c.suit)] }));
+    ok(Sw.handScore(cv(sw.hand)) === 31, "schwimmen: 31");
+    ok(Sw.handScore(cv(sw.before.slice(1).concat(sw.middle[0]))) > Sw.handScore(cv(sw.before)), "schwimmen: the swap helps");
+  }
+
+  const Du = require("../durak-core.js"), du = load("durak");
+  ok(Du.beats(card(du.higher[1]), card(du.higher[0]), du.trumpSuit), "durak: higher");
+  ok(Du.beats(card(du.trump[1]), card(du.trump[0]), du.trumpSuit), "durak: trump");
+
+  const Fg = require("../foxandgeese-core.js"), fg = load("foxandgeese");
+  {
+    const b = Fg.createInitialBoard().map((v) => (v === null ? null : ""));
+    b[Fg.idx(3, 2)] = "F"; b[Fg.idx(3, 3)] = "G";
+    const goose = Fg.createInitialBoard().find((v) => v && v !== "F");
+    b[Fg.idx(3, 3)] = goose;
+    const m = Fg.getLegalMoves(b, "fox").find((x) => x.to === Fg.idx(3, 4));
+    ok(!!m && m.captured.length === 1 && fg.jump.after === "..F", "foxandgeese: the jump");
+    const start = Fg.createInitialBoard();
+    ok(Fg.countGeese(start) === 13 && start[Fg.CENTER] === "F" && start[Fg.idx(4, 0)] === goose && start[Fg.idx(3, 0)] === "", "foxandgeese: the start");
+  }
+
+  const Lu = require("../ludo-core.js"), al = load("arrowludo");
+  ok(Lu.ARROW_SQUARES.length === 4 && Math.abs(Lu.ARROW_SQUARES[2] - Lu.ARROW_SQUARES[0]) === al.flight, "arrowludo: opposite arrows");
+
+  const Yu = require("../yut-core.js"), yu = load("yut");
+  {
+    let i = 0;
+    const t = Yu.throwSticks(() => (i++ < yu.flat ? 0 : 0.9));
+    ok((t.steps || t) === yu.flat, "yut: two flat sides are two steps");
+  }
+
+  load("blockers");
+  load("blackjack");
+  const Bj = require("../blackjack-core.js");
+  {
+    const cv = (list) => list.map(card).map((c) => ({ rank: c.rank, suit: c.suit }));
+    const val = (l) => { const v = Bj.handValue("blackjack", cv(l)); return v.total || v; };
+    ok(val(P.BLACKJACK.hand) === 19 && val(P.BLACKJACK.best) === 21, "blackjack: 19 and 21");
+  }
+
+  const Tp = require("../tenpairs-core.js"), tp = load("tenpairs");
+  {
+    const st = (t) => ({ cells: t.split("").map((ch) => ({ d: ch === "x" ? 0 : Number(ch), x: ch === "x" })) });
+    ok(Tp.check(st(tp.next), 0, 1) === Tp.check(st("19"), 0, 1), "tenpairs: neighbours");
+    ok(Tp.check(st(tp.across), 0, 2) === Tp.check(st("19"), 0, 1), "tenpairs: across a crossed field");
+  }
+
+  const Rg = require("../rechengitter-core.js"), rg = load("rechengitter");
+  {
+    const n = rg.nums;
+    ok(new Set(n).size === 9, "rechengitter: 1 to 9 once");
+    for (let k = 0; k < 3; k++) {
+      ok(Rg.evalLine(n[k * 3], rg.rows[k][0], n[k * 3 + 1], rg.rows[k][1], n[k * 3 + 2]) === rg.line(n.slice(k * 3, k * 3 + 3), rg.rows[k]), "rechengitter: row " + k);
+      ok(Rg.evalLine(n[k], rg.cols[k][0], n[k + 3], rg.cols[k][1], n[k + 6]) === rg.line([n[k], n[k + 3], n[k + 6]], rg.cols[k]), "rechengitter: column " + k);
+    }
+  }
+
+  const Pm = require("../pentomino-core.js"), pm = load("pentomino");
+  {
+    const cells = {};
+    pm.full.forEach((row, r) => row.split("").forEach((ch, c) => { (cells[ch] = cells[ch] || []).push([r, c]); }));
+    const norm = (l) => { const r = Math.min(...l.map((p) => p[0])), c = Math.min(...l.map((p) => p[1])); return JSON.stringify(l.map((p) => [p[0] - r, p[1] - c]).sort((a, b) => a[0] - b[0] || a[1] - b[1])); };
+    ok(Object.keys(cells).length === 5 && Object.keys(cells).every((k) => Pm.ORIENTS[k].some((o) => norm(o) === norm(cells[k]))), "pentomino: five real pieces");
+  }
+}
+
 console.log("rule-pictures: " + fails + " failures");
 process.exit(fails ? 1 : 0);

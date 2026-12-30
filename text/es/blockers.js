@@ -30,5 +30,11 @@ Object.assign(STRINGS.es, {
     bl_history_modern_p1: "En PaperGames, Camino cortado se juega en una red de caminos con 49 casillas y la meta arriba, con seis bloques y hasta seis jugadores. Un bloque alcanzado no se retira, sino que se vuelve a colocar, así que el camino a la meta cambia sin parar. Las casas entran al tablero por casillas igual de lejos de la meta, y las fichas se distinguen por la forma y no por el color, para que el juego funcione en tinta electrónica en blanco y negro.",
     bl_history_modern_p1_store: "En PaperGames, Camino cortado se juega en una red de caminos con 49 casillas y la meta arriba, con seis bloques y hasta seis jugadores. Un bloque alcanzado no se retira, sino que se vuelve a colocar, así que el camino a la meta cambia sin parar. Las casas entran al tablero por casillas igual de lejos de la meta, y las fichas se distinguen por la forma y no por el color.",
     bl_history_quick_p: "El tablero rápido es un tablero propio de PaperGames, más pequeño, pensado para partidas más cortas; las casillas de descanso, donde una ficha no puede ser devuelta, sustituyen allí a la mitad inferior segura.",
+  blockers_sum_goal: "Lleva una ficha a la meta arriba.",
+  blockers_sum_step1: "Lanza el dado y muévete exactamente esa distancia.",
+  blockers_sum_step2: "Ninguna ficha puede pasar un bloque.",
+  blockers_sum_step3: "Si caes justo en un bloque, puedes moverlo a otra casilla.",
+  blockers_pic_land: "Un 3 llega exactamente al bloque y lo toma.",
+  blockers_sum_end: "Eliges antes de la partida: una ficha o todas las fichas en la meta."
 });
 I18n.markTextLoaded("es");

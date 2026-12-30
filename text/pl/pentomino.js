@@ -27,6 +27,13 @@ Object.assign(STRINGS.pl, {
     pt_history_count_title: "Policzone rozwiązania",
     pt_history_count_p1: "Na ile sposobów można wypełnić 6 × 10? C. B. i Jenifer Haselgrove obliczyli to komputerowo w 1960 roku: 2339, nie licząc obróconych ani odbitych kopii całego rozwiązania. Dla 5 × 12 jest ich 1010, dla 4 × 15 - 368, a dla 3 × 20 tylko 2.",
     pt_history_blocks_title: "Zablokowane pola",
-    pt_history_blocks_p1: "Zagadki, w których kilka pól planszy jest zablokowanych, a resztę wypełnia się klockami z kwadratów, sięgają zadań z pentominami z XX wieku: w 1958 roku Dana Scott kazał komputerowi znaleźć wszystkie sposoby wypełnienia planszy 8 × 8 dwunastoma pentominami wokół dziury 2 × 2 pośrodku. Wariant tutaj ma własną planszę 7 × 7, własny zestaw dziesięciu klocków i numer zagadki, który decyduje, które dziewięć pól jest zablokowanych."
+    pt_history_blocks_p1: "Zagadki, w których kilka pól planszy jest zablokowanych, a resztę wypełnia się klockami z kwadratów, sięgają zadań z pentominami z XX wieku: w 1958 roku Dana Scott kazał komputerowi znaleźć wszystkie sposoby wypełnienia planszy 8 × 8 dwunastoma pentominami wokół dziury 2 × 2 pośrodku. Wariant tutaj ma własną planszę 7 × 7, własny zestaw dziesięciu klocków i numer zagadki, który decyduje, które dziewięć pól jest zablokowanych.",
+  pentomino_sum_goal: "Wypełnij kształt klockami.",
+  pentomino_sum_step1: "Wybierz klocek pod planszą.",
+  pentomino_sum_step2: "Obróć go lub odwróć, aż będzie pasował.",
+  pentomino_sum_step3: "Stuknij w planszę, aby go umieścić. Stuknij w umieszczony klocek, aby go zabrać.",
+  pentomino_pic_turn: "Ten sam klocek, obrócony.",
+  pentomino_sum_end: "Rozwiązane, gdy nic nie zostaje puste.",
+  pentomino_pic_full: "Pięć klocków wypełnia kwadrat."
 });
 I18n.markTextLoaded("pl");

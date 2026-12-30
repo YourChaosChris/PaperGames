@@ -30,6 +30,13 @@ Object.assign(STRINGS.de, {
     bj_history_us_p1: "In den USA entwickelte sich eine amerikanische Form zu einem eigenen Spiel und bekam um 1899 den Namen Blackjack. Die oft erzählte Geschichte von einer Prämie für ein Ass mit einem schwarzen Buben ist nach dem Historiker Thierry Depaulis eine Legende. Ein Blackjack wird traditionell 3 zu 2 ausgezahlt, und bei gleich vielen Punkten bekommt man den Einsatz zurück.",
     bj_history_modern_title: "17 und 4 bei PaperGames",
     bj_history_modern_p1: "PaperGames spielt nur mit Chips: Sie sind einfach Punkte im Spiel und lassen sich gegen nichts eintauschen. Die Bank hält sich immer an dieselbe feste Regel, die Karten werden für jede Runde neu gemischt, und deine Punkte stehen immer da – die Karten unterscheiden sich durch gefüllte und hohle Farbzeichen, damit das Spiel auf Schwarz-Weiß-E-Ink funktioniert.",
-    bj_history_modern_p1_store: "PaperGames spielt nur mit Chips: Sie sind einfach Punkte im Spiel und lassen sich gegen nichts eintauschen. Die Bank hält sich immer an dieselbe feste Regel, die Karten werden für jede Runde neu gemischt, und deine Punkte stehen immer da; die Karten unterscheiden sich durch gefüllte und hohle Farbzeichen."
+    bj_history_modern_p1_store: "PaperGames spielt nur mit Chips: Sie sind einfach Punkte im Spiel und lassen sich gegen nichts eintauschen. Die Bank hält sich immer an dieselbe feste Regel, die Karten werden für jede Runde neu gemischt, und deine Punkte stehen immer da; die Karten unterscheiden sich durch gefüllte und hohle Farbzeichen.",
+    blackjack_sum_goal: "Komm näher an 21 als die Bank, aber nicht darüber.",
+    blackjack_sum_step1: "Wähle deinen Einsatz. Du bekommst zwei Karten.",
+    blackjack_sum_step2: "Nimm weitere Karten oder bleib stehen.",
+    blackjack_sum_step3: "Die Bank zieht bis 16 und bleibt ab 17 stehen.",
+    blackjack_pic_hand: "Zählweise bei Blackjack: König 10 und 9 sind 19.",
+    blackjack_sum_end: "Über 21 verliert sofort. Sonst gewinnt die höhere Summe.",
+    blackjack_pic_best: "Ass und Zehnerkarte: die beste Hand.",
 });
 I18n.markTextLoaded("de");

@@ -30,6 +30,13 @@ Object.assign(STRINGS.zh, {
     foxandgeese_history_versions_title: "更多的鹅",
     foxandgeese_history_versions_p1: "最古老的13只鹅的形式对狐狸更有利。后来人们增加了鹅——15只、17只或更多——或者加上第二只狐狸来平衡。19世纪时，这是维多利亚女王喜爱的消遣。",
     foxandgeese_history_modern_title: "在 PaperGames 上",
-    foxandgeese_history_modern_p1: "PaperGames 在没有斜线的十字棋盘上进行13只鹅的版本。你可以与电脑对战时选择任意一方，也可以两人在同一台设备上对战。"
+    foxandgeese_history_modern_p1: "PaperGames 在没有斜线的十字棋盘上进行13只鹅的版本。你可以与电脑对战时选择任意一方，也可以两人在同一台设备上对战。",
+  foxandgeese_sum_goal: "鹅困住狐狸。狐狸抓鹅。",
+  foxandgeese_sum_step1: "沿直线移动一个棋子一步。",
+  foxandgeese_sum_step2: "鹅只能前进或横移，不能后退。",
+  foxandgeese_sum_step3: "狐狸跳过一只鹅，落在它后面的空点。",
+  foxandgeese_pic_start: "三角形是狐狸，黑色圆盘是鹅。",
+  foxandgeese_pic_jump: "那只鹅不见了。",
+  foxandgeese_sum_end: "狐狸无法移动时鹅赢。只剩 2 只鹅时狐狸赢。"
 });
 I18n.markTextLoaded("zh");

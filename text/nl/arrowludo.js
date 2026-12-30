@@ -17,6 +17,13 @@ Object.assign(STRINGS.nl, {
     arrowludo_history_origins_title: "Van Pachisi naar Ludo",
     arrowludo_history_origins_p1: "Ludo is de eenvoudige, moderne vorm van Pachisi, een racespel uit India dat al vele eeuwen wordt gespeeld. Spelers zetten pionnen over een kruisvormig bord, sturen elkaars pionnen naar huis en racen naar het midden. In de loop van de tijd hebben gezinnen en spelers overal eigen regels bedacht, waaronder kortere wegen over het midden.",
     arrowludo_history_modern_title: "Pijl-Ludo bij PaperGames",
-    arrowludo_history_modern_p1: "Pijl-Ludo is de eigen versie van PaperGames van een oude familieregel: pijlvakken bij het midden sturen een pion over het bord, soms vooruit en soms terug. De bordtekening en de teksten zijn van onszelf. Het gewone Ludo blijft een apart spel."
+    arrowludo_history_modern_p1: "Pijl-Ludo is de eigen versie van PaperGames van een oude familieregel: pijlvakken bij het midden sturen een pion over het bord, soms vooruit en soms terug. De bordtekening en de teksten zijn van onszelf. Het gewone Ludo blijft een apart spel.",
+  arrowludo_sum_goal: "Breng als eerste je vier pionnen thuis.",
+  arrowludo_sum_step1: "Gooi de dobbelsteen en verzet één pion.",
+  arrowludo_sum_step2: "Een pion komt alleen uit met een 6.",
+  arrowludo_sum_step3: "Kom je op een tegenstander, dan gaat die terug.",
+  arrowludo_pic_enter: "Met een 6 komt de pion uit.",
+  arrowludo_pic_fly: "Kom op een pijlveld en vlieg naar het veld ertegenover.",
+  arrowludo_sum_end: "Wie het eerst alle pionnen thuis heeft, wint."
 });
 I18n.markTextLoaded("nl");

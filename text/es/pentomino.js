@@ -27,6 +27,13 @@ Object.assign(STRINGS.es, {
     pt_history_count_title: "Las soluciones contadas",
     pt_history_count_p1: "¿Cuántas formas hay de llenar 6 × 10? C. B. y Jenifer Haselgrove lo calcularon con ordenador en 1960: 2339, sin contar copias giradas o volteadas de una solución entera. Para 5 × 12 hay 1010, para 4 × 15 hay 368 y para 3 × 20 solo 2.",
     pt_history_blocks_title: "Casillas bloqueadas",
-    pt_history_blocks_p1: "Los puzles en los que algunas casillas de un tablero están bloqueadas y el resto se rellena con piezas hechas de cuadrados se remontan a los problemas de pentominós del siglo XX: en 1958, Dana Scott hizo que un ordenador encontrara todas las formas de llenar un tablero de 8 × 8 con los doce pentominós alrededor de un hueco de 2 × 2 en el centro. La variante de aquí tiene su propio tablero de 7 × 7, su propio juego de diez piezas y un número de puzle que decide qué nueve casillas quedan bloqueadas."
+    pt_history_blocks_p1: "Los puzles en los que algunas casillas de un tablero están bloqueadas y el resto se rellena con piezas hechas de cuadrados se remontan a los problemas de pentominós del siglo XX: en 1958, Dana Scott hizo que un ordenador encontrara todas las formas de llenar un tablero de 8 × 8 con los doce pentominós alrededor de un hueco de 2 × 2 en el centro. La variante de aquí tiene su propio tablero de 7 × 7, su propio juego de diez piezas y un número de puzle que decide qué nueve casillas quedan bloqueadas.",
+  pentomino_sum_goal: "Rellena la forma con las piezas.",
+  pentomino_sum_step1: "Elige una pieza debajo del tablero.",
+  pentomino_sum_step2: "Gírala o dale la vuelta hasta que encaje.",
+  pentomino_sum_step3: "Toca el tablero para colocarla. Toca una pieza colocada para retirarla.",
+  pentomino_pic_turn: "La misma pieza, girada.",
+  pentomino_sum_end: "Resuelto cuando no quede nada vacío.",
+  pentomino_pic_full: "Cinco piezas llenan el cuadrado."
 });
 I18n.markTextLoaded("es");

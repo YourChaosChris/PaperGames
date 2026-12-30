@@ -27,6 +27,13 @@ Object.assign(STRINGS.it, {
     pt_history_count_title: "Le soluzioni contate",
     pt_history_count_p1: "Quanti modi ci sono di riempire 6 × 10? C. B. e Jenifer Haselgrove lo calcolarono al computer nel 1960: 2339, senza contare le copie ruotate o capovolte di una soluzione intera. Per 5 × 12 sono 1010, per 4 × 15 sono 368 e per 3 × 20 solo 2.",
     pt_history_blocks_title: "Caselle bloccate",
-    pt_history_blocks_p1: "I puzzle in cui alcune caselle di una tavola sono bloccate e il resto si riempie con pezzi fatti di quadrati risalgono ai problemi dei pentamini del Novecento: nel 1958 Dana Scott fece trovare a un computer tutti i modi di riempire una tavola 8 × 8 con i dodici pentamini attorno a un buco 2 × 2 al centro. La variante di questo sito ha una propria tavola 7 × 7, un proprio set di dieci pezzi e un numero di puzzle che decide quali nove caselle sono bloccate."
+    pt_history_blocks_p1: "I puzzle in cui alcune caselle di una tavola sono bloccate e il resto si riempie con pezzi fatti di quadrati risalgono ai problemi dei pentamini del Novecento: nel 1958 Dana Scott fece trovare a un computer tutti i modi di riempire una tavola 8 × 8 con i dodici pentamini attorno a un buco 2 × 2 al centro. La variante di questo sito ha una propria tavola 7 × 7, un proprio set di dieci pezzi e un numero di puzzle che decide quali nove caselle sono bloccate.",
+  pentomino_sum_goal: "Riempi la forma con i pezzi.",
+  pentomino_sum_step1: "Scegli un pezzo sotto la tavola.",
+  pentomino_sum_step2: "Giralo o capovolgilo finché non ci sta.",
+  pentomino_sum_step3: "Tocca la tavola per posizionarlo. Tocca un pezzo posizionato per rimetterlo indietro.",
+  pentomino_pic_turn: "Lo stesso pezzo, girato.",
+  pentomino_sum_end: "Risolto quando niente è rimasto vuoto.",
+  pentomino_pic_full: "Cinque pezzi riempiono il quadrato."
 });
 I18n.markTextLoaded("it");

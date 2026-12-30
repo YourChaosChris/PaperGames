@@ -27,6 +27,13 @@ Object.assign(STRINGS.zh, {
     tp_history_origins_title: "来自作业本",
     tp_history_origins_p1: "在PaperGames能查到的资料里，这个谜题的起源没有记载。俄罗斯网站Habr上一篇2011年的文章回忆了中小学和大学时的玩法：人们在方格作业本上玩，叫它“数”“数字”“瓜子”或“19”，没有正式名称。那里的游戏从连续写下的1到19（不含10）开始，与这里的经典开局是同样的数字；没有对子可划时，就把剩下的数字抄到后面。",
     tp_history_name_title: "名称",
-    tp_history_name_p1: "“凑十对”只是说明这个谜题的玩法。好几个应用用各自的名字做同样的玩法；PaperGames不使用那些名字。斜向对子、最多补写5次和40行的上限是PaperGames的规则。"
+    tp_history_name_p1: "“凑十对”只是说明这个谜题的玩法。好几个应用用各自的名字做同样的玩法；PaperGames不使用那些名字。斜向对子、最多补写5次和40行的上限是PaperGames的规则。",
+  tenpairs_sum_goal: "划掉所有数字。",
+  tenpairs_sum_step1: "选择两个相同数字或两个加起来等于 10 的数字。",
+  tenpairs_sum_step2: "它们必须彼此可见：并排或中间只有被划掉的格子。",
+  tenpairs_sum_step3: "卡住了？把剩下的数字再抄到末尾。",
+  tenpairs_pic_next: "3 和 7 等于 10。",
+  tenpairs_pic_across: "2 和 8 隔着一个被划掉的格子彼此可见。",
+  tenpairs_sum_end: "当所有数字都被划掉时你就赢了。"
 });
 I18n.markTextLoaded("zh");

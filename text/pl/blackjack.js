@@ -30,6 +30,13 @@ Object.assign(STRINGS.pl, {
     bj_history_us_p1: "W Stanach Zjednoczonych amerykańska odmiana oczka stała się osobną grą i około 1899 roku otrzymała nazwę blackjack. Często powtarzana historia o premii za asa z czarnym waletem jest według historyka Thierry'ego Depaulisa mitem. Tradycyjnie blackjack wypłaca 3 do 2, a przy równej liczbie punktów stawka wraca do gracza.",
     bj_history_modern_title: "Blackjack w PaperGames",
     bj_history_modern_p1: "PaperGames gra tylko na żetony: to po prostu punkty w grze, których nie można na nic wymienić. Bank zawsze trzyma się tej samej stałej zasady, karty są tasowane od nowa w każdej rundzie, a twoje punkty są zawsze widoczne – karty różnią się pełnymi i pustymi symbolami, aby gra działała na czarno-białym e-papierze.",
-    bj_history_modern_p1_store: "PaperGames gra tylko na żetony: to po prostu punkty w grze, których nie można na nic wymienić. Bank zawsze trzyma się tej samej stałej zasady, karty są tasowane od nowa w każdej rundzie, a twoje punkty są zawsze widoczne – karty różnią się pełnymi i pustymi symbolami."
+    bj_history_modern_p1_store: "PaperGames gra tylko na żetony: to po prostu punkty w grze, których nie można na nic wymienić. Bank zawsze trzyma się tej samej stałej zasady, karty są tasowane od nowa w każdej rundzie, a twoje punkty są zawsze widoczne – karty różnią się pełnymi i pustymi symbolami.",
+  blackjack_sum_goal: "Uzyskaj wynik bliższy 21 niż krupier, ale nieprzekraczający tej liczby.",
+  blackjack_sum_step1: "Wybierz swój zakład. Otrzymujesz dwie karty.",
+  blackjack_sum_step2: "Dobierz więcej kart lub zostań przy swoich.",
+  blackjack_sum_step3: "Krupier dobiera do 16 i zostaje od 17.",
+  blackjack_pic_hand: "Liczenie w Blackjacku: król 10 i 9 dają 19.",
+  blackjack_sum_end: "Przekroczenie 21 oznacza natychmiastową przegraną. W przeciwnym razie wygrywa wyższa suma.",
+  blackjack_pic_best: "As i dziesiątka: najlepsza ręka."
 });
 I18n.markTextLoaded("pl");

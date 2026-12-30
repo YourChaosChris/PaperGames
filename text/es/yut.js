@@ -21,6 +21,13 @@ Object.assign(STRINGS.es, {
     yut_history_origins_title: "Un juego folclórico coreano",
     yut_history_origins_p1: "Yut Nori (yunnori) es un juego tradicional de Corea. Las familias y los vecinos juegan juntos, especialmente en el Año Nuevo Lunar (Seollal). Su origen exacto es incierto; generalmente se cuenta entre los antiguos juegos folclóricos de Corea. Los lanzamientos tienen nombres de animales en la tradición coreana: do, gae, geol, yut y mo.",
     yut_history_modern_title: "Yut en PaperGames",
-    yut_history_modern_p1: "PaperGames utiliza su propio diseño de tablero y sus propios textos. Las reglas siguen la versión común del juego: cuatro palos, cuatro piezas por jugador, atajos en las esquinas y un lanzamiento extra por yut, mo y capturas."
+    yut_history_modern_p1: "PaperGames utiliza su propio diseño de tablero y sus propios textos. Las reglas siguen la versión común del juego: cuatro palos, cuatro piezas por jugador, atajos en las esquinas y un lanzamiento extra por yut, mo y capturas.",
+  yut_sum_goal: "Lleva tus cuatro piezas alrededor del tablero primero.",
+  yut_sum_step1: "Tira cuatro palos y cuenta los lados planos.",
+  yut_sum_step2: "Mueve una pieza esos pasos. Ningún lado plano cuenta 5.",
+  yut_sum_step3: "Con 4 o 5 tiras de nuevo.",
+  yut_pic_throw: "Dos lados planos (con una raya): 2 pasos.",
+  yut_pic_stack: "Tus piezas en la misma casilla se mueven juntas.",
+  yut_sum_end: "El primero con las cuatro piezas en casa gana."
 });
 I18n.markTextLoaded("es");

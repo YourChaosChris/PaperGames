@@ -78,6 +78,28 @@
       <h1 data-i18n="foxandgeese_rules_title">Fox and Geese Rules</h1>
       <p class="game-lead" data-i18n="home_foxandgeese_desc">The medieval hunt game on the 33-point cross: one fox against 13 geese. Play either side, local 2-player or vs. the built-in engine.</p>
       <p data-i18n="foxandgeese_rules_intro">A quick reference for how PaperGames plays Fox and Geese, the medieval hunt game of one fox against a flock of geese.</p>
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="foxandgeese_sum_goal">The geese trap the fox. The fox takes geese.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="foxandgeese_sum_step1">Move one piece one step along a line.</li>
+          <li data-i18n="foxandgeese_sum_step2">Geese go forward or sideways, never back.</li>
+          <li data-i18n="foxandgeese_sum_step3">The fox jumps over a goose onto the free point behind it.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="foxandgeese-start"></div>
+          <figcaption data-i18n="foxandgeese_pic_start">The triangle is the fox, the black discs are geese.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="foxandgeese-jump"></div>
+          <figcaption data-i18n="foxandgeese_pic_jump">The goose is gone.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="foxandgeese_sum_end">Geese win if the fox cannot move. The fox wins when only 2 geese are left.</p>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="foxandgeese_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt data-i18n="foxandgeese_term_board">The board</dt>
@@ -124,5 +146,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/foxandgeese.js"></script>
 </body>
 </html>

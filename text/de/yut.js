@@ -21,6 +21,13 @@ Object.assign(STRINGS.de, {
     yut_history_origins_title: "Ein koreanisches Volksspiel",
     yut_history_origins_p1: "Yut Nori (Yunnori) ist ein traditionelles Spiel Koreas. Familien und Nachbarn spielen es gemeinsam, besonders zum Mondneujahr (Seollal). Der genaue Ursprung ist unsicher; es zählt allgemein zu den alten Volksspielen Koreas. Die Würfe haben in der koreanischen Überlieferung Tiernamen: do, gae, geol, yut und mo.",
     yut_history_modern_title: "Yut bei PaperGames",
-    yut_history_modern_p1: "PaperGames verwendet eine eigene Brettzeichnung und eigene Texte. Die Regeln folgen der üblichen Fassung des Spiels: vier Stäbe, vier Figuren je Spieler, Abkürzungen an den Ecken und ein Extrawurf bei yut, mo und beim Schlagen."
+    yut_history_modern_p1: "PaperGames verwendet eine eigene Brettzeichnung und eigene Texte. Die Regeln folgen der üblichen Fassung des Spiels: vier Stäbe, vier Figuren je Spieler, Abkürzungen an den Ecken und ein Extrawurf bei yut, mo und beim Schlagen.",
+    yut_sum_goal: "Bring zuerst deine vier Figuren um das Brett ins Ziel.",
+    yut_sum_step1: "Wirf vier Stäbe und zähle die flachen Seiten.",
+    yut_sum_step2: "Zieh eine Figur so weit. Keine flache Seite zählt 5.",
+    yut_sum_step3: "Bei 4 oder 5 wirfst du noch einmal.",
+    yut_pic_throw: "Zwei flache Seiten (mit Strich): 2 Schritte.",
+    yut_pic_stack: "Deine Figuren auf demselben Feld ziehen zusammen.",
+    yut_sum_end: "Wer zuerst alle vier Figuren im Ziel hat, gewinnt.",
 });
 I18n.markTextLoaded("de");

@@ -25,6 +25,13 @@ Object.assign(STRINGS.pl, {
     durak_history_origins_p2: "W przeciwieństwie do większości gier karcianych nie ma zwycięzcy, jest tylko przegrany: \"durak\" znaczy \"głupiec\", i tak nazywa się ostatniego gracza z kartami aż do rozpoczęcia następnej partii.",
     durak_history_names_title: "Wiele sposobów gry",
     durak_history_names_p1: "Grana tutaj odmiana, w której można dorzucać karty, nazywa się podkidnoj durak. W innej popularnej odmianie, perewodnoj durak, obrońca może przekazać atak kartą tej samej wartości - PaperGames oferuje to jako opcję.",
-    durak_history_names_p2: "Do tego dochodzą niezliczone zasady domowe, np. o tym, ile kart można dorzucić w pierwszej rundzie. W rodzinach często się o nie spiera, co jest częścią uroku tej gry."
+    durak_history_names_p2: "Do tego dochodzą niezliczone zasady domowe, np. o tym, ile kart można dorzucić w pierwszej rundzie. W rodzinach często się o nie spiera, co jest częścią uroku tej gry.",
+  durak_sum_goal: "Pozbądź się swoich kart. Kto zatrzyma karty jako ostatni, przegrywa.",
+  durak_sum_step1: "Jeden atakuje kartą.",
+  durak_sum_step2: "Przebij ją wyższą kartą tego samego koloru lub atutem.",
+  durak_sum_step3: "Jeśli nie możesz, zabierasz wszystkie karty ze stołu.",
+  durak_pic_higher: "Walet kier bije ósemkę kier.",
+  durak_pic_trump: "Atutem są tu karo: szóstka bije asa pik.",
+  durak_sum_end: "Ostatni gracz z kartami to durak i przegrywa."
 });
 I18n.markTextLoaded("pl");

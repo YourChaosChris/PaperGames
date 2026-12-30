@@ -25,6 +25,13 @@ Object.assign(STRINGS.en, {
     durak_history_origins_p2: "Unlike most card games it has no winner, only a loser: 'durak' means 'fool', and the last player holding cards is called that until the next game begins.",
     durak_history_names_title: "Many Ways to Play",
     durak_history_names_p1: "The form played here, in which extra cards may be thrown in, is known as podkidnoy durak. In another popular form, perevodnoy durak, the defender may pass the attack on with a card of the same rank - PaperGames offers that as an option.",
-    durak_history_names_p2: "Countless house rules exist on top of these, for example about how many cards may be thrown in during the first round. Families often argue about them, which is part of the game's charm."
+    durak_history_names_p2: "Countless house rules exist on top of these, for example about how many cards may be thrown in during the first round. Families often argue about them, which is part of the game's charm.",
+    durak_sum_goal: "Get rid of your cards. Whoever keeps cards last loses.",
+    durak_sum_step1: "One attacks with a card.",
+    durak_sum_step2: "Beat it with a higher card of the same suit, or with a trump.",
+    durak_sum_step3: "If you cannot, you take all cards on the table.",
+    durak_pic_higher: "The jack of hearts beats the 8 of hearts.",
+    durak_pic_trump: "Diamonds are trump here: the 6 beats the ace of spades.",
+    durak_sum_end: "The last player with cards is the durak and loses.",
 });
 I18n.markTextLoaded("en");

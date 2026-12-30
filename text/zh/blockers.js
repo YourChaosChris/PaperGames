@@ -30,5 +30,11 @@ Object.assign(STRINGS.zh, {
     bl_history_modern_p1: "在PaperGames中，封路棋在一个有49格的道路网上进行，终点在顶端，有6个挡块，最多6名玩家。被停上的挡块不会被拿走，而是重新放置，因此通往终点的路不断变化。各家的入口格与终点的距离相同，棋子以形状而不是颜色区分，让游戏在黑白电子墨水屏上也能玩。",
     bl_history_modern_p1_store: "在PaperGames中，封路棋在一个有49格的道路网上进行，终点在顶端，有6个挡块，最多6名玩家。被停上的挡块不会被拿走，而是重新放置，因此通往终点的路不断变化。。",
     bl_history_quick_p: "快速棋盘是 PaperGames 自己设计的小棋盘，用于更短的对局；在那里，棋子不会被送回家的休息格取代了安全的下半区。",
+  blockers_sum_goal: "把一个棋子带到顶部的终点。",
+  blockers_sum_step1: "掷骰子，精确移动那个数字的步数。",
+  blockers_sum_step2: "任何棋子都不能越过阻挡石。",
+  blockers_sum_step3: "精确落在阻挡石上，你可以把它移到另一格。",
+  blockers_pic_land: "掷 3 精确落在阻挡石上并拿走它。",
+  blockers_sum_end: "游戏前选择：一个棋子或所有棋子到达终点。"
 });
 I18n.markTextLoaded("zh");

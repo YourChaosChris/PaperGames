@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_tenpairs_desc">The pen-and-paper puzzle of crossing out digits: pairs that are equal or add up to 10 and see each other. Add the open digits when you are stuck. Classic start or random, three levels.</p>
       <p data-i18n="tp_rules_intro">Cross out pairs of digits until none is left.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="tenpairs_sum_goal">Cross out all digits.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="tenpairs_sum_step1">Pick two equal digits or two that make 10.</li>
+          <li data-i18n="tenpairs_sum_step2">They must see each other: side by side or with only crossed fields between.</li>
+          <li data-i18n="tenpairs_sum_step3">Stuck? Add the remaining digits again at the end.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="tenpairs-next"></div>
+          <figcaption data-i18n="tenpairs_pic_next">3 and 7 make 10.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="tenpairs-across"></div>
+          <figcaption data-i18n="tenpairs_pic_across">2 and 8 see each other across a crossed field.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="tenpairs_sum_end">You win when every digit is crossed out.</p>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="tp_rules_basics_title">The rules</h2>
       <dl class="rule-list">
         <dt data-i18n="tp_term_field">The field</dt>
@@ -127,5 +149,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/tenpairs.js"></script>
 </body>
 </html>

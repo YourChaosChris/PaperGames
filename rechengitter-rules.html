@@ -79,6 +79,32 @@
       <p class="game-lead" data-i18n="home_rechengitter_desc">Place the numbers 1 to 9 once each so every row and every column works out, worked from left to right. Three levels, always exactly one solution, solvable without guessing.</p>
       <p data-i18n="mc_rules_intro">Place the numbers 1 to 9 so that every calculation works out.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="rechengitter_sum_goal">Put the numbers 1 to 9 in the grid so that all results are right.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="rechengitter_sum_step1">Each number is used once.</li>
+          <li data-i18n="rechengitter_sum_step2">Calculate rows from left to right and columns from top to bottom.</li>
+          <li data-i18n="rechengitter_sum_step3">Tap a box, then a number.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="rechengitter-row"></div>
+          <figcaption data-i18n="rechengitter_pic_row">One step after the other: 3 + 4 is 7, then 7 × 2.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="rechengitter-start"></div>
+          <figcaption data-i18n="rechengitter_pic_start">A few numbers are given.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="rechengitter_sum_end">Solved when every row and column is right.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="rechengitter-done"></div>
+          <figcaption data-i18n="rechengitter_pic_done">All results match.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="mc_rules_basics_title">The rules</h2>
       <dl class="rule-list">
         <dt data-i18n="mc_term_grid">The grid</dt>
@@ -121,5 +147,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/rechengitter.js"></script>
 </body>
 </html>

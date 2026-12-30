@@ -21,6 +21,13 @@ Object.assign(STRINGS.ja, {
     yut_history_origins_title: "韓国の民俗ゲーム",
     yut_history_origins_p1: "ユンノリ（yunnori）は韓国の伝統的なゲームです。家族や近所の人々と一緒に、特に旧正月（Seollal）に遊ばれます。正確な起源は不明ですが、一般に韓国の古い民俗ゲームの一つに数えられています。韓国の伝統では、出目に動物の名前がついています：do、gae、geol、yut、mo。",
     yut_history_modern_title: "PaperGamesでのYut",
-    yut_history_modern_p1: "PaperGamesでは独自のボード描画とテキストを使用しています。ルールは一般的なゲームのバージョンに従っています：4本の棒、プレイヤーごとに4つのコマ、角でのショートカット、そして yut、mo、捕獲での追加の投げ。"
+    yut_history_modern_p1: "PaperGamesでは独自のボード描画とテキストを使用しています。ルールは一般的なゲームのバージョンに従っています：4本の棒、プレイヤーごとに4つのコマ、角でのショートカット、そして yut、mo、捕獲での追加の投げ。",
+  yut_sum_goal: "4つの駒を最初にボードの周りを一周させます。",
+  yut_sum_step1: "4本の棒を投げ、平らな面を数えます。",
+  yut_sum_step2: "出た目の数だけ駒を1つ動かします。平らな面が0個の場合は5として数えます。",
+  yut_sum_step3: "4または5が出ると、もう一度投げられます。",
+  yut_pic_throw: "平らな面が2つ（線付き）：2歩。",
+  yut_pic_stack: "同じマスにある自分の駒は一緒に移動します。",
+  yut_sum_end: "4つの駒すべてを最初にホームに入れた人の勝ちです。"
 });
 I18n.markTextLoaded("ja");

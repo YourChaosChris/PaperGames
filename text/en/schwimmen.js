@@ -25,6 +25,13 @@ Object.assign(STRINGS.en, {
     schwimmen_history_origins_p2: "Nobody knows who first played it in its present form. Like most folk card games it spread by being played, not by being written down, and its rules were passed on from table to table with small local differences.",
     schwimmen_history_names_title: "Swimming, Knocking, Scat",
     schwimmen_history_names_p1: "In German-speaking countries the game is known as Schwimmen, Schnauz, Knack or simply 31; in English-speaking countries as Thirty-One or Scat. The German name comes from the player who has lost all lives and is 'swimming' through a last round.",
-    schwimmen_history_names_p2: "Lives were traditionally counted with coins or matches in front of each player. PaperGames shows them as filled and empty circles, so the state of the game stays clear on a black-and-white screen."
+    schwimmen_history_names_p2: "Lives were traditionally counted with coins or matches in front of each player. PaperGames shows them as filled and empty circles, so the state of the game stays clear on a black-and-white screen.",
+    schwimmen_sum_goal: "Collect the hand with the most points, at best 31.",
+    schwimmen_sum_step1: "Only cards of one suit count: ace 11, jack, queen and king 10.",
+    schwimmen_sum_step2: "On your turn swap one card or all three with the middle.",
+    schwimmen_sum_step3: "Or push on, or knock: then everyone else has one more turn.",
+    schwimmen_pic_score: "Three spades: 31 points.",
+    schwimmen_pic_swap: "Top: the middle. Then your hand before and after taking the 10.",
+    schwimmen_sum_end: "The lowest hand loses a life. The last one left wins.",
 });
 I18n.markTextLoaded("en");

@@ -27,6 +27,13 @@ Object.assign(STRINGS.nl, {
     tp_history_origins_title: "Uit schoolschriften",
     tp_history_origins_p1: "Waar de puzzel vandaan komt, is niet vastgelegd in de bronnen die PaperGames kon nagaan. Een artikel uit 2011 op de Russische website Habr herinnert zich hem van school en universiteit: hij werd gespeeld in geruite schriften, onder namen als \"getallen\", \"cijfers\", \"zaadjes\" of \"19\" – een officiële naam was er niet. Daar begint het spel met de getallen 1 tot 19 (zonder 10) op een rij, dezelfde cijfers als de klassieke start hier, en als er geen paar meer is, schrijf je de overgebleven cijfers aan het eind.",
     tp_history_name_title: "De naam",
-    tp_history_name_p1: "\"Tienparen\" zegt gewoon waar het om gaat. Verschillende apps spelen hetzelfde idee onder eigen namen; PaperGames gebruikt die niet. De diagonale paren en de grenzen van 5 keer aanvullen en 40 rijen zijn regels van PaperGames."
+    tp_history_name_p1: "\"Tienparen\" zegt gewoon waar het om gaat. Verschillende apps spelen hetzelfde idee onder eigen namen; PaperGames gebruikt die niet. De diagonale paren en de grenzen van 5 keer aanvullen en 40 rijen zijn regels van PaperGames.",
+  tenpairs_sum_step1: "Kies twee gelijke cijfers of twee die 10 maken.",
+  tenpairs_sum_step2: "Ze moeten elkaar zien: naast elkaar of met alleen doorgestreepte velden ertussen.",
+  tenpairs_sum_step3: "Vast? Schrijf de overgebleven cijfers achteraan er weer bij.",
+  tenpairs_pic_next: "3 en 7 maken 10.",
+  tenpairs_pic_across: "2 en 8 zien elkaar over een doorgestreept veld.",
+  tenpairs_sum_end: "Je wint als elk cijfer is doorgestreept.",
+  tenpairs_sum_goal: "Streep alle cijfers door."
 });
 I18n.markTextLoaded("nl");

@@ -27,6 +27,13 @@ Object.assign(STRINGS.de, {
     tp_history_origins_title: "Aus Schulheften",
     tp_history_origins_p1: "Woher das Rätsel stammt, ist in den Quellen, die PaperGames prüfen konnte, nicht belegt. Ein Artikel von 2011 auf der russischen Website Habr erinnert sich daran aus Schule und Studium: Man spielte es in karierten Heften, unter Namen wie „Zahlen“, „Ziffern“, „Sonnenblumenkerne“ oder „19“ – einen offiziellen Namen gab es nicht. Dort beginnt das Spiel mit den Zahlen 1 bis 19 (ohne 10) in einer Reihe, also denselben Ziffern wie der klassische Start hier, und wenn kein Paar mehr geht, schreibt man die übrigen Ziffern ans Ende.",
     tp_history_name_title: "Der Name",
-    tp_history_name_p1: "„Zehner-Paare“ sagt einfach, worum es geht. Mehrere Apps spielen dieselbe Idee unter eigenen Namen; PaperGames verwendet sie nicht. Die schrägen Paare, die Grenze von 5-mal Nachlegen und von 40 Zeilen sind Regeln von PaperGames."
+    tp_history_name_p1: "„Zehner-Paare“ sagt einfach, worum es geht. Mehrere Apps spielen dieselbe Idee unter eigenen Namen; PaperGames verwendet sie nicht. Die schrägen Paare, die Grenze von 5-mal Nachlegen und von 40 Zeilen sind Regeln von PaperGames.",
+    tenpairs_sum_goal: "Streiche alle Ziffern.",
+    tenpairs_sum_step1: "Nimm zwei gleiche Ziffern oder zwei, die zusammen 10 ergeben.",
+    tenpairs_sum_step2: "Sie müssen sich sehen: nebeneinander oder nur mit gestrichenen Feldern dazwischen.",
+    tenpairs_sum_step3: "Geht nichts mehr, häng die übrigen Ziffern hinten an.",
+    tenpairs_pic_next: "3 und 7 ergeben 10.",
+    tenpairs_pic_across: "2 und 8 sehen sich über ein gestrichenes Feld.",
+    tenpairs_sum_end: "Du gewinnst, wenn alle Ziffern gestrichen sind.",
 });
 I18n.markTextLoaded("de");

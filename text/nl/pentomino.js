@@ -27,6 +27,13 @@ Object.assign(STRINGS.nl, {
     pt_history_count_title: "De oplossingen geteld",
     pt_history_count_p1: "Op hoeveel manieren kun je 6 × 10 vullen? C. B. en Jenifer Haselgrove rekenden het in 1960 met de computer uit: 2339, gedraaide of gespiegelde kopieën van een hele oplossing niet meegeteld. Voor 5 × 12 zijn het er 1010, voor 4 × 15 zijn het er 368 en voor 3 × 20 maar 2.",
     pt_history_blocks_title: "Geblokkeerde vakjes",
-    pt_history_blocks_p1: "Puzzels waarin enkele vakjes van een bord geblokkeerd zijn en de rest gevuld wordt met stukken van vierkantjes, gaan terug op de pentominoproblemen van de 20e eeuw: in 1958 liet Dana Scott een computer alle manieren vinden om een bord van 8 × 8 te vullen met de twaalf pentomino's rond een gat van 2 × 2 in het midden. De variant hier heeft een eigen bord van 7 × 7, een eigen set van tien stukken en een puzzelnummer dat bepaalt welke negen vakjes geblokkeerd zijn."
+    pt_history_blocks_p1: "Puzzels waarin enkele vakjes van een bord geblokkeerd zijn en de rest gevuld wordt met stukken van vierkantjes, gaan terug op de pentominoproblemen van de 20e eeuw: in 1958 liet Dana Scott een computer alle manieren vinden om een bord van 8 × 8 te vullen met de twaalf pentomino's rond een gat van 2 × 2 in het midden. De variant hier heeft een eigen bord van 7 × 7, een eigen set van tien stukken en een puzzelnummer dat bepaalt welke negen vakjes geblokkeerd zijn.",
+  pentomino_sum_goal: "Vul de vorm met de stukken.",
+  pentomino_sum_step1: "Kies een stuk onder het bord.",
+  pentomino_sum_step2: "Draai het of keer het om totdat het past.",
+  pentomino_sum_step3: "Tik het bord om het te plaatsen. Tik een geplaatst stuk om het terug te nemen.",
+  pentomino_pic_turn: "Hetzelfde stuk, gedraaid.",
+  pentomino_sum_end: "Opgelost wanneer niets leeg is.",
+  pentomino_pic_full: "Vijf stukken vullen het vierkant."
 });
 I18n.markTextLoaded("nl");

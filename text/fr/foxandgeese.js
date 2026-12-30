@@ -30,6 +30,13 @@ Object.assign(STRINGS.fr, {
     foxandgeese_history_versions_title: "Plus d'oies",
     foxandgeese_history_versions_p1: "La forme la plus ancienne avec 13 oies donne au renard les meilleures chances. Plus tard, on ajouta des oies – 15, 17 ou plus – ou un second renard pour équilibrer. Au XIXe siècle, le jeu était l'un des passe-temps favoris de la reine Victoria.",
     foxandgeese_history_modern_title: "Sur PaperGames",
-    foxandgeese_history_modern_p1: "PaperGames joue la version à 13 oies sur la croix sans diagonales. Vous pouvez prendre l'un ou l'autre camp contre l'ordinateur, ou jouer à deux sur un seul appareil."
+    foxandgeese_history_modern_p1: "PaperGames joue la version à 13 oies sur la croix sans diagonales. Vous pouvez prendre l'un ou l'autre camp contre l'ordinateur, ou jouer à deux sur un seul appareil.",
+  foxandgeese_sum_goal: "Les oies piégent le renard. Le renard prend les oies.",
+  foxandgeese_sum_step1: "Déplace un pion d'une case le long d'une ligne.",
+  foxandgeese_sum_step2: "Les oies vont en avant ou sur le côté, jamais en arrière.",
+  foxandgeese_sum_step3: "Le renard saute par-dessus une oie vers le point libre derrière elle.",
+  foxandgeese_pic_start: "Le triangle est le renard, les disques noirs sont les oies.",
+  foxandgeese_pic_jump: "L'oie est partie.",
+  foxandgeese_sum_end: "Les oies gagnent si le renard ne peut plus bouger. Le renard gagne quand il ne reste que 2 oies."
 });
 I18n.markTextLoaded("fr");

@@ -21,6 +21,13 @@ Object.assign(STRINGS.zh, {
     yut_history_origins_title: "韩国民间游戏",
     yut_history_origins_p1: "Yut Nori（yunnori）是韩国的传统游戏。家人和邻居经常一起玩，尤其是在农历新年（Seollal）期间。其确切起源尚不明确；它通常被归类为韩国的古老民间游戏。在韩国传统中，这些投掷结果有动物名称：do、gae、geol、yut 和 mo。",
     yut_history_modern_title: "PaperGames 上的 Yut",
-    yut_history_modern_p1: "PaperGames 使用自己的棋盘绘制和自己的文本。规则遵循游戏的通用版本：四根木棍、每位玩家四枚棋子、角落的捷径，以及掷出 yut、mo 和吃子时可获得额外的一次投掷机会。"
+    yut_history_modern_p1: "PaperGames 使用自己的棋盘绘制和自己的文本。规则遵循游戏的通用版本：四根木棍、每位玩家四枚棋子、角落的捷径，以及掷出 yut、mo 和吃子时可获得额外的一次投掷机会。",
+  yut_sum_goal: "最先让你的四个棋子绕完棋盘。",
+  yut_sum_step1: "投掷四根棍子，数平面的侧面。",
+  yut_sum_step2: "移动一个棋子相应的步数。没有平面侧面算 5 步。",
+  yut_sum_step3: "掷出 4 或 5 可以再掷一次。",
+  yut_pic_throw: "两个平面侧面（带线条）：2 步。",
+  yut_pic_stack: "在同一格上的棋子一起移动。",
+  yut_sum_end: "第一个把四个棋子都带回家的人赢。"
 });
 I18n.markTextLoaded("zh");

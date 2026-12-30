@@ -30,6 +30,13 @@ Object.assign(STRINGS.es, {
     bj_history_us_p1: "En Estados Unidos, una forma estadounidense del veintiuno se convirtió en un juego propio y recibió el nombre de blackjack hacia 1899. La historia, muy repetida, de una prima por un as con una jota negra es un mito según el historiador Thierry Depaulis. Tradicionalmente, un blackjack paga 3 a 2 y, si hay empate, se devuelve la apuesta.",
     bj_history_modern_title: "El Blackjack en PaperGames",
     bj_history_modern_p1: "PaperGames juega solo con fichas: son simplemente puntos del juego y no se pueden cambiar por nada. La banca sigue siempre la misma regla fija, las cartas se barajan de nuevo en cada ronda y tus puntos se muestran siempre; las cartas se distinguen por símbolos rellenos y huecos, para que el juego funcione en tinta electrónica en blanco y negro.",
-    bj_history_modern_p1_store: "PaperGames juega solo con fichas: son simplemente puntos del juego y no se pueden cambiar por nada. La banca sigue siempre la misma regla fija, las cartas se barajan de nuevo en cada ronda y tus puntos se muestran siempre; las cartas se distinguen por símbolos rellenos y huecos."
+    bj_history_modern_p1_store: "PaperGames juega solo con fichas: son simplemente puntos del juego y no se pueden cambiar por nada. La banca sigue siempre la misma regla fija, las cartas se barajan de nuevo en cada ronda y tus puntos se muestran siempre; las cartas se distinguen por símbolos rellenos y huecos.",
+  blackjack_sum_goal: "Acércate más a 21 que la banca, pero sin pasarte.",
+  blackjack_sum_step1: "Elige tu apuesta. Te dan dos cartas.",
+  blackjack_sum_step2: "Toma más cartas o quédate.",
+  blackjack_sum_step3: "La banca roba hasta 16 y se planta desde 17.",
+  blackjack_pic_hand: "Contabilidad de Blackjack: rey 10 y 9 hacen 19.",
+  blackjack_sum_end: "Pasarse de 21 pierde al instante. De lo contrario, la suma más alta gana.",
+  blackjack_pic_best: "As y una carta de diez: la mejor mano."
 });
 I18n.markTextLoaded("es");

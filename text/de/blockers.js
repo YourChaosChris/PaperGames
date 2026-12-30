@@ -30,5 +30,11 @@ Object.assign(STRINGS.de, {
     bl_history_modern_p1: "Bei PaperGames wird Wegesperre auf einem Wegenetz mit 49 Feldern und dem Ziel oben gespielt, mit sechs Sperrklötzen und bis zu sechs Spielern. Ein getroffener Sperrklotz wird nicht entfernt, sondern neu gesetzt, so ändert sich der Weg zum Ziel ständig. Die Häuser kommen auf Feldern auf den Plan, die gleich weit vom Ziel entfernt sind, und die Figuren unterscheiden sich durch die Form statt durch die Farbe, damit das Spiel auf Schwarz-Weiß-E-Ink funktioniert.",
     bl_history_modern_p1_store: "Bei PaperGames wird Wegesperre auf einem Wegenetz mit 49 Feldern und dem Ziel oben gespielt, mit sechs Sperrklötzen und bis zu sechs Spielern. Ein getroffener Sperrklotz wird nicht entfernt, sondern neu gesetzt, so ändert sich der Weg zum Ziel ständig. Die Häuser kommen auf Felder, die gleich weit vom Ziel entfernt sind, und die Figuren unterscheiden sich durch die Form statt durch die Farbe.",
     bl_history_quick_p: "Das schnelle Brett ist ein eigenes, kleineres Brett von PaperGames für kürzere Partien; Ruhefelder, auf denen eine Figur nicht zurückgeschickt werden kann, ersetzen dort die sichere untere Hälfte.",
+    blockers_sum_goal: "Bring eine Figur ins Ziel ganz oben.",
+    blockers_sum_step1: "Würfle und zieh genau so weit.",
+    blockers_sum_step2: "Über einen Sperrklotz darf keine Figur ziehen.",
+    blockers_sum_step3: "Landest du genau darauf, darfst du ihn auf ein anderes Feld setzen.",
+    blockers_pic_land: "Die 3 trifft den Klotz genau und nimmt ihn.",
+    blockers_sum_end: "Vor dem Spiel wählst du: eine Figur oder alle Figuren ins Ziel.",
 });
 I18n.markTextLoaded("de");

@@ -17,6 +17,13 @@ Object.assign(STRINGS.es, {
     arrowludo_history_origins_title: "Del Pachisi al Ludo",
     arrowludo_history_origins_p1: "El Ludo es la forma moderna y sencilla del Pachisi, un juego de carreras de la India que se juega desde hace muchos siglos. Los jugadores mueven fichas por un tablero en forma de cruz, se mandan las fichas a casa unos a otros y corren hacia el centro. Con el tiempo, familias y jugadores de todas partes han inventado reglas propias, entre ellas atajos por el medio.",
     arrowludo_history_modern_title: "El Ludo con flechas en PaperGames",
-    arrowludo_history_modern_p1: "El Ludo con flechas es la versión de PaperGames de una antigua regla familiar: las casillas de flecha junto al centro envían una ficha a través del tablero, unas veces hacia delante y otras hacia atrás. El dibujo del tablero y los textos son nuestros. El Ludo normal sigue siendo un juego aparte."
+    arrowludo_history_modern_p1: "El Ludo con flechas es la versión de PaperGames de una antigua regla familiar: las casillas de flecha junto al centro envían una ficha a través del tablero, unas veces hacia delante y otras hacia atrás. El dibujo del tablero y los textos son nuestros. El Ludo normal sigue siendo un juego aparte.",
+  arrowludo_sum_goal: "Lleva tus cuatro fichas a casa primero.",
+  arrowludo_sum_step1: "Lanza el dado y mueve una ficha.",
+  arrowludo_sum_step2: "Una ficha sale solo con un 6.",
+  arrowludo_sum_step3: "Si caes sobre un rival, vuelve al inicio.",
+  arrowludo_pic_enter: "Con un 6 la ficha sale.",
+  arrowludo_pic_fly: "Cae en una casilla con flecha y vuela a la de enfrente.",
+  arrowludo_sum_end: "El primero con todas las fichas en casa gana."
 });
 I18n.markTextLoaded("es");

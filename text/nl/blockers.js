@@ -30,5 +30,11 @@ Object.assign(STRINGS.nl, {
     bl_history_modern_p1: "Bij PaperGames wordt Wegversperring gespeeld op een netwerk van paden met 49 velden en het doel bovenaan, met zes blokken en tot zes spelers. Een geraakt blok wordt niet weggenomen maar opnieuw neergezet, zodat de weg naar het doel steeds verandert. De huizen komen op het bord via velden die even ver van het doel liggen, en de pionnen verschillen in vorm in plaats van kleur, zodat het spel werkt op zwart-wit e-ink.",
     bl_history_modern_p1_store: "Bij PaperGames wordt Wegversperring gespeeld op een netwerk van paden met 49 velden en het doel bovenaan, met zes blokken en tot zes spelers. Een geraakt blok wordt niet weggenomen maar opnieuw neergezet, zodat de weg naar het doel steeds verandert..",
     bl_history_quick_p: "Het snelle bord is een eigen, kleiner bord van PaperGames voor kortere partijen; rustvakjes, waar een pion niet teruggestuurd kan worden, nemen daar de plaats in van de veilige onderste helft.",
+  blockers_sum_goal: "Breng een pion naar de finish bovenaan.",
+  blockers_sum_step1: "Gooi de dobbelsteen en beweeg exact zo ver.",
+  blockers_sum_step2: "Geen pion mag voorbij een blokkade.",
+  blockers_sum_step3: "Kom je precies op een blokkade, dan mag je die naar een ander veld zetten.",
+  blockers_pic_land: "Een 3 komt precies op de blokkade en neemt hem weg.",
+  blockers_sum_end: "Je kiest vóór de partij: één pion of alle pions op de finish."
 });
 I18n.markTextLoaded("nl");

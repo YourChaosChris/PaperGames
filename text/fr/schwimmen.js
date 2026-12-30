@@ -25,6 +25,13 @@ Object.assign(STRINGS.fr, {
     schwimmen_history_origins_p2: "Personne ne sait qui l'a joué le premier sous sa forme actuelle. Comme la plupart des jeux de cartes populaires, il s'est répandu en se jouant plutôt qu'en s'écrivant, et ses règles sont passées de table en table avec de petites différences locales.",
     schwimmen_history_names_title: "Nager, frapper, Scat",
     schwimmen_history_names_p1: "Dans les pays germanophones, le jeu s'appelle Schwimmen, Schnauz, Knack ou simplement 31 ; dans les pays anglophones, Thirty-One ou Scat. Le nom allemand vient du joueur qui a perdu toutes ses vies et « nage » pendant une dernière manche.",
-    schwimmen_history_names_p2: "Autrefois, on comptait les vies avec des pièces ou des allumettes devant chaque joueur. PaperGames les montre sous forme de cercles pleins et vides, pour que l'état du jeu reste clair sur un écran noir et blanc."
+    schwimmen_history_names_p2: "Autrefois, on comptait les vies avec des pièces ou des allumettes devant chaque joueur. PaperGames les montre sous forme de cercles pleins et vides, pour que l'état du jeu reste clair sur un écran noir et blanc.",
+  schwimmen_sum_goal: "Réunis la main qui vaut le plus de points, au mieux 31.",
+  schwimmen_sum_step1: "Seules les cartes d'une même couleur comptent : l'as vaut 11, le valet, la dame et le roi valent 10.",
+  schwimmen_sum_step2: "À ton tour, échange une carte ou les trois avec le milieu.",
+  schwimmen_sum_step3: "Ou bien tu passes, ou tu frappes : les autres jouent alors encore un tour.",
+  schwimmen_pic_score: "Trois piques : 31 points.",
+  schwimmen_pic_swap: "En haut : le milieu. Puis ta main avant et après avoir pris le 10.",
+  schwimmen_sum_end: "La main la plus faible perd une vie. Le dernier en jeu gagne."
 });
 I18n.markTextLoaded("fr");

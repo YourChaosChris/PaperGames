@@ -21,6 +21,14 @@ Object.assign(STRINGS.fr, {
     mc_history_magic_title: "Le carré magique",
     mc_history_magic_p1: "L'énigme numérique la plus connue avec les nombres de 1 à 9 dans une grille 3 × 3 est le carré magique, où chaque ligne, colonne et diagonale donne 15. En Chine, on l'appelle Lo Shu (Luoshu) et il est lié à une légende de tortue. Son âge réel reste incertain : les dates données par les sources sont très éloignées les unes des autres.",
     mc_history_today_title: "Des calculs en lignes et en colonnes",
-    mc_history_today_p1: "La grille de calcul garde la grille 3 × 3 avec les nombres de 1 à 9, mais demande un calcul différent dans chaque ligne et chaque colonne. Des énigmes de ce genre paraissent dans les cahiers d'école et les recueils de jeux, parfois avec les priorités habituelles. PaperGames n'a pas pu savoir où cette forme est apparue en premier ; le nom décrit simplement ce que l'on voit."
+    mc_history_today_p1: "La grille de calcul garde la grille 3 × 3 avec les nombres de 1 à 9, mais demande un calcul différent dans chaque ligne et chaque colonne. Des énigmes de ce genre paraissent dans les cahiers d'école et les recueils de jeux, parfois avec les priorités habituelles. PaperGames n'a pas pu savoir où cette forme est apparue en premier ; le nom décrit simplement ce que l'on voit.",
+  rechengitter_sum_goal: "Mets les nombres 1 à 9 dans la grille pour que tous les résultats soient justes.",
+  rechengitter_sum_step1: "Chaque nombre est utilisé une fois.",
+  rechengitter_sum_step2: "Calcule les lignes de gauche à droite et les colonnes de haut en bas.",
+  rechengitter_sum_step3: "Touche une case, puis un nombre.",
+  rechengitter_pic_row: "Pas à pas : 3 + 4 fait 7, puis 7 × 2.",
+  rechengitter_pic_start: "Quelques nombres sont donnés.",
+  rechengitter_sum_end: "Résolu quand chaque ligne et colonne est juste.",
+  rechengitter_pic_done: "Tous les résultats correspondent."
 });
 I18n.markTextLoaded("fr");

@@ -27,6 +27,13 @@ Object.assign(STRINGS.it, {
     tp_history_origins_title: "Dai quaderni di scuola",
     tp_history_origins_p1: "L'origine di questo passatempo non è documentata nelle fonti che PaperGames ha potuto consultare. Un articolo del 2011 sul sito russo Habr lo ricorda dalla scuola e dall'università: si giocava su quaderni a quadretti, con nomi come «numeri», «cifre», «semi» o «19»; non c'era un nome ufficiale. Lì il gioco comincia con i numeri da 1 a 19 (senza il 10) scritti di seguito, le stesse cifre dell'inizio classico qui, e quando non resta nessuna coppia si ricopiano in fondo le cifre rimaste.",
     tp_history_name_title: "Il nome",
-    tp_history_name_p1: "«Coppie da dieci» dice semplicemente di che cosa si tratta. Diverse app usano la stessa idea con nomi propri; PaperGames non li usa. Le coppie in diagonale e i limiti di 5 ricopiature e di 40 righe sono regole di PaperGames."
+    tp_history_name_p1: "«Coppie da dieci» dice semplicemente di che cosa si tratta. Diverse app usano la stessa idea con nomi propri; PaperGames non li usa. Le coppie in diagonale e i limiti di 5 ricopiature e di 40 righe sono regole di PaperGames.",
+  tenpairs_sum_goal: "Cancella tutte le cifre.",
+  tenpairs_sum_step1: "Scegli due cifre uguali o due che fanno 10.",
+  tenpairs_sum_step2: "Devono vedersi: vicine o con sole caselle cancellate in mezzo.",
+  tenpairs_sum_step3: "Bloccato? Aggiungi di nuovo le cifre rimanenti alla fine.",
+  tenpairs_pic_next: "3 e 7 fanno 10.",
+  tenpairs_pic_across: "2 e 8 si vedono attraverso una casella cancellata.",
+  tenpairs_sum_end: "Vinci quando ogni cifra è cancellata."
 });
 I18n.markTextLoaded("it");

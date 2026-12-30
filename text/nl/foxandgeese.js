@@ -30,6 +30,13 @@ Object.assign(STRINGS.nl, {
     foxandgeese_history_versions_title: "Meer ganzen",
     foxandgeese_history_versions_p1: "De oudste vorm met 13 ganzen geeft de vos de beste kansen. Latere spelers voegden ganzen toe – 15, 17 of meer – of een tweede vos om het gelijk te trekken. In de 19e eeuw was het spel een geliefd tijdverdrijf van koningin Victoria.",
     foxandgeese_history_modern_title: "Op PaperGames",
-    foxandgeese_history_modern_p1: "PaperGames speelt de versie met 13 ganzen op het kruis zonder diagonalen. Je kunt tegen de computer een van beide kanten kiezen, of met z'n tweeën op één apparaat spelen."
+    foxandgeese_history_modern_p1: "PaperGames speelt de versie met 13 ganzen op het kruis zonder diagonalen. Je kunt tegen de computer een van beide kanten kiezen, of met z'n tweeën op één apparaat spelen.",
+  foxandgeese_sum_goal: "De ganzen sluiten de vos in. De vos slaat ganzen.",
+  foxandgeese_sum_step1: "Verplaats een stuk één stap langs een lijn.",
+  foxandgeese_sum_step2: "Ganzen gaan vooruit of opzij, nooit terug.",
+  foxandgeese_sum_step3: "De vos springt over een gans naar het vrije punt erachter.",
+  foxandgeese_pic_start: "De driehoek is de vos, de zwarte schijven zijn ganzen.",
+  foxandgeese_pic_jump: "De gans is weg.",
+  foxandgeese_sum_end: "Ganzen winnen als de vos niet kan bewegen. De vos wint als er nog 2 ganzen over zijn."
 });
 I18n.markTextLoaded("nl");

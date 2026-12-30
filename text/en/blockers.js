@@ -30,5 +30,11 @@ Object.assign(STRINGS.en, {
     bl_history_modern_p1: "At PaperGames, Blocked Path is played on a network of paths with 49 fields and the goal at the top, with six blocks and up to six players. A block that is hit is not removed but placed again, so the way to the goal keeps changing. The houses come onto the board at fields that are equally far from the goal, and the tokens differ by shape rather than colour, so the game works on black-and-white e-ink.",
     bl_history_modern_p1_store: "At PaperGames, Blocked Path is played on a network of paths with 49 fields and the goal at the top, with six blocks and up to six players. A block that is hit is not removed but placed again, so the way to the goal keeps changing. The houses come onto the board at fields that are equally far from the goal, and the tokens differ by shape rather than colour.",
     bl_history_quick_p: "The quick board is a smaller board of PaperGames' own, made for shorter games; rest fields, on which a token cannot be sent back, take the place of the safe lower half.",
+    blockers_sum_goal: "Bring a token to the goal at the top.",
+    blockers_sum_step1: "Roll the die and move exactly that far.",
+    blockers_sum_step2: "No token may pass a block.",
+    blockers_sum_step3: "Land exactly on a block and you may move it to another field.",
+    blockers_pic_land: "A 3 lands exactly on the block and takes it.",
+    blockers_sum_end: "You choose before the game: one token or all tokens at the goal.",
 });
 I18n.markTextLoaded("en");

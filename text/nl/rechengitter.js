@@ -21,6 +21,14 @@ Object.assign(STRINGS.nl, {
     mc_history_magic_title: "Het magische vierkant",
     mc_history_magic_p1: "De bekendste getallenpuzzel met de getallen 1 tot en met 9 in een rooster van 3 × 3 is het magische vierkant, waarin elke rij, kolom en diagonaal samen 15 is. In China heet het Lo Shu (Luoshu) en het hoort bij een legende over een schildpad. Hoe oud het werkelijk is, blijft onduidelijk: de jaartallen in de bronnen liggen ver uit elkaar.",
     mc_history_today_title: "Sommen in rijen en kolommen",
-    mc_history_today_p1: "Het rekenrooster houdt het rooster van 3 × 3 met de getallen 1 tot en met 9, maar vraagt in elke rij en kolom een andere som. Zulke puzzels staan in schoolschriften en puzzelboeken, soms met de gewone rekenvolgorde. Waar deze vorm het eerst verscheen, kon PaperGames niet achterhalen; de naam beschrijft gewoon wat je ziet."
+    mc_history_today_p1: "Het rekenrooster houdt het rooster van 3 × 3 met de getallen 1 tot en met 9, maar vraagt in elke rij en kolom een andere som. Zulke puzzels staan in schoolschriften en puzzelboeken, soms met de gewone rekenvolgorde. Waar deze vorm het eerst verscheen, kon PaperGames niet achterhalen; de naam beschrijft gewoon wat je ziet.",
+  rechengitter_sum_goal: "Zet de getallen 1 tot 9 in het rooster zodat alle uitkomsten kloppen.",
+  rechengitter_sum_step1: "Elk getal wordt één keer gebruikt.",
+  rechengitter_sum_step2: "Bereken rijen van links naar rechts en kolommen van boven naar beneden.",
+  rechengitter_sum_step3: "Tik een vakje, dan een getal.",
+  rechengitter_pic_row: "Stap voor stap: 3 + 4 is 7, dan 7 × 2.",
+  rechengitter_pic_start: "Enkele getallen zijn gegeven.",
+  rechengitter_sum_end: "Opgelost wanneer elke rij en kolom goed is.",
+  rechengitter_pic_done: "Alle resultaten kloppen."
 });
 I18n.markTextLoaded("nl");

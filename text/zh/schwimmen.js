@@ -25,6 +25,13 @@ Object.assign(STRINGS.zh, {
     schwimmen_history_origins_p2: "没有人知道谁最先以现在的形式玩这个游戏。和大多数民间纸牌游戏一样，它是靠玩而不是靠文字传播的，规则从一张牌桌传到另一张牌桌，带着一些小的地方差异。",
     schwimmen_history_names_title: "游泳、敲桌、Scat",
     schwimmen_history_names_p1: "在德语国家，这个游戏叫 Schwimmen、Schnauz、Knack 或干脆叫 31；在英语国家叫 Thirty-One 或 Scat。德语名字（“游泳”）来自那位失去所有命、还要“游”完最后一轮的玩家。",
-    schwimmen_history_names_p2: "传统上，命是用每位玩家面前的硬币或火柴来计数的。PaperGames 用实心圆和空心圆显示，让游戏状态在黑白屏幕上也一目了然。"
+    schwimmen_history_names_p2: "传统上，命是用每位玩家面前的硬币或火柴来计数的。PaperGames 用实心圆和空心圆显示，让游戏状态在黑白屏幕上也一目了然。",
+  schwimmen_sum_goal: "收集点数最多的手牌，最高 31 点。",
+  schwimmen_sum_step1: "只有同一花色的牌算数：A 是 11 分，J、Q 和 K 是 10 分。",
+  schwimmen_sum_step2: "轮到你时，用一张或全部三张牌和中间的牌交换。",
+  schwimmen_sum_step3: "或者过牌，或者敲桌：然后其他人每人再走一回合。",
+  schwimmen_pic_score: "三张黑桃：31 分。",
+  schwimmen_pic_swap: "上面是中间的牌，下面是你换牌前后的手牌：你拿走了 10。",
+  schwimmen_sum_end: "最低的手牌失去一条命。最后留下来的人赢。"
 });
 I18n.markTextLoaded("zh");

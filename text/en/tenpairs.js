@@ -27,6 +27,13 @@ Object.assign(STRINGS.en, {
     tp_history_origins_title: "From exercise books",
     tp_history_origins_p1: "Where the puzzle comes from is not documented in the sources PaperGames could check. A 2011 article on the Russian website Habr remembers it from school and university: it was played in squared exercise books, under names such as \"numbers\", \"digits\", \"seeds\" or \"19\" - there was no official name. There the game begins with the numbers 1 to 19 (without 10) written in a row, the same digits as the classic start here, and when no pair is left the remaining digits are copied at the end.",
     tp_history_name_title: "The name",
-    tp_history_name_p1: "\"Pairs to Ten\" simply says what the puzzle is about. Several apps play the same idea under names of their own; PaperGames does not use them. The diagonal pairs, the limit of 5 Adds and of 40 rows are PaperGames rules."
+    tp_history_name_p1: "\"Pairs to Ten\" simply says what the puzzle is about. Several apps play the same idea under names of their own; PaperGames does not use them. The diagonal pairs, the limit of 5 Adds and of 40 rows are PaperGames rules.",
+    tenpairs_sum_goal: "Cross out all digits.",
+    tenpairs_sum_step1: "Pick two equal digits or two that make 10.",
+    tenpairs_sum_step2: "They must see each other: side by side or with only crossed fields between.",
+    tenpairs_sum_step3: "Stuck? Add the remaining digits again at the end.",
+    tenpairs_pic_next: "3 and 7 make 10.",
+    tenpairs_pic_across: "2 and 8 see each other across a crossed field.",
+    tenpairs_sum_end: "You win when every digit is crossed out.",
 });
 I18n.markTextLoaded("en");

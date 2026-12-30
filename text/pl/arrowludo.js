@@ -17,6 +17,13 @@ Object.assign(STRINGS.pl, {
     arrowludo_history_origins_title: "Od Pachisi do Chińczyka",
     arrowludo_history_origins_p1: "Chińczyk to prosta, nowoczesna postać Pachisi, indyjskiej gry wyścigowej, w którą gra się od wielu wieków. Gracze przesuwają pionki po planszy w kształcie krzyża, odsyłają sobie nawzajem pionki do bazy i ścigają się do środka. Z czasem rodziny i gracze na całym świecie wymyślali własne zasady, także skróty przez środek.",
     arrowludo_history_modern_title: "Chińczyk ze strzałkami w PaperGames",
-    arrowludo_history_modern_p1: "Chińczyk ze strzałkami to wersja PaperGames starej rodzinnej zasady: pola strzałek przy środku przenoszą pionek przez planszę, raz do przodu, a raz do tyłu. Rysunek planszy i teksty są nasze. Zwykły Chińczyk pozostaje osobną grą."
+    arrowludo_history_modern_p1: "Chińczyk ze strzałkami to wersja PaperGames starej rodzinnej zasady: pola strzałek przy środku przenoszą pionek przez planszę, raz do przodu, a raz do tyłu. Rysunek planszy i teksty są nasze. Zwykły Chińczyk pozostaje osobną grą.",
+  arrowludo_sum_goal: "Doprowadź swoje cztery pionki do domu jako pierwszy.",
+  arrowludo_sum_step1: "Rzuć kostką i przesuń jeden pionek.",
+  arrowludo_sum_step2: "Pionek wychodzi tylko przy wyrzuceniu 6.",
+  arrowludo_sum_step3: "Stanij na przeciwniku: wraca on na start.",
+  arrowludo_pic_enter: "Z szóstką pionek wychodzi.",
+  arrowludo_pic_fly: "Stanij na polu ze strzałką i leć na pole przeciwne.",
+  arrowludo_sum_end: "Wygrywa ten, kto pierwszy sprowadzi wszystkie pionki do domu."
 });
 I18n.markTextLoaded("pl");

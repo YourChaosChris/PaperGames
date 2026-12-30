@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_durak_desc">The Russian card game with 36 cards: attack, beat with higher cards or trumps, throw in more of the same ranks - and don't be the last one holding cards. 2-4 players or vs. the computer.</p>
       <p data-i18n="durak_rules_intro">How PaperGames plays Durak, in the common form in which players may throw in extra cards.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="durak_sum_goal">Get rid of your cards. Whoever keeps cards last loses.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="durak_sum_step1">One attacks with a card.</li>
+          <li data-i18n="durak_sum_step2">Beat it with a higher card of the same suit, or with a trump.</li>
+          <li data-i18n="durak_sum_step3">If you cannot, you take all cards on the table.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="durak-higher"></div>
+          <figcaption data-i18n="durak_pic_higher">The jack of hearts beats the 8 of hearts.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="durak-trump"></div>
+          <figcaption data-i18n="durak_pic_trump">Diamonds are trump here: the 6 beats the ace of spades.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="durak_sum_end">The last player with cards is the durak and loses.</p>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="sudoku_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt data-i18n="durak_term_setup">Cards and trump</dt>
@@ -120,5 +142,8 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="card-faces.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/durak.js"></script>
 </body>
 </html>

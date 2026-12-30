@@ -25,6 +25,13 @@ Object.assign(STRINGS.de, {
     schwimmen_history_origins_p2: "Wer es zuerst in der heutigen Form gespielt hat, weiß niemand. Wie die meisten Volkskartenspiele verbreitete es sich durchs Spielen, nicht durchs Aufschreiben, und die Regeln wanderten mit kleinen örtlichen Unterschieden von Tisch zu Tisch.",
     schwimmen_history_names_title: "Schwimmen, Klopfen, Scat",
     schwimmen_history_names_p1: "Im deutschsprachigen Raum heißt das Spiel Schwimmen, Schnauz, Knack oder einfach 31, im englischsprachigen Raum Thirty-One oder Scat. Der Name Schwimmen kommt von der Person, die alle Leben verloren hat und in einer letzten Runde „schwimmt“.",
-    schwimmen_history_names_p2: "Die Leben wurden früher mit Münzen oder Streichhölzern vor jeder Person gezählt. PaperGames zeigt sie als gefüllte und leere Kreise, damit der Spielstand auch auf einem Schwarz-Weiß-Bildschirm klar bleibt."
+    schwimmen_history_names_p2: "Die Leben wurden früher mit Münzen oder Streichhölzern vor jeder Person gezählt. PaperGames zeigt sie als gefüllte und leere Kreise, damit der Spielstand auch auf einem Schwarz-Weiß-Bildschirm klar bleibt.",
+    schwimmen_sum_goal: "Sammle das Blatt mit den meisten Punkten, am besten 31.",
+    schwimmen_sum_step1: "Nur Karten einer Farbe zählen: Ass 11, Bube, Dame und König 10.",
+    schwimmen_sum_step2: "Wenn du dran bist, tauschst du eine Karte oder alle drei mit der Mitte.",
+    schwimmen_sum_step3: "Oder du schiebst, oder du klopfst: Dann ist jeder andere noch einmal dran.",
+    schwimmen_pic_score: "Dreimal Pik: 31 Punkte.",
+    schwimmen_pic_swap: "Oben die Mitte, dann deine Hand vorher und nachher: Du nimmst die 10.",
+    schwimmen_sum_end: "Das schwächste Blatt verliert ein Leben. Wer übrig bleibt, gewinnt.",
 });
 I18n.markTextLoaded("de");

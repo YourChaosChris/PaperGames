@@ -21,6 +21,14 @@ Object.assign(STRINGS.de, {
     mc_history_magic_title: "Das magische Quadrat",
     mc_history_magic_p1: "Das bekannteste Zahlenrätsel mit den Zahlen 1 bis 9 in einem 3 × 3-Gitter ist das magische Quadrat, in dem jede Zeile, Spalte und Diagonale 15 ergibt. In China heißt es Lo Shu (Luoshu) und ist mit einer Legende um eine Schildkröte verbunden. Wie alt es wirklich ist, bleibt unklar: Die Angaben in den Quellen liegen weit auseinander.",
     mc_history_today_title: "Rechnungen in Zeilen und Spalten",
-    mc_history_today_p1: "Das Rechengitter behält das 3 × 3-Gitter mit den Zahlen 1 bis 9, verlangt aber in jeder Zeile und Spalte eine andere Rechnung. Rätsel dieser Art stehen in Schulheften und Rätselsammlungen, teils mit Punkt vor Strich. Wo diese Form zuerst erschien, konnte PaperGames nicht herausfinden; der Name Rechengitter beschreibt einfach, was man sieht."
+    mc_history_today_p1: "Das Rechengitter behält das 3 × 3-Gitter mit den Zahlen 1 bis 9, verlangt aber in jeder Zeile und Spalte eine andere Rechnung. Rätsel dieser Art stehen in Schulheften und Rätselsammlungen, teils mit Punkt vor Strich. Wo diese Form zuerst erschien, konnte PaperGames nicht herausfinden; der Name Rechengitter beschreibt einfach, was man sieht.",
+    rechengitter_sum_goal: "Setz die Zahlen 1 bis 9 so ein, dass alle Ergebnisse stimmen.",
+    rechengitter_sum_step1: "Jede Zahl kommt genau einmal vor.",
+    rechengitter_sum_step2: "Rechne Zeilen von links nach rechts, Spalten von oben nach unten.",
+    rechengitter_sum_step3: "Tippe ein Kästchen an, dann eine Zahl.",
+    rechengitter_pic_row: "Schritt für Schritt: 3 + 4 ist 7, dann 7 × 2.",
+    rechengitter_pic_start: "Einige Zahlen sind vorgegeben.",
+    rechengitter_sum_end: "Gelöst, wenn jede Zeile und Spalte stimmt.",
+    rechengitter_pic_done: "Alle Ergebnisse stimmen.",
 });
 I18n.markTextLoaded("de");

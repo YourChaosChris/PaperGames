@@ -30,6 +30,13 @@ Object.assign(STRINGS.de, {
     foxandgeese_history_versions_title: "Mehr Gänse",
     foxandgeese_history_versions_p1: "Die älteste Form mit 13 Gänsen gibt dem Fuchs die besseren Chancen. Spätere Spieler nahmen mehr Gänse dazu – 15, 17 oder mehr – oder einen zweiten Fuchs, um das auszugleichen. Im 19. Jahrhundert war das Spiel ein Lieblingszeitvertreib von Königin Victoria.",
     foxandgeese_history_modern_title: "Auf PaperGames",
-    foxandgeese_history_modern_p1: "PaperGames spielt die Fassung mit 13 Gänsen auf dem Kreuz ohne Diagonalen. Du kannst gegen den Computer eine der beiden Seiten übernehmen oder zu zweit an einem Gerät spielen."
+    foxandgeese_history_modern_p1: "PaperGames spielt die Fassung mit 13 Gänsen auf dem Kreuz ohne Diagonalen. Du kannst gegen den Computer eine der beiden Seiten übernehmen oder zu zweit an einem Gerät spielen.",
+    foxandgeese_sum_goal: "Die Gänse sperren den Fuchs ein. Der Fuchs schlägt Gänse.",
+    foxandgeese_sum_step1: "Zieh eine Figur einen Schritt auf einer Linie.",
+    foxandgeese_sum_step2: "Gänse ziehen vorwärts oder seitwärts, nie zurück.",
+    foxandgeese_sum_step3: "Der Fuchs springt über eine Gans auf den freien Punkt dahinter.",
+    foxandgeese_pic_start: "Das Dreieck ist der Fuchs, die schwarzen Scheiben sind Gänse.",
+    foxandgeese_pic_jump: "Die Gans ist weg.",
+    foxandgeese_sum_end: "Die Gänse gewinnen, wenn der Fuchs nicht ziehen kann. Der Fuchs gewinnt, wenn nur 2 Gänse übrig sind.",
 });
 I18n.markTextLoaded("de");

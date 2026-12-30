@@ -21,6 +21,14 @@ Object.assign(STRINGS.pl, {
     mc_history_magic_title: "Kwadrat magiczny",
     mc_history_magic_p1: "Najbardziej znaną łamigłówką z liczbami od 1 do 9 w siatce 3 × 3 jest kwadrat magiczny, w którym każdy wiersz, kolumna i przekątna dają 15. W Chinach nazywa się Lo Shu (Luoshu) i wiąże się z legendą o żółwiu. Jak stary jest naprawdę, pozostaje niejasne: daty podawane w źródłach bardzo się różnią.",
     mc_history_today_title: "Działania w wierszach i kolumnach",
-    mc_history_today_p1: "Siatka działań zachowuje siatkę 3 × 3 z liczbami od 1 do 9, ale w każdym wierszu i kolumnie wymaga innego działania. Takie łamigłówki pojawiają się w zeszytach szkolnych i zbiorach zagadek, czasem ze zwykłą kolejnością działań. PaperGames nie zdołało ustalić, gdzie ta forma pojawiła się po raz pierwszy; nazwa po prostu opisuje to, co widać."
+    mc_history_today_p1: "Siatka działań zachowuje siatkę 3 × 3 z liczbami od 1 do 9, ale w każdym wierszu i kolumnie wymaga innego działania. Takie łamigłówki pojawiają się w zeszytach szkolnych i zbiorach zagadek, czasem ze zwykłą kolejnością działań. PaperGames nie zdołało ustalić, gdzie ta forma pojawiła się po raz pierwszy; nazwa po prostu opisuje to, co widać.",
+  rechengitter_sum_goal: "Wpisz liczby od 1 do 9 w siatkę, tak aby wszystkie wyniki były poprawne.",
+  rechengitter_sum_step1: "Każda liczba jest użyta raz.",
+  rechengitter_sum_step2: "Obliczaj wiersze od lewej do prawej, a kolumny od góry do dołu.",
+  rechengitter_sum_step3: "Stuknij w pole, a potem w cyfrę.",
+  rechengitter_pic_row: "Krok po kroku: 3 + 4 to 7, potem 7 × 2.",
+  rechengitter_pic_start: "Kilka liczb jest podanych.",
+  rechengitter_sum_end: "Rozwiązane, gdy każdy wiersz i kolumna są poprawne.",
+  rechengitter_pic_done: "Wszystkie wyniki się zgadzają."
 });
 I18n.markTextLoaded("pl");

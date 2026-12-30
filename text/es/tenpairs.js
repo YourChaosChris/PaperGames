@@ -27,6 +27,13 @@ Object.assign(STRINGS.es, {
     tp_history_origins_title: "De los cuadernos escolares",
     tp_history_origins_p1: "El origen de este pasatiempo no está documentado en las fuentes que PaperGames pudo consultar. Un artículo de 2011 en el sitio web ruso Habr lo recuerda de la escuela y la universidad: se jugaba en cuadernos cuadriculados, con nombres como «números», «cifras», «pipas» o «19»; no había un nombre oficial. Allí el juego empieza con los números del 1 al 19 (sin el 10) escritos seguidos, los mismos números que el inicio clásico de aquí, y cuando no queda ninguna pareja se copian al final los números que quedan.",
     tp_history_name_title: "El nombre",
-    tp_history_name_p1: "«Parejas de diez» dice simplemente de qué se trata. Varias aplicaciones usan la misma idea con nombres propios; PaperGames no los utiliza. Las parejas en diagonal y los límites de 5 copias y de 40 filas son reglas de PaperGames."
+    tp_history_name_p1: "«Parejas de diez» dice simplemente de qué se trata. Varias aplicaciones usan la misma idea con nombres propios; PaperGames no los utiliza. Las parejas en diagonal y los límites de 5 copias y de 40 filas son reglas de PaperGames.",
+  tenpairs_sum_goal: "Tacha todos los números.",
+  tenpairs_sum_step1: "Elige dos números iguales o dos que hagan 10.",
+  tenpairs_sum_step2: "Deben verse entre sí: lado a lado o con solo campos tachados entre.",
+  tenpairs_sum_step3: "¿Atascado? Copia los números restantes al final.",
+  tenpairs_pic_next: "3 y 7 hacen 10.",
+  tenpairs_pic_across: "2 y 8 se ven a través de un campo tachado.",
+  tenpairs_sum_end: "Ganas cuando todos los números están tachados."
 });
 I18n.markTextLoaded("es");

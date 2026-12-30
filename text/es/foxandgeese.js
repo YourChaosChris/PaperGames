@@ -30,6 +30,13 @@ Object.assign(STRINGS.es, {
     foxandgeese_history_versions_title: "Más ocas",
     foxandgeese_history_versions_p1: "La forma más antigua con 13 ocas da al zorro las mejores posibilidades. Más tarde se añadieron ocas – 15, 17 o más – o un segundo zorro para equilibrarlo. En el siglo XIX, el juego era uno de los pasatiempos favoritos de la reina Victoria.",
     foxandgeese_history_modern_title: "En PaperGames",
-    foxandgeese_history_modern_p1: "PaperGames juega la versión de 13 ocas en la cruz sin diagonales. Puedes tomar cualquiera de los dos bandos contra el ordenador o jugar a dos en un mismo dispositivo."
+    foxandgeese_history_modern_p1: "PaperGames juega la versión de 13 ocas en la cruz sin diagonales. Puedes tomar cualquiera de los dos bandos contra el ordenador o jugar a dos en un mismo dispositivo.",
+  foxandgeese_sum_goal: "Las ocas atrapan al zorro. El zorro come ocas.",
+  foxandgeese_sum_step1: "Mueve una ficha un paso a lo largo de una línea.",
+  foxandgeese_sum_step2: "Las ocas van hacia adelante o de lado, nunca hacia atrás.",
+  foxandgeese_sum_step3: "El zorro salta por encima de una oca al punto libre de detrás.",
+  foxandgeese_pic_start: "El triángulo es el zorro, los discos negros son ocas.",
+  foxandgeese_pic_jump: "La oca ya no está.",
+  foxandgeese_sum_end: "Las ocas ganan si el zorro no puede moverse. El zorro gana cuando quedan solo 2 ocas."
 });
 I18n.markTextLoaded("es");

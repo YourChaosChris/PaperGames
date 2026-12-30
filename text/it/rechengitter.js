@@ -21,6 +21,14 @@ Object.assign(STRINGS.it, {
     mc_history_magic_title: "Il quadrato magico",
     mc_history_magic_p1: "L'enigma numerico più noto con i numeri da 1 a 9 in una griglia 3 × 3 è il quadrato magico, in cui ogni riga, colonna e diagonale dà 15. In Cina si chiama Lo Shu (Luoshu) ed è legato a una leggenda su una tartaruga. Quanto sia antico davvero resta incerto: le date indicate dalle fonti sono molto distanti tra loro.",
     mc_history_today_title: "Calcoli in righe e colonne",
-    mc_history_today_p1: "La griglia dei calcoli mantiene la griglia 3 × 3 con i numeri da 1 a 9, ma chiede un calcolo diverso in ogni riga e colonna. Giochi di questo tipo compaiono nei quaderni di scuola e nelle raccolte di enigmi, a volte con le solite precedenze. PaperGames non è riuscito a scoprire dove sia apparsa per prima questa forma; il nome descrive semplicemente ciò che si vede."
+    mc_history_today_p1: "La griglia dei calcoli mantiene la griglia 3 × 3 con i numeri da 1 a 9, ma chiede un calcolo diverso in ogni riga e colonna. Giochi di questo tipo compaiono nei quaderni di scuola e nelle raccolte di enigmi, a volte con le solite precedenze. PaperGames non è riuscito a scoprire dove sia apparsa per prima questa forma; il nome descrive semplicemente ciò che si vede.",
+  rechengitter_sum_goal: "Metti i numeri da 1 a 9 nella griglia in modo che tutti i risultati siano giusti.",
+  rechengitter_sum_step1: "Ogni numero è usato una volta.",
+  rechengitter_sum_step2: "Calcola le righe da sinistra a destra e le colonne dall'alto in basso.",
+  rechengitter_sum_step3: "Tocca una casella, poi un numero.",
+  rechengitter_pic_row: "Un passo alla volta: 3 + 4 è 7, poi 7 × 2.",
+  rechengitter_pic_start: "Alcuni numeri sono dati.",
+  rechengitter_sum_end: "Risolto quando ogni riga e colonna è giusta.",
+  rechengitter_pic_done: "Tutti i risultati corrispondono."
 });
 I18n.markTextLoaded("it");

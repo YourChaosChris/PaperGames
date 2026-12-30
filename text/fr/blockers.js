@@ -30,5 +30,11 @@ Object.assign(STRINGS.fr, {
     bl_history_modern_p1: "Chez PaperGames, Chemin barré se joue sur un réseau de chemins de 49 cases avec l'arrivée en haut, avec six blocs et jusqu'à six joueurs. Un bloc touché n'est pas retiré mais reposé, si bien que le chemin vers l'arrivée change sans cesse. Les maisons entrent sur le plateau par des cases également éloignées de l'arrivée, et les pions se distinguent par la forme plutôt que par la couleur, pour que le jeu fonctionne sur l'encre électronique en noir et blanc.",
     bl_history_modern_p1_store: "Chez PaperGames, Chemin barré se joue sur un réseau de chemins de 49 cases avec l'arrivée en haut, avec six blocs et jusqu'à six joueurs. Un bloc touché n'est pas retiré mais reposé, si bien que le chemin vers l'arrivée change sans cesse. Les maisons entrent sur le plateau par des cases également éloignées de l'arrivée, et les pions se distinguent par la forme plutôt que par la couleur,.",
     bl_history_quick_p: "Le plateau rapide est un plateau plus petit, propre à PaperGames, conçu pour des parties plus courtes ; des cases de repos, où un pion ne peut pas être renvoyé, y remplacent la moitié basse protégée.",
+  blockers_sum_goal: "Amenez un pion à l'arrivée en haut.",
+  blockers_sum_step1: "Lance le dé et avance exactement d'autant.",
+  blockers_sum_step2: "Aucun pion ne peut passer un bloc.",
+  blockers_sum_step3: "Tombe exactement sur un bloc et tu peux le mettre sur une autre case.",
+  blockers_pic_land: "Un 3 atterrit exactement sur le bloc et le prend.",
+  blockers_sum_end: "Tu choisis avant la partie : un pion ou tous les pions à l'arrivée."
 });
 I18n.markTextLoaded("fr");

@@ -21,6 +21,13 @@ Object.assign(STRINGS.nl, {
     yut_history_origins_title: "Een Koreaans volksspel",
     yut_history_origins_p1: "Yut Nori (yunnori) is een traditioneel spel uit Korea. Families en buren spelen het samen, vooral tijdens het Maannieuwjaar (Seollal). De exacte oorsprong is onzeker; het wordt over het algemeen gerekend tot de oude volksspelen van Korea. De worpen hebben dierennamen in de Koreaanse traditie: do, gae, geol, yut en mo.",
     yut_history_modern_title: "Yut bij PaperGames",
-    yut_history_modern_p1: "PaperGames gebruikt zijn eigen bordtekening en eigen teksten. De regels volgen de gangbare versie van het spel: vier stokjes, vier stenen per speler, afkortingen bij de hoeken en een extra worp voor yut, mo en slaan."
+    yut_history_modern_p1: "PaperGames gebruikt zijn eigen bordtekening en eigen teksten. De regels volgen de gangbare versie van het spel: vier stokjes, vier stenen per speler, afkortingen bij de hoeken en een extra worp voor yut, mo en slaan.",
+  yut_sum_goal: "Breng als eerste je vier stukken het bord rond.",
+  yut_sum_step1: "Gooi vier stokjes en tel de platte zijden.",
+  yut_sum_step2: "Verplaats een stuk die stappen. Geen platte zijde telt 5.",
+  yut_sum_step3: "Met 4 of 5 gooi je opnieuw.",
+  yut_pic_throw: "Twee platte zijden (met een lijn): 2 stappen.",
+  yut_pic_stack: "Je stukken op hetzelfde veld bewegen samen.",
+  yut_sum_end: "Wie het eerst alle vier de stukken thuis heeft, wint."
 });
 I18n.markTextLoaded("nl");

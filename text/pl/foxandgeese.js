@@ -30,6 +30,13 @@ Object.assign(STRINGS.pl, {
     foxandgeese_history_versions_title: "Więcej gęsi",
     foxandgeese_history_versions_p1: "Najstarsza forma z 13 gęsiami daje lisowi lepsze szanse. Później gracze dodawali gęsi – 15, 17 lub więcej – albo drugiego lisa, by to wyrównać. W XIX wieku gra była ulubioną rozrywką królowej Wiktorii.",
     foxandgeese_history_modern_title: "W PaperGames",
-    foxandgeese_history_modern_p1: "PaperGames gra w wersję z 13 gęsiami na krzyżu bez ukosów. Możesz zagrać dowolną stroną przeciw komputerowi albo we dwoje na jednym urządzeniu."
+    foxandgeese_history_modern_p1: "PaperGames gra w wersję z 13 gęsiami na krzyżu bez ukosów. Możesz zagrać dowolną stroną przeciw komputerowi albo we dwoje na jednym urządzeniu.",
+  foxandgeese_sum_goal: "Gęsi osaczają lisa. Lis zjada gęsi.",
+  foxandgeese_sum_step1: "Przesuń jeden pionek o jedno pole wzdłuż linii.",
+  foxandgeese_sum_step2: "Gęsi idą do przodu lub w bok, nigdy do tyłu.",
+  foxandgeese_sum_step3: "Lis przeskakuje nad gęsią na wolne pole za nią.",
+  foxandgeese_pic_start: "Trójkąt to lis, czarne krążki to gęsi.",
+  foxandgeese_pic_jump: "Gęś zniknęła.",
+  foxandgeese_sum_end: "Gęsi wygrywają, jeśli lis nie może się ruszyć. Lis wygrywa, gdy zostaną tylko 2 gęsi."
 });
 I18n.markTextLoaded("pl");

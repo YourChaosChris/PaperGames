@@ -25,6 +25,13 @@ Object.assign(STRINGS.de, {
     durak_history_origins_p2: "Anders als die meisten Kartenspiele hat es keinen Sieger, nur einen Verlierer: „Durak“ heißt „Dummkopf“, und so heißt, wer als Letzter Karten hält – bis die nächste Partie beginnt.",
     durak_history_names_title: "Viele Arten zu spielen",
     durak_history_names_p1: "Die Form hier, in der man Karten nachwerfen darf, heißt Podkidnoi Durak. In einer anderen beliebten Form, Perewodnoi Durak, darf der Verteidiger den Angriff mit einer Karte gleichen Werts weitergeben – PaperGames bietet das als Einstellung an.",
-    durak_history_names_p2: "Dazu kommen unzählige Hausregeln, etwa wie viele Karten in der ersten Runde nachgeworfen werden dürfen. In Familien wird darüber gern gestritten, und das gehört zum Reiz des Spiels."
+    durak_history_names_p2: "Dazu kommen unzählige Hausregeln, etwa wie viele Karten in der ersten Runde nachgeworfen werden dürfen. In Familien wird darüber gern gestritten, und das gehört zum Reiz des Spiels.",
+    durak_sum_goal: "Werde deine Karten los. Wer zuletzt noch welche hat, verliert.",
+    durak_sum_step1: "Einer greift mit einer Karte an.",
+    durak_sum_step2: "Schlag sie mit einer höheren Karte derselben Farbe oder mit Trumpf.",
+    durak_sum_step3: "Kannst du nicht, nimmst du alle Karten vom Tisch.",
+    durak_pic_higher: "Der Herz-Bube schlägt die Herz-Acht.",
+    durak_pic_trump: "Hier ist Karo Trumpf: Die 6 schlägt das Pik-Ass.",
+    durak_sum_end: "Wer als Letzter Karten hält, ist der Durak und verliert.",
 });
 I18n.markTextLoaded("de");

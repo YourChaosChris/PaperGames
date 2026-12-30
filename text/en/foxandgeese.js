@@ -30,6 +30,13 @@ Object.assign(STRINGS.en, {
     foxandgeese_history_versions_title: "More Geese",
     foxandgeese_history_versions_p1: "The oldest form with 13 geese gives the fox the better chances. Later players added geese - 15, 17 or more - or a second fox to even it out. In the 19th century the game was a favourite pastime of Queen Victoria.",
     foxandgeese_history_modern_title: "On PaperGames",
-    foxandgeese_history_modern_p1: "PaperGames plays the 13-geese game on the cross without diagonals. You can take either side against the computer, or play with two people on one device."
+    foxandgeese_history_modern_p1: "PaperGames plays the 13-geese game on the cross without diagonals. You can take either side against the computer, or play with two people on one device.",
+    foxandgeese_sum_goal: "The geese trap the fox. The fox takes geese.",
+    foxandgeese_sum_step1: "Move one piece one step along a line.",
+    foxandgeese_sum_step2: "Geese go forward or sideways, never back.",
+    foxandgeese_sum_step3: "The fox jumps over a goose onto the free point behind it.",
+    foxandgeese_pic_start: "The triangle is the fox, the black discs are geese.",
+    foxandgeese_pic_jump: "The goose is gone.",
+    foxandgeese_sum_end: "Geese win if the fox cannot move. The fox wins when only 2 geese are left.",
 });
 I18n.markTextLoaded("en");

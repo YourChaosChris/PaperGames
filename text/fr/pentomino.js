@@ -27,6 +27,13 @@ Object.assign(STRINGS.fr, {
     pt_history_count_title: "Les solutions comptées",
     pt_history_count_p1: "Combien de façons y a-t-il de remplir 6 × 10 ? C. B. et Jenifer Haselgrove l'ont calculé par ordinateur en 1960 : 2339, sans compter les copies tournées ou retournées d'une solution entière. Pour 5 × 12, il y en a 1010, pour 4 × 15, 368, et pour 3 × 20, seulement 2.",
     pt_history_blocks_title: "Cases bloquées",
-    pt_history_blocks_p1: "Les puzzles où quelques cases d’un plateau sont bloquées et le reste est rempli de pièces faites de carrés remontent aux problèmes de pentominos du XXe siècle : en 1958, Dana Scott fit chercher par un ordinateur toutes les façons de remplir un plateau de 8 × 8 avec les douze pentominos autour d’un trou de 2 × 2 au centre. La variante proposée ici a son propre plateau de 7 × 7, son propre jeu de dix pièces et un numéro de puzzle qui décide quelles sont les neuf cases bloquées."
+    pt_history_blocks_p1: "Les puzzles où quelques cases d’un plateau sont bloquées et le reste est rempli de pièces faites de carrés remontent aux problèmes de pentominos du XXe siècle : en 1958, Dana Scott fit chercher par un ordinateur toutes les façons de remplir un plateau de 8 × 8 avec les douze pentominos autour d’un trou de 2 × 2 au centre. La variante proposée ici a son propre plateau de 7 × 7, son propre jeu de dix pièces et un numéro de puzzle qui décide quelles sont les neuf cases bloquées.",
+  pentomino_sum_goal: "Remplis la forme avec les pièces.",
+  pentomino_sum_step1: "Choisis une pièce sous le plateau.",
+  pentomino_sum_step2: "Tourne-la ou retourne-la jusqu'à ce qu'elle tienne.",
+  pentomino_sum_step3: "Touche le plateau pour la poser. Touche une pièce posée pour la reprendre.",
+  pentomino_pic_turn: "La même pièce, tournée.",
+  pentomino_sum_end: "Résolu quand rien n'est vide.",
+  pentomino_pic_full: "Cinq pièces remplissent le carré."
 });
 I18n.markTextLoaded("fr");

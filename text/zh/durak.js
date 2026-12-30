@@ -25,6 +25,13 @@ Object.assign(STRINGS.zh, {
     durak_history_origins_p2: "和大多数纸牌游戏不同，它没有赢家，只有输家：“杜拉克”意思是“傻瓜”，最后手里还有牌的玩家在下一局开始前都被这样称呼。",
     durak_history_names_title: "多种玩法",
     durak_history_names_p1: "这里可以追加牌的玩法叫“追加杜拉克”（podkidnoy durak）。另一种流行玩法“转移杜拉克”（perevodnoy durak）中，防守方可以用同点数的牌转移进攻——PaperGames 将其作为选项提供。",
-    durak_history_names_p2: "此外还有数不清的家规，例如第一轮最多可以追加几张牌。家人之间常为此争论，这也是游戏魅力的一部分。"
+    durak_history_names_p2: "此外还有数不清的家规，例如第一轮最多可以追加几张牌。家人之间常为此争论，这也是游戏魅力的一部分。",
+  durak_sum_goal: "甩掉你的牌。最后剩牌的人输。",
+  durak_sum_step1: "用一张牌进攻。",
+  durak_sum_step2: "用同花色更大的牌或王牌击败它。",
+  durak_sum_step3: "如果你做不到，你就收下桌上所有牌。",
+  durak_pic_higher: "红桃 J 击败红桃 8。",
+  durak_pic_trump: "这里方块是王牌：6 击败黑桃 A。",
+  durak_sum_end: "最后手里有牌的人是傻瓜（Durak）并输掉游戏。"
 });
 I18n.markTextLoaded("zh");

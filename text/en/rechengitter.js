@@ -21,6 +21,14 @@ Object.assign(STRINGS.en, {
     mc_history_magic_title: "The magic square",
     mc_history_magic_p1: "The best-known number puzzle with the numbers 1 to 9 in a 3 × 3 grid is the magic square, in which every row, column and diagonal adds up to 15. In China it is known as the Lo Shu (Luoshu) and is tied to a legend about a turtle. How old it really is remains unclear: the dates given in the sources lie far apart.",
     mc_history_today_title: "Calculations in rows and columns",
-    mc_history_today_p1: "Calculation Grid keeps the 3 × 3 grid with the numbers 1 to 9, but asks for a different calculation in every row and column. Puzzles of this kind appear in school workbooks and puzzle collections, partly with the usual order of operations. Where this form first appeared, PaperGames could not find out; the name Calculation Grid is a plain description."
+    mc_history_today_p1: "Calculation Grid keeps the 3 × 3 grid with the numbers 1 to 9, but asks for a different calculation in every row and column. Puzzles of this kind appear in school workbooks and puzzle collections, partly with the usual order of operations. Where this form first appeared, PaperGames could not find out; the name Calculation Grid is a plain description.",
+    rechengitter_sum_goal: "Put the numbers 1 to 9 in the grid so that all results are right.",
+    rechengitter_sum_step1: "Each number is used once.",
+    rechengitter_sum_step2: "Calculate rows from left to right and columns from top to bottom.",
+    rechengitter_sum_step3: "Tap a box, then a number.",
+    rechengitter_pic_row: "One step after the other: 3 + 4 is 7, then 7 × 2.",
+    rechengitter_pic_start: "A few numbers are given.",
+    rechengitter_sum_end: "Solved when every row and column is right.",
+    rechengitter_pic_done: "All results match.",
 });
 I18n.markTextLoaded("en");

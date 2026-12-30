@@ -30,6 +30,13 @@ Object.assign(STRINGS.it, {
     bj_history_us_p1: "Negli Stati Uniti una forma americana del ventuno divenne un gioco a sé e prese il nome di blackjack verso il 1899. La storia, spesso raccontata, di un premio per un asso con un fante nero è un mito secondo lo storico Thierry Depaulis. Tradizionalmente un blackjack paga 3 a 2 e, a parità di punti, la puntata viene restituita.",
     bj_history_modern_title: "Il Blackjack su PaperGames",
     bj_history_modern_p1: "PaperGames gioca solo con le fiches: sono semplicemente punti del gioco e non si possono scambiare con nulla. Il banco segue sempre la stessa regola fissa, le carte vengono mescolate a ogni turno e i tuoi punti sono sempre visibili; le carte si distinguono per simboli pieni e vuoti, perché il gioco funzioni sull'inchiostro elettronico in bianco e nero.",
-    bj_history_modern_p1_store: "PaperGames gioca solo con le fiches: sono semplicemente punti del gioco e non si possono scambiare con nulla. Il banco segue sempre la stessa regola fissa, le carte vengono mescolate a ogni turno e i tuoi punti sono sempre visibili; le carte si distinguono per simboli pieni e vuoti,."
+    bj_history_modern_p1_store: "PaperGames gioca solo con le fiches: sono semplicemente punti del gioco e non si possono scambiare con nulla. Il banco segue sempre la stessa regola fissa, le carte vengono mescolate a ogni turno e i tuoi punti sono sempre visibili; le carte si distinguono per simboli pieni e vuoti,.",
+  blackjack_sum_goal: "Avvicinati a 21 più del banco, ma senza superarlo.",
+  blackjack_sum_step1: "Scegli la puntata. Ricevi due carte.",
+  blackjack_sum_step2: "Prendi altre carte o stai.",
+  blackjack_sum_step3: "Il banco pesca fino a 16 e sta da 17.",
+  blackjack_pic_hand: "Contabilità Blackjack: re 10 e 9 fanno 19.",
+  blackjack_sum_end: "Superare 21 perde all'istante. Altrimenti, la somma più alta vince.",
+  blackjack_pic_best: "Asso e una carta a dieci: la migliore mano."
 });
 I18n.markTextLoaded("it");

@@ -25,6 +25,13 @@ Object.assign(STRINGS.it, {
     schwimmen_history_origins_p2: "Nessuno sa chi l'abbia giocato per primo nella forma attuale. Come la maggior parte dei giochi di carte popolari si è diffuso giocando, non per iscritto, e le sue regole sono passate da un tavolo all'altro con piccole differenze locali.",
     schwimmen_history_names_title: "Nuotare, bussare, Scat",
     schwimmen_history_names_p1: "Nei paesi di lingua tedesca il gioco si chiama Schwimmen, Schnauz, Knack o semplicemente 31; nei paesi di lingua inglese Thirty-One o Scat. Il nome tedesco (\"nuotare\") viene dal giocatore che ha perso tutte le vite e \"nuota\" in un ultimo turno.",
-    schwimmen_history_names_p2: "Tradizionalmente le vite si contavano con monete o fiammiferi davanti a ogni giocatore. PaperGames le mostra come cerchi pieni e vuoti, così lo stato della partita resta chiaro su uno schermo in bianco e nero."
+    schwimmen_history_names_p2: "Tradizionalmente le vite si contavano con monete o fiammiferi davanti a ogni giocatore. PaperGames le mostra come cerchi pieni e vuoti, così lo stato della partita resta chiaro su uno schermo in bianco e nero.",
+  schwimmen_sum_goal: "Raccogli la mano con più punti, massimo 31.",
+  schwimmen_sum_step1: "Contano solo le carte di un seme: asso 11, fante, donna e re 10.",
+  schwimmen_sum_step2: "Al tuo turno scambia una carta o tutte e tre con il centro.",
+  schwimmen_sum_step3: "Oppure passi o bussi: allora tutti gli altri hanno ancora un turno.",
+  schwimmen_pic_score: "Tre picche: 31 punti.",
+  schwimmen_pic_swap: "In alto: il centro. Poi la tua mano prima e dopo aver preso il 10.",
+  schwimmen_sum_end: "La mano più bassa perde una vita. L'ultimo rimasto vince."
 });
 I18n.markTextLoaded("it");
