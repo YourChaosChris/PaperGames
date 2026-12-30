@@ -41,5 +41,12 @@ Object.assign(STRINGS.es, {
     ludo_history_legacy_p1: "El Ludo tiene parientes cercanos en todo el mundo. En Estados Unidos, el Parchís americano (Parcheesi) - registrado como marca ya en 1874, más de veinte años antes que el propio Ludo - ofreció su propia versión americanizada del Pachisi, con sus propias reglas de tablero y captura. El juego de mesa inglés Sorry!, publicado por primera vez en la década de 1930, tomó la idea central de carrera y captura del Ludo y le añadió movimientos sacados de cartas y casillas especiales adicionales.",
     ludo_history_legacy_p2: "Hoy el Ludo se juega desde el patio del colegio hasta la tienda de aplicaciones del móvil; su tablero en cruz y sus cuatro esquinas de colores siguen siendo reconocibles al instante más de un siglo después de aquella primera patente inglesa, y siglos después de las fichas vivientes del legendario juego de la corte de Akbar.",
     ludo_history_six_p: "Además del tablero clásico para cuatro, también hay tableros de seis brazos para hasta seis jugadores; cada color extra recibe su brazo, su casa y su columna de llegada. PaperGames ofrece un tablero así como opción, con las mismas reglas.",
+  ludo_sum_goal: "Lleva las cuatro fichas a la meta primero.",
+  ludo_sum_step1: "Lanza el dado.",
+  ludo_sum_step2: "Con un 6, una ficha puede salir de la salida.",
+  ludo_sum_step3: "Mueve una ficha según el número.",
+  ludo_pic_out: "Un 6: la ficha sale de la salida.",
+  ludo_pic_move: "Un 3: tres pasos hacia adelante.",
+  ludo_sum_end: "El primero con las cuatro fichas en la meta gana."
 });
 I18n.markTextLoaded("es");

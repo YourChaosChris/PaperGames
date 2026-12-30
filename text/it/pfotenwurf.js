@@ -21,6 +21,12 @@ Object.assign(STRINGS.it, {
     pfotenwurf_history_family_title: "Una famiglia di giochi di dadi",
     pfotenwurf_history_family_p1: "Il Lancio di zampe fa parte di una famiglia di giochi di dadi in cui si possono tirare cinque dadi fino a tre volte per turno e segnare il risultato in una di diverse caselle. Il più antico gioco di questo tipo documentato per iscritto è Yacht, descritto in un libro di giochi del 1938. Giochi simili sono il Poker Dice inglese, la Generala dell’America Latina e lo Yatzy, giocato soprattutto nei paesi nordici.",
     pfotenwurf_history_modern_title: "Questa versione",
-    pfotenwurf_history_modern_p1: "Il Lancio di zampe è stato creato per PaperGames, con regole proprie: animali al posto dei numeri, una zampa come jolly, undici caselle con immagini e niente da calcolare. I disegni degli animali sono gli stessi di Dadi dello zoo."
+    pfotenwurf_history_modern_p1: "Il Lancio di zampe è stato creato per PaperGames, con regole proprie: animali al posto dei numeri, una zampa come jolly, undici caselle con immagini e niente da calcolare. I disegni degli animali sono gli stessi di Dadi dello zoo.",
+  pfotenwurf_sum_goal: "Ottieni più punti possibili con i dadi degli animali.",
+  pfotenwurf_sum_step1: "Tira fino a tre volte.",
+  pfotenwurf_sum_step2: "Tieni i dadi che preferisci.",
+  pfotenwurf_sum_step3: "Quindi riempi un campo libero.",
+  pfotenwurf_pic_keep: "Due gatti e una zampa: tre gatti.",
+  pfotenwurf_sum_end: "Dopo tutti gli undici campi, vince chi ha più punti."
 });
 I18n.markTextLoaded("it");

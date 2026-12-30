@@ -21,6 +21,12 @@ Object.assign(STRINGS.ja, {
     pfotenwurf_history_family_title: "サイコロゲームのなかま",
     pfotenwurf_history_family_p1: "あしあとダイスは、5つのサイコロを1回の番に3回までふり、結果をいくつかのマスの1つに書くサイコロゲームのなかまです。この種類で記録に残るいちばん古いゲームは Yacht で、1938年のゲームの本に書かれています。なかまには、イギリスのポーカーダイス、ラテンアメリカのヘネラーラ、そしておもに北欧で遊ばれる Yatzy があります。",
     pfotenwurf_history_modern_title: "このゲーム",
-    pfotenwurf_history_modern_p1: "あしあとダイスは PaperGames のために作られた、自分たちのルールのゲームです。数字のかわりにどうぶつ、ジョーカーの足あと、絵のついた11のマスがあり、計算はいりません。どうぶつの絵は「どうぶつえんダイス」とおなじです。"
+    pfotenwurf_history_modern_p1: "あしあとダイスは PaperGames のために作られた、自分たちのルールのゲームです。数字のかわりにどうぶつ、ジョーカーの足あと、絵のついた11のマスがあり、計算はいりません。どうぶつの絵は「どうぶつえんダイス」とおなじです。",
+  pfotenwurf_sum_goal: "動物サイコロで最も多くのポイントを獲得しましょう。",
+  pfotenwurf_sum_step1: "最大3回まで振ることができます。",
+  pfotenwurf_sum_step2: "気に入ったサイコロを残します。",
+  pfotenwurf_sum_step3: "その後、空いているマスを1つ埋めます。",
+  pfotenwurf_pic_keep: "猫2匹と足跡：猫3匹。",
+  pfotenwurf_sum_end: "11個のマスがすべて埋まったら、最もポイントが多い人が勝ちです。"
 });
 I18n.markTextLoaded("ja");

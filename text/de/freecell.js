@@ -23,6 +23,13 @@ Object.assign(STRINGS.de, {
     freecell_history_spread_p2: "Microsofts Version wurde mit einem festen Satz von 32.000 nummerierten Runden ausgeliefert statt jedes Mal frisch zufällig zu mischen, sodass Spieler sich austauschen und eine bestimmte Runde erneut spielen konnten – eine Konvention, der diese PaperGames-Version nicht folgt, sondern stattdessen jedes Mal eine wirklich frische Mischung erzeugt.",
     freecell_history_modern_title: "Die Runde, die (fast) immer gewinnt",
     freecell_history_modern_p1: "Weil von Anfang an jede Karte sichtbar ist, eignet sich die Vier-Felder-Patience ungewöhnlich gut für Computeranalysen: Von Microsofts ursprünglichen 32.000 nummerierten Runden fanden erschöpfende Löser-Suchen, dass alle bis auf eine einzige – Runde Nummer 11.982 – lösbar sind, eine Trivia-Tatsache, die Fans des Spiels Jahrzehnte später noch zitieren.",
-    freecell_history_modern_p2: "Spätere Forschung trieb die Analyse weiter voran und bestätigte, dass unter der ersten Million nummerierter Runden nur eine Handvoll unlösbar ist – weshalb eine einfache Zufallsmischung, wie sie diese Version verwendet, ein so sicherer Griff ist: Die Chance, eine dieser seltenen Ausnahmen zu erwischen, ist verschwindend gering."
+    freecell_history_modern_p2: "Spätere Forschung trieb die Analyse weiter voran und bestätigte, dass unter der ersten Million nummerierter Runden nur eine Handvoll unlösbar ist – weshalb eine einfache Zufallsmischung, wie sie diese Version verwendet, ein so sicherer Griff ist: Die Chance, eine dieser seltenen Ausnahmen zu erwischen, ist verschwindend gering.",
+    freecell_sum_goal: "Bring alle Karten auf die vier Ablagen.",
+    freecell_sum_step1: "Leg in einer Spalte eine Karte auf eine, die um eins höher und von der anderen Farbe ist.",
+    freecell_sum_step2: "In jede Freizelle passt eine Karte.",
+    freecell_sum_step3: "Die Ablagen steigen vom Ass an, je eine Farbe.",
+    freecell_pic_stack: "Die rote 8 kommt auf die schwarze 9.",
+    freecell_pic_base: "Ass, dann Kreuz-2.",
+    freecell_sum_end: "Gelöst, wenn alle vier Ablagen voll sind.",
 });
 I18n.markTextLoaded("de");

@@ -41,5 +41,12 @@ Object.assign(STRINGS.pl, {
     ludo_history_legacy_p1: "Ludo ma bliskich krewnych na całym świecie. W Stanach Zjednoczonych Parcheesi - zastrzeżone jako znak towarowy już w 1874 roku, ponad dwadzieścia lat przed samym Ludo - zaproponowało własną, zamerykanizowaną wersję Pachisi, z własnymi zasadami planszy i bicia. Angielska gra planszowa Sorry!, wydana po raz pierwszy w latach 30. XX wieku, przejęła podstawową ideę wyścigu i bicia z Ludo, dokładając ruchy losowane z kart i dodatkowe pola specjalne.",
     ludo_history_legacy_p2: "Dziś w Ludo gra się od szkolnego podwórka po sklep z aplikacjami; jego krzyżowa plansza i cztery kolorowe rogi wciąż są natychmiast rozpoznawalne ponad sto lat po tamtym pierwszym angielskim patencie - i stulecia po żywych pionkach z legendarnej dworskiej gry Akbara.",
     ludo_history_six_p: "Oprócz klasycznej planszy dla czterech osób są też plansze z sześcioma ramionami dla maksymalnie sześciu graczy; każdy dodatkowy kolor ma własne ramię, domek i kolumnę mety. PaperGames oferuje taką planszę do wyboru, z tymi samymi zasadami.",
+  ludo_sum_goal: "Doprowadź wszystkie cztery pionki do celu jako pierwszy.",
+  ludo_sum_step1: "Rzuć kością.",
+  ludo_sum_step2: "Wyrzucenie 6 pozwala pionkowi opuścić start.",
+  ludo_sum_step3: "Przesuń jeden pionek o wyrzuconą liczbę oczek.",
+  ludo_pic_out: "6: pionek opuszcza start.",
+  ludo_pic_move: "3: trzy kroki do przodu.",
+  ludo_sum_end: "Wygrywa ten, kto jako pierwszy wprowadzi wszystkie cztery pionki do celu."
 });
 I18n.markTextLoaded("pl");

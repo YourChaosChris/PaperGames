@@ -26,6 +26,13 @@ Object.assign(STRINGS.pl, {
     minesweeper_history_spread_p2: "Gwarantowane bezpieczne pierwsze kliknięcie, dziś uznawane za podstawową część zasad, samo było udoskonaleniem: oryginalna wersja z 1992 roku mogła czasem zabić gracza już na pierwszym kliknięciu - frustrację, którą późniejsze wersje wyeliminowały, odkładając rozmieszczenie min do momentu po tym pierwszym odsłonięciu - dokładnie takie podejście stosuje się tutaj.",
     minesweeper_history_modern_title: "Naprawdę trudna łamigłówka",
     minesweeper_history_modern_p1: "Poza nostalgią, Saper okazuje się poważny również matematycznie: w 2000 roku Richard Kaye udowodnił, że ustalenie, czy dana częściowo odsłonięta plansza Sapera ma rozwiązanie zgodne z jej wskazówkami, jest problemem NP-zupełnym, co stawia go w tej samej klasie złożoności obliczeniowej co notorycznie trudne problemy, takie jak problem komiwojażera.",
-    minesweeper_history_modern_p2: "Ten wynik oznacza, że nie istnieje żaden znany skrótowy algorytm, który zawsze szybko rozwiąże dowolną pozycję w Saperze - w najtrudniejszych przypadkach gracz (albo komputer) może zostać zredukowany do prawdziwego zgadywania w stosunku 50/50, bez możliwości wydedukowania bezpiecznego pola samą logiką, co jest dokładnie tym momentem, którego każdy doświadczony gracz nauczył się obawiać."
+    minesweeper_history_modern_p2: "Ten wynik oznacza, że nie istnieje żaden znany skrótowy algorytm, który zawsze szybko rozwiąże dowolną pozycję w Saperze - w najtrudniejszych przypadkach gracz (albo komputer) może zostać zredukowany do prawdziwego zgadywania w stosunku 50/50, bez możliwości wydedukowania bezpiecznego pola samą logiką, co jest dokładnie tym momentem, którego każdy doświadczony gracz nauczył się obawiać.",
+  minesweeper_sum_goal: "Odkryj każde pole bez miny.",
+  minesweeper_sum_step1: "Dotknij pola. Pierwsze jest zawsze bezpieczne.",
+  minesweeper_sum_step2: "Liczba wskazuje miny wokół niej.",
+  minesweeper_sum_step3: "Oznacz minę flagą.",
+  minesweeper_pic_numbers: "Każda jedynka styka się z jedną miną.",
+  minesweeper_sum_end: "Odkryto minę: przegrana. Odkryto wszystkie bezpieczne pola: wygrana.",
+  minesweeper_pic_flag: "Flaga oznacza minę."
 });
 I18n.markTextLoaded("pl");

@@ -19,6 +19,12 @@ Object.assign(STRINGS.pl, {
     sb_history_test_title: "Test uwagi",
     sb_history_test_p1: "W XX wieku psychologowie używali stron z literami i znakami do badania uwagi: trzeba skreślić każdy znak jednego rodzaju wśród wielu podobnych. Lustrzane litery, takie jak b i d, są trudne dla wielu dzieci uczących się czytać, więc to dobre, łagodne ćwiczenie.",
     sb_history_here_title: "Ta wersja",
-    sb_history_here_p1: "Wszystkie znaki to proste, własne kształty: koła, kwadraty, buzie z kilku kresek, litery i cyfry. Program tworzy każdą stronę z ustalonej liczby, więc każda runda jest zawsze taka sama."
+    sb_history_here_p1: "Wszystkie znaki to proste, własne kształty: koła, kwadraty, buzie z kilku kresek, litery i cyfry. Program tworzy każdą stronę z ustalonej liczby, więc każda runda jest zawsze taka sama.",
+  suchbild_sum_goal: "Znajdź znaki, które różnią się od pozostałych.",
+  suchbild_sum_step1: "Przejrzyj stronę.",
+  suchbild_sum_step2: "Dotknij znaku, który się różni.",
+  suchbild_sum_step3: "Otrzymuje on grube obramowanie.",
+  suchbild_pic_find: "Jeden pies wśród kotów.",
+  suchbild_sum_end: "Runda kończy się, gdy wszystkie zostaną znalezione. Brak limitu czasu."
 });
 I18n.markTextLoaded("pl");

@@ -23,6 +23,13 @@ Object.assign(STRINGS.fr, {
     freecell_history_spread_p2: "La version de Microsoft était livrée avec un ensemble fixe de 32 000 donnes numérotées plutôt qu'un mélange véritablement aléatoire à chaque fois, ce qui permettait aux joueurs de comparer leurs notes et de rejouer une donne précise - une convention que cette version d'PaperGames ne suit pas, générant au contraire un mélange réellement nouveau à chaque fois.",
     freecell_history_modern_title: "La donne qui gagne (presque) toujours",
     freecell_history_modern_p1: "Comme chaque carte est visible dès le début, le jeu Patience aux quatre cases se prête particulièrement bien à l'analyse informatique : sur les 32 000 donnes numérotées originales de Microsoft, des recherches exhaustives de solveurs ont montré que toutes sauf une - la donne numéro 11 982 - sont solubles, une anecdote que les passionnés du jeu évoquent encore des décennies plus tard.",
-    freecell_history_modern_p2: "Des recherches ultérieures ont poussé l'analyse plus loin, confirmant que seule une poignée de donnes parmi le premier million de parties numérotées sont insolubles - ce qui explique pourquoi un simple mélange aléatoire, comme celui qu'utilise cette version, est un pari si sûr : les probabilités de tomber sur l'une de ces rares exceptions sont infimes."
+    freecell_history_modern_p2: "Des recherches ultérieures ont poussé l'analyse plus loin, confirmant que seule une poignée de donnes parmi le premier million de parties numérotées sont insolubles - ce qui explique pourquoi un simple mélange aléatoire, comme celui qu'utilise cette version, est un pari si sûr : les probabilités de tomber sur l'une de ces rares exceptions sont infimes.",
+  freecell_sum_goal: "Place toutes les cartes sur les quatre bases.",
+  freecell_sum_step1: "Dans une colonne, pose une carte sur une carte d'un rang de plus et d'une autre couleur.",
+  freecell_sum_step2: "Chaque cellule libre peut contenir une carte.",
+  freecell_sum_step3: "Les bases montent à partir de l'as, une par couleur.",
+  freecell_pic_stack: "Le 8 rouge va sur le 9 noir.",
+  freecell_pic_base: "As, puis 2 de trèfle.",
+  freecell_sum_end: "Résolu lorsque les quatre bases sont complètes."
 });
 I18n.markTextLoaded("fr");

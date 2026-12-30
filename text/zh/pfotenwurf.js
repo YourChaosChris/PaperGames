@@ -21,6 +21,12 @@ Object.assign(STRINGS.zh, {
     pfotenwurf_history_family_title: "一类骰子游戏",
     pfotenwurf_history_family_p1: "爪印骰子属于这样一类骰子游戏：每回合最多可以把五颗骰子掷三次，然后把结果记进几个格子中的一个。有文字记载的同类游戏中最早的是 Yacht，见于1938年的一本游戏书。相近的游戏还有英国的扑克骰（Poker Dice）、拉丁美洲的 Generala，以及主要在北欧流行的 Yatzy。",
     pfotenwurf_history_modern_title: "这个版本",
-    pfotenwurf_history_modern_p1: "爪印骰子是为 PaperGames 制作的，规则也是自己定的：用动物代替数字，爪印当万能牌，十一个带图片的格子，不用计算。动物图画与“动物园掷骰”相同。"
+    pfotenwurf_history_modern_p1: "爪印骰子是为 PaperGames 制作的，规则也是自己定的：用动物代替数字，爪印当万能牌，十一个带图片的格子，不用计算。动物图画与“动物园掷骰”相同。",
+  pfotenwurf_sum_goal: "用动物骰子获得最多积分。",
+  pfotenwurf_sum_step1: "最多掷三次。",
+  pfotenwurf_sum_step2: "保留你喜欢的骰子。",
+  pfotenwurf_sum_step3: "然后填满一个空格。",
+  pfotenwurf_pic_keep: "两只猫和一个爪子：三只猫。",
+  pfotenwurf_sum_end: "所有十一个格子完成后，积分最高者获胜。"
 });
 I18n.markTextLoaded("zh");

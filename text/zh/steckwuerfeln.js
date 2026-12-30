@@ -25,6 +25,13 @@ Object.assign(STRINGS.zh, {
     sw_history_old_title: "小木制游戏",
     sw_history_old_p1: "带编号孔的板、散放的销钉和两个骰子：这类游戏被做成木制袖珍小游戏，作为适合儿童和成人的简单骰子游戏出售。好几家厂商以自己的名字出售类似的版本。规则非常简单，是在玩的过程中传下来的，所以细节各不相同——例如双六代表什么，或者大家是否共用一块板。",
     sw_history_version_title: "本版本",
-    sw_history_version_p1: "Steckwürfeln 遵循通行的规则：2 到 12 号孔，每次掷骰插一枚或两枚销，空着的孔就是分数。双六、回合数和共用板都可以选择。名称和插图都是我们自己的。"
+    sw_history_version_p1: "Steckwürfeln 遵循通行的规则：2 到 12 号孔，每次掷骰插一枚或两枚销，空着的孔就是分数。双六、回合数和共用板都可以选择。名称和插图都是我们自己的。",
+  steckwuerfeln_sum_goal: "填满孔洞，保持低积分。",
+  steckwuerfeln_sum_step1: "掷两个骰子。",
+  steckwuerfeln_sum_step2: "插入点数和的孔，或两个单骰子的孔。",
+  steckwuerfeln_sum_step3: "然后再次掷骰子。",
+  steckwuerfeln_pic_sum: "2和4：插入6。",
+  steckwuerfeln_pic_two: "或者插入2和4。",
+  steckwuerfeln_sum_end: "如果没有任何组合符合，未填的数字就是你的积分。积分最少者获胜。"
 });
 I18n.markTextLoaded("zh");

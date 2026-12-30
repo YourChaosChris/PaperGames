@@ -29,6 +29,13 @@ Object.assign(STRINGS.fr, {
     animalsudoku_history_small_title: "Petites grilles et images",
     animalsudoku_history_small_p1: "Après que le sudoku est devenu populaire dans le monde entier au milieu des années 2000, des versions plus petites de 4 x 4 et 6 x 6 cases et des versions avec des images au lieu de chiffres sont apparues, surtout pour les enfants : la règle est la même, mais il y a moins de choses à garder en tête à la fois.",
     animalsudoku_history_modern_title: "Comment PaperGames crée chaque grille",
-    animalsudoku_history_modern_p1: "Chaque grille vient du générateur propre à PaperGames. Il remplit une grille complète au hasard, puis retire les animaux un par un - mais seulement tant que la grille garde exactement une solution et peut encore se résoudre avec les deux étapes les plus simples : un seul animal convient à une case, ou un animal n'a plus qu'une case possible dans une ligne, une colonne ou un bloc."
+    animalsudoku_history_modern_p1: "Chaque grille vient du générateur propre à PaperGames. Il remplit une grille complète au hasard, puis retire les animaux un par un - mais seulement tant que la grille garde exactement une solution et peut encore se résoudre avec les deux étapes les plus simples : un seul animal convient à une case, ou un animal n'a plus qu'une case possible dans une ligne, une colonne ou un bloc.",
+  animalsudoku_sum_goal: "Chaque animal une seule fois par ligne, colonne et bloc.",
+  animalsudoku_sum_step1: "Choisis un animal.",
+  animalsudoku_sum_step2: "Touche une case vide.",
+  animalsudoku_sum_step3: "Les animaux avec un cadre épais restent.",
+  animalsudoku_pic_gap: "Une case est vide. Le chat manque.",
+  animalsudoku_sum_end: "Résolu lorsque chaque case est remplie correctement.",
+  animalsudoku_pic_done: "Résolu."
 });
 I18n.markTextLoaded("fr");

@@ -21,6 +21,12 @@ Object.assign(STRINGS.es, {
     pfotenwurf_history_family_title: "Una familia de juegos de dados",
     pfotenwurf_history_family_p1: "La Tirada de patas pertenece a una familia de juegos de dados en los que se pueden tirar cinco dados hasta tres veces por turno y anotar el resultado en una de varias casillas. El juego más antiguo de este tipo documentado por escrito es Yacht, descrito en un libro de juegos de 1938. Juegos parecidos son el Poker Dice inglés, la Generala latinoamericana y el Yatzy, que se juega sobre todo en los países nórdicos.",
     pfotenwurf_history_modern_title: "Esta versión",
-    pfotenwurf_history_modern_p1: "La Tirada de patas se hizo para PaperGames, con reglas propias: animales en lugar de números, una pata como comodín, once casillas con imágenes y nada que calcular. Los dibujos de animales son los mismos que en Dados del zoo."
+    pfotenwurf_history_modern_p1: "La Tirada de patas se hizo para PaperGames, con reglas propias: animales en lugar de números, una pata como comodín, once casillas con imágenes y nada que calcular. Los dibujos de animales son los mismos que en Dados del zoo.",
+  pfotenwurf_sum_goal: "Consigue el mayor número de puntos con los dados de animales.",
+  pfotenwurf_sum_step1: "Lanza hasta tres veces.",
+  pfotenwurf_sum_step2: "Quédate con los dados que te gusten.",
+  pfotenwurf_sum_step3: "Luego rellena un campo libre.",
+  pfotenwurf_pic_keep: "Dos gatos y una pata: tres gatos.",
+  pfotenwurf_sum_end: "Después de los once campos, gana la mayor cantidad de puntos."
 });
 I18n.markTextLoaded("es");

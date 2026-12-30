@@ -23,6 +23,13 @@ Object.assign(STRINGS.es, {
     kk_history_old_title: "Un juego de tabernas y barcos",
     kk_history_old_p1: "El «shut the box», como lo llaman en los países de habla inglesa, es un juego de dados tradicional: una fila de tapas numeradas, dos dados y un poco de cálculo mental. Suele asociarse con pescadores, marineros y tabernas, pero dónde y cuándo empezó exactamente no está documentado con fiabilidad. Todavía se venden cajas con 9 o 12 tapas, y las reglas varían un poco de casa en casa, por ejemplo en cuándo se permite tirar un solo dado.",
     kk_history_version_title: "Esta versión",
-    kk_history_version_p1: "Klappenkasten usa las reglas habituales: tapas 1 a 9 o 1 a 12, un solo dado cuando las altas están cerradas y las tapas abiertas como puntos. El nombre es una simple descripción alemana del juego; los dibujos se hicieron para PaperGames."
+    kk_history_version_p1: "Klappenkasten usa las reglas habituales: tapas 1 a 9 o 1 a 12, un solo dado cuando las altas están cerradas y las tapas abiertas como puntos. El nombre es una simple descripción alemana del juego; los dibujos se hicieron para PaperGames.",
+  klappenkasten_sum_goal: "Cierra las pestañas y mantén tus puntos bajos.",
+  klappenkasten_sum_step1: "Lanza dos dados.",
+  klappenkasten_sum_step2: "Cierra las pestañas que sumen lo que sale.",
+  klappenkasten_sum_step3: "Luego vuelve a lanzar.",
+  klappenkasten_pic_roll: "5 y 3 suman 8.",
+  klappenkasten_pic_close: "Puedes cerrar el 1 y el 7.",
+  klappenkasten_sum_end: "Si nada encaja, los números abiertos son tus puntos. Gana el menor número de puntos."
 });
 I18n.markTextLoaded("es");

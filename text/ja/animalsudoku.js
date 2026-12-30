@@ -29,6 +29,13 @@ Object.assign(STRINGS.ja, {
     animalsudoku_history_small_title: "小さな盤と絵",
     animalsudoku_history_small_p1: "2000年代半ばにナンプレが世界中で人気になると、4x4や6x6の小さな版や、数字のかわりに絵を使う版が、特に子ども向けに登場しました。ルールは同じですが、一度に覚えておくことが少なくてすみます。",
     animalsudoku_history_modern_title: "PaperGamesの問題の作り方",
-    animalsudoku_history_modern_p1: "ここの問題はすべてPaperGames独自の生成プログラムで作られます。盤全体をランダムに埋めてから動物を1つずつ取り除きますが、答えがただ1つのままで、しかも一番簡単な2つの手順――マスに入る動物が1つだけ、または行・列・ブロックの中で動物の入るマスが1つだけ――で解ける間だけです。"
+    animalsudoku_history_modern_p1: "ここの問題はすべてPaperGames独自の生成プログラムで作られます。盤全体をランダムに埋めてから動物を1つずつ取り除きますが、答えがただ1つのままで、しかも一番簡単な2つの手順――マスに入る動物が1つだけ、または行・列・ブロックの中で動物の入るマスが1つだけ――で解ける間だけです。",
+  animalsudoku_sum_goal: "行、列、ブロックごとに動物が1回ずつ入ります。",
+  animalsudoku_sum_step1: "動物を選んでください。",
+  animalsudoku_sum_step2: "空のマスをタップしてください。",
+  animalsudoku_sum_step3: "太い枠の動物は残ります。",
+  animalsudoku_pic_gap: "1つのマスが空いています。猫がいません。",
+  animalsudoku_sum_end: "すべてのマスが正しく埋まるとクリアです。",
+  animalsudoku_pic_done: "クリア。"
 });
 I18n.markTextLoaded("ja");

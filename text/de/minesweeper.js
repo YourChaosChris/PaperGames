@@ -26,6 +26,13 @@ Object.assign(STRINGS.de, {
     minesweeper_history_spread_p2: "Der garantiert sichere erste Klick, heute als fester Bestandteil der Regeln angesehen, war selbst eine spätere Verfeinerung: Die ursprüngliche Version von 1992 konnte einen gelegentlich schon beim allerersten Klick sterben lassen – ein Ärgernis, das spätere Versionen beseitigten, indem sie die Minenplatzierung erst nach diesem ersten Aufdecken vornahmen, genau wie hier.",
     minesweeper_history_modern_title: "Ein wirklich schwieriges Rätsel",
     minesweeper_history_modern_p1: "Jenseits der Nostalgie erweist sich Minesweeper als mathematisch ernst zu nehmen: 2000 bewies Richard Kaye, dass die Frage, ob ein gegebenes, teilweise aufgedecktes Minesweeper-Brett eine mit seinen Hinweisen konsistente Lösung besitzt, NP-vollständig ist – womit es in dieselbe Komplexitätsklasse fällt wie notorisch schwierige Probleme wie das Problem des Handlungsreisenden.",
-    minesweeper_history_modern_p2: "Dieses Ergebnis bedeutet, dass es keinen bekannten Abkürzungs-Algorithmus gibt, der jede beliebige Minesweeper-Stellung stets schnell löst – in den schwierigsten Fällen bleibt einem Spieler (oder einem Computer) nur ein echtes 50:50-Raten, ohne das sichere Feld allein durch Logik ableiten zu können – genau der Moment, den jeder erfahrene Spieler zu fürchten gelernt hat."
+    minesweeper_history_modern_p2: "Dieses Ergebnis bedeutet, dass es keinen bekannten Abkürzungs-Algorithmus gibt, der jede beliebige Minesweeper-Stellung stets schnell löst – in den schwierigsten Fällen bleibt einem Spieler (oder einem Computer) nur ein echtes 50:50-Raten, ohne das sichere Feld allein durch Logik ableiten zu können – genau der Moment, den jeder erfahrene Spieler zu fürchten gelernt hat.",
+    minesweeper_sum_goal: "Decke alle Felder ohne Mine auf.",
+    minesweeper_sum_step1: "Tippe ein Feld an. Das erste ist sicher.",
+    minesweeper_sum_step2: "Eine Zahl zählt die Minen ringsum.",
+    minesweeper_sum_step3: "Setz eine Flagge auf eine Mine.",
+    minesweeper_pic_numbers: "Jede 1 berührt die eine Mine.",
+    minesweeper_sum_end: "Mine aufgedeckt: verloren. Alle sicheren Felder offen: gewonnen.",
+    minesweeper_pic_flag: "Die Flagge markiert die Mine.",
 });
 I18n.markTextLoaded("de");

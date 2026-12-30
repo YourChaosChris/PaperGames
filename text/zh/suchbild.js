@@ -19,6 +19,12 @@ Object.assign(STRINGS.zh, {
     sb_history_test_title: "注意力测试",
     sb_history_test_p1: "20世纪，心理学家用字母和符号页面研究注意力：在许多相似符号中划掉某一类符号。对于许多正在学阅读的孩子，像b和d这样的镜像字母很难辨认，因此这是温和又有益的练习。",
     sb_history_here_title: "这个版本",
-    sb_history_here_p1: "这里的符号都是简单的原创图形：圆形、方形、几笔画成的脸、字母和数字。程序根据固定数字生成每页，所以每轮内容都一样。"
+    sb_history_here_p1: "这里的符号都是简单的原创图形：圆形、方形、几笔画成的脸、字母和数字。程序根据固定数字生成每页，所以每轮内容都一样。",
+  suchbild_sum_goal: "找出与众不同的符号。",
+  suchbild_sum_step1: "浏览页面。",
+  suchbild_sum_step2: "点击一个不同的符号。",
+  suchbild_sum_step3: "它会获得一个粗圆环。",
+  suchbild_pic_find: "猫群中的一只狗。",
+  suchbild_sum_end: "找到所有符号后回合结束。没有时间限制。"
 });
 I18n.markTextLoaded("zh");

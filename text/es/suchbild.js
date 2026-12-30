@@ -19,6 +19,12 @@ Object.assign(STRINGS.es, {
     sb_history_test_title: "Una prueba de atención",
     sb_history_test_p1: "En el siglo XX, los psicólogos usaban páginas de letras y signos para estudiar la atención: había que tachar todos los signos de un tipo entre muchos parecidos. Las letras reflejadas, como b y d, cuestan a muchos niños que aprenden a leer; por eso son un ejercicio amable.",
     sb_history_here_title: "Esta versión",
-    sb_history_here_p1: "Todos los signos son formas sencillas propias: círculos, cuadrados, caras hechas con pocas líneas, letras y cifras. El programa crea cada página a partir de un número fijo, así que cada ronda es siempre igual."
+    sb_history_here_p1: "Todos los signos son formas sencillas propias: círculos, cuadrados, caras hechas con pocas líneas, letras y cifras. El programa crea cada página a partir de un número fijo, así que cada ronda es siempre igual.",
+  suchbild_sum_goal: "Encuentra los signos que difieren de los demás.",
+  suchbild_sum_step1: "Observa la página.",
+  suchbild_sum_step2: "Toca un signo diferente.",
+  suchbild_sum_step3: "Le sale un anillo grueso.",
+  suchbild_pic_find: "Un perro entre los gatos.",
+  suchbild_sum_end: "La ronda termina cuando se encuentran todos. Sin límite de tiempo."
 });
 I18n.markTextLoaded("es");

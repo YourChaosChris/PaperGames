@@ -23,6 +23,13 @@ Object.assign(STRINGS.ja, {
     kk_history_old_title: "酒場と船の遊び",
     kk_history_old_p1: "英語圏で「シャット・ザ・ボックス」と呼ばれるこのゲームは、番号つきのふたが並ぶ箱、2つのサイコロ、少しの暗算でできる伝統的なサイコロゲームです。漁師や船乗り、酒場と結びつけて語られることが多いものの、いつどこで始まったのかは確かな記録がありません。9枚や12枚の箱は今も売られていて、サイコロを1つだけ振ってよい条件など、ルールは家ごとに少しずつ違います。",
     kk_history_version_title: "このバージョン",
-    kk_history_version_p1: "Klappenkastenは広く知られたルールを使っています。ふたは1〜9または1〜12、高い番号のふたが閉じたらサイコロは1つ、開いたふたが点数です。名前はドイツ語でゲームをそのまま表したもので、絵はPaperGames用に描きました。"
+    kk_history_version_p1: "Klappenkastenは広く知られたルールを使っています。ふたは1〜9または1〜12、高い番号のふたが閉じたらサイコロは1つ、開いたふたが点数です。名前はドイツ語でゲームをそのまま表したもので、絵はPaperGames用に描きました。",
+  klappenkasten_sum_goal: "フタを閉めてポイントを少なく抑えましょう。",
+  klappenkasten_sum_step1: "サイコロを2つ振ります。",
+  klappenkasten_sum_step2: "出た目の合計と同じ数のフタを閉じます。",
+  klappenkasten_sum_step3: "その後、もう一度振ります。",
+  klappenkasten_pic_roll: "5と3で8になります。",
+  klappenkasten_pic_close: "1と7を閉じることができます。",
+  klappenkasten_sum_end: "何も合わない場合、開いている数字があなたのポイントになります。ポイントが最も少ない人の勝ちです。"
 });
 I18n.markTextLoaded("ja");

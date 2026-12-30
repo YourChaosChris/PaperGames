@@ -26,6 +26,13 @@ Object.assign(STRINGS.nl, {
     minesweeper_history_spread_p2: "De gegarandeerd veilige eerste klik, nu beschouwd als een kernonderdeel van de regels, was zelf een latere verfijning: de originele versie uit 1992 kon je soms al bij de allereerste klik laten omkomen, een frustratie die latere versies wegwerkten door de mijnplaatsing pas na die eerste onthulling te laten plaatsvinden - dezelfde aanpak die hier wordt gebruikt.",
     minesweeper_history_modern_title: "Een Werkelijk Moeilijke Puzzel",
     minesweeper_history_modern_p1: "Los van de nostalgie blijkt Minesweeper wiskundig serieus te zijn: in 2000 bewees Richard Kaye dat bepalen of een gegeven, gedeeltelijk onthuld Minesweeper-bord een oplossing heeft die consistent is met zijn aanwijzingen, NP-volledig is, wat het in dezelfde complexiteitsklasse plaatst als notoir lastige problemen zoals het handelsreizigersprobleem.",
-    minesweeper_history_modern_p2: "Dat resultaat betekent dat er geen bekend kortere-weg-algoritme bestaat dat elke willekeurige Minesweeper-stelling altijd snel oplost - in de moeilijkste gevallen blijft een speler (of een computer) over met een echte 50/50-gok, zonder het veilige vakje puur uit logica te kunnen afleiden - precies het moment dat elke ervaren speler heeft leren vrezen."
+    minesweeper_history_modern_p2: "Dat resultaat betekent dat er geen bekend kortere-weg-algoritme bestaat dat elke willekeurige Minesweeper-stelling altijd snel oplost - in de moeilijkste gevallen blijft een speler (of een computer) over met een echte 50/50-gok, zonder het veilige vakje puur uit logica te kunnen afleiden - precies het moment dat elke ervaren speler heeft leren vrezen.",
+  minesweeper_sum_goal: "Open elk veld zonder mine.",
+  minesweeper_sum_step1: "Tik op een veld. De eerste is veilig.",
+  minesweeper_sum_step2: "Een getal telt het aantal mijnen eromheen.",
+  minesweeper_sum_step3: "Plaats een vlag op een mine.",
+  minesweeper_pic_numbers: "Elke 1 raakt de enige mine aan.",
+  minesweeper_sum_end: "Een mine geopend: verloren. Alle veilige velden geopend: gewonnen.",
+  minesweeper_pic_flag: "De vlag markeert de mine."
 });
 I18n.markTextLoaded("nl");

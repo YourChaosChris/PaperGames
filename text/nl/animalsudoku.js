@@ -29,6 +29,13 @@ Object.assign(STRINGS.nl, {
     animalsudoku_history_small_title: "Kleine borden en plaatjes",
     animalsudoku_history_small_p1: "Toen sudoku halverwege de jaren 2000 wereldwijd populair werd, kwamen er kleinere versies met 4 x 4 en 6 x 6 vakjes en versies met plaatjes in plaats van cijfers, vooral voor kinderen: de regel is dezelfde, maar je hoeft minder tegelijk te onthouden.",
     animalsudoku_history_modern_title: "Hoe PaperGames elke puzzel maakt",
-    animalsudoku_history_modern_p1: "Elke puzzel hier komt uit de eigen generator van PaperGames. Die vult willekeurig een volledig bord en haalt dan dier voor dier weg - maar alleen zolang de puzzel precies één oplossing houdt en nog met de twee eenvoudigste stappen op te lossen is: er past maar één dier in een vakje, of een dier heeft in een rij, kolom of blok nog maar één vakje over."
+    animalsudoku_history_modern_p1: "Elke puzzel hier komt uit de eigen generator van PaperGames. Die vult willekeurig een volledig bord en haalt dan dier voor dier weg - maar alleen zolang de puzzel precies één oplossing houdt en nog met de twee eenvoudigste stappen op te lossen is: er past maar één dier in een vakje, of een dier heeft in een rij, kolom of blok nog maar één vakje over.",
+  animalsudoku_sum_goal: "Elk dier één keer in elke rij, kolom en blok.",
+  animalsudoku_sum_step1: "Kies een dier.",
+  animalsudoku_sum_step2: "Tik op een leeg vakje.",
+  animalsudoku_sum_step3: "Dieren met een dikke rand blijven staan.",
+  animalsudoku_pic_gap: "Eén vakje is leeg. De kat ontbreekt.",
+  animalsudoku_sum_end: "Opgelost wanneer elk vakje correct is ingevuld.",
+  animalsudoku_pic_done: "Opgelost."
 });
 I18n.markTextLoaded("nl");

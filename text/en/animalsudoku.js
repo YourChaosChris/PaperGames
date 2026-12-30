@@ -29,6 +29,13 @@ Object.assign(STRINGS.en, {
     animalsudoku_history_small_title: "Small Grids and Pictures",
     animalsudoku_history_small_p1: "After Sudoku became popular around the world in the mid-2000s, smaller versions with 4 x 4 and 6 x 6 cells and versions with pictures instead of digits appeared, especially for children: the rule is the same, but there is less to keep in mind at once.",
     animalsudoku_history_modern_title: "How PaperGames Makes Each Puzzle",
-    animalsudoku_history_modern_p1: "Every puzzle here comes from PaperGames's own generator. It fills a complete board at random, then takes animals away one by one - but only while the puzzle keeps exactly one solution and can still be solved with the two simplest steps: only one animal fits a cell, or an animal has only one cell left in a row, column or box."
+    animalsudoku_history_modern_p1: "Every puzzle here comes from PaperGames's own generator. It fills a complete board at random, then takes animals away one by one - but only while the puzzle keeps exactly one solution and can still be solved with the two simplest steps: only one animal fits a cell, or an animal has only one cell left in a row, column or box.",
+    animalsudoku_sum_goal: "Every animal once in each row, column and block.",
+    animalsudoku_sum_step1: "Choose an animal.",
+    animalsudoku_sum_step2: "Tap an empty box.",
+    animalsudoku_sum_step3: "Animals with a thick frame stay.",
+    animalsudoku_pic_gap: "One box is empty. The cat is missing.",
+    animalsudoku_sum_end: "Solved when every box is filled correctly.",
+    animalsudoku_pic_done: "Solved.",
 });
 I18n.markTextLoaded("en");

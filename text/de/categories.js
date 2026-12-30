@@ -24,6 +24,12 @@ Object.assign(STRINGS.de, {
     categories_history_names_p2: "Die Regeln sind im Kern überall gleich: ein zufälliger Buchstabe, eine Liste von Kategorien, ein Wettlauf gegen die Uhr oder gegen die schnellste Person und Punkte für Antworten, auf die sonst niemand gekommen ist. Von Ort zu Ort unterscheiden sich vor allem die Kategorien und die Art, wie der Buchstabe bestimmt wird.",
     categories_history_origin_title: "Ein Ursprung, den niemand aufgeschrieben hat",
     categories_history_origin_p1: "Weil das Spiel außer Papier und Stift nichts braucht, hat es sich von Mensch zu Mensch verbreitet – in Schulen, Familien und auf langen Reisen – und nicht über einen Verlag. Es gibt keinen bekannten Erfinder und kein verlässlich belegtes Datum oder einen Ort der Entstehung; gegenteilige Behauptungen sind meist Anekdoten.",
-    categories_history_origin_p2: "Gut belegt ist, dass es in vielen Ländern seit Generationen ein verbreiteter Zeitvertreib ist und dass kommerzielle Versionen mit gedruckten Kategoriekarten und Würfeln für den Buchstaben erst viel später erschienen. PaperGames bleibt bei der traditionellen Form mit Papier und Stift und übernimmt nur die Aufgaben der Spielleitung: den Buchstaben ziehen, die Zeit stoppen und die Punkte zusammenzählen."
+    categories_history_origin_p2: "Gut belegt ist, dass es in vielen Ländern seit Generationen ein verbreiteter Zeitvertreib ist und dass kommerzielle Versionen mit gedruckten Kategoriekarten und Würfeln für den Buchstaben erst viel später erschienen. PaperGames bleibt bei der traditionellen Form mit Papier und Stift und übernimmt nur die Aufgaben der Spielleitung: den Buchstaben ziehen, die Zeit stoppen und die Punkte zusammenzählen.",
+    categories_sum_goal: "Finde Wörter mit dem gezogenen Buchstaben.",
+    categories_sum_step1: "Zieht einen Buchstaben.",
+    categories_sum_step2: "Alle schreiben zu jeder Kategorie ein Wort.",
+    categories_sum_step3: "Dann vergleicht ihr die Antworten.",
+    categories_pic_points: "Gleiches Wort: 5. Verschiedene: 10. Nur eine Antwort: 20.",
+    categories_sum_end: "Nach den Runden gewinnen die meisten Punkte.",
 });
 I18n.markTextLoaded("de");

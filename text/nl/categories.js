@@ -24,6 +24,12 @@ Object.assign(STRINGS.nl, {
     categories_history_names_p2: "De regels zijn in de kern overal hetzelfde: een willekeurige letter, een lijst categorieën, een race tegen de klok of tegen de snelste speler, en punten voor antwoorden waar niemand anders op kwam. Van plaats tot plaats verschillen vooral de categorieën en de manier waarop de letter wordt gekozen.",
     categories_history_origin_title: "Een oorsprong die niemand opschreef",
     categories_history_origin_p1: "Omdat het spel niets anders nodig heeft dan papier en een pen, werd het van persoon tot persoon doorgegeven – op school, in gezinnen en op lange reizen – en niet via een uitgever. Er is geen bekende uitvinder en geen betrouwbaar gedocumenteerde datum of plaats van ontstaan; beweringen van het tegendeel zijn meestal anekdotes.",
-    categories_history_origin_p2: "Wat wel vaststaat, is dat het in veel landen al generaties een gewoon tijdverdrijf is, en dat commerciële versies in een doos, met gedrukte categoriekaarten en dobbelstenen voor de letter, pas veel later verschenen. PaperGames houdt vast aan de traditionele vorm met pen en papier en neemt alleen de taken van de spelleider over: de letter trekken, de tijd bijhouden en de punten optellen."
+    categories_history_origin_p2: "Wat wel vaststaat, is dat het in veel landen al generaties een gewoon tijdverdrijf is, en dat commerciële versies in een doos, met gedrukte categoriekaarten en dobbelstenen voor de letter, pas veel later verschenen. PaperGames houdt vast aan de traditionele vorm met pen en papier en neemt alleen de taken van de spelleider over: de letter trekken, de tijd bijhouden en de punten optellen.",
+  categories_sum_goal: "Vind woorden die beginnen met de getrokken letter.",
+  categories_sum_step1: "Trek een letter.",
+  categories_sum_step2: "Iedereen schrijft één woord voor elke categorie.",
+  categories_sum_step3: "Vergelijk daarna de antwoorden.",
+  categories_pic_points: "Hetzelfde woord: 5. Verschillende woorden: 10. Slechts één antwoord: 20.",
+  categories_sum_end: "Na de rondes winnen de meeste punten."
 });
 I18n.markTextLoaded("nl");

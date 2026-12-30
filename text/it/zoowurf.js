@@ -27,6 +27,13 @@ Object.assign(STRINGS.it, {
     zoowurf_history_zoo_title: "Animali dello zoo",
     zoowurf_history_zoo_p1: "Leoni, elefanti, giraffe, scimmie e pinguini sono animali di cui i bambini imparano presto il nome, dai libri illustrati, dai giocattoli e dalle visite allo zoo. Sono così diversi tra loro che basta un piccolo disegno per distinguerli.",
     zoowurf_history_modern_title: "Questa versione",
-    zoowurf_history_modern_p1: "Dadi dello zoo è stato creato per PaperGames, con regole e disegni propri. Ogni giocatore raccoglie animali sulla propria carta, con un lancio per turno. Il computer sceglie la carta scoperta che gli dà più punti per turno."
+    zoowurf_history_modern_p1: "Dadi dello zoo è stato creato per PaperGames, con regole e disegni propri. Ogni giocatore raccoglie animali sulla propria carta, con un lancio per turno. Il computer sceglie la carta scoperta che gli dà più punti per turno.",
+  zoowurf_sum_goal: "Riempi le carte degli animali e raccogli punti.",
+  zoowurf_sum_step1: "Tira tanti dadi quanti ne richiede ancora la tua carta.",
+  zoowurf_sum_step2: "Gli animali corrispondenti vanno sulla carta.",
+  zoowurf_sum_step3: "Una zampa è un jolly: posizionala su qualsiasi animale mancante.",
+  zoowurf_pic_card: "Una carta con tre animali.",
+  zoowurf_pic_roll: "Mucca e zampa contano.",
+  zoowurf_sum_end: "Una carta piena assegna un punto per animale."
 });
 I18n.markTextLoaded("it");

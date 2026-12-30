@@ -25,6 +25,13 @@ Object.assign(STRINGS.es, {
     sw_history_old_title: "Un pequeño juego de madera",
     sw_history_old_p1: "Un tablero con agujeros numerados, clavijas sueltas y dos dados: juegos así se fabrican como pequeños juegos de bolsillo de madera y se venden como juegos de dados sencillos para niños y adultos. Varios fabricantes ofrecen una versión con su propio nombre. Las reglas son muy sencillas y se transmitieron jugando, por eso los detalles varían: por ejemplo, qué significa un doble seis o si todos usan el mismo tablero.",
     sw_history_version_title: "Esta versión",
-    sw_history_version_p1: "Steckwürfeln sigue las reglas habituales: agujeros 2 a 12, una o dos clavijas por tirada, los agujeros libres como puntos. El doble seis, el número de rondas y el tablero común son opciones. El nombre y los dibujos son propios."
+    sw_history_version_p1: "Steckwürfeln sigue las reglas habituales: agujeros 2 a 12, una o dos clavijas por tirada, los agujeros libres como puntos. El doble seis, el número de rondas y el tablero común son opciones. El nombre y los dibujos son propios.",
+  steckwuerfeln_sum_goal: "Rellena los agujeros y mantén tus puntos bajos.",
+  steckwuerfeln_sum_step1: "Lanza dos dados.",
+  steckwuerfeln_sum_step2: "Tapa el agujero de la suma, o los dos agujeros de los dados individuales.",
+  steckwuerfeln_sum_step3: "Luego vuelve a lanzar.",
+  steckwuerfeln_pic_sum: "2 y 4: tapa el 6.",
+  steckwuerfeln_pic_two: "O tapa el 2 y el 4.",
+  steckwuerfeln_sum_end: "Si nada encaja, los números libres son tus puntos. Gana el menor número de puntos."
 });
 I18n.markTextLoaded("es");

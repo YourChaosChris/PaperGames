@@ -27,6 +27,13 @@ Object.assign(STRINGS.nl, {
     zoowurf_history_zoo_title: "Dierentuindieren",
     zoowurf_history_zoo_p1: "Leeuwen, olifanten, giraffen, apen en pinguïns zijn dieren waarvan kinderen vroeg de namen leren, uit prentenboeken, van speelgoed en door bezoeken aan de dierentuin. Ze zien er zo verschillend uit dat een kleine tekening genoeg is om ze uit elkaar te houden.",
     zoowurf_history_modern_title: "Deze versie",
-    zoowurf_history_modern_p1: "Dierentuinworp is voor PaperGames gemaakt, met eigen regels en tekeningen. Iedereen verzamelt dieren op een eigen kaart en gooit één keer per beurt. De computer kiest de open kaart waarmee hij per beurt de meeste punten haalt."
+    zoowurf_history_modern_p1: "Dierentuinworp is voor PaperGames gemaakt, met eigen regels en tekeningen. Iedereen verzamelt dieren op een eigen kaart en gooit één keer per beurt. De computer kiest de open kaart waarmee hij per beurt de meeste punten haalt.",
+  zoowurf_sum_goal: "Vul dierkaarten en verzamel punten.",
+  zoowurf_sum_step1: "Gooi zoveel dobbelstenen als je kaart nog nodig heeft.",
+  zoowurf_sum_step2: "Bijpassende dieren gaan naar de kaart.",
+  zoowurf_sum_step3: "Een poot is een joker: plaats deze op elk ontbrekend dier.",
+  zoowurf_pic_card: "Een kaart met drie dieren.",
+  zoowurf_pic_roll: "Koe en poot tellen mee.",
+  zoowurf_sum_end: "Een volle kaart geeft één punt per dier."
 });
 I18n.markTextLoaded("nl");

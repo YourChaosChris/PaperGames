@@ -21,6 +21,12 @@ Object.assign(STRINGS.de, {
     pfotenwurf_history_family_title: "Eine Familie von Würfelspielen",
     pfotenwurf_history_family_p1: "Pfotenwurf gehört zu einer Familie von Würfelspielen, bei denen man fünf Würfel bis zu dreimal pro Zug werfen darf und das Ergebnis in eines von mehreren Feldern einträgt. Das älteste belegte Spiel dieser Art ist Yacht, beschrieben in einem Spielebuch von 1938. Verwandt sind das englische Poker Dice, das lateinamerikanische Generala und Yatzy, das vor allem in den nordischen Ländern gespielt wird.",
     pfotenwurf_history_modern_title: "Diese Fassung",
-    pfotenwurf_history_modern_p1: "Pfotenwurf wurde für PaperGames gemacht, mit eigenen Regeln: Tiere statt Zahlen, eine Pfote als Joker, elf Felder mit Bildern und nichts zu rechnen. Die Tierbilder sind dieselben wie bei Zoowurf."
+    pfotenwurf_history_modern_p1: "Pfotenwurf wurde für PaperGames gemacht, mit eigenen Regeln: Tiere statt Zahlen, eine Pfote als Joker, elf Felder mit Bildern und nichts zu rechnen. Die Tierbilder sind dieselben wie bei Zoowurf.",
+    pfotenwurf_sum_goal: "Sammle mit Tierwürfeln die meisten Punkte.",
+    pfotenwurf_sum_step1: "Würfle bis zu dreimal.",
+    pfotenwurf_sum_step2: "Behalte die Würfel, die dir gefallen.",
+    pfotenwurf_sum_step3: "Dann trag in ein freies Feld ein.",
+    pfotenwurf_pic_keep: "Zwei Katzen und eine Pfote: drei Katzen.",
+    pfotenwurf_sum_end: "Nach allen elf Feldern gewinnen die meisten Punkte.",
 });
 I18n.markTextLoaded("de");

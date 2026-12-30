@@ -78,6 +78,28 @@
       <p class="game-lead" data-i18n="home_ludo_desc">The classic cross-shaped race game descended from ancient Pachisi. Play one color yourself against computer opponents, or pass the device around in local hotseat: 2-4 players on the classic board, up to 6 on the six-arm board.</p>
       <p data-i18n="ludo_rules_intro">A quick reference for PaperGames's version of the classic cross-shaped race game. You play one color yourself; the other colors are either built-in computer opponents or, in local hotseat, other players taking turns on the same device. The classic board is for 2-4 players, the six-arm board for up to 6.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="ludo_sum_goal">Bring all four pieces to the goal first.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="ludo_sum_step1">Roll the die.</li>
+          <li data-i18n="ludo_sum_step2">With a 6 a piece may leave the start.</li>
+          <li data-i18n="ludo_sum_step3">Move one piece by the number.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="ludo-out"></div>
+          <figcaption data-i18n="ludo_pic_out">A 6: the piece leaves the start.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="ludo-move"></div>
+          <figcaption data-i18n="ludo_pic_move">A 3: three steps forward.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="ludo_sum_end">The first with all four pieces in the goal wins.</p>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="ludo_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt><span class="ludo-icon-shape" aria-hidden="true"><svg class="ludo-shape" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle cx="50" cy="50" r="44" fill="currentColor"/></svg></span> <span data-i18n="ludo_term_tokens">Tokens and the board</span></dt>
@@ -135,5 +157,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/ludo.js"></script>
 </body>
 </html>

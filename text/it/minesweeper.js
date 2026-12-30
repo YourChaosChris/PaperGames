@@ -26,6 +26,13 @@ Object.assign(STRINGS.it, {
     minesweeper_history_spread_p2: "Il primo click garantito sicuro, oggi considerato una parte fondamentale delle regole, fu esso stesso un perfezionamento: la versione originale del 1992 poteva occasionalmente farti perdere già al primo click, una frustrazione che le versioni successive eliminarono rimandando il piazzamento delle mine a dopo quella prima rivelazione - lo stesso approccio usato qui.",
     minesweeper_history_modern_title: "Un rompicapo genuinamente difficile",
     minesweeper_history_modern_p1: "Al di là della nostalgia, Campo Minato si rivela essere matematicamente serio: nel 2000, Richard Kaye dimostrò che stabilire se un dato tavoliere di Campo Minato parzialmente rivelato abbia una soluzione coerente con i suoi indizi è NP-completo, collocandolo nella stessa classe di complessità computazionale di problemi notoriamente difficili come quello del commesso viaggiatore.",
-    minesweeper_history_modern_p2: "Questo risultato significa che non esiste un algoritmo scorciatoia noto che risolva sempre rapidamente una posizione arbitraria di Campo Minato - nei casi più difficili, un giocatore (o un computer) può essere ridotto a una vera scommessa al 50/50, senza modo di dedurre la cella sicura con la sola logica, che è esattamente il momento che ogni giocatore navigato ha imparato a temere."
+    minesweeper_history_modern_p2: "Questo risultato significa che non esiste un algoritmo scorciatoia noto che risolva sempre rapidamente una posizione arbitraria di Campo Minato - nei casi più difficili, un giocatore (o un computer) può essere ridotto a una vera scommessa al 50/50, senza modo di dedurre la cella sicura con la sola logica, che è esattamente il momento che ogni giocatore navigato ha imparato a temere.",
+  minesweeper_sum_goal: "Apri ogni casella senza mina.",
+  minesweeper_sum_step1: "Tocca una casella. La prima è sicura.",
+  minesweeper_sum_step2: "Un numero indica le mine circostanti.",
+  minesweeper_sum_step3: "Posiziona una bandiera su una mina.",
+  minesweeper_pic_numbers: "Ogni 1 tocca l'unica mina.",
+  minesweeper_sum_end: "Una mina aperta: perso. Tutte le caselle sicure aperte: vinto.",
+  minesweeper_pic_flag: "La bandiera contrassegna la mina."
 });
 I18n.markTextLoaded("it");

@@ -26,6 +26,13 @@ Object.assign(STRINGS.fr, {
     minesweeper_history_spread_p2: "Le premier clic garanti sans danger, aujourd'hui considéré comme un élément central des règles, était lui-même un raffinement : la version originale de 1992 pouvait parfois vous tuer dès le tout premier clic, une frustration que les versions ultérieures ont éliminée en repoussant le placement des mines après cette première révélation - la même approche utilisée ici.",
     minesweeper_history_modern_title: "Un casse-tête sérieusement difficile",
     minesweeper_history_modern_p1: "Au-delà de la nostalgie, le Démineur se révèle mathématiquement sérieux : en 2000, Richard Kaye a prouvé que déterminer si une grille de Démineur partiellement révélée admet une solution cohérente avec ses indices est NP-complet, le plaçant dans la même classe de complexité de calcul que des problèmes notoirement difficiles comme celui du voyageur de commerce.",
-    minesweeper_history_modern_p2: "Ce résultat signifie qu'il n'existe aucun algorithme raccourci connu qui résolve toujours rapidement une position quelconque de Démineur - dans les cas les plus difficiles, un joueur (ou un ordinateur) peut être réduit à un véritable pile ou face, sans aucun moyen de déduire la case sûre par la seule logique, exactement le moment que tout joueur aguerri a appris à redouter."
+    minesweeper_history_modern_p2: "Ce résultat signifie qu'il n'existe aucun algorithme raccourci connu qui résolve toujours rapidement une position quelconque de Démineur - dans les cas les plus difficiles, un joueur (ou un ordinateur) peut être réduit à un véritable pile ou face, sans aucun moyen de déduire la case sûre par la seule logique, exactement le moment que tout joueur aguerri a appris à redouter.",
+  minesweeper_sum_goal: "Découvre toutes les cases sans mine.",
+  minesweeper_sum_step1: "Touche une case. La première est sûre.",
+  minesweeper_sum_step2: "Un chiffre indique les mines autour de lui.",
+  minesweeper_sum_step3: "Pose un drapeau sur une mine.",
+  minesweeper_pic_numbers: "Chaque 1 touche l'unique mine.",
+  minesweeper_sum_end: "Une mine ouverte : perdu. Toutes les cases sûres ouvertes : gagné.",
+  minesweeper_pic_flag: "Le drapeau marque la mine."
 });
 I18n.markTextLoaded("fr");

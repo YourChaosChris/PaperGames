@@ -25,6 +25,13 @@ Object.assign(STRINGS.nl, {
     weidefreunde_history_farm_title: "Boerderijdieren",
     weidefreunde_history_farm_p1: "Koeien, schapen, varkens, kippen en paarden zijn de eerste dieren die kinderen leren benoemen. Prentenboeken, speelgoed en spellen voor de kleintjes gebruiken ze al lang, omdat iedereen ze kent en ze goed van elkaar te onderscheiden zijn.",
     weidefreunde_history_modern_title: "Deze versie",
-    weidefreunde_history_modern_p1: "Weidevrienden is bedacht voor PaperGames, met eigen regels en eigen tekeningen. De computertegenstander stuurt de kaarten terug die hij niet nodig heeft en probeert de anderen niet te helpen."
+    weidefreunde_history_modern_p1: "Weidevrienden is bedacht voor PaperGames, met eigen regels en eigen tekeningen. De computertegenstander stuurt de kaarten terug die hij niet nodig heeft en probeert de anderen niet te helpen.",
+  weidefreunde_sum_goal: "Zorg dat je als eerste alle vijf de dieren in je wei hebt.",
+  weidefreunde_sum_step1: "Gooi de dobbelsteen.",
+  weidefreunde_sum_step2: "Pak dat dier uit de ren als je het nog nodig hebt.",
+  weidefreunde_sum_step3: "De boer laat je elk dier kiezen.",
+  weidefreunde_pic_take: "Er wordt een varken gegooid: pak het varken.",
+  weidefreunde_sum_end: "De eerste volle wei wint.",
+  weidefreunde_pic_full: "Vijf verschillende dieren."
 });
 I18n.markTextLoaded("nl");

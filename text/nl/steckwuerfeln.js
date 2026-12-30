@@ -25,6 +25,13 @@ Object.assign(STRINGS.nl, {
     sw_history_old_title: "Een klein houten spel",
     sw_history_old_p1: "Een bord met genummerde gaten, losse pennen en twee dobbelstenen: dergelijke spellen worden gemaakt als kleine houten zakspellen en verkocht als eenvoudige dobbelspellen voor kinderen en volwassenen. Verschillende fabrikanten bieden een versie onder eigen naam aan. De regels zijn heel eenvoudig en werden al spelend doorgegeven, daarom verschillen de details – bijvoorbeeld wat dubbel zes betekent of of iedereen hetzelfde bord gebruikt.",
     sw_history_version_title: "Deze versie",
-    sw_history_version_p1: "Steckwürfeln volgt de gebruikelijke regels: gaten 2 tot 12, één of twee pennen per worp, de vrije gaten als punten. Dubbel zes, het aantal rondes en het gemeenschappelijke bord zijn keuzes. De naam en de tekeningen zijn onze eigen."
+    sw_history_version_p1: "Steckwürfeln volgt de gebruikelijke regels: gaten 2 tot 12, één of twee pennen per worp, de vrije gaten als punten. Dubbel zes, het aantal rondes en het gemeenschappelijke bord zijn keuzes. De naam en de tekeningen zijn onze eigen.",
+  steckwuerfeln_sum_goal: "Vul de gaten en houd je punten laag.",
+  steckwuerfeln_sum_step1: "Gooi twee dobbelstenen.",
+  steckwuerfeln_sum_step2: "Sluit het gat van de som, of de twee gaten van de afzonderlijke dobbelstenen.",
+  steckwuerfeln_sum_step3: "Gooi daarna opnieuw.",
+  steckwuerfeln_pic_sum: "2 en 4: sluit de 6.",
+  steckwuerfeln_pic_two: "Of sluit 2 en 4.",
+  steckwuerfeln_sum_end: "Als niets past, zijn de vrije nummers je punten. De minste punten winnen."
 });
 I18n.markTextLoaded("nl");

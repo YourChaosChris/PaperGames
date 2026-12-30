@@ -41,5 +41,12 @@ Object.assign(STRINGS.en, {
     ludo_history_legacy_p1: "Ludo has close relatives worldwide. In the United States, Parcheesi - trademarked in 1874, more than twenty years before Ludo itself - offered its own Americanized take on Pachisi, with its own board conventions and capture rules. The English board game Sorry!, first published in the 1930s, borrowed Ludo's core race-and-capture idea and layered card-drawn moves and extra special squares on top.",
     ludo_history_legacy_p2: "Today Ludo is played from the school playground to the smartphone app store, its cross-shaped board and four home-colored corners still instantly recognizable more than a century after that first English patent - and centuries after the living pieces of Akbar's legendary court game.",
     ludo_history_six_p: "Besides the classic board for four, boards with six arms for up to six players are made as well; each extra color gets its own arm, home base and home column. PaperGames offers such a board as a choice, with the same rules.",
+    ludo_sum_goal: "Bring all four pieces to the goal first.",
+    ludo_sum_step1: "Roll the die.",
+    ludo_sum_step2: "With a 6 a piece may leave the start.",
+    ludo_sum_step3: "Move one piece by the number.",
+    ludo_pic_out: "A 6: the piece leaves the start.",
+    ludo_pic_move: "A 3: three steps forward.",
+    ludo_sum_end: "The first with all four pieces in the goal wins.",
 });
 I18n.markTextLoaded("en");

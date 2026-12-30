@@ -25,6 +25,13 @@ Object.assign(STRINGS.de, {
     sw_history_old_title: "Ein kleines Holzspiel",
     sw_history_old_p1: "Ein Brett mit nummerierten Löchern, losen Stöpseln und zwei Würfeln: Solche Spiele werden als kleine hölzerne Taschenspiele gebaut und als einfache Würfelspiele für Kinder und Erwachsene verkauft. Mehrere Hersteller bieten eine Fassung unter eigenem Namen an. Die Regeln sind sehr einfach und wurden durchs Spielen weitergegeben, deshalb unterscheiden sich Einzelheiten – etwa was eine Doppelsechs bedeutet oder ob alle dasselbe Brett benutzen.",
     sw_history_version_title: "Diese Version",
-    sw_history_version_p1: "Steckwürfeln folgt den üblichen Regeln: Löcher 2 bis 12, ein Stöpsel oder zwei Stöpsel pro Wurf, die freien Löcher als Punkte. Doppelsechs, Rundenzahl und gemeinsames Brett sind Wahlmöglichkeiten. Name und Zeichnungen sind eigen."
+    sw_history_version_p1: "Steckwürfeln folgt den üblichen Regeln: Löcher 2 bis 12, ein Stöpsel oder zwei Stöpsel pro Wurf, die freien Löcher als Punkte. Doppelsechs, Rundenzahl und gemeinsames Brett sind Wahlmöglichkeiten. Name und Zeichnungen sind eigen.",
+    steckwuerfeln_sum_goal: "Stecke die Löcher voll und bleib bei wenigen Punkten.",
+    steckwuerfeln_sum_step1: "Würfle mit zwei Würfeln.",
+    steckwuerfeln_sum_step2: "Stecke in das Loch der Summe oder in die zwei Löcher der einzelnen Würfel.",
+    steckwuerfeln_sum_step3: "Dann würfle wieder.",
+    steckwuerfeln_pic_sum: "2 und 4: Stecke die 6.",
+    steckwuerfeln_pic_two: "Oder stecke 2 und 4.",
+    steckwuerfeln_sum_end: "Passt nichts, sind die freien Zahlen deine Punkte. Die wenigsten gewinnen.",
 });
 I18n.markTextLoaded("de");

@@ -25,6 +25,13 @@ Object.assign(STRINGS.it, {
     weidefreunde_history_farm_title: "Animali della fattoria",
     weidefreunde_history_farm_p1: "Mucche, pecore, maiali, galline e cavalli sono tra i primi animali che i bambini imparano a nominare. I libri illustrati, i giocattoli e i giochi per i piccoli li usano da molto tempo, perché tutti li conoscono e si distinguono bene l'uno dall'altro.",
     weidefreunde_history_modern_title: "Questa versione",
-    weidefreunde_history_modern_p1: "Amici del prato è stato inventato per PaperGames, con regole proprie e disegni propri. Il computer rimanda le carte che non gli servono e cerca di non aiutare gli altri."
+    weidefreunde_history_modern_p1: "Amici del prato è stato inventato per PaperGames, con regole proprie e disegni propri. Il computer rimanda le carte che non gli servono e cerca di non aiutare gli altri.",
+  weidefreunde_sum_goal: "Sii il primo ad avere tutti e cinque gli animali sul tuo pascolo.",
+  weidefreunde_sum_step1: "Tira il dado.",
+  weidefreunde_sum_step2: "Prendi quell'animale dal recinto se ti serve ancora.",
+  weidefreunde_sum_step3: "Il contadino ti permette di scegliere qualsiasi animale.",
+  weidefreunde_pic_take: "Esce un maiale: prendi il maiale.",
+  weidefreunde_sum_end: "Il primo pascolo pieno vince.",
+  weidefreunde_pic_full: "Cinque animali diversi."
 });
 I18n.markTextLoaded("it");

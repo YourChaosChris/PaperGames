@@ -24,6 +24,12 @@ Object.assign(STRINGS.zh, {
     categories_history_names_p2: "各地的规则本质上相同:一个随机字母、一份类别清单、与时间或最快的玩家赛跑,以及为别人没想到的答案加分。各地不同的主要是类别以及选字母的方式。",
     categories_history_origin_title: "无人记载的起源",
     categories_history_origin_p1: "由于这个游戏只需要纸和笔,它是在学校、家庭和长途旅行中口耳相传开来的,而不是通过出版商。没有已知的发明者,也没有可靠记载的起源时间或地点;与此相反的说法通常只是轶事。",
-    categories_history_origin_p2: "可以确定的是,它在许多国家已流行了几代人,而带有印刷类别卡和字母骰子的商业盒装版本则出现得晚得多。PaperGames 保留传统的纸笔形式,只承担主持人的工作:抽取字母、计时和统计分数。"
+    categories_history_origin_p2: "可以确定的是,它在许多国家已流行了几代人,而带有印刷类别卡和字母骰子的商业盒装版本则出现得晚得多。PaperGames 保留传统的纸笔形式,只承担主持人的工作:抽取字母、计时和统计分数。",
+  categories_sum_goal: "寻找以抽到字母开头的词语。",
+  categories_sum_step1: "抽出一个字母。",
+  categories_sum_step2: "每人为每个类别写出一个词。",
+  categories_sum_step3: "然后对比答案。",
+  categories_pic_points: "相同的词：5分。不同的词：10分。唯一的答案：20分。",
+  categories_sum_end: "所有轮次结束后，积分最高者获胜。"
 });
 I18n.markTextLoaded("zh");

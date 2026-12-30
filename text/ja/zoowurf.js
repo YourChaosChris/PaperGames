@@ -27,6 +27,13 @@ Object.assign(STRINGS.ja, {
     zoowurf_history_zoo_title: "どうぶつえんのどうぶつ",
     zoowurf_history_zoo_p1: "ライオン、ぞう、キリン、さる、ペンギンは、えほんやおもちゃ、どうぶつえんで、子どもが早くから名前をおぼえるどうぶつです。たがいにまったくちがう見た目なので、小さなえでもちがいがわかります。",
     zoowurf_history_modern_title: "このバージョン",
-    zoowurf_history_modern_p1: "どうぶつえんダイスは、PaperGamesのために独自のルールと絵で作られました。プレイヤーは自分のカードにどうぶつを集め、1回ずつサイコロをふります。コンピューターは1回の番でいちばんポイントをもらえるひらいたカードをえらびます。"
+    zoowurf_history_modern_p1: "どうぶつえんダイスは、PaperGamesのために独自のルールと絵で作られました。プレイヤーは自分のカードにどうぶつを集め、1回ずつサイコロをふります。コンピューターは1回の番でいちばんポイントをもらえるひらいたカードをえらびます。",
+  zoowurf_sum_goal: "動物カードを埋めてポイントを集めましょう。",
+  zoowurf_sum_step1: "カードにまだ必要な数のサイコロを振ります。",
+  zoowurf_sum_step2: "一致する動物がカードに置かれます。",
+  zoowurf_sum_step3: "足跡はジョーカーです：足りない動物の代わりに置きます。",
+  zoowurf_pic_card: "3匹の動物が描かれたカード。",
+  zoowurf_pic_roll: "牛と足跡がカウントされます。",
+  zoowurf_sum_end: "カードが埋まると、動物1匹につき1ポイント獲得できます。"
 });
 I18n.markTextLoaded("ja");

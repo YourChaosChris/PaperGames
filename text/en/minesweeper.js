@@ -26,6 +26,13 @@ Object.assign(STRINGS.en, {
     minesweeper_history_spread_p2: "The guaranteed-safe first click, now considered a core part of the rules, was itself a refinement: the original 1992 version could occasionally kill you on the very first click, a frustration later versions engineered away by deferring mine placement until after that first reveal - the same approach used here.",
     minesweeper_history_modern_title: "A Genuinely Hard Puzzle",
     minesweeper_history_modern_p1: "Beyond the nostalgia, Minesweeper turns out to be mathematically serious: in 2000, Richard Kaye proved that determining whether a given partially-revealed Minesweeper board has a solution consistent with its clues is NP-complete, putting it in the same computational complexity class as notoriously hard problems like the traveling salesman problem.",
-    minesweeper_history_modern_p2: "That result means there's no known shortcut algorithm that always solves an arbitrary Minesweeper position quickly - in the hardest cases, a player (or a computer) may be reduced to a genuine 50/50 guess with no way to deduce the safe cell from logic alone, which is exactly the moment every seasoned player has learned to dread."
+    minesweeper_history_modern_p2: "That result means there's no known shortcut algorithm that always solves an arbitrary Minesweeper position quickly - in the hardest cases, a player (or a computer) may be reduced to a genuine 50/50 guess with no way to deduce the safe cell from logic alone, which is exactly the moment every seasoned player has learned to dread.",
+    minesweeper_sum_goal: "Open every field without a mine.",
+    minesweeper_sum_step1: "Tap a field. The first one is safe.",
+    minesweeper_sum_step2: "A number counts the mines around it.",
+    minesweeper_sum_step3: "Put a flag on a mine.",
+    minesweeper_pic_numbers: "Each 1 touches the one mine.",
+    minesweeper_sum_end: "A mine opened: lost. All safe fields open: won.",
+    minesweeper_pic_flag: "The flag marks the mine.",
 });
 I18n.markTextLoaded("en");

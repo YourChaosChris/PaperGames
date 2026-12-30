@@ -24,6 +24,12 @@ Object.assign(STRINGS.es, {
     categories_history_names_p2: "Las reglas son en esencia las mismas en todas partes: una letra al azar, una lista de categorías, una carrera contra el reloj o contra el jugador más rápido, y puntos por las respuestas que a nadie más se le ocurrieron. Lo que cambia de un lugar a otro son sobre todo las categorías y la forma de elegir la letra.",
     categories_history_origin_title: "Un origen que nadie escribió",
     categories_history_origin_p1: "Como el juego no necesita más que papel y lápiz, se transmitió de persona a persona – en escuelas, familias y viajes largos – y no a través de una editorial. No se conoce inventor ni una fecha o lugar de origen documentados de forma fiable; las afirmaciones en sentido contrario suelen ser anécdotas.",
-    categories_history_origin_p2: "Lo que sí está bien establecido es que lleva generaciones siendo un pasatiempo habitual en muchos países, y que las versiones comerciales en caja, con tarjetas de categorías impresas y dados para la letra, aparecieron mucho más tarde. PaperGames se mantiene fiel a la forma tradicional con papel y lápiz y solo asume las tareas del director de juego: sacar la letra, controlar el tiempo y sumar los puntos."
+    categories_history_origin_p2: "Lo que sí está bien establecido es que lleva generaciones siendo un pasatiempo habitual en muchos países, y que las versiones comerciales en caja, con tarjetas de categorías impresas y dados para la letra, aparecieron mucho más tarde. PaperGames se mantiene fiel a la forma tradicional con papel y lápiz y solo asume las tareas del director de juego: sacar la letra, controlar el tiempo y sumar los puntos.",
+  categories_sum_goal: "Busca palabras que empiecen con la letra que salió.",
+  categories_sum_step1: "Saca una letra.",
+  categories_sum_step2: "Todos escriben una palabra para cada categoría.",
+  categories_sum_step3: "Luego compara las respuestas.",
+  categories_pic_points: "Misma palabra: 5. Palabras diferentes: 10. Solo una respuesta: 20.",
+  categories_sum_end: "Después de las rondas, gana la mayor cantidad de puntos."
 });
 I18n.markTextLoaded("es");

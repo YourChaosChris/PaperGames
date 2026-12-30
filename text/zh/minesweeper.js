@@ -26,6 +26,13 @@ Object.assign(STRINGS.zh, {
     minesweeper_history_spread_p2: "如今被视为核心规则之一的“第一次点击保证安全”，本身也是一次改良：1992 年的最初版本，第一次点击偶尔也会直接踩雷，令人相当沮丧，后来的版本通过把地雷的放置推迟到第一次揭开之后，才修正了这一缺陷——本应用采用的正是这种做法。",
     minesweeper_history_modern_title: "一道真正意义上的高难度谜题",
     minesweeper_history_modern_p1: "抛开怀旧情怀不谈，扫雷在数学上确实颇为严肃：2000 年，理查德·凯伊（Richard Kaye）证明，判断一个部分揭开的扫雷局面是否存在与其数字提示相符的解，属于 NP 完全问题，与旅行商问题等一系列著名难题属于同一计算复杂度级别。",
-    minesweeper_history_modern_p2: "这一结果意味着，不存在一种已知的捷径算法，能够快速求解任意扫雷局面——在最棘手的情况下，玩家（或电脑）可能会被迫面对一次真正的“五五开”猜测，无法仅凭逻辑推理出哪个格子是安全的，而这正是每一位老练玩家都学会了要提防的时刻。"
+    minesweeper_history_modern_p2: "这一结果意味着，不存在一种已知的捷径算法，能够快速求解任意扫雷局面——在最棘手的情况下，玩家（或电脑）可能会被迫面对一次真正的“五五开”猜测，无法仅凭逻辑推理出哪个格子是安全的，而这正是每一位老练玩家都学会了要提防的时刻。",
+  minesweeper_sum_goal: "打开每一个没有地雷的方格。",
+  minesweeper_sum_step1: "点击一个方格。第一个方格总是安全的。",
+  minesweeper_sum_step2: "数字表示其周围的地雷数量。",
+  minesweeper_sum_step3: "在雷上插一面旗子。",
+  minesweeper_pic_numbers: "每一个数字1都接触一个地雷。",
+  minesweeper_sum_end: "打开地雷：失败。打开所有安全方格：胜利。",
+  minesweeper_pic_flag: "旗子标记地雷。"
 });
 I18n.markTextLoaded("zh");

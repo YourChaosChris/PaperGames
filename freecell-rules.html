@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_freecell_desc">The classic card solitaire where nearly every deal can be won with the right moves. Full supermoves and a one-click collect to the foundations.</p>
       <p data-i18n="freecell_rules_intro">A quick reference for how PaperGames plays Four Cells Patience - useful if you're rusty, or learning.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="freecell_sum_goal">Move all cards to the four bases.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="freecell_sum_step1">In a column, put a card on one that is one higher and of the other colour.</li>
+          <li data-i18n="freecell_sum_step2">Each free cell holds one card.</li>
+          <li data-i18n="freecell_sum_step3">Bases go up from the ace, one suit each.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="freecell-stack"></div>
+          <figcaption data-i18n="freecell_pic_stack">The red 8 goes on the black 9.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="freecell-base"></div>
+          <figcaption data-i18n="freecell_pic_base">Ace, then 2 of clubs.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="freecell_sum_end">Solved when all four bases are complete.</p>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="freecell_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt><span class="freecell-icon" aria-hidden="true">A♠</span> <span data-i18n="freecell_term_layout">The layout</span></dt>
@@ -118,5 +140,8 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="card-faces.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/freecell.js"></script>
 </body>
 </html>

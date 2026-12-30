@@ -26,6 +26,13 @@ Object.assign(STRINGS.es, {
     minesweeper_history_spread_p2: "El primer clic garantizado como seguro, hoy considerado una parte fundamental de las reglas, fue en sí mismo un refinamiento: la versión original de 1992 a veces podía matarte en el primerísimo clic, una frustración que versiones posteriores eliminaron retrasando la colocación de las minas hasta después de esa primera revelación, el mismo método usado aquí.",
     minesweeper_history_modern_title: "Un puzle genuinamente difícil",
     minesweeper_history_modern_p1: "Más allá de la nostalgia, el Buscaminas resulta ser matemáticamente serio: en el año 2000, Richard Kaye demostró que determinar si un tablero de Buscaminas parcialmente revelado tiene una solución consistente con sus pistas es un problema NP-completo, situándolo en la misma clase de complejidad computacional que problemas notoriamente difíciles como el del viajante de comercio.",
-    minesweeper_history_modern_p2: "Ese resultado significa que no existe ningún algoritmo atajo conocido que siempre resuelva rápidamente una posición arbitraria de Buscaminas: en los casos más difíciles, un jugador (o un ordenador) puede verse reducido a una auténtica apuesta al 50/50 sin forma de deducir la casilla segura solo con lógica, que es exactamente el momento que todo jugador experimentado ha aprendido a temer."
+    minesweeper_history_modern_p2: "Ese resultado significa que no existe ningún algoritmo atajo conocido que siempre resuelva rápidamente una posición arbitraria de Buscaminas: en los casos más difíciles, un jugador (o un ordenador) puede verse reducido a una auténtica apuesta al 50/50 sin forma de deducir la casilla segura solo con lógica, que es exactamente el momento que todo jugador experimentado ha aprendido a temer.",
+  minesweeper_sum_goal: "Abre cada casilla sin mina.",
+  minesweeper_sum_step1: "Toca una casilla. La primera es segura.",
+  minesweeper_sum_step2: "Un número cuenta las minas a su alrededor.",
+  minesweeper_sum_step3: "Coloca una bandera en una mina.",
+  minesweeper_pic_numbers: "Cada 1 toca la única mina.",
+  minesweeper_sum_end: "Una mina abierta: perdido. Todas las casillas seguras abiertas: ganado.",
+  minesweeper_pic_flag: "La bandera marca la mina."
 });
 I18n.markTextLoaded("es");

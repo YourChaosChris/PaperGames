@@ -41,5 +41,12 @@ Object.assign(STRINGS.de, {
     ludo_history_legacy_p1: "Ludo hat weltweit nahe Verwandte. In den USA bot Parcheesi - schon 1874 als Marke eingetragen, mehr als zwanzig Jahre vor Ludo selbst - eine eigene amerikanisierte Version von Pachisi mit eigenen Brett- und Schlagregeln. Das englische Brettspiel Sorry!, erstmals in den 1930er-Jahren veröffentlicht, übernahm Ludos Grundidee aus Wettlauf und Schlagen und legte kartengesteuerte Züge und zusätzliche Sonderfelder darüber. Im deutschsprachigen Raum wird das Spiel unter einem geschützten Markennamen vertrieben; PaperGames verwendet deshalb den internationalen Namen Ludo.",
     ludo_history_legacy_p2: "Heute wird Ludo vom Schulhof bis zum App Store gespielt - sein kreuzförmiges Feld mit vier farbigen Ecken ist mehr als hundert Jahre nach dem ersten englischen Patent und Jahrhunderte nach den lebenden Figuren aus Akbars legendärem Hofspiel immer noch sofort wiederzuerkennen.",
     ludo_history_six_p: "Neben dem klassischen Brett für vier gibt es auch Bretter mit sechs Armen für bis zu sechs Spieler; jede weitere Farbe bekommt einen eigenen Arm mit Haus und Zielspalte. PaperGames bietet ein solches Brett zur Wahl an, mit denselben Regeln.",
+    ludo_sum_goal: "Bring als Erster alle vier Figuren ins Ziel.",
+    ludo_sum_step1: "Würfle.",
+    ludo_sum_step2: "Mit einer 6 darf eine Figur aus dem Start.",
+    ludo_sum_step3: "Zieh eine Figur um die gewürfelte Zahl.",
+    ludo_pic_out: "Eine 6: Die Figur verlässt den Start.",
+    ludo_pic_move: "Eine 3: drei Schritte vorwärts.",
+    ludo_sum_end: "Wer zuerst alle vier Figuren im Ziel hat, gewinnt.",
 });
 I18n.markTextLoaded("de");

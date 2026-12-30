@@ -27,6 +27,13 @@ Object.assign(STRINGS.pl, {
     zoowurf_history_zoo_title: "Zwierzęta z zoo",
     zoowurf_history_zoo_p1: "Lwy, słonie, żyrafy, małpy i pingwiny to zwierzęta, których nazwy dzieci poznają wcześnie, z książeczek, zabawek i wizyt w zoo. Wyglądają tak różnie, że wystarczy mały rysunek, by je odróżnić.",
     zoowurf_history_modern_title: "Ta wersja",
-    zoowurf_history_modern_p1: "Rzut w zoo powstał dla PaperGames, z własnymi zasadami i rysunkami. Każdy gracz zbiera zwierzęta na swojej karcie, rzucając raz na turę. Komputer wybiera odkrytą kartę, która daje mu najwięcej punktów na turę."
+    zoowurf_history_modern_p1: "Rzut w zoo powstał dla PaperGames, z własnymi zasadami i rysunkami. Każdy gracz zbiera zwierzęta na swojej karcie, rzucając raz na turę. Komputer wybiera odkrytą kartę, która daje mu najwięcej punktów na turę.",
+  zoowurf_sum_goal: "Wypełniaj karty zwierząt i zbieraj punkty.",
+  zoowurf_sum_step1: "Rzuć tyloma kośćmi, ile Twoja karta jeszcze potrzebuje.",
+  zoowurf_sum_step2: "Pasujące zwierzęta trafiają na kartę.",
+  zoowurf_sum_step3: "Łapa to dżoker: umieść ją na dowolnym brakującym zwierzęciu.",
+  zoowurf_pic_card: "Karta z trzema zwierzętami.",
+  zoowurf_pic_roll: "Krowa i łapa się liczą.",
+  zoowurf_sum_end: "Pełna karta daje jeden punkt za każde zwierzę."
 });
 I18n.markTextLoaded("pl");

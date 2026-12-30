@@ -25,6 +25,13 @@ Object.assign(STRINGS.zh, {
     weidefreunde_history_farm_title: "农场动物",
     weidefreunde_history_farm_p1: "牛、羊、猪、鸡和马是孩子最早学会叫名字的动物。图画书、玩具和给小朋友的游戏很早就用它们，因为大家都认识，而且彼此很容易区分。",
     weidefreunde_history_modern_title: "这个版本",
-    weidefreunde_history_modern_p1: "《牧场伙伴》是为PaperGames设计的，规则和图画都是原创的。电脑对手会送回自己不需要的卡牌，并尽量不帮助别人。"
+    weidefreunde_history_modern_p1: "《牧场伙伴》是为PaperGames设计的，规则和图画都是原创的。电脑对手会送回自己不需要的卡牌，并尽量不帮助别人。",
+  weidefreunde_sum_goal: "争先在你的牧场里集齐五种动物。",
+  weidefreunde_sum_step1: "掷骰子。",
+  weidefreunde_sum_step2: "如果你还需要它，就从院子里拿走那只动物。",
+  weidefreunde_sum_step3: "农夫允许你选择任何动物。",
+  weidefreunde_pic_take: "掷出了猪：拿走猪。",
+  weidefreunde_sum_end: "第一个集齐牧场的获胜。",
+  weidefreunde_pic_full: "五种不同的动物。"
 });
 I18n.markTextLoaded("zh");

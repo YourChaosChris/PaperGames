@@ -23,6 +23,13 @@ Object.assign(STRINGS.nl, {
     freecell_history_spread_p2: "Microsofts versie kwam met een vaste set van 32.000 genummerde indelingen in plaats van elke keer een verse willekeurige schudding, waardoor spelers notities konden vergelijken en een specifieke indeling opnieuw konden spelen - een conventie die deze PaperGames-versie niet volgt, en die in plaats daarvan elke keer een echt verse schudding genereert.",
     freecell_history_modern_title: "De Indeling die (Bijna) Altijd Wint",
     freecell_history_modern_p1: "Omdat elke kaart vanaf het begin zichtbaar is, leent Patience met vier vakken zich ongewoon goed voor computeranalyse: van Microsofts oorspronkelijke 32.000 genummerde indelingen ontdekten uitputtende solver-zoektochten dat op één na - indeling nummer 11.982 - allemaal oplosbaar zijn, een stukje trivia dat liefhebbers van het spel decennia later nog steeds ter sprake brengen.",
-    freecell_history_modern_p2: "Later onderzoek dreef de analyse verder door en bevestigde dat slechts een handvol indelingen onder de eerste miljoen genummerde spellen onoplosbaar zijn - wat precies is waarom een gewone willekeurige schudding, zoals deze versie gebruikt, zo'n veilige gok is: de kans om net op een van die zeldzame uitzonderingen te landen, is verwaarloosbaar klein."
+    freecell_history_modern_p2: "Later onderzoek dreef de analyse verder door en bevestigde dat slechts een handvol indelingen onder de eerste miljoen genummerde spellen onoplosbaar zijn - wat precies is waarom een gewone willekeurige schudding, zoals deze versie gebruikt, zo'n veilige gok is: de kans om net op een van die zeldzame uitzonderingen te landen, is verwaarloosbaar klein.",
+  freecell_sum_goal: "Verplaats alle kaarten naar de vier stapels.",
+  freecell_sum_step1: "Leg in een kolom een kaart op een kaart die één waarde hoger is en een andere kleur heeft.",
+  freecell_sum_step2: "Elke vrije cel biedt plaats aan één kaart.",
+  freecell_sum_step3: "Stapels gaan vanaf de aas omhoog, per kleur.",
+  freecell_pic_stack: "De rode 8 gaat op de zwarte 9.",
+  freecell_pic_base: "Aas, dan 2 van klaveren.",
+  freecell_sum_end: "Opgelost wanneer alle vier de stapels compleet zijn."
 });
 I18n.markTextLoaded("nl");

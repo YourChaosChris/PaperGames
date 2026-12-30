@@ -27,6 +27,13 @@ Object.assign(STRINGS.zh, {
     zoowurf_history_zoo_title: "动物园里的动物",
     zoowurf_history_zoo_p1: "狮子、大象、长颈鹿、猴子和企鹅，是孩子从图画书、玩具和动物园里很早就能叫出名字的动物。它们彼此长得很不一样，一幅小画就足以区分。",
     zoowurf_history_modern_title: "这个版本",
-    zoowurf_history_modern_p1: "动物园掷骰是为PaperGames制作的，有自己的规则和图画。每位玩家在自己的卡上收集动物，每回合掷一次。电脑会选每回合能给它带来最多分数的明牌。"
+    zoowurf_history_modern_p1: "动物园掷骰是为PaperGames制作的，有自己的规则和图画。每位玩家在自己的卡上收集动物，每回合掷一次。电脑会选每回合能给它带来最多分数的明牌。",
+  zoowurf_sum_goal: "填满动物卡片并收集积分。",
+  zoowurf_sum_step1: "掷出你的卡片上还需要的数量的骰子。",
+  zoowurf_sum_step2: "匹配的动物会放到卡片上。",
+  zoowurf_sum_step3: "爪子是万能牌：把它放在任何缺少的动物上。",
+  zoowurf_pic_card: "一张有三只动物的卡片。",
+  zoowurf_pic_roll: "牛和爪子都计算在内。",
+  zoowurf_sum_end: "一张完整的卡片每只动物得一分。"
 });
 I18n.markTextLoaded("zh");

@@ -24,6 +24,12 @@ Object.assign(STRINGS.en, {
     categories_history_names_p2: "The rules are the same everywhere in essence: a random letter, a list of categories, a race against the clock or against the fastest player, and points for answers nobody else thought of. What changes from place to place is mostly the list of categories and how the letter is chosen.",
     categories_history_origin_title: "An Origin Nobody Wrote Down",
     categories_history_origin_p1: "Because the game needs no equipment beyond paper and a pen, it spread from person to person, in schools, families and on long journeys, rather than through a publisher. There is no known inventor and no reliably documented date or place of origin; claims to the contrary are usually anecdotes.",
-    categories_history_origin_p2: "What is well established is that it has been a common pastime in many countries for generations, and that commercial boxed versions with printed category cards and dice for the letter appeared much later. PaperGames keeps to the traditional pen-and-paper form and only takes over the game master's jobs: drawing the letter, keeping time and adding up the points."
+    categories_history_origin_p2: "What is well established is that it has been a common pastime in many countries for generations, and that commercial boxed versions with printed category cards and dice for the letter appeared much later. PaperGames keeps to the traditional pen-and-paper form and only takes over the game master's jobs: drawing the letter, keeping time and adding up the points.",
+    categories_sum_goal: "Find words that start with the drawn letter.",
+    categories_sum_step1: "Draw a letter.",
+    categories_sum_step2: "Everyone writes one word for each category.",
+    categories_sum_step3: "Then compare the answers.",
+    categories_pic_points: "Same word: 5. Different words: 10. Only one answer: 20.",
+    categories_sum_end: "After the rounds the most points win.",
 });
 I18n.markTextLoaded("en");

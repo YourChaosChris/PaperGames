@@ -19,6 +19,12 @@ Object.assign(STRINGS.en, {
     sb_history_test_title: "A test of attention",
     sb_history_test_p1: "In the 20th century psychologists used pages of letters and signs to study attention: you cross out every sign of one kind among many that look alike. Mirrored letters such as b and d are hard for many children who are learning to read, which makes them a good, gentle exercise.",
     sb_history_here_title: "This version",
-    sb_history_here_p1: "All signs here are simple forms of our own: circles, squares, faces made of a few lines, letters and digits. Every page is made by the program from a fixed number, so each round is the same every time."
+    sb_history_here_p1: "All signs here are simple forms of our own: circles, squares, faces made of a few lines, letters and digits. Every page is made by the program from a fixed number, so each round is the same every time.",
+    suchbild_sum_goal: "Find the signs that differ from the others.",
+    suchbild_sum_step1: "Look over the page.",
+    suchbild_sum_step2: "Tap a sign that differs.",
+    suchbild_sum_step3: "It gets a thick ring.",
+    suchbild_pic_find: "One dog among the cats.",
+    suchbild_sum_end: "The round ends when all are found. No time limit.",
 });
 I18n.markTextLoaded("en");

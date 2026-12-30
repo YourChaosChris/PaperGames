@@ -23,6 +23,13 @@ Object.assign(STRINGS.de, {
     kk_history_old_title: "Ein Spiel für Kneipe und Schiff",
     kk_history_old_p1: "„Shut the box“, wie man in englischsprachigen Ländern sagt, ist ein traditionelles Würfelspiel: eine Reihe nummerierter Klappen, zwei Würfel und ein wenig Kopfrechnen. Oft wird es mit Fischern, Seeleuten und Kneipen in Verbindung gebracht, aber wo und wann genau es begann, ist nicht verlässlich belegt. Kästen mit 9 oder 12 Klappen gibt es bis heute, und die Regeln unterscheiden sich von Haus zu Haus ein wenig – etwa darin, wann ein einzelner Würfel erlaubt ist.",
     kk_history_version_title: "Diese Version",
-    kk_history_version_p1: "Klappenkasten verwendet die verbreiteten Regeln: Klappen 1 bis 9 oder 1 bis 12, ein Würfel, sobald die hohen Klappen zu sind, und die offenen Klappen als Punkte. Der Name ist eine schlichte deutsche Beschreibung des Spiels; die Zeichnungen sind für PaperGames entstanden."
+    kk_history_version_p1: "Klappenkasten verwendet die verbreiteten Regeln: Klappen 1 bis 9 oder 1 bis 12, ein Würfel, sobald die hohen Klappen zu sind, und die offenen Klappen als Punkte. Der Name ist eine schlichte deutsche Beschreibung des Spiels; die Zeichnungen sind für PaperGames entstanden.",
+    klappenkasten_sum_goal: "Schließe die Klappen und bleib bei wenigen Punkten.",
+    klappenkasten_sum_step1: "Würfle mit zwei Würfeln.",
+    klappenkasten_sum_step2: "Schließe Klappen, die zusammen diese Zahl ergeben.",
+    klappenkasten_sum_step3: "Dann würfle wieder.",
+    klappenkasten_pic_roll: "5 und 3 sind 8.",
+    klappenkasten_pic_close: "Du kannst 1 und 7 schließen.",
+    klappenkasten_sum_end: "Passt nichts, sind die offenen Zahlen deine Punkte. Die wenigsten gewinnen.",
 });
 I18n.markTextLoaded("de");

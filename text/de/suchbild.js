@@ -19,6 +19,12 @@ Object.assign(STRINGS.de, {
     sb_history_test_title: "Ein Test für die Aufmerksamkeit",
     sb_history_test_p1: "Im 20. Jahrhundert nutzten Psychologen Seiten mit Buchstaben und Zeichen, um Aufmerksamkeit zu untersuchen: Man streicht jedes Zeichen einer Art zwischen vielen ähnlichen durch. Gespiegelte Buchstaben wie b und d sind für viele Kinder, die lesen lernen, schwer – darum sind sie eine gute, sanfte Übung.",
     sb_history_here_title: "Diese Fassung",
-    sb_history_here_p1: "Alle Zeichen hier sind einfache eigene Formen: Kreise, Quadrate, Gesichter aus wenigen Strichen, Buchstaben und Ziffern. Jede Seite wird vom Programm aus einer festen Zahl erzeugt, darum ist jede Runde jedes Mal gleich."
+    sb_history_here_p1: "Alle Zeichen hier sind einfache eigene Formen: Kreise, Quadrate, Gesichter aus wenigen Strichen, Buchstaben und Ziffern. Jede Seite wird vom Programm aus einer festen Zahl erzeugt, darum ist jede Runde jedes Mal gleich.",
+    suchbild_sum_goal: "Finde die Zeichen, die anders sind als die anderen.",
+    suchbild_sum_step1: "Schau dir die Seite an.",
+    suchbild_sum_step2: "Tippe ein Zeichen an, das anders ist.",
+    suchbild_sum_step3: "Es bekommt einen dicken Ring.",
+    suchbild_pic_find: "Ein Hund zwischen den Katzen.",
+    suchbild_sum_end: "Die Runde ist fertig, wenn alle gefunden sind. Es gibt kein Zeitlimit.",
 });
 I18n.markTextLoaded("de");

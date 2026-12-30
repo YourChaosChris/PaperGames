@@ -23,6 +23,13 @@ Object.assign(STRINGS.it, {
     freecell_history_spread_p2: "La versione di Microsoft veniva distribuita con un insieme fisso di 32.000 distribuzioni numerate invece di un nuovo mescolamento casuale ogni volta, il che permetteva ai giocatori di confrontare le proprie esperienze e rigiocare una distribuzione specifica - una convenzione che questa versione di PaperGames non segue, generando invece un mescolamento genuinamente nuovo ogni volta.",
     freecell_history_modern_title: "La distribuzione che vince (quasi) sempre",
     freecell_history_modern_p1: "Poiché ogni carta è visibile fin dall'inizio, il Solitario a quattro celle si presta insolitamente bene all'analisi computerizzata: delle 32.000 distribuzioni numerate originali di Microsoft, ricerche esaustive con solutori hanno scoperto che tutte tranne una - la distribuzione numero 11.982 - sono risolvibili, una curiosità che gli appassionati del gioco ancora citano decenni dopo.",
-    freecell_history_modern_p2: "Ricerche successive hanno spinto l'analisi oltre, confermando che solo una manciata di distribuzioni tra il primo milione di partite numerate sono irrisolvibili - motivo per cui un semplice mescolamento casuale, come quello usato in questa versione, è una scommessa così sicura: le probabilità di capitare su una di quelle rare eccezioni sono infinitesime."
+    freecell_history_modern_p2: "Ricerche successive hanno spinto l'analisi oltre, confermando che solo una manciata di distribuzioni tra il primo milione di partite numerate sono irrisolvibili - motivo per cui un semplice mescolamento casuale, come quello usato in questa versione, è una scommessa così sicura: le probabilità di capitare su una di quelle rare eccezioni sono infinitesime.",
+  freecell_sum_goal: "Sposta tutte le carte sulle quattro basi.",
+  freecell_sum_step1: "In una colonna, posiziona una carta su una di valore immediatamente superiore e di colore diverso.",
+  freecell_sum_step2: "Ogni cella libera contiene una carta.",
+  freecell_sum_step3: "Le basi partono dall'asso, un seme ciascuna.",
+  freecell_pic_stack: "L'8 rosso va sul 9 nero.",
+  freecell_pic_base: "Asso, poi 2 di fiori.",
+  freecell_sum_end: "Risolto quando tutte e quattro le basi sono complete."
 });
 I18n.markTextLoaded("it");

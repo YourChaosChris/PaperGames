@@ -23,6 +23,13 @@ Object.assign(STRINGS.it, {
     kk_history_old_title: "Un gioco da taverna e da nave",
     kk_history_old_p1: "Lo «shut the box», come lo chiamano nei paesi anglofoni, è un gioco di dadi tradizionale: una fila di alette numerate, due dadi e un po’ di calcolo a mente. Spesso lo si collega a pescatori, marinai e taverne, ma dove e quando sia nato esattamente non è documentato in modo affidabile. Ancora oggi si vendono scatole con 9 o 12 alette, e le regole cambiano un po’ da casa a casa, per esempio su quando si può tirare un solo dado.",
     kk_history_version_title: "Questa versione",
-    kk_history_version_p1: "Klappenkasten usa le regole più diffuse: alette da 1 a 9 o da 1 a 12, un solo dado quando le alette alte sono chiuse e le alette aperte come punti. Il nome è una semplice descrizione tedesca del gioco; i disegni sono stati fatti per PaperGames."
+    kk_history_version_p1: "Klappenkasten usa le regole più diffuse: alette da 1 a 9 o da 1 a 12, un solo dado quando le alette alte sono chiuse e le alette aperte come punti. Il nome è una semplice descrizione tedesca del gioco; i disegni sono stati fatti per PaperGames.",
+  klappenkasten_sum_goal: "Chiudi le tessere e mantieni bassi i tuoi punti.",
+  klappenkasten_sum_step1: "Tira due dadi.",
+  klappenkasten_sum_step2: "Chiudi le tessere la cui somma corrisponde al tiro.",
+  klappenkasten_sum_step3: "Quindi tira di nuovo.",
+  klappenkasten_pic_roll: "5 e 3 fanno 8.",
+  klappenkasten_pic_close: "Puoi chiudere 1 e 7.",
+  klappenkasten_sum_end: "Se nulla corrisponde, i numeri aperti sono i tuoi punti. Vince il punteggio più basso."
 });
 I18n.markTextLoaded("it");

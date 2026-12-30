@@ -24,6 +24,12 @@ Object.assign(STRINGS.pl, {
     categories_history_names_p2: "Zasady są w gruncie rzeczy wszędzie takie same: losowa litera, lista kategorii, wyścig z czasem lub z najszybszym graczem i punkty za odpowiedzi, na które nikt inny nie wpadł. Od miejsca do miejsca różnią się głównie kategorie i sposób wyboru litery.",
     categories_history_origin_title: "Pochodzenie, którego nikt nie zapisał",
     categories_history_origin_p1: "Ponieważ gra nie wymaga niczego poza kartką i długopisem, przechodziła z rąk do rąk – w szkołach, rodzinach i w długich podróżach – a nie przez wydawnictwo. Nie jest znany jej wynalazca ani wiarygodnie udokumentowana data czy miejsce powstania; twierdzenia przeciwne to zwykle anegdoty.",
-    categories_history_origin_p2: "Dobrze udokumentowane jest natomiast to, że od pokoleń jest popularną rozrywką w wielu krajach, a komercyjne wersje w pudełkach, z drukowanymi kartami kategorii i kostkami do losowania litery, pojawiły się znacznie później. PaperGames trzyma się tradycyjnej formy z kartką i długopisem i przejmuje tylko zadania prowadzącego: losowanie litery, mierzenie czasu i liczenie punktów."
+    categories_history_origin_p2: "Dobrze udokumentowane jest natomiast to, że od pokoleń jest popularną rozrywką w wielu krajach, a komercyjne wersje w pudełkach, z drukowanymi kartami kategorii i kostkami do losowania litery, pojawiły się znacznie później. PaperGames trzyma się tradycyjnej formy z kartką i długopisem i przejmuje tylko zadania prowadzącego: losowanie litery, mierzenie czasu i liczenie punktów.",
+  categories_sum_goal: "Znajdź słowa zaczynające się na wylosowaną literę.",
+  categories_sum_step1: "Wylosuj literę.",
+  categories_sum_step2: "Każdy pisze jedno słowo dla każdej kategorii.",
+  categories_sum_step3: "Następnie porównajcie odpowiedzi.",
+  categories_pic_points: "To samo słowo: 5. Różne słowa: 10. Tylko jedna odpowiedź: 20.",
+  categories_sum_end: "Po wszystkich rundach wygrywa największa liczba punktów."
 });
 I18n.markTextLoaded("pl");

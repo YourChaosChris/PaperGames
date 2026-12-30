@@ -27,6 +27,13 @@ Object.assign(STRINGS.fr, {
     zoowurf_history_zoo_title: "Les animaux du zoo",
     zoowurf_history_zoo_p1: "Lions, éléphants, girafes, singes et pingouins sont des animaux dont les enfants apprennent tôt les noms, grâce aux livres d'images, aux jouets et aux visites au zoo. Ils se ressemblent si peu qu'un petit dessin suffit pour les distinguer.",
     zoowurf_history_modern_title: "Cette version",
-    zoowurf_history_modern_p1: "Lancer au zoo a été créé pour PaperGames, avec ses propres règles et ses propres dessins. Chaque joueur rassemble des animaux sur sa propre carte, avec un lancer par tour. L’adversaire ordinateur choisit la carte ouverte qui lui rapporte le plus de points par tour."
+    zoowurf_history_modern_p1: "Lancer au zoo a été créé pour PaperGames, avec ses propres règles et ses propres dessins. Chaque joueur rassemble des animaux sur sa propre carte, avec un lancer par tour. L’adversaire ordinateur choisit la carte ouverte qui lui rapporte le plus de points par tour.",
+  zoowurf_sum_goal: "Remplis des cartes d'animaux et gagne des points.",
+  zoowurf_sum_step1: "Lance autant de dés que ta carte en a encore besoin.",
+  zoowurf_sum_step2: "Les animaux correspondants vont sur la carte.",
+  zoowurf_sum_step3: "Une patte est un joker : pose-la sur un animal qui manque.",
+  zoowurf_pic_card: "Une carte avec trois animaux.",
+  zoowurf_pic_roll: "Vache et patte comptent.",
+  zoowurf_sum_end: "Une carte complète rapporte un point par animal."
 });
 I18n.markTextLoaded("fr");

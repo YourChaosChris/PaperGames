@@ -19,6 +19,12 @@ Object.assign(STRINGS.fr, {
     sb_history_test_title: "Un test d’attention",
     sb_history_test_p1: "Au XXe siècle, des psychologues ont utilisé des pages de lettres et de signes pour étudier l’attention : il fallait barrer tous les signes d’un type parmi beaucoup de signes semblables. Les lettres miroir comme b et d sont difficiles pour beaucoup d’enfants qui apprennent à lire ; c’est un exercice doux et utile.",
     sb_history_here_title: "Cette version",
-    sb_history_here_p1: "Tous les signes sont des formes simples créées pour ce jeu : cercles, carrés, visages faits de quelques traits, lettres et chiffres. Chaque page est créée par le programme à partir d’un nombre fixe ; chaque manche est donc toujours identique."
+    sb_history_here_p1: "Tous les signes sont des formes simples créées pour ce jeu : cercles, carrés, visages faits de quelques traits, lettres et chiffres. Chaque page est créée par le programme à partir d’un nombre fixe ; chaque manche est donc toujours identique.",
+  suchbild_sum_goal: "Trouve les signes différents des autres.",
+  suchbild_sum_step1: "Parcours la page des yeux.",
+  suchbild_sum_step2: "Touche un signe différent.",
+  suchbild_sum_step3: "Il s'entoure d'un anneau épais.",
+  suchbild_pic_find: "Un chien parmi les chats.",
+  suchbild_sum_end: "La manche se termine lorsque tous sont trouvés. Pas de limite de temps."
 });
 I18n.markTextLoaded("fr");

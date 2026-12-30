@@ -23,6 +23,13 @@ Object.assign(STRINGS.nl, {
     kk_history_old_title: "Een spel voor kroeg en schip",
     kk_history_old_p1: "‘Shut the box’, zoals men in Engelstalige landen zegt, is een traditioneel dobbelspel: een rij genummerde kleppen, twee dobbelstenen en een beetje hoofdrekenen. Het wordt vaak met vissers, zeelui en kroegen in verband gebracht, maar waar en wanneer het precies begon, is niet betrouwbaar vastgelegd. Dozen met 9 of 12 kleppen worden nog steeds verkocht, en de regels verschillen van huis tot huis een beetje – bijvoorbeeld in wanneer met één dobbelsteen gegooid mag worden.",
     kk_history_version_title: "Deze versie",
-    kk_history_version_p1: "Klappenkasten gebruikt de gangbare regels: kleppen 1 tot 9 of 1 tot 12, één dobbelsteen zodra de hoge kleppen dicht zijn, en de open kleppen als punten. De naam is een eenvoudige Duitse beschrijving van het spel; de tekeningen zijn voor PaperGames gemaakt."
+    kk_history_version_p1: "Klappenkasten gebruikt de gangbare regels: kleppen 1 tot 9 of 1 tot 12, één dobbelsteen zodra de hoge kleppen dicht zijn, en de open kleppen als punten. De naam is een eenvoudige Duitse beschrijving van het spel; de tekeningen zijn voor PaperGames gemaakt.",
+  klappenkasten_sum_goal: "Sluit de klepjes en houd je punten laag.",
+  klappenkasten_sum_step1: "Gooi twee dobbelstenen.",
+  klappenkasten_sum_step2: "Sluit klepjes waarvan de som gelijk is aan de worp.",
+  klappenkasten_sum_step3: "Gooi daarna opnieuw.",
+  klappenkasten_pic_roll: "5 en 3 is 8.",
+  klappenkasten_pic_close: "Je mag 1 en 7 sluiten.",
+  klappenkasten_sum_end: "Als niets past, zijn de open nummers je punten. De minste punten winnen."
 });
 I18n.markTextLoaded("nl");

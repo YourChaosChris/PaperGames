@@ -29,6 +29,13 @@ Object.assign(STRINGS.zh, {
     animalsudoku_history_small_title: "小棋盘和图画",
     animalsudoku_history_small_p1: "2000年代中期数独风靡全球后，出现了4×4和6×6的小版本，以及用图画代替数字的版本，尤其是给孩子玩的：规则相同，但一次要记住的东西更少。",
     animalsudoku_history_modern_title: "PaperGames如何生成每道题",
-    animalsudoku_history_modern_p1: "这里的每道题都来自PaperGames自己的生成程序。它先随机填满整个棋盘，再一只一只地拿掉动物——但只在谜题仍然只有一个答案、并且还能用两种最简单的步骤解开时才拿掉：某个格子只能放一种动物，或者某种动物在某行、列或宫中只剩一个格子可放。"
+    animalsudoku_history_modern_p1: "这里的每道题都来自PaperGames自己的生成程序。它先随机填满整个棋盘，再一只一只地拿掉动物——但只在谜题仍然只有一个答案、并且还能用两种最简单的步骤解开时才拿掉：某个格子只能放一种动物，或者某种动物在某行、列或宫中只剩一个格子可放。",
+  animalsudoku_sum_goal: "每行、每列和每个宫格中每种动物只能出现一次。",
+  animalsudoku_sum_step1: "选择一种动物。",
+  animalsudoku_sum_step2: "点击一个空方格。",
+  animalsudoku_sum_step3: "带有粗边框的动物会保留。",
+  animalsudoku_pic_gap: "有一个方格是空的。少了一只猫。",
+  animalsudoku_sum_end: "当每个方格都正确填满时即为完成。",
+  animalsudoku_pic_done: "已完成。"
 });
 I18n.markTextLoaded("zh");

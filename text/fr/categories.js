@@ -24,6 +24,12 @@ Object.assign(STRINGS.fr, {
     categories_history_names_p2: "Les règles sont pour l'essentiel les mêmes partout : une lettre au hasard, une liste de catégories, une course contre la montre ou contre le joueur le plus rapide, et des points pour les réponses auxquelles personne d'autre n'a pensé. Ce qui change d'un endroit à l'autre, ce sont surtout les catégories et la façon de choisir la lettre.",
     categories_history_origin_title: "Une origine que personne n'a notée",
     categories_history_origin_p1: "Comme le jeu ne demande rien d'autre qu'une feuille et un stylo, il s'est transmis de personne à personne – à l'école, en famille, lors de longs voyages – plutôt que par un éditeur. On ne lui connaît pas d'inventeur, ni de date ou de lieu d'origine documentés de façon fiable ; les affirmations contraires relèvent généralement de l'anecdote.",
-    categories_history_origin_p2: "Ce qui est bien établi, c'est qu'il est un passe-temps courant dans de nombreux pays depuis des générations, et que des versions commerciales en boîte, avec des cartes de catégories imprimées et un dé pour la lettre, sont apparues bien plus tard. PaperGames s'en tient à la forme traditionnelle sur papier et ne reprend que les tâches du maître du jeu : tirer la lettre, chronométrer et additionner les points."
+    categories_history_origin_p2: "Ce qui est bien établi, c'est qu'il est un passe-temps courant dans de nombreux pays depuis des générations, et que des versions commerciales en boîte, avec des cartes de catégories imprimées et un dé pour la lettre, sont apparues bien plus tard. PaperGames s'en tient à la forme traditionnelle sur papier et ne reprend que les tâches du maître du jeu : tirer la lettre, chronométrer et additionner les points.",
+  categories_sum_goal: "Trouve des mots qui commencent par la lettre tirée.",
+  categories_sum_step1: "Tire une lettre.",
+  categories_sum_step2: "Chacun écrit un mot pour chaque catégorie.",
+  categories_sum_step3: "Puis comparez les réponses.",
+  categories_pic_points: "Même mot : 5. Mots différents : 10. Une seule réponse : 20.",
+  categories_sum_end: "Après les tours, le plus de points l'emporte."
 });
 I18n.markTextLoaded("fr");

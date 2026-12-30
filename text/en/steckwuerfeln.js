@@ -25,6 +25,13 @@ Object.assign(STRINGS.en, {
     sw_history_old_title: "A small wooden game",
     sw_history_old_p1: "A board with numbered holes, loose pegs and two dice: games like this are made as small wooden pocket games and sold as simple dice games for children and adults. Several makers sell a version under their own names. The rules are very simple and were handed on by playing, so details differ - for example what a double six means, or whether everybody uses the same board.",
     sw_history_version_title: "This version",
-    sw_history_version_p1: "Steckwürfeln follows the usual rules: holes 2 to 12, one peg or two pegs per roll, the free holes as points. Double six, the number of rounds and the shared board are choices. The name and the drawings are our own."
+    sw_history_version_p1: "Steckwürfeln follows the usual rules: holes 2 to 12, one peg or two pegs per roll, the free holes as points. Double six, the number of rounds and the shared board are choices. The name and the drawings are our own.",
+    steckwuerfeln_sum_goal: "Fill the holes and keep your points low.",
+    steckwuerfeln_sum_step1: "Roll two dice.",
+    steckwuerfeln_sum_step2: "Plug the hole of the sum, or the two holes of the single dice.",
+    steckwuerfeln_sum_step3: "Then roll again.",
+    steckwuerfeln_pic_sum: "2 and 4: plug the 6.",
+    steckwuerfeln_pic_two: "Or plug 2 and 4.",
+    steckwuerfeln_sum_end: "If nothing fits, the free numbers are your points. Fewest points win.",
 });
 I18n.markTextLoaded("en");

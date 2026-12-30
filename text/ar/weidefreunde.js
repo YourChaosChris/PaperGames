@@ -25,6 +25,13 @@ Object.assign(STRINGS.ar, {
     weidefreunde_history_farm_title: "حيوانات المزرعة",
     weidefreunde_history_farm_p1: "البقر والخراف والخنازير والدجاج والخيل من أولى الحيوانات التي يتعلم الأطفال تسميتها. تستخدمها كتب الصور والألعاب للصغار منذ زمن طويل، لأن الجميع يعرفها ولأنها تختلف عن بعضها بوضوح.",
     weidefreunde_history_modern_title: "هذه النسخة",
-    weidefreunde_history_modern_p1: "ابتُكرت «أصدقاء المرعى» لأجل PaperGames بقواعد خاصة ورسوم خاصة. يعيد الحاسوب البطاقات التي لا يحتاجها ويحاول ألا يساعد الآخرين."
+    weidefreunde_history_modern_p1: "ابتُكرت «أصدقاء المرعى» لأجل PaperGames بقواعد خاصة ورسوم خاصة. يعيد الحاسوب البطاقات التي لا يحتاجها ويحاول ألا يساعد الآخرين.",
+  weidefreunde_sum_goal: "كن أول من يحصل على الحيوانات الخمسة في مرعاك.",
+  weidefreunde_sum_step1: "ألقِ النرد.",
+  weidefreunde_sum_step2: "خذ ذلك الحيوان من الحظيرة إذا كنت لا تزال بحاجة إليه.",
+  weidefreunde_sum_step3: "المزارع يتيح لك اختيار أي حيوان.",
+  weidefreunde_pic_take: "تم رمي خنزير: خذ الخنزير.",
+  weidefreunde_sum_end: "أول مرعى ممتلئ يفوز.",
+  weidefreunde_pic_full: "خمسة حيوانات مختلفة."
 });
 I18n.markTextLoaded("ar");

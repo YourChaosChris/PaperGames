@@ -23,6 +23,13 @@ Object.assign(STRINGS.es, {
     freecell_history_spread_p2: "La versión de Microsoft venía con un conjunto fijo de 32 000 repartos numerados en lugar de una nueva baraja aleatoria cada vez, lo que permitía a los jugadores comparar notas y repetir un reparto concreto: una costumbre que esta versión de PaperGames no sigue, generando en su lugar una baraja genuinamente nueva cada vez.",
     freecell_history_modern_title: "El reparto que (casi) siempre se gana",
     freecell_history_modern_p1: "Como todas las cartas son visibles desde el principio, el juego Solitario de cuatro celdas se presta de forma inusual al análisis informático: de los 32 000 repartos numerados originales de Microsoft, búsquedas exhaustivas con programas resolutores encontraron que todos menos uno —el reparto número 11 982— son resolubles, un dato curioso que los aficionados al juego todavía mencionan décadas después.",
-    freecell_history_modern_p2: "Investigaciones posteriores llevaron el análisis más lejos, confirmando que solo un puñado de repartos entre el primer millón de partidas numeradas son irresolubles, razón por la cual una simple baraja aleatoria, como la que usa esta versión, es una apuesta tan segura: las probabilidades de caer en una de esas raras excepciones son insignificantes."
+    freecell_history_modern_p2: "Investigaciones posteriores llevaron el análisis más lejos, confirmando que solo un puñado de repartos entre el primer millón de partidas numeradas son irresolubles, razón por la cual una simple baraja aleatoria, como la que usa esta versión, es una apuesta tan segura: las probabilidades de caer en una de esas raras excepciones son insignificantes.",
+  freecell_sum_goal: "Mueve todas las cartas a las cuatro bases.",
+  freecell_sum_step1: "En una columna, coloca una carta sobre una que sea un valor mayor y de otro color.",
+  freecell_sum_step2: "Cada celda libre contiene una carta.",
+  freecell_sum_step3: "Las bases suben desde el as, un palo cada una.",
+  freecell_pic_stack: "El 8 rojo va sobre el 9 negro.",
+  freecell_pic_base: "As, luego 2 de tréboles.",
+  freecell_sum_end: "Resuelto cuando las cuatro bases están completas."
 });
 I18n.markTextLoaded("es");

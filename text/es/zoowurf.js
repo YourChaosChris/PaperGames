@@ -27,6 +27,13 @@ Object.assign(STRINGS.es, {
     zoowurf_history_zoo_title: "Animales del zoo",
     zoowurf_history_zoo_p1: "Leones, elefantes, jirafas, monos y pingüinos son animales cuyos nombres los niños aprenden pronto, con libros ilustrados, juguetes y visitas al zoo. Son tan distintos entre sí que basta un dibujo pequeño para diferenciarlos.",
     zoowurf_history_modern_title: "Esta versión",
-    zoowurf_history_modern_p1: "Dados del zoo se creó para PaperGames, con sus propias reglas y dibujos. Cada jugador reúne animales en su propia carta y tira una vez por turno. El ordenador elige la carta abierta que le da más puntos por turno."
+    zoowurf_history_modern_p1: "Dados del zoo se creó para PaperGames, con sus propias reglas y dibujos. Cada jugador reúne animales en su propia carta y tira una vez por turno. El ordenador elige la carta abierta que le da más puntos por turno.",
+  zoowurf_sum_goal: "Completa tarjetas de animales y acumula puntos.",
+  zoowurf_sum_step1: "Lanza tantos dados como tu tarjeta aún necesite.",
+  zoowurf_sum_step2: "Los animales coincidentes van a la tarjeta.",
+  zoowurf_sum_step3: "Una pata es un comodín: colócala en cualquier animal que falte.",
+  zoowurf_pic_card: "Una tarjeta con tres animales.",
+  zoowurf_pic_roll: "La vaca y la pata cuentan.",
+  zoowurf_sum_end: "Una tarjeta llena otorga un punto por animal."
 });
 I18n.markTextLoaded("es");

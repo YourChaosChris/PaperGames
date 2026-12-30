@@ -25,6 +25,13 @@ Object.assign(STRINGS.pl, {
     sw_history_old_title: "Mała drewniana gra",
     sw_history_old_p1: "Plansza z ponumerowanymi otworami, luźnymi kołkami i dwiema kośćmi: takie gry powstają jako małe drewniane gry kieszonkowe i są sprzedawane jako proste gry w kości dla dzieci i dorosłych. Kilku producentów oferuje wersję pod własną nazwą. Zasady są bardzo proste i przekazywano je w trakcie grania, dlatego szczegóły się różnią – na przykład znaczenie podwójnej szóstki albo to, czy wszyscy używają tej samej planszy.",
     sw_history_version_title: "Ta wersja",
-    sw_history_version_p1: "Steckwürfeln stosuje zwykłe zasady: otwory od 2 do 12, jeden lub dwa kołki na rzut, wolne otwory jako punkty. Podwójna szóstka, liczba rund i wspólna plansza to opcje do wyboru. Nazwa i rysunki są nasze."
+    sw_history_version_p1: "Steckwürfeln stosuje zwykłe zasady: otwory od 2 do 12, jeden lub dwa kołki na rzut, wolne otwory jako punkty. Podwójna szóstka, liczba rund i wspólna plansza to opcje do wyboru. Nazwa i rysunki są nasze.",
+  steckwuerfeln_sum_goal: "Wypełnij otwory i miej jak najmniej punktów.",
+  steckwuerfeln_sum_step1: "Rzuć dwoma kośćmi.",
+  steckwuerfeln_sum_step2: "Zatkaj otwór sumy albo dwa otwory pojedynczych kości.",
+  steckwuerfeln_sum_step3: "Następnie rzuć ponownie.",
+  steckwuerfeln_pic_sum: "2 i 4: zatkaj 6.",
+  steckwuerfeln_pic_two: "Albo zatkaj 2 i 4.",
+  steckwuerfeln_sum_end: "Jeśli nic nie pasuje, wolne liczby to Twoje punkty. Wygrywa najmniejsza liczba punktów."
 });
 I18n.markTextLoaded("pl");

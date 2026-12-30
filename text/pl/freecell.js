@@ -23,6 +23,13 @@ Object.assign(STRINGS.pl, {
     freecell_history_spread_p2: "Wersja Microsoftu była dostarczana ze stałym zestawem 32 000 ponumerowanych rozdań, zamiast za każdym razem świeżego losowego tasowania, co pozwalało graczom porównywać notatki i rozgrywać ponownie konkretne rozdanie - konwencja, której ta wersja w PaperGames nie stosuje, generując zamiast tego za każdym razem naprawdę świeże tasowanie.",
     freecell_history_modern_title: "Rozdanie, które (prawie) zawsze wygrywa",
     freecell_history_modern_p1: "Ponieważ każda karta jest widoczna od początku, Pasjans czterech pól wyjątkowo dobrze nadaje się do analizy komputerowej: spośród oryginalnych 32 000 ponumerowanych rozdań Microsoftu, wyczerpujące przeszukiwania solverów wykazały, że wszystkie poza jednym - rozdaniem numer 11 982 - są rozwiązywalne, ciekawostka, którą entuzjaści tej gry przywołują jeszcze dekady później.",
-    freecell_history_modern_p2: "Późniejsze badania posunęły tę analizę dalej, potwierdzając, że wśród pierwszego miliona ponumerowanych gier nierozwiązywalna jest tylko garstka rozdań - dlatego zwykłe losowe tasowanie, jakiego używa ta wersja, jest tak bezpiecznym wyborem: szanse trafienia na jeden z tych rzadkich wyjątków są znikomo małe."
+    freecell_history_modern_p2: "Późniejsze badania posunęły tę analizę dalej, potwierdzając, że wśród pierwszego miliona ponumerowanych gier nierozwiązywalna jest tylko garstka rozdań - dlatego zwykłe losowe tasowanie, jakiego używa ta wersja, jest tak bezpiecznym wyborem: szanse trafienia na jeden z tych rzadkich wyjątków są znikomo małe.",
+  freecell_sum_goal: "Przenieś wszystkie karty na cztery bazy.",
+  freecell_sum_step1: "W kolumnie umieść kartę na karcie o jeden wyższej i innego koloru.",
+  freecell_sum_step2: "Każde wolne pole mieści jedną kartę.",
+  freecell_sum_step3: "Bazy rosną od asa, po jednym dla każdego koloru.",
+  freecell_pic_stack: "Czerwona 8 trafia na czarną 9.",
+  freecell_pic_base: "As, potem 2 trefl.",
+  freecell_sum_end: "Rozwiązane, gdy wszystkie cztery bazy są kompletne."
 });
 I18n.markTextLoaded("pl");

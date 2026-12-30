@@ -19,6 +19,12 @@ Object.assign(STRINGS.it, {
     sb_history_test_title: "Una prova d’attenzione",
     sb_history_test_p1: "Nel XX secolo gli psicologi usavano pagine di lettere e segni per studiare l’attenzione: bisognava barrare tutti i segni di un tipo tra tanti simili. Le lettere specchiate come b e d sono difficili per molti bambini che imparano a leggere; così diventano un esercizio utile e gentile.",
     sb_history_here_title: "Questa versione",
-    sb_history_here_p1: "Tutti i segni sono forme semplici create apposta: cerchi, quadrati, facce fatte con poche linee, lettere e cifre. Il programma crea ogni pagina partendo da un numero fisso, quindi ogni turno è sempre uguale."
+    sb_history_here_p1: "Tutti i segni sono forme semplici create apposta: cerchi, quadrati, facce fatte con poche linee, lettere e cifre. Il programma crea ogni pagina partendo da un numero fisso, quindi ogni turno è sempre uguale.",
+  suchbild_sum_goal: "Trova i segni che differiscono dagli altri.",
+  suchbild_sum_step1: "Osserva la pagina.",
+  suchbild_sum_step2: "Tocca un segno diverso.",
+  suchbild_sum_step3: "Si illumina con un cerchio spesso.",
+  suchbild_pic_find: "Un cane tra i gatti.",
+  suchbild_sum_end: "Il round finisce quando vengono trovati tutti. Nessun limite di tempo."
 });
 I18n.markTextLoaded("it");

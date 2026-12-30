@@ -25,6 +25,13 @@ Object.assign(STRINGS.es, {
     weidefreunde_history_farm_title: "Animales de la granja",
     weidefreunde_history_farm_p1: "Las vacas, las ovejas, los cerdos, las gallinas y los caballos están entre los primeros animales que los niños aprenden a nombrar. Los libros ilustrados, los juguetes y los juegos para los pequeños los usan desde hace mucho, porque todos los conocen y se distinguen bien entre sí.",
     weidefreunde_history_modern_title: "Esta versión",
-    weidefreunde_history_modern_p1: "Amigos del prado se inventó para PaperGames, con reglas propias y dibujos propios. El ordenador devuelve las cartas que no necesita e intenta no ayudar a los demás."
+    weidefreunde_history_modern_p1: "Amigos del prado se inventó para PaperGames, con reglas propias y dibujos propios. El ordenador devuelve las cartas que no necesita e intenta no ayudar a los demás.",
+  weidefreunde_sum_goal: "Sé el primero en tener los cinco animales en tu pasto.",
+  weidefreunde_sum_step1: "Lanza el dado.",
+  weidefreunde_sum_step2: "Toma ese animal del corral si todavía lo necesitas.",
+  weidefreunde_sum_step3: "El granjero te deja elegir cualquier animal.",
+  weidefreunde_pic_take: "Sale un cerdo: toma el cerdo.",
+  weidefreunde_sum_end: "El primer pasto lleno gana.",
+  weidefreunde_pic_full: "Cinco animales diferentes."
 });
 I18n.markTextLoaded("es");

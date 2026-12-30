@@ -19,6 +19,12 @@ Object.assign(STRINGS.ja, {
     sb_history_test_title: "注意力のテスト",
     sb_history_test_p1: "20世紀には、心理学者が文字やマークのページを使って注意力を調べました。似たマークの中から同じ種類をすべて消していく方法です。読む練習中の子どもには、bとdのような鏡文字が難しいことがあります。やさしい練習になります。",
     sb_history_here_title: "このゲーム",
-    sb_history_here_p1: "マークはすべてオリジナルの簡単な形です。丸、四角、線で描いた顔、文字、数字があります。固定の数をもとにプログラムがページを作るので、毎回同じ内容です。"
+    sb_history_here_p1: "マークはすべてオリジナルの簡単な形です。丸、四角、線で描いた顔、文字、数字があります。固定の数をもとにプログラムがページを作るので、毎回同じ内容です。",
+  suchbild_sum_goal: "他とは違うマークを見つけてください。",
+  suchbild_sum_step1: "ページを見渡してください。",
+  suchbild_sum_step2: "違うマークをタップしてください。",
+  suchbild_sum_step3: "太いリングで囲まれます。",
+  suchbild_pic_find: "猫の中に1匹の犬。",
+  suchbild_sum_end: "すべて見つかるとラウンド終了です。時間制限はありません。"
 });
 I18n.markTextLoaded("ja");

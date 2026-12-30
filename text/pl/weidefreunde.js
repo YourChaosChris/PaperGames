@@ -25,6 +25,13 @@ Object.assign(STRINGS.pl, {
     weidefreunde_history_farm_title: "Zwierzęta z gospodarstwa",
     weidefreunde_history_farm_p1: "Krowy, owce, świnie, kury i konie należą do pierwszych zwierząt, których nazwy poznają dzieci. Książeczki z obrazkami, zabawki i gry dla najmłodszych od dawna z nich korzystają, bo wszyscy je znają i dobrze się od siebie różnią.",
     weidefreunde_history_modern_title: "Ta wersja",
-    weidefreunde_history_modern_p1: "Przyjaciele z łąki zostali wymyśleni dla PaperGames, z własnymi zasadami i własnymi rysunkami. Przeciwnik komputerowy odsyła karty, których nie potrzebuje, i stara się nie pomagać innym."
+    weidefreunde_history_modern_p1: "Przyjaciele z łąki zostali wymyśleni dla PaperGames, z własnymi zasadami i własnymi rysunkami. Przeciwnik komputerowy odsyła karty, których nie potrzebuje, i stara się nie pomagać innym.",
+  weidefreunde_sum_goal: "Bądź pierwszym, który umieści wszystkie pięć zwierząt na swoim pastwisku.",
+  weidefreunde_sum_step1: "Rzuć kością.",
+  weidefreunde_sum_step2: "Weź to zwierzę z wybiegu, jeśli go jeszcze potrzebujesz.",
+  weidefreunde_sum_step3: "Farmer pozwala Ci wybrać dowolne zwierzę.",
+  weidefreunde_pic_take: "Wypadła świnia: weź świnię.",
+  weidefreunde_sum_end: "Wygrywa pierwsze zapełnione pastwisko.",
+  weidefreunde_pic_full: "Pięć różnych zwierząt."
 });
 I18n.markTextLoaded("pl");

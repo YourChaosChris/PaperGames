@@ -25,6 +25,13 @@ Object.assign(STRINGS.fr, {
     weidefreunde_history_farm_title: "Les animaux de la ferme",
     weidefreunde_history_farm_p1: "Les vaches, les moutons, les cochons, les poules et les chevaux comptent parmi les premiers animaux que les enfants apprennent à nommer. Les livres d'images, les jouets et les jeux pour les petits les utilisent depuis longtemps, parce que tout le monde les connaît et qu'ils se distinguent bien les uns des autres.",
     weidefreunde_history_modern_title: "Cette version",
-    weidefreunde_history_modern_p1: "Les amis du pré a été inventé pour PaperGames, avec ses propres règles et ses propres dessins. L'ordinateur renvoie les cartes dont il n'a pas besoin et essaie de ne pas aider les autres."
+    weidefreunde_history_modern_p1: "Les amis du pré a été inventé pour PaperGames, avec ses propres règles et ses propres dessins. L'ordinateur renvoie les cartes dont il n'a pas besoin et essaie de ne pas aider les autres.",
+  weidefreunde_sum_goal: "Sois le premier à avoir les cinq animaux dans ton pré.",
+  weidefreunde_sum_step1: "Lance le dé.",
+  weidefreunde_sum_step2: "Prends cet animal dans la cour s'il te manque encore.",
+  weidefreunde_sum_step3: "Avec le fermier, tu choisis n'importe quel animal.",
+  weidefreunde_pic_take: "Le dé montre le cochon : prends le cochon.",
+  weidefreunde_sum_end: "Le premier pâturage plein gagne.",
+  weidefreunde_pic_full: "Cinq animaux différents."
 });
 I18n.markTextLoaded("fr");

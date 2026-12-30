@@ -895,5 +895,41 @@ for (const [core, d, name] of [["calcudoku", P.CALCUDOKU, "calcudoku"], ["killer
   ok(pr.row[pr.row.length - 2] !== pr.next && pr.answers.indexOf(pr.next) >= 0, "patternrow: next sign");
 }
 
+// ---- group 11: easy games ----
+{
+  const load = (g) => { require("../rule-pics/" + g + ".js"); return P[g.toUpperCase()]; };
+  const sb = load("suchbild");
+  ok(sb.odd >= 0 && sb.odd < sb.size[0] * sb.size[1], "suchbild: one odd sign");
+  const as = load("animalsudoku");
+  {
+    const four = (l) => new Set(l).size === 4, R = as.rows, I = [0, 1, 2, 3];
+    ok(R.every(four) && I.every((c) => four(R.map((r) => r[c]))) && I.every((b) => four(I.map((i) => R[Math.floor(b / 2) * 2 + Math.floor(i / 2)][(b % 2) * 2 + (i % 2)]))) && R[as.gap[0]][as.gap[1]] === "cat", "animalsudoku: a full grid, the cat is missing");
+  }
+  const zw = load("zoowurf");
+  ok(zw.card.length >= 3 && zw.dice.some((d) => zw.card.indexOf(d) >= 0) && zw.dice.indexOf("paw") >= 0, "zoowurf: cow and paw");
+  const pf = load("pfotenwurf");
+  ok(pf.dice.length === 5 && pf.dice.filter((d) => d === "cat" || d === "paw").length === pf.same, "pfotenwurf: three cats");
+  const kk = load("klappenkasten");
+  {
+    const sum = (l) => l.reduce((a, b) => a + b, 0);
+    ok(sum(kk.dice) === sum(kk.close) && kk.close.every((n) => kk.closed.indexOf(n) < 0), "klappenkasten: 1 + 7");
+  }
+  const sw = load("steckwuerfeln");
+  ok(sw.dice[0] + sw.dice[1] === 6 && sw.dice[0] !== sw.dice[1], "steckwuerfeln: 6 or 2 and 4");
+  const wf = load("weidefreunde");
+  ok(wf.farm.indexOf(wf.die) >= 0 && wf.pasture.indexOf(wf.die) < 0, "weidefreunde: the pig is taken");
+  const lu = load("ludo");
+  ok(lu.die === 6 && lu.move > 0 && lu.move < 6, "ludo: a six starts");
+  const ct = load("categories");
+  ok(ct.rows.every((r) => (r[0] === r[1] ? r[2] === 5 && r[3] === 5 : r[1] ? r[2] === 10 && r[3] === 10 : r[2] === 20 && !r[3])), "categories: 5, 10, 20");
+  const fc = load("freecell");
+  {
+    const red = (n) => n.slice(-1) === "\u2665" || n.slice(-1) === "\u2666";
+    ok(Number(fc.onto[0].slice(0, -1)) === Number(fc.onto[1].slice(0, -1)) + 1 && red(fc.onto[0]) !== red(fc.onto[1]) && fc.base[0].slice(-1) === fc.base[1].slice(-1), "freecell: stack and base");
+  }
+  const ms = load("minesweeper");
+  ok(ms.mines.length === 1 && ms.open.length === 8, "minesweeper: one mine");
+}
+
 console.log("rule-pictures: " + fails + " failures");
 process.exit(fails ? 1 : 0);

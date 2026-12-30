@@ -41,5 +41,12 @@ Object.assign(STRINGS.fr, {
     ludo_history_legacy_p1: "Le Ludo a de proches cousins dans le monde entier. Aux États-Unis, le Parcheesi - déposé dès 1874, plus de vingt ans avant le Ludo lui-même - proposait sa propre version américanisée du Pachisi, avec ses propres règles de plateau et de capture. Le jeu de plateau anglais Sorry!, publié pour la première fois dans les années 1930, a repris l'idée centrale du Ludo (course et capture) en y ajoutant des déplacements tirés de cartes et des cases spéciales supplémentaires.",
     ludo_history_legacy_p2: "Aujourd'hui, le Ludo se joue de la cour de récréation jusqu'aux applications mobiles ; son plateau en croix et ses quatre coins colorés restent immédiatement reconnaissables plus d'un siècle après ce premier brevet anglais - et des siècles après les pions vivants du légendaire jeu de cour d'Akbar.",
     ludo_history_six_p: "En plus du plateau classique pour quatre, il existe des plateaux à six branches pour jusqu’à six joueurs ; chaque couleur en plus reçoit sa branche, sa maison et sa colonne d’arrivée. PaperGames propose un tel plateau au choix, avec les mêmes règles.",
+  ludo_sum_goal: "Amène en premier tes quatre pions à l'arrivée.",
+  ludo_sum_step1: "Lance le dé.",
+  ludo_sum_step2: "Avec un 6, un pion peut quitter le départ.",
+  ludo_sum_step3: "Avance un pion du nombre obtenu.",
+  ludo_pic_out: "Un 6 : le pion quitte le départ.",
+  ludo_pic_move: "Un 3 : trois pas en avant.",
+  ludo_sum_end: "Le premier avec ses quatre pions à l'arrivée gagne."
 });
 I18n.markTextLoaded("fr");

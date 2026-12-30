@@ -23,6 +23,13 @@ Object.assign(STRINGS.en, {
     freecell_history_spread_p2: "Microsoft's version shipped with a fixed set of 32,000 numbered deals rather than a fresh random shuffle each time, which let players compare notes and replay a specific deal - a convention this PaperGames version doesn't follow, generating a genuinely fresh shuffle every time instead.",
     freecell_history_modern_title: "The Deal That (Almost) Always Wins",
     freecell_history_modern_p1: "Because every card is visible from the start, Four Cells Patience is unusually well-suited to computer analysis: of Microsoft's original 32,000 numbered deals, exhaustive solver searches found that all but one - deal number 11,982 - are solvable, a piece of trivia fans of the game still bring up decades later.",
-    freecell_history_modern_p2: "Later research pushed the analysis further, confirming that only a handful of deals among the first million numbered games are unsolvable - which is why a plain random shuffle, as this version uses, is such a safe bet: the odds of landing on one of those rare exceptions are vanishingly small."
+    freecell_history_modern_p2: "Later research pushed the analysis further, confirming that only a handful of deals among the first million numbered games are unsolvable - which is why a plain random shuffle, as this version uses, is such a safe bet: the odds of landing on one of those rare exceptions are vanishingly small.",
+    freecell_sum_goal: "Move all cards to the four bases.",
+    freecell_sum_step1: "In a column, put a card on one that is one higher and of the other colour.",
+    freecell_sum_step2: "Each free cell holds one card.",
+    freecell_sum_step3: "Bases go up from the ace, one suit each.",
+    freecell_pic_stack: "The red 8 goes on the black 9.",
+    freecell_pic_base: "Ace, then 2 of clubs.",
+    freecell_sum_end: "Solved when all four bases are complete.",
 });
 I18n.markTextLoaded("en");

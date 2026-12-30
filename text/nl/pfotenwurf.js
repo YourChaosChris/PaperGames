@@ -21,6 +21,12 @@ Object.assign(STRINGS.nl, {
     pfotenwurf_history_family_title: "Een familie van dobbelspellen",
     pfotenwurf_history_family_p1: "Pootjesworp hoort bij een familie van dobbelspellen waarin je vijf dobbelstenen tot drie keer per beurt mag gooien en het resultaat in een van meerdere vakken schrijft. Het oudste beschreven spel van deze soort is Yacht, uit een spellenboek van 1938. Verwante spellen zijn het Engelse Poker Dice, het Latijns-Amerikaanse Generala en Yatzy, dat vooral in de Noordse landen wordt gespeeld.",
     pfotenwurf_history_modern_title: "Deze versie",
-    pfotenwurf_history_modern_p1: "Pootjesworp is gemaakt voor PaperGames, met eigen regels: dieren in plaats van getallen, een poot als joker, elf vakken met plaatjes en niets om uit te rekenen. De dierentekeningen zijn dezelfde als bij Dierentuinworp."
+    pfotenwurf_history_modern_p1: "Pootjesworp is gemaakt voor PaperGames, met eigen regels: dieren in plaats van getallen, een poot als joker, elf vakken met plaatjes en niets om uit te rekenen. De dierentekeningen zijn dezelfde als bij Dierentuinworp.",
+  pfotenwurf_sum_goal: "Behaal de meeste punten met de dieren‐dobbelstenen.",
+  pfotenwurf_sum_step1: "Gooi maximaal drie keer.",
+  pfotenwurf_sum_step2: "Houd de dobbelstenen die je wilt.",
+  pfotenwurf_sum_step3: "Vul daarna een vrijevak in.",
+  pfotenwurf_pic_keep: "Twee katten en een poot: drie katten.",
+  pfotenwurf_sum_end: "Na alle elf velden wint de meeste punten."
 });
 I18n.markTextLoaded("nl");

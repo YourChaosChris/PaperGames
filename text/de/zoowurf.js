@@ -27,6 +27,13 @@ Object.assign(STRINGS.de, {
     zoowurf_history_zoo_title: "Zootiere",
     zoowurf_history_zoo_p1: "Löwen, Elefanten, Giraffen, Affen und Pinguine sind Tiere, deren Namen Kinder früh lernen, aus Bilderbüchern, von Spielzeug und aus dem Zoo. Sie sehen so verschieden aus, dass eine kleine Zeichnung reicht, um sie auseinanderzuhalten.",
     zoowurf_history_modern_title: "Diese Version",
-    zoowurf_history_modern_p1: "Zoowurf wurde für PaperGames gemacht, mit eigenen Regeln und eigenen Zeichnungen. Jede Person sammelt Tiere auf einer eigenen Karte, mit einem Wurf pro Zug. Der Computergegner wählt die offene Karte, die ihm die meisten Punkte pro Zug bringt."
+    zoowurf_history_modern_p1: "Zoowurf wurde für PaperGames gemacht, mit eigenen Regeln und eigenen Zeichnungen. Jede Person sammelt Tiere auf einer eigenen Karte, mit einem Wurf pro Zug. Der Computergegner wählt die offene Karte, die ihm die meisten Punkte pro Zug bringt.",
+    zoowurf_sum_goal: "Fülle Tierkarten und sammle Punkte.",
+    zoowurf_sum_step1: "Würfle mit so vielen Würfeln, wie deine Karte noch braucht.",
+    zoowurf_sum_step2: "Passende Tiere kommen auf die Karte.",
+    zoowurf_sum_step3: "Eine Pfote ist ein Joker: Leg sie auf ein fehlendes Tier.",
+    zoowurf_pic_card: "Eine Karte mit drei Tieren.",
+    zoowurf_pic_roll: "Kuh und Pfote zählen.",
+    zoowurf_sum_end: "Eine volle Karte bringt einen Punkt je Tier.",
 });
 I18n.markTextLoaded("de");

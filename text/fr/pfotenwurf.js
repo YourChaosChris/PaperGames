@@ -21,6 +21,12 @@ Object.assign(STRINGS.fr, {
     pfotenwurf_history_family_title: "Une famille de jeux de dés",
     pfotenwurf_history_family_p1: "Le Lancer de pattes appartient à une famille de jeux de dés où l’on peut lancer cinq dés jusqu’à trois fois par tour et inscrire le résultat dans l’une de plusieurs cases. Le plus ancien jeu de ce type que l’on connaisse par écrit est Yacht, décrit dans un livre de jeux de 1938. Des jeux proches sont le Poker Dice anglais, la Generala d’Amérique latine et le Yatzy, joué surtout dans les pays nordiques.",
     pfotenwurf_history_modern_title: "Cette version",
-    pfotenwurf_history_modern_p1: "Le Lancer de pattes a été créé pour PaperGames, avec ses propres règles : des animaux au lieu de chiffres, une patte comme joker, onze cases illustrées et aucun calcul. Les dessins d’animaux sont les mêmes que dans Lancer au zoo."
+    pfotenwurf_history_modern_p1: "Le Lancer de pattes a été créé pour PaperGames, avec ses propres règles : des animaux au lieu de chiffres, une patte comme joker, onze cases illustrées et aucun calcul. Les dessins d’animaux sont les mêmes que dans Lancer au zoo.",
+  pfotenwurf_sum_goal: "Marque le plus de points avec les dés d'animaux.",
+  pfotenwurf_sum_step1: "Lance jusqu'à trois fois.",
+  pfotenwurf_sum_step2: "Garde les dés qui te plaisent.",
+  pfotenwurf_sum_step3: "Puis remplis une case libre.",
+  pfotenwurf_pic_keep: "Deux chats et une patte : trois chats.",
+  pfotenwurf_sum_end: "Après les onze cases, le plus de points l'emporte."
 });
 I18n.markTextLoaded("fr");

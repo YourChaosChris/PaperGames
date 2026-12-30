@@ -25,6 +25,13 @@ Object.assign(STRINGS.fr, {
     sw_history_old_title: "Un petit jeu en bois",
     sw_history_old_p1: "Un plateau avec des trous numérotés, des fiches libres et deux dés : de tels jeux sont fabriqués comme petits jeux de poche en bois et vendus comme jeux de dés simples pour enfants et adultes. Plusieurs fabricants en proposent une version sous leur propre nom. Les règles sont très simples et se sont transmises en jouant, si bien que les détails varient – par exemple ce que signifie un double six, ou si tout le monde utilise le même plateau.",
     sw_history_version_title: "Cette version",
-    sw_history_version_p1: "Steckwürfeln suit les règles habituelles : trous 2 à 12, une ou deux fiches par lancer, les trous libres comme points. Le double six, le nombre de manches et le plateau commun sont des choix. Le nom et les dessins sont les nôtres."
+    sw_history_version_p1: "Steckwürfeln suit les règles habituelles : trous 2 à 12, une ou deux fiches par lancer, les trous libres comme points. Le double six, le nombre de manches et le plateau commun sont des choix. Le nom et les dessins sont les nôtres.",
+  steckwuerfeln_sum_goal: "Bouche les trous et marque peu de points.",
+  steckwuerfeln_sum_step1: "Lance deux dés.",
+  steckwuerfeln_sum_step2: "Bouche le trou de la somme, ou les deux trous des deux dés.",
+  steckwuerfeln_sum_step3: "Puis relance.",
+  steckwuerfeln_pic_sum: "2 et 4 : bouche le 6.",
+  steckwuerfeln_pic_two: "Ou bouche le 2 et le 4.",
+  steckwuerfeln_sum_end: "Si rien ne va, les nombres libres sont tes points. Le moins de points gagne."
 });
 I18n.markTextLoaded("fr");

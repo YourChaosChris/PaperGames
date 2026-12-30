@@ -29,6 +29,13 @@ Object.assign(STRINGS.es, {
     animalsudoku_history_small_title: "Tableros pequeños y dibujos",
     animalsudoku_history_small_p1: "Cuando el sudoku se hizo popular en todo el mundo a mediados de los años 2000, aparecieron versiones más pequeñas de 4 x 4 y 6 x 6 casillas y versiones con dibujos en lugar de cifras, sobre todo para niños: la regla es la misma, pero hay menos cosas que recordar a la vez.",
     animalsudoku_history_modern_title: "Cómo crea PaperGames cada sudoku",
-    animalsudoku_history_modern_p1: "Cada sudoku de aquí sale del generador propio de PaperGames. Llena un tablero completo al azar y luego quita animales uno a uno, pero solo mientras el sudoku conserve exactamente una solución y siga pudiendo resolverse con los dos pasos más sencillos: solo un animal cabe en una casilla, o un animal solo tiene una casilla libre en una fila, columna o bloque."
+    animalsudoku_history_modern_p1: "Cada sudoku de aquí sale del generador propio de PaperGames. Llena un tablero completo al azar y luego quita animales uno a uno, pero solo mientras el sudoku conserve exactamente una solución y siga pudiendo resolverse con los dos pasos más sencillos: solo un animal cabe en una casilla, o un animal solo tiene una casilla libre en una fila, columna o bloque.",
+  animalsudoku_sum_goal: "Cada animal una vez en cada fila, columna y bloque.",
+  animalsudoku_sum_step1: "Elige un animal.",
+  animalsudoku_sum_step2: "Toca una casilla vacía.",
+  animalsudoku_sum_step3: "Los animales con un marco grueso se quedan.",
+  animalsudoku_pic_gap: "Una casilla está vacía. Falta el gato.",
+  animalsudoku_sum_end: "Resuelto cuando cada casilla está rellenada correctamente.",
+  animalsudoku_pic_done: "Resuelto."
 });
 I18n.markTextLoaded("es");

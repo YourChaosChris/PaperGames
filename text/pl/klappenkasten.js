@@ -23,6 +23,13 @@ Object.assign(STRINGS.pl, {
     kk_history_old_title: "Gra z gospody i ze statku",
     kk_history_old_p1: "„Shut the box”, jak mówi się w krajach anglojęzycznych, to tradycyjna gra w kości: rząd ponumerowanych klapek, dwie kości i trochę rachunków w pamięci. Często łączy się ją z rybakami, marynarzami i gospodami, ale gdzie i kiedy dokładnie powstała, nie jest wiarygodnie udokumentowane. Pudełka z 9 lub 12 klapkami sprzedaje się do dziś, a zasady różnią się nieco w zależności od domu – na przykład tym, kiedy wolno rzucać jedną kością.",
     kk_history_version_title: "Ta wersja",
-    kk_history_version_p1: "Klappenkasten używa powszechnych zasad: klapki od 1 do 9 lub od 1 do 12, jedna kość po zamknięciu wysokich klapek i otwarte klapki jako punkty. Nazwa to zwykły niemiecki opis gry; rysunki powstały dla PaperGames."
+    kk_history_version_p1: "Klappenkasten używa powszechnych zasad: klapki od 1 do 9 lub od 1 do 12, jedna kość po zamknięciu wysokich klapek i otwarte klapki jako punkty. Nazwa to zwykły niemiecki opis gry; rysunki powstały dla PaperGames.",
+  klappenkasten_sum_goal: "Zamknij klapki i miej jak najmniej punktów.",
+  klappenkasten_sum_step1: "Rzuć dwoma kośćmi.",
+  klappenkasten_sum_step2: "Zamknij klapki, których suma odpowiada rzutowi.",
+  klappenkasten_sum_step3: "Następnie rzuć ponownie.",
+  klappenkasten_pic_roll: "5 i 3 daje 8.",
+  klappenkasten_pic_close: "Możesz zamknąć 1 i 7.",
+  klappenkasten_sum_end: "Jeśli nic nie pasuje, otwarte liczby to Twoje punkty. Wygrywa najmniejsza liczba punktów."
 });
 I18n.markTextLoaded("pl");

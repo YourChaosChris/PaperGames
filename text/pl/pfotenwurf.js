@@ -21,6 +21,12 @@ Object.assign(STRINGS.pl, {
     pfotenwurf_history_family_title: "Rodzina gier w kości",
     pfotenwurf_history_family_p1: "Rzut łapką należy do rodziny gier w kości, w których można rzucić pięcioma kośćmi do trzech razy w kolejce i zapisać wynik w jednym z kilku pól. Najstarszą opisaną grą tego rodzaju jest Yacht, przedstawiony w książce z grami z 1938 roku. Pokrewne gry to angielski Poker Dice, latynoamerykańska Generala i Yatzy, w które gra się głównie w krajach nordyckich.",
     pfotenwurf_history_modern_title: "Ta wersja",
-    pfotenwurf_history_modern_p1: "Rzut łapką powstał dla PaperGames, z własnymi zasadami: zwierzęta zamiast liczb, łapa jako joker, jedenaście pól z obrazkami i nic do liczenia. Rysunki zwierząt są takie same jak w grze Rzut w zoo."
+    pfotenwurf_history_modern_p1: "Rzut łapką powstał dla PaperGames, z własnymi zasadami: zwierzęta zamiast liczb, łapa jako joker, jedenaście pól z obrazkami i nic do liczenia. Rysunki zwierząt są takie same jak w grze Rzut w zoo.",
+  pfotenwurf_sum_goal: "Zdobyj jak najwięcej punktów za pomocą kości ze zwierzętami.",
+  pfotenwurf_sum_step1: "Rzuć do trzech razy.",
+  pfotenwurf_sum_step2: "Zostaw kości, które chcesz.",
+  pfotenwurf_sum_step3: "Następnie wypełnij jedno wolne pole.",
+  pfotenwurf_pic_keep: "Dwa koty i łapa: trzy koty.",
+  pfotenwurf_sum_end: "Po wszystkich jedenastu polach wygrywa największa liczba punktów."
 });
 I18n.markTextLoaded("pl");

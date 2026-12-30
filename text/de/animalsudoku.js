@@ -29,6 +29,13 @@ Object.assign(STRINGS.de, {
     animalsudoku_history_small_title: "Kleine Felder und Bilder",
     animalsudoku_history_small_p1: "Als Sudoku Mitte der 2000er-Jahre weltweit beliebt wurde, kamen kleinere Fassungen mit 4 x 4 und 6 x 6 Kästchen und Fassungen mit Bildern statt Ziffern auf, vor allem für Kinder: Die Regel ist dieselbe, aber man muss weniger auf einmal im Kopf behalten.",
     animalsudoku_history_modern_title: "Wie PaperGames jedes Rätsel baut",
-    animalsudoku_history_modern_p1: "Jedes Rätsel hier stammt aus dem eigenen Generator von PaperGames. Er füllt ein ganzes Feld zufällig und nimmt dann Tier um Tier weg – aber nur, solange das Rätsel genau eine Lösung behält und sich noch mit den zwei einfachsten Schritten lösen lässt: Nur ein Tier passt in ein Kästchen, oder ein Tier hat in einer Zeile, Spalte oder einem Block nur noch ein Kästchen frei."
+    animalsudoku_history_modern_p1: "Jedes Rätsel hier stammt aus dem eigenen Generator von PaperGames. Er füllt ein ganzes Feld zufällig und nimmt dann Tier um Tier weg – aber nur, solange das Rätsel genau eine Lösung behält und sich noch mit den zwei einfachsten Schritten lösen lässt: Nur ein Tier passt in ein Kästchen, oder ein Tier hat in einer Zeile, Spalte oder einem Block nur noch ein Kästchen frei.",
+    animalsudoku_sum_goal: "Jedes Tier genau einmal in jeder Zeile, Spalte und jedem Block.",
+    animalsudoku_sum_step1: "Wähle ein Tier.",
+    animalsudoku_sum_step2: "Tippe ein leeres Kästchen an.",
+    animalsudoku_sum_step3: "Tiere, die schon da sind, bleiben stehen.",
+    animalsudoku_pic_gap: "Ein Kästchen ist leer. Es fehlt die Katze.",
+    animalsudoku_sum_end: "Gelöst, wenn alle Kästchen richtig gefüllt sind.",
+    animalsudoku_pic_done: "Gelöst.",
 });
 I18n.markTextLoaded("de");

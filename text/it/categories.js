@@ -24,6 +24,12 @@ Object.assign(STRINGS.it, {
     categories_history_names_p2: "Le regole sono in sostanza le stesse ovunque: una lettera a caso, un elenco di categorie, una corsa contro il tempo o contro il giocatore più veloce, e punti per le risposte a cui nessun altro ha pensato. Da un luogo all'altro cambiano soprattutto le categorie e il modo di scegliere la lettera.",
     categories_history_origin_title: "Un'origine che nessuno ha scritto",
     categories_history_origin_p1: "Poiché il gioco non richiede altro che carta e penna, si è diffuso da persona a persona – a scuola, in famiglia, nei lunghi viaggi – e non tramite un editore. Non se ne conosce l'inventore né una data o un luogo d'origine documentati in modo affidabile; le affermazioni contrarie sono di solito aneddoti.",
-    categories_history_origin_p2: "Ciò che è ben documentato è che da generazioni è un passatempo diffuso in molti paesi, e che le versioni commerciali in scatola, con carte delle categorie stampate e dadi per la lettera, sono arrivate molto più tardi. PaperGames resta fedele alla forma tradizionale con carta e penna e si occupa solo dei compiti dell'arbitro: estrarre la lettera, tenere il tempo e sommare i punti."
+    categories_history_origin_p2: "Ciò che è ben documentato è che da generazioni è un passatempo diffuso in molti paesi, e che le versioni commerciali in scatola, con carte delle categorie stampate e dadi per la lettera, sono arrivate molto più tardi. PaperGames resta fedele alla forma tradizionale con carta e penna e si occupa solo dei compiti dell'arbitro: estrarre la lettera, tenere il tempo e sommare i punti.",
+  categories_sum_goal: "Trova parole che iniziano con la lettera estratta.",
+  categories_sum_step1: "Estrai una lettera.",
+  categories_sum_step2: "Ognuno scrive una parola per ogni categoria.",
+  categories_sum_step3: "Quindi confronta le risposte.",
+  categories_pic_points: "Stessa parola: 5. Parole diverse: 10. Una sola risposta: 20.",
+  categories_sum_end: "Alla fine dei round, vince chi ha più punti."
 });
 I18n.markTextLoaded("it");

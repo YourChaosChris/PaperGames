@@ -41,5 +41,12 @@ Object.assign(STRINGS.nl, {
     ludo_history_legacy_p1: "Ludo heeft wereldwijd nauwe verwanten. In de Verenigde Staten bood Parcheesi - al in 1874 als merk vastgelegd, meer dan twintig jaar vóór Ludo zelf - een eigen veramerikaniseerde versie van Pachisi, met eigen bord- en slagregels. Het Engelse bordspel Sorry!, voor het eerst uitgegeven in de jaren dertig, nam Ludo's kernidee van rennen en slaan over en voegde daar met kaarten getrokken zetten en extra speciale vakjes aan toe.",
     ludo_history_legacy_p2: "Vandaag wordt Ludo gespeeld van het schoolplein tot de app store; het kruisvormige bord met vier gekleurde hoeken is nog altijd meteen herkenbaar, meer dan een eeuw na dat eerste Engelse patent - en eeuwen na de levende speelstukken van Akbars legendarische hofspel.",
     ludo_history_six_p: "Naast het klassieke bord voor vier zijn er ook borden met zes armen voor maximaal zes spelers; elke extra kleur krijgt een eigen arm, huis en eindkolom. PaperGames biedt zo'n bord als keuze aan, met dezelfde regels.",
+  ludo_sum_goal: "Breng als eerste alle vier de pionnen naar het doel.",
+  ludo_sum_step1: "Gooi de dobbelsteen.",
+  ludo_sum_step2: "Met een 6 mag een pion het startvak verlaten.",
+  ludo_sum_step3: "Verplaats één pion met het aantal ogen.",
+  ludo_pic_out: "Een 6: de pion verlaat het startvak.",
+  ludo_pic_move: "Een 3: drie stappen vooruit.",
+  ludo_sum_end: "Degene die als eerste alle vier de pionnen in het doel heeft, wint."
 });
 I18n.markTextLoaded("nl");

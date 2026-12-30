@@ -25,6 +25,13 @@ Object.assign(STRINGS.en, {
     weidefreunde_history_farm_title: "Farm Animals",
     weidefreunde_history_farm_p1: "Cows, sheep, pigs, hens and horses are among the first animals children learn to name. Picture books, toys and games for little ones have used them for a long time, because everyone knows them and they look different from each other.",
     weidefreunde_history_modern_title: "This Version",
-    weidefreunde_history_modern_p1: "Pasture Friends was invented for PaperGames, with its own rules and its own drawings. The computer opponent sends back the cards it does not need and tries not to help the others."
+    weidefreunde_history_modern_p1: "Pasture Friends was invented for PaperGames, with its own rules and its own drawings. The computer opponent sends back the cards it does not need and tries not to help the others.",
+    weidefreunde_sum_goal: "Be first to have all five animals on your pasture.",
+    weidefreunde_sum_step1: "Roll the die.",
+    weidefreunde_sum_step2: "Take that animal from the yard if you still need it.",
+    weidefreunde_sum_step3: "The farmer lets you choose any animal.",
+    weidefreunde_pic_take: "A pig is rolled: take the pig.",
+    weidefreunde_sum_end: "The first full pasture wins.",
+    weidefreunde_pic_full: "Five different animals.",
 });
 I18n.markTextLoaded("en");

@@ -21,6 +21,12 @@ Object.assign(STRINGS.en, {
     pfotenwurf_history_family_title: "A family of dice games",
     pfotenwurf_history_family_p1: "Critter Roll belongs to a family of dice games in which five dice may be rolled up to three times per turn and the result is written into one of several boxes. The oldest documented member is Yacht, described in a book of games in 1938. Related games are the English Poker Dice, the Latin American Generala and Yatzy, which is played above all in the Nordic countries.",
     pfotenwurf_history_modern_title: "This Version",
-    pfotenwurf_history_modern_p1: "Critter Roll was made for PaperGames, with its own rules: animals instead of numbers, a paw as a joker, eleven fields with pictures and no sums to work out. The animal drawings are the same as in Zoo Toss."
+    pfotenwurf_history_modern_p1: "Critter Roll was made for PaperGames, with its own rules: animals instead of numbers, a paw as a joker, eleven fields with pictures and no sums to work out. The animal drawings are the same as in Zoo Toss.",
+    pfotenwurf_sum_goal: "Score the most points with animal dice.",
+    pfotenwurf_sum_step1: "Roll up to three times.",
+    pfotenwurf_sum_step2: "Keep the dice you like.",
+    pfotenwurf_sum_step3: "Then fill one free field.",
+    pfotenwurf_pic_keep: "Two cats and a paw: three cats.",
+    pfotenwurf_sum_end: "After all eleven fields the most points win.",
 });
 I18n.markTextLoaded("en");

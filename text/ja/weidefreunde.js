@@ -25,6 +25,13 @@ Object.assign(STRINGS.ja, {
     weidefreunde_history_farm_title: "牧場のどうぶつ",
     weidefreunde_history_farm_p1: "牛、羊、ぶた、にわとり、馬は、子どもが最初に名前をおぼえるどうぶつです。絵本やおもちゃ、小さな子向けのゲームでは、だれもが知っていて、おたがいに見分けやすいので、ずっと前から使われてきました。",
     weidefreunde_history_modern_title: "このバージョン",
-    weidefreunde_history_modern_p1: "「牧場のなかま」はPaperGamesのために考えられた、オリジナルのルールと絵のゲームです。コンピューターは、いらないカードをもどし、ほかの人を助けないようにします。"
+    weidefreunde_history_modern_p1: "「牧場のなかま」はPaperGamesのために考えられた、オリジナルのルールと絵のゲームです。コンピューターは、いらないカードをもどし、ほかの人を助けないようにします。",
+  weidefreunde_sum_goal: "牧場に5種類の動物を最初に揃えましょう。",
+  weidefreunde_sum_step1: "サイコロを振ります。",
+  weidefreunde_sum_step2: "まだ必要な場合は、その動物を庭から取ります。",
+  weidefreunde_sum_step3: "農夫が好きな動物を選ばせてくれます。",
+  weidefreunde_pic_take: "ブタが出ました：ブタを取ります。",
+  weidefreunde_sum_end: "最初に牧場が埋まった人の勝ちです。",
+  weidefreunde_pic_full: "5種類の異なる動物。"
 });
 I18n.markTextLoaded("ja");

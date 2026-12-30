@@ -25,6 +25,13 @@ Object.assign(STRINGS.ja, {
     sw_history_old_title: "小さな木のゲーム",
     sw_history_old_p1: "番号つきの穴、ばらばらのペグ、2つのサイコロ。こうしたゲームは小さな木製のポケットゲームとして作られ、子どもから大人まで遊べる簡単なサイコロゲームとして売られています。何社かが自社の名前で出しています。ルールはとても単純で、遊びながら伝わってきたため、6のゾロ目の意味や、全員が同じボードを使うかどうかなど、細部は違います。",
     sw_history_version_title: "このバージョン",
-    sw_history_version_p1: "Steckwürfelnは一般的なルールに従います。穴は2〜12、1回の目で1本または2本のペグ、空いた穴が点数です。6のゾロ目、ラウンド数、共通ボードは選べます。名前も絵も独自のものです。"
+    sw_history_version_p1: "Steckwürfelnは一般的なルールに従います。穴は2〜12、1回の目で1本または2本のペグ、空いた穴が点数です。6のゾロ目、ラウンド数、共通ボードは選べます。名前も絵も独自のものです。",
+  steckwuerfeln_sum_goal: "穴を埋めてポイントを少なく抑えましょう。",
+  steckwuerfeln_sum_step1: "サイコロを2つ振ります。",
+  steckwuerfeln_sum_step2: "合計の穴、または個別のサイコロの2つの穴を塞ぎます。",
+  steckwuerfeln_sum_step3: "その後、もう一度振ります。",
+  steckwuerfeln_pic_sum: "2と4：6を塞ぎます。",
+  steckwuerfeln_pic_two: "または2と4を塞ぎます。",
+  steckwuerfeln_sum_end: "何も合わない場合、空いている数字があなたのポイントになります。ポイントが最も少ない人の勝ちです。"
 });
 I18n.markTextLoaded("ja");

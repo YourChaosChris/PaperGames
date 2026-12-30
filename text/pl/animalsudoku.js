@@ -29,6 +29,13 @@ Object.assign(STRINGS.pl, {
     animalsudoku_history_small_title: "Małe plansze i obrazki",
     animalsudoku_history_small_p1: "Gdy w połowie lat 2000 sudoku stało się popularne na całym świecie, pojawiły się mniejsze wersje z 4 x 4 i 6 x 6 polami oraz wersje z obrazkami zamiast cyfr, zwłaszcza dla dzieci: zasada jest ta sama, ale naraz trzeba pamiętać mniej.",
     animalsudoku_history_modern_title: "Jak PaperGames tworzy każdą łamigłówkę",
-    animalsudoku_history_modern_p1: "Każda łamigłówka pochodzi z własnego generatora PaperGames. Wypełnia on losowo całą planszę, a potem zdejmuje zwierzęta jedno po drugim - ale tylko dopóki łamigłówka ma dokładnie jedno rozwiązanie i da się ją rozwiązać dwoma najprostszymi krokami: na pole pasuje tylko jedno zwierzę albo zwierzę ma w wierszu, kolumnie lub bloku już tylko jedno wolne pole."
+    animalsudoku_history_modern_p1: "Każda łamigłówka pochodzi z własnego generatora PaperGames. Wypełnia on losowo całą planszę, a potem zdejmuje zwierzęta jedno po drugim - ale tylko dopóki łamigłówka ma dokładnie jedno rozwiązanie i da się ją rozwiązać dwoma najprostszymi krokami: na pole pasuje tylko jedno zwierzę albo zwierzę ma w wierszu, kolumnie lub bloku już tylko jedno wolne pole.",
+  animalsudoku_sum_goal: "Każde zwierzę raz w każdym wierszu, kolumnie i bloku.",
+  animalsudoku_sum_step1: "Wybierz zwierzę.",
+  animalsudoku_sum_step2: "Dotknij pustego pola.",
+  animalsudoku_sum_step3: "Zwierzęta z grubą ramką zostają.",
+  animalsudoku_pic_gap: "Jedno pole jest puste. Brakuje kota.",
+  animalsudoku_sum_end: "Rozwiązane, gdy każde pole jest poprawnie wypełnione.",
+  animalsudoku_pic_done: "Rozwiązane."
 });
 I18n.markTextLoaded("pl");

@@ -25,6 +25,13 @@ Object.assign(STRINGS.de, {
     weidefreunde_history_farm_title: "Bauernhoftiere",
     weidefreunde_history_farm_p1: "Kühe, Schafe, Schweine, Hühner und Pferde gehören zu den ersten Tieren, die Kinder benennen lernen. Bilderbücher, Spielzeug und Spiele für die Kleinen benutzen sie seit langem, weil jeder sie kennt und sie sich gut voneinander unterscheiden.",
     weidefreunde_history_modern_title: "Diese Fassung",
-    weidefreunde_history_modern_p1: "Weidefreunde wurde für PaperGames erfunden, mit eigenen Regeln und eigenen Zeichnungen. Der Computer-Gegner schickt die Karten zurück, die er nicht braucht, und versucht, den anderen nicht zu helfen."
+    weidefreunde_history_modern_p1: "Weidefreunde wurde für PaperGames erfunden, mit eigenen Regeln und eigenen Zeichnungen. Der Computer-Gegner schickt die Karten zurück, die er nicht braucht, und versucht, den anderen nicht zu helfen.",
+    weidefreunde_sum_goal: "Hab als Erster alle fünf Tiere auf der Weide.",
+    weidefreunde_sum_step1: "Würfle.",
+    weidefreunde_sum_step2: "Nimm dieses Tier aus dem Hof, wenn es dir noch fehlt.",
+    weidefreunde_sum_step3: "Beim Bauern darfst du ein beliebiges Tier wählen.",
+    weidefreunde_pic_take: "Gewürfelt ist das Schwein: Nimm das Schwein.",
+    weidefreunde_sum_end: "Die erste volle Weide gewinnt.",
+    weidefreunde_pic_full: "Fünf verschiedene Tiere.",
 });
 I18n.markTextLoaded("de");

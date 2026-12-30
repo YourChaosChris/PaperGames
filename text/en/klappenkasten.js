@@ -23,6 +23,13 @@ Object.assign(STRINGS.en, {
     kk_history_old_title: "A game for pubs and ships",
     kk_history_old_p1: "Shut the box, as English-speaking countries call it, is a traditional dice game: a row of numbered flaps, two dice and a little arithmetic. It is often connected with fishermen and sailors and with pubs, but where and when exactly it began is not documented reliably. Boxes with 9 or 12 flaps are sold to this day, and the rules differ a little from house to house - for example when a single die may be rolled.",
     kk_history_version_title: "This version",
-    kk_history_version_p1: "Klappenkasten uses the common rules: flaps 1 to 9 or 1 to 12, one die once the high flaps are closed, and the open flaps as points. The name is a plain German description of the game; the drawings were made for PaperGames."
+    kk_history_version_p1: "Klappenkasten uses the common rules: flaps 1 to 9 or 1 to 12, one die once the high flaps are closed, and the open flaps as points. The name is a plain German description of the game; the drawings were made for PaperGames.",
+    klappenkasten_sum_goal: "Close the flaps and keep your points low.",
+    klappenkasten_sum_step1: "Roll two dice.",
+    klappenkasten_sum_step2: "Close flaps that add up to the roll.",
+    klappenkasten_sum_step3: "Then roll again.",
+    klappenkasten_pic_roll: "5 and 3 make 8.",
+    klappenkasten_pic_close: "You may close 1 and 7.",
+    klappenkasten_sum_end: "If nothing fits, the open numbers are your points. Fewest points win.",
 });
 I18n.markTextLoaded("en");

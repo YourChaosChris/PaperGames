@@ -27,6 +27,13 @@ Object.assign(STRINGS.en, {
     zoowurf_history_zoo_title: "Zoo Animals",
     zoowurf_history_zoo_p1: "Lions, elephants, giraffes, monkeys and penguins are animals that children learn to name early, from picture books, toys and visits to the zoo. They look so different from each other that a small drawing is enough to tell them apart.",
     zoowurf_history_modern_title: "This Version",
-    zoowurf_history_modern_p1: "Zoo Toss was made for PaperGames, with its own rules and its own drawings. Every player collects animals on an own card, with one roll per turn. The computer opponent chooses the open card that brings it the most points per turn."
+    zoowurf_history_modern_p1: "Zoo Toss was made for PaperGames, with its own rules and its own drawings. Every player collects animals on an own card, with one roll per turn. The computer opponent chooses the open card that brings it the most points per turn.",
+    zoowurf_sum_goal: "Fill animal cards and collect points.",
+    zoowurf_sum_step1: "Roll as many dice as your card still needs.",
+    zoowurf_sum_step2: "Matching animals go on the card.",
+    zoowurf_sum_step3: "A paw is a joker: place it on any missing animal.",
+    zoowurf_pic_card: "A card with three animals.",
+    zoowurf_pic_roll: "Cow and paw count.",
+    zoowurf_sum_end: "A full card gives one point per animal.",
 });
 I18n.markTextLoaded("en");
