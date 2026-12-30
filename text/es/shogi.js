@@ -32,9 +32,9 @@ Object.assign(STRINGS.es, {
     shogi_history_modern_p2: "El shogi informático quedó durante mucho tiempo por detrás del ajedrez informático debido al enorme factor de ramificación que introduce la regla de colocación, pero a mediados de la década de 2010 programas como Ponanza ya habían derrotado de forma decisiva a los mejores profesionales, provocando los mismos debates sobre el juego entre humanos y ordenadores que el ajedrez había vivido una década o dos antes.",
   shogi_sum_goal: "Da jaque mate al rey enemigo.",
   shogi_sum_step1: "Toca tu pieza, entonces una casilla marcada. Tus piezas apártan de ti.",
-  shogi_sum_step2: "En las tres últimas filas la mayoría de las piezas pueden promoverse: se vuelven más fuertes.",
+  shogi_sum_step2: "En las tres filas del lado del rival, la mayoría de las piezas pueden promocionar: se vuelven más fuertes.",
   shogi_sum_step3: "Una pieza capturada es tuya. En vez de mover, más tarde puedes soltarla en una casilla vacía.",
-  shogi_pic_promote: "El peón cruza la línea gruesa a las tres filas traseras y se convierte en peón promovido.",
+  shogi_pic_promote: "El peón cruza la línea gruesa, entra en las tres filas del lado del rival y se convierte en peón promocionado.",
   shogi_pic_drop: "La torre captura a un general de plata. Va a tu mano (cuadro discontinuo) y más tarde vuelve al tablero, ahora de tu lado.",
   shogi_sum_end: "La partida termina cuando un rey está en jaque mate: está atacado y nada puede salvarlo."
 });

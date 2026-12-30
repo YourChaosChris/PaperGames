@@ -40,7 +40,7 @@ Object.assign(STRINGS.de, {
     schafkopf_sum_step1: "Reihum sagt jeder „weiter“ oder ein Spiel an.",
     schafkopf_sum_step2: "Sauspiel: Du rufst eine Sau. Wer sie hat, ist dein Partner, zunächst geheim.",
     schafkopf_sum_step3: "Bediene die angespielte Farbe. Alle Ober, alle Unter und die Herzen sind Trumpf.",
-    schafkopf_pic_trumps: "Die Trümpfe im Sauspiel, der stärkste zuerst: Ober, dann Unter, dann Herz.",
+    schafkopf_pic_trumps: "Die Trümpfe im Sauspiel, der stärkste zuerst: Ober, dann Unter, dann Herz. (A = Sau.)",
     schafkopf_pic_call: "Du hast Gras-Karten, aber nicht die Gras-Sau: Du darfst sie rufen.",
     schafkopf_sum_end: "Nach acht Stichen werden die Augen gezählt: Sau 11, Zehn 10, König 4, Ober 3, Unter 2.",
 });

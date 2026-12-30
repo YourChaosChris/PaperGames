@@ -40,7 +40,7 @@ Object.assign(STRINGS.ar, {
   schafkopf_sum_step1: "بدور كل لاعب إما يمر أو يعلن لعبة.",
   schafkopf_sum_step2: "Sauspiel: تنادي على آس. من يحمله هو شريكك، سرًا في البداية.",
   schafkopf_sum_step3: "اتبع لون الورقة الأولى. كل أوراق Ober وكل أوراق Unter والكبة رابحة.",
-  schafkopf_pic_trumps: "الأوراق الرابحة في Sauspiel من الأقوى: Ober ثم Unter ثم الكبة.",
+  schafkopf_pic_trumps: "الأوراق الرابحة في Sauspiel من الأقوى: Ober ثم Unter ثم الكبة. (A = الآس.)",
   schafkopf_pic_call: "معك أوراق خضراء وليس معك الآس الأخضر: يمكنك أن تنادي عليه.",
   schafkopf_sum_end: "بعد ثماني لمّات تُحسب نقاط الأوراق: الآس 11، العشرة 10، الشايب 4، Ober 3، Unter 2."
 });

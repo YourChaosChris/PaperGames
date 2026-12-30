@@ -32,9 +32,9 @@ Object.assign(STRINGS.en, {
     shogi_history_modern_p2: "Computer Shogi long lagged behind computer chess because of the drop rule's huge branching factor, but by the mid-2010s programs such as Ponanza had decisively defeated top professional players, prompting the same debates about human-computer play that chess had gone through a decade or two earlier.",
     shogi_sum_goal: "Checkmate the enemy king.",
     shogi_sum_step1: "Tap your piece, then a marked square. Your pieces point away from you.",
-    shogi_sum_step2: "In the far three rows most pieces may promote: they become stronger.",
+    shogi_sum_step2: "In the three rows on your opponent's side most pieces may promote: they become stronger.",
     shogi_sum_step3: "A captured piece is yours. Instead of moving, you can later drop it on an empty square.",
-    shogi_pic_promote: "The pawn moves over the thick line into the far three rows and becomes a promoted pawn.",
+    shogi_pic_promote: "The pawn moves over the thick line into the three rows on the opponent's side and becomes a promoted pawn.",
     shogi_pic_drop: "The rook captures a silver general. It goes into your hand (dashed box) and later back onto the board, now on your side.",
     shogi_sum_end: "The game ends when a king is checkmated: it is attacked and nothing can save it.",
 });

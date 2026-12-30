@@ -32,9 +32,9 @@ Object.assign(STRINGS.pl, {
     shogi_history_modern_p2: "Komputerowe Shogi długo pozostawało w tyle za komputerowymi szachami z powodu ogromnego współczynnika rozgałęzień wynikającego z zasady zrzutu, ale w połowie lat 2010. programy takie jak Ponanza zdecydowanie pokonały czołowych profesjonalnych graczy, wywołując te same debaty o grze człowieka z komputerem, jakie szachy przeszły dekadę lub dwie wcześniej.",
   shogi_sum_goal: "Matuj wroga króla.",
   shogi_sum_step1: "Dotknij swojej figury, potem zaznaczonego pola. Twoje figury wskazują od ciebie.",
-  shogi_sum_step2: "W trzech najdalszych rzędach większość figur może awansować: stają się silniejsze.",
+  shogi_sum_step2: "W trzech rzędach po stronie przeciwnika większość figur może awansować: stają się silniejsze.",
   shogi_sum_step3: "Złapana figura jest twoja. Zamiast poruszać się, możesz później upuścić ją na puste pole.",
-  shogi_pic_promote: "Pion przechodzi grubą linię do trzech najdalszych rzędów i awansuje.",
+  shogi_pic_promote: "Pion przechodzi grubą linię do trzech rzędów po stronie przeciwnika i awansuje.",
   shogi_pic_drop: "Wieża bije srebrnego generała. Trafia do twojej ręki (pole przerywane) i później z powrotem na planszę, teraz po twojej stronie.",
   shogi_sum_end: "Gra kończy się, gdy król jest zamatowany: jest atakowany i nic go nie uratuje."
 });

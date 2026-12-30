@@ -32,9 +32,9 @@ Object.assign(STRINGS.it, {
     shogi_history_modern_p2: "Lo Shogi giocato dal computer è rimasto a lungo indietro rispetto agli scacchi giocati dal computer a causa dell'enorme fattore di ramificazione introdotto dalla regola del paracadutaggio, ma verso la metà degli anni 2010 programmi come Ponanza avevano sconfitto in modo decisivo i migliori giocatori professionisti, suscitando gli stessi dibattiti sul confronto uomo-computer che gli scacchi avevano già vissuto uno o due decenni prima.",
   shogi_sum_goal: "Dai scacco matto al re avversario.",
   shogi_sum_step1: "Tocca il tuo pezzo, poi una casella segnata. I tuoi pezzi puntano lontano da te.",
-  shogi_sum_step2: "Nelle ultime tre file la maggior parte dei pezzi può promuovere: diventano più forti.",
+  shogi_sum_step2: "Nelle tre file dalla parte dell'avversario la maggior parte dei pezzi può essere promossa: diventa più forte.",
   shogi_sum_step3: "Un pezzo catturato è tuo. Invece di muoverti, più tardi puoi lasciarlo su una casella vuota.",
-  shogi_pic_promote: "Il pedone attraversa la linea spessa nelle ultime tre file e diventa un pedone promosso.",
+  shogi_pic_promote: "Il pedone supera la linea spessa, entra nelle tre file dalla parte dell'avversario e diventa un pedone promosso.",
   shogi_pic_drop: "La torre cattura un generale d'argento. Va nella tua mano (casella tratteggiata) e più tardi torna sulla scacchiera, ora dal tuo lato.",
   shogi_sum_end: "La partita finisce quando un re è in scacco matto: è attaccato e nulla può salvarlo."
 });

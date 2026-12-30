@@ -40,7 +40,7 @@ Object.assign(STRINGS.ja, {
   schafkopf_sum_step1: "順番に各プレイヤーはパスするか、ゲームを宣言する。",
   schafkopf_sum_step2: "ザウシュピール：ある「ザウ」（エース）を指名する。持っている人がパートナー。最初は秘密。",
   schafkopf_sum_step3: "リードされたスートをフォロー。全てのオーバー、全てのウンター、ハートが切り札。",
-  schafkopf_pic_trumps: "ザウシュピールの切り札は、オーバー > ウンター > ハート の順。",
+  schafkopf_pic_trumps: "ザウシュピールの切り札は、オーバー > ウンター > ハート の順。（A＝ザウ、エース。）",
   schafkopf_pic_call: "草（緑）のカードは持っているが、草のソウは持っていないので呼べる。",
   schafkopf_sum_end: "8回のトリックのあとにカード点を計算：ソウ=11、10=10、K=4、Ober=3、Unter=2。"
 });

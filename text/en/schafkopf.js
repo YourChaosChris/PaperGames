@@ -40,7 +40,7 @@ Object.assign(STRINGS.en, {
     schafkopf_sum_step1: "In turn each player passes or announces a game.",
     schafkopf_sum_step2: "Sauspiel: you call a Sow. Whoever holds it is your partner, secretly at first.",
     schafkopf_sum_step3: "Follow the suit led. All Obers, all Unters and the hearts are trumps.",
-    schafkopf_pic_trumps: "The trumps of the Sauspiel, strongest first: Obers, then Unters, then hearts.",
+    schafkopf_pic_trumps: "The trumps of the Sauspiel, strongest first: Obers, then Unters, then hearts. (A = Sow, the ace.)",
     schafkopf_pic_call: "You hold grass cards but not the Sow of grass: you may call it.",
     schafkopf_sum_end: "After eight tricks the card points are counted: Sow 11, ten 10, king 4, Ober 3, Unter 2.",
 });

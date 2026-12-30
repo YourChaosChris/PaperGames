@@ -40,7 +40,7 @@ Object.assign(STRINGS.pl, {
   schafkopf_sum_step1: "Po kolei każdy gracz pasuje lub ogłasza grę.",
   schafkopf_sum_step2: "Sauspiel: wzywasz asa („świnię”). Kto go ma, jest twoim partnerem, na początku w tajemnicy.",
   schafkopf_sum_step3: "Dokładaj do koloru wyjścia. Atu to wszystkie obery, wszystkie untery i kiery.",
-  schafkopf_pic_trumps: "Atu w Sauspiel, od najsilniejszego: Ober, potem Unter, potem kier.",
+  schafkopf_pic_trumps: "Atu w Sauspiel, od najsilniejszego: Ober, potem Unter, potem kier. (A = as.)",
   schafkopf_pic_call: "Masz karty zielone, ale nie masz zielonego asa: możesz go wezwać.",
   schafkopf_sum_end: "Po ośmiu lewach liczy się punkty w kartach: as 11, dziesiątka 10, król 4, ober 3, unter 2."
 });

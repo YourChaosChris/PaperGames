@@ -32,9 +32,9 @@ Object.assign(STRINGS.fr, {
     shogi_history_modern_p2: "Le Shogi informatique a longtemps accusé un retard sur les échecs informatiques à cause de l'énorme facteur de branchement introduit par la règle du parachutage, mais dès le milieu des années 2010, des programmes comme Ponanza avaient décisivement battu les meilleurs joueurs professionnels, suscitant les mêmes débats sur le jeu homme-machine que les échecs avaient connus une décennie ou deux plus tôt.",
   shogi_sum_goal: "Mets le roi adverse échec et mat.",
   shogi_sum_step1: "Touche ta pièce, puis une case marquée. Tes pièces pointent loin de toi.",
-  shogi_sum_step2: "Dans les trois dernières rangées, la plupart des pièces peuvent être promues : elles deviennent plus fortes.",
+  shogi_sum_step2: "Dans les trois rangées du côté de l'adversaire, la plupart des pièces peuvent être promues : elles deviennent plus fortes.",
   shogi_sum_step3: "Une pièce capturée t'appartient. Au lieu de bouger, tu peux plus tard la déposer sur une case vide.",
-  shogi_pic_promote: "Le pion traverse la ligne épaisse vers les trois dernières rangées et devient un pion promu.",
+  shogi_pic_promote: "Le pion franchit la ligne épaisse, entre dans les trois rangées du côté de l'adversaire et devient un pion promu.",
   shogi_pic_drop: "La tour prend un général d'argent. Il va dans ta réserve (cadre en pointillés) puis revient sur le plateau, de ton côté.",
   shogi_sum_end: "La partie se termine quand un roi est mat : il est attaqué et rien ne peut le sauver."
 });

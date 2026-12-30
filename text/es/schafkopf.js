@@ -40,7 +40,7 @@ Object.assign(STRINGS.es, {
   schafkopf_sum_step1: "Por turnos cada jugador pasa o anuncia un juego.",
   schafkopf_sum_step2: "Sauspiel: llamas un as. Quien lo tiene es tu compañero, al principio en secreto.",
   schafkopf_sum_step3: "Sigue el palo de salida. Todos los Ober, todos los Unter y los corazones son triunfos.",
-  schafkopf_pic_trumps: "Los triunfos del Sauspiel, del más fuerte al más débil: Ober, luego Unter, luego corazones.",
+  schafkopf_pic_trumps: "Los triunfos del Sauspiel, del más fuerte al más débil: Ober, luego Unter, luego corazones. (A = el as.)",
   schafkopf_pic_call: "Tienes cartas verdes pero no el as verde: puedes llamarlo.",
   schafkopf_sum_end: "Tras ocho bazas se cuentan los puntos: as 11, diez 10, rey 4, Ober 3, Unter 2."
 });

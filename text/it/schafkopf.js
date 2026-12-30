@@ -40,7 +40,7 @@ Object.assign(STRINGS.it, {
   schafkopf_sum_step1: "A turno ogni giocatore passa o annuncia un gioco.",
   schafkopf_sum_step2: "Sauspiel: chiami un asso. Chi ce l'ha è il tuo compagno, all'inizio in segreto.",
   schafkopf_sum_step3: "Rispondi al seme d'uscita. Tutti gli Ober, tutti gli Unter e i cuori sono briscole.",
-  schafkopf_pic_trumps: "Le briscole del Sauspiel, dalla più forte: Ober, poi Unter, poi cuori.",
+  schafkopf_pic_trumps: "Le briscole del Sauspiel, dalla più forte: Ober, poi Unter, poi cuori. (A = l'asso.)",
   schafkopf_pic_call: "Hai carte verdi ma non l'asso verde: puoi chiamarlo.",
   schafkopf_sum_end: "Dopo otto prese si contano i punti: asso 11, dieci 10, re 4, Ober 3, Unter 2."
 });

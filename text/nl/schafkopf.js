@@ -40,7 +40,7 @@ Object.assign(STRINGS.nl, {
   schafkopf_sum_step1: "Om beurten passen spelers of kondigen een spel aan.",
   schafkopf_sum_step2: "Sauspiel: je roept een aas („Sau“). Wie die heeft, is je partner, eerst geheim.",
   schafkopf_sum_step3: "Kleur bekennen. Alle Ober, alle Unter en de harten zijn troef.",
-  schafkopf_pic_trumps: "De troeven van het Sauspiel, sterkste eerst: Ober, dan Unter, dan harten.",
+  schafkopf_pic_trumps: "De troeven van het Sauspiel, sterkste eerst: Ober, dan Unter, dan harten. (A = de aas.)",
   schafkopf_pic_call: "Je hebt groene kaarten maar niet de groene aas: je mag die roepen.",
   schafkopf_sum_end: "Na acht slagen worden de kaartpunten geteld: aas 11, tien 10, heer 4, Ober 3, Unter 2."
 });

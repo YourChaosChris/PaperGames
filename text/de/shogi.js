@@ -32,9 +32,9 @@ Object.assign(STRINGS.de, {
     shogi_history_modern_p2: "Computer-Shogi hinkte dem Computerschach lange wegen des durch die Einsetzregel enorm vergrößerten Verzweigungsfaktors hinterher, doch Mitte der 2010er-Jahre besiegten Programme wie Ponanza die besten menschlichen Profispieler deutlich – und lösten damit dieselben Debatten über Mensch-gegen-Computer aus, die das Schach ein bis zwei Jahrzehnte zuvor durchlaufen hatte.",
     shogi_sum_goal: "Setze den gegnerischen König matt.",
     shogi_sum_step1: "Tippe deine Figur an, dann ein markiertes Feld. Deine Figuren zeigen von dir weg.",
-    shogi_sum_step2: "In den drei hintersten Reihen dürfen die meisten Figuren befördert werden: Sie werden stärker.",
+    shogi_sum_step2: "In den drei Reihen auf der Seite des Gegners dürfen die meisten Figuren befördert werden: Sie werden stärker.",
     shogi_sum_step3: "Eine geschlagene Figur gehört dir. Statt zu ziehen kannst du sie später auf ein freies Feld einsetzen.",
-    shogi_pic_promote: "Der Bauer zieht über die dicke Linie in die drei hinteren Reihen und wird zum beförderten Bauern.",
+    shogi_pic_promote: "Der Bauer zieht über die dicke Linie in die drei Reihen auf der Seite des Gegners und wird zum beförderten Bauern.",
     shogi_pic_drop: "Der Turm schlägt einen Silbergeneral. Er wandert in deine Hand (gestrichelter Kasten) und kommt später wieder aufs Brett, jetzt auf deiner Seite.",
     shogi_sum_end: "Das Spiel endet, wenn ein König matt ist: Er wird angegriffen, und nichts kann ihn retten.",
 });

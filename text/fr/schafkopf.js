@@ -40,7 +40,7 @@ Object.assign(STRINGS.fr, {
   schafkopf_sum_step1: "À tour de rôle, chaque joueur passe ou annonce un jeu.",
   schafkopf_sum_step2: "Sauspiel : tu appelles un as. Celui qui l'a est ton partenaire, en secret au début.",
   schafkopf_sum_step3: "Fournis la couleur demandée. Tous les Ober, tous les Unter et les cœurs sont atouts.",
-  schafkopf_pic_trumps: "Les atouts du Sauspiel, le plus fort d'abord : Ober, puis Unter, puis cœurs.",
+  schafkopf_pic_trumps: "Les atouts du Sauspiel, le plus fort d'abord : Ober, puis Unter, puis cœurs. (A = l'as.)",
   schafkopf_pic_call: "Tu as des cartes vertes mais pas l'as vert : tu peux l'appeler.",
   schafkopf_sum_end: "Après huit levées, les points de cartes sont comptés : As 11, dix 10, roi 4, Ober 3, Unter 2."
 });
