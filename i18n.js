@@ -900,7 +900,7 @@ const STRINGS = {
     release_v330: "New: a colour look, switched on under Settings, Display. Paper stays the default. Arabic text is easier to read on iPhones.",
     release_v326: "Backgammon: the versions Tawla 31 and Mahbousa. Dots and Boxes: optional preset lines. Rummy: Hand-Rommé can be switched on for one round. Marble Brink: the marble pushed off is marked. Dice Drift: sideways step. Flap Box names what the computer did. The Advent doors stay open until 31 January.",
     release_v318: "Puzzle Advent calendar: the doors open again on older e-readers such as the Tolino.",
-    release_v317: "The CalmGames apps no longer show the website's offline notice and are ready for Android.",
+    release_v317: "The CalmGames apps no longer show the website's offline notice.",
     release_v316: "Card Duel can now also be played in the CalmGames apps.",
     release_v315: "Who Took the Cake? now has a crumb trail: the culprit is in the room where it ends. In Card Duel, creatures attack only creatures while the other side has any. Games saved under the old rules start anew.",
     release_v314: "In Skyscrapers the numbers around the edge are visible again.",

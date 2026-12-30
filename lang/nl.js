@@ -641,7 +641,7 @@ STRINGS.nl = {
     release_v330: "Nieuw: een kleurenweergave, aan te zetten via Instellingen, Weergave. Papier blijft de standaard. Arabische tekst wordt op iPhones goed getoond.",
     release_v326: "Backgammon: de versies Tawla 31 en Mahbousa. Stippen en vakjes: optioneel voorgetekende lijnen. Rummy: Hand-Rommé kan voor één ronde worden aangezet. Marble Brink: de eraf geduwde knikker wordt aangegeven. Dice Drift: stap opzij. Klappenkasten noemt wat de computer deed. De adventsdeurtjes blijven open tot 31 januari.",
     release_v318: "Puzzel-adventskalender: de deurtjes gaan weer open op oudere e-readers zoals de Tolino.",
-    release_v317: "De CalmGames-apps tonen de offlinemelding van de website niet meer en zijn klaar voor Android.",
+    release_v317: "De CalmGames-apps tonen de offlinemelding van de website niet meer.",
     release_v316: "Kaartduel staat nu ook in de CalmGames-apps.",
     release_v315: "Bij «Wie pakte de taart?» leidt nu een kruimelspoor naar de dader: die staat in de kamer waar het spoor eindigt. In het Kaartduel vallen wezens alleen wezens aan zolang de andere kant er heeft. Opgeslagen spellen met de oude regels beginnen opnieuw.",
     release_v314: "In Skyscrapers zijn de getallen aan de rand weer zichtbaar.",

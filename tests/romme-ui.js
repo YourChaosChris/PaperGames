@@ -366,6 +366,18 @@ const overflow = (page) => page.evaluate(() => document.documentElement.scrollWi
     check(w + "266: queen + queen + joker laid out as a new set", await page.evaluate(() => AppStateRomme.state.melds.length === 2 && AppStateRomme.state.takenIds.length === 0));
     await ctx.close();
   }
+  // The picture guide names the cards like the table: B D K in German.
+  for (const [lang, want] of [["de", "B D K"], ["fr", "V D R"], ["en", "J Q K"]]) {
+    const ctx = await browser.newContext({ viewport: { width: 360, height: 740 }, serviceWorkers: "block" });
+    const page = await ctx.newPage();
+    await page.goto(BASE + "romme.html?lang=" + lang, { waitUntil: "load" });
+    await page.waitForTimeout(400);
+    if (!(await page.locator("#howto .howto-item").first().isVisible().catch(() => false))) await page.click("#howto-toggle");
+    const faces = await page.evaluate(() => [...document.querySelectorAll("#howto .howto-item:nth-child(3) .howto-pics svg.howto-svg text:first-of-type")]
+      .map((t) => t.textContent).filter((t) => !/^\d/.test(t)).join(" "));
+    check("guide " + lang + ": face cards " + want + " (" + faces + ")", faces === want);
+    await ctx.close();
+  }
   await browser.close();
   if (fails.length) {
     fails.forEach((f) => console.log("FAIL " + f));

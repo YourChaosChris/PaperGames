@@ -409,7 +409,7 @@ function onCheckersSquareClick(e) {
   }
   if (!match) {
     const hadCaptures = legalMoves.some((m) => m.captured.length > 0);
-    // Tapping a square on the way of a multiple capture (Kirsten, task
+    // Tapping a square on the way of a multiple capture (a player, task
     // 180): the move stays invalid, the message says the end square is
     // meant. Which pieces must capture is only shown by the Hint button.
     const ownChain = legalMoves.some((m) => m.from[0] === sr && m.from[1] === sc && m.captured.length > 1);

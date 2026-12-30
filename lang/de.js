@@ -888,7 +888,7 @@ STRINGS.de = {
     release_v330: "Neu: eine Farbdarstellung, einzuschalten unter Einstellungen, Darstellung. Papier bleibt Standard. Arabische Schrift wird auf iPhones richtig angezeigt.",
     release_v326: "Backgammon: die Versionen Tawla 31 und Mahbousa. Käsekästchen: wahlweise vorgegebene Linien. Rommé: Hand-Rommé lässt sich für eine Runde einschalten. Kugelschub: die hinausgeschobene Kugel wird markiert. Würfelspur: Schritt zur Seite. Klappenkasten nennt, was der Computer gespielt hat. Die Adventstürchen bleiben bis 31. Januar offen.",
     release_v318: "Rätsel-Adventskalender: Die Türchen öffnen sich wieder auf älteren E-Readern wie dem Tolino.",
-    release_v317: "Die CalmGames-Apps zeigen den Offline-Hinweis der Website nicht mehr und sind für Android vorbereitet.",
+    release_v317: "Die CalmGames-Apps zeigen den Offline-Hinweis der Website nicht mehr.",
     release_v316: "Kartenduell gibt es jetzt auch in den CalmGames-Apps.",
     release_v315: "Bei „Wer hat den Kuchen?“ führt jetzt eine Krümelspur zum Täter: Er steht in dem Raum, in dem sie endet. Im Kartenduell greifen Wesen nur Wesen an, solange die andere Seite welche hat. Spielstände mit den alten Regeln beginnen neu.",
     release_v314: "In Skyscrapers sind die Zahlen am Rand wieder sichtbar.",

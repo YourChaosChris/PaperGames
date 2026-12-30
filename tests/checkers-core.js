@@ -9,7 +9,7 @@
 //     long and a short capture (no majority rule), a man passing the back
 //     row mid-chain captures on as a man and is crowned only at the end,
 //     a taken piece blocks the line and is never jumped twice.
-//   - The position from Kirsten's screenshot (task 180): German rules have
+//   - The position from a player's screenshot (task 180): German rules have
 //     exactly the double capture to (3,2), English rules the single one.
 //   - Random games computer against computer, both rule sets, all three
 //     levels: every move is one of getLegalMoves, every taken square held
@@ -145,7 +145,7 @@ check("normalizeRules: missing/unknown = en", C.normalizeRules(undefined) === "e
   check("de: game end when no moves (white man boxed in)", C.detectGameEnd(b, "w", "de").status === "no-moves");
 }
 
-// ---- Position from Kirsten's screenshot (task 180) ----
+// ---- Position from a player's screenshot (task 180) ----
 // Black (top) to move. German rules: the only move is the double capture
 // (3,6) over (4,5) to (5,4), then backward over (4,3) to (3,2); (5,4) is
 // only a stop on the way. English rules: men don't capture backward, so

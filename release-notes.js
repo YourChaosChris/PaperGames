@@ -94,7 +94,7 @@ const RELEASE_NOTES = [
     version: "v317",
     date: "2026-12-05",
     key: "release_v317",
-    text: "The CalmGames apps no longer show the website's offline notice and are ready for Android."
+    text: "The CalmGames apps no longer show the website's offline notice."
   },
   {
     version: "v316",

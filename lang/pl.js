@@ -822,7 +822,7 @@ STRINGS.pl = {
     release_v330: "Nowość: kolorowy wygląd, włączany w Ustawieniach, Wygląd. Papier pozostaje domyślny. Tekst arabski wyświetla się poprawnie na iPhone’ach.",
     release_v326: "Backgammon: wersje Tawla 31 i Mahbousa. Kropki i kratki: opcjonalne linie na starcie. Remik: Hand-Rommé można włączyć na jedno rozdanie. Marble Brink: wypchnięta kulka jest zaznaczona. Dice Drift: krok w bok. Klappenkasten podaje, co zagrał komputer. Drzwiczki adwentowe pozostają otwarte do 31 stycznia.",
     release_v318: "Łamigłówkowy kalendarz adwentowy: okienka znów się otwierają na starszych czytnikach, takich jak Tolino.",
-    release_v317: "Aplikacje CalmGames nie pokazują już komunikatu offline ze strony i są gotowe na Androida.",
+    release_v317: "Aplikacje CalmGames nie pokazują już komunikatu offline ze strony.",
     release_v316: "Pojedynek kart jest teraz dostępny także w aplikacjach CalmGames.",
     release_v315: "W «Kto zabrał ciasto?» ślad okruchów prowadzi do winowajcy: stoi w pokoju, w którym ślad się kończy. W Pojedynku kart stworzenia atakują tylko stworzenia, dopóki druga strona jakieś ma. Gry zapisane według starych zasad zaczynają się od nowa.",
     release_v314: "W grze Skyscrapers liczby na brzegach są znowu widoczne.",

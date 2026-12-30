@@ -25,17 +25,17 @@ check(Core.solutions(example, 3).join() === "043", "example: only 043 (different
 check(Core.solutions(example, 3, true).join() === "043", "example: only 043 (digits may repeat) " + Core.solutions(example, 3, true).join());
 example.forEach((c) => { const f = Core.feedback("043", c.guess); check(f.right === c.right && f.wrong === c.wrong, "feedback 043 / " + c.guess); });
 
-// Kirsten's puzzle (easy 4 up to v308, task 237): one solution 903, but only
+// A player's puzzle (easy 4 up to v308, task 237): one solution 903, but only
 // with a case dropped ("with the 6 none would be left"), so no easy puzzle.
-const kirsten = [
+const reported = [
   { guess: "069", right: 0, wrong: 2 },
   { guess: "241", right: 0, wrong: 0 },
   { guess: "367", right: 0, wrong: 1 },
   { guess: "582", right: 0, wrong: 0 },
   { guess: "638", right: 0, wrong: 1 }
 ];
-check(Core.solutions(kirsten, 3).join() === "903", "Kirsten's puzzle: only 903 " + Core.solutions(kirsten, 3).join());
-check(Core.direct(kirsten, 3) === null, "Kirsten's puzzle needs more than direct conclusions");
+check(Core.solutions(reported, 3).join() === "903", "The reported puzzle: only 903 " + Core.solutions(reported, 3).join());
+check(Core.direct(reported, 3) === null, "The reported puzzle needs more than direct conclusions");
 function holds(code, f) {
   const ch = String(f.digit);
   if (f.kind === "absent") return code.indexOf(ch) === -1;

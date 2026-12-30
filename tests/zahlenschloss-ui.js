@@ -8,7 +8,7 @@
 // marks clues and says a true fact; "New puzzle" takes the next number per
 // level; every level solved once; the button says Unlock; Show solution
 // asks on the page (No changes nothing, Yes puts the code in, marks it and
-// counts a loss), then a new puzzle; an old save of Kirsten's easy 4 (903)
+// counts a loss), then a new puzzle; an old save of the reported easy 4 (903)
 // stays playable. Taps at least 44 px, no sideways scroll,
 // no page error, no key names.
 const { chromium } = require("playwright");
@@ -172,7 +172,7 @@ const check = (name, ok) => { if (!ok) { fails.push(name); console.log("FAIL " +
   await page.waitForTimeout(50);
   check("then a new puzzle", await page.evaluate(() => !AppStateZL.state.solved && !AppStateZL.state.gaveUp && !document.querySelector(".zl-slot.zl-shown")));
 
-  // A puzzle saved before easy changed (Kirsten's easy 4, solution 903) stays playable.
+  // A puzzle saved before easy changed (the reported easy 4, solution 903) stays playable.
   await page.evaluate(() => {
     const clues = [{ guess: "069", right: 0, wrong: 2 }, { guess: "241", right: 0, wrong: 0 }, { guess: "367", right: 0, wrong: 1 }, { guess: "582", right: 0, wrong: 0 }, { guess: "638", right: 0, wrong: 1 }];
     GameStorage.save("einkchess_save_zahlenschloss", { state: { level: 1, number: 4, clues: clues, digits: 3, code: "903", entry: "9__", struck: clues.map(() => []), mistakes: 0, hints: [], solved: false } });
@@ -185,7 +185,7 @@ const check = (name, ok) => { if (!ok) { fails.push(name); console.log("FAIL " +
   await page.click('.zl-key[data-digit="0"]');
   await page.click('.zl-key[data-digit="3"]');
   await page.click("#zl-check");
-  check("903 opens Kirsten's lock", (await S()).solved && !(await S()).gaveUp);
+  check("903 opens the reported lock", (await S()).solved && !(await S()).gaveUp);
   await closeModal();
 
   check("no key names in the page", await page.evaluate(() => !/\b(zl_|zahlenschloss_|msg_t_)/.test(document.body.innerText)));

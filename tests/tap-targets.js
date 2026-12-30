@@ -79,7 +79,7 @@ const pages = fs.readdirSync(ROOT).filter((f) => /^games(-[a-z]+)?\.html$/.test(
   // tests/steckwuerfeln-ui.js, Bingo's switch (#bingo-cpu-toggle, task 168)
   // in tests/bingo-ui.js.
   // Exception (task 169): the dots of Zahlenbild are no buttons in this
-  // sense - from medium on they are closer than 44 px on purpose (Kirsten's
+  // sense - from medium on they are closer than 44 px on purpose (a player's
   // wish, the whole picture at once); tests/zahlenbild-ui.js checks them.
   // Its buttons (#zb-zoom, #zb-follow) count like all others.
   // Tasks 170 and 171: the cells of Irrgarten and the signs of Suchbild are

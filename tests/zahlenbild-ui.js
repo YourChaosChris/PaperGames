@@ -15,7 +15,7 @@
 // back. Buttons at least 44 px, no sideways scroll, no page error. Every
 // level and picture also on 384 x 752 and on the 600 x 800 reader: numbers
 // never overlap. Exception (task 169): from medium on the dots themselves
-// are closer than 44 px on purpose (Kirsten's wish); the 44 px rule of task
+// are closer than 44 px on purpose (a player's wish); the 44 px rule of task
 // 164 applies to the buttons.
 // Task 169, second report: per tap no element is added or removed and at
 // most 14 changes happen on the page; a "resize" with the same width keeps

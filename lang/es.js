@@ -813,7 +813,7 @@ STRINGS.es = {
     release_v330: "Novedad: apariencia en color, se activa en Ajustes, Apariencia. El modo papel sigue siendo el predeterminado. El árabe se ve correctamente en iPhone.",
     release_v326: "Backgammon: las versiones Tawla 31 y Mahbousa. Puntos y cajas: líneas iniciales opcionales. Rummy: el Hand-Rommé se puede activar para una ronda. Marble Brink: se marca la canica expulsada. Dice Drift: paso lateral. Klappenkasten nombra lo que jugó el ordenador. Las puertas del Adviento siguen abiertas hasta el 31 de enero.",
     release_v318: "Calendario de Adviento de acertijos: las puertas vuelven a abrirse en lectores electrónicos antiguos como el Tolino.",
-    release_v317: "Las apps de CalmGames ya no muestran el aviso sin conexión de la web y están preparadas para Android.",
+    release_v317: "Las apps de CalmGames ya no muestran el aviso sin conexión de la web.",
     release_v316: "Duelo de cartas ya está también en las apps de CalmGames.",
     release_v315: "En «¿Quién se llevó el pastel?» un rastro de migas lleva al culpable: está en la habitación donde termina. En el Duelo de cartas, las criaturas solo atacan a criaturas mientras el otro bando tenga alguna. Las partidas guardadas con las reglas antiguas empiezan de nuevo.",
     release_v314: "En Skyscrapers, los números del borde vuelven a verse.",

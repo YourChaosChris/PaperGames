@@ -813,7 +813,7 @@ STRINGS.it = {
     release_v330: "Novità: un aspetto a colori, da attivare in Impostazioni, Aspetto. La carta resta predefinita. Il testo arabo si legge correttamente su iPhone.",
     release_v326: "Backgammon: le versioni Tawla 31 e Mahbousa. Punti e quadrati: linee iniziali facoltative. Ramino: l'Hand-Rommé si può attivare per una mano. Marble Brink: la biglia spinta fuori è segnata. Dice Drift: passo laterale. Klappenkasten dice cosa ha giocato il computer. Le porte dell'Avvento restano aperte fino al 31 gennaio.",
     release_v318: "Calendario dell’Avvento dei rompicapi: le caselle si aprono di nuovo sui lettori e-book più vecchi come il Tolino.",
-    release_v317: "Le app CalmGames non mostrano più l’avviso offline del sito e sono pronte per Android.",
+    release_v317: "Le app CalmGames non mostrano più l’avviso offline del sito.",
     release_v316: "Duello di carte è ora disponibile anche nelle app CalmGames.",
     release_v315: "In «Chi ha preso la torta?» una scia di briciole porta al colpevole: si trova nella stanza in cui finisce. Nel Duello di carte le creature attaccano solo creature finché l'altra parte ne ha. Le partite salvate con le vecchie regole ricominciano.",
     release_v314: "In Skyscrapers i numeri sul bordo sono di nuovo visibili.",

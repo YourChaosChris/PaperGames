@@ -10,7 +10,7 @@
 //   - German rules: a flying king with three capture paths to the same
 //     square shows "Mehrere Schlagwege ..." and tapping a piece of one
 //     path plays exactly that path.
-//   - Task 180, the position from Kirsten's screenshot: nothing is marked
+//   - Task 180, the position from a player's screenshot: nothing is marked
 //     on its own, a tap on the square on the way explains the end square,
 //     a move without capture says "Du musst schlagen ...", the Hint button
 //     marks the capturing piece and the end square, the hint goes with the
@@ -129,7 +129,7 @@ const state = (page) => page.evaluate(() => ({
     after.b[6][3] === "B" && after.b[5][0] === null && after.b[4][1] === null && after.b[2][5] === null && after.b[5][4] === null &&
     after.b[3][4] === "w" && after.b[1][6] === "w" && after.cap === 3 && after.turn === "w");
 
-  // Task 180: the position from Kirsten's screenshot, German rules, Black
+  // Task 180: the position from a player's screenshot, German rules, Black
   // to move. The only move is (3,6) over (4,5) and (4,3) to (3,2).
   await page.evaluate(() => {
     const b = [];
