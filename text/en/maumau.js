@@ -48,6 +48,13 @@ Object.assign(STRINGS.en, {
     maumau_history_origin_p1: "Mau Mau is best known in German-speaking countries, where it is usually played with the 32-card pack also used for Skat. Where the game comes from and how it got its name is not documented; the explanations that go around are guesses.",
     maumau_history_origin_p2: "Because it was passed on by playing rather than in print, the rules differ from family to family - whether Sevens can be stacked, whether a Jack may be played on a Jack, or what happens if you forget to call \"Mau\".",
     maumau_history_version_title: "This Version",
-    maumau_history_version_p1: "PaperGames uses a common set of rules with an ordinary pack of cards: Sevens make the next player draw two and can be stacked, Eights skip, a Jack names the suit and an Ace gives another turn. The game calls \"Mau\" itself, without penalties."
+    maumau_history_version_p1: "PaperGames uses a common set of rules with an ordinary pack of cards: Sevens make the next player draw two and can be stacked, Eights skip, a Jack names the suit and an Ace gives another turn. The game calls \"Mau\" itself, without penalties.",
+    maumau_sum_goal: "Get rid of all your cards first.",
+    maumau_sum_step1: "Play a card with the same suit or the same rank.",
+    maumau_sum_step2: "A jack always fits.",
+    maumau_sum_step3: "Nothing fits? Draw a card.",
+    maumau_pic_fit: "On the 9 of hearts these cards fit.",
+    maumau_sum_end: "The first with no cards wins.",
+    maumau_pic_nofit: "The king of spades does not fit.",
 });
 I18n.markTextLoaded("en");

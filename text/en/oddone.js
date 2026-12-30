@@ -21,6 +21,13 @@ Object.assign(STRINGS.en, {
     oddone_history_clear_title: "One Clear Answer",
     oddone_history_clear_p1: "In a badly made puzzle several cards could be called the odd one, each for a different reason, and children rightly object. In a good puzzle the rule is hidden but the answer is certain: only one card is different from all the others in some feature.",
     oddone_history_modern_title: "How PaperGames Makes Each Round",
-    oddone_history_modern_p1: "Group rounds take cards from one group of the twenty drawings and one from another group; shape rounds build cards from shape, filling and number. Before a round is used, the program checks that exactly one card could be called the odd one out, so there is one right answer."
+    oddone_history_modern_p1: "Group rounds take cards from one group of the twenty drawings and one from another group; shape rounds build cards from shape, filling and number. Before a round is used, the program checks that exactly one card could be called the odd one out, so there is one right answer.",
+    oddone_sum_goal: "Find the card that does not belong.",
+    oddone_sum_step1: "Look at the cards.",
+    oddone_sum_step2: "All but one have something in common.",
+    oddone_sum_step3: "Tap the odd one.",
+    oddone_pic_cards: "Three circles and one square.",
+    oddone_sum_end: "A game has 6 rounds.",
+    oddone_pic_found: "The right card gets a double frame.",
 });
 I18n.markTextLoaded("en");

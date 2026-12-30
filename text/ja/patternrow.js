@@ -21,6 +21,13 @@ Object.assign(STRINGS.ja, {
     patternrow_history_tests_title: "学校とテストで",
     patternrow_history_tests_p1: "列の続きを考えるのは、子ども向けのワークブックや知能検査の定番の問題です。たとえばジョン・C・レーヴンは、1930年代の終わりに、模様の欠けた部分を見つける「レーヴン漸進的マトリックス」を発表しました。",
     patternrow_history_modern_title: "PaperGamesが列を作るしくみ",
-    patternrow_history_modern_p1: "どの列も、少なくとも2回見せる短い記号のまとまりから作られます。そのあとプログラムが、ほかのまとまりでは空いた場所に別の記号が入ることがないかを確かめるので、どの列にも正しい答えがちょうど1つだけあります。"
+    patternrow_history_modern_p1: "どの列も、少なくとも2回見せる短い記号のまとまりから作られます。そのあとプログラムが、ほかのまとまりでは空いた場所に別の記号が入ることがないかを確かめるので、どの列にも正しい答えがちょうど1つだけあります。",
+  patternrow_sum_goal: "次に来るものを見つけます。",
+  patternrow_sum_step1: "いくつかの記号が何度も繰り返されます。",
+  patternrow_sum_step2: "最後の場所が空いています。",
+  patternrow_sum_step3: "そこに入る記号をタップします。",
+  patternrow_pic_row: "丸、四角、丸、四角、丸…",
+  patternrow_sum_end: "ゲームは6つの行があります。",
+  patternrow_pic_answers: "次に来るのは四角形です。"
 });
 I18n.markTextLoaded("ja");

@@ -29,5 +29,12 @@ Object.assign(STRINGS.nl, {
     dotsandboxes_history_modern_p2: "Berlekamp schreef later een heel boek over het spel, „The Dots and Boxes Game: Sophisticated Child's Play”, waarin hij uiteenzet hoeveel strategische diepgang schuilgaat achter een spel dat eenvoudig genoeg is voor kinderen om in een minuut te leren.",
     dotsandboxes_term_preset: "Voorgetekende lijnen (optioneel)",
     dotsandboxes_rules_preset: "Onder „Voorgetekende lijnen” begin je met enkele of veel lijnen die al op het bord staan, elk spel op een andere plek. Ze zijn dikker getekend met een witte stip, horen bij niemand en tellen als getrokken lijnen. Geen vakje begint met meer dan twee zijden. Met „Geen” is het het normale spel.",
+  dotsandboxes_sum_goal: "Bezit de meeste vakjes.",
+  dotsandboxes_sum_step1: "Teken één lijn tussen twee stippen.",
+  dotsandboxes_sum_step2: "Sluit de vierde kant en het vakje is van jou.",
+  dotsandboxes_sum_step3: "Dan ben je weer aan de beurt.",
+  dotsandboxes_pic_line: "Drie kanten zijn getekend.",
+  dotsandboxes_pic_box: "De vierde lijn: het vakje krijgt jouw markering.",
+  dotsandboxes_sum_end: "Zijn alle lijnen getekend, dan winnen de meeste vakjes."
 });
 I18n.markTextLoaded("nl");

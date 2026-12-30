@@ -26,6 +26,12 @@ Object.assign(STRINGS.en, {
     shapesort_history_sort_p1: "In recent years many puzzles have appeared in which mixed pieces are moved between containers until each holds only one kind - mostly as games for phones and almost always with colours. On a black-and-white e-ink screen colours do not work, so PaperGames sorts shapes instead.",
     shapesort_history_sort_p1_store: "In recent years many puzzles have appeared in which mixed pieces are moved between containers until each holds only one kind - mostly as games for phones and almost always with colours. PaperGames sorts shapes instead.",
     shapesort_history_modern_title: "How PaperGames Makes Each Puzzle",
-    shapesort_history_modern_p1: "Every puzzle here is dealt at random. A solver then searches for a way to sort it completely; only a deal for which it finds one is used, and no tube starts out already finished. The same solver gives the hints."
+    shapesort_history_modern_p1: "Every puzzle here is dealt at random. A solver then searches for a way to sort it completely; only a deal for which it finds one is used, and no tube starts out already finished. The same solver gives the hints.",
+    shapesort_sum_goal: "Sort the shapes so that each tube has one kind.",
+    shapesort_sum_step1: "Tap a tube to take the top shapes.",
+    shapesort_sum_step2: "Tap another tube.",
+    shapesort_sum_step3: "They move there if it is empty or has the same shape on top.",
+    shapesort_pic_pour: "The two circles move into the empty tube.",
+    shapesort_sum_end: "Solved when every tube is empty or full of one shape.",
 });
 I18n.markTextLoaded("en");

@@ -26,6 +26,12 @@ Object.assign(STRINGS.pl, {
     shapesort_history_sort_p1: "W ostatnich latach pojawiło się wiele łamigłówek, w których wymieszane elementy przesuwa się między pojemnikami, aż w każdym zostanie jeden rodzaj - głównie jako gry na telefon i prawie zawsze z kolorami. Na czarno-białym ekranie e-papieru kolory nie działają, dlatego PaperGames sortuje kształty.",
     shapesort_history_sort_p1_store: "W ostatnich latach pojawiło się wiele łamigłówek, w których wymieszane elementy przesuwa się między pojemnikami, aż w każdym zostanie jeden rodzaj - głównie jako gry na telefon i prawie zawsze z kolorami.",
     shapesort_history_modern_title: "Jak PaperGames tworzy każdą łamigłówkę",
-    shapesort_history_modern_p1: "Każda łamigłówka jest rozdawana losowo. Następnie program rozwiązujący szuka sposobu, by ją całkowicie posortować; używane jest tylko rozdanie, dla którego go znajdzie, i żadna probówka nie jest na początku gotowa. Ten sam program daje podpowiedzi."
+    shapesort_history_modern_p1: "Każda łamigłówka jest rozdawana losowo. Następnie program rozwiązujący szuka sposobu, by ją całkowicie posortować; używane jest tylko rozdanie, dla którego go znajdzie, i żadna probówka nie jest na początku gotowa. Ten sam program daje podpowiedzi.",
+  shapesort_sum_goal: "Ułóż kształty tak, aby każda probówka zawierała jeden rodzaj.",
+  shapesort_sum_step1: "Stuknij probówkę, aby wziąć górne kształty.",
+  shapesort_sum_step2: "Stuknij inną probówkę.",
+  shapesort_sum_step3: "Przenoszą się tam, jeśli probówka jest pusta lub ma na górze ten sam kształt.",
+  shapesort_pic_pour: "Dwa kółka trafiają do pustej probówki.",
+  shapesort_sum_end: "Rozwiązane, gdy każda probówka jest pusta lub pełna jednego kształtu."
 });
 I18n.markTextLoaded("pl");

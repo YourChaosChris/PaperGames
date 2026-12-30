@@ -22,6 +22,13 @@ Object.assign(STRINGS.ja, {
     df_history_print_p1: "まちがいさがしは、新聞や子ども向け雑誌、パズル本でおなじみです。最初のものがいつどこに載ったのかは、信頼できる資料では見つかりませんでした。ネット上の年代はたがいに食いちがっています。",
     df_history_here_title: "PaperGamesでは",
     df_history_here_p1: "ここでは毎回、12種類のかんたんな絵から新しく絵を組み立てるので、同じ問題はくり返しません。灰色ではなく模様を使うので、電子ペーパーの画面でもちがいがはっきり見えます。",
-    df_history_here_p1_store: "ここでは毎回、12種類のかんたんな絵から新しく絵を組み立てるので、同じ問題はくり返しません。。"
+    df_history_here_p1_store: "ここでは毎回、12種類のかんたんな絵から新しく絵を組み立てるので、同じ問題はくり返しません。。",
+  differences_sum_goal: "すべての間違いを見つけます。",
+  differences_sum_step1: "2つの絵を比較します。",
+  differences_sum_step2: "どちらかの絵の間違いをタップします。",
+  differences_sum_step3: "太い円で囲まれます。",
+  differences_pic_two: "1つの形が異なっています。",
+  differences_sum_end: "すべての間違いを見つけるとクリアです。ペナルティはありません。",
+  differences_pic_found: "見つかりました。"
 });
 I18n.markTextLoaded("ja");

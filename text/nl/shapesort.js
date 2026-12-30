@@ -26,6 +26,12 @@ Object.assign(STRINGS.nl, {
     shapesort_history_sort_p1: "De laatste jaren zijn er veel puzzels verschenen waarin gemengde stukken tussen bakjes worden verschoven tot elk bakje nog maar één soort bevat - meestal als spelletjes voor de telefoon en bijna altijd met kleuren. Op een zwart-wit e-ink-scherm werken kleuren niet, daarom sorteert PaperGames vormen.",
     shapesort_history_sort_p1_store: "De laatste jaren zijn er veel puzzels verschenen waarin gemengde stukken tussen bakjes worden verschoven tot elk bakje nog maar één soort bevat - meestal als spelletjes voor de telefoon en bijna altijd met kleuren..",
     shapesort_history_modern_title: "Hoe PaperGames elke puzzel maakt",
-    shapesort_history_modern_p1: "Elke puzzel hier wordt willekeurig uitgedeeld. Een oplosser zoekt dan een manier om hem helemaal te sorteren; alleen een puzzel waarvoor hij er een vindt, wordt gebruikt, en geen buis is aan het begin al klaar. Dezelfde oplosser geeft de tips."
+    shapesort_history_modern_p1: "Elke puzzel hier wordt willekeurig uitgedeeld. Een oplosser zoekt dan een manier om hem helemaal te sorteren; alleen een puzzel waarvoor hij er een vindt, wordt gebruikt, en geen buis is aan het begin al klaar. Dezelfde oplosser geeft de tips.",
+  shapesort_sum_goal: "Sorteer de vormen zodat elk buisje één soort heeft.",
+  shapesort_sum_step1: "Tik op een buisje om de bovenste vormen te pakken.",
+  shapesort_sum_step2: "Tik op een ander buisje.",
+  shapesort_sum_step3: "Ze verplaatsen daarheen als het leeg is of dezelfde vorm bovenop heeft.",
+  shapesort_pic_pour: "De twee cirkels gaan naar het lege buisje.",
+  shapesort_sum_end: "Opgelost wanneer elk buisje leeg of vol is met één vorm."
 });
 I18n.markTextLoaded("nl");

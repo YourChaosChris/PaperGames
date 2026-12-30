@@ -27,6 +27,13 @@ Object.assign(STRINGS.de, {
     linkpairs_history_japan_title: "Zahlen und Buchstaben",
     linkpairs_history_japan_p1: "In Japan machte der Rätselverlag Nikoli das Rätsel in zwei Formen bekannt: mit Buchstabenpaaren und mit Zahlenpaaren. Der allgemeine Name des Rätsels ist Numberlink. Als gut gemacht gilt ein Rätsel, wenn es genau eine Lösung hat und die Linien jedes Kästchen füllen.",
     linkpairs_history_modern_title: "Wie PaperGames die Rätsel macht",
-    linkpairs_history_modern_p1: "Die Rätsel hier hat der eigene Generator von PaperGames vorab erzeugt: Er legt zufällige Linien, die zusammen durch jedes Kästchen laufen, dann prüft ein Löser, dass es genau eine Art gibt, die Paare zu verbinden. Findet er eine zweite, wird eine Linie in zwei Paare geteilt; Linien, deren Enden sich berühren, werden wieder zusammengelegt, solange die Lösung die einzige bleibt."
+    linkpairs_history_modern_p1: "Die Rätsel hier hat der eigene Generator von PaperGames vorab erzeugt: Er legt zufällige Linien, die zusammen durch jedes Kästchen laufen, dann prüft ein Löser, dass es genau eine Art gibt, die Paare zu verbinden. Findet er eine zweite, wird eine Linie in zwei Paare geteilt; Linien, deren Enden sich berühren, werden wieder zusammengelegt, solange die Lösung die einzige bleibt.",
+    linkpairs_sum_goal: "Verbinde jedes Paar und fülle jedes Kästchen.",
+    linkpairs_sum_step1: "Beginne an einem Symbol.",
+    linkpairs_sum_step2: "Zieh zum gleichen Symbol, gerade oder mit Knicken, nie schräg.",
+    linkpairs_sum_step3: "Linien dürfen sich nicht kreuzen.",
+    linkpairs_pic_start: "Zwei Paare.",
+    linkpairs_sum_end: "Gelöst, wenn alle Paare verbunden sind und kein Kästchen frei ist.",
+    linkpairs_pic_done: "Gelöst.",
 });
 I18n.markTextLoaded("de");

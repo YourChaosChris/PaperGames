@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_shadowmatch_desc">A picture and some black shadows: which shadow belongs to it? Six pictures per game, three levels - on Hard the same picture also appears turned or mirrored. Big buttons, no time limit, a hint when you are stuck.</p>
       <p data-i18n="shadowmatch_rules_intro">A picture is shown with several black shadows. Tap the shadow that belongs to the picture.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="shadowmatch_sum_goal">Find the shadow of the picture.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="shadowmatch_sum_step1">Look at the picture.</li>
+          <li data-i18n="shadowmatch_sum_step2">Compare it with the black shadows.</li>
+          <li data-i18n="shadowmatch_sum_step3">Tap the one with the same outline.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="shadowmatch-picture"></div>
+          <figcaption data-i18n="shadowmatch_pic_picture">The picture.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="shadowmatch-shadows"></div>
+          <figcaption data-i18n="shadowmatch_pic_shadows">The triangle is the right shadow.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="shadowmatch_sum_end">A game has 6 pictures.</p>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="shadowmatch_rules_basics_title">The rules</h2>
       <dl class="rule-list">
         <dt data-i18n="shadowmatch_term_goal">The goal</dt>
@@ -118,5 +140,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/shadowmatch.js"></script>
 </body>
 </html>

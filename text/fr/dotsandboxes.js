@@ -29,5 +29,12 @@ Object.assign(STRINGS.fr, {
     dotsandboxes_history_modern_p2: "Berlekamp a ensuite consacré un livre entier au jeu, « The Dots and Boxes Game: Sophisticated Child's Play », détaillant à quel point une telle profondeur stratégique se cache derrière un jeu assez simple pour qu'un enfant l'apprenne en une minute.",
     dotsandboxes_term_preset: "Lignes de départ (en option)",
     dotsandboxes_rules_preset: "Sous « Lignes de départ », tu peux commencer avec quelques lignes ou beaucoup de lignes déjà tracées, à un endroit différent à chaque partie. Elles sont plus épaisses avec un point blanc, n'appartiennent à personne et comptent comme lignes tracées. Aucune case ne commence avec plus de deux côtés. Avec « Aucune », c'est le jeu normal.",
+  dotsandboxes_sum_goal: "Possède le plus de carrés.",
+  dotsandboxes_sum_step1: "Trace une ligne entre deux points.",
+  dotsandboxes_sum_step2: "Ferme le quatrième côté et le carré est à toi.",
+  dotsandboxes_sum_step3: "Ensuite, tu rejoues.",
+  dotsandboxes_pic_line: "Trois côtés sont tracés.",
+  dotsandboxes_pic_box: "La quatrième ligne : le carré reçoit ta marque.",
+  dotsandboxes_sum_end: "Quand toutes les lignes sont tracées, le plus grand nombre de carrés l'emporte."
 });
 I18n.markTextLoaded("fr");

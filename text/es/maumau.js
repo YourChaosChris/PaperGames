@@ -48,6 +48,13 @@ Object.assign(STRINGS.es, {
     maumau_history_origin_p1: "El Mau Mau es más conocido en los países de habla alemana, donde suele jugarse con la baraja de 32 cartas que también se usa para el Skat. De dónde viene el juego y cómo recibió su nombre no está documentado; las explicaciones que circulan son conjeturas.",
     maumau_history_origin_p2: "Como se transmitió jugando y no por escrito, las reglas cambian de una familia a otra - si se pueden acumular los Sietes, si se puede jugar una Jota sobre otra Jota o qué pasa si se olvida decir «Mau».",
     maumau_history_version_title: "Esta versión",
-    maumau_history_version_p1: "PaperGames usa un conjunto de reglas habitual con una baraja normal: los Sietes hacen robar dos cartas al siguiente jugador y se pueden acumular, los Ochos hacen saltar un turno, una Jota elige el palo y un As da otro turno. El juego dice «Mau» por sí mismo, sin penalizaciones."
+    maumau_history_version_p1: "PaperGames usa un conjunto de reglas habitual con una baraja normal: los Sietes hacen robar dos cartas al siguiente jugador y se pueden acumular, los Ochos hacen saltar un turno, una Jota elige el palo y un As da otro turno. El juego dice «Mau» por sí mismo, sin penalizaciones.",
+  maumau_sum_goal: "Deshazte de todas tus cartas primero.",
+  maumau_sum_step1: "Juega una carta con el mismo palo o el mismo rango.",
+  maumau_sum_step2: "Una sota siempre sirve.",
+  maumau_sum_step3: "¿Nada encaja? Roba una carta.",
+  maumau_pic_fit: "En el 9 de corazones estas cartas encajan.",
+  maumau_sum_end: "El primero sin cartas gana.",
+  maumau_pic_nofit: "El rey de picas no sirve."
 });
 I18n.markTextLoaded("es");

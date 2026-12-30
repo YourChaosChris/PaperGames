@@ -22,6 +22,13 @@ Object.assign(STRINGS.es, {
     df_history_print_p1: "Los pasatiempos de buscar diferencias son habituales en periódicos, revistas infantiles y cuadernos de pasatiempos. No se ha podido encontrar en fuentes fiables cuándo ni dónde apareció el primero; las fechas que circulan en internet se contradicen.",
     df_history_here_title: "En PaperGames",
     df_history_here_p1: "Aquí los dibujos se componen de nuevo en cada partida a partir de doce figuras sencillas, así que ninguna partida se repite. Los rellenos en lugar de grises mantienen cada diferencia clara en una pantalla de tinta electrónica.",
-    df_history_here_p1_store: "Aquí los dibujos se componen de nuevo en cada partida a partir de doce figuras sencillas, así que ninguna partida se repite. Los rellenos en lugar de grises mantienen cada diferencia clara."
+    df_history_here_p1_store: "Aquí los dibujos se componen de nuevo en cada partida a partir de doce figuras sencillas, así que ninguna partida se repite. Los rellenos en lugar de grises mantienen cada diferencia clara.",
+  differences_sum_goal: "Encuentra todas las diferencias.",
+  differences_sum_step1: "Compara las dos imágenes.",
+  differences_sum_step2: "Toca una diferencia en cualquiera de las imágenes.",
+  differences_sum_step3: "Obtiene un círculo grueso.",
+  differences_pic_two: "Una forma es diferente.",
+  differences_sum_end: "Resuelto cuando se encuentran todas las diferencias. No hay penalización.",
+  differences_pic_found: "Encontrado."
 });
 I18n.markTextLoaded("es");

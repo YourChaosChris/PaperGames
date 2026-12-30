@@ -29,5 +29,12 @@ Object.assign(STRINGS.en, {
     dotsandboxes_history_modern_p2: "Berlekamp later wrote an entire book devoted to the game, \"The Dots and Boxes Game: Sophisticated Child's Play\", laying out just how much strategic depth hides behind a game simple enough for children to learn in a minute.",
     dotsandboxes_term_preset: "Preset lines (optional)",
     dotsandboxes_rules_preset: "Under \"Preset lines\" you can start with a few or many lines already on the board, in a new place every game. They are drawn thicker with a white dot, belong to nobody and count as drawn lines. No box starts with more than two sides. With \"None\" the game is the normal one.",
+    dotsandboxes_sum_goal: "Own the most boxes.",
+    dotsandboxes_sum_step1: "Draw one line between two dots.",
+    dotsandboxes_sum_step2: "Close the fourth side and the box is yours.",
+    dotsandboxes_sum_step3: "Then you move again.",
+    dotsandboxes_pic_line: "Three sides are drawn.",
+    dotsandboxes_pic_box: "The fourth line: the box gets your mark.",
+    dotsandboxes_sum_end: "When all lines are drawn, the most boxes win.",
 });
 I18n.markTextLoaded("en");

@@ -21,6 +21,13 @@ Object.assign(STRINGS.en, {
     patternrow_history_tests_title: "In School and in Tests",
     patternrow_history_tests_p1: "Carrying a row on is a classic exercise in children's workbooks and in intelligence tests. John C. Raven, for example, published his Progressive Matrices in the late 1930s, in which the missing piece of a pattern has to be found.",
     patternrow_history_modern_title: "How PaperGames Makes Each Row",
-    patternrow_history_modern_p1: "Every row is built from a short group of symbols that is shown at least twice. The program then checks that no other group would put a different symbol in the empty place, so each row has exactly one right answer."
+    patternrow_history_modern_p1: "Every row is built from a short group of symbols that is shown at least twice. The program then checks that no other group would put a different symbol in the empty place, so each row has exactly one right answer.",
+    patternrow_sum_goal: "Find what comes next.",
+    patternrow_sum_step1: "A few signs repeat again and again.",
+    patternrow_sum_step2: "The last place is empty.",
+    patternrow_sum_step3: "Tap the sign that belongs there.",
+    patternrow_pic_row: "Circle, square, circle, square, circle …",
+    patternrow_sum_end: "A game has 6 rows.",
+    patternrow_pic_answers: "The square comes next.",
 });
 I18n.markTextLoaded("en");

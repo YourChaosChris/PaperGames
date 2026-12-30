@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_dotsandboxes_desc">Draw lines between dots to complete boxes and claim them - whoever completes a box goes again. Play on 4 × 4, 5 × 5, 6 × 6 or 8 × 8 boxes, local 2-player or vs. the built-in engine.</p>
       <p data-i18n="dotsandboxes_rules_intro">A quick reference for how PaperGames plays Dots and Boxes - useful if you're rusty, or learning.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="dotsandboxes_sum_goal">Own the most boxes.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="dotsandboxes_sum_step1">Draw one line between two dots.</li>
+          <li data-i18n="dotsandboxes_sum_step2">Close the fourth side and the box is yours.</li>
+          <li data-i18n="dotsandboxes_sum_step3">Then you move again.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="dotsandboxes-line"></div>
+          <figcaption data-i18n="dotsandboxes_pic_line">Three sides are drawn.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="dotsandboxes-box"></div>
+          <figcaption data-i18n="dotsandboxes_pic_box">The fourth line: the box gets your mark.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="dotsandboxes_sum_end">When all lines are drawn, the most boxes win.</p>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="dotsandboxes_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt><span class="dab-icon-swatch dab-icon-swatch-p1" aria-hidden="true"><svg class="dab-box-mark" viewBox="0 0 100 100" aria-hidden="true"><line x1="28" y1="28" x2="72" y2="72"/><line x1="72" y1="28" x2="28" y2="72"/></svg></span> <span data-i18n="dotsandboxes_term_board">The board and drawing lines</span></dt>
@@ -127,5 +149,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/dotsandboxes.js"></script>
 </body>
 </html>

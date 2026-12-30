@@ -79,6 +79,24 @@
       <p class="game-lead" data-i18n="home_mahjong_solitaire_desc">Clear the layered tile layout by matching identical pairs. Every deal is generated to always have a solution.</p>
       <p data-i18n="mahjong_rules_intro">A quick reference for how PaperGames plays Mahjong Solitaire - useful if you're rusty, or learning.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="mahjong_sum_goal">Clear the whole board.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="mahjong_sum_step1">Find two free tiles with the same symbol.</li>
+          <li data-i18n="mahjong_sum_step2">Free means: nothing on top, and the left or right side open.</li>
+          <li data-i18n="mahjong_sum_step3">Tap one, then the other.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="mahjong-free"></div>
+          <figcaption data-i18n="mahjong_pic_free">The thick tiles are free and match. The middle one is blocked.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="mahjong_sum_end">Solved when every tile is gone.</p>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="mahjong_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt><span class="mahjong-icon" aria-hidden="true">麻</span> <span data-i18n="mahjong_term_layout">The layout</span></dt>
@@ -118,5 +136,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/mahjong.js"></script>
 </body>
 </html>

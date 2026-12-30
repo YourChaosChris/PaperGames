@@ -48,6 +48,13 @@ Object.assign(STRINGS.fr, {
     maumau_history_origin_p1: "Le Mau Mau est surtout connu dans les pays germanophones, où il se joue en général avec le jeu de 32 cartes du Skat. D'où vient le jeu et comment il a reçu son nom n'est pas documenté ; les explications qui circulent sont des hypothèses.",
     maumau_history_origin_p2: "Comme il s'est transmis en jouant plutôt que par l'imprimé, les règles varient d'une famille à l'autre - peut-on empiler les Sept, peut-on poser un Valet sur un Valet, ou que se passe-t-il si l'on oublie d'annoncer « Mau ».",
     maumau_history_version_title: "Cette version",
-    maumau_history_version_p1: "PaperGames utilise un ensemble de règles courant avec un jeu de cartes ordinaire : les Sept font piocher deux cartes au joueur suivant et peuvent s'empiler, les Huit font passer un tour, un Valet fixe la couleur et un As donne un tour de plus. Le jeu annonce « Mau » lui-même, sans pénalités."
+    maumau_history_version_p1: "PaperGames utilise un ensemble de règles courant avec un jeu de cartes ordinaire : les Sept font piocher deux cartes au joueur suivant et peuvent s'empiler, les Huit font passer un tour, un Valet fixe la couleur et un As donne un tour de plus. Le jeu annonce « Mau » lui-même, sans pénalités.",
+  maumau_sum_goal: "Débarrasse-toi de toutes tes cartes en premier.",
+  maumau_sum_step1: "Joue une carte de la même couleur ou de la même valeur.",
+  maumau_sum_step2: "Un valet convient toujours.",
+  maumau_sum_step3: "Rien ne va ? Pioche une carte.",
+  maumau_pic_fit: "Sur le 9 de cœur, ces cartes conviennent.",
+  maumau_sum_end: "Le premier sans carte gagne.",
+  maumau_pic_nofit: "Le roi de pique ne convient pas."
 });
 I18n.markTextLoaded("fr");

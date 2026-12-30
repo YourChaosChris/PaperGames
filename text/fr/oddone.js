@@ -21,6 +21,13 @@ Object.assign(STRINGS.fr, {
     oddone_history_clear_title: "Une seule réponse claire",
     oddone_history_clear_p1: "Dans une énigme mal faite, plusieurs cartes pourraient être l'intrus, chacune pour une raison différente, et les enfants protestent à juste titre. Dans une bonne énigme, la règle est cachée mais la réponse est certaine : une seule carte se distingue de toutes les autres par une caractéristique.",
     oddone_history_modern_title: "Comment PaperGames crée chaque manche",
-    oddone_history_modern_p1: "Les manches de groupes prennent des cartes d'un groupe parmi les vingt dessins et une d'un autre groupe ; les manches de formes composent les cartes à partir de la forme, du remplissage et du nombre. Avant qu'une manche soit utilisée, le programme vérifie qu'une seule carte peut être l'intrus : il y a donc une seule bonne réponse."
+    oddone_history_modern_p1: "Les manches de groupes prennent des cartes d'un groupe parmi les vingt dessins et une d'un autre groupe ; les manches de formes composent les cartes à partir de la forme, du remplissage et du nombre. Avant qu'une manche soit utilisée, le programme vérifie qu'une seule carte peut être l'intrus : il y a donc une seule bonne réponse.",
+  oddone_sum_goal: "Trouve la carte qui ne convient pas.",
+  oddone_sum_step1: "Regarde les cartes.",
+  oddone_sum_step2: "Toutes sauf une ont quelque chose en commun.",
+  oddone_sum_step3: "Touche celle qui est différente.",
+  oddone_pic_cards: "Trois cercles et un carré.",
+  oddone_sum_end: "Une partie a 6 tours.",
+  oddone_pic_found: "La bonne carte obtient un double cadre."
 });
 I18n.markTextLoaded("fr");

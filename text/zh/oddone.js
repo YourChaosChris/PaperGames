@@ -21,6 +21,13 @@ Object.assign(STRINGS.zh, {
     oddone_history_clear_title: "只有一个明确的答案",
     oddone_history_clear_p1: "在做得不好的题目里，好几张卡片都可以各自因不同原因被称为“不一样的那张”，孩子们提出异议是有道理的。好题目的规则是隐藏的，答案却是确定的：只有一张卡片在某个特征上与其余所有卡片都不同。",
     oddone_history_modern_title: "PaperGames 如何生成每一轮",
-    oddone_history_modern_p1: "分组轮从二十幅图画的某一组中取卡片，再加一张来自别组的；图形轮则用形状、填充和个数来构造卡片。每一轮在使用前，程序会检查是否恰好只有一张卡片可以算作“不一样的”，所以只有一个正确答案。"
+    oddone_history_modern_p1: "分组轮从二十幅图画的某一组中取卡片，再加一张来自别组的；图形轮则用形状、填充和个数来构造卡片。每一轮在使用前，程序会检查是否恰好只有一张卡片可以算作“不一样的”，所以只有一个正确答案。",
+  oddone_sum_goal: "找出不属于这一类的牌。",
+  oddone_sum_step1: "观察这些牌。",
+  oddone_sum_step2: "除了一张之外，其余都有共同点。",
+  oddone_sum_step3: "点击不同的一张。",
+  oddone_pic_cards: "三个圆和一个正方形。",
+  oddone_sum_end: "一局游戏有6轮。",
+  oddone_pic_found: "正确的牌会带有双层边框。"
 });
 I18n.markTextLoaded("zh");

@@ -21,6 +21,13 @@ Object.assign(STRINGS.pl, {
     shadowmatch_history_school_title: "Uważne patrzenie",
     shadowmatch_history_school_p1: "Zeszyty ćwiczeń dla dzieci często pytają, który cień pasuje do którego obrazka. Aby odpowiedzieć, porównuje się kontury i zauważa drobne różnice: gdzie jest ogon, w którą stronę coś patrzy, czy stoi do góry nogami.",
     shadowmatch_history_modern_title: "Jak PaperGames tworzy każdą rundę",
-    shadowmatch_history_modern_p1: "Wszystkie dwadzieścia obrazków narysowano dla PaperGames. Cień to ten sam rysunek w pełnej czerni, więc zawsze dokładnie pasuje do swojego obrazka. Złe cienie pochodzą z innych rysunków albo z tego samego rysunku obróconego, a program dba o to, by w rundzie nie było dwóch takich samych cieni."
+    shadowmatch_history_modern_p1: "Wszystkie dwadzieścia obrazków narysowano dla PaperGames. Cień to ten sam rysunek w pełnej czerni, więc zawsze dokładnie pasuje do swojego obrazka. Złe cienie pochodzą z innych rysunków albo z tego samego rysunku obróconego, a program dba o to, by w rundzie nie było dwóch takich samych cieni.",
+  shadowmatch_sum_goal: "Znajdź cień obrazka.",
+  shadowmatch_sum_step1: "Spójrz na obrazek.",
+  shadowmatch_sum_step2: "Porównaj go z czarnymi cieniami.",
+  shadowmatch_sum_step3: "Stuknij ten o tym samym konturze.",
+  shadowmatch_pic_picture: "Obrazek.",
+  shadowmatch_pic_shadows: "Trójkąt to właściwy cień.",
+  shadowmatch_sum_end: "Gra ma 6 obrazków."
 });
 I18n.markTextLoaded("pl");

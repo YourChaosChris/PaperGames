@@ -21,6 +21,12 @@ Object.assign(STRINGS.fr, {
     nim_history_bouton_title: "Bouton, 1901",
     nim_history_bouton_p1: "En 1901, Charles L. Bouton, de l’université Harvard, publia la théorie complète du jeu et lui donna le nom de Nim. Il n’expliqua jamais ce nom ; on le rattache souvent au mot allemand « nimm » (« prends ! »).",
     nim_history_machines_title: "Les machines à Nim",
-    nim_history_machines_p1: "Le Nim fut l’un des premiers jeux joués par des machines : le Nimatron à l’Exposition universelle de New York en 1940, et un calculateur de Ferranti présenté au Festival of Britain en 1951."
+    nim_history_machines_p1: "Le Nim fut l’un des premiers jeux joués par des machines : le Nimatron à l’Exposition universelle de New York en 1940, et un calculateur de Ferranti présenté au Festival of Britain en 1951.",
+  nim_sum_goal: "Prends la dernière pierre, ou dans l'autre variante évite-la.",
+  nim_sum_step1: "Choisis une ligne.",
+  nim_sum_step2: "Prends-en autant de pierres que tu veux, au moins une.",
+  nim_sum_step3: "Ensuite, l'autre joueur joue.",
+  nim_pic_take: "Deux pierres sont prises dans la ligne du bas.",
+  nim_sum_end: "Normal : celui qui prend la dernière pierre gagne. Misère : ce joueur perd."
 });
 I18n.markTextLoaded("fr");

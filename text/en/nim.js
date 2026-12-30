@@ -21,6 +21,12 @@ Object.assign(STRINGS.en, {
     nim_history_bouton_title: "Bouton, 1901",
     nim_history_bouton_p1: "In 1901 Charles L. Bouton of Harvard University published the complete theory of the game and gave it the name Nim. He never explained the name; it is often traced to the German word \"nimm\" (\"take!\").",
     nim_history_machines_title: "Nim machines",
-    nim_history_machines_p1: "Nim was one of the first games played by machines: the Nimatron at the New York World's Fair in 1940, and a computer by Ferranti shown at the Festival of Britain in 1951."
+    nim_history_machines_p1: "Nim was one of the first games played by machines: the Nimatron at the New York World's Fair in 1940, and a computer by Ferranti shown at the Festival of Britain in 1951.",
+    nim_sum_goal: "Take the last stone, or in the other variant avoid it.",
+    nim_sum_step1: "Choose one row.",
+    nim_sum_step2: "Take as many stones from it as you like, at least one.",
+    nim_sum_step3: "Then the other player moves.",
+    nim_pic_take: "Two stones are taken from the bottom row.",
+    nim_sum_end: "Normal: who takes the last stone wins. Misère: that player loses.",
 });
 I18n.markTextLoaded("en");

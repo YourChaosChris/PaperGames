@@ -29,5 +29,12 @@ Object.assign(STRINGS.pl, {
     dotsandboxes_history_modern_p2: "Berlekamp napisał później całą książkę poświęconą tej grze, „The Dots and Boxes Game: Sophisticated Child's Play”, pokazując, jak wiele strategicznej głębi kryje się za grą na tyle prostą, że dziecko nauczy się jej w minutę.",
     dotsandboxes_term_preset: "Linie na starcie (opcjonalnie)",
     dotsandboxes_rules_preset: "W „Linie na starcie” możesz zacząć z kilkoma lub wieloma liniami już na planszy, za każdym razem w innym miejscu. Są grubsze, z białą kropką, nie należą do nikogo i liczą się jak narysowane linie. Żadne pole nie zaczyna z więcej niż dwoma bokami. Przy „Brak” gra jest zwykła.",
+  dotsandboxes_sum_goal: "Miej najwięcej pól.",
+  dotsandboxes_sum_step1: "Narysuj jedną linię między dwiema kropkami.",
+  dotsandboxes_sum_step2: "Zamknij czwarty bok, a pole jest twoje.",
+  dotsandboxes_sum_step3: "Wtedy ruszasz się ponownie.",
+  dotsandboxes_pic_line: "Trzy boki są narysowane.",
+  dotsandboxes_pic_box: "Czwarta linia: pole dostaje twój znak.",
+  dotsandboxes_sum_end: "Gdy wszystkie linie zostaną narysowane, wygrywa ten, kto ma najwięcej pól."
 });
 I18n.markTextLoaded("pl");

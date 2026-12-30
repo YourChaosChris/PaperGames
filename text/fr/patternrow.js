@@ -21,6 +21,13 @@ Object.assign(STRINGS.fr, {
     patternrow_history_tests_title: "À l'école et dans les tests",
     patternrow_history_tests_p1: "Prolonger une rangée est un exercice classique des cahiers d'activités pour enfants et des tests d'intelligence. John C. Raven, par exemple, a publié à la fin des années 1930 ses Matrices progressives, où il faut trouver la pièce manquante d'un motif.",
     patternrow_history_modern_title: "Comment PaperGames crée chaque rangée",
-    patternrow_history_modern_p1: "Chaque rangée est construite à partir d'un petit groupe de symboles, montré au moins deux fois. Le programme vérifie ensuite qu'aucun autre groupe ne mettrait un autre symbole à la place vide : chaque rangée a donc exactement une bonne réponse."
+    patternrow_history_modern_p1: "Chaque rangée est construite à partir d'un petit groupe de symboles, montré au moins deux fois. Le programme vérifie ensuite qu'aucun autre groupe ne mettrait un autre symbole à la place vide : chaque rangée a donc exactement une bonne réponse.",
+  patternrow_sum_goal: "Trouve ce qui vient ensuite.",
+  patternrow_sum_step1: "Quelques signes se répètent encore et encore.",
+  patternrow_sum_step2: "La dernière place est vide.",
+  patternrow_sum_step3: "Touche le signe qui y appartient.",
+  patternrow_pic_row: "Cercle, carré, cercle, carré, cercle...",
+  patternrow_sum_end: "Une partie a 6 lignes.",
+  patternrow_pic_answers: "Le carré vient ensuite."
 });
 I18n.markTextLoaded("fr");

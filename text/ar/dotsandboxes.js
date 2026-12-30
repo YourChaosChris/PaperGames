@@ -29,5 +29,12 @@ Object.assign(STRINGS.ar, {
     dotsandboxes_history_modern_p2: "وكتب بيرلكامب لاحقًا كتابًا كاملًا مخصصًا للعبة، «The Dots and Boxes Game: Sophisticated Child's Play»، يبيّن فيه مقدار العمق الاستراتيجي المختبئ وراء لعبة بسيطة بما يكفي ليتعلمها الأطفال في دقيقة.",
     dotsandboxes_term_preset: "خطوط مسبقة (اختياري)",
     dotsandboxes_rules_preset: "ضمن «خطوط مسبقة» يمكنك البدء بخطوط قليلة أو كثيرة مرسومة مسبقًا على اللوحة، في مكان مختلف في كل لعبة. هي أسمك وفيها نقطة بيضاء، ولا تعود لأحد وتُحسب خطوطًا مرسومة. لا يبدأ أي مربع بأكثر من ضلعين. مع «بدون» تكون اللعبة عادية.",
+  dotsandboxes_sum_goal: "امتلك أكبر عدد من المربعات.",
+  dotsandboxes_sum_step1: "ارسم خطاً واحداً بين نقطتين.",
+  dotsandboxes_sum_step2: "أغلق الضلع الرابع والمربع يصبح لك.",
+  dotsandboxes_sum_step3: "ثم تتحرك مرة أخرى.",
+  dotsandboxes_pic_line: "تم رسم ثلاثة أضلاع.",
+  dotsandboxes_pic_box: "الخط الرابع: يحصل المربع على علامتك.",
+  dotsandboxes_sum_end: "عند رسم جميع الخطوط، يفوز صاحب أكبر عدد من المربعات."
 });
 I18n.markTextLoaded("ar");

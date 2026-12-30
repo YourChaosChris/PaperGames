@@ -23,6 +23,12 @@ Object.assign(STRINGS.nl, {
     mahjong_history_spread_p2: "De indeling die het spel zijn naam geeft - een getrapte, piramideachtige heuvel met de bijnaam 'de Schildpad' - raakte zo sterk verbonden met het genre dat de meeste uitvoeringen, deze inbegrepen, standaard uitgaan van een variant ervan, in plaats van een nieuwe vorm te bedenken.",
     mahjong_history_modern_title: "Een door Constructie Oplosbare Puzzel",
     mahjong_history_modern_p1: "Anders dan bij een spel als Sudoku of een nonogram, waar de oplossing van een puzzel na het ontwerp op uniciteit wordt gecontroleerd, wordt een Mahjong Solitaire-indeling normaal gesproken op een andere manier als speelbaar gegarandeerd: veel uitvoeringen, waaronder die van PaperGames, bouwen de indeling achterstevoren op vanaf een leeg bord, door een legale verwijderingsvolgorde omgekeerd af te spelen om te bepalen welk symbool waar komt.",
-    mahjong_history_modern_p2: "Dat garandeert dat er vanaf de allereerste geplaatste tegel minstens één winnend pad bestaat, maar zegt - net als bij een echt kaartspel Klondike-solitaire - niets over of de specifieke volgorde van zetten die een speler daadwerkelijk maakt, daar ook toe leidt. Daarom is halverwege een in principe volledig oplosbare indeling vastlopen een normaal, te verwachten onderdeel van het spel, en geen teken dat er iets is misgegaan."
+    mahjong_history_modern_p2: "Dat garandeert dat er vanaf de allereerste geplaatste tegel minstens één winnend pad bestaat, maar zegt - net als bij een echt kaartspel Klondike-solitaire - niets over of de specifieke volgorde van zetten die een speler daadwerkelijk maakt, daar ook toe leidt. Daarom is halverwege een in principe volledig oplosbare indeling vastlopen een normaal, te verwachten onderdeel van het spel, en geen teken dat er iets is misgegaan.",
+  mahjong_sum_goal: "Maak het hele bord leeg.",
+  mahjong_sum_step1: "Vind twee vrije tegels met hetzelfde symbool.",
+  mahjong_sum_step2: "Vrij betekent: niets erboven, en de linker- of rechterkant open.",
+  mahjong_sum_step3: "Tik op de ene, dan op de andere.",
+  mahjong_pic_free: "De dikke tegels zijn vrij en matchen. De middelste is geblokkeerd.",
+  mahjong_sum_end: "Opgelost wanneer elke tegel weg is."
 });
 I18n.markTextLoaded("nl");

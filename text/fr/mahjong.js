@@ -23,6 +23,12 @@ Object.assign(STRINGS.fr, {
     mahjong_history_spread_p2: "La disposition qui donne son nom au jeu - un monticule en escalier, en forme de pyramide, surnommé « la Tortue » - est devenue si fortement associée au genre que la plupart des versions, y compris celle-ci, adoptent par défaut une variation de cette forme plutôt que d'en inventer une nouvelle.",
     mahjong_history_modern_title: "Un casse-tête résoluble par construction",
     mahjong_history_modern_p1: "Contrairement à un jeu comme le Sudoku ou un Nonogramme, où l'unicité de la solution d'un puzzle est vérifiée après sa conception, une donne de Mahjong solitaire est normalement garantie jouable d'une autre façon : de nombreuses implémentations, y compris celle d'PaperGames, construisent la donne en partant à rebours d'un plateau vide, en rejouant en sens inverse une séquence légale de retraits pour décider où placer chaque symbole.",
-    mahjong_history_modern_p2: "Cela garantit qu'au moins un chemin vers la victoire existe dès la toute première tuile posée, mais - exactement comme pour un vrai jeu de cartes de solitaire Klondike - cela ne dit rien sur le fait qu'une séquence particulière d'associations réellement jouée par un joueur y parviendra, ce qui explique pourquoi se retrouver bloqué en cours de route dans une donne parfaitement résoluble fait partie intégrante et normale du jeu, plutôt que le signe que quelque chose a mal tourné."
+    mahjong_history_modern_p2: "Cela garantit qu'au moins un chemin vers la victoire existe dès la toute première tuile posée, mais - exactement comme pour un vrai jeu de cartes de solitaire Klondike - cela ne dit rien sur le fait qu'une séquence particulière d'associations réellement jouée par un joueur y parviendra, ce qui explique pourquoi se retrouver bloqué en cours de route dans une donne parfaitement résoluble fait partie intégrante et normale du jeu, plutôt que le signe que quelque chose a mal tourné.",
+  mahjong_sum_goal: "Vide tout le plateau.",
+  mahjong_sum_step1: "Trouve deux tuiles libres avec le même symbole.",
+  mahjong_sum_step2: "Libre signifie : rien sur le dessus, et le côté gauche ou droit ouvert.",
+  mahjong_sum_step3: "Touche l'une, puis l'autre.",
+  mahjong_pic_free: "Les tuiles épaisses sont libres et assorties. Celle du milieu est bloquée.",
+  mahjong_sum_end: "Résolu quand chaque tuile a disparu."
 });
 I18n.markTextLoaded("fr");

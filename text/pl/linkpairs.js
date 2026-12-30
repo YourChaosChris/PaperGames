@@ -27,6 +27,13 @@ Object.assign(STRINGS.pl, {
     linkpairs_history_japan_title: "Cyfry i litery",
     linkpairs_history_japan_p1: "W Japonii wydawnictwo łamigłówek Nikoli spopularyzowało ją w dwóch odmianach: z parami liter i z parami cyfr. Ogólna nazwa łamigłówki to Numberlink. Łamigłówkę uważa się za dobrze zrobioną, gdy ma dokładnie jedno rozwiązanie, a linie wypełniają każde pole.",
     linkpairs_history_modern_title: "Jak PaperGames tworzy łamigłówki",
-    linkpairs_history_modern_p1: "Łamigłówki zostały przygotowane wcześniej przez własny generator PaperGames: układa on losowe linie, które razem przechodzą przez każde pole, a potem solver sprawdza, że jest dokładnie jeden sposób połączenia par. Jeśli znajdzie drugi, jedna linia zostaje podzielona na dwie pary; linie, których końce się stykają, są z powrotem łączone, dopóki rozwiązanie pozostaje jedyne."
+    linkpairs_history_modern_p1: "Łamigłówki zostały przygotowane wcześniej przez własny generator PaperGames: układa on losowe linie, które razem przechodzą przez każde pole, a potem solver sprawdza, że jest dokładnie jeden sposób połączenia par. Jeśli znajdzie drugi, jedna linia zostaje podzielona na dwie pary; linie, których końce się stykają, są z powrotem łączone, dopóki rozwiązanie pozostaje jedyne.",
+  linkpairs_sum_goal: "Połącz każdą parę i wypełnij każdy kwadrat.",
+  linkpairs_sum_step1: "Zacznij od symbolu.",
+  linkpairs_sum_step2: "Rysuj do jego pary, prosto lub z zakrętami, nigdy po skosie.",
+  linkpairs_sum_step3: "Linie nie mogą się krzyżować.",
+  linkpairs_pic_start: "Dwie pary.",
+  linkpairs_sum_end: "Rozwiązane, gdy wszystkie pary są połączone i żaden kwadrat nie jest wolny.",
+  linkpairs_pic_done: "Rozwiązane."
 });
 I18n.markTextLoaded("pl");

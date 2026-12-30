@@ -21,6 +21,13 @@ Object.assign(STRINGS.nl, {
     shadowmatch_history_school_title: "Goed kijken",
     shadowmatch_history_school_p1: "Werkboekjes voor kinderen vragen vaak welke schaduw bij welk plaatje hoort. Om te antwoorden vergelijk je omtrekken en let je op kleine verschillen: waar de staart zit, welke kant iets op kijkt, of het op zijn kop staat.",
     shadowmatch_history_modern_title: "Zo maakt PaperGames elke ronde",
-    shadowmatch_history_modern_p1: "Alle twintig plaatjes zijn voor PaperGames getekend. Een schaduw is dezelfde tekening in effen zwart en past dus altijd precies bij zijn plaatje. De foute schaduwen komen van andere tekeningen of van dezelfde tekening gedraaid, en het programma zorgt dat er in een ronde nooit twee gelijke schaduwen zijn."
+    shadowmatch_history_modern_p1: "Alle twintig plaatjes zijn voor PaperGames getekend. Een schaduw is dezelfde tekening in effen zwart en past dus altijd precies bij zijn plaatje. De foute schaduwen komen van andere tekeningen of van dezelfde tekening gedraaid, en het programma zorgt dat er in een ronde nooit twee gelijke schaduwen zijn.",
+  shadowmatch_sum_goal: "Vind de schaduw van de afbeelding.",
+  shadowmatch_sum_step1: "Bekijk de afbeelding.",
+  shadowmatch_sum_step2: "Vergelijk deze met de zwarte schaduwen.",
+  shadowmatch_sum_step3: "Tik degene aan met dezelfde omtrek.",
+  shadowmatch_pic_picture: "De afbeelding.",
+  shadowmatch_pic_shadows: "De driehoek is de juiste schaduw.",
+  shadowmatch_sum_end: "Een spel heeft 6 afbeeldingen."
 });
 I18n.markTextLoaded("nl");

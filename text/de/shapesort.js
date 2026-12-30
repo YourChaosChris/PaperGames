@@ -26,6 +26,12 @@ Object.assign(STRINGS.de, {
     shapesort_history_sort_p1: "In den letzten Jahren sind viele Rätsel erschienen, in denen gemischte Teile zwischen Behältern verschoben werden, bis jeder nur noch eine Sorte enthält – meist als Spiele fürs Handy und fast immer mit Farben. Auf einem Schwarz-Weiß-E-Ink-Bildschirm gehen Farben nicht, darum sortiert PaperGames Formen.",
     shapesort_history_sort_p1_store: "In den letzten Jahren sind viele Rätsel erschienen, in denen gemischte Teile zwischen Behältern verschoben werden, bis jeder nur noch eine Sorte enthält – meist als Spiele fürs Handy und fast immer mit Farben. Darum sortiert PaperGames Formen.",
     shapesort_history_modern_title: "Wie PaperGames jedes Rätsel baut",
-    shapesort_history_modern_p1: "Jedes Rätsel hier wird zufällig ausgeteilt. Ein Löser sucht dann einen Weg, es vollständig zu sortieren; nur ein Rätsel, für das er einen findet, wird verwendet, und keine Röhre ist am Anfang schon fertig. Derselbe Löser gibt die Tipps."
+    shapesort_history_modern_p1: "Jedes Rätsel hier wird zufällig ausgeteilt. Ein Löser sucht dann einen Weg, es vollständig zu sortieren; nur ein Rätsel, für das er einen findet, wird verwendet, und keine Röhre ist am Anfang schon fertig. Derselbe Löser gibt die Tipps.",
+    shapesort_sum_goal: "Sortiere die Formen, bis jede Röhre nur eine Sorte hat.",
+    shapesort_sum_step1: "Tippe eine Röhre an: Die obersten Formen werden gewählt.",
+    shapesort_sum_step2: "Tippe eine andere Röhre an.",
+    shapesort_sum_step3: "Sie wandern dorthin, wenn sie leer ist oder oben dieselbe Form hat.",
+    shapesort_pic_pour: "Die zwei Kreise wandern in die leere Röhre.",
+    shapesort_sum_end: "Gelöst, wenn jede Röhre leer oder voll mit einer Form ist.",
 });
 I18n.markTextLoaded("de");

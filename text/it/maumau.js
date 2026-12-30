@@ -48,6 +48,13 @@ Object.assign(STRINGS.it, {
     maumau_history_origin_p1: "Il Mau Mau è conosciuto soprattutto nei paesi di lingua tedesca, dove di solito si gioca con il mazzo da 32 carte usato anche per lo Skat. Da dove venga il gioco e come abbia preso il suo nome non è documentato; le spiegazioni che circolano sono supposizioni.",
     maumau_history_origin_p2: "Poiché si è tramandato giocando e non per iscritto, le regole cambiano da famiglia a famiglia - se si possono accumulare i Sette, se si può giocare un Fante su un Fante o che cosa succede se ci si dimentica di dire «Mau».",
     maumau_history_version_title: "Questa versione",
-    maumau_history_version_p1: "PaperGames usa un insieme di regole diffuso con un normale mazzo di carte: i Sette fanno pescare due carte al giocatore successivo e si possono accumulare, gli Otto fanno saltare un turno, un Fante sceglie il seme e un Asso dà un altro turno. Il gioco dice «Mau» da solo, senza penalità."
+    maumau_history_version_p1: "PaperGames usa un insieme di regole diffuso con un normale mazzo di carte: i Sette fanno pescare due carte al giocatore successivo e si possono accumulare, gli Otto fanno saltare un turno, un Fante sceglie il seme e un Asso dà un altro turno. Il gioco dice «Mau» da solo, senza penalità.",
+  maumau_sum_goal: "Liberati prima di tutte le tue carte.",
+  maumau_sum_step1: "Gioca una carta dello stesso seme o dello stesso valore.",
+  maumau_sum_step2: "Un fante va sempre bene.",
+  maumau_sum_step3: "Nulla corrisponde? Pesca una carta.",
+  maumau_pic_fit: "Sul 9 di cuori queste carte vanno bene.",
+  maumau_sum_end: "Il primo senza carte vince.",
+  maumau_pic_nofit: "Il re di picche non va bene."
 });
 I18n.markTextLoaded("it");

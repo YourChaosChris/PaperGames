@@ -21,6 +21,13 @@ Object.assign(STRINGS.zh, {
     shadowmatch_history_school_title: "仔细观察",
     shadowmatch_history_school_p1: "儿童练习册里常有“哪个影子属于哪幅图”的题目。要回答，就要比较轮廓，并发现细小的差别：尾巴在哪里、朝向哪一边、是不是倒过来了。",
     shadowmatch_history_modern_title: "PaperGames 如何生成每一轮",
-    shadowmatch_history_modern_p1: "二十幅图画都是为 PaperGames 绘制的。影子就是同一幅画填成纯黑，所以总能与原图完全吻合。错误的影子来自别的图画，或来自旋转后的同一幅图，程序还会确保同一轮里没有两个相同的影子。"
+    shadowmatch_history_modern_p1: "二十幅图画都是为 PaperGames 绘制的。影子就是同一幅画填成纯黑，所以总能与原图完全吻合。错误的影子来自别的图画，或来自旋转后的同一幅图，程序还会确保同一轮里没有两个相同的影子。",
+  shadowmatch_sum_goal: "找出图片的影子。",
+  shadowmatch_sum_step1: "观察图片。",
+  shadowmatch_sum_step2: "将其与黑色影子进行对比。",
+  shadowmatch_sum_step3: "点击轮廓相同的那个。",
+  shadowmatch_pic_picture: "图片。",
+  shadowmatch_pic_shadows: "三角形是正确的影子。",
+  shadowmatch_sum_end: "一局游戏有6张图片。"
 });
 I18n.markTextLoaded("zh");

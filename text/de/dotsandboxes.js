@@ -29,5 +29,12 @@ Object.assign(STRINGS.de, {
     dotsandboxes_history_modern_p2: "Berlekamp schrieb später ein ganzes Buch über das Spiel, „The Dots and Boxes Game: Sophisticated Child's Play“, in dem er darlegt, wie viel strategische Tiefe sich hinter einem Spiel verbirgt, das Kinder in einer Minute lernen können.",
     dotsandboxes_term_preset: "Vorgegebene Linien (zusätzlich)",
     dotsandboxes_rules_preset: "Unter „Vorgegebene Linien“ kannst du mit wenigen oder vielen Linien beginnen, die schon auf dem Brett stehen, jedes Mal an anderer Stelle. Sie sind dicker und mit einem weißen Punkt gezeichnet, gehören niemandem und zählen als gezogene Linien. Kein Kästchen beginnt mit mehr als zwei Seiten. Bei „Keine“ ist es das normale Spiel.",
+    dotsandboxes_sum_goal: "Besitze die meisten Kästchen.",
+    dotsandboxes_sum_step1: "Zieh eine Linie zwischen zwei Punkten.",
+    dotsandboxes_sum_step2: "Schließt du die vierte Seite, gehört dir das Kästchen.",
+    dotsandboxes_sum_step3: "Dann bist du noch einmal dran.",
+    dotsandboxes_pic_line: "Drei Seiten sind gezogen.",
+    dotsandboxes_pic_box: "Die vierte Linie: Das Kästchen bekommt dein Zeichen.",
+    dotsandboxes_sum_end: "Sind alle Linien gezogen, gewinnen die meisten Kästchen.",
 });
 I18n.markTextLoaded("de");

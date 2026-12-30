@@ -21,6 +21,13 @@ Object.assign(STRINGS.nl, {
     patternrow_history_tests_title: "Op school en in tests",
     patternrow_history_tests_p1: "Een rij voortzetten is een klassieke oefening in werkboekjes voor kinderen en in intelligentietests. John C. Raven publiceerde bijvoorbeeld aan het eind van de jaren dertig zijn Progressieve Matrices, waarin het ontbrekende stuk van een patroon gevonden moet worden.",
     patternrow_history_modern_title: "Zo maakt PaperGames elke rij",
-    patternrow_history_modern_p1: "Elke rij wordt opgebouwd uit een korte groep symbolen die minstens twee keer wordt getoond. Daarna controleert het programma dat geen enkele andere groep een ander symbool op de lege plek zou zetten, zodat elke rij precies één goed antwoord heeft."
+    patternrow_history_modern_p1: "Elke rij wordt opgebouwd uit een korte groep symbolen die minstens twee keer wordt getoond. Daarna controleert het programma dat geen enkele andere groep een ander symbool op de lege plek zou zetten, zodat elke rij precies één goed antwoord heeft.",
+  patternrow_sum_goal: "Vind wat er daarna komt.",
+  patternrow_sum_step1: "Enkele tekens herhalen zich steeds weer.",
+  patternrow_sum_step2: "De laatste plek is leeg.",
+  patternrow_sum_step3: "Tik op het teken dat daarbij hoort.",
+  patternrow_pic_row: "Cirkel, vierkant, cirkel, vierkant, cirkel...",
+  patternrow_sum_end: "Een spel heeft 6 rijen.",
+  patternrow_pic_answers: "Het vierkant komt daarna."
 });
 I18n.markTextLoaded("nl");

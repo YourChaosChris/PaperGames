@@ -23,6 +23,12 @@ Object.assign(STRINGS.es, {
     mahjong_history_spread_p2: "La disposición que da nombre al juego —un montículo escalonado en forma de pirámide apodado 'la Tortuga'— quedó tan fuertemente asociada al género que la mayoría de las implementaciones, incluida esta, usan por defecto alguna variación de ella en lugar de inventar una forma nueva.",
     mahjong_history_modern_title: "Un puzle resoluble por construcción",
     mahjong_history_modern_p1: "A diferencia de un juego como el Sudoku o un nonograma, donde la solución de un puzle se comprueba en cuanto a su unicidad después de diseñarlo, un reparto de Mahjong Solitaire normalmente se garantiza jugable de otra manera: muchas implementaciones, incluida la de PaperGames, construyen el reparto trabajando hacia atrás desde un tablero vacío, reproduciendo en sentido inverso una secuencia legal de retiradas para decidir qué símbolo va en cada lugar.",
-    mahjong_history_modern_p2: "Eso garantiza que exista al menos un camino ganador desde la primerísima ficha colocada, pero —exactamente igual que con una baraja real de solitario Klondike— no dice nada sobre si una secuencia concreta de emparejamientos que haga un jugador llegará realmente a ese camino, razón por la cual quedarse atascado a mitad de un reparto perfectamente resoluble es una parte normal y esperable del juego, y no una señal de que algo haya ido mal."
+    mahjong_history_modern_p2: "Eso garantiza que exista al menos un camino ganador desde la primerísima ficha colocada, pero —exactamente igual que con una baraja real de solitario Klondike— no dice nada sobre si una secuencia concreta de emparejamientos que haga un jugador llegará realmente a ese camino, razón por la cual quedarse atascado a mitad de un reparto perfectamente resoluble es una parte normal y esperable del juego, y no una señal de que algo haya ido mal.",
+  mahjong_sum_goal: "Limpia todo el tablero.",
+  mahjong_sum_step1: "Encuentra dos fichas libres con el mismo símbolo.",
+  mahjong_sum_step2: "Libre significa: nada encima y el lado izquierdo o derecho abierto.",
+  mahjong_sum_step3: "Toca una, luego la otra.",
+  mahjong_pic_free: "Las fichas gruesas están libres y coinciden. La del medio está bloqueada.",
+  mahjong_sum_end: "Resuelto cuando cada ficha desaparece."
 });
 I18n.markTextLoaded("es");

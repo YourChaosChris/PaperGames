@@ -23,6 +23,12 @@ Object.assign(STRINGS.it, {
     mahjong_history_spread_p2: "La disposizione che dà il nome al gioco - un cumulo a gradoni, a forma di piramide, soprannominato 'la Tartaruga' - divenne così fortemente associata al genere che la maggior parte delle implementazioni, compresa questa, adotta di default una sua variazione invece di inventare una nuova forma.",
     mahjong_history_modern_title: "Un rompicapo risolvibile per costruzione",
     mahjong_history_modern_p1: "A differenza di un gioco come il Sudoku o un Nonogramma, dove la soluzione di uno schema viene verificata per l'unicità dopo essere stata progettata, una distribuzione di Mahjong Solitario è normalmente garantita giocabile in un modo diverso: molte implementazioni, compresa quella di PaperGames, costruiscono la distribuzione lavorando a ritroso da un tavoliere vuoto, riproducendo al contrario una sequenza di rimozione legale per decidere dove va ogni simbolo.",
-    mahjong_history_modern_p2: "Questo garantisce che esista almeno un percorso vincente fin dalla primissima tessera piazzata, ma - esattamente come per un vero mazzo di carte del solitario Klondike - non dice nulla sul fatto che una particolare sequenza di abbinamenti effettivamente fatta da un giocatore riesca a raggiungerlo, motivo per cui restare bloccati a metà di una distribuzione perfettamente risolvibile è una parte normale e prevista del gioco, non un segno che qualcosa sia andato storto."
+    mahjong_history_modern_p2: "Questo garantisce che esista almeno un percorso vincente fin dalla primissima tessera piazzata, ma - esattamente come per un vero mazzo di carte del solitario Klondike - non dice nulla sul fatto che una particolare sequenza di abbinamenti effettivamente fatta da un giocatore riesca a raggiungerlo, motivo per cui restare bloccati a metà di una distribuzione perfettamente risolvibile è una parte normale e prevista del gioco, non un segno che qualcosa sia andato storto.",
+  mahjong_sum_goal: "Libera l'intero tabellone.",
+  mahjong_sum_step1: "Trova due tessere libere con lo stesso simbolo.",
+  mahjong_sum_step2: "Libero significa: niente sopra, e il lato sinistro o destro aperto.",
+  mahjong_sum_step3: "Tocca una, poi l'altra.",
+  mahjong_pic_free: "Le tessere spesse sono libere e corrispondono. Quella centrale è bloccata.",
+  mahjong_sum_end: "Risolto quando ogni tessera è sparita."
 });
 I18n.markTextLoaded("it");

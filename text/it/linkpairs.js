@@ -27,6 +27,13 @@ Object.assign(STRINGS.it, {
     linkpairs_history_japan_title: "Numeri e lettere",
     linkpairs_history_japan_p1: "In Giappone l'editore di rompicapi Nikoli lo rese popolare in due forme: con coppie di lettere e con coppie di numeri. Il nome generale del rompicapo è Numberlink. Un rompicapo è considerato ben fatto quando ha esattamente una soluzione e le linee riempiono ogni casella.",
     linkpairs_history_modern_title: "Come PaperGames crea ogni rompicapo",
-    linkpairs_history_modern_p1: "I rompicapi qui sono stati creati in anticipo dal generatore di PaperGames: traccia linee a caso che insieme passano per ogni casella, poi un risolutore controlla che ci sia un solo modo di collegare le coppie. Se ne trova un secondo, una linea viene divisa in due coppie; le linee le cui estremità si toccano vengono riunite finché la soluzione resta l'unica."
+    linkpairs_history_modern_p1: "I rompicapi qui sono stati creati in anticipo dal generatore di PaperGames: traccia linee a caso che insieme passano per ogni casella, poi un risolutore controlla che ci sia un solo modo di collegare le coppie. Se ne trova un secondo, una linea viene divisa in due coppie; le linee le cui estremità si toccano vengono riunite finché la soluzione resta l'unica.",
+  linkpairs_sum_goal: "Collega ogni coppia e riempi ogni quadrato.",
+  linkpairs_sum_step1: "Inizia da un simbolo.",
+  linkpairs_sum_step2: "Traccia verso il suo gemello, dritto o con curve, mai in diagonale.",
+  linkpairs_sum_step3: "Le linee non devono incrociarsi.",
+  linkpairs_pic_start: "Due coppie.",
+  linkpairs_sum_end: "Risolto quando tutte le coppie sono collegate e nessun quadrato è libero.",
+  linkpairs_pic_done: "Risolto."
 });
 I18n.markTextLoaded("it");

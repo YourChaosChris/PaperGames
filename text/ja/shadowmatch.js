@@ -21,6 +21,13 @@ Object.assign(STRINGS.ja, {
     shadowmatch_history_school_title: "よく見ること",
     shadowmatch_history_school_p1: "子ども向けのワークブックには、どのかげがどの絵のものかを問う問題がよくあります。答えるには、ふちの形をくらべて、しっぽの場所、むいている向き、さかさまかどうかといった小さなちがいに気づく必要があります。",
     shadowmatch_history_modern_title: "PaperGamesが各回を作るしくみ",
-    shadowmatch_history_modern_p1: "20枚の絵はすべてPaperGamesのために描かれています。かげは同じ絵を真っ黒にしたものなので、いつも絵にぴったり合います。ちがうかげは、ほかの絵や、同じ絵を回転させたものから作られ、1回の中に同じかげが2つ入らないようにプログラムが確かめています。"
+    shadowmatch_history_modern_p1: "20枚の絵はすべてPaperGamesのために描かれています。かげは同じ絵を真っ黒にしたものなので、いつも絵にぴったり合います。ちがうかげは、ほかの絵や、同じ絵を回転させたものから作られ、1回の中に同じかげが2つ入らないようにプログラムが確かめています。",
+  shadowmatch_sum_goal: "絵の影を見つけます。",
+  shadowmatch_sum_step1: "絵を見てみます。",
+  shadowmatch_sum_step2: "黒い影とそれを比較します。",
+  shadowmatch_sum_step3: "同じ輪郭のものをタップします。",
+  shadowmatch_pic_picture: "絵。",
+  shadowmatch_pic_shadows: "三角形が正しい影です。",
+  shadowmatch_sum_end: "ゲームには6つの絵があります。"
 });
 I18n.markTextLoaded("ja");

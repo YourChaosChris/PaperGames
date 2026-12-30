@@ -21,6 +21,13 @@ Object.assign(STRINGS.it, {
     shadowmatch_history_school_title: "Guardare con attenzione",
     shadowmatch_history_school_p1: "I quaderni per bambini chiedono spesso quale ombra appartenga a quale disegno. Per rispondere si confrontano i contorni e si notano piccole differenze: dov'è la coda, da che parte guarda qualcosa, se è a testa in giù.",
     shadowmatch_history_modern_title: "Come PaperGames crea ogni turno",
-    shadowmatch_history_modern_p1: "Tutti i venti disegni sono fatti per PaperGames. Un'ombra è lo stesso disegno in nero pieno, quindi corrisponde sempre esattamente al suo disegno. Le ombre sbagliate vengono da altri disegni o dallo stesso disegno ruotato, e il programma garantisce che in un turno non ci siano due ombre uguali."
+    shadowmatch_history_modern_p1: "Tutti i venti disegni sono fatti per PaperGames. Un'ombra è lo stesso disegno in nero pieno, quindi corrisponde sempre esattamente al suo disegno. Le ombre sbagliate vengono da altri disegni o dallo stesso disegno ruotato, e il programma garantisce che in un turno non ci siano due ombre uguali.",
+  shadowmatch_sum_goal: "Trova l'ombra dell'immagine.",
+  shadowmatch_sum_step1: "Guarda l'immagine.",
+  shadowmatch_sum_step2: "Confrontala con le ombre nere.",
+  shadowmatch_sum_step3: "Tocca quella con lo stesso contorno.",
+  shadowmatch_pic_picture: "L'immagine.",
+  shadowmatch_pic_shadows: "Il triangolo è l'ombra giusta.",
+  shadowmatch_sum_end: "Una partita ha 6 immagini."
 });
 I18n.markTextLoaded("it");

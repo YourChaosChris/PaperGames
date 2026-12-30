@@ -26,6 +26,12 @@ Object.assign(STRINGS.fr, {
     shapesort_history_sort_p1: "Ces dernières années sont apparus de nombreux casse-têtes où l'on déplace des pièces mélangées entre des récipients jusqu'à ce que chacun n'en contienne qu'une sorte - surtout comme jeux pour téléphone et presque toujours avec des couleurs. Sur un écran à encre électronique noir et blanc, les couleurs ne fonctionnent pas : PaperGames trie donc des formes.",
     shapesort_history_sort_p1_store: "Ces dernières années sont apparus de nombreux casse-têtes où l'on déplace des pièces mélangées entre des récipients jusqu'à ce que chacun n'en contienne qu'une sorte - surtout comme jeux et presque toujours avec des couleurs. PaperGames trie donc des formes.",
     shapesort_history_modern_title: "Comment PaperGames crée chaque casse-tête",
-    shapesort_history_modern_p1: "Chaque casse-tête est distribué au hasard. Un solveur cherche ensuite une façon de tout trier ; seule une donne pour laquelle il en trouve une est utilisée, et aucun tube n'est déjà terminé au départ. Le même solveur donne les indices."
+    shapesort_history_modern_p1: "Chaque casse-tête est distribué au hasard. Un solveur cherche ensuite une façon de tout trier ; seule une donne pour laquelle il en trouve une est utilisée, et aucun tube n'est déjà terminé au départ. Le même solveur donne les indices.",
+  shapesort_sum_goal: "Trie les formes pour que chaque tube contienne un seul type.",
+  shapesort_sum_step1: "Touche un tube pour prendre les formes du dessus.",
+  shapesort_sum_step2: "Touche un autre tube.",
+  shapesort_sum_step3: "Elles s'y déplacent s'il est vide ou a la même forme sur le dessus.",
+  shapesort_pic_pour: "Les deux cercles se déplacent dans le tube vide.",
+  shapesort_sum_end: "Résolu quand chaque tube est vide ou plein d'une seule forme."
 });
 I18n.markTextLoaded("fr");

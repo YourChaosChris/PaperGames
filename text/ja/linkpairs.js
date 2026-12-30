@@ -27,6 +27,13 @@ Object.assign(STRINGS.ja, {
     linkpairs_history_japan_title: "数字と文字",
     linkpairs_history_japan_p1: "日本ではパズル出版社ニコリが、このパズルを文字のペアと数字のペアの2つの形で広めました。パズルの一般的な名前はナンバーリンク（Numberlink）です。答えがちょうど1つで、線がすべてのマスを埋める問題がよい問題とされています。",
     linkpairs_history_modern_title: "PaperGamesの問題の作り方",
-    linkpairs_history_modern_p1: "ここの問題はPaperGames独自の生成プログラムで前もって作りました。すべてのマスを通るようにランダムな線を引き、ペアのつなぎ方がちょうど1通りかをソルバーが確かめます。2通り目が見つかれば線を2つのペアに分け、端どうしが接する線は答えが1つのままである限り再びつなげます。"
+    linkpairs_history_modern_p1: "ここの問題はPaperGames独自の生成プログラムで前もって作りました。すべてのマスを通るようにランダムな線を引き、ペアのつなぎ方がちょうど1通りかをソルバーが確かめます。2通り目が見つかれば線を2つのペアに分け、端どうしが接する線は答えが1つのままである限り再びつなげます。",
+  linkpairs_sum_goal: "すべてのペアをつなぎ、すべてのマス目を埋めます。",
+  linkpairs_sum_step1: "シンボルから始めます。",
+  linkpairs_sum_step2: "直線または曲げて、斜めには曲げずに、ペアのシンボルまで線を引きます。",
+  linkpairs_sum_step3: "線が交差してはいけません。",
+  linkpairs_pic_start: "2つのペア。",
+  linkpairs_sum_end: "すべてのペアがつながり、空いているマスがないとクリアです。",
+  linkpairs_pic_done: "クリアしました。"
 });
 I18n.markTextLoaded("ja");

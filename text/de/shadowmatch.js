@@ -21,6 +21,13 @@ Object.assign(STRINGS.de, {
     shadowmatch_history_school_title: "Genau hinschauen",
     shadowmatch_history_school_p1: "Arbeitshefte für Kinder fragen oft, welcher Schatten zu welchem Bild gehört. Um zu antworten, vergleicht man Umrisse und bemerkt kleine Unterschiede: wo der Schwanz ist, in welche Richtung etwas schaut, ob es auf dem Kopf steht.",
     shadowmatch_history_modern_title: "So macht PaperGames jede Runde",
-    shadowmatch_history_modern_p1: "Alle zwanzig Bilder sind für PaperGames gezeichnet. Ein Schatten ist dieselbe Zeichnung in massivem Schwarz und passt deshalb immer genau zu seinem Bild. Die falschen Schatten stammen von anderen Zeichnungen oder von derselben Zeichnung, gedreht, und das Programm stellt sicher, dass in einer Runde keine zwei Schatten gleich sind."
+    shadowmatch_history_modern_p1: "Alle zwanzig Bilder sind für PaperGames gezeichnet. Ein Schatten ist dieselbe Zeichnung in massivem Schwarz und passt deshalb immer genau zu seinem Bild. Die falschen Schatten stammen von anderen Zeichnungen oder von derselben Zeichnung, gedreht, und das Programm stellt sicher, dass in einer Runde keine zwei Schatten gleich sind.",
+    shadowmatch_sum_goal: "Finde den Schatten zum Bild.",
+    shadowmatch_sum_step1: "Schau dir das Bild an.",
+    shadowmatch_sum_step2: "Vergleiche es mit den schwarzen Schatten.",
+    shadowmatch_sum_step3: "Tippe den mit demselben Umriss an.",
+    shadowmatch_pic_picture: "Das Bild.",
+    shadowmatch_pic_shadows: "Das Dreieck ist der richtige Schatten.",
+    shadowmatch_sum_end: "Ein Spiel hat 6 Bilder.",
 });
 I18n.markTextLoaded("de");

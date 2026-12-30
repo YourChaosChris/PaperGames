@@ -852,5 +852,48 @@ for (const [core, d, name] of [["calcudoku", P.CALCUDOKU, "calcudoku"], ["killer
   }
 }
 
+// ---- group 10: easy games ----
+{
+  const load = (g) => { require("../rule-pics/" + g + ".js"); return P[g.toUpperCase()]; };
+
+  const Ni = require("../nim-core.js"), ni = load("nim");
+  ok(ni.take <= ni.heaps[2] && Ni.nimSum(ni.heaps) !== undefined, "nim: take from a heap");
+
+  const Ma = require("../maumau-core.js"), ma = load("maumau");
+  {
+    const card = (n) => ({ rank: n.slice(0, -1), suit: n.slice(-1) });
+    const top = card(ma.top), same = (c) => c.rank === "J" || c.suit === top.suit || c.rank === top.rank;
+    ok(ma.ok.map(card).every(same) && !ma.no.map(card).some(same) && Ma.JACK === 11, "maumau: what fits");
+  }
+
+  load("dotsandboxes");
+  load("mahjong");
+
+  const Mt = require("../matches-core.js"), mt = load("matches");
+  {
+    const value = (t) => { const [l, r] = t.split("="); return l.split("+").reduce((a, b) => a + Number(b), 0) === Number(r); };
+    const diff = (a, b) => Mt.DIGITS[a].split("").filter((c) => Mt.DIGITS[b].indexOf(c) < 0).length;
+    ok(!value(mt.wrong) && value(mt.right) && diff("3", "5") === 1 && diff("5", "3") === 1, "matches: one stick fixes the sum");
+  }
+
+  const Sh = require("../shapesort-core.js"), sh = load("shapesort");
+  ok(sh.before[2].length === 0 && sh.after[2].join() === "c,c", "shapesort: two circles move");
+
+  const Li = require("../linkpairs-core.js"), li = load("linkpairs");
+  {
+    const used = [].concat(...li.paths);
+    ok(new Set(used).size === li.size * li.size && used.length === li.size * li.size, "linkpairs: every square used once");
+    ok(li.paths.every((p, i) => p[0] === li.ends[i][0] && p[p.length - 1] === li.ends[i][1] && p.every((c, k) => !k || Math.abs((c % 3) - (p[k - 1] % 3)) + Math.abs(Math.floor(c / 3) - Math.floor(p[k - 1] / 3)) === 1)), "linkpairs: straight steps between the ends");
+  }
+
+  load("differences");
+  const od = load("oddone");
+  ok(od.cards.filter((c) => c === od.cards[od.odd]).length === 1, "oddone: one odd card");
+  const sm = load("shadowmatch");
+  ok(sm.shadows[sm.right] === sm.picture, "shadowmatch: same outline");
+  const pr = load("patternrow");
+  ok(pr.row[pr.row.length - 2] !== pr.next && pr.answers.indexOf(pr.next) >= 0, "patternrow: next sign");
+}
+
 console.log("rule-pictures: " + fails + " failures");
 process.exit(fails ? 1 : 0);

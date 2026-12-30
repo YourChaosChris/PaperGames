@@ -21,6 +21,13 @@ Object.assign(STRINGS.en, {
     mt_history_matches_title: "From the friction match to the safety match",
     mt_history_matches_p1: "The first friction matches were made by the English chemist John Walker in 1826; he never patented them. Early friction matches were still dangerous to use. The safety match, which lights only on the striking surface of its box, came from Sweden: Gustaf Pasch suggested a separate striking surface in 1844, and Johan Edvard Lundström patented the safety match in 1855 and made it in large numbers in Jönköping.",
     mt_history_puzzles_title: "Matches as a puzzle",
-    mt_history_puzzles_p1: "Cheap and found in every household, matches soon became puzzle material. Professor Hoffmann - the pen name of Angelo John Lewis - gave them a whole chapter, \"Puzzles with Lucifer Matches\", in his book Puzzles Old and New, published in London in 1893. Sums in the style of a digital clock are a younger form, from the time when such displays became common. The 90 puzzles here were found by computer for PaperGames."
+    mt_history_puzzles_p1: "Cheap and found in every household, matches soon became puzzle material. Professor Hoffmann - the pen name of Angelo John Lewis - gave them a whole chapter, \"Puzzles with Lucifer Matches\", in his book Puzzles Old and New, published in London in 1893. Sums in the style of a digital clock are a younger form, from the time when such displays became common. The 90 puzzles here were found by computer for PaperGames.",
+    matches_sum_goal: "Make the task true by moving matches.",
+    matches_sum_step1: "Tap a match to lift it.",
+    matches_sum_step2: "Tap a free place to put it down.",
+    matches_sum_step3: "Move only as many as the task says.",
+    matches_pic_wrong: "This sum is wrong.",
+    matches_sum_end: "Solved when the sum or the squares are right.",
+    matches_pic_right: "One match moved: now it is right.",
 });
 I18n.markTextLoaded("en");

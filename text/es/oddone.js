@@ -21,6 +21,13 @@ Object.assign(STRINGS.es, {
     oddone_history_clear_title: "Una respuesta clara",
     oddone_history_clear_p1: "En un acertijo mal hecho, varias cartas podrían ser la distinta, cada una por una razón diferente, y los niños protestan con razón. En un buen acertijo la regla está escondida, pero la respuesta es segura: solo una carta se distingue de todas las demás en una característica.",
     oddone_history_modern_title: "Cómo crea PaperGames cada ronda",
-    oddone_history_modern_p1: "Las rondas de grupos toman cartas de un grupo de los veinte dibujos y una de otro grupo; las rondas de formas construyen las cartas con forma, relleno y número. Antes de usar una ronda, el programa comprueba que solo una carta puede ser la distinta, así que hay una única respuesta correcta."
+    oddone_history_modern_p1: "Las rondas de grupos toman cartas de un grupo de los veinte dibujos y una de otro grupo; las rondas de formas construyen las cartas con forma, relleno y número. Antes de usar una ronda, el programa comprueba que solo una carta puede ser la distinta, así que hay una única respuesta correcta.",
+  oddone_sum_goal: "Encuentra la carta que no pertenece.",
+  oddone_sum_step1: "Mira las cartas.",
+  oddone_sum_step2: "Todas menos una tienen algo en común.",
+  oddone_sum_step3: "Toca la diferente.",
+  oddone_pic_cards: "Tres círculos y un cuadrado.",
+  oddone_sum_end: "Un juego tiene 6 rondas.",
+  oddone_pic_found: "La tarjeta correcta obtiene un marco doble."
 });
 I18n.markTextLoaded("es");

@@ -21,6 +21,12 @@ Object.assign(STRINGS.nl, {
     nim_history_bouton_title: "Bouton, 1901",
     nim_history_bouton_p1: "In 1901 publiceerde Charles L. Bouton van Harvard University de volledige theorie van het spel en gaf het de naam Nim. De naam verklaarde hij nooit; vaak wordt hij herleid tot het Duitse woord „nimm” („neem!”).",
     nim_history_machines_title: "Nim-machines",
-    nim_history_machines_p1: "Nim was een van de eerste spellen die door machines werden gespeeld: de Nimatron op de Wereldtentoonstelling in New York in 1940, en een computer van Ferranti, getoond op het Festival of Britain in 1951."
+    nim_history_machines_p1: "Nim was een van de eerste spellen die door machines werden gespeeld: de Nimatron op de Wereldtentoonstelling in New York in 1940, en een computer van Ferranti, getoond op het Festival of Britain in 1951.",
+  nim_sum_goal: "Pak de laatste steen, of vermijd deze in de andere variant.",
+  nim_sum_step1: "Kies één rij.",
+  nim_sum_step2: "Pak zoveel stenen als je wilt, minstens één.",
+  nim_sum_step3: "Dan is de andere speler aan de beurt.",
+  nim_pic_take: "Er worden twee stenen uit de onderste rij gepakt.",
+  nim_sum_end: "Normaal: wie de laatste steen pakt wint. Misère: die speler verliest."
 });
 I18n.markTextLoaded("nl");

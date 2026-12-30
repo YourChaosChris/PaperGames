@@ -23,6 +23,12 @@ Object.assign(STRINGS.de, {
     mahjong_history_spread_p2: "Das Layout, das dem Spiel seinen Namen gibt – ein gestuftes, pyramidenartiges Gebilde mit dem Spitznamen \"die Schildkröte\" – wurde so stark mit dem Genre verknüpft, dass die meisten Umsetzungen, auch diese hier, standardmäßig auf eine Variante davon zurückgreifen, statt eine neue Form zu erfinden.",
     mahjong_history_modern_title: "Ein durch Konstruktion lösbares Rätsel",
     mahjong_history_modern_p1: "Anders als etwa bei Sudoku oder einem Nonogramm, wo die Lösung eines Rätsels nach dem Entwurf auf Eindeutigkeit geprüft wird, wird ein Mahjong-Solitär-Blatt normalerweise auf andere Weise als spielbar garantiert: Viele Umsetzungen, auch die von PaperGames, bauen das Blatt rückwärts von einem leeren Brett auf, indem sie eine legale Entfernungsreihenfolge rückwärts abspielen, um zu entscheiden, welches Symbol wohin kommt.",
-    mahjong_history_modern_p2: "Das garantiert, dass vom allerersten gelegten Stein an mindestens ein Gewinnweg existiert, sagt aber – genau wie bei einem echten Klondike-Kartenspiel – nichts darüber aus, ob die konkrete Zugfolge, die ein Spieler tatsächlich wählt, dorthin führt. Deshalb ist es ein normaler, erwarteter Teil des Spiels, in einem eigentlich vollständig lösbaren Blatt mittendrin steckenzubleiben, und kein Zeichen dafür, dass etwas schiefgelaufen ist."
+    mahjong_history_modern_p2: "Das garantiert, dass vom allerersten gelegten Stein an mindestens ein Gewinnweg existiert, sagt aber – genau wie bei einem echten Klondike-Kartenspiel – nichts darüber aus, ob die konkrete Zugfolge, die ein Spieler tatsächlich wählt, dorthin führt. Deshalb ist es ein normaler, erwarteter Teil des Spiels, in einem eigentlich vollständig lösbaren Blatt mittendrin steckenzubleiben, und kein Zeichen dafür, dass etwas schiefgelaufen ist.",
+    mahjong_sum_goal: "Räum das ganze Brett ab.",
+    mahjong_sum_step1: "Such zwei freie Steine mit gleichem Symbol.",
+    mahjong_sum_step2: "Frei heißt: nichts liegt darauf, und links oder rechts ist offen.",
+    mahjong_sum_step3: "Tippe den einen an, dann den anderen.",
+    mahjong_pic_free: "Die dicken Steine sind frei und passen. Der mittlere ist blockiert.",
+    mahjong_sum_end: "Gelöst, wenn alle Steine weg sind.",
 });
 I18n.markTextLoaded("de");

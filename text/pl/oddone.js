@@ -21,6 +21,13 @@ Object.assign(STRINGS.pl, {
     oddone_history_clear_title: "Jedna jasna odpowiedź",
     oddone_history_clear_p1: "W źle zrobionej zagadce kilka kart mogłoby być tą inną, każda z innego powodu, i dzieci słusznie protestują. W dobrej zagadce reguła jest ukryta, ale odpowiedź pewna: tylko jedna karta różni się pod jakąś cechą od wszystkich pozostałych.",
     oddone_history_modern_title: "Jak PaperGames tworzy każdą rundę",
-    oddone_history_modern_p1: "Rundy z grupami biorą karty z jednej grupy z dwudziestu rysunków i jedną z innej grupy; rundy z kształtami budują karty z kształtu, wypełnienia i liczby. Zanim runda zostanie użyta, program sprawdza, że tylko jedna karta może być tą inną, więc jest jedna dobra odpowiedź."
+    oddone_history_modern_p1: "Rundy z grupami biorą karty z jednej grupy z dwudziestu rysunków i jedną z innej grupy; rundy z kształtami budują karty z kształtu, wypełnienia i liczby. Zanim runda zostanie użyta, program sprawdza, że tylko jedna karta może być tą inną, więc jest jedna dobra odpowiedź.",
+  oddone_sum_goal: "Znajdź kartę, która nie pasuje.",
+  oddone_sum_step1: "Spójrz na karty.",
+  oddone_sum_step2: "Wszystkie oprócz jednej mają coś wspólnego.",
+  oddone_sum_step3: "Stuknij tę, która nie pasuje.",
+  oddone_pic_cards: "Trzy kółka i jeden kwadrat.",
+  oddone_sum_end: "Gra ma 6 rund.",
+  oddone_pic_found: "Właściwa karta otrzymuje podwójną ramkę."
 });
 I18n.markTextLoaded("pl");

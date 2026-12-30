@@ -23,6 +23,12 @@ Object.assign(STRINGS.en, {
     mahjong_history_spread_p2: "The layout that gives the game its name - a stepped, pyramid-like mound nicknamed 'the Turtle' - became so strongly associated with the genre that most implementations, including this one, default to some variation of it rather than inventing a new shape.",
     mahjong_history_modern_title: "A Solvable-By-Construction Puzzle",
     mahjong_history_modern_p1: "Unlike a game such as Sudoku or a Nonogram, where a puzzle's solution is checked for uniqueness after being designed, a Mahjong Solitaire deal is normally guaranteed playable a different way: many implementations, including PaperGames's, build the deal by working backward from an empty board, replaying a legal removal sequence in reverse to decide which symbols go where.",
-    mahjong_history_modern_p2: "That guarantees at least one winning path exists from the very first tile placed, but - exactly as with a real deck of Klondike solitaire cards - it says nothing about whether any particular sequence of matches a player actually makes will reach it, which is why getting stuck partway through a perfectly solvable deal is a normal, expected part of the game rather than a sign anything went wrong."
+    mahjong_history_modern_p2: "That guarantees at least one winning path exists from the very first tile placed, but - exactly as with a real deck of Klondike solitaire cards - it says nothing about whether any particular sequence of matches a player actually makes will reach it, which is why getting stuck partway through a perfectly solvable deal is a normal, expected part of the game rather than a sign anything went wrong.",
+    mahjong_sum_goal: "Clear the whole board.",
+    mahjong_sum_step1: "Find two free tiles with the same symbol.",
+    mahjong_sum_step2: "Free means: nothing on top, and the left or right side open.",
+    mahjong_sum_step3: "Tap one, then the other.",
+    mahjong_pic_free: "The thick tiles are free and match. The middle one is blocked.",
+    mahjong_sum_end: "Solved when every tile is gone.",
 });
 I18n.markTextLoaded("en");

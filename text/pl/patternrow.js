@@ -21,6 +21,13 @@ Object.assign(STRINGS.pl, {
     patternrow_history_tests_title: "W szkole i w testach",
     patternrow_history_tests_p1: "Kontynuowanie rzędu to klasyczne ćwiczenie w dziecięcych zeszytach ćwiczeń i w testach inteligencji. John C. Raven opublikował na przykład pod koniec lat 30. swoje Matryce Progresywne, w których trzeba znaleźć brakujący element wzoru.",
     patternrow_history_modern_title: "Jak PaperGames tworzy każdy rząd",
-    patternrow_history_modern_p1: "Każdy rząd powstaje z krótkiej grupy symboli, pokazanej co najmniej dwa razy. Program sprawdza potem, czy żadna inna grupa nie dałaby innego symbolu na pustym miejscu, więc każdy rząd ma dokładnie jedną dobrą odpowiedź."
+    patternrow_history_modern_p1: "Każdy rząd powstaje z krótkiej grupy symboli, pokazanej co najmniej dwa razy. Program sprawdza potem, czy żadna inna grupa nie dałaby innego symbolu na pustym miejscu, więc każdy rząd ma dokładnie jedną dobrą odpowiedź.",
+  patternrow_sum_goal: "Znajdź, co następuje dalej.",
+  patternrow_sum_step1: "Kilka znaków powtarza się w kółko.",
+  patternrow_sum_step2: "Ostatnie miejsce jest puste.",
+  patternrow_sum_step3: "Stuknij znak, który tam pasuje.",
+  patternrow_pic_row: "Kółko, kwadrat, kółko, kwadrat, kółko…",
+  patternrow_sum_end: "Gra ma 6 rzędów.",
+  patternrow_pic_answers: "Kwadrat następuje kolejny."
 });
 I18n.markTextLoaded("pl");

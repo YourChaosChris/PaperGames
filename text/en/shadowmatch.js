@@ -21,6 +21,13 @@ Object.assign(STRINGS.en, {
     shadowmatch_history_school_title: "Looking Closely",
     shadowmatch_history_school_p1: "Workbooks for children often ask which shadow belongs to which picture. To answer, you compare outlines and notice small differences: where the tail is, which way something faces, whether it stands on its head.",
     shadowmatch_history_modern_title: "How PaperGames Makes Each Round",
-    shadowmatch_history_modern_p1: "All twenty pictures are drawn for PaperGames. A shadow is the same drawing in solid black, so it always fits its picture exactly. The wrong shadows come from other drawings or from the same drawing turned, and the program makes sure that no two shadows in a round are the same."
+    shadowmatch_history_modern_p1: "All twenty pictures are drawn for PaperGames. A shadow is the same drawing in solid black, so it always fits its picture exactly. The wrong shadows come from other drawings or from the same drawing turned, and the program makes sure that no two shadows in a round are the same.",
+    shadowmatch_sum_goal: "Find the shadow of the picture.",
+    shadowmatch_sum_step1: "Look at the picture.",
+    shadowmatch_sum_step2: "Compare it with the black shadows.",
+    shadowmatch_sum_step3: "Tap the one with the same outline.",
+    shadowmatch_pic_picture: "The picture.",
+    shadowmatch_pic_shadows: "The triangle is the right shadow.",
+    shadowmatch_sum_end: "A game has 6 pictures.",
 });
 I18n.markTextLoaded("en");

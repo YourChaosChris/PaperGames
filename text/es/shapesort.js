@@ -26,6 +26,12 @@ Object.assign(STRINGS.es, {
     shapesort_history_sort_p1: "En los últimos años han aparecido muchos pasatiempos en los que se mueven piezas mezcladas entre recipientes hasta que cada uno tiene una sola clase, sobre todo como juegos para el móvil y casi siempre con colores. En una pantalla de tinta electrónica en blanco y negro los colores no sirven, así que PaperGames ordena formas.",
     shapesort_history_sort_p1_store: "En los últimos años han aparecido muchos pasatiempos en los que se mueven piezas mezcladas entre recipientes hasta que cada uno tiene una sola clase, PaperGames ordena formas.",
     shapesort_history_modern_title: "Cómo crea PaperGames cada pasatiempo",
-    shapesort_history_modern_p1: "Cada pasatiempo se reparte al azar. Después un programa resolutor busca una forma de ordenarlo del todo; solo se usa un reparto para el que la encuentra, y ningún tubo empieza ya terminado. El mismo resolutor da las pistas."
+    shapesort_history_modern_p1: "Cada pasatiempo se reparte al azar. Después un programa resolutor busca una forma de ordenarlo del todo; solo se usa un reparto para el que la encuentra, y ningún tubo empieza ya terminado. El mismo resolutor da las pistas.",
+  shapesort_sum_goal: "Ordena las formas para que cada tubo tenga un solo tipo.",
+  shapesort_sum_step1: "Toca un tubo para tomar las formas superiores.",
+  shapesort_sum_step2: "Toca otro tubo.",
+  shapesort_sum_step3: "Se mueven allí si está vacío o tiene la misma forma encima.",
+  shapesort_pic_pour: "Los dos círculos se mueven al tubo vacío.",
+  shapesort_sum_end: "Resuelto cuando cada tubo está vacío o lleno de una forma."
 });
 I18n.markTextLoaded("es");

@@ -21,6 +21,13 @@ Object.assign(STRINGS.fr, {
     shadowmatch_history_school_title: "Bien observer",
     shadowmatch_history_school_p1: "Les cahiers d'activités pour enfants demandent souvent quelle ombre va avec quelle image. Pour répondre, on compare les contours et on remarque de petites différences : où est la queue, de quel côté regarde l'animal, s'il est la tête en bas.",
     shadowmatch_history_modern_title: "Comment PaperGames crée chaque manche",
-    shadowmatch_history_modern_p1: "Les vingt images sont dessinées pour PaperGames. Une ombre est le même dessin en noir uni, elle correspond donc toujours exactement à son image. Les mauvaises ombres viennent d'autres dessins ou du même dessin tourné, et le programme veille à ce que deux ombres d'une manche ne soient jamais identiques."
+    shadowmatch_history_modern_p1: "Les vingt images sont dessinées pour PaperGames. Une ombre est le même dessin en noir uni, elle correspond donc toujours exactement à son image. Les mauvaises ombres viennent d'autres dessins ou du même dessin tourné, et le programme veille à ce que deux ombres d'une manche ne soient jamais identiques.",
+  shadowmatch_sum_goal: "Trouve l'ombre de l'image.",
+  shadowmatch_sum_step1: "Regarde l'image.",
+  shadowmatch_sum_step2: "Compare-la avec les ombres noires.",
+  shadowmatch_sum_step3: "Touche celle qui a le même contour.",
+  shadowmatch_pic_picture: "L'image.",
+  shadowmatch_pic_shadows: "Le triangle est la bonne ombre.",
+  shadowmatch_sum_end: "Une partie a 6 images."
 });
 I18n.markTextLoaded("fr");

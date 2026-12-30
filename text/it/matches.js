@@ -21,6 +21,13 @@ Object.assign(STRINGS.it, {
     mt_history_matches_title: "Dal fiammifero a sfregamento al fiammifero di sicurezza",
     mt_history_matches_p1: "I primi fiammiferi a sfregamento li fabbricò nel 1826 il chimico inglese John Walker, che non li brevettò mai. I primi fiammiferi a sfregamento erano ancora pericolosi da usare. Il fiammifero di sicurezza, che si accende solo sulla superficie di sfregamento della sua scatola, arrivò dalla Svezia: Gustaf Pasch propose nel 1844 una superficie di sfregamento separata, e Johan Edvard Lundström brevettò il fiammifero di sicurezza nel 1855 e lo produsse in grandi quantità a Jönköping.",
     mt_history_puzzles_title: "I fiammiferi come rompicapo",
-    mt_history_puzzles_p1: "Economici e presenti in ogni casa, i fiammiferi divennero presto materiale da rompicapo. Professor Hoffmann, pseudonimo di Angelo John Lewis, dedicò loro un intero capitolo, «Puzzles with Lucifer Matches», nel suo libro Puzzles Old and New, pubblicato a Londra nel 1893. I calcoli nello stile di un orologio digitale sono una forma più giovane, del tempo in cui questi display divennero comuni. I 90 rompicapi qui li ha trovati il computer per PaperGames."
+    mt_history_puzzles_p1: "Economici e presenti in ogni casa, i fiammiferi divennero presto materiale da rompicapo. Professor Hoffmann, pseudonimo di Angelo John Lewis, dedicò loro un intero capitolo, «Puzzles with Lucifer Matches», nel suo libro Puzzles Old and New, pubblicato a Londra nel 1893. I calcoli nello stile di un orologio digitale sono una forma più giovane, del tempo in cui questi display divennero comuni. I 90 rompicapi qui li ha trovati il computer per PaperGames.",
+  matches_sum_goal: "Risolvi il compito spostando i fiammiferi.",
+  matches_sum_step1: "Tocca un fiammifero per sollevarlo.",
+  matches_sum_step2: "Tocca un posto libero per posarlo.",
+  matches_sum_step3: "Sposta solo quanti ne dice il compito.",
+  matches_pic_wrong: "Questa somma è sbagliata.",
+  matches_sum_end: "Risolto quando la somma o i quadrati sono corretti.",
+  matches_pic_right: "Un fiammifero spostato: ora è corretto."
 });
 I18n.markTextLoaded("it");

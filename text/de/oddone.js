@@ -21,6 +21,13 @@ Object.assign(STRINGS.de, {
     oddone_history_clear_title: "Eine klare Antwort",
     oddone_history_clear_p1: "In einem schlecht gemachten Rätsel könnten mehrere Karten die „andere“ sein, jede aus einem anderen Grund, und Kinder widersprechen dann zu Recht. In einem guten Rätsel ist die Regel versteckt, aber die Antwort ist sicher: Nur eine Karte unterscheidet sich in einem Merkmal von allen anderen.",
     oddone_history_modern_title: "So macht PaperGames jede Runde",
-    oddone_history_modern_p1: "Gruppenrunden nehmen Karten aus einer Gruppe der zwanzig Zeichnungen und eine aus einer anderen Gruppe; Formrunden bauen Karten aus Form, Füllung und Anzahl. Bevor eine Runde verwendet wird, prüft das Programm, dass genau eine Karte die „andere“ sein kann, es gibt also genau eine richtige Antwort."
+    oddone_history_modern_p1: "Gruppenrunden nehmen Karten aus einer Gruppe der zwanzig Zeichnungen und eine aus einer anderen Gruppe; Formrunden bauen Karten aus Form, Füllung und Anzahl. Bevor eine Runde verwendet wird, prüft das Programm, dass genau eine Karte die „andere“ sein kann, es gibt also genau eine richtige Antwort.",
+    oddone_sum_goal: "Finde die Karte, die nicht passt.",
+    oddone_sum_step1: "Schau dir die Karten an.",
+    oddone_sum_step2: "Alle bis auf eine haben etwas gemeinsam.",
+    oddone_sum_step3: "Tippe die andere an.",
+    oddone_pic_cards: "Drei Kreise und ein Quadrat.",
+    oddone_sum_end: "Ein Spiel hat 6 Runden.",
+    oddone_pic_found: "Die richtige Karte bekommt einen doppelten Rahmen.",
 });
 I18n.markTextLoaded("de");

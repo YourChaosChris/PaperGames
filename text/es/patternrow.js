@@ -21,6 +21,13 @@ Object.assign(STRINGS.es, {
     patternrow_history_tests_title: "En la escuela y en los tests",
     patternrow_history_tests_p1: "Continuar una fila es un ejercicio clásico de los cuadernos infantiles y de los tests de inteligencia. John C. Raven, por ejemplo, publicó a finales de la década de 1930 sus Matrices Progresivas, en las que hay que encontrar la pieza que falta de un patrón.",
     patternrow_history_modern_title: "Cómo crea PaperGames cada fila",
-    patternrow_history_modern_p1: "Cada fila se construye con un grupo corto de símbolos que se muestra al menos dos veces. Después el programa comprueba que ningún otro grupo pondría un símbolo distinto en el lugar vacío, de modo que cada fila tiene exactamente una respuesta correcta."
+    patternrow_history_modern_p1: "Cada fila se construye con un grupo corto de símbolos que se muestra al menos dos veces. Después el programa comprueba que ningún otro grupo pondría un símbolo distinto en el lugar vacío, de modo que cada fila tiene exactamente una respuesta correcta.",
+  patternrow_sum_goal: "Encuentra qué viene después.",
+  patternrow_sum_step1: "Algunos signos se repiten una y otra vez.",
+  patternrow_sum_step2: "El último lugar está vacío.",
+  patternrow_sum_step3: "Toca el signo que pertenece allí.",
+  patternrow_pic_row: "Círculo, cuadrado, círculo, cuadrado, círculo...",
+  patternrow_sum_end: "Un juego tiene 6 filas.",
+  patternrow_pic_answers: "El cuadrado viene después."
 });
 I18n.markTextLoaded("es");

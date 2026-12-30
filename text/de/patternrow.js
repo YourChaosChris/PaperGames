@@ -21,6 +21,13 @@ Object.assign(STRINGS.de, {
     patternrow_history_tests_title: "In der Schule und in Tests",
     patternrow_history_tests_p1: "Eine Reihe weiterzuführen ist eine klassische Übung in Kinder-Arbeitsheften und in Intelligenztests. John C. Raven zum Beispiel veröffentlichte Ende der 1930er-Jahre seine Progressiven Matrizen, in denen das fehlende Stück eines Musters gefunden werden muss.",
     patternrow_history_modern_title: "So macht PaperGames jede Reihe",
-    patternrow_history_modern_p1: "Jede Reihe entsteht aus einer kurzen Gruppe von Zeichen, die mindestens zweimal gezeigt wird. Das Programm prüft dann, dass keine andere Gruppe ein anderes Zeichen auf den leeren Platz setzen würde, sodass jede Reihe genau eine richtige Antwort hat."
+    patternrow_history_modern_p1: "Jede Reihe entsteht aus einer kurzen Gruppe von Zeichen, die mindestens zweimal gezeigt wird. Das Programm prüft dann, dass keine andere Gruppe ein anderes Zeichen auf den leeren Platz setzen würde, sodass jede Reihe genau eine richtige Antwort hat.",
+    patternrow_sum_goal: "Finde, was als Nächstes kommt.",
+    patternrow_sum_step1: "Ein paar Zeichen wiederholen sich immer wieder.",
+    patternrow_sum_step2: "Der letzte Platz ist leer.",
+    patternrow_sum_step3: "Tippe das Zeichen an, das dorthin gehört.",
+    patternrow_pic_row: "Kreis, Quadrat, Kreis, Quadrat, Kreis …",
+    patternrow_sum_end: "Ein Spiel hat 6 Reihen.",
+    patternrow_pic_answers: "Als Nächstes kommt das Quadrat.",
 });
 I18n.markTextLoaded("de");

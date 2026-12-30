@@ -21,6 +21,13 @@ Object.assign(STRINGS.it, {
     oddone_history_clear_title: "Una risposta chiara",
     oddone_history_clear_p1: "In un enigma fatto male, più carte potrebbero essere quella diversa, ciascuna per un motivo diverso, e i bambini giustamente protestano. In un buon enigma la regola è nascosta, ma la risposta è certa: solo una carta si distingue da tutte le altre in una caratteristica.",
     oddone_history_modern_title: "Come PaperGames crea ogni turno",
-    oddone_history_modern_p1: "I turni di gruppo prendono carte da un gruppo dei venti disegni e una da un altro gruppo; i turni di forme costruiscono le carte con forma, riempimento e numero. Prima di usare un turno, il programma controlla che una sola carta possa essere quella diversa, quindi c'è una sola risposta giusta."
+    oddone_history_modern_p1: "I turni di gruppo prendono carte da un gruppo dei venti disegni e una da un altro gruppo; i turni di forme costruiscono le carte con forma, riempimento e numero. Prima di usare un turno, il programma controlla che una sola carta possa essere quella diversa, quindi c'è una sola risposta giusta.",
+  oddone_sum_goal: "Trova la carta che non appartiene al gruppo.",
+  oddone_sum_step1: "Guarda le carte.",
+  oddone_sum_step2: "Tutte tranne una hanno qualcosa in comune.",
+  oddone_sum_step3: "Tocca quella diversa.",
+  oddone_pic_cards: "Tre cerchi e un quadrato.",
+  oddone_sum_end: "Una partita ha 6 round.",
+  oddone_pic_found: "La carta giusta riceve una doppia cornice."
 });
 I18n.markTextLoaded("it");

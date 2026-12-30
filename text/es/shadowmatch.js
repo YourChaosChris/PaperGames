@@ -21,6 +21,13 @@ Object.assign(STRINGS.es, {
     shadowmatch_history_school_title: "Mirar con atención",
     shadowmatch_history_school_p1: "Los cuadernos infantiles suelen preguntar qué sombra corresponde a qué dibujo. Para responder se comparan los contornos y se notan pequeñas diferencias: dónde está la cola, hacia dónde mira algo, si está cabeza abajo.",
     shadowmatch_history_modern_title: "Cómo crea PaperGames cada ronda",
-    shadowmatch_history_modern_p1: "Los veinte dibujos están hechos para PaperGames. Una sombra es el mismo dibujo en negro macizo, así que siempre encaja exactamente con su dibujo. Las sombras incorrectas proceden de otros dibujos o del mismo dibujo girado, y el programa se asegura de que en una ronda no haya dos sombras iguales."
+    shadowmatch_history_modern_p1: "Los veinte dibujos están hechos para PaperGames. Una sombra es el mismo dibujo en negro macizo, así que siempre encaja exactamente con su dibujo. Las sombras incorrectas proceden de otros dibujos o del mismo dibujo girado, y el programa se asegura de que en una ronda no haya dos sombras iguales.",
+  shadowmatch_sum_goal: "Encuentra la sombra de la imagen.",
+  shadowmatch_sum_step1: "Mira la imagen.",
+  shadowmatch_sum_step2: "Compárala con las sombras negras.",
+  shadowmatch_sum_step3: "Toca la que tiene el mismo contorno.",
+  shadowmatch_pic_picture: "La imagen.",
+  shadowmatch_pic_shadows: "El triángulo es la sombra correcta.",
+  shadowmatch_sum_end: "Un juego tiene 6 imágenes."
 });
 I18n.markTextLoaded("es");

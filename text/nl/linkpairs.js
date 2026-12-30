@@ -27,6 +27,13 @@ Object.assign(STRINGS.nl, {
     linkpairs_history_japan_title: "Cijfers en letters",
     linkpairs_history_japan_p1: "In Japan maakte de puzzeluitgever Nikoli de puzzel bekend in twee vormen: met lettersparen en met cijferparen. De algemene naam van de puzzel is Numberlink. Een puzzel geldt als goed gemaakt als hij precies één oplossing heeft en de lijnen elk vakje vullen.",
     linkpairs_history_modern_title: "Hoe PaperGames elke puzzel maakt",
-    linkpairs_history_modern_p1: "De puzzels hier zijn vooraf gemaakt door de eigen generator van PaperGames: die legt willekeurige lijnen die samen door elk vakje lopen, daarna controleert een oplosser dat er precies één manier is om de paren te verbinden. Vindt hij een tweede, dan wordt een lijn in twee paren gesplitst; lijnen waarvan de uiteinden elkaar raken worden weer samengevoegd zolang de oplossing de enige blijft."
+    linkpairs_history_modern_p1: "De puzzels hier zijn vooraf gemaakt door de eigen generator van PaperGames: die legt willekeurige lijnen die samen door elk vakje lopen, daarna controleert een oplosser dat er precies één manier is om de paren te verbinden. Vindt hij een tweede, dan wordt een lijn in twee paren gesplitst; lijnen waarvan de uiteinden elkaar raken worden weer samengevoegd zolang de oplossing de enige blijft.",
+  linkpairs_sum_goal: "Verbind elk paar en vul elk vierkant.",
+  linkpairs_sum_step1: "Begin bij een symbool.",
+  linkpairs_sum_step2: "Teken naar zijn tweeling, recht of met bochten, nooit schuin.",
+  linkpairs_sum_step3: "Lijnen mogen elkaar niet kruisen.",
+  linkpairs_pic_start: "Twee paren.",
+  linkpairs_sum_end: "Opgelost wanneer alle paren zijn verbonden en geen vierkant vrij is.",
+  linkpairs_pic_done: "Opgelost."
 });
 I18n.markTextLoaded("nl");

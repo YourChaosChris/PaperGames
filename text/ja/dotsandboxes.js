@@ -29,5 +29,12 @@ Object.assign(STRINGS.ja, {
     dotsandboxes_history_modern_p2: "バーレカンプは後に、このゲームだけを扱った一冊の本『The Dots and Boxes Game: Sophisticated Child's Play』を著し、子どもでも1分で覚えられるほど単純なゲームの裏に、いかに多くの戦略的な奥深さが隠れているかを説明しました。",
     dotsandboxes_term_preset: "最初の線（オプション）",
     dotsandboxes_rules_preset: "「最初の線」で、盤にあらかじめ引かれた線を少なめか多めにして始められます。位置は毎回変わります。線は太く、白い点が付いていて、誰のものでもなく、引かれた線として数えます。最初から3辺以上そろったマスはありません。「なし」なら通常のゲームです。",
+  dotsandboxes_sum_goal: "最も多くのマスを獲得します。",
+  dotsandboxes_sum_step1: "2つの点の間に線を1本引きます。",
+  dotsandboxes_sum_step2: "4辺目を囲むと、そのマスはあなたのものになります。",
+  dotsandboxes_sum_step3: "その後、もう一度あなたの番です。",
+  dotsandboxes_pic_line: "3辺が引かれています。",
+  dotsandboxes_pic_box: "4本目の線：マスにあなたのマークが付きます。",
+  dotsandboxes_sum_end: "すべての線が引かれたとき、最も多くのマスを獲得した人が勝ちます。"
 });
 I18n.markTextLoaded("ja");

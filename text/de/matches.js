@@ -21,6 +21,13 @@ Object.assign(STRINGS.de, {
     mt_history_matches_title: "Vom Reibzündholz zum Sicherheitszündholz",
     mt_history_matches_p1: "Die ersten Reibzündhölzer stellte 1826 der englische Chemiker John Walker her; er ließ sie nie patentieren. Die frühen Reibzündhölzer waren im Gebrauch noch gefährlich. Das Sicherheitszündholz, das nur an der Reibfläche seiner Schachtel zündet, kam aus Schweden: Gustaf Pasch schlug 1844 eine eigene Reibfläche vor, und Johan Edvard Lundström ließ das Sicherheitszündholz 1855 patentieren und stellte es in Jönköping in großen Mengen her.",
     mt_history_puzzles_title: "Streichhölzer als Rätsel",
-    mt_history_puzzles_p1: "Billig und in jedem Haushalt zu finden, wurden Streichhölzer bald zum Rätselstoff. Professor Hoffmann – das Pseudonym von Angelo John Lewis – widmete ihnen in seinem Buch Puzzles Old and New, 1893 in London erschienen, ein ganzes Kapitel, „Puzzles with Lucifer Matches“. Rechnungen im Stil einer Digitaluhr sind eine jüngere Form aus der Zeit, als solche Anzeigen üblich wurden. Die 90 Aufgaben hier hat der Computer für PaperGames gefunden."
+    mt_history_puzzles_p1: "Billig und in jedem Haushalt zu finden, wurden Streichhölzer bald zum Rätselstoff. Professor Hoffmann – das Pseudonym von Angelo John Lewis – widmete ihnen in seinem Buch Puzzles Old and New, 1893 in London erschienen, ein ganzes Kapitel, „Puzzles with Lucifer Matches“. Rechnungen im Stil einer Digitaluhr sind eine jüngere Form aus der Zeit, als solche Anzeigen üblich wurden. Die 90 Aufgaben hier hat der Computer für PaperGames gefunden.",
+    matches_sum_goal: "Erfülle die Aufgabe, indem du Hölzer umlegst.",
+    matches_sum_step1: "Tippe ein Holz an: Du nimmst es auf.",
+    matches_sum_step2: "Tippe einen freien Platz an, um es abzulegen.",
+    matches_sum_step3: "Leg nur so viele um, wie die Aufgabe sagt.",
+    matches_pic_wrong: "Diese Rechnung stimmt nicht.",
+    matches_sum_end: "Gelöst, wenn die Rechnung oder die Quadrate stimmen.",
+    matches_pic_right: "Ein Holz umgelegt: Jetzt stimmt sie.",
 });
 I18n.markTextLoaded("de");

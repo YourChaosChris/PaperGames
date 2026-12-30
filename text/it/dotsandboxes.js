@@ -29,5 +29,12 @@ Object.assign(STRINGS.it, {
     dotsandboxes_history_modern_p2: "Berlekamp scrisse in seguito un intero libro dedicato al gioco, «The Dots and Boxes Game: Sophisticated Child's Play», illustrando quanta profondità strategica si nasconda dietro un gioco abbastanza semplice da essere imparato da un bambino in un minuto.",
     dotsandboxes_term_preset: "Linee iniziali (facoltative)",
     dotsandboxes_rules_preset: "Sotto «Linee iniziali» puoi iniziare con poche o molte linee già tracciate, in un punto diverso a ogni partita. Sono disegnate più spesse con un punto bianco, non appartengono a nessuno e contano come linee tracciate. Nessun quadratino inizia con più di due lati. Con «Nessuna» il gioco è quello normale.",
+  dotsandboxes_sum_goal: "Possiedi più caselle di tutti.",
+  dotsandboxes_sum_step1: "Traccia una linea tra due punti.",
+  dotsandboxes_sum_step2: "Chiudi il quarto lato e la casella è tua.",
+  dotsandboxes_sum_step3: "Poi tocca di nuovo a te.",
+  dotsandboxes_pic_line: "Tre lati sono tracciati.",
+  dotsandboxes_pic_box: "La quarta linea: la casella riceve il tuo segno.",
+  dotsandboxes_sum_end: "Quando tutte le linee sono tracciate, vince chi ha più caselle."
 });
 I18n.markTextLoaded("it");

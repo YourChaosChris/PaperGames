@@ -27,6 +27,13 @@ Object.assign(STRINGS.en, {
     linkpairs_history_japan_title: "Numbers and Letters",
     linkpairs_history_japan_p1: "In Japan the puzzle publisher Nikoli made the puzzle popular in two forms: with pairs of letters and with pairs of numbers. The general name of the puzzle is Numberlink. A puzzle counts as well made when it has exactly one solution and the lines fill every cell.",
     linkpairs_history_modern_title: "How PaperGames Makes Each Puzzle",
-    linkpairs_history_modern_p1: "The puzzles here were made in advance by PaperGames's own generator: it lays random lines that together run through every cell, then a solver checks that there is exactly one way to join the pairs. Where it finds a second way, a line is split into two pairs; lines whose ends touch are joined again as long as the solution stays the only one."
+    linkpairs_history_modern_p1: "The puzzles here were made in advance by PaperGames's own generator: it lays random lines that together run through every cell, then a solver checks that there is exactly one way to join the pairs. Where it finds a second way, a line is split into two pairs; lines whose ends touch are joined again as long as the solution stays the only one.",
+    linkpairs_sum_goal: "Connect every pair and fill every square.",
+    linkpairs_sum_step1: "Start at a symbol.",
+    linkpairs_sum_step2: "Draw to its twin, straight or with bends, never slanting.",
+    linkpairs_sum_step3: "Lines must not cross.",
+    linkpairs_pic_start: "Two pairs.",
+    linkpairs_sum_end: "Solved when all pairs are connected and no square is free.",
+    linkpairs_pic_done: "Solved.",
 });
 I18n.markTextLoaded("en");

@@ -22,6 +22,13 @@ Object.assign(STRINGS.en, {
     df_history_print_p1: "Spot-the-difference puzzles are a familiar sight in newspapers, children's magazines and puzzle books. When and where the first one appeared could not be found in reliable sources; the dates given online contradict each other.",
     df_history_here_title: "On PaperGames",
     df_history_here_p1: "The pictures here are put together anew for every game from twelve simple drawings, so a game never repeats. Patterns instead of shades of grey keep every difference clear on an e-ink screen.",
-    df_history_here_p1_store: "The pictures here are put together anew for every game from twelve simple drawings, so a game never repeats. Patterns instead of shades of grey keep every difference clear."
+    df_history_here_p1_store: "The pictures here are put together anew for every game from twelve simple drawings, so a game never repeats. Patterns instead of shades of grey keep every difference clear.",
+    differences_sum_goal: "Find all the differences.",
+    differences_sum_step1: "Compare the two pictures.",
+    differences_sum_step2: "Tap a difference in either picture.",
+    differences_sum_step3: "It gets a thick circle.",
+    differences_pic_two: "One shape is different.",
+    differences_sum_end: "Solved when all differences are found. There is no penalty.",
+    differences_pic_found: "Found.",
 });
 I18n.markTextLoaded("en");

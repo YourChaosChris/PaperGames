@@ -21,6 +21,13 @@ Object.assign(STRINGS.nl, {
     oddone_history_clear_title: "Eén duidelijk antwoord",
     oddone_history_clear_p1: "In een slecht gemaakte puzzel kunnen meerdere kaartjes het ene dat anders is zijn, elk om een andere reden, en kinderen maken daar terecht bezwaar tegen. In een goede puzzel is de regel verborgen, maar het antwoord zeker: slechts één kaartje verschilt in een kenmerk van alle andere.",
     oddone_history_modern_title: "Zo maakt PaperGames elke ronde",
-    oddone_history_modern_p1: "Groepsrondes nemen kaartjes uit één groep van de twintig tekeningen en één uit een andere groep; vormrondes bouwen kaartjes uit vorm, vulling en aantal. Voordat een ronde wordt gebruikt, controleert het programma dat precies één kaartje het afwijkende kan zijn, dus er is één goed antwoord."
+    oddone_history_modern_p1: "Groepsrondes nemen kaartjes uit één groep van de twintig tekeningen en één uit een andere groep; vormrondes bouwen kaartjes uit vorm, vulling en aantal. Voordat een ronde wordt gebruikt, controleert het programma dat precies één kaartje het afwijkende kan zijn, dus er is één goed antwoord.",
+  oddone_sum_goal: "Vind de kaart die er niet bij hoort.",
+  oddone_sum_step1: "Bekijk de kaarten.",
+  oddone_sum_step2: "Alle behalve één hebben iets gemeen.",
+  oddone_sum_step3: "Tik op degene die er niet bij hoort.",
+  oddone_pic_cards: "Drie cirkels en één vierkant.",
+  oddone_sum_end: "Een spel heeft 6 rondes.",
+  oddone_pic_found: "De juiste kaart krijgt een dubbele rand."
 });
 I18n.markTextLoaded("nl");

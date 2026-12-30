@@ -48,6 +48,13 @@ Object.assign(STRINGS.de, {
     maumau_history_origin_p1: "Am bekanntesten ist Mau Mau im deutschsprachigen Raum, wo es meist mit dem 32-Blatt gespielt wird, das auch beim Skat verwendet wird. Woher das Spiel stammt und wie es zu seinem Namen kam, ist nicht belegt; die Erklärungen, die im Umlauf sind, sind Vermutungen.",
     maumau_history_origin_p2: "Weil es durchs Spielen weitergegeben wurde und nicht in gedruckter Form, unterscheiden sich die Regeln von Familie zu Familie – ob man Siebenen stapeln darf, ob ein Bube auf einen Buben darf oder was passiert, wenn man vergisst, „Mau“ zu sagen.",
     maumau_history_version_title: "Diese Version",
-    maumau_history_version_p1: "PaperGames verwendet einen verbreiteten Regelsatz mit gewöhnlichen Spielkarten: Siebenen lassen die nächste Person zwei Karten ziehen und lassen sich stapeln, Achten lassen aussetzen, ein Bube wünscht sich die Farbe und ein Ass bringt einen weiteren Zug. „Mau“ sagt das Spiel selbst an, ohne Strafen."
+    maumau_history_version_p1: "PaperGames verwendet einen verbreiteten Regelsatz mit gewöhnlichen Spielkarten: Siebenen lassen die nächste Person zwei Karten ziehen und lassen sich stapeln, Achten lassen aussetzen, ein Bube wünscht sich die Farbe und ein Ass bringt einen weiteren Zug. „Mau“ sagt das Spiel selbst an, ohne Strafen.",
+    maumau_sum_goal: "Werde als Erster alle Karten los.",
+    maumau_sum_step1: "Leg eine Karte mit gleicher Farbe oder gleichem Wert.",
+    maumau_sum_step2: "Ein Bube passt immer.",
+    maumau_sum_step3: "Nichts passt? Zieh eine Karte.",
+    maumau_pic_fit: "Auf die Herz-9 passen diese Karten.",
+    maumau_sum_end: "Wer zuerst keine Karten mehr hat, gewinnt.",
+    maumau_pic_nofit: "Der Pik-König passt nicht.",
 });
 I18n.markTextLoaded("de");

@@ -21,6 +21,13 @@ Object.assign(STRINGS.fr, {
     mt_history_matches_title: "De l'allumette à friction à l'allumette de sûreté",
     mt_history_matches_p1: "Les premières allumettes à friction ont été fabriquées en 1826 par le chimiste anglais John Walker, qui ne les a jamais fait breveter. Les premières allumettes à friction restaient dangereuses à l'usage. L'allumette de sûreté, qui ne s'allume que sur le frottoir de sa boîte, est venue de Suède : Gustaf Pasch a proposé en 1844 un frottoir séparé, et Johan Edvard Lundström a breveté l'allumette de sûreté en 1855 et l'a produite en grande quantité à Jönköping.",
     mt_history_puzzles_title: "Les allumettes en énigme",
-    mt_history_puzzles_p1: "Bon marché et présentes dans chaque foyer, les allumettes sont vite devenues un matériau d'énigmes. Professor Hoffmann, pseudonyme d'Angelo John Lewis, leur a consacré tout un chapitre, « Puzzles with Lucifer Matches », dans son livre Puzzles Old and New, paru à Londres en 1893. Les calculs dans le style d'une horloge numérique sont une forme plus récente, apparue quand ces affichages se sont répandus. Les 90 énigmes d'ici ont été trouvées par ordinateur pour PaperGames."
+    mt_history_puzzles_p1: "Bon marché et présentes dans chaque foyer, les allumettes sont vite devenues un matériau d'énigmes. Professor Hoffmann, pseudonyme d'Angelo John Lewis, leur a consacré tout un chapitre, « Puzzles with Lucifer Matches », dans son livre Puzzles Old and New, paru à Londres en 1893. Les calculs dans le style d'une horloge numérique sont une forme plus récente, apparue quand ces affichages se sont répandus. Les 90 énigmes d'ici ont été trouvées par ordinateur pour PaperGames.",
+  matches_sum_goal: "Résous le problème en déplaçant des allumettes.",
+  matches_sum_step1: "Touche une allumette pour la soulever.",
+  matches_sum_step2: "Touche un endroit libre pour la poser.",
+  matches_sum_step3: "Déplace seulement autant que l'indique la consigne.",
+  matches_pic_wrong: "Cette somme est fausse.",
+  matches_sum_end: "Résolu quand la somme ou les carrés sont corrects.",
+  matches_pic_right: "Une allumette déplacée : c'est maintenant correct."
 });
 I18n.markTextLoaded("fr");

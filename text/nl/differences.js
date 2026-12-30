@@ -22,6 +22,13 @@ Object.assign(STRINGS.nl, {
     df_history_print_p1: "Zoek-de-verschillenplaatjes kent iedereen uit kranten, kindertijdschriften en puzzelboekjes. Wanneer en waar de eerste verscheen, was in betrouwbare bronnen niet te vinden; de jaartallen op internet spreken elkaar tegen.",
     df_history_here_title: "Bij PaperGames",
     df_history_here_p1: "De plaatjes worden hier voor elk spel opnieuw samengesteld uit twaalf eenvoudige tekeningen, dus geen spel herhaalt zich. Patronen in plaats van grijstinten houden elk verschil duidelijk op een e-inkscherm.",
-    df_history_here_p1_store: "De plaatjes worden hier voor elk spel opnieuw samengesteld uit twaalf eenvoudige tekeningen, dus geen spel herhaalt zich. Patronen in plaats van grijstinten houden elk verschil duidelijk."
+    df_history_here_p1_store: "De plaatjes worden hier voor elk spel opnieuw samengesteld uit twaalf eenvoudige tekeningen, dus geen spel herhaalt zich. Patronen in plaats van grijstinten houden elk verschil duidelijk.",
+  differences_sum_goal: "Vind alle verschillen.",
+  differences_sum_step1: "Vergelijk de twee afbeeldingen.",
+  differences_sum_step2: "Tik op een verschil in een van beide afbeeldingen.",
+  differences_sum_step3: "Het krijgt een dikke cirkel.",
+  differences_pic_two: "Één vorm is anders.",
+  differences_sum_end: "Opgelost wanneer alle verschillen zijn gevonden. Er is geen straf.",
+  differences_pic_found: "Gevonden."
 });
 I18n.markTextLoaded("nl");

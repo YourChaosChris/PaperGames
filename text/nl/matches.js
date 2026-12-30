@@ -21,6 +21,13 @@ Object.assign(STRINGS.nl, {
     mt_history_matches_title: "Van strijklucifer tot veiligheidslucifer",
     mt_history_matches_p1: "De eerste strijklucifers maakte de Engelse chemicus John Walker in 1826; hij heeft ze nooit laten octrooieren. De eerste strijklucifers waren in het gebruik nog gevaarlijk. De veiligheidslucifer, die alleen op het strijkvlak van zijn doosje ontbrandt, kwam uit Zweden: Gustaf Pasch stelde in 1844 een apart strijkvlak voor, en Johan Edvard Lundström kreeg in 1855 octrooi op de veiligheidslucifer en maakte hem in grote aantallen in Jönköping.",
     mt_history_puzzles_title: "Lucifers als raadsel",
-    mt_history_puzzles_p1: "Goedkoop en in elk huishouden te vinden, werden lucifers al snel puzzelmateriaal. Professor Hoffmann - het pseudoniem van Angelo John Lewis - gaf ze een heel hoofdstuk, ‘Puzzles with Lucifer Matches’, in zijn boek Puzzles Old and New, in 1893 in Londen verschenen. Sommen in de stijl van een digitale klok zijn een jongere vorm, uit de tijd dat zulke displays gewoon werden. De 90 raadsels hier heeft de computer voor PaperGames gevonden."
+    mt_history_puzzles_p1: "Goedkoop en in elk huishouden te vinden, werden lucifers al snel puzzelmateriaal. Professor Hoffmann - het pseudoniem van Angelo John Lewis - gaf ze een heel hoofdstuk, ‘Puzzles with Lucifer Matches’, in zijn boek Puzzles Old and New, in 1893 in Londen verschenen. Sommen in de stijl van een digitale klok zijn een jongere vorm, uit de tijd dat zulke displays gewoon werden. De 90 raadsels hier heeft de computer voor PaperGames gevonden.",
+  matches_sum_goal: "Los de opgave op door lucifers te verplaatsen.",
+  matches_sum_step1: "Tik op een lucifer om deze op te tillen.",
+  matches_sum_step2: "Tik op een vrije plek om hem neer te leggen.",
+  matches_sum_step3: "Verplaats er maar zoveel als de opgave zegt.",
+  matches_pic_wrong: "Deze som klopt niet.",
+  matches_sum_end: "Opgelost wanneer de som of de vierkanten kloppen.",
+  matches_pic_right: "Eén lucifer verplaatst: nu klopt het."
 });
 I18n.markTextLoaded("nl");

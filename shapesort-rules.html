@@ -79,6 +79,24 @@
       <p class="game-lead" data-i18n="home_shapesort_desc">A calm sorting puzzle: move the stones between tubes until every tube holds one shape only. 4 to 10 stones per tube. Shapes instead of colours, so it reads on black-and-white e-ink; undo as often as you like.</p>
       <p data-i18n="shapesort_rules_intro">A sorting puzzle with shapes instead of colours: move the stones until every tube holds just one shape.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="shapesort_sum_goal">Sort the shapes so that each tube has one kind.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="shapesort_sum_step1">Tap a tube to take the top shapes.</li>
+          <li data-i18n="shapesort_sum_step2">Tap another tube.</li>
+          <li data-i18n="shapesort_sum_step3">They move there if it is empty or has the same shape on top.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="shapesort-pour"></div>
+          <figcaption data-i18n="shapesort_pic_pour">The two circles move into the empty tube.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="shapesort_sum_end">Solved when every tube is empty or full of one shape.</p>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="shapesort_rules_basics_title">The rules</h2>
       <dl class="rule-list">
         <dt data-i18n="shapesort_term_tubes">Tubes</dt>
@@ -123,5 +141,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/shapesort.js"></script>
 </body>
 </html>

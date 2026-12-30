@@ -21,6 +21,13 @@ Object.assign(STRINGS.es, {
     mt_history_matches_title: "De la cerilla de fricción a la cerilla de seguridad",
     mt_history_matches_p1: "Las primeras cerillas de fricción las fabricó en 1826 el químico inglés John Walker, que nunca las patentó. Las primeras cerillas de fricción todavía eran peligrosas de usar. La cerilla de seguridad, que solo se enciende en la superficie de rascado de su caja, llegó de Suecia: Gustaf Pasch propuso en 1844 una superficie de rascado aparte, y Johan Edvard Lundström patentó la cerilla de seguridad en 1855 y la fabricó en grandes cantidades en Jönköping.",
     mt_history_puzzles_title: "Las cerillas como acertijo",
-    mt_history_puzzles_p1: "Baratas y presentes en todas las casas, las cerillas pronto se convirtieron en material de acertijos. Professor Hoffmann, seudónimo de Angelo John Lewis, les dedicó un capítulo entero, «Puzzles with Lucifer Matches», en su libro Puzzles Old and New, publicado en Londres en 1893. Las cuentas al estilo de un reloj digital son una forma más reciente, de cuando esas pantallas se hicieron comunes. Los 90 acertijos de aquí los encontró el ordenador para PaperGames."
+    mt_history_puzzles_p1: "Baratas y presentes en todas las casas, las cerillas pronto se convirtieron en material de acertijos. Professor Hoffmann, seudónimo de Angelo John Lewis, les dedicó un capítulo entero, «Puzzles with Lucifer Matches», en su libro Puzzles Old and New, publicado en Londres en 1893. Las cuentas al estilo de un reloj digital son una forma más reciente, de cuando esas pantallas se hicieron comunes. Los 90 acertijos de aquí los encontró el ordenador para PaperGames.",
+  matches_sum_goal: "Haz que la tarea sea correcta moviendo cerillas.",
+  matches_sum_step1: "Toca una cerilla para levantarla.",
+  matches_sum_step2: "Toca un lugar libre para colocarla.",
+  matches_sum_step3: "Mueve solo tantas como diga la tarea.",
+  matches_pic_wrong: "Esta suma es incorrecta.",
+  matches_sum_end: "Resuelto cuando la suma o los cuadrados son correctos.",
+  matches_pic_right: "Una cerilla movida: ahora está bien."
 });
 I18n.markTextLoaded("es");

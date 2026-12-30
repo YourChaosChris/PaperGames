@@ -23,6 +23,12 @@ Object.assign(STRINGS.pl, {
     mahjong_history_spread_p2: "Układ, który dał grze jej nazwę - schodkowy, przypominający piramidę kopiec, nazywany przez graczy \"Żółwiem\" - stał się tak silnie kojarzony z tym gatunkiem, że większość implementacji, w tym ta, domyślnie stosuje jakąś jego odmianę, zamiast wymyślać nowy kształt.",
     mahjong_history_modern_title: "Łamigłówka rozwiązywalna z założenia",
     mahjong_history_modern_p1: "W przeciwieństwie do gry takiej jak Sudoku czy Nonogram, gdzie jednoznaczność rozwiązania sprawdza się dopiero po zaprojektowaniu łamigłówki, rozdanie w Mahjong Solitaire jest zwykle gwarantowane jako rozgrywalne w inny sposób: wiele implementacji, w tym ta w PaperGames, buduje rozdanie, pracując wstecz od pustej planszy i odtwarzając w odwrotnej kolejności legalną sekwencję usuwania, by zdecydować, gdzie trafi który symbol.",
-    mahjong_history_modern_p2: "Gwarantuje to istnienie co najmniej jednej zwycięskiej ścieżki od samego pierwszego postawionego kafelka, ale - dokładnie jak w przypadku prawdziwej talii kart do Klondike'a - nie mówi niczego o tym, czy jakakolwiek konkretna sekwencja dopasowań, które gracz faktycznie wykona, do niej doprowadzi, dlatego utknięcie w połowie w pełni rozwiązywalnego rozdania jest normalną, oczekiwaną częścią gry, a nie oznaką, że coś poszło nie tak."
+    mahjong_history_modern_p2: "Gwarantuje to istnienie co najmniej jednej zwycięskiej ścieżki od samego pierwszego postawionego kafelka, ale - dokładnie jak w przypadku prawdziwej talii kart do Klondike'a - nie mówi niczego o tym, czy jakakolwiek konkretna sekwencja dopasowań, które gracz faktycznie wykona, do niej doprowadzi, dlatego utknięcie w połowie w pełni rozwiązywalnego rozdania jest normalną, oczekiwaną częścią gry, a nie oznaką, że coś poszło nie tak.",
+  mahjong_sum_goal: "Wyczyść całą planszę.",
+  mahjong_sum_step1: "Znajdź dwa wolne kafelki z tym samym symbolem.",
+  mahjong_sum_step2: "Wolny oznacza: nic na górze, a lewa lub prawa strona otwarta.",
+  mahjong_sum_step3: "Stuknij jeden, potem drugi.",
+  mahjong_pic_free: "Grube kafelki są wolne i pasują do siebie. Środkowy jest zablokowany.",
+  mahjong_sum_end: "Rozwiązane, gdy każdy kafelek zniknie."
 });
 I18n.markTextLoaded("pl");

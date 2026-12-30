@@ -79,6 +79,24 @@
       <p class="game-lead" data-i18n="home_nim_desc">Take stones from the heaps in turn - whoever takes the last stone wins (or, in misère, loses). Against the computer at three levels or with two players.</p>
       <p data-i18n="nim_rules_intro">Two players take stones from several heaps in turn. With the normal rule, whoever takes the last stone wins.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="nim_sum_goal">Take the last stone, or in the other variant avoid it.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="nim_sum_step1">Choose one row.</li>
+          <li data-i18n="nim_sum_step2">Take as many stones from it as you like, at least one.</li>
+          <li data-i18n="nim_sum_step3">Then the other player moves.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="nim-take"></div>
+          <figcaption data-i18n="nim_pic_take">Two stones are taken from the bottom row.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="nim_sum_end">Normal: who takes the last stone wins. Misère: that player loses.</p>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="nim_rules_basics_title">The rules</h2>
       <dl class="rule-list">
         <dt data-i18n="nim_term_move">A move</dt>
@@ -116,5 +134,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/nim.js"></script>
 </body>
 </html>

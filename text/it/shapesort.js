@@ -26,6 +26,12 @@ Object.assign(STRINGS.it, {
     shapesort_history_sort_p1: "Negli ultimi anni sono comparsi molti rompicapi in cui pezzi mescolati si spostano tra contenitori finché ognuno ne contiene un solo tipo, per lo più come giochi per il telefono e quasi sempre con i colori. Su uno schermo a inchiostro elettronico in bianco e nero i colori non funzionano, perciò PaperGames ordina forme.",
     shapesort_history_sort_p1_store: "Negli ultimi anni sono comparsi molti rompicapi in cui pezzi mescolati si spostano tra contenitori finché ognuno ne contiene un solo tipo, per lo più come giochi e quasi sempre con i colori. PaperGames ordina forme.",
     shapesort_history_modern_title: "Come PaperGames crea ogni rompicapo",
-    shapesort_history_modern_p1: "Ogni rompicapo viene distribuito a caso. Poi un risolutore cerca un modo per ordinarlo del tutto; si usa solo una distribuzione per cui ne trova uno, e nessuna provetta è già completa all'inizio. Lo stesso risolutore dà i suggerimenti."
+    shapesort_history_modern_p1: "Ogni rompicapo viene distribuito a caso. Poi un risolutore cerca un modo per ordinarlo del tutto; si usa solo una distribuzione per cui ne trova uno, e nessuna provetta è già completa all'inizio. Lo stesso risolutore dà i suggerimenti.",
+  shapesort_sum_goal: "Ordina le forme in modo che ogni tubo abbia un solo tipo.",
+  shapesort_sum_step1: "Tocca un tubo per prendere le forme in cima.",
+  shapesort_sum_step2: "Tocca un altro tubo.",
+  shapesort_sum_step3: "Si spostano lì se è vuoto o ha la stessa forma in cima.",
+  shapesort_pic_pour: "I due cerchi si spostano nel tubo vuoto.",
+  shapesort_sum_end: "Risolto quando ogni tubo è vuoto o pieno di una sola forma."
 });
 I18n.markTextLoaded("it");

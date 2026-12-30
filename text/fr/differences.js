@@ -22,6 +22,13 @@ Object.assign(STRINGS.fr, {
     df_history_print_p1: "Le jeu des différences est un classique des journaux, des magazines pour enfants et des cahiers de jeux. Quand et où le premier est paru n'a pas pu être trouvé dans des sources fiables ; les dates données en ligne se contredisent.",
     df_history_here_title: "Sur PaperGames",
     df_history_here_p1: "Ici, les images sont composées à nouveau pour chaque partie à partir de douze dessins simples : aucune partie ne se répète. Des motifs plutôt que des gris gardent chaque différence nette sur un écran e-ink.",
-    df_history_here_p1_store: "Ici, les images sont composées à nouveau pour chaque partie à partir de douze dessins simples : aucune partie ne se répète.."
+    df_history_here_p1_store: "Ici, les images sont composées à nouveau pour chaque partie à partir de douze dessins simples : aucune partie ne se répète..",
+  differences_sum_goal: "Trouve toutes les différences.",
+  differences_sum_step1: "Compare les deux images.",
+  differences_sum_step2: "Touche une différence dans l'une ou l'autre image.",
+  differences_sum_step3: "Elle obtient un cercle épais.",
+  differences_pic_two: "Une forme est différente.",
+  differences_sum_end: "Résolu lorsque toutes les différences sont trouvées. Il n'y a pas de pénalité.",
+  differences_pic_found: "Trouvé."
 });
 I18n.markTextLoaded("fr");

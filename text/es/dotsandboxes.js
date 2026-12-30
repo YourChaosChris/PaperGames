@@ -29,5 +29,12 @@ Object.assign(STRINGS.es, {
     dotsandboxes_history_modern_p2: "Berlekamp escribió después un libro entero dedicado al juego, «The Dots and Boxes Game: Sophisticated Child's Play», explicando cuánta profundidad estratégica se esconde tras un juego lo bastante sencillo como para que un niño lo aprenda en un minuto.",
     dotsandboxes_term_preset: "Líneas iniciales (opcional)",
     dotsandboxes_rules_preset: "En «Líneas iniciales» puedes empezar con pocas o muchas líneas ya trazadas, en un lugar distinto cada partida. Se dibujan más gruesas y con un punto blanco, no son de nadie y cuentan como líneas trazadas. Ninguna casilla empieza con más de dos lados. Con «Ninguna» el juego es el normal.",
+  dotsandboxes_sum_goal: "Posee la mayor cantidad de casillas.",
+  dotsandboxes_sum_step1: "Dibuja una línea entre dos puntos.",
+  dotsandboxes_sum_step2: "Cierra el cuarto lado y la casilla es tuya.",
+  dotsandboxes_sum_step3: "Luego juegas otra vez.",
+  dotsandboxes_pic_line: "Se dibujan tres lados.",
+  dotsandboxes_pic_box: "La cuarta línea: la casilla recibe tu marca.",
+  dotsandboxes_sum_end: "Cuando se dibujan todas las líneas, la mayor cantidad de casillas gana."
 });
 I18n.markTextLoaded("es");

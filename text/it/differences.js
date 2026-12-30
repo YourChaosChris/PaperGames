@@ -22,6 +22,13 @@ Object.assign(STRINGS.it, {
     df_history_print_p1: "I giochi del trova le differenze sono di casa nei giornali, nelle riviste per bambini e nei libri di enigmi. Quando e dove sia apparso il primo non è stato possibile trovarlo in fonti affidabili; le date che circolano in rete si contraddicono.",
     df_history_here_title: "Su PaperGames",
     df_history_here_p1: "Qui le immagini vengono composte di nuovo a ogni partita da dodici semplici disegni, quindi nessuna partita si ripete. I motivi al posto dei grigi rendono ogni differenza chiara su uno schermo e-ink.",
-    df_history_here_p1_store: "Qui le immagini vengono composte di nuovo a ogni partita da dodici semplici disegni, quindi nessuna partita si ripete.."
+    df_history_here_p1_store: "Qui le immagini vengono composte di nuovo a ogni partita da dodici semplici disegni, quindi nessuna partita si ripete..",
+  differences_sum_goal: "Trova tutte le differenze.",
+  differences_sum_step1: "Confronta le due immagini.",
+  differences_sum_step2: "Tocca una differenza in una qualsiasi delle immagini.",
+  differences_sum_step3: "Riceve un cerchio spesso.",
+  differences_pic_two: "Una forma è diversa.",
+  differences_sum_end: "Risolto quando tutte le differenze sono state trovate. Non c'è penalità.",
+  differences_pic_found: "Trovato."
 });
 I18n.markTextLoaded("it");

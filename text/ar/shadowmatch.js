@@ -21,6 +21,13 @@ Object.assign(STRINGS.ar, {
     shadowmatch_history_school_title: "التدقيق في النظر",
     shadowmatch_history_school_p1: "كثيرًا ما تسأل كراسات الأطفال عن الظل الذي يعود إلى كل صورة. وللإجابة تقارن الحدود وتلاحظ فروقًا صغيرة: أين الذيل، وإلى أي جهة ينظر الشيء، وهل هو مقلوب.",
     shadowmatch_history_modern_title: "كيف تصنع PaperGames كل جولة",
-    shadowmatch_history_modern_p1: "رُسمت الصور العشرون جميعها لأجل PaperGames. الظل هو الرسم نفسه بالأسود الصلب، لذا يطابق صورته تمامًا دائمًا. تأتي الظلال الخاطئة من رسوم أخرى أو من الرسم نفسه بعد تدويره، ويتأكد البرنامج من عدم وجود ظلين متطابقين في الجولة الواحدة."
+    shadowmatch_history_modern_p1: "رُسمت الصور العشرون جميعها لأجل PaperGames. الظل هو الرسم نفسه بالأسود الصلب، لذا يطابق صورته تمامًا دائمًا. تأتي الظلال الخاطئة من رسوم أخرى أو من الرسم نفسه بعد تدويره، ويتأكد البرنامج من عدم وجود ظلين متطابقين في الجولة الواحدة.",
+  shadowmatch_sum_goal: "ابحث عن ظل الصورة.",
+  shadowmatch_sum_step1: "انظر إلى الصورة.",
+  shadowmatch_sum_step2: "قارنها بالظلال السوداء.",
+  shadowmatch_sum_step3: "اضغط على الصورة ذات المخطط المماثل.",
+  shadowmatch_pic_picture: "الصورة.",
+  shadowmatch_pic_shadows: "المثلث هو الظل الصحيح.",
+  shadowmatch_sum_end: "تحتوي اللعبة على 6 صور."
 });
 I18n.markTextLoaded("ar");

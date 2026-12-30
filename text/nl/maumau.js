@@ -48,6 +48,13 @@ Object.assign(STRINGS.nl, {
     maumau_history_origin_p1: "Mau Mau is het bekendst in de Duitstalige landen, waar het meestal gespeeld wordt met het spel van 32 kaarten dat ook voor Skat wordt gebruikt. Waar het spel vandaan komt en hoe het aan zijn naam kwam, is niet vastgelegd; de verklaringen die rondgaan zijn gissingen.",
     maumau_history_origin_p2: "Omdat het al spelend werd doorgegeven en niet op papier, verschillen de regels van familie tot familie - of zevens gestapeld mogen worden, of een boer op een boer mag, of wat er gebeurt als je vergeet 'Mau' te roepen.",
     maumau_history_version_title: "Deze versie",
-    maumau_history_version_p1: "PaperGames gebruikt een gangbare set regels met een gewoon spel kaarten: zevens laten de volgende speler twee kaarten pakken en kunnen gestapeld worden, achten laten een beurt overslaan, een boer kiest de kleur en een aas geeft nog een beurt. Het spel roept zelf 'Mau', zonder straffen."
+    maumau_history_version_p1: "PaperGames gebruikt een gangbare set regels met een gewoon spel kaarten: zevens laten de volgende speler twee kaarten pakken en kunnen gestapeld worden, achten laten een beurt overslaan, een boer kiest de kleur en een aas geeft nog een beurt. Het spel roept zelf 'Mau', zonder straffen.",
+  maumau_sum_goal: "Speel eerst al je kaarten weg.",
+  maumau_sum_step1: "Speel een kaart met dezelfde kleur of dezelfde waarde.",
+  maumau_sum_step2: "Een boer kan altijd.",
+  maumau_sum_step3: "Past niets? Trek een kaart.",
+  maumau_pic_fit: "Op de 9 van harten passen deze kaarten.",
+  maumau_sum_end: "De eerste zonder kaarten wint.",
+  maumau_pic_nofit: "De schoppen koning past niet."
 });
 I18n.markTextLoaded("nl");

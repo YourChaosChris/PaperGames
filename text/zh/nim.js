@@ -21,6 +21,12 @@ Object.assign(STRINGS.zh, {
     nim_history_bouton_title: "布顿，1901年",
     nim_history_bouton_p1: "1901年，哈佛大学的查尔斯·L·布顿发表了这个游戏的完整理论，并给它取名“尼姆”（Nim）。他从未解释这个名字；人们常认为它来自德语单词“nimm”（“拿！”）。",
     nim_history_machines_title: "尼姆机器",
-    nim_history_machines_p1: "尼姆是最早由机器来玩的游戏之一：1940年纽约世界博览会上的Nimatron，以及1951年英国节上展出的费兰蒂计算机。"
+    nim_history_machines_p1: "尼姆是最早由机器来玩的游戏之一：1940年纽约世界博览会上的Nimatron，以及1951年英国节上展出的费兰蒂计算机。",
+  nim_sum_goal: "拿走最后一颗石子，或者在另一种玩法中避免拿到它。",
+  nim_sum_step1: "选择一行。",
+  nim_sum_step2: "从该行拿走任意数量的石子，至少拿一颗。",
+  nim_sum_step3: "然后轮到另一位玩家移动。",
+  nim_pic_take: "从底行拿走两颗石子。",
+  nim_sum_end: "正常规则：拿走最后一颗石子的玩家获胜。反向规则：该玩家输掉。"
 });
 I18n.markTextLoaded("zh");

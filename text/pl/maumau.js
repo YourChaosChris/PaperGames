@@ -48,6 +48,13 @@ Object.assign(STRINGS.pl, {
     maumau_history_origin_p1: "Mau Mau jest najbardziej znane w krajach niemieckojęzycznych, gdzie gra się w nie zwykle talią 32 kart używaną też do skata. Skąd pochodzi gra i skąd wzięła się jej nazwa, nie jest udokumentowane; krążące wyjaśnienia to domysły.",
     maumau_history_origin_p2: "Ponieważ przekazywano ją przez granie, a nie drukiem, zasady różnią się w zależności od rodziny - czy można łączyć siódemki, czy wolno położyć waleta na walecie i co się dzieje, gdy ktoś zapomni powiedzieć „Mau”.",
     maumau_history_version_title: "Ta wersja",
-    maumau_history_version_p1: "PaperGames stosuje popularny zestaw zasad ze zwykłą talią kart: siódemki każą następnemu graczowi dobrać dwie karty i można je łączyć, ósemki pomijają kolejkę, walet wybiera kolor, a as daje dodatkowy ruch. Gra sama mówi „Mau”, bez kar."
+    maumau_history_version_p1: "PaperGames stosuje popularny zestaw zasad ze zwykłą talią kart: siódemki każą następnemu graczowi dobrać dwie karty i można je łączyć, ósemki pomijają kolejkę, walet wybiera kolor, a as daje dodatkowy ruch. Gra sama mówi „Mau”, bez kar.",
+  maumau_sum_goal: "Pozbądź się wszystkich swoich kart jako pierwszy.",
+  maumau_sum_step1: "Zagraj kartę tego samego koloru lub tej samej figury.",
+  maumau_sum_step2: "Walet pasuje zawsze.",
+  maumau_sum_step3: "Nic nie pasuje? Dobierz kartę.",
+  maumau_pic_fit: "Do dziewiątki kier pasują te karty.",
+  maumau_sum_end: "Wygrywa ten, kto jako pierwszy pozbędzie się kart.",
+  maumau_pic_nofit: "Król pik nie pasuje."
 });
 I18n.markTextLoaded("pl");

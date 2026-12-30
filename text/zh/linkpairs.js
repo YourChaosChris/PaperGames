@@ -27,6 +27,13 @@ Object.assign(STRINGS.zh, {
     linkpairs_history_japan_title: "数字和字母",
     linkpairs_history_japan_p1: "在日本，谜题出版社 Nikoli 以两种形式使这种谜题流行起来：字母对和数字对。这种谜题的通称是 Numberlink。一道谜题若正好只有一个答案、并且线填满每个格子，就被认为是好题。",
     linkpairs_history_modern_title: "PaperGames 如何制作谜题",
-    linkpairs_history_modern_p1: "这里的谜题由 PaperGames 自己的生成程序预先制作：它先画出合起来经过每个格子的随机线条，再由求解程序检查连接这些对的方法是否正好只有一种。如果找到第二种，就把一条线拆成两对；末端相接的线只要答案仍然唯一，就会重新合并。"
+    linkpairs_history_modern_p1: "这里的谜题由 PaperGames 自己的生成程序预先制作：它先画出合起来经过每个格子的随机线条，再由求解程序检查连接这些对的方法是否正好只有一种。如果找到第二种，就把一条线拆成两对；末端相接的线只要答案仍然唯一，就会重新合并。",
+  linkpairs_sum_goal: "连接每一对并填满每一个方格。",
+  linkpairs_sum_step1: "从一个符号开始。",
+  linkpairs_sum_step2: "画线连接到它的双胞胎，可以直线或拐弯，绝不能斜着。",
+  linkpairs_sum_step3: "连线不能交叉。",
+  linkpairs_pic_start: "两对。",
+  linkpairs_sum_end: "所有对都已连接且没有空格时即为通关。",
+  linkpairs_pic_done: "已通关。"
 });
 I18n.markTextLoaded("zh");

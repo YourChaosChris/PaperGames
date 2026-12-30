@@ -21,6 +21,13 @@ Object.assign(STRINGS.zh, {
     patternrow_history_tests_title: "在学校和测验中",
     patternrow_history_tests_p1: "把一排接着排下去，是儿童练习册和智力测验里的经典题型。例如约翰·C·瑞文在 20 世纪 30 年代末发表了他的“渐进矩阵”，要求找出图案中缺少的那一块。",
     patternrow_history_modern_title: "PaperGames 如何生成每一排",
-    patternrow_history_modern_p1: "每一排都由一个至少展示两遍的短小图形组构成。程序随后检查是否没有别的图形组会在空格里放入不同的图形，因此每一排都恰好只有一个正确答案。"
+    patternrow_history_modern_p1: "每一排都由一个至少展示两遍的短小图形组构成。程序随后检查是否没有别的图形组会在空格里放入不同的图形，因此每一排都恰好只有一个正确答案。",
+  patternrow_sum_goal: "找出接下来是什么。",
+  patternrow_sum_step1: "几个符号一遍又一遍地重复。",
+  patternrow_sum_step2: "最后一个位置是空的。",
+  patternrow_sum_step3: "点击属于那里的符号。",
+  patternrow_pic_row: "圆圈、正方形、圆圈、正方形、圆圈……",
+  patternrow_sum_end: "一局游戏有6行。",
+  patternrow_pic_answers: "接下来是正方形。"
 });
 I18n.markTextLoaded("zh");

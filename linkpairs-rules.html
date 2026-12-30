@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_linkpairs_desc">Join each pair of equal symbols with a line - lines never cross, and every cell is used. Numbers or animals, 5 x 5 to 9 x 9, made for e-ink; draw by dragging or by tapping.</p>
       <p data-i18n="linkpairs_rules_intro">Join every pair of equal symbols with a line. The lines may not cross, and together they fill the whole board.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="linkpairs_sum_goal">Connect every pair and fill every square.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="linkpairs_sum_step1">Start at a symbol.</li>
+          <li data-i18n="linkpairs_sum_step2">Draw to its twin, straight or with bends, never slanting.</li>
+          <li data-i18n="linkpairs_sum_step3">Lines must not cross.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="linkpairs-start"></div>
+          <figcaption data-i18n="linkpairs_pic_start">Two pairs.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="linkpairs_sum_end">Solved when all pairs are connected and no square is free.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="linkpairs-done"></div>
+          <figcaption data-i18n="linkpairs_pic_done">Solved.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="linkpairs_rules_basics_title">The rules</h2>
       <dl class="rule-list">
         <dt data-i18n="linkpairs_term_board">The board</dt>
@@ -125,5 +147,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/linkpairs.js"></script>
 </body>
 </html>

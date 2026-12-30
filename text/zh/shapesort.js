@@ -26,6 +26,12 @@ Object.assign(STRINGS.zh, {
     shapesort_history_sort_p1: "近年来出现了许多这样的谜题：把混在一起的物件在容器之间移动，直到每个容器里只有一种——大多是手机游戏，而且几乎都用颜色。黑白电子墨水屏上颜色行不通，所以PaperGames改用形状来分类。",
     shapesort_history_sort_p1_store: "近年来出现了许多这样的谜题：把混在一起的物件在容器之间移动，直到每个容器里只有一种——大多是手机游戏，而且几乎都用颜色。。",
     shapesort_history_modern_title: "PaperGames如何生成每道题",
-    shapesort_history_modern_p1: "这里的每道题都是随机发出的。然后由求解程序寻找把它完全分好类的方法；只有找到方法的发牌才会被采用，而且开始时没有已经完成的试管。提示也由同一个求解程序给出。"
+    shapesort_history_modern_p1: "这里的每道题都是随机发出的。然后由求解程序寻找把它完全分好类的方法；只有找到方法的发牌才会被采用，而且开始时没有已经完成的试管。提示也由同一个求解程序给出。",
+  shapesort_sum_goal: "整理形状，使每个试管中只有一种形状。",
+  shapesort_sum_step1: "点击试管以拿取最上层的形状。",
+  shapesort_sum_step2: "点击另一个试管。",
+  shapesort_sum_step3: "如果目标试管为空或最上层是相同的形状，它们就会移过去。",
+  shapesort_pic_pour: "两个圆圈移动到空试管中。",
+  shapesort_sum_end: "每个试管为空或充满同一种形状时即为通关。"
 });
 I18n.markTextLoaded("zh");

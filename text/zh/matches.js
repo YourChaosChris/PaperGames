@@ -21,6 +21,13 @@ Object.assign(STRINGS.zh, {
     mt_history_matches_title: "从摩擦火柴到安全火柴",
     mt_history_matches_p1: "最早的摩擦火柴是英国化学家约翰·沃克在1826年制作的；他从未申请专利。早期的摩擦火柴用起来仍然很危险。只能在火柴盒侧面的擦皮上点燃的安全火柴来自瑞典：古斯塔夫·帕施在1844年提出单独的擦皮，约翰·爱德华·伦德斯特伦在1855年为安全火柴取得专利，并在延雪平大量生产。",
     mt_history_puzzles_title: "作为谜题的火柴",
-    mt_history_puzzles_p1: "火柴便宜，家家都有，很快就成了谜题材料。霍夫曼教授（Professor Hoffmann，安杰洛·约翰·刘易斯的笔名）在1893年于伦敦出版的《Puzzles Old and New》中为火柴专门写了一整章“Puzzles with Lucifer Matches”。电子钟样式的火柴算式是较新的形式，出现在这种显示方式普及之后。这里的90道题是电脑为PaperGames找出来的。"
+    mt_history_puzzles_p1: "火柴便宜，家家都有，很快就成了谜题材料。霍夫曼教授（Professor Hoffmann，安杰洛·约翰·刘易斯的笔名）在1893年于伦敦出版的《Puzzles Old and New》中为火柴专门写了一整章“Puzzles with Lucifer Matches”。电子钟样式的火柴算式是较新的形式，出现在这种显示方式普及之后。这里的90道题是电脑为PaperGames找出来的。",
+  matches_sum_goal: "移动火柴使算式成立。",
+  matches_sum_step1: "点击一根火柴将其拿起。",
+  matches_sum_step2: "点击一个空位将其放下。",
+  matches_sum_step3: "只能移动任务规定数量的火柴。",
+  matches_pic_wrong: "这个算式是错误的。",
+  matches_sum_end: "算式或正方形正确时即为通关。",
+  matches_pic_right: "移动了一根火柴：现在正确了。"
 });
 I18n.markTextLoaded("zh");

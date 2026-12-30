@@ -27,6 +27,13 @@ Object.assign(STRINGS.fr, {
     linkpairs_history_japan_title: "Chiffres et lettres",
     linkpairs_history_japan_p1: "Au Japon, l'éditeur de casse-tête Nikoli a rendu le jeu populaire sous deux formes : avec des paires de lettres et avec des paires de chiffres. Le nom général du casse-tête est Numberlink. Une grille est jugée bien faite quand elle a exactement une solution et que les lignes remplissent chaque case.",
     linkpairs_history_modern_title: "Comment PaperGames crée chaque grille",
-    linkpairs_history_modern_p1: "Les grilles ont été créées à l'avance par le générateur de PaperGames : il pose des lignes au hasard qui passent ensemble par chaque case, puis un solveur vérifie qu'il n'y a qu'une seule façon de relier les paires. S'il en trouve une deuxième, une ligne est coupée en deux paires ; les lignes dont les bouts se touchent sont réunies tant que la solution reste unique."
+    linkpairs_history_modern_p1: "Les grilles ont été créées à l'avance par le générateur de PaperGames : il pose des lignes au hasard qui passent ensemble par chaque case, puis un solveur vérifie qu'il n'y a qu'une seule façon de relier les paires. S'il en trouve une deuxième, une ligne est coupée en deux paires ; les lignes dont les bouts se touchent sont réunies tant que la solution reste unique.",
+  linkpairs_sum_goal: "Connecte chaque paire et remplis chaque carré.",
+  linkpairs_sum_step1: "Commence à un symbole.",
+  linkpairs_sum_step2: "Trace vers son jumeau, tout droit ou avec des virages, jamais en diagonale.",
+  linkpairs_sum_step3: "Les lignes ne doivent pas se croiser.",
+  linkpairs_pic_start: "Deux paires.",
+  linkpairs_sum_end: "Résolu lorsque toutes les paires sont connectées et qu'aucun carré n'est libre.",
+  linkpairs_pic_done: "Résolu."
 });
 I18n.markTextLoaded("fr");

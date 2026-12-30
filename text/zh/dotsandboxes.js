@@ -29,5 +29,12 @@ Object.assign(STRINGS.zh, {
     dotsandboxes_history_modern_p2: "伯利坎普后来还写了一整本专门讨论这款游戏的书，《The Dots and Boxes Game: Sophisticated Child's Play》，详细说明了一款简单到孩子一分钟就能学会的游戏，背后竟隐藏着如此深厚的策略。",
     dotsandboxes_term_preset: "预设线条（可选）",
     dotsandboxes_rules_preset: "在“预设线条”中，你可以让棋盘上一开始就有少量或大量线条，每局位置都不同。这些线条画得更粗并带白点，不属于任何人，算作已画的线。没有格子一开始就超过两条边。选“无”就是普通游戏。",
+  dotsandboxes_sum_goal: "拥有最多的方格。",
+  dotsandboxes_sum_step1: "在两个点之间画一条线。",
+  dotsandboxes_sum_step2: "封闭第四条边，方格就属于你。",
+  dotsandboxes_sum_step3: "然后你再次移动。",
+  dotsandboxes_pic_line: "已经画好了三条边。",
+  dotsandboxes_pic_box: "第四条线：方格上会带有你的标记。",
+  dotsandboxes_sum_end: "当画完所有线时，拥有最多方格的人获胜。"
 });
 I18n.markTextLoaded("zh");

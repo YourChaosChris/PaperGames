@@ -22,6 +22,13 @@ Object.assign(STRINGS.pl, {
     df_history_print_p1: "Obrazki z różnicami zna się z gazet, czasopism dla dzieci i zeszytów z zagadkami. Kiedy i gdzie ukazał się pierwszy, nie udało się ustalić w wiarygodnych źródłach; daty podawane w internecie są sprzeczne.",
     df_history_here_title: "W PaperGames",
     df_history_here_p1: "Obrazki są tu składane od nowa w każdej grze z dwunastu prostych rysunków, więc żadna gra się nie powtarza. Wzory zamiast odcieni szarości sprawiają, że każda różnica jest wyraźna na ekranie e-ink.",
-    df_history_here_p1_store: "Obrazki są tu składane od nowa w każdej grze z dwunastu prostych rysunków, więc żadna gra się nie powtarza.."
+    df_history_here_p1_store: "Obrazki są tu składane od nowa w każdej grze z dwunastu prostych rysunków, więc żadna gra się nie powtarza..",
+  differences_sum_goal: "Znajdź wszystkie różnice.",
+  differences_sum_step1: "Porównaj oba obrazki.",
+  differences_sum_step2: "Stuknij różnicę na jednym lub drugim obrazku.",
+  differences_sum_step3: "Otrzymuje grube kółko.",
+  differences_pic_two: "Jeden kształt jest inny.",
+  differences_sum_end: "Rozwiązane, gdy znaleziono wszystkie różnice. Brak kary.",
+  differences_pic_found: "Znaleziono."
 });
 I18n.markTextLoaded("pl");

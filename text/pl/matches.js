@@ -21,6 +21,13 @@ Object.assign(STRINGS.pl, {
     mt_history_matches_title: "Od zapałki tarciowej do zapałki bezpiecznej",
     mt_history_matches_p1: "Pierwsze zapałki tarciowe wytworzył w 1826 roku angielski chemik John Walker; nigdy ich nie opatentował. Pierwsze zapałki tarciowe były jeszcze niebezpieczne w użyciu. Zapałka bezpieczna, która zapala się tylko o draskę swojego pudełka, przyszła ze Szwecji: Gustaf Pasch zaproponował w 1844 roku osobną draskę, a Johan Edvard Lundström opatentował zapałkę bezpieczną w 1855 roku i produkował ją w dużych ilościach w Jönköping.",
     mt_history_puzzles_title: "Zapałki jako zagadka",
-    mt_history_puzzles_p1: "Tanie i obecne w każdym domu zapałki szybko stały się materiałem na zagadki. Professor Hoffmann - pseudonim Angelo Johna Lewisa - poświęcił im cały rozdział, „Puzzles with Lucifer Matches”, w książce Puzzles Old and New, wydanej w Londynie w 1893 roku. Działania w stylu zegara cyfrowego to młodsza forma, z czasów, gdy takie wyświetlacze stały się powszechne. 90 zagadek tutaj znalazł komputer dla PaperGames."
+    mt_history_puzzles_p1: "Tanie i obecne w każdym domu zapałki szybko stały się materiałem na zagadki. Professor Hoffmann - pseudonim Angelo Johna Lewisa - poświęcił im cały rozdział, „Puzzles with Lucifer Matches”, w książce Puzzles Old and New, wydanej w Londynie w 1893 roku. Działania w stylu zegara cyfrowego to młodsza forma, z czasów, gdy takie wyświetlacze stały się powszechne. 90 zagadek tutaj znalazł komputer dla PaperGames.",
+  matches_sum_goal: "Rozwiąż zadanie, przesuwając zapałki.",
+  matches_sum_step1: "Stuknij zapałkę, aby ją podnieść.",
+  matches_sum_step2: "Stuknij wolne miejsce, aby ją położyć.",
+  matches_sum_step3: "Przesuń tylko tyle, ile poleca zadanie.",
+  matches_pic_wrong: "Ta suma jest błędna.",
+  matches_sum_end: "Rozwiązane, gdy suma lub kwadraty są poprawne.",
+  matches_pic_right: "Przesunięto jedną zapałkę: teraz jest poprawnie."
 });
 I18n.markTextLoaded("pl");

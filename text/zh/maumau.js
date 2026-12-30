@@ -48,6 +48,13 @@ Object.assign(STRINGS.zh, {
     maumau_history_origin_p1: "Mau Mau 在德语国家最为人熟知，通常用斯卡特（Skat）也使用的 32 张牌来玩。这个游戏从何而来、名字怎么来的，都没有记载；流传的说法只是猜测。",
     maumau_history_origin_p2: "因为它是靠玩的方式口耳相传，而不是见诸书面，所以规则各家不同——7 能否叠加，J 能否出在 J 上，忘了喊“Mau”又会怎样。",
     maumau_history_version_title: "本版本",
-    maumau_history_version_p1: "PaperGames 采用一套常见的规则，使用普通扑克牌：7 让下家摸两张并且可以叠加，8 跳过一轮，J 指定花色，A 再出一次。“Mau”由游戏自动喊出，没有惩罚。"
+    maumau_history_version_p1: "PaperGames 采用一套常见的规则，使用普通扑克牌：7 让下家摸两张并且可以叠加，8 跳过一轮，J 指定花色，A 再出一次。“Mau”由游戏自动喊出，没有惩罚。",
+  maumau_sum_goal: "最先出完所有的牌。",
+  maumau_sum_step1: "出一张同花色或同点数的牌。",
+  maumau_sum_step2: "J（杰克）永远百搭。",
+  maumau_sum_step3: "没有能出的牌？摸一张牌。",
+  maumau_pic_fit: "在红桃9上可以出这些牌。",
+  maumau_pic_nofit: "黑桃K不能出。",
+  maumau_sum_end: "最先出完牌的人获胜。"
 });
 I18n.markTextLoaded("zh");

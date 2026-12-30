@@ -27,6 +27,13 @@ Object.assign(STRINGS.es, {
     linkpairs_history_japan_title: "Números y letras",
     linkpairs_history_japan_p1: "En Japón, la editorial de acertijos Nikoli lo hizo popular en dos formas: con parejas de letras y con parejas de números. El nombre general del acertijo es Numberlink. Un acertijo se considera bien hecho cuando tiene exactamente una solución y las líneas llenan todas las casillas.",
     linkpairs_history_modern_title: "Cómo crea PaperGames cada acertijo",
-    linkpairs_history_modern_p1: "Los acertijos se crearon de antemano con el generador propio de PaperGames: coloca líneas al azar que juntas pasan por todas las casillas y luego un resolutor comprueba que solo hay una manera de unir las parejas. Si encuentra una segunda, una línea se divide en dos parejas; las líneas cuyos extremos se tocan se vuelven a unir mientras la solución siga siendo la única."
+    linkpairs_history_modern_p1: "Los acertijos se crearon de antemano con el generador propio de PaperGames: coloca líneas al azar que juntas pasan por todas las casillas y luego un resolutor comprueba que solo hay una manera de unir las parejas. Si encuentra una segunda, una línea se divide en dos parejas; las líneas cuyos extremos se tocan se vuelven a unir mientras la solución siga siendo la única.",
+  linkpairs_sum_goal: "Conecta cada par y llena cada cuadrado.",
+  linkpairs_sum_step1: "Comienza en un símbolo.",
+  linkpairs_sum_step2: "Dibuja hacia su gemelo, en línea recta o con curvas, nunca en diagonal.",
+  linkpairs_sum_step3: "Las líneas no deben cruzarse.",
+  linkpairs_pic_start: "Dos pares.",
+  linkpairs_sum_end: "Resuelto cuando todos los pares están conectados y ningún cuadrado está libre.",
+  linkpairs_pic_done: "Resuelto."
 });
 I18n.markTextLoaded("es");
