@@ -31,6 +31,13 @@ Object.assign(STRINGS.nl, {
     doppelkopf_history_origins_p2: "Door het dubbele spel kwam erbij wat het spel bijzonder maakt: elke kaart bestaat twee keer, het doet ertoe welke eerst valt, en partnerschappen kunnen geheim zijn, omdat niemand weet wie de andere klaveren vrouw heeft.",
     doppelkopf_history_names_title: "Veel tafels, veel regels",
     doppelkopf_history_names_p1: "Lange tijd speelde elke streek, elke club en elke familie met eigen regels, van de rang van de harten tienen tot de toegestane solo's. In de 20e eeuw legden spelersbonden gemeenschappelijke regels voor toernooien vast, maar thuis houden veel groepen hun eigen huisregels.",
-    doppelkopf_history_names_p2: "PaperGames biedt het normale spel met bruiloft – de kern die bijna elke groep hetzelfde speelt – en zegt op de regelpagina welke aanvullingen zijn weggelaten."
+    doppelkopf_history_names_p2: "PaperGames biedt het normale spel met bruiloft – de kern die bijna elke groep hetzelfde speelt – en zegt op de regelpagina welke aanvullingen zijn weggelaten.",
+  doppelkopf_sum_goal: "Twee tegen twee: win meer kaartpunten dan het andere paar.",
+  doppelkopf_sum_step1: "Speel een kaart uit of voeg er één toe.",
+  doppelkopf_sum_step2: "Kleur bekennen. Troeven tellen als een eigen kleur.",
+  doppelkopf_sum_step3: "De hoogste troef wint, anders de hoogste kaart van de kleur. Bij twee gelijke kaarten wint de eerste, maar de tweede tien harten verslaat de eerste.",
+  doppelkopf_pic_trumps: "De troeven, sterkste eerst. Elke kaart komt twee keer voor.",
+  doppelkopf_pic_re: "De twee spelers met een klaveren vrouw spelen samen (Re). Niemand weet in het begin wie dat is.",
+  doppelkopf_sum_end: "Na twaalf slagen heeft Re minstens 121 van de 240 punten nodig, anders wint Kontra."
 });
 I18n.markTextLoaded("nl");

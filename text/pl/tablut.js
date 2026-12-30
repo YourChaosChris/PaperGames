@@ -32,6 +32,15 @@ Object.assign(STRINGS.pl, {
     tablut_history_family_p1: "Częściowo dzięki tej dokumentacji Tablut jest najbardziej znanym i historycznie najważniejszym przedstawicielem rodziny Tafl - tym, który najczęściej służy jako punkt odniesienia przy rekonstruowaniu zasad jego licznych krewnych, od małego 7x7 Brandub aż po ogromny 19x19 Alea Evangelii.",
     tablut_history_brandub_link: "PaperGames oferuje też mniejszy wariant Brandub na planszy 7x7, jeśli chciałbyś porównać oba rozmiary plansz.",
     tablut_history_version_title: "Ta wersja",
-    tablut_history_version_p1: "PaperGames rozgrywa Tablut na standardowej planszy 9x9 z 8 atakującymi, 8 obrońcami i królem, stosując jasno zdefiniowaną, współczesną zasadę bicia króla (zobacz stronę z zasadami) - ponieważ, jak pokazują własne notatki Linneusza, nawet najlepiej udokumentowane źródło o Tafl pozostawia niektóre szczegóły otwarte na interpretację."
+    tablut_history_version_p1: "PaperGames rozgrywa Tablut na standardowej planszy 9x9 z 8 atakującymi, 8 obrońcami i królem, stosując jasno zdefiniowaną, współczesną zasadę bicia króla (zobacz stronę z zasadami) - ponieważ, jak pokazują własne notatki Linneusza, nawet najlepiej udokumentowane źródło o Tafl pozostawia niektóre szczegóły otwarte na interpretację.",
+  tablut_sum_goal: "Dwie nierówne strony. Biała chce doprowadzić swojego króla (koronę) do rogu. Czarna chce otoczyć króla.",
+  tablut_sum_step1: "Dotknij jednego ze swoich pionków.",
+  tablut_sum_step2: "Dotknij wolnego pola w prostej linii, w poziomie lub w pionie, tak daleko jak chcesz. Nie możesz przeskakiwać nad pionkami.",
+  tablut_sum_step3: "Jeśli wroga figura znajdzie się między twoją przesuniętą figurą a inną twoją, zostaje zdjęta z planszy.",
+  tablut_pic_capture: "Czarny staje obok białego pionka. Biały jest teraz między dwoma czarnymi i zostaje zdjęty.",
+  tablut_pic_safe: "Poruszanie się pomiędzy dwoma wrogami jest bezpieczne. Tylko figura, która właśnie się ruszyła, łapie.",
+  tablut_sum_end: "Biała wygrywa, gdy król dotrze do rogu. Czarna wygrywa, gdy król ma wrogów po wszystkich czterech stronach. Strona, która nie może ruszyć, przegrywa.",
+  tablut_pic_escape: "Król dociera do rogu: Biała wygrywa.",
+  tablut_pic_surround: "Czwarta czarna figura się zamyka: Czarna wygrywa."
 });
 I18n.markTextLoaded("pl");

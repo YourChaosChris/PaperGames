@@ -35,6 +35,13 @@ Object.assign(STRINGS.zh, {
     sf_history_name_title: "名称",
     sf_history_name_p1: "名称的来历不明。用粉笔画线组成羊头的说法没有证据，而来自木桶（“Schaff”）的说法被专家认为已被推翻。",
     sf_history_modern_title: "今天的羊头牌",
-    sf_history_modern_p1: "1989年巴伐利亚羊头牌协会制定了统一规则；2007年Schafkopfschule发布了修订版。PaperGames玩32张牌的长版羊头牌，包括叫A局、温茨局和单打局，只计分数，不包含Ramsch等其他玩法。"
+    sf_history_modern_p1: "1989年巴伐利亚羊头牌协会制定了统一规则；2007年Schafkopfschule发布了修订版。PaperGames玩32张牌的长版羊头牌，包括叫A局、温茨局和单打局，只计分数，不包含Ramsch等其他玩法。",
+  schafkopf_sum_goal: "游戏方需要在120点中取得至少61点。",
+  schafkopf_sum_step1: "轮流每位玩家要么弃牌，要么宣布局面。",
+  schafkopf_sum_step2: "叫王局（Sauspiel）：你指定一张“王牌A”（Sow）。持有它的人是你的搭档，一开始是秘密。",
+  schafkopf_sum_step3: "跟随领牌花色。所有的 Ober、Unter 以及红桃都是主牌。",
+  schafkopf_pic_trumps: "Sauspiel 的主牌，按强弱顺序为：Ober > Unter > 红桃。",
+  schafkopf_pic_call: "你持有草色牌但没有草色的Sow，可以喊出它。",
+  schafkopf_sum_end: "八墩后计算牌点：Sow 11分，10 10分，K 4分，Ober 3分，Unter 2分。"
 });
 I18n.markTextLoaded("zh");

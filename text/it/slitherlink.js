@@ -32,6 +32,13 @@ Object.assign(STRINGS.it, {
     slitherlink_history_design_p2: "Questa indipendenza dalla lingua è esattamente ciò che gli ha permesso, come agli altri puzzle logici di Nikoli, di viaggiare bene: una griglia di Slitherlink pubblicata su una rivista giapponese non ha bisogno di alcuna traduzione per essere risolta in qualsiasi altra parte del mondo.",
     slitherlink_history_modern_title: "Entrare a far parte della più ampia famiglia dei puzzle",
     slitherlink_history_modern_p1: "Secondo il racconto più diffuso, Slitherlink si è diffuso a livello internazionale grazie alla stessa ondata di interesse per il catalogo di Nikoli che portò Sudoku sui giornali di tutto il mondo a metà degli anni 2000, comparendo con vari nomi - sia Fences che Loop the Loop si sono affermati in inglese - in libri di puzzle, riviste e infine ovunque in app mobili e siti web.",
-    slitherlink_history_modern_p2: "Oggi è un membro ben consolidato della stessa famiglia di cui questa raccolta include già diversi esponenti: puzzle di pura deduzione che non richiedono alcuna lingua comune né calcoli per essere apprezzati, generati qui in modo sempre nuovo con una garanzia verificata al computer che ogni tabellone abbia esattamente una soluzione valida, proprio come i puzzle Sudoku, Somme incrociate e Nonogram di questa raccolta."
+    slitherlink_history_modern_p2: "Oggi è un membro ben consolidato della stessa famiglia di cui questa raccolta include già diversi esponenti: puzzle di pura deduzione che non richiedono alcuna lingua comune né calcoli per essere apprezzati, generati qui in modo sempre nuovo con una garanzia verificata al computer che ogni tabellone abbia esattamente una soluzione valida, proprio come i puzzle Sudoku, Somme incrociate e Nonogram di questa raccolta.",
+  slitherlink_sum_goal: "Disegna un solo anello chiuso lungo i punti. Un numero dice quanti lati della sua casella appartengono all'anello.",
+  slitherlink_sum_step1: "Tocca tra due punti per tracciare una linea.",
+  slitherlink_sum_step2: "Tocca di nuovo per barrare quel lato: qui non c'è sicuramente una linea.",
+  slitherlink_sum_step3: "L'anello non si dirama mai e non si incrocia mai. Una casella senza numero può avere qualsiasi numero di linee.",
+  slitherlink_pic_step: "Accanto a uno 0: nessuno dei suoi lati è usato. Quindi il 3 deve usare gli altri tre lati.",
+  slitherlink_sum_end: "Risolto quando le linee formano un anello chiuso e tutti i numeri corrispondono.",
+  slitherlink_pic_loop: "Un piccolo anello finito: le caselle hanno esattamente 3, 2 e 3 linee."
 });
 I18n.markTextLoaded("it");

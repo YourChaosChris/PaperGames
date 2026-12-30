@@ -32,6 +32,12 @@ Object.assign(STRINGS.it, {
     vl_history_grimm_title: "Le fiabe dei Grimm",
     vl_history_grimm_p1: "Jacob e Wilhelm Grimm pubblicarono nel 1812 il primo e nel 1815 il secondo volume delle loro Fiabe per bambini e famiglie, rivedendo la raccolta per decenni. Tutti i cattivi di questo gioco ne provengono: la strega di Hänsel e Gretel, il lupo de Il lupo e i sette capretti e di Cappuccetto Rosso, Tremotino, la matrigna di Biancaneve, la maga di Jorinde e Joringel e la tredicesima saggia della Bella addormentata.",
     vl_history_here_title: "Cattivi delle fiabe in PaperGames",
-    vl_history_here_p1: "Le fiabe sono di pubblico dominio. Il gioco ne riprende solo i personaggi e alcuni dettagli – il gesso e la farina del lupo, i doni della matrigna, la filatura della paglia in oro, la maledizione e il fuso della tredicesima saggia – e dà a ogni cattivo un piano, luoghi e carte tutti suoi. Nomi, immagini e regole del gioco sono originali di PaperGames e non provengono da film o altri giochi."
+    vl_history_here_p1: "Le fiabe sono di pubblico dominio. Il gioco ne riprende solo i personaggi e alcuni dettagli – il gesso e la farina del lupo, i doni della matrigna, la filatura della paglia in oro, la maledizione e il fuso della tredicesima saggia – e dà a ogni cattivo un piano, luoghi e carte tutti suoi. Nomi, immagini e regole del gioco sono originali di PaperGames e non provengono da film o altri giochi.",
+  villains_sum_goal: "Sii il primo villano a finire tutti i passi del tuo piano.",
+  villains_sum_step1: "Hai due azioni per turno.",
+  villains_sum_step2: "Raccogli: prendi due carte, dal mercato o dal mazzo.",
+  villains_sum_step3: "Passo: paga il prezzo di un passo con carte. Una carta con il segno del posto conta il suo numero, la polvere di fata (✦) conta 2, ogni altra carta 1.",
+  villains_pic_pay: "Un passo a un posto stellato costa 5, un eroe di forza 3 sta lì: 8. Queste quattro carte lo pagano, e l'eroe se ne va.",
+  villains_sum_end: "Quando qualcuno finisce il piano, si completa il giro. Se finiscono in più, vince chi ha in mano il valore più alto."
 });
 I18n.markTextLoaded("it");

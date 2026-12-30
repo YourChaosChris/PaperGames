@@ -56,6 +56,14 @@ Object.assign(STRINGS.it, {
     romme_history_origins_p1: "Il Rommé appartiene alla famiglia del ramino: giochi di carte in cui si raccolgono tris e scale e si calano sul tavolo. Gli storici dei giochi di carte contano il gioco messicano Conquian tra i più antichi di questo tipo; su PaperGames si trova come Concan.",
     romme_history_modern_title: "Su PaperGames",
     romme_history_modern_p1: "PaperGames gioca la versione tedesca con due mazzi e sei jolly per 2-4 giocatori. La mano è disposta su due file, così ogni carta resta del tutto leggibile anche su un piccolo schermo di e-reader.",
-    romme_history_modern_p1_store: "PaperGames gioca la versione tedesca con due mazzi e sei jolly per 2-4 giocatori.."
+    romme_history_modern_p1_store: "PaperGames gioca la versione tedesca con due mazzi e sei jolly per 2-4 giocatori..",
+  romme_sum_goal: "Liberati di tutte le carte. Quelle che ti restano alla fine di un giro valgono come penalità; vince chi ha meno punti.",
+  romme_sum_step1: "Pesca una carta: dal mazzo coperto o dalla carta superiore dello scarto.",
+  romme_sum_step2: "Se puoi, cala gruppi di almeno tre carte: un tris (stesso valore, semi diversi) o una scala (un solo seme in ordine).",
+  romme_sum_step3: "Scarta una carta. Poi il giocatore successivo si muove.",
+  romme_pic_melds: "Un tris e una scala vanno bene. Due volte lo stesso seme non è un tris.",
+  romme_pic_first: "La prima volta, i tuoi gruppi devono valere almeno 40 punti insieme. Le figure contano 10, le altre il loro numero.",
+  romme_sum_end: "La round finisce appena qualcuno non ha più carte.",
+  romme_pic_all: "Sopra: la tua mano. Sotto: i gruppi sul tavolo e la tua ultima carta negli scarti. Calare tutta la mano in un solo turno vale doppio."
 });
 I18n.markTextLoaded("it");

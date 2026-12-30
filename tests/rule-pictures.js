@@ -1,5 +1,7 @@
 #!/usr/bin/env node
 // Task 289: every example picture on a rules page agrees with the game's code.
+global.GermanCards = require("../german-cards.js");
+global.CardFaces = new Function(require("fs").readFileSync(__dirname + "/../card-faces.js", "utf8") + "\nreturn CardFaces;")();
 global.Howto = { card: (n) => n };
 const P = require("../rule-pictures.js");
 const T = require("../tablut-core.js");
@@ -64,6 +66,143 @@ ok(count(P.ROW) === 2, "skyscrapers: two houses seen in the example row");
 const lines = P.SOLVED.concat(P.SOLVED[0].map((_, c) => P.SOLVED.map((r) => r[c])));
 ok(lines.every((l) => l.slice().sort().join("") === "1234"), "skyscrapers: the solved grid is valid");
 ok(count([4, 1, 2, 3]) === 1 && count([1, 2, 3, 4]) === 4, "skyscrapers: the two safe starts");
+
+// ---- task 289, group 1: puzzles and Hnefatafl ----------------------------
+for (const f of require("fs").readdirSync(__dirname + "/../rule-pics")) require("../rule-pics/" + f);
+for (const name of Object.keys(P.PICTURES)) if (!name.startsWith("romme")) ok(P.PICTURES[name]().includes("<svg") && !/NaN|undefined/.test(P.PICTURES[name]()), name + ": draws");
+
+{
+  const H = require("../hashi-core.js"), h = P.HASHI;
+  const b = H.buildBoard(h.rows, h.cols, h.islands.map((i) => ({ row: i[0], col: i[1], need: i[2] })));
+  const counts = new Array(b.edges.length).fill(0);
+  for (const [x, y, k] of h.bridges) {
+    const e = b.edges.findIndex((d) => (d.a === x && d.b === y) || (d.a === y && d.b === x));
+    ok(e >= 0, "hashi: the two islands may be joined");
+    for (let i = 0; i < k; i++) ok(H.addBridge(b, counts, e), "hashi: bridge allowed");
+  }
+  ok(H.isComplete(b, counts), "hashi: the drawn bridges solve it");
+  ok(H.countSolutions(b, 2) === 1, "hashi: there is only one solution");
+}
+{
+  const S = require("../slitherlink-core.js"), d = P.SLITHERLINK;
+  const edges = (rows, cols, on) => { const e = S.createEmptyEdges(rows, cols); on.forEach(([t, r, c]) => S.setEdge(e, { type: t, r, c }, S.ON)); return e; };
+  const step = edges(1, 2, d.STEP.on);
+  ok(S.onCountAroundCell(step, 0, 0) === 0 && S.onCountAroundCell(step, 0, 1) === 3, "slitherlink: 0 and 3 counted");
+  ok(S.checkWin(edges(2, 2, d.LOOP.on), d.LOOP.clues, 2, 2), "slitherlink: the loop solves its clues");
+}
+{
+  const d = P.KAKURO.DONE;
+  ok(d[1][1] + d[1][2] === d[1][0][1] && d[1][1] + d[2][1] === d[0][1][0], "kakuro: both sums fit");
+}
+{
+  const F = require("../futoshiki-core.js");
+  for (const key of ["CHAIN", "SOLVED"]) {
+    const p = P.FUTOSHIKI[key];
+    ok(p.signs.every(([a, b]) => p.values[a] < p.values[b]), "futoshiki " + key + ": every sign holds");
+  }
+  const s = P.FUTOSHIKI.SOLVED;
+  ok(F.isComplete({ size: 4, ineq: s.signs.map(([a, b]) => ({ a, b })) }, s.values), "futoshiki: the grid is complete for the game");
+}
+{
+  const N = require("../nonogram-core.js"), d = P.NONOGRAM;
+  const fits = (len, clue) => N.lineCandidates(clue, len);
+  ok(String(N.computeClues([d.FULL]).rows[0]) === "3,1" && fits(5, [3, 1]).length === 1, "nonogram: 3 1 in five has one place");
+  const all = fits(5, [4]).map((c) => Array.from(c, Number));
+  ok(all.length === 2 && d.SURE.every((v, i) => v === (all.every((c) => c[i]) ? 1 : 0)), "nonogram: the shared cells of 4");
+  const clues = N.computeClues(d.PICTURE);
+  ok(N.countSolutions(clues.rows, clues.cols) === 1, "nonogram: the picture is the only solution");
+}
+{
+  const N = require("../hnefatafl-core.js");
+  for (const name of Object.keys(P.HNEFATAFL)) {
+    const p = P.HNEFATAFL[name], [or, oc] = p.at;
+    const state = N.createInitialState();
+    state.board = state.board.map((row) => row.map(() => null));
+    state.currentPlayer = p.player;
+    const side = { A: "attacker", D: "defender", K: "defender" };
+    p.before.forEach((l, r) => l.split("").forEach((ch, c) => { if (side[ch]) state.board[r + or][c + oc] = { side: side[ch], king: ch === "K" }; }));
+    if (!p.before.join("").includes("K")) state.board[5][5] = { side: "defender", king: true };
+    const move = { from: [p.move[0][0] + or, p.move[0][1] + oc], to: [p.move[1][0] + or, p.move[1][1] + oc] };
+    ok(N.getLegalMoves(state, p.player).some((m) => String([m.from, m.to]) === String([move.from, move.to])), "hnefatafl " + name + ": legal move");
+    const next = N.applyMove(state, p.player, move);
+    p.after.forEach((l, r) => l.split("").forEach((ch, c) => {
+      const cell = next.board[r + or][c + oc];
+      const got = !cell ? "." : cell.king ? "K" : cell.side === "attacker" ? "A" : "D";
+      ok(got === (ch === "#" ? "." : ch), "hnefatafl " + name + ": " + r + "," + c + " is " + got);
+    }));
+    if (name === "escape") ok(next.gameOver && next.winner === "defender", "hnefatafl: the king escapes");
+    if (name === "surround") ok(next.gameOver && next.winner === "attacker", "hnefatafl: the king is caught at the edge");
+  }
+}
+
+// ---- task 289, group 1: board and card games ------------------------------
+{
+  const G = require("../go-core.js"), d = P.GO;
+  const read = (rows) => rows.map((r) => r.split("").map((c) => (c === "B" ? "b" : c === "W" ? "w" : null)));
+  ok(G.countLiberties(read(d.liberties), 5, 2, 2) === 4, "go: four liberties");
+  const res = G.tryMove(read(d.before), 5, d.move[0], d.move[1], "b", null, null);
+  ok(res.legal && String(res.board) === String(read(d.after)), "go: the capture");
+  const a = G.scoreArea(read(d.end), 5, 7.5);
+  ok(a.blackScore === 10 && a.whiteScore === 17.5, "go: 10 against 17.5, " + JSON.stringify(a));
+}
+{
+  const S = require("../shogi-core.js"), d = P.SHOGI;
+  ok(S.inPromotionZone("b", 2) && !S.inPromotionZone("b", 3), "shogi: the zone is the far three rows");
+  const state = S.createInitialState();
+  state.board = state.board.map((r) => r.map(() => null));
+  state.board[8][4] = { color: "b", type: "K" }; state.board[0][0] = { color: "w", type: "K" };
+  state.board[1][4] = { color: "b", type: "R" }; state.board[0][4] = { color: "w", type: "S" };
+  const took = S.applyMove(state, { from: [1, 4], to: [0, 4], promote: false });
+  ok(took.hands.b.S === 1, "shogi: the captured silver goes to the hand");
+  ok(S.isLegalDrop(took, "b", "S", 4, 4), "shogi: it may be dropped on an empty square");
+  ok(S.canPromote("b", 3, 2) && !S.canPromote("b", 4, 3), "shogi: a pawn entering the zone may promote");
+}
+{
+  const B = require("../bridge-core.js"), d = P.BRIDGE;
+  const win = B.trickWinner(d.trump, d.trick.map((n, i) => ({ seat: i, card: P.french(n) })));
+  ok((win.seat !== undefined ? win.seat : win) === d.winner, "bridge: the small trump wins");
+  ok(B.contractPoints({ level: 4, strain: "H", doubled: 0 }) === 120, "bridge: four hearts 120");
+}
+{
+  const S = require("../skat-core.js"), d = P.SKAT, game = { type: "C" };
+  const ladder = S.trumpLadder(game);
+  ok(String(ladder.map((c) => c.rank + c.suit)) === String(d.trumps.map(P.french).map((c) => c.rank + c.suit)), "skat: trump order");
+  ok(S.gameValue(game, d.hand.map(P.french), {}).value === 36 || S.gameValue(game, d.hand.map(P.french), {}) === 36, "skat: value 36 " + JSON.stringify(S.gameValue(game, d.hand.map(P.french), {})));
+}
+{
+  const S = require("../schafkopf-core.js"), d = P.SCHAFKOPF;
+  const pics = d.obers.concat(d.unters, d.hearts).map((c) => c[0] + c[1]);
+  ok(String(S.trumpLadder({ type: "sau", suit: "S" }).map((c) => c.rank + c.suit)) === String(pics), "schafkopf: trump order");
+  ok(S.canCall(d.call.map((c) => ({ rank: c[0], suit: c[1] })), "S"), "schafkopf: may call grass");
+}
+{
+  const D = require("../doppelkopf-core.js"), d = P.DOPPELKOPF;
+  const list = [].concat(...d.trumps).map(P.french);
+  ok(list.every(D.isTrump) && list.length * 2 === D.createDeck().filter(D.isTrump).length, "doppelkopf: all 26 trumps");
+  ok(list.every((c, i) => !i || D.trumpStrength(c) < D.trumpStrength(list[i - 1])), "doppelkopf: in order");
+}
+{
+  const C = require("../canasta-core.js"), d = P.CANASTA;
+  const card = (n) => (n === "★" ? { joker: true, rank: 0 } : P.french(n));
+  ok(C.validMeld(13, d.good.map(card)) && !C.validMeld(13, d.bad.map(card)), "canasta: two natural cards needed");
+  ok(C.validMeld(13, d.canasta.map(card)) && C.isCanasta({ rank: 13, cards: d.canasta.map(card) }) && !C.isNaturalCanasta({ rank: 13, cards: d.canasta.map(card) }), "canasta: a mixed canasta");
+}
+{
+  const V = require("../villains-core.js"), d = P.VILLAINS;
+  const ids = V.spellDeck(), used = [];
+  const hand = d.pay.map(([sign, value]) => ids.find((id) => !used.includes(id) && V.card(id).sign === sign && V.card(id).value === value && used.push(id)));
+  const paid = V.payment(hand, d.sign, d.price + d.hero);
+  ok(paid && paid.length === 4, "villains: all four cards pay 8: " + JSON.stringify(paid));
+}
+{
+  const F = require("../forestvillage-core.js"), d = P.FOREST;
+  for (const [rows, from] of [[d.rows, 4], [d.corner, 0]]) {
+    const state = F.createGame(1, Math.random);
+    state.players[0].pos = from;
+    const want = [].concat(...rows).map((c, i) => (c === "x" ? i : -1)).filter((i) => i >= 0);
+    ok(String(F.reachable(state, 0)) === String(want), "forestvillage: reachable from " + from + ": " + F.reachable(state, 0));
+  }
+}
 
 console.log("rule-pictures: " + fails + " failures");
 process.exit(fails ? 1 : 0);

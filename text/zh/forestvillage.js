@@ -28,5 +28,11 @@ Object.assign(STRINGS.zh, {
     fv_history_cards_p1: "卡牌建造后留在你的村庄中。有些会立即给予奖励；生产卡在你每隔一个回合开始时产出物资，因此在游戏早期最有价值。",
     fv_history_here_title: "PaperGames 中的森林村庄",
     fv_history_here_p1: "森林村庄结合了小型森林地图、明牌卡列和生产卡收入。4版（2026年12月）替换了原有回合结构：由一只移动的松鼠取代派出的多个棋子，不设村庄上限，也没有折扣；任务和结束奖励按栖地计分。电脑对局用于检查每个座位的胜率是否大致相同。",
+  forestvillage_sum_goal: "建造得分最高的村庄。",
+  forestvillage_sum_step1: "将你的松鼠上下或左右移动1或2格，不能斜向。",
+  forestvillage_sum_step2: "获取格子提供的资源。如果有另一只松鼠在此，你获得的会更少。",
+  forestvillage_sum_step3: "如果能支付，就建造一张卡；否则结束回合。",
+  forestvillage_pic_move: "被框住的格子可达：从中心可以到达所有格子，从角落只能到达5个格子。",
+  forestvillage_sum_end: "每人进行16回合后，计算卡牌分数、同一栖息地3张卡额外3分以及任务分，分数最高者获胜。"
 });
 I18n.markTextLoaded("zh");

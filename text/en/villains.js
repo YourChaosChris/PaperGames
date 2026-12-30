@@ -32,6 +32,12 @@ Object.assign(STRINGS.en, {
     vl_history_grimm_title: "The Grimms' fairy tales",
     vl_history_grimm_p1: "Jacob and Wilhelm Grimm published the first volume of their Children's and Household Tales in 1812 and the second in 1815, and kept revising the collection for decades. All the villains in this game come from it: the witch from Hansel and Gretel, the wolf from The Wolf and the Seven Young Kids and Little Red Cap, Rumpelstiltskin, the stepmother from Snow White, the sorcerer in the tower after the old sorceress in Jorinde and Joringel, and the thirteenth wise woman from Little Briar Rose.",
     vl_history_here_title: "Fairy-Tale Villains in PaperGames",
-    vl_history_here_p1: "The tales are in the public domain. The game takes only the figures and a few details from them – the chalk and the flour of the wolf, the gifts of the stepmother, the spinning of straw into gold, the curse and the spindle of the thirteenth wise woman – and gives every villain a plan, places and cards of its own. Names, pictures and rules of the game are PaperGames' own, not taken from films or other games."
+    vl_history_here_p1: "The tales are in the public domain. The game takes only the figures and a few details from them – the chalk and the flour of the wolf, the gifts of the stepmother, the spinning of straw into gold, the curse and the spindle of the thirteenth wise woman – and gives every villain a plan, places and cards of its own. Names, pictures and rules of the game are PaperGames' own, not taken from films or other games.",
+    villains_sum_goal: "Be the first villain to finish all the steps of your plan.",
+    villains_sum_step1: "You have two actions per turn.",
+    villains_sum_step2: "Collect: take two cards, from the market or the deck.",
+    villains_sum_step3: "Step: pay the price of a step with cards. A card with the sign of the place counts its number, fairy dust (✦) counts 2, any other card 1.",
+    villains_pic_pay: "A step at a star place costs 5, a hero of strength 3 stands there: 8. These four cards pay it, and the hero leaves.",
+    villains_sum_end: "When someone finishes the plan, the round is played to its end. If several finish, the most value left in the hand wins.",
 });
 I18n.markTextLoaded("en");

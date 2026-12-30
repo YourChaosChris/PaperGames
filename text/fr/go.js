@@ -38,6 +38,14 @@ Object.assign(STRINGS.fr, {
     go_history_spread_p2: "Cette tradition professionnelle explique pourquoi le vocabulaire du Go utilise encore souvent, partout dans le monde, des mots japonais - « go », « dan » et « sente » sont tous entrés dans l'usage international par le Japon, même si le jeu lui-même est d'origine chinoise.",
     go_history_modern_title: "Le Go rencontre l'intelligence artificielle",
     go_history_modern_p1: "Le Go a atteint l'Occident progressivement au cours du 20e siècle, mais pendant des décennies, les ordinateurs ont trouvé bien plus difficile d'y jouer correctement qu'aux échecs - son facteur de branchement énorme mettait en échec la recherche par force brute.",
-    go_history_modern_p2: "Cela a changé en mars 2016, quand AlphaGo, de Google DeepMind, a battu 4 à 1 Lee Sedol, champion du monde à 18 reprises, un résultat que beaucoup de chercheurs en IA n'attendaient que dix ans plus tard. Cela reste l'un des moments marquants de l'histoire de l'intelligence artificielle."
+    go_history_modern_p2: "Cela a changé en mars 2016, quand AlphaGo, de Google DeepMind, a battu 4 à 1 Lee Sedol, champion du monde à 18 reprises, un résultat que beaucoup de chercheurs en IA n'attendaient que dix ans plus tard. Cela reste l'un des moments marquants de l'histoire de l'intelligence artificielle.",
+  go_sum_goal: "Entoure plus de zone que ton adversaire.",
+  go_sum_step1: "Touche une intersection vide pour poser une pierre. Le noir commence. Les pierres ne bougent jamais.",
+  go_sum_step2: "Les points libres directement à côté d'une pierre ou d'un groupe connecté sont ses libertés.",
+  go_sum_step3: "Remplis la dernière liberté d'un groupe ennemi et il est retiré du plateau.",
+  go_pic_liberties: "Une pierre seule au centre a quatre libertés (petites cases).",
+  go_pic_capture: "Le noir remplit la dernière liberté : la pierre blanche est capturée.",
+  go_sum_end: "Quand les deux joueurs passent l'un après l'autre, les points sont comptés : tes pierres plus les points vides que tu entoures seul. Le blanc obtient 7,5 en plus.",
+  go_pic_end: "Sur ce tout petit plateau, le noir a 5 pierres et 5 points, le blanc pareil plus 7,5 : le blanc gagne."
 });
 I18n.markTextLoaded("fr");

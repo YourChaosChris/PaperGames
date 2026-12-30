@@ -21,6 +21,14 @@ Object.assign(STRINGS.nl, {
     nonogram_history_spread_p2: "De aantrekkingskracht van de puzzel reikte ver voorbij toegewijde videospellen: krantenpuzzelpagina's namen hem tijdens de puzzelrage van de jaren 2000 samen met Sudoku op, meestal onder de naam Griddlers of Hanjie, en hij blijft tot op vandaag een vast onderdeel van puzzelboeken en apps.",
     nonogram_history_modern_title: "Een Puzzel die (Meestal) Geen Giswerk Vereist",
     nonogram_history_modern_p1: "Een goed geconstrueerd nonogram is zo opgezet dat het puur door logische deductie op te lossen is, regel voor regel, zonder ooit te hoeven raden - precies de eigenschap waarop PaperGames' eigen puzzels worden gecontroleerd voordat ze worden opgenomen, met een constraint-propagation-oplosser die bevestigt dat de aanwijzingen van elk beeld precies één geldig rooster toelaten.",
-    nonogram_history_modern_p2: "Dat geldt echter niet voor elke mogelijke aanwijzingenset: net als bij Minesweeper is ook bewezen dat het algemene oplossen van nonogrammen NP-volledig is, wat betekent dat een voldoende grote of doelbewust vijandig geconstrueerde puzzel echt backtracking-achtig giswerk kan vereisen - goed ontworpen puzzels voor menselijke oplossers zijn er specifiek op gebouwd om dat te vermijden, wat op zichzelf een kleine kunstvorm is."
+    nonogram_history_modern_p2: "Dat geldt echter niet voor elke mogelijke aanwijzingenset: net als bij Minesweeper is ook bewezen dat het algemene oplossen van nonogrammen NP-volledig is, wat betekent dat een voldoende grote of doelbewust vijandig geconstrueerde puzzel echt backtracking-achtig giswerk kan vereisen - goed ontworpen puzzels voor menselijke oplossers zijn er specifiek op gebouwd om dat te vermijden, wat op zichzelf een kleine kunstvorm is.",
+  nonogram_sum_goal: "Maak de juiste vakken zwart zodat de verborgen afbeelding verschijnt.",
+  nonogram_sum_step1: "De cijfers naast een regel geven de zwarte blokken aan, in volgorde. Tussen twee blokken moet minstens één leeg vakje staan.",
+  nonogram_sum_step2: "Kies ‘Vullen’ en tik op een vakje waar je zeker van bent.",
+  nonogram_sum_step3: "Kies ‘X zetten’ voor vakken die leeg blijven. De kruisen zijn alleen aantekeningen.",
+  nonogram_pic_full: "3 1 in vijf vakken: er is maar één manier om het te plaatsen.",
+  nonogram_pic_overlap: "Een 4 in vijf vakken begint links of één stap meer rechts. De drie middelste vakken zijn in beide gevallen zwart.",
+  nonogram_sum_end: "Opgelost als precies de vakken van de afbeelding zwart zijn.",
+  nonogram_pic_solved: "Een voltooide afbeelding met zijn cijfers."
 });
 I18n.markTextLoaded("nl");

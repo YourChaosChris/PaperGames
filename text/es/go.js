@@ -38,6 +38,14 @@ Object.assign(STRINGS.es, {
     go_history_spread_p2: "Esta tradición profesional es la razón por la que la terminología del Go en todo el mundo todavía suele usar palabras japonesas: \"go\", \"dan\" y \"sente\" entraron todas en el inglés a través de Japón, aunque el juego en sí es de origen chino.",
     go_history_modern_title: "El Go se encuentra con la inteligencia artificial",
     go_history_modern_p1: "El Go llegó a Occidente gradualmente a lo largo del siglo XX, pero durante décadas a los ordenadores les resultó mucho más difícil jugarlo bien que al ajedrez: su enorme factor de ramificación derrotaba a la búsqueda por fuerza bruta.",
-    go_history_modern_p2: "Eso cambió en marzo de 2016, cuando AlphaGo, de Google DeepMind, derrotó 4-1 al campeón mundial durante 18 años Lee Sedol, un resultado que muchos investigadores de IA esperaban que tardara otra década en llegar. Sigue siendo uno de los momentos decisivos en la historia de la inteligencia artificial."
+    go_history_modern_p2: "Eso cambió en marzo de 2016, cuando AlphaGo, de Google DeepMind, derrotó 4-1 al campeón mundial durante 18 años Lee Sedol, un resultado que muchos investigadores de IA esperaban que tardara otra década en llegar. Sigue siendo uno de los momentos decisivos en la historia de la inteligencia artificial.",
+  go_sum_goal: "Rodea más del tablero que tu oponente.",
+  go_sum_step1: "Toca un cruce vacío para colocar una piedra. El negro empieza. Las piedras no se mueven nunca.",
+  go_sum_step2: "Los puntos libres directamente al lado de una piedra o grupo conectado son sus libertades.",
+  go_sum_step3: "Rellena la última libertad de un grupo enemigo y se retira del tablero.",
+  go_pic_liberties: "Una piedra sola en abierto tiene cuatro libertades (pequeñas casillas).",
+  go_pic_capture: "El negro rellena la última libertad: la piedra blanca es capturada.",
+  go_sum_end: "Cuando ambos jugadores pasan uno tras otro, se cuentan los puntos: tus piedras más los puntos vacíos que solo tú rodeas. El blanco recibe 7,5 extra.",
+  go_pic_end: "En este tablero diminuto el negro tiene 5 piedras y 5 puntos, el blanco lo mismo más 7,5: el blanco gana."
 });
 I18n.markTextLoaded("es");

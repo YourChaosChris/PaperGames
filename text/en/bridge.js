@@ -39,6 +39,12 @@ Object.assign(STRINGS.en, {
     br_history_contract_title: "Auction and contract",
     br_history_contract_p1: "In the 1890s bridge became popular in Britain and the USA; in 1894 Lord Brougham brought it to London's Portland Club. In auction bridge (1904) the players bid for the contract. In 1925 Harold Stirling Vanderbilt and others changed the scoring so that only tricks bid and made counted towards game and slam: contract bridge. Within a few years \"bridge\" meant contract bridge.",
     br_history_modern_title: "Today",
-    br_history_modern_p1: "The World Bridge Federation was founded in 1958. Chicago, the short form with four deals, is named after the Standard Club of Chicago, where it began; Goren's encyclopedia of games of 1961 describes it. PaperGames plays contract bridge with Chicago or rubber scoring."
+    br_history_modern_p1: "The World Bridge Federation was founded in 1958. Chicago, the short form with four deals, is named after the Standard Club of Chicago, where it began; Goren's encyclopedia of games of 1961 describes it. PaperGames plays contract bridge with Chicago or rubber scoring.",
+    bridge_sum_goal: "You and your partner want to win as many tricks as you promised in the bidding.",
+    bridge_sum_step1: "Bidding: a bid like 2 hearts means six plus two tricks with hearts as trumps. Three passes end it.",
+    bridge_sum_step2: "Each player plays one card. Follow the suit led if you can.",
+    bridge_sum_step3: "The highest trump wins the trick, otherwise the highest card of the suit led.",
+    bridge_pic_trick: "Hearts are trumps and spades were led. The player without spades plays the 2 of hearts and wins.",
+    bridge_sum_end: "After 13 tricks the contract is made or not and points are given. Four deals make a rubber here.",
 });
 I18n.markTextLoaded("en");

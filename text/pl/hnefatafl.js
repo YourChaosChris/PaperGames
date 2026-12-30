@@ -22,6 +22,15 @@ Object.assign(STRINGS.pl, {
     hnefatafl_history_design_p1: "W przeciwieństwie do szachów, obie strony w Tafl w ogóle się nie odzwierciedlają: niewielka siła obronna chroni króla w centrum, mocno przewyższona liczebnie przez większą otaczającą armię - i każda strona dąży do zupełnie innego celu, ucieczki kontra schwytania, zamiast wspólnego celu \"wyeliminuj wrogiego króla\".",
     hnefatafl_history_design_p2: "Ta asymetria jest też powodem, dla którego istnieje tak wiele wariantów: rozmiary plansz od 7x7 do 19x19 i różne zasady bicia króla poświadczono w różnych regionach i stuleciach, ponieważ - w przeciwieństwie do szachów - żaden pojedynczy podręcznik zasad nie przetrwał, by ją ustandaryzować, zanim gra wyszła z powszechnego użycia po tym, jak szachy rozprzestrzeniły się po całej Europie.",
     hnefatafl_history_version_title: "Ta wersja",
-    hnefatafl_history_version_p1: "PaperGames rozgrywa mniejszy wariant Brandub (7x7, historycznie kojarzony z Irlandią), z jasno zdefiniowanym, wewnętrznie spójnym zestawem zasad ruchu i bicia - ponieważ zachowane źródła historyczne naprawdę różnią się w niektórych subtelniejszych szczegółach, zamiast wybierać jedną konkretną średniowieczną rekonstrukcję i trzymać się jej co do litery."
+    hnefatafl_history_version_p1: "PaperGames rozgrywa mniejszy wariant Brandub (7x7, historycznie kojarzony z Irlandią), z jasno zdefiniowanym, wewnętrznie spójnym zestawem zasad ruchu i bicia - ponieważ zachowane źródła historyczne naprawdę różnią się w niektórych subtelniejszych szczegółach, zamiast wybierać jedną konkretną średniowieczną rekonstrukcję i trzymać się jej co do litery.",
+  hnefatafl_sum_goal: "Dwie nierówne strony. Biała chce doprowadzić swojego króla (koronę) do rogu. Czarna chce otoczyć króla.",
+  hnefatafl_sum_step1: "Dotknij jedną ze swoich pionków.",
+  hnefatafl_sum_step2: "Dotknij wolnego pola w prostej linii, w poziomie lub w pionie, tak daleko, jak chcesz. Nie możesz przeskakiwać nad figurami, a tylko król może używać środkowego pola i rogów.",
+  hnefatafl_sum_step3: "Jeśli wroga figura znajdzie się między twoją przesuniętą figurą a inną twoją, zostaje zdjęta z planszy.",
+  hnefatafl_pic_capture: "Czarny przesuwa obok białej figury. Zostaje złapany między dwoma czarnymi i zostaje zdjęty.",
+  hnefatafl_pic_safe: "Poruszanie się pomiędzy dwoma wrogami jest bezpieczne. Tylko figura, która właśnie się ruszyła, łapie.",
+  hnefatafl_sum_end: "Biała wygrywa, gdy król dotrze do rogu. Czarna wygrywa, gdy król ma wrogów po wszystkich czterech stronach; krawędź planszy liczy się jako jeden z nich.",
+  hnefatafl_pic_escape: "Król dociera do rogu: Biała wygrywa.",
+  hnefatafl_pic_surround: "Na krawędzi planszy trzy czarne figury wystarczą: Czarna wygrywa."
 });
 I18n.markTextLoaded("pl");

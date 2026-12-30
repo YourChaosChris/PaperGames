@@ -39,6 +39,12 @@ Object.assign(STRINGS.pl, {
     br_history_contract_title: "Licytacja i kontrakt",
     br_history_contract_p1: "W latach 90. XIX wieku brydż stał się popularny w Wielkiej Brytanii i USA; w 1894 roku lord Brougham wprowadził go do londyńskiego Portland Club. W brydżu licytacyjnym (1904) gracze licytowali kontrakt. W 1925 roku Harold Stirling Vanderbilt i inni zmienili zapis tak, by do partii i szlema liczyły się tylko zalicytowane i wzięte lewy: brydż kontraktowy. W ciągu kilku lat „brydż” oznaczał brydż kontraktowy.",
     br_history_modern_title: "Dziś",
-    br_history_modern_p1: "Światową Federację Brydżową założono w 1958 roku. Chicago, krótka forma z czterema rozdaniami, nosi nazwę od Standard Club of Chicago, gdzie powstało; opisuje je encyklopedia gier Gorena z 1961 roku. PaperGames gra w brydża kontraktowego z zapisem Chicago lub robrowym."
+    br_history_modern_p1: "Światową Federację Brydżową założono w 1958 roku. Chicago, krótka forma z czterema rozdaniami, nosi nazwę od Standard Club of Chicago, gdzie powstało; opisuje je encyklopedia gier Gorena z 1961 roku. PaperGames gra w brydża kontraktowego z zapisem Chicago lub robrowym.",
+  bridge_sum_goal: "Ty i twój partner chcecie wygrać tyle lew, ile obiecaliście w licytacji.",
+  bridge_sum_step1: "Licytacja: oferta 2 kier – to sześć plus dwie lewy, przy czym kier jest atu. Trzy pasy kończą licytację.",
+  bridge_sum_step2: "Każdy gracz zagrywa jedną kartę. Dokładać do koloru, jeśli możesz.",
+  bridge_sum_step3: "Lewę bierze najstarsze atu, a bez atu najstarsza karta w kolorze wyjścia.",
+  bridge_pic_trick: "Kier jest atu, a pik został zagrany. Gracz bez pik zagrywa 2 kier i wygrywa.",
+  bridge_sum_end: "Po 13 lewach wiadomo, czy kontrakt jest wygrany, i przyznaje się punkty. Cztery rozdania tworzą tu robra."
 });
 I18n.markTextLoaded("pl");

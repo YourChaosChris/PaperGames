@@ -35,6 +35,13 @@ Object.assign(STRINGS.nl, {
     sf_history_name_title: "De naam",
     sf_history_name_p1: "Waar de naam vandaan komt, is onbekend. De verklaring met krijtstrepen die een schapenkop vormen is niet bewezen, en de afleiding van een vat (\"Schaff\") geldt bij kenners als weerlegd.",
     sf_history_modern_title: "Schafkopf nu",
-    sf_history_modern_p1: "Gezamenlijke regels werden in 1989 vastgelegd door de Beierse Schafkopf-vereniging; in 2007 publiceerde de Schafkopfschule een herziene versie. PaperGames speelt het lange Schafkopf met 32 kaarten, Sauspiel, Wenz en Solo, rekent alleen in punten en laat andere varianten zoals de Ramsch weg."
+    sf_history_modern_p1: "Gezamenlijke regels werden in 1989 vastgelegd door de Beierse Schafkopf-vereniging; in 2007 publiceerde de Schafkopfschule een herziene versie. PaperGames speelt het lange Schafkopf met 32 kaarten, Sauspiel, Wenz en Solo, rekent alleen in punten en laat andere varianten zoals de Ramsch weg.",
+  schafkopf_sum_goal: "De spelende kant heeft minimaal 61 van de 120 kaartpunten nodig.",
+  schafkopf_sum_step1: "Om beurten passen spelers of kondigen een spel aan.",
+  schafkopf_sum_step2: "Sauspiel: je roept een aas („Sau“). Wie die heeft, is je partner, eerst geheim.",
+  schafkopf_sum_step3: "Kleur bekennen. Alle Ober, alle Unter en de harten zijn troef.",
+  schafkopf_pic_trumps: "De troeven van het Sauspiel, sterkste eerst: Ober, dan Unter, dan harten.",
+  schafkopf_pic_call: "Je hebt groene kaarten maar niet de groene aas: je mag die roepen.",
+  schafkopf_sum_end: "Na acht slagen worden de kaartpunten geteld: aas 11, tien 10, heer 4, Ober 3, Unter 2."
 });
 I18n.markTextLoaded("nl");

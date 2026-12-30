@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_futoshiki_desc">Fill the grid so every row and column holds each number once - and every sign between two cells points to the smaller number. 4x4 to 6x6, freshly generated with a unique solution.</p>
       <p data-i18n="futoshiki_rules_intro">A quick reference for how PaperGames plays Futoshiki, the Japanese inequality puzzle.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="futoshiki_sum_goal">Fill the grid so that every number appears once in each row and each column, and every sign holds.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="futoshiki_sum_step1">Tap a square, then a number below the grid.</li>
+          <li data-i18n="futoshiki_sum_step2">The tip of a triangle points to the smaller number.</li>
+          <li data-i18n="futoshiki_sum_step3">Start where signs meet: a square that must be smaller than a neighbour cannot hold the highest number.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="futoshiki-chain"></div>
+          <figcaption data-i18n="futoshiki_pic_chain">Four squares, each smaller than the next: only 1, 2, 3, 4 fits.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="futoshiki_sum_end">Solved when every square is filled, no number repeats in a row or column and every sign holds.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="futoshiki-solved"></div>
+          <figcaption data-i18n="futoshiki_pic_solved">A solved puzzle. Check any triangle: the tip is at the smaller number.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="futoshiki_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt data-i18n="futoshiki_term_grid">The grid</dt>
@@ -130,5 +152,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/futoshiki.js"></script>
 </body>
 </html>

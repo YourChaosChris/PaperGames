@@ -32,6 +32,15 @@ Object.assign(STRINGS.nl, {
     tablut_history_family_p1: "Mede dankzij die documentatie is Tablut het bekendste en historisch belangrijkste lid van de Tafl-familie - degene die het vaakst als uitgangspunt wordt gebruikt bij het reconstrueren van de regels van zijn talrijke verwanten, van de kleine 7x7 Brandub tot de enorme 19x19 Alea Evangelii.",
     tablut_history_brandub_link: "PaperGames heeft ook de kleinere Brandub-variant op een 7x7-bord, mocht je de twee bordformaten willen vergelijken.",
     tablut_history_version_title: "Deze Versie",
-    tablut_history_version_p1: "PaperGames speelt Tablut op het standaard 9x9-bord met 8 aanvallers, 8 verdedigers en een koning, met een duidelijk gedefinieerde moderne regel voor het slaan van de koning (zie de regelpagina) - want, zoals Linnaeus' eigen aantekeningen laten zien, laat zelfs de best gedocumenteerde Tafl-bron sommige details open voor interpretatie."
+    tablut_history_version_p1: "PaperGames speelt Tablut op het standaard 9x9-bord met 8 aanvallers, 8 verdedigers en een koning, met een duidelijk gedefinieerde moderne regel voor het slaan van de koning (zie de regelpagina) - want, zoals Linnaeus' eigen aantekeningen laten zien, laat zelfs de best gedocumenteerde Tafl-bron sommige details open voor interpretatie.",
+  tablut_sum_goal: "Twee ongelijke kanten. Wit wil zijn koning (kroon) naar een hoek brengen. Zwart wil de koning omsluiten.",
+  tablut_sum_step1: "Tik op een van je stukken.",
+  tablut_sum_step2: "Tik op een leeg vakje in een rechte lijn, horizontaal of verticaal, zo ver je wilt. Je mag niet over stukken springen.",
+  tablut_sum_step3: "Als een vijandelijk stuk nu tussen jouw verplaatste stuk en een ander van jouw stukken zit, wordt het van het bord gehaald.",
+  tablut_pic_capture: "Zwart zet naast het witte stuk. Het zit tussen twee zwarte stukken en wordt weggehaald.",
+  tablut_pic_safe: "Tussen twee vijanden bewegen is veilig. Alleen het stuk dat net verplaatst is, vangt.",
+  tablut_sum_end: "Wit wint als de koning een hoek bereikt. Zwart wint als de koning aan alle vier kanten vijanden heeft. Een kant die niet kan bewegen verliest.",
+  tablut_pic_escape: "De koning bereikt de hoek: Wit wint.",
+  tablut_pic_surround: "Het vierde zwarte stuk sluit aan: Zwart wint."
 });
 I18n.markTextLoaded("nl");

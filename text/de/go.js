@@ -38,6 +38,14 @@ Object.assign(STRINGS.de, {
     go_history_spread_p2: "Dieser professionellen Tradition ist es zu verdanken, dass die Go-Fachsprache weltweit oft japanische Begriffe verwendet – „Go“, „Dan“ und „Sente“ gelangten alle über Japan in andere Sprachen, obwohl das Spiel selbst chinesischen Ursprungs ist.",
     go_history_modern_title: "Go trifft auf Künstliche Intelligenz",
     go_history_modern_p1: "Go erreichte den Westen im Laufe des 20. Jahrhunderts nur allmählich, doch Computern fiel es jahrzehntelang deutlich schwerer als Schach, gut zu spielen – der riesige Verzweigungsgrad besiegte reine Brute-Force-Suche.",
-    go_history_modern_p2: "Das änderte sich im März 2016, als Google DeepMinds AlphaGo den 18-fachen Weltmeister Lee Sedol mit 4:1 besiegte – ein Ergebnis, das viele KI-Forscher erst ein Jahrzehnt später erwartet hatten. Es bleibt einer der Meilensteine in der Geschichte der Künstlichen Intelligenz."
+    go_history_modern_p2: "Das änderte sich im März 2016, als Google DeepMinds AlphaGo den 18-fachen Weltmeister Lee Sedol mit 4:1 besiegte – ein Ergebnis, das viele KI-Forscher erst ein Jahrzehnt später erwartet hatten. Es bleibt einer der Meilensteine in der Geschichte der Künstlichen Intelligenz.",
+    go_sum_goal: "Umzingle mehr vom Brett als dein Gegner.",
+    go_sum_step1: "Tippe auf einen freien Kreuzungspunkt, um einen Stein zu setzen. Schwarz beginnt. Steine werden nie verschoben.",
+    go_sum_step2: "Die freien Punkte direkt neben einem Stein oder einer verbundenen Gruppe sind ihre Freiheiten.",
+    go_sum_step3: "Besetzt du die letzte Freiheit einer gegnerischen Gruppe, kommt sie vom Brett.",
+    go_pic_liberties: "Ein einzelner Stein im freien Feld hat vier Freiheiten (kleine Quadrate).",
+    go_pic_capture: "Schwarz besetzt die letzte Freiheit: Der weiße Stein ist geschlagen.",
+    go_sum_end: "Passen beide Spieler nacheinander, wird gezählt: deine Steine und die freien Punkte, die nur du umschließt. Weiß bekommt 7,5 Punkte dazu.",
+    go_pic_end: "Auf diesem kleinen Brett hat Schwarz 5 Steine und 5 Punkte, Weiß ebenso und dazu 7,5: Weiß gewinnt.",
 });
 I18n.markTextLoaded("de");

@@ -39,6 +39,12 @@ Object.assign(STRINGS.it, {
     br_history_contract_title: "Licita e contratto",
     br_history_contract_p1: "Negli anni 1890 il bridge divenne popolare in Gran Bretagna e negli Stati Uniti; nel 1894 Lord Brougham lo portò al Portland Club di Londra. Nel bridge all'asta (1904) i giocatori licitavano per il contratto. Nel 1925 Harold Stirling Vanderbilt e altri cambiarono il punteggio in modo che solo le prese dichiarate e fatte contassero per manche e slam: il bridge contratto. In pochi anni «bridge» significò bridge contratto.",
     br_history_modern_title: "Oggi",
-    br_history_modern_p1: "La World Bridge Federation fu fondata nel 1958. Il Chicago, la forma breve in quattro smazzate, prende il nome dallo Standard Club di Chicago, dove nacque; l'enciclopedia dei giochi di Goren del 1961 lo descrive. PaperGames gioca il bridge contratto con punteggio Chicago o rubber."
+    br_history_modern_p1: "La World Bridge Federation fu fondata nel 1958. Il Chicago, la forma breve in quattro smazzate, prende il nome dallo Standard Club di Chicago, dove nacque; l'enciclopedia dei giochi di Goren del 1961 lo descrive. PaperGames gioca il bridge contratto con punteggio Chicago o rubber.",
+  bridge_sum_goal: "Tu e il tuo compagno volete vincere tante prese quante promesse nel contratto.",
+  bridge_sum_step1: "Licitazione: «2 cuori» significa sei più due prese con cuori come atout. Tre «passo» la chiudono.",
+  bridge_sum_step2: "Ogni giocatore gioca una carta. Rispondi al seme d'uscita se puoi.",
+  bridge_sum_step3: "Vince la presa l'atout più alto, altrimenti la carta più alta del seme d'uscita.",
+  bridge_pic_trick: "Cuori è atout e si esce a picche. Chi non ha picche gioca il 2 di cuori e vince.",
+  bridge_sum_end: "Dopo 13 prese il contratto è mantenuto o no e si segnano i punti. Qui quattro mani fanno un rubber."
 });
 I18n.markTextLoaded("it");

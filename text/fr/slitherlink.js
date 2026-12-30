@@ -32,6 +32,13 @@ Object.assign(STRINGS.fr, {
     slitherlink_history_design_p2: "Cette indépendance vis-à-vis de la langue est précisément ce qui lui a permis, comme les autres puzzles logiques de Nikoli, de bien voyager : une grille de Slitherlink publiée dans un magazine japonais n'a besoin d'aucune traduction pour être résolue ailleurs dans le monde.",
     slitherlink_history_modern_title: "Rejoindre la grande famille des puzzles",
     slitherlink_history_modern_p1: "Le Slitherlink se serait répandu à l'international, selon la plupart des récits, grâce à la même vague d'intérêt pour le catalogue de Nikoli qui a porté le Sudoku dans les journaux du monde entier au milieu des années 2000, apparaissant sous divers noms - Fences et Loop the Loop se sont tous deux imposés en anglais - dans des livres de puzzles, des magazines, puis partout dans des applications mobiles et des sites web.",
-    slitherlink_history_modern_p2: "C'est aujourd'hui un membre bien établi de la même famille dont cette collection compte déjà plusieurs représentants : des puzzles de pure déduction qui ne demandent aucune langue commune ni aucun calcul pour être appréciés, générés ici fraîchement avec une garantie vérifiée par ordinateur que chaque grille a exactement une solution valide, tout comme les puzzles Sudoku, Sommes croisées et Nonogram de cette collection."
+    slitherlink_history_modern_p2: "C'est aujourd'hui un membre bien établi de la même famille dont cette collection compte déjà plusieurs représentants : des puzzles de pure déduction qui ne demandent aucune langue commune ni aucun calcul pour être appréciés, générés ici fraîchement avec une garantie vérifiée par ordinateur que chaque grille a exactement une solution valide, tout comme les puzzles Sudoku, Sommes croisées et Nonogram de cette collection.",
+  slitherlink_sum_goal: "Dessine un seul boucle fermée le long des points. Un chiffre indique combien de côtés de sa case appartiennent à la boucle.",
+  slitherlink_sum_step1: "Touche entre deux points pour tracer une ligne.",
+  slitherlink_sum_step2: "Touche à nouveau pour barrer ce côté : ici il n'y a sûrement pas de ligne.",
+  slitherlink_sum_step3: "La boucle ne se bifurque jamais et ne se croise jamais. Une case sans chiffre peut avoir n'importe quel nombre de lignes.",
+  slitherlink_pic_step: "À côté d'un 0 : aucun de ses côtés n'est utilisé. Donc le 3 doit utiliser ses trois autres côtés.",
+  slitherlink_sum_end: "Résolu quand les lignes forment une seule boucle fermée et que tous les chiffres correspondent.",
+  slitherlink_pic_loop: "Une petite boucle finie : les cases ont exactement 3, 2 et 3 lignes."
 });
 I18n.markTextLoaded("fr");

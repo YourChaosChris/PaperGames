@@ -39,6 +39,13 @@ Object.assign(STRINGS.de, {
     cn_history_spread_title: "In die USA",
     cn_history_spread_p1: "Josefina Artayeta de Viel brachte das Spiel 1949 nach New York. In den 1950er-Jahren wurde Canasta in den USA zur Mode; in den 1960er-Jahren ließ das Interesse nach, doch es gibt noch Clubs und Ligen. Aus den USA kam es nach Großbritannien und aufs europäische Festland.",
     cn_history_name_title: "Der Name",
-    cn_history_name_p1: "„Canasta“ ist das spanische Wort für Korb. Der Name kommt wahrscheinlich von dem Tablett oder Korb, in dem der Stapel in der Tischmitte lag. Santos und Serrato sicherten sich nie Rechte an dem Spiel und verdienten daher nichts an seinem späteren Erfolg."
+    cn_history_name_p1: "„Canasta“ ist das spanische Wort für Korb. Der Name kommt wahrscheinlich von dem Tablett oder Korb, in dem der Stapel in der Tischmitte lag. Santos und Serrato sicherten sich nie Rechte an dem Spiel und verdienten daher nichts an seinem späteren Erfolg.",
+    canasta_sum_goal: "Lege Sätze gleicher Karten aus und erreiche zuerst 5000 Punkte (kurzes Spiel: 2000).",
+    canasta_sum_step1: "Ziehe zwei Karten oder nimm den ganzen Ablagestapel.",
+    canasta_sum_step2: "Lege Sätze aus mindestens drei gleichen Karten aus. Zweien und Joker (★) dürfen ersetzen.",
+    canasta_sum_step3: "Wirf eine Karte ab.",
+    canasta_pic_melds: "Ein Satz braucht mindestens zwei echte Karten seines Ranges.",
+    canasta_sum_end: "Ein Spiel endet, wenn jemand keine Karte mehr hat und mindestens zwei Canastas besitzt. Ein Canasta ist ein Satz aus sieben oder mehr Karten.",
+    canasta_pic_canasta: "Sieben Karten mit Zwei und Joker: ein gemischter Canasta, 300 Zusatzpunkte.",
 });
 I18n.markTextLoaded("de");

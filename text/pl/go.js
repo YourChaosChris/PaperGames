@@ -38,6 +38,14 @@ Object.assign(STRINGS.pl, {
     go_history_spread_p2: "To właśnie ta profesjonalna tradycja sprawia, że terminologia Go na całym świecie wciąż często korzysta z japońskich słów - \"go\", \"dan\" i \"sente\" trafiły do angielskiego za pośrednictwem Japonii, mimo że sama gra ma chińskie pochodzenie.",
     go_history_modern_title: "Go spotyka sztuczną inteligencję",
     go_history_modern_p1: "Go docierało na Zachód stopniowo przez cały XX wiek, ale przez dziesięciolecia komputerom było znacznie trudniej grać w nie dobrze niż w szachy - ogromny współczynnik rozgałęzień pokonywał proste przeszukiwanie siłowe.",
-    go_history_modern_p2: "Zmieniło się to w marcu 2016 roku, gdy AlphaGo od Google DeepMind pokonało 18-krotnego mistrza świata Lee Sedola 4:1 - wynik, którego wielu badaczy AI spodziewało się dopiero za dekadę. Pozostaje to jednym z przełomowych momentów w historii sztucznej inteligencji."
+    go_history_modern_p2: "Zmieniło się to w marcu 2016 roku, gdy AlphaGo od Google DeepMind pokonało 18-krotnego mistrza świata Lee Sedola 4:1 - wynik, którego wielu badaczy AI spodziewało się dopiero za dekadę. Pozostaje to jednym z przełomowych momentów w historii sztucznej inteligencji.",
+  go_sum_goal: "Otaczaj większą część planszy niż przeciwnik.",
+  go_sum_step1: "Dotknij pustego przecięcia, aby położyć kamień. Czarny zaczyna. Kamienie nigdy się nie poruszają.",
+  go_sum_step2: "Wolne punkty bezpośrednio przy kamieniu lub połączonej grupie to jego swobody.",
+  go_sum_step3: "Zajmij ostatnią swobodę grupy przeciwnika i zostaje ona zdjęta z planszy.",
+  go_pic_liberties: "Pojedynczy kamień w otwartym terenie ma cztery swobody (małe pola).",
+  go_pic_capture: "Czarny zajmuje ostatnią swobodę: biały kamień zostaje usunięty.",
+  go_sum_end: "Kiedy obaj gracze kolejno pasują, liczy się punkty: twoje kamienie plus puste pola, które otoczyłeś sam. Biały dostaje dodatkowo 7,5.",
+  go_pic_end: "Na tej małej planszy Czarny ma 5 kamieni i 5 punktów, Biały tyle samo plus 7,5: Biały wygrywa."
 });
 I18n.markTextLoaded("pl");

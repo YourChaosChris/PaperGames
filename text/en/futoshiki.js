@@ -30,6 +30,13 @@ Object.assign(STRINGS.en, {
     futoshiki_history_spread_p1: "Like many number puzzles of its kind, it became known in Japan first. In the wake of the Sudoku boom of the mid-2000s, newspapers and puzzle magazines elsewhere began to print it as well.",
     futoshiki_history_modern_title: "On PaperGames",
     futoshiki_history_modern_p1: "Every puzzle here is generated on your device and checked to have exactly one solution that can be reached without guessing. The signs are drawn as small triangles rather than typed characters, so they stay large and clear on an e-ink screen.",
-    futoshiki_history_modern_p1_store: "Every puzzle here is generated on your device and checked to have exactly one solution that can be reached without guessing. The signs are drawn as small triangles rather than typed characters, so they stay large and clear."
+    futoshiki_history_modern_p1_store: "Every puzzle here is generated on your device and checked to have exactly one solution that can be reached without guessing. The signs are drawn as small triangles rather than typed characters, so they stay large and clear.",
+    futoshiki_sum_goal: "Fill the grid so that every number appears once in each row and each column, and every sign holds.",
+    futoshiki_sum_step1: "Tap a square, then a number below the grid.",
+    futoshiki_sum_step2: "The tip of a triangle points to the smaller number.",
+    futoshiki_sum_step3: "Start where signs meet: a square that must be smaller than a neighbour cannot hold the highest number.",
+    futoshiki_pic_chain: "Four squares, each smaller than the next: only 1, 2, 3, 4 fits.",
+    futoshiki_sum_end: "Solved when every square is filled, no number repeats in a row or column and every sign holds.",
+    futoshiki_pic_solved: "A solved puzzle. Check any triangle: the tip is at the smaller number.",
 });
 I18n.markTextLoaded("en");

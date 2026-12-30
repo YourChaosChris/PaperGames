@@ -31,6 +31,14 @@ Object.assign(STRINGS.it, {
     skyscrapers_history_spread_p2: "Questo contesto competitivo ha contribuito a fissare le regole e la presentazione del rompicapo nella forma standard giocata oggi, anche senza un unico inventore riconosciuto - un po' come diversi generi di rompicapi ricorrenti devono la loro forma definitiva meno a un singolo creatore che all'uso ripetuto in riviste enigmistiche e raccolte di rompicapi per campionati.",
     skyscrapers_history_modern_title: "Quadrati latini, visti dall'esterno",
     skyscrapers_history_modern_p1: "Ciò che rende Skyscrapers concettualmente distintivo è il modo in cui sovrappone un'idea spaziale e visiva - guardare lungo una fila di edifici e contare quanti sono abbastanza alti da essere visti - a una logica già familiare dalle righe e colonne del Sudoku. Proprio questa combinazione è anche ciò che dà al rompicapo il suo nome e la sua presentazione tematica, a differenza della semplice griglia di cifre che presentano un Sudoku o un puro rompicapo a quadrato latino.",
-    skyscrapers_history_modern_p2: "È anche esattamente la proprietà su cui si basa, al contrario, il generatore di PaperGames: poiché un indizio ai bordi è in realtà solo un fatto calcolato a partire da una griglia completata, ogni schema qui viene prodotto costruendo prima una griglia completa e valida, calcolandone poi ogni indizio possibile, e mantenendo infine solo tanti di quegli indizi quanti bastano a fissare la griglia su un'unica soluzione - lo stesso approccio genera-e-poi-riduci usato dai generatori di Sudoku e Somme incrociate di questa raccolta, adattato a un vincolo diverso."
+    skyscrapers_history_modern_p2: "È anche esattamente la proprietà su cui si basa, al contrario, il generatore di PaperGames: poiché un indizio ai bordi è in realtà solo un fatto calcolato a partire da una griglia completata, ogni schema qui viene prodotto costruendo prima una griglia completa e valida, calcolandone poi ogni indizio possibile, e mantenendo infine solo tanti di quegli indizi quanti bastano a fissare la griglia su un'unica soluzione - lo stesso approccio genera-e-poi-riduci usato dai generatori di Sudoku e Somme incrociate di questa raccolta, adattato a un vincolo diverso.",
+  skyscrapers_sum_goal: "Riempi ogni casella con un numero. Ogni numero è un edificio con quel numero di piani. Ogni riga e colonna ha ogni altezza esattamente una volta.",
+  skyscrapers_sum_step1: "Tocca una casella.",
+  skyscrapers_sum_step2: "Tocca un numero sotto la scacchiera.",
+  skyscrapers_sum_step3: "Controlla i numeri sul bordo: dicono quanti edifici vedi da lì. Un edificio più alto nasconde quelli più bassi dietro.",
+  skyscrapers_pic_view: "Visto da sinistra vedi solo due edifici: il 3 e il 4. Il 1 e il 2 sono nascosti.",
+  skyscrapers_pic_step: "Due inizi sicuri: accanto a un 1 sta l'edificio più alto. Accanto a un 4 gli edifici salgono 1, 2, 3, 4.",
+  skyscrapers_sum_end: "Il puzzle è risolto quando ogni casella è piena, nessuna altezza si ripete in una riga o colonna, e tutti i numeri del bordo corrispondono.",
+  skyscrapers_pic_solved: "Un puzzle risolto."
 });
 I18n.markTextLoaded("it");

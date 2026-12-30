@@ -30,6 +30,13 @@ Object.assign(STRINGS.nl, {
     futoshiki_history_spread_p1: "Zoals veel getallenpuzzels van deze soort werd hij eerst in Japan bekend. In het kielzog van de Sudoku-hype halverwege de jaren 2000 begonnen kranten en puzzelbladen elders hem ook af te drukken.",
     futoshiki_history_modern_title: "Op PaperGames",
     futoshiki_history_modern_p1: "Elke puzzel hier wordt op je apparaat gemaakt en gecontroleerd op precies één oplossing die zonder gokken te bereiken is. De tekens worden als kleine driehoekjes getekend in plaats van als getypte tekens, zodat ze op een e-ink-scherm groot en duidelijk blijven.",
-    futoshiki_history_modern_p1_store: "Elke puzzel hier wordt op je apparaat gemaakt en gecontroleerd op precies één oplossing die zonder gokken te bereiken is.."
+    futoshiki_history_modern_p1_store: "Elke puzzel hier wordt op je apparaat gemaakt en gecontroleerd op precies één oplossing die zonder gokken te bereiken is..",
+  futoshiki_sum_goal: "Vul het raster zo dat elk cijfer één keer in elke rij en kolom staat en elk teken klopt.",
+  futoshiki_sum_step1: "Tik op een vakje, dan op een cijfer onder het raster.",
+  futoshiki_sum_step2: "De punt van een driehoek wijst naar het kleinere cijfer.",
+  futoshiki_sum_step3: "Begin waar tekens samenkomen: een vakje dat kleiner moet zijn dan een buur, kan niet het hoogste cijfer hebben.",
+  futoshiki_pic_chain: "Vier vakken, elk kleiner dan het volgende: alleen 1,2,3,4 passen.",
+  futoshiki_sum_end: "Opgelost als elk vakje gevuld is, geen cijfer twee keer in een rij of kolom staat en elk teken klopt.",
+  futoshiki_pic_solved: "Een opgeloste puzzel. Kijk naar een driehoek: de punt staat bij het kleinere cijfer."
 });
 I18n.markTextLoaded("nl");

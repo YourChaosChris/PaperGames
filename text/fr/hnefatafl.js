@@ -22,6 +22,15 @@ Object.assign(STRINGS.fr, {
     hnefatafl_history_design_p1: "Contrairement aux échecs, les deux camps du Tafl ne se reflètent pas du tout l'un l'autre : une petite force défensive protège un roi au centre, largement en infériorité numérique face à une armée plus nombreuse qui l'encercle - et chaque camp poursuit un objectif complètement différent, s'échapper contre capturer, plutôt que le but commun d'« éliminer le roi ennemi ».",
     hnefatafl_history_design_p2: "Cette asymétrie explique aussi pourquoi il existe tant de variantes : des tailles de plateau allant de 7x7 à 19x19 et des règles de capture du roi différentes sont attestées selon les régions et les siècles, puisque - contrairement aux échecs - aucun règlement unique n'a survécu pour le standardiser avant que le jeu ne tombe en désuétude après que les échecs se sont répandus à travers l'Europe.",
     hnefatafl_history_version_title: "Cette version",
-    hnefatafl_history_version_p1: "PaperGames joue la variante Brandub, plus petite (7x7, historiquement associée à l'Irlande), avec un règlement clairement défini et cohérent pour le déplacement et la capture - car les sources historiques survivantes sont réellement en désaccord sur certains cas limites, plutôt que de suivre à la lettre une reconstitution médiévale précise."
+    hnefatafl_history_version_p1: "PaperGames joue la variante Brandub, plus petite (7x7, historiquement associée à l'Irlande), avec un règlement clairement défini et cohérent pour le déplacement et la capture - car les sources historiques survivantes sont réellement en désaccord sur certains cas limites, plutôt que de suivre à la lettre une reconstitution médiévale précise.",
+  hnefatafl_sum_goal: "Deux camps inégaux. Le blanc veut amener son roi (couronne) dans un coin. Le noir veut encercler le roi.",
+  hnefatafl_sum_step1: "Touche l'une de tes pièces.",
+  hnefatafl_sum_step2: "Touche une case libre en ligne droite, horizontalement ou verticalement, aussi loin que tu veux. Tu ne peux pas sauter par-dessus les pièces, et seul le roi peut utiliser la case centrale et les coins.",
+  hnefatafl_sum_step3: "Si une pièce ennemie se retrouve maintenant entre ta pièce déplacée et une autre de tes pièces, elle est retirée du plateau.",
+  hnefatafl_pic_capture: "Le noir se déplace à côté de la pièce blanche. Elle est prise entre deux pièces noires et capturée.",
+  hnefatafl_pic_safe: "Se déplacer soi-même entre deux ennemis est sûr. Seule la pièce qui vient de se déplacer capture.",
+  hnefatafl_sum_end: "Le blanc gagne quand le roi atteint un coin. Le noir gagne quand le roi a des ennemis sur ses quatre côtés ; le bord du plateau compte comme l'un d'eux.",
+  hnefatafl_pic_escape: "Le roi atteint le coin : le blanc gagne.",
+  hnefatafl_pic_surround: "Au bord du plateau trois pièces noires suffisent : le noir gagne."
 });
 I18n.markTextLoaded("fr");

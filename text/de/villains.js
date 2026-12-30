@@ -32,6 +32,12 @@ Object.assign(STRINGS.de, {
     vl_history_grimm_title: "Die Grimm-Märchen",
     vl_history_grimm_p1: "Jacob und Wilhelm Grimm veröffentlichten 1812 den ersten und 1815 den zweiten Band ihrer Kinder- und Hausmärchen und überarbeiteten die Sammlung über Jahrzehnte. Alle Schurken dieses Spiels stammen daraus: die Hexe aus Hänsel und Gretel, der Wolf aus Der Wolf und die sieben jungen Geißlein und Rotkäppchen, Rumpelstilzchen, die Stiefmutter aus Schneewittchen, der Zauberer im Turm nach der alten Erzzauberin aus Jorinde und Joringel und die dreizehnte weise Frau aus Dornröschen.",
     vl_history_here_title: "Märchen-Schurken bei PaperGames",
-    vl_history_here_p1: "Die Märchen sind gemeinfrei. Das Spiel übernimmt daraus nur die Figuren und einige Einzelheiten – Kreide und Mehl des Wolfs, die Geschenke der Stiefmutter, das Spinnen von Stroh zu Gold, Fluch und Spindel der dreizehnten weisen Frau – und gibt jedem Schurken einen eigenen Plan, eigene Orte und Karten. Namen, Bilder und Spielregeln stammen von PaperGames und nicht aus Filmen oder anderen Spielen."
+    vl_history_here_p1: "Die Märchen sind gemeinfrei. Das Spiel übernimmt daraus nur die Figuren und einige Einzelheiten – Kreide und Mehl des Wolfs, die Geschenke der Stiefmutter, das Spinnen von Stroh zu Gold, Fluch und Spindel der dreizehnten weisen Frau – und gibt jedem Schurken einen eigenen Plan, eigene Orte und Karten. Namen, Bilder und Spielregeln stammen von PaperGames und nicht aus Filmen oder anderen Spielen.",
+    villains_sum_goal: "Erledige als erste Schurkin oder erster Schurke alle Schritte deines Plans.",
+    villains_sum_step1: "Du hast in jedem Zug zwei Aktionen.",
+    villains_sum_step2: "Sammeln: Nimm zwei Karten, aus der Auslage oder vom Stapel.",
+    villains_sum_step3: "Schritt: Bezahle den Preis mit Karten. Eine Karte mit dem Zeichen des Ortes zählt ihre Zahl, Feenstaub (✦) zählt 2, jede andere 1.",
+    villains_pic_pay: "Ein Schritt an einem Stern-Ort kostet 5, dort steht ein Held der Stärke 3: 8. Diese vier Karten bezahlen ihn, und der Held geht.",
+    villains_sum_end: "Ist jemand mit dem Plan fertig, wird die Runde zu Ende gespielt. Sind mehrere fertig, gewinnt der größte Wert auf der Hand.",
 });
 I18n.markTextLoaded("de");

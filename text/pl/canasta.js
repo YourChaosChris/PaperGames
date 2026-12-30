@@ -39,6 +39,13 @@ Object.assign(STRINGS.pl, {
     cn_history_spread_title: "Do Stanów Zjednoczonych",
     cn_history_spread_p1: "Josefina Artayeta de Viel przywiozła grę do Nowego Jorku w 1949 roku. W latach 50. canasta stała się w USA modą; w latach 60. zainteresowanie spadło, ale wciąż istnieją kluby i ligi. Ze Stanów Zjednoczonych trafiła do Wielkiej Brytanii i Europy kontynentalnej.",
     cn_history_name_title: "Nazwa",
-    cn_history_name_p1: "„Canasta” to po hiszpańsku kosz. Nazwa pochodzi prawdopodobnie od tacy lub kosza, w którym leżała talia na środku stołu. Santos i Serrato nigdy nie zastrzegli sobie żadnych praw do gry, więc nic nie zarobili na jej późniejszym sukcesie."
+    cn_history_name_p1: "„Canasta” to po hiszpańsku kosz. Nazwa pochodzi prawdopodobnie od tacy lub kosza, w którym leżała talia na środku stołu. Santos i Serrato nigdy nie zastrzegli sobie żadnych praw do gry, więc nic nie zarobili na jej późniejszym sukcesie.",
+  canasta_sum_goal: "Połóż zestawy równych kart i zdobądź jako pierwszy 5000 punktów (krótka gra: 2000).",
+  canasta_sum_step1: "Dobierz dwie karty lub weź cały stos kart odrzuconych.",
+  canasta_sum_step2: "Połóż zestawy co najmniej trzech równych kart. Dwójki i jokery (★) mogą być użyte.",
+  canasta_sum_step3: "Odrzuć jedną kartę.",
+  canasta_pic_melds: "Zestaw potrzebuje co najmniej dwóch prawdziwych kart tej samej wartości.",
+  canasta_sum_end: "Ręka kończy się, gdy ktoś nie ma kart i ma co najmniej dwie kanasty. Kanasta to zestaw co najmniej siedmiu kart.",
+  canasta_pic_canasta: "Siedem kart z dwójką i jokerem: mieszana kanasta, 300 punktów bonusowych."
 });
 I18n.markTextLoaded("pl");

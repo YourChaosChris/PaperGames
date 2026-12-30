@@ -68,7 +68,8 @@ const Howto = (function () {
     if (!name) b += '<path d="M7 7L27 39M27 7L7 39" stroke="' + INK + '" stroke-width="1.5"/>';
     else {
       const red = suit === "♥" || suit === "♦";
-      b += '<text x="5" y="15" font-family="sans-serif" font-size="12" font-weight="700" fill="' + INK + '">' + rank + "</text>" +
+      const letter = /^[AJQK]$/.test(rank) ? ' data-rank="' + rank + '"' : "";
+      b += '<text x="5" y="15" font-family="sans-serif" font-size="12" font-weight="700" fill="' + INK + '"' + letter + ">" + rank + "</text>" +
         '<text x="17" y="36" text-anchor="middle" font-size="19" fill="' + (red ? "#fff" : INK) + '"' + (red ? ' stroke="' + INK + '" stroke-width="1.2"' : "") + ">" + suit + "\uFE0E</text>";
     }
     return '<svg class="howto-svg" viewBox="0 0 34 46" width="34" height="46" aria-hidden="true" focusable="false">' + b + "</svg>";
@@ -128,6 +129,11 @@ const Howto = (function () {
     function fill() {
       panel.querySelector(".howto-title").textContent = text(keys.title);
       panel.querySelector(".howto-body").innerHTML = listHtml(opts.steps);
+      // The letters of the game's own cards (German B D K), where the page has them.
+      if (typeof CardFaces !== "undefined") panel.querySelectorAll("text[data-rank]").forEach(function (el) {
+        const rank = { A: 1, J: 11, Q: 12, K: 13 }[el.getAttribute("data-rank")];
+        el.textContent = CardFaces.label({ rank: rank, suit: "S" }).slice(0, -1);
+      });
     }
     function render() {
       show(!panel.classList.contains("hidden"));

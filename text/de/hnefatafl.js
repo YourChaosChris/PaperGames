@@ -22,6 +22,15 @@ Object.assign(STRINGS.de, {
     hnefatafl_history_design_p1: "Anders als beim Schach spiegeln sich die beiden Seiten im Tafl überhaupt nicht: Eine kleine Verteidigertruppe schützt einen König in der Mitte, deutlich in der Unterzahl gegenüber einer größeren umgebenden Armee – und jede Seite verfolgt ein völlig anderes Ziel, Flucht gegen Gefangennahme, statt des gemeinsamen Ziels \"den gegnerischen König ausschalten\".",
     hnefatafl_history_design_p2: "Diese Asymmetrie ist auch der Grund, warum es so viele Varianten gibt: Brettgrößen von 7x7 bis 19x19 und unterschiedliche Regeln zum Gefangennehmen des Königs sind aus verschiedenen Regionen und Jahrhunderten belegt, da – anders als beim Schach – kein einziges Regelbuch überlebte, um es zu vereinheitlichen, bevor das Spiel außer Gebrauch geriet, nachdem sich das Schach in ganz Europa verbreitet hatte.",
     hnefatafl_history_version_title: "Diese Version",
-    hnefatafl_history_version_p1: "PaperGames spielt die kleinere Brandub-Variante (7x7, historisch mit Irland verbunden) mit einem klar definierten, in sich stimmigen Regelwerk für Ziehen und Schlagen – da sich überlieferte historische Quellen bei manchen Detailfragen tatsächlich widersprechen, statt sich auf eine bestimmte mittelalterliche Rekonstruktion bis ins letzte Detail festzulegen."
+    hnefatafl_history_version_p1: "PaperGames spielt die kleinere Brandub-Variante (7x7, historisch mit Irland verbunden) mit einem klar definierten, in sich stimmigen Regelwerk für Ziehen und Schlagen – da sich überlieferte historische Quellen bei manchen Detailfragen tatsächlich widersprechen, statt sich auf eine bestimmte mittelalterliche Rekonstruktion bis ins letzte Detail festzulegen.",
+    hnefatafl_sum_goal: "Zwei ungleiche Seiten. Weiß will den König (Krone) auf ein Eckfeld bringen. Schwarz will den König umstellen.",
+    hnefatafl_sum_step1: "Tippe eine eigene Figur an.",
+    hnefatafl_sum_step2: "Tippe ein freies Feld in gerader Linie an, waagrecht oder senkrecht, beliebig weit. Über Figuren springen darfst du nicht, und auf das Mittelfeld und die Ecken darf nur der König.",
+    hnefatafl_sum_step3: "Steht jetzt eine gegnerische Figur zwischen deiner gezogenen und einer zweiten eigenen, ist sie geschlagen und kommt vom Brett.",
+    hnefatafl_pic_capture: "Schwarz zieht neben die weiße Figur. Sie steht zwischen zwei schwarzen und ist geschlagen.",
+    hnefatafl_pic_safe: "Selbst zwischen zwei Gegner zu ziehen ist ungefährlich. Schlagen kann nur die gerade gezogene Figur.",
+    hnefatafl_sum_end: "Weiß gewinnt, wenn der König ein Eckfeld erreicht. Schwarz gewinnt, wenn der König an allen vier Seiten eingeschlossen ist; der Brettrand zählt als eine davon.",
+    hnefatafl_pic_escape: "Der König erreicht das Eckfeld: Weiß gewinnt.",
+    hnefatafl_pic_surround: "Am Brettrand genügen drei schwarze Figuren: Schwarz gewinnt.",
 });
 I18n.markTextLoaded("de");

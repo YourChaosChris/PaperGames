@@ -35,6 +35,13 @@ Object.assign(STRINGS.de, {
     sf_history_name_title: "Der Name",
     sf_history_name_p1: "Woher der Name kommt, ist ungeklärt. Die Erklärung mit Kreidestrichen, die einen Schafskopf ergeben, ist nicht belegt, und die Herleitung von einem Fass („Schaff“) gilt in Fachkreisen als widerlegt.",
     sf_history_modern_title: "Schafkopf heute",
-    sf_history_modern_p1: "Einheitliche Regeln legte 1989 der Bayerische Schafkopf-Verein fest; 2007 veröffentlichte die Schafkopfschule eine überarbeitete Fassung. PaperGames spielt den langen Schafkopf mit 32 Karten, Sauspiel, Wenz und Solo, rechnet nur in Punkten und lässt weitere Spielarten wie den Ramsch weg."
+    sf_history_modern_p1: "Einheitliche Regeln legte 1989 der Bayerische Schafkopf-Verein fest; 2007 veröffentlichte die Schafkopfschule eine überarbeitete Fassung. PaperGames spielt den langen Schafkopf mit 32 Karten, Sauspiel, Wenz und Solo, rechnet nur in Punkten und lässt weitere Spielarten wie den Ramsch weg.",
+    schafkopf_sum_goal: "Die Spielerpartei braucht mindestens 61 der 120 Augen.",
+    schafkopf_sum_step1: "Reihum sagt jeder „weiter“ oder ein Spiel an.",
+    schafkopf_sum_step2: "Sauspiel: Du rufst eine Sau. Wer sie hat, ist dein Partner, zunächst geheim.",
+    schafkopf_sum_step3: "Bediene die angespielte Farbe. Alle Ober, alle Unter und die Herzen sind Trumpf.",
+    schafkopf_pic_trumps: "Die Trümpfe im Sauspiel, der stärkste zuerst: Ober, dann Unter, dann Herz.",
+    schafkopf_pic_call: "Du hast Gras-Karten, aber nicht die Gras-Sau: Du darfst sie rufen.",
+    schafkopf_sum_end: "Nach acht Stichen werden die Augen gezählt: Sau 11, Zehn 10, König 4, Ober 3, Unter 2.",
 });
 I18n.markTextLoaded("de");

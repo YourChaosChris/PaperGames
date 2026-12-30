@@ -32,6 +32,15 @@ Object.assign(STRINGS.fr, {
     tablut_history_family_p1: "En partie grâce à cette documentation, le Tablut est le membre le plus connu et historiquement le plus important de la famille Tafl - celui le plus souvent utilisé comme référence pour reconstituer les règles de ses nombreux cousins, du petit Brandub 7x7 jusqu'à l'immense Alea Evangelii 19x19.",
     tablut_history_brandub_link: "PaperGames propose aussi la variante Brandub, plus petite, sur un plateau 7x7, si vous voulez comparer les deux tailles de plateau.",
     tablut_history_version_title: "Cette version",
-    tablut_history_version_p1: "PaperGames joue au Tablut sur le plateau standard 9x9 avec 8 attaquants, 8 défenseurs et un roi, avec une règle moderne de capture du roi clairement définie (voir la page des règles) - car, comme le montrent les propres notes de Linné, même la source la mieux documentée sur le Tafl laisse certains détails ouverts à l'interprétation."
+    tablut_history_version_p1: "PaperGames joue au Tablut sur le plateau standard 9x9 avec 8 attaquants, 8 défenseurs et un roi, avec une règle moderne de capture du roi clairement définie (voir la page des règles) - car, comme le montrent les propres notes de Linné, même la source la mieux documentée sur le Tafl laisse certains détails ouverts à l'interprétation.",
+  tablut_sum_goal: "Deux camps inégaux. Le blanc veut amener son roi (couronne) dans un coin. Le noir veut encercler le roi.",
+  tablut_sum_step1: "Touche l'une de tes pièces.",
+  tablut_sum_step2: "Touche une case libre en ligne droite, horizontalement ou verticalement, aussi loin que tu veux. Tu ne peux pas sauter par-dessus les pièces.",
+  tablut_sum_step3: "Si une pièce ennemie se retrouve maintenant entre ta pièce déplacée et une autre de tes pièces, elle est retirée du plateau.",
+  tablut_pic_capture: "Le noir se déplace à côté de la pièce blanche. Elle est prise entre deux pièces noires et capturée.",
+  tablut_pic_safe: "Se déplacer soi-même entre deux ennemis est sûr. Seule la pièce qui vient de se déplacer capture.",
+  tablut_sum_end: "Le blanc gagne quand le roi atteint un coin. Le noir gagne quand le roi a des ennemis sur ses quatre côtés. Un camp qui ne peut plus se déplacer perd.",
+  tablut_pic_escape: "Le roi atteint le coin : le blanc gagne.",
+  tablut_pic_surround: "La quatrième pièce noire referme l'encerclement : le noir gagne."
 });
 I18n.markTextLoaded("fr");

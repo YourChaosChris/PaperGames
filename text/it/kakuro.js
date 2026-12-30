@@ -31,6 +31,12 @@ Object.assign(STRINGS.it, {
     kakuro_history_spread_p2: "Durante gli anni '80, il gioco Somme incrociate divenne uno dei rompicapi più popolari di Nikoli in Giappone, conquistando un seguito ben prima del boom del Sudoku che in seguito avrebbe portato il nome di Nikoli nel resto del mondo.",
     kakuro_history_modern_title: "Un rompicapo riscoperto",
     kakuro_history_modern_p1: "La notorietà internazionale del gioco Somme incrociate tornò a crescere a metà degli anni 2000, sulla scia del boom mondiale del Sudoku sui giornali, quando i redattori di enigmistica in cerca di un successore si rivolsero agli altri rompicapi numerici di Nikoli - facendo scoprire il gioco Somme incrociate a molti appassionati occidentali per la prima volta con il suo nome giapponese, anche se il rompicapo stesso era stato inventato decenni prima in Nordamerica.",
-    kakuro_history_modern_p2: "Questa storia in due tempi si riflette in come il rompicapo viene risolto ancora oggi: una griglia di Somme incrociate non richiede mai di indovinare, solo la stessa eliminazione serie per serie usata dai risolutori dell'originale Cross Sums di Dell - espressa semplicemente cifra per cifra, un indizio alla volta, lo stesso principio che il generatore di questa raccolta usa al contrario per costruire uno schema nuovo a partire da una griglia riempita a caso."
+    kakuro_history_modern_p2: "Questa storia in due tempi si riflette in come il rompicapo viene risolto ancora oggi: una griglia di Somme incrociate non richiede mai di indovinare, solo la stessa eliminazione serie per serie usata dai risolutori dell'originale Cross Sums di Dell - espressa semplicemente cifra per cifra, un indizio alla volta, lo stesso principio che il generatore di questa raccolta usa al contrario per costruire uno schema nuovo a partire da una griglia riempita a caso.",
+  kakuro_sum_goal: "Riempi ogni casella bianca con una cifra da 1 a 9, in modo che ogni riga di caselle sommi al suo numero.",
+  kakuro_sum_step1: "Il numero in alto a destra di una casella nera è la somma delle caselle a destra di essa.",
+  kakuro_sum_step2: "Il numero in basso a sinistra è la somma delle caselle sotto di essa.",
+  kakuro_sum_step3: "Tocca una casella bianca, poi una cifra. Una cifra appare solo una volta in ogni riga.",
+  kakuro_pic_step: "4 in due caselle è 1+3, e 3 è 1+2. Solo il 1 va bene in entrambe, quindi va nell'angolo condiviso.",
+  kakuro_sum_end: "Risolto quando ogni casella è piena e tutte le somme corrispondono."
 });
 I18n.markTextLoaded("it");

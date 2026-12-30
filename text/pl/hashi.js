@@ -18,10 +18,6 @@ Object.assign(STRINGS.pl, {
     hashi_rules_input: "Dotknij linii między dwiema wyspami (lub dotknij najpierw jednej, potem drugiej wyspy), aby dodać most: pierwsze dotknięcie rysuje pojedynczy most, drugie zamienia go w most podwójny, a trzecie usuwa go z powrotem. Wyspa, która ma już dokładnie wymaganą liczbę, jest wyróżniona; wyspa z za dużą liczbą mostów jest oznaczana tak samo jak przekroczona suma w zadaniu „Krzyżówka sumowa” - to sygnał do cofnięcia, a nie ślepy zaułek.",
     hashi_term_difficulty: "Poziom trudności",
     hashi_rules_difficulty: "Łamigłówki Łatwe, Średnie i Trudne używają coraz większych plansz z większą liczbą wysp (odpowiednio około 11, 20 i 30), co oznacza więcej nakładających się na siebie numerów naraz, ale wciąż te same zasady.",
-    hashi_rules_example_title: "Rozwiązany przykład",
-    hashi_term_example: "Trzy wyspy w kształcie L",
-    hashi_rules_example_p1: "Załóżmy, że wyspa A (w lewym górnym rogu) ma numer 2, wyspa B leży bezpośrednio na prawo od A i ma numer 1, a wyspa C leży bezpośrednio pod A i ma numer 3, bez niczego innego w pobliżu. A ma tylko dwa możliwe połączenia: do B (w prawo) i do C (w dół) - więc jeśli A potrzebuje 2 końców mostów tylko z dwóch dostępnych kierunków, oba połączenia muszą istnieć, czyli co najmniej jeden pojedynczy most do B i jeden do C.",
-    hashi_rules_example_p2: "B potrzebuje tylko 1 i ma już ten jeden most od A, więc B jest gotowa - drugi most do B nie jest dozwolony, bo dałby jej 2. C potrzebuje 3, ale otrzymała dotąd tylko 1 od A; ponieważ A-C to jedyne możliwe połączenie dla C (zakładając, że żadna inna wyspa nie leży z nią w jednej linii), to jedno połączenie musi stać się mostem podwójnym, by dać C brakujące 2 - dwa równoległe mosty między A i C. Dokładnie taka sama dedukcja „tylko jeden układ pasuje do numerów” rozwiązuje każdą większą planszę.",
     hashi_rules_end_title: "Kończenie łamigłówki",
     hashi_term_win: "Rozwiązane",
     hashi_rules_win: "Łamigłówka jest rozwiązana, gdy liczba mostów każdej wyspy dokładnie odpowiada jej numerowi ORAZ każdą wyspę można osiągnąć z każdej innej po narysowanych mostach - oba warunki naraz, nie tylko jeden z nich.",
@@ -34,6 +30,12 @@ Object.assign(STRINGS.pl, {
     hashi_history_theory_p2: "Hashi zapożycza ten sam podstawowy obraz - wyspy i łączące je mosty - ale zamienia go w łamigłówkę konstrukcyjną, a nie dowód dotyczący ustalonego układu: zamiast pytać, czy dany układ można przejść za jednym razem, każe graczowi zbudować sieć od zera, spełniającą ponumerowany wymóg każdej wyspy, a przy tym łączącą całą mapę. Pokrewieństwo jest pojęciowe i wizualne, nie jest to wspólny problem matematyczny, ale zdecydowanie należy do tej samej rodziny teorii grafów.",
     hashi_history_spread_title: "Eksport Nikoli obok Sudoku i zadania „Krzyżówka sumowa”",
     hashi_history_spread_p1: "Podobnie jak wcześniej zadanie „Krzyżówka sumowa”, Hashiwokakero znalazło międzynarodową publiczność w latach po światowym, gazetowym boomie na Sudoku, gdy redaktorzy łamigłówek i gracze szukali czegoś jeszcze równie wciągającego jak inne eksporty Nikoli - proste zasady, bez potrzeby liczenia czy słownictwa, i rozwiązania osiągane przez czystą dedukcję, a nie zgadywanie.",
-    hashi_history_spread_p2: "Od tego czasu na stałe zadomowiło się jako jeden ze stabilniejszych międzynarodowych faworytów Nikoli obok Sudoku, zadania „Krzyżówka sumowa” i Slitherlinka, szczególnie lubiany przez graczy ceniących logikę liczenia i łączności - dokładnie tę samą dyscyplinę generowania i weryfikacji, jaką generator tej kolekcji stosuje, by zagwarantować, że każda świeżo zbudowana łamigłówka Hashi ma dokładnie jedno poprawne rozwiązanie, zanim trafi do gracza."
+    hashi_history_spread_p2: "Od tego czasu na stałe zadomowiło się jako jeden ze stabilniejszych międzynarodowych faworytów Nikoli obok Sudoku, zadania „Krzyżówka sumowa” i Slitherlinka, szczególnie lubiany przez graczy ceniących logikę liczenia i łączności - dokładnie tę samą dyscyplinę generowania i weryfikacji, jaką generator tej kolekcji stosuje, by zagwarantować, że każda świeżo zbudowana łamigłówka Hashi ma dokładnie jedno poprawne rozwiązanie, zanim trafi do gracza.",
+  hashi_sum_goal: "Połącz wszystkie wyspy mostami, tak by każda wyspa miała dokładnie tyle mostów, ile wskazuje jej liczba.",
+  hashi_sum_step1: "Dotknij przerwy między dwiema wyspami w tym samym wierszu lub kolumnie: pojawia się most.",
+  hashi_sum_step2: "Dotknij ponownie, aby dodać podwójny most, a trzeci raz, aby go usunąć.",
+  hashi_sum_step3: "Mosty nigdy się nie przecinają, nie biegną po przekątnej i nie przechodzą przez wyspę.",
+  hashi_pic_solve: "Wyspa 1 przyjmuje tylko jeden most, więc wyspa w lewym górnym rogu (3) potrzebuje dwóch mostów w dół. Teraz wszystkie liczby pasują.",
+  hashi_sum_end: "Rozwiązane, gdy wszystkie liczby pasują i możesz przejść z każdej wyspy na każdą inną."
 });
 I18n.markTextLoaded("pl");

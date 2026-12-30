@@ -35,6 +35,13 @@ Object.assign(STRINGS.es, {
     sf_history_name_title: "El nombre",
     sf_history_name_p1: "No se sabe de dónde viene el nombre. La explicación de unos trazos de tiza que forman una cabeza de oveja no está probada, y la idea de un barril («Schaff») se considera refutada por los expertos.",
     sf_history_modern_title: "El Schafkopf hoy",
-    sf_history_modern_p1: "La asociación bávara de Schafkopf fijó reglas comunes en 1989; en 2007 la Schafkopfschule publicó una versión revisada. PaperGames juega el Schafkopf largo con 32 cartas, Sauspiel, Wenz y Solo, cuenta solo en puntos y deja fuera otras variantes como el Ramsch."
+    sf_history_modern_p1: "La asociación bávara de Schafkopf fijó reglas comunes en 1989; en 2007 la Schafkopfschule publicó una versión revisada. PaperGames juega el Schafkopf largo con 32 cartas, Sauspiel, Wenz y Solo, cuenta solo en puntos y deja fuera otras variantes como el Ramsch.",
+  schafkopf_sum_goal: "El bando que juega necesita al menos 61 de los 120 puntos de las cartas.",
+  schafkopf_sum_step1: "Por turnos cada jugador pasa o anuncia un juego.",
+  schafkopf_sum_step2: "Sauspiel: llamas un as. Quien lo tiene es tu compañero, al principio en secreto.",
+  schafkopf_sum_step3: "Sigue el palo de salida. Todos los Ober, todos los Unter y los corazones son triunfos.",
+  schafkopf_pic_trumps: "Los triunfos del Sauspiel, del más fuerte al más débil: Ober, luego Unter, luego corazones.",
+  schafkopf_pic_call: "Tienes cartas verdes pero no el as verde: puedes llamarlo.",
+  schafkopf_sum_end: "Tras ocho bazas se cuentan los puntos: as 11, diez 10, rey 4, Ober 3, Unter 2."
 });
 I18n.markTextLoaded("es");

@@ -22,6 +22,15 @@ Object.assign(STRINGS.nl, {
     hnefatafl_history_design_p1: "Anders dan bij schaken spiegelen de twee kanten in Tafl elkaar helemaal niet: een kleine verdedigingsmacht beschermt een koning in het midden, sterk in de minderheid tegenover een groter omringend leger - en elke kant jaagt op een compleet ander doel, ontsnappen tegenover gevangennemen, in plaats van het gedeelde doel \"schakel de vijandelijke koning uit\".",
     hnefatafl_history_design_p2: "Die asymmetrie is ook de reden waarom er zoveel varianten bestaan: bordformaten van 7x7 tot 19x19 en uiteenlopende regels voor het gevangennemen van de koning zijn overgeleverd uit verschillende regio's en eeuwen, aangezien - anders dan bij schaken - geen enkel regelboek overleefde om het te standaardiseren voordat het spel in onbruik raakte nadat schaken zich over heel Europa had verspreid.",
     hnefatafl_history_version_title: "Deze Versie",
-    hnefatafl_history_version_p1: "PaperGames speelt de kleinere Brandub-variant (7x7, historisch verbonden met Ierland) met een duidelijk gedefinieerd, in zichzelf consistent regelwerk voor bewegen en slaan - omdat overgeleverde historische bronnen het bij sommige detailkwesties echt oneens zijn, in plaats van tot in het kleinste detail één specifieke middeleeuwse reconstructie te volgen."
+    hnefatafl_history_version_p1: "PaperGames speelt de kleinere Brandub-variant (7x7, historisch verbonden met Ierland) met een duidelijk gedefinieerd, in zichzelf consistent regelwerk voor bewegen en slaan - omdat overgeleverde historische bronnen het bij sommige detailkwesties echt oneens zijn, in plaats van tot in het kleinste detail één specifieke middeleeuwse reconstructie te volgen.",
+  hnefatafl_sum_goal: "Twee ongelijke kanten. Wit wil zijn koning (kroon) naar een hoek brengen. Zwart wil de koning omsluiten.",
+  hnefatafl_sum_step1: "Tik op een van je stukken.",
+  hnefatafl_sum_step2: "Tik op een leeg vakje in een rechte lijn, horizontaal of verticaal, zo ver je wilt. Je mag niet over stukken springen, en alleen de koning mag het middenvak en de hoeken gebruiken.",
+  hnefatafl_sum_step3: "Als een vijandelijk stuk nu tussen jouw verplaatste stuk en een ander van jouw stukken zit, wordt het van het bord gehaald.",
+  hnefatafl_pic_capture: "Zwart zet naast het witte stuk. Het zit tussen twee zwarte stukken en wordt weggehaald.",
+  hnefatafl_pic_safe: "Tussen twee vijanden bewegen is veilig. Alleen het stuk dat net verplaatst is, vangt.",
+  hnefatafl_sum_end: "Wit wint als de koning een hoek bereikt. Zwart wint als de koning aan alle vier kanten vijanden heeft; de rand van het bord telt als één daarvan.",
+  hnefatafl_pic_escape: "De koning bereikt de hoek: Wit wint.",
+  hnefatafl_pic_surround: "Aan de rand van het bord zijn drie zwarte stukken genoeg: Zwart wint."
 });
 I18n.markTextLoaded("nl");

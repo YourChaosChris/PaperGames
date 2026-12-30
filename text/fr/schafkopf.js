@@ -35,6 +35,13 @@ Object.assign(STRINGS.fr, {
     sf_history_name_title: "Le nom",
     sf_history_name_p1: "L'origine du nom est inconnue. L'explication par des traits de craie formant une tête de mouton n'est pas prouvée, et l'idée d'un tonneau (« Schaff ») est considérée comme réfutée par les spécialistes.",
     sf_history_modern_title: "Le Schafkopf aujourd'hui",
-    sf_history_modern_p1: "Des règles communes ont été fixées en 1989 par l'association bavaroise de Schafkopf ; en 2007, la Schafkopfschule a publié une version révisée. PaperGames joue le long Schafkopf à 32 cartes, Sauspiel, Wenz et Solo, ne compte qu'en points et laisse de côté d'autres variantes comme le Ramsch."
+    sf_history_modern_p1: "Des règles communes ont été fixées en 1989 par l'association bavaroise de Schafkopf ; en 2007, la Schafkopfschule a publié une version révisée. PaperGames joue le long Schafkopf à 32 cartes, Sauspiel, Wenz et Solo, ne compte qu'en points et laisse de côté d'autres variantes comme le Ramsch.",
+  schafkopf_sum_goal: "Le camp qui joue a besoin d'au moins 61 sur 120 points de cartes.",
+  schafkopf_sum_step1: "À tour de rôle, chaque joueur passe ou annonce un jeu.",
+  schafkopf_sum_step2: "Sauspiel : tu appelles un as. Celui qui l'a est ton partenaire, en secret au début.",
+  schafkopf_sum_step3: "Fournis la couleur demandée. Tous les Ober, tous les Unter et les cœurs sont atouts.",
+  schafkopf_pic_trumps: "Les atouts du Sauspiel, le plus fort d'abord : Ober, puis Unter, puis cœurs.",
+  schafkopf_pic_call: "Tu as des cartes vertes mais pas l'as vert : tu peux l'appeler.",
+  schafkopf_sum_end: "Après huit levées, les points de cartes sont comptés : As 11, dix 10, roi 4, Ober 3, Unter 2."
 });
 I18n.markTextLoaded("fr");

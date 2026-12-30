@@ -32,6 +32,13 @@ Object.assign(STRINGS.pl, {
     slitherlink_history_design_p2: "Ta niezależność od języka jest właśnie tym, co pozwoliło mu, podobnie jak innym łamigłówkom logicznym Nikoli, dobrze podróżować: siatka Slitherlink opublikowana w japońskim magazynie nie potrzebuje żadnego tłumaczenia, by rozwiązać ją gdziekolwiek indziej na świecie.",
     slitherlink_history_modern_title: "Dołączenie do szerszej rodziny łamigłówek",
     slitherlink_history_modern_p1: "Według powszechnej opinii Slitherlink rozprzestrzenił się międzynarodowo dzięki tej samej fali zainteresowania katalogiem Nikoli, która w połowie lat 2000. przyniosła Sudoku do gazet na całym świecie, pojawiając się pod różnymi nazwami - zarówno Fences, jak i Loop the Loop przyjęły się w języku angielskim - w książkach z łamigłówkami, czasopismach, a w końcu wszędzie w aplikacjach mobilnych i na stronach internetowych.",
-    slitherlink_history_modern_p2: "Jest teraz dobrze ugruntowanym członkiem tej samej rodziny, z której ta kolekcja zawiera już kilka: łamigłówek czysto dedukcyjnych, które nie wymagają wspólnego języka ani arytmetyki, by się nimi cieszyć, generowanych tutaj na świeżo z gwarancją zweryfikowaną komputerowo, że każda plansza ma dokładnie jedno poprawne rozwiązanie, tak samo jak łamigłówki Sudoku, zadanie „Krzyżówka sumowa” i Nonogram w tej kolekcji."
+    slitherlink_history_modern_p2: "Jest teraz dobrze ugruntowanym członkiem tej samej rodziny, z której ta kolekcja zawiera już kilka: łamigłówek czysto dedukcyjnych, które nie wymagają wspólnego języka ani arytmetyki, by się nimi cieszyć, generowanych tutaj na świeżo z gwarancją zweryfikowaną komputerowo, że każda plansza ma dokładnie jedno poprawne rozwiązanie, tak samo jak łamigłówki Sudoku, zadanie „Krzyżówka sumowa” i Nonogram w tej kolekcji.",
+  slitherlink_sum_goal: "Narysuj jedną zamkniętą pętlę wzdłuż kropek. Liczba mówi, ile boków kwadratu należy do pętli.",
+  slitherlink_sum_step1: "Dotknij między dwiema kropkami, aby narysować linię.",
+  slitherlink_sum_step2: "Dotknij ponownie, aby wykreślić tę stronę: tutaj na pewno nie ma linii.",
+  slitherlink_sum_step3: "Pętla nigdy się nie rozwidla i nie przecina samej siebie. Kwadrat bez liczby może mieć dowolną liczbę linii.",
+  slitherlink_pic_step: "Obok 0: żaden z boków nie jest użyty. Więc 3 musi użyć pozostałych trzech boków.",
+  slitherlink_sum_end: "Rozwiązane, gdy linie tworzą jedną zamkniętą pętlę i wszystkie liczby pasują.",
+  slitherlink_pic_loop: "Mała ukończona pętla: kwadraty mają dokładnie 3, 2 i 3 linie."
 });
 I18n.markTextLoaded("pl");

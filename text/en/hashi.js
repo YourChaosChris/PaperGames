@@ -18,10 +18,6 @@ Object.assign(STRINGS.en, {
     hashi_rules_input: "Tap the line between two islands (or tap one island, then the other) to add a bridge: the first tap draws a single bridge, a second tap upgrades it to a double bridge, and a third tap removes it again. An island already showing its exact required count is highlighted; one with too many bridges is flagged the same way an over-full Cross Sums run is - a sign to undo, not a dead end.",
     hashi_term_difficulty: "Difficulty",
     hashi_rules_difficulty: "Easy, Medium and Hard puzzles use progressively larger grids with more islands (roughly 11, 20 and 30 of them), which means more overlapping numbers to juggle at once, but the same rules throughout.",
-    hashi_rules_example_title: "A worked example",
-    hashi_term_example: "Three islands in an L",
-    hashi_rules_example_p1: "Say island A (top-left) is numbered 2, island B sits directly to A's right and is numbered 1, and island C sits directly below A and is numbered 3, with nothing else nearby. A's only two possible connections are to B (right) and to C (down) - so if A needs 2 bridge-endpoints from only two available directions, both connections must exist, meaning at least a single bridge to B and a single bridge to C.",
-    hashi_rules_example_p2: "B only needs 1, and it's already got its one bridge from A, so B is done - no second bridge to B is allowed, since that would give it 2. C needs 3, but has only received 1 so far from A; since A-C is C's only possible connection (assuming no other island lines up with C), that single connection must become a double bridge to give C its remaining 2 - two parallel bridges running between A and C. The puzzle is solved by that same kind of \"only one arrangement fits the numbers\" deduction on every larger board.",
     hashi_rules_end_title: "Finishing a puzzle",
     hashi_term_win: "Solved",
     hashi_rules_win: "The puzzle is solved the moment every island's bridge count matches its number exactly AND every island can be reached from every other island over the bridges drawn - both conditions at once, not just one of them.",
@@ -34,6 +30,12 @@ Object.assign(STRINGS.en, {
     hashi_history_theory_p2: "Hashi borrows the same underlying picture - islands, and bridges connecting them - but turns it into a constructive puzzle rather than a proof about a fixed layout: instead of asking whether a given network can be walked in one pass, it asks the solver to build a network from scratch that satisfies every island's numbered requirement while joining the whole map together. The kinship is conceptual and visual, not a shared mathematical problem, but it's very much in the same graph-theory family.",
     hashi_history_spread_title: "A Nikoli Export Alongside Sudoku and Cross Sums",
     hashi_history_spread_p1: "Like Cross Sums before it, Hashiwokakero found an international audience in the years after Sudoku's worldwide newspaper boom, as puzzle editors and solvers went looking for more of what had made Nikoli's other exports so compelling - simple rules, no arithmetic or vocabulary required, and answers reached by pure deduction rather than guesswork.",
-    hashi_history_spread_p2: "It's since settled in as one of Nikoli's steadier international favorites alongside Sudoku, Cross Sums and Slitherlink, particularly popular with solvers who enjoy counting-and-connectivity logic - the same generate-and-verify discipline this collection's generator applies to guarantee every freshly built Hashi puzzle has one, and only one, valid solution before it's ever handed to a player."
+    hashi_history_spread_p2: "It's since settled in as one of Nikoli's steadier international favorites alongside Sudoku, Cross Sums and Slitherlink, particularly popular with solvers who enjoy counting-and-connectivity logic - the same generate-and-verify discipline this collection's generator applies to guarantee every freshly built Hashi puzzle has one, and only one, valid solution before it's ever handed to a player.",
+    hashi_sum_goal: "Join all the islands with bridges, so that each island has exactly as many bridges as its number says.",
+    hashi_sum_step1: "Tap the gap between two islands in the same row or column: a bridge appears.",
+    hashi_sum_step2: "Tap again for a double bridge, and a third time to remove it.",
+    hashi_sum_step3: "Bridges never cross, never run diagonally and never pass through an island.",
+    hashi_pic_solve: "Island 1 takes only one bridge, so the top left island (3) needs two bridges downwards. Now every number fits.",
+    hashi_sum_end: "Solved when every number fits and you can get from every island to every other one.",
 });
 I18n.markTextLoaded("en");

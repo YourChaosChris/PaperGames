@@ -32,6 +32,15 @@ Object.assign(STRINGS.it, {
     tablut_history_family_p1: "Anche grazie a questa documentazione, il Tablut è il membro più conosciuto e storicamente più importante della famiglia Tafl - quello più spesso usato come base quando si ricostruiscono le regole dei suoi numerosi parenti, dal piccolo Brandub 7x7 fino all'enorme Alea Evangelii 19x19.",
     tablut_history_brandub_link: "PaperGames offre anche la variante Brandub più piccola, su un tavoliere 7x7, se vuoi confrontare le due dimensioni di tavoliere.",
     tablut_history_version_title: "Questa versione",
-    tablut_history_version_p1: "PaperGames gioca a Tablut sul tavoliere standard 9x9 con 8 attaccanti, 8 difensori e un re, usando una regola moderna e chiaramente definita per la cattura del re (vedi la pagina delle regole) - poiché, come dimostrano gli stessi appunti di Linneo, anche la fonte Tafl meglio documentata lascia alcuni dettagli aperti all'interpretazione."
+    tablut_history_version_p1: "PaperGames gioca a Tablut sul tavoliere standard 9x9 con 8 attaccanti, 8 difensori e un re, usando una regola moderna e chiaramente definita per la cattura del re (vedi la pagina delle regole) - poiché, come dimostrano gli stessi appunti di Linneo, anche la fonte Tafl meglio documentata lascia alcuni dettagli aperti all'interpretazione.",
+  tablut_sum_goal: "Due lati disuguali. Il bianco vuole portare il suo re (corona) in un angolo. Il nero vuole circondare il re.",
+  tablut_sum_step1: "Tocca uno dei tuoi pezzi.",
+  tablut_sum_step2: "Tocca una casella libera in una linea retta, orizzontalmente o verticalmente, quanto vuoi. Non puoi saltare i pezzi.",
+  tablut_sum_step3: "Se un pezzo nemico è ora intrappolato tra il tuo pezzo mosso e un altro tuo, viene rimosso dalla scacchiera.",
+  tablut_pic_capture: "Il nero si muove accanto al pezzo bianco. È intrappolato tra due pezzi neri e viene catturato.",
+  tablut_pic_safe: "Muoverti tra due nemici è sicuro. Solo il pezzo che si è appena mosso cattura.",
+  tablut_sum_end: "Il bianco vince quando il re raggiunge un angolo. Il nero vince quando il re ha nemici su tutti e quattro i lati. Un lato che non può muoversi perde.",
+  tablut_pic_escape: "Il re raggiunge l'angolo: il bianco vince.",
+  tablut_pic_surround: "Il quarto pezzo nero chiude: il nero vince."
 });
 I18n.markTextLoaded("it");

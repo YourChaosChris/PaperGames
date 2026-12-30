@@ -22,6 +22,15 @@ Object.assign(STRINGS.es, {
     hnefatafl_history_design_p1: "A diferencia del ajedrez, los dos bandos del Tafl no se reflejan entre sí en absoluto: una pequeña fuerza defensora protege a un rey en el centro, ampliamente superada en número por un ejército más grande que la rodea, y cada bando persigue un objetivo completamente distinto, escapar frente a capturar, en lugar del objetivo compartido de \"eliminar al rey enemigo\".",
     hnefatafl_history_design_p2: "Esa asimetría es también la razón por la que existen tantas variantes: se han documentado tamaños de tablero desde 7x7 hasta 19x19 y distintas reglas de captura para el rey en diferentes regiones y épocas, ya que —a diferencia del ajedrez— ningún libro de reglas único sobrevivió para estandarizarlo antes de que el juego cayera en desuso tras la expansión del ajedrez por Europa.",
     hnefatafl_history_version_title: "Esta versión",
-    hnefatafl_history_version_p1: "PaperGames juega la variante Brandub, más pequeña (7x7, históricamente asociada a Irlanda), con un conjunto de reglas claramente definido y coherente para el movimiento y la captura, ya que las fuentes históricas que han sobrevivido realmente discrepan en algunos de los casos límite más sutiles, en lugar de decantarse por seguir al pie de la letra una reconstrucción medieval concreta."
+    hnefatafl_history_version_p1: "PaperGames juega la variante Brandub, más pequeña (7x7, históricamente asociada a Irlanda), con un conjunto de reglas claramente definido y coherente para el movimiento y la captura, ya que las fuentes históricas que han sobrevivido realmente discrepan en algunos de los casos límite más sutiles, en lugar de decantarse por seguir al pie de la letra una reconstrucción medieval concreta.",
+  hnefatafl_sum_goal: "Dos bandos desiguales. El blanco quiere llevar a su rey (corona) a una esquina. El negro quiere rodear al rey.",
+  hnefatafl_sum_step1: "Toca una de tus fichas.",
+  hnefatafl_sum_step2: "Toca una casilla libre en línea recta, horizontal o vertical, tan lejos como quieras. No puedes saltar piezas, y solo el rey puede usar la casilla central y las esquinas.",
+  hnefatafl_sum_step3: "Si una ficha enemiga queda ahora atrapada entre tu pieza movida y otra tuya, se retira del tablero.",
+  hnefatafl_pic_capture: "El negro se mueve junto a la pieza blanca. Está atrapada entre dos piezas negras y es capturada.",
+  hnefatafl_pic_safe: "Moverse entre dos enemigos es seguro. Solo la pieza que acaba de mover captura.",
+  hnefatafl_sum_end: "El blanco gana cuando el rey llega a una esquina. El negro gana cuando el rey tiene enemigos en los cuatro lados; el borde del tablero cuenta como uno de ellos.",
+  hnefatafl_pic_escape: "El rey llega a la esquina: el blanco gana.",
+  hnefatafl_pic_surround: "En el borde del tablero tres piezas negras son suficientes: el negro gana."
 });
 I18n.markTextLoaded("es");

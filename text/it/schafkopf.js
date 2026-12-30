@@ -35,6 +35,13 @@ Object.assign(STRINGS.it, {
     sf_history_name_title: "Il nome",
     sf_history_name_p1: "Non si sa da dove venga il nome. La spiegazione dei segni di gesso che formano una testa di pecora non è provata, e l'idea di una botte («Schaff») è considerata confutata dagli esperti.",
     sf_history_modern_title: "Lo Schafkopf oggi",
-    sf_history_modern_p1: "Regole comuni furono fissate nel 1989 dall'associazione bavarese di Schafkopf; nel 2007 la Schafkopfschule ne pubblicò una versione rivista. PaperGames gioca lo Schafkopf lungo con 32 carte, Sauspiel, Wenz e Solo, conta solo in punti e tralascia altre varianti come il Ramsch."
+    sf_history_modern_p1: "Regole comuni furono fissate nel 1989 dall'associazione bavarese di Schafkopf; nel 2007 la Schafkopfschule ne pubblicò una versione rivista. PaperGames gioca lo Schafkopf lungo con 32 carte, Sauspiel, Wenz e Solo, conta solo in punti e tralascia altre varianti come il Ramsch.",
+  schafkopf_sum_goal: "Chi gioca ha bisogno di almeno 61 dei 120 punti delle carte.",
+  schafkopf_sum_step1: "A turno ogni giocatore passa o annuncia un gioco.",
+  schafkopf_sum_step2: "Sauspiel: chiami un asso. Chi ce l'ha è il tuo compagno, all'inizio in segreto.",
+  schafkopf_sum_step3: "Rispondi al seme d'uscita. Tutti gli Ober, tutti gli Unter e i cuori sono briscole.",
+  schafkopf_pic_trumps: "Le briscole del Sauspiel, dalla più forte: Ober, poi Unter, poi cuori.",
+  schafkopf_pic_call: "Hai carte verdi ma non l'asso verde: puoi chiamarlo.",
+  schafkopf_sum_end: "Dopo otto prese si contano i punti: asso 11, dieci 10, re 4, Ober 3, Unter 2."
 });
 I18n.markTextLoaded("it");

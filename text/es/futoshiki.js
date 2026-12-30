@@ -30,6 +30,13 @@ Object.assign(STRINGS.es, {
     futoshiki_history_spread_p1: "Como muchos puzles numéricos de su tipo, se dio a conocer primero en Japón. A raíz del auge del Sudoku a mediados de la década de 2000, periódicos y revistas de pasatiempos de otros lugares empezaron a publicarlo también.",
     futoshiki_history_modern_title: "En PaperGames",
     futoshiki_history_modern_p1: "Cada puzle se genera aquí en tu dispositivo y se comprueba que tenga exactamente una solución a la que se llega sin adivinar. Los signos se dibujan como pequeños triángulos en lugar de caracteres escritos, para que se vean grandes y claros en una pantalla de tinta electrónica.",
-    futoshiki_history_modern_p1_store: "Cada puzle se genera aquí y se comprueba que tenga exactamente una solución a la que se llega sin adivinar. Los signos se dibujan como pequeños triángulos en lugar de caracteres escritos, para que se vean grandes y claros."
+    futoshiki_history_modern_p1_store: "Cada puzle se genera aquí y se comprueba que tenga exactamente una solución a la que se llega sin adivinar. Los signos se dibujan como pequeños triángulos en lugar de caracteres escritos, para que se vean grandes y claros.",
+  futoshiki_sum_goal: "Rellena la cuadrícula de modo que cada número aparezca una vez en cada fila y cada columna, y cada signo se cumpla.",
+  futoshiki_sum_step1: "Toca una casilla, entonces un número debajo de la cuadrícula.",
+  futoshiki_sum_step2: "La punta de un triángulo apunta al número más pequeño.",
+  futoshiki_sum_step3: "Empieza donde se encuentran los signos: una casilla que debe ser más pequeña que una vecina no puede contener el número más alto.",
+  futoshiki_pic_chain: "Cuatro casillas, cada una más pequeña que la siguiente: solo 1, 2, 3, 4 encajan.",
+  futoshiki_sum_end: "Resuelto cuando todas las casillas están llenas, ningún número se repite en fila o columna y todos los signos se cumplen.",
+  futoshiki_pic_solved: "Un rompecabezas resuelto. Comprueba cualquier triángulo: la punta está en el número más pequeño."
 });
 I18n.markTextLoaded("es");

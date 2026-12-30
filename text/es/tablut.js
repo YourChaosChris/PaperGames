@@ -32,6 +32,15 @@ Object.assign(STRINGS.es, {
     tablut_history_family_p1: "En parte gracias a esa documentación, el Tablut es el miembro más conocido e históricamente más importante de la familia Tafl: el que más se usa como base a la hora de reconstruir las reglas de sus numerosos parientes, desde el pequeño Brandub de 7x7 hasta el enorme Alea Evangelii de 19x19.",
     tablut_history_brandub_link: "PaperGames también tiene la variante Brandub, más pequeña, en un tablero de 7x7, por si quieres comparar los dos tamaños de tablero.",
     tablut_history_version_title: "Esta versión",
-    tablut_history_version_p1: "PaperGames juega al Tablut en el tablero estándar de 9x9 con 8 atacantes, 8 defensores y un rey, con una regla moderna y claramente definida para capturar al rey (consulta la página de reglas), ya que, como muestran las propias notas de Linneo, incluso la fuente mejor documentada sobre el Tafl deja algunos detalles abiertos a interpretación."
+    tablut_history_version_p1: "PaperGames juega al Tablut en el tablero estándar de 9x9 con 8 atacantes, 8 defensores y un rey, con una regla moderna y claramente definida para capturar al rey (consulta la página de reglas), ya que, como muestran las propias notas de Linneo, incluso la fuente mejor documentada sobre el Tafl deja algunos detalles abiertos a interpretación.",
+  tablut_sum_goal: "Dos bandos desiguales. Las blancas quieren llevar a su rey (corona) a una esquina. Las negras quieren rodearlo.",
+  tablut_sum_step1: "Toca una de tus fichas.",
+  tablut_sum_step2: "Toca una casilla libre en línea recta, horizontal o vertical, tan lejos como quieras. No puedes saltar piezas.",
+  tablut_sum_step3: "Si una ficha enemiga queda ahora atrapada entre la que has movido y otra tuya, se retira del tablero.",
+  tablut_pic_capture: "El negro se mueve junto a la pieza blanca. Está atrapada entre dos piezas negras y es capturada.",
+  tablut_pic_safe: "Moverse entre dos enemigos es seguro. Solo la pieza que acaba de mover captura.",
+  tablut_sum_end: "El blanco gana cuando el rey llega a una esquina. El negro gana cuando el rey tiene enemigos en los cuatro lados. Un bando que no puede moverse pierde.",
+  tablut_pic_escape: "El rey llega a la esquina: el blanco gana.",
+  tablut_pic_surround: "La cuarta pieza negra cierra el cerco: el negro gana."
 });
 I18n.markTextLoaded("es");

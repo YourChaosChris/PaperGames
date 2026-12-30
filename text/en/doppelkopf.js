@@ -31,6 +31,13 @@ Object.assign(STRINGS.en, {
     doppelkopf_history_origins_p2: "Doubling the pack brought in what makes the game special: every card exists twice, so it matters which copy falls first, and partnerships can be secret, because nobody knows who holds the other Queen of Clubs.",
     doppelkopf_history_names_title: "Many Tables, Many Rules",
     doppelkopf_history_names_p1: "For a long time every region, club and family played by its own rules, from how the Heart Tens rank to which solos are allowed. In the 20th century players' associations set down common rules for tournaments, but at home many groups still keep their own house rules.",
-    doppelkopf_history_names_p2: "PaperGames offers the normal game with the marriage - the core that almost every group plays the same way - and says on the rules page which additions are left out."
+    doppelkopf_history_names_p2: "PaperGames offers the normal game with the marriage - the core that almost every group plays the same way - and says on the rules page which additions are left out.",
+    doppelkopf_sum_goal: "Two against two: win more card points than the other pair.",
+    doppelkopf_sum_step1: "Lead or add one card.",
+    doppelkopf_sum_step2: "Follow the suit led. Trumps count as a suit of their own.",
+    doppelkopf_sum_step3: "The highest trump wins, otherwise the highest card of the suit. Of two equal cards the first wins, but the second ten of hearts beats the first.",
+    doppelkopf_pic_trumps: "The trumps, strongest first. Every card is there twice.",
+    doppelkopf_pic_re: "The two players with a queen of clubs play together (Re). Nobody knows at first who that is.",
+    doppelkopf_sum_end: "After twelve tricks Re needs at least 121 of the 240 points, otherwise Kontra wins.",
 });
 I18n.markTextLoaded("en");

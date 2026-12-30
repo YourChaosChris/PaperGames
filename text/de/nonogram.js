@@ -21,6 +21,14 @@ Object.assign(STRINGS.de, {
     nonogram_history_spread_p2: "Der Reiz des Rätsels reichte weit über dedizierte Videospiele hinaus: Zeitungsrätselseiten griffen es während des Rätsel-Booms der 2000er-Jahre neben Sudoku auf, meist unter dem Namen Griddlers oder Hanjie, und es ist bis heute fester Bestandteil von Rätselbüchern und Apps.",
     nonogram_history_modern_title: "Ein Rätsel, das (meist) kein Raten braucht",
     nonogram_history_modern_p1: "Ein gut konstruiertes Nonogramm ist so angelegt, dass es sich allein durch reine logische Schlussfolgerung Zeile für Zeile lösen lässt, ganz ohne Raten – genau die Eigenschaft, auf die PaperGames' eigene Rätsel vor der Aufnahme geprüft werden, mit einem Constraint-Propagation-Löser, der bestätigt, dass die Hinweise jedes Bildes genau ein gültiges Gitter zulassen.",
-    nonogram_history_modern_p2: "Das gilt allerdings nicht für jede beliebige Hinweiskombination: Wie bei Minesweeper wurde auch für das allgemeine Lösen von Nonogrammen bewiesen, dass es NP-vollständig ist – ein hinreichend großes oder absichtlich bösartig konstruiertes Rätsel kann also echtes, backtracking-artiges Raten erfordern. Gut gestaltete Rätsel für menschliche Löser vermeiden das gezielt, was selbst eine kleine Kunstform für sich ist."
+    nonogram_history_modern_p2: "Das gilt allerdings nicht für jede beliebige Hinweiskombination: Wie bei Minesweeper wurde auch für das allgemeine Lösen von Nonogrammen bewiesen, dass es NP-vollständig ist – ein hinreichend großes oder absichtlich bösartig konstruiertes Rätsel kann also echtes, backtracking-artiges Raten erfordern. Gut gestaltete Rätsel für menschliche Löser vermeiden das gezielt, was selbst eine kleine Kunstform für sich ist.",
+    nonogram_sum_goal: "Schwärze die richtigen Felder, bis das versteckte Bild erscheint.",
+    nonogram_sum_step1: "Die Zahlen an einer Reihe sind ihre schwarzen Blöcke, der Reihe nach. Zwischen zwei Blöcken bleibt mindestens ein Feld leer.",
+    nonogram_sum_step2: "Wähle „Füllen“ und tippe ein Feld an, bei dem du sicher bist.",
+    nonogram_sum_step3: "Wähle „X markieren“ für Felder, die leer bleiben. Die Kreuze sind nur Notizen.",
+    nonogram_pic_full: "3 1 in fünf Feldern: Das geht nur auf eine Weise.",
+    nonogram_pic_overlap: "Eine 4 in fünf Feldern beginnt links oder ein Feld weiter rechts. Die drei mittleren Felder sind in beiden Fällen schwarz.",
+    nonogram_sum_end: "Gelöst ist das Rätsel, wenn genau die Felder des Bildes schwarz sind.",
+    nonogram_pic_solved: "Ein fertiges Bild mit seinen Zahlen.",
 });
 I18n.markTextLoaded("de");

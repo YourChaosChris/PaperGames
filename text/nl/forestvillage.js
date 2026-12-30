@@ -28,5 +28,11 @@ Object.assign(STRINGS.nl, {
     fv_history_cards_p1: "Na het bouwen blijven kaarten in je dorp. Sommige geven meteen een beloning; productiekaarten leveren goederen op aan het begin van elke tweede beurt van jou en zijn daarom vooral vroeg in het spel waardevol.",
     fv_history_here_title: "Bosdorp in PaperGames",
     fv_history_here_p1: "Bosdorp combineert een kleine boskaart, een rij open kaarten en opbrengsten van productiekaarten. Versie 4 (december 2026) verving de eerdere beurtstructuur: één eekhoorn die beweegt in plaats van meerdere uitgezonden speelstukken, geen dorpslimiet en geen kortingen; opdrachten en eindbonussen tellen leefgebieden. Computerspellen controleerden of elke zitplaats ongeveer even vaak wint.",
+  forestvillage_sum_goal: "Bouw een dorp met de meeste punten.",
+  forestvillage_sum_step1: "Beweeg je eekhoorn één of twee stappen omhoog, omlaag of zijwaarts, nooit diagonaal.",
+  forestvillage_sum_step2: "Neem wat het veld geeft. Als er een andere eekhoorn staat, krijg je minder.",
+  forestvillage_sum_step3: "Bouw dan één kaart als je kunt betalen, of eindig je beurt.",
+  forestvillage_pic_move: "De omrande vakken zijn bereikbaar: vanuit het midden alle andere, vanuit een hoek maar vijf.",
+  forestvillage_sum_end: "Na 16 beurten per speler wint wie de meeste punten heeft: kaarten, 3 punten voor drie kaarten uit één leefgebied en je opdracht."
 });
 I18n.markTextLoaded("nl");

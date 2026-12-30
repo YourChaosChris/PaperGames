@@ -28,5 +28,11 @@ Object.assign(STRINGS.it, {
     fv_history_cards_p1: "Dopo la costruzione, le carte restano nel tuo villaggio. Alcune danno subito una ricompensa; le carte produzione pagano i loro beni all’inizio di ogni tuo secondo turno e sono quindi più preziose all’inizio della partita.",
     fv_history_here_title: "Il Villaggio del bosco in PaperGames",
     fv_history_here_p1: "Villaggio nel bosco unisce una piccola mappa forestale, una fila di carte scoperte e i proventi delle carte produzione. La versione 4 (dicembre 2026) ha sostituito la struttura precedente: uno scoiattolo che si muove invece di più pedine inviate, nessun limite al villaggio e nessuno sconto; obiettivi e bonus finali contano gli habitat. Le partite contro il computer hanno verificato che ogni posto vinca all’incirca con la stessa frequenza.",
+  forestvillage_sum_goal: "Costruisci un villaggio con il più punti.",
+  forestvillage_sum_step1: "Muovi il tuo scoiattolo di uno o due passi su, giù o di lato, mai in diagonale.",
+  forestvillage_sum_step2: "Prendi ciò che dà la casella. Se c'è un altro scoiattolo, ricevi meno.",
+  forestvillage_sum_step3: "Poi costruisci una carta se puoi pagarla, o finisci il tuo turno.",
+  forestvillage_pic_move: "Si possono raggiungere le caselle incorniciate: dal centro tutte le altre, da un angolo solo cinque.",
+  forestvillage_sum_end: "Dopo 16 turni a testa vince chi ha più punti: le carte, 3 punti per tre carte di uno stesso habitat e il tuo incarico."
 });
 I18n.markTextLoaded("it");

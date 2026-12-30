@@ -30,6 +30,13 @@ Object.assign(STRINGS.fr, {
     futoshiki_history_spread_p1: "Comme beaucoup de casse-tête numériques de ce genre, il s'est d'abord fait connaître au Japon. Dans le sillage de l'engouement pour le Sudoku au milieu des années 2000, des journaux et des magazines de jeux d'autres pays ont commencé à le publier aussi.",
     futoshiki_history_modern_title: "Sur PaperGames",
     futoshiki_history_modern_p1: "Chaque grille est générée ici sur votre appareil et vérifiée pour avoir exactement une solution accessible sans deviner. Les signes sont dessinés sous forme de petits triangles plutôt que tapés comme caractères, pour rester grands et nets sur un écran à encre électronique.",
-    futoshiki_history_modern_p1_store: "Chaque grille est générée ici et vérifiée pour avoir exactement une solution accessible sans deviner. Les signes sont dessinés sous forme de petits triangles plutôt que tapés comme caractères, pour rester grands et nets."
+    futoshiki_history_modern_p1_store: "Chaque grille est générée ici et vérifiée pour avoir exactement une solution accessible sans deviner. Les signes sont dessinés sous forme de petits triangles plutôt que tapés comme caractères, pour rester grands et nets.",
+  futoshiki_sum_goal: "Remplis la grille de sorte que chaque chiffre apparaisse une fois dans chaque ligne et chaque colonne, et que chaque signe soit respecté.",
+  futoshiki_sum_step1: "Touche une case, puis un chiffre sous la grille.",
+  futoshiki_sum_step2: "La pointe d'un triangle pointe vers le plus petit nombre.",
+  futoshiki_sum_step3: "Commence là où les signes se rencontrent : une case qui doit être plus petite qu'un voisin ne peut pas contenir le chiffre le plus élevé.",
+  futoshiki_pic_chain: "Quatre cases, chacune plus petite que la suivante : seul 1, 2, 3, 4 convient.",
+  futoshiki_sum_end: "Résolu quand toutes les cases sont remplies, aucun chiffre ne se répète dans une ligne ou une colonne et chaque signe est respecté.",
+  futoshiki_pic_solved: "Une énigme résolue. Vérifie n'importe quel triangle : la pointe est au plus petit chiffre."
 });
 I18n.markTextLoaded("fr");

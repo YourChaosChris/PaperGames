@@ -22,6 +22,15 @@ Object.assign(STRINGS.it, {
     hnefatafl_history_design_p1: "A differenza degli scacchi, i due schieramenti nel Tafl non si rispecchiano affatto: una piccola forza difensiva protegge un re al centro, ampiamente in inferiorità numerica rispetto a un esercito circostante più numeroso - e ogni schieramento insegue un obiettivo completamente diverso, fuga contro cattura, invece dell'obiettivo condiviso di \"eliminare il re nemico\".",
     hnefatafl_history_design_p2: "Questa asimmetria è anche il motivo per cui esistono così tante varianti: tavolieri da 7x7 fino a 19x19 e regole di cattura del re differenti sono attestati in diverse regioni ed epoche, dato che - a differenza degli scacchi - non è sopravvissuto un unico regolamento a standardizzarlo prima che il gioco cadesse in disuso dopo che gli scacchi si diffusero in tutta Europa.",
     hnefatafl_history_version_title: "Questa versione",
-    hnefatafl_history_version_p1: "PaperGames gioca la variante più piccola Brandub (7x7, storicamente associata all'Irlanda) con un regolamento chiaramente definito e internamente coerente per il movimento e la cattura - dato che le fonti storiche sopravvissute discordano genuinamente su alcuni dei casi limite più sottili, invece di scegliere una specifica ricostruzione medievale da seguire alla lettera."
+    hnefatafl_history_version_p1: "PaperGames gioca la variante più piccola Brandub (7x7, storicamente associata all'Irlanda) con un regolamento chiaramente definito e internamente coerente per il movimento e la cattura - dato che le fonti storiche sopravvissute discordano genuinamente su alcuni dei casi limite più sottili, invece di scegliere una specifica ricostruzione medievale da seguire alla lettera.",
+  hnefatafl_sum_goal: "Due lati disuguali. Il bianco vuole portare il suo re (corona) in un angolo. Il nero vuole circondare il re.",
+  hnefatafl_sum_step1: "Tocca uno dei tuoi pezzi.",
+  hnefatafl_sum_step2: "Tocca una casella libera in una linea retta, orizzontalmente o verticalmente, quanto vuoi. Non puoi saltare i pezzi, e solo il re può usare la casella centrale e gli angoli.",
+  hnefatafl_sum_step3: "Se un pezzo nemico è ora intrappolato tra il tuo pezzo mosso e un altro tuo, viene rimosso dalla scacchiera.",
+  hnefatafl_pic_capture: "Il nero si muove accanto al pezzo bianco. È intrappolato tra due pezzi neri e viene catturato.",
+  hnefatafl_pic_safe: "Muoverti tra due nemici è sicuro. Solo il pezzo che si è appena mosso cattura.",
+  hnefatafl_sum_end: "Il bianco vince quando il re raggiunge un angolo. Il nero vince quando il re ha nemici su tutti e quattro i lati; il bordo della scacchiera conta come uno di essi.",
+  hnefatafl_pic_escape: "Il re raggiunge l'angolo: il bianco vince.",
+  hnefatafl_pic_surround: "Al bordo della scacchiera tre pezzi neri bastano: il nero vince."
 });
 I18n.markTextLoaded("it");

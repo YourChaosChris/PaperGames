@@ -36,6 +36,13 @@ Object.assign(STRINGS.nl, {
     sk_history_rules_p1: "De eerste poging om de regels overal gelijk te maken was een skatcongres op 7 augustus 1886 in Altenburg. In 1899 werd in Halle (Saale) de Duitse skatbond opgericht; de zetel is in Altenburg. Vandaag legt de Internationale Skatordening de officiële regels vast.",
     sk_history_modern_title: "Skat nu",
     sk_history_modern_p1: "Op 1 december 2001 werd in Altenburg het Internationale Skatgerecht opgericht. In december 2016 nam de Duitse UNESCO-commissie Skat op in de nationale lijst van immaterieel cultureel erfgoed. PaperGames speelt volgens de officiële regels zonder Ramsch, met Franse of Duitse kaarten getekend voor zwart-wit e-ink, en rekent elke spelwaarde stap voor stap voor.",
-    sk_history_modern_p1_store: "Op 1 december 2001 werd in Altenburg het Internationale Skatgerecht opgericht. In december 2016 nam de Duitse UNESCO-commissie Skat op in de nationale lijst van immaterieel cultureel erfgoed.."
+    sk_history_modern_p1_store: "Op 1 december 2001 werd in Altenburg het Internationale Skatgerecht opgericht. In december 2016 nam de Duitse UNESCO-commissie Skat op in de nationale lijst van immaterieel cultureel erfgoed..",
+  skat_sum_goal: "Één speler, de declarant, speelt tegen twee en heeft minimaal 61 van de 120 kaartpunten nodig.",
+  skat_sum_step1: "Bieden: tik op een getal om door te gaan of pas. De hoogste bieder is de declarant.",
+  skat_sum_step2: "De declarant neemt de twee kaarten van de skat, legt er twee weg en noemt het spel.",
+  skat_sum_step3: "Kleur bekennen. In een kleurspel zijn de vier boeren en die kleur troef.",
+  skat_pic_trumps: "Alle troeven als klaveren het spel zijn, sterkste eerst.",
+  skat_sum_end: "Na tien slagen worden de kaartpunten geteld: aas 11, tien 10, koning 4, vrouw 3, boer 2.",
+  skat_pic_value: "De spelwaarde: je hebt de twee hoogste boeren zonder gat (met 2), plus 1 voor het spel, maal 12 voor klaveren."
 });
 I18n.markTextLoaded("nl");

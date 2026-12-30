@@ -29,6 +29,13 @@ Object.assign(STRINGS.en, {
     shogi_history_spread_p2: "Whatever its exact origin, the drop rule transforms the game's character: material is almost never permanently removed, games rarely stall through simple material exchange, and an aggressive attack can be fed indefinitely by whatever the attacker has already captured.",
     shogi_history_modern_title: "A Living Professional Tradition",
     shogi_history_modern_p1: "Shogi has supported a continuous professional tournament tradition in Japan since the Edo period (17th-19th centuries), when the Tokugawa shogunate funded a hereditary house system of professional players - a lineage that evolved into the modern Japan Shogi Association, founded in 1924.",
-    shogi_history_modern_p2: "Computer Shogi long lagged behind computer chess because of the drop rule's huge branching factor, but by the mid-2010s programs such as Ponanza had decisively defeated top professional players, prompting the same debates about human-computer play that chess had gone through a decade or two earlier."
+    shogi_history_modern_p2: "Computer Shogi long lagged behind computer chess because of the drop rule's huge branching factor, but by the mid-2010s programs such as Ponanza had decisively defeated top professional players, prompting the same debates about human-computer play that chess had gone through a decade or two earlier.",
+    shogi_sum_goal: "Checkmate the enemy king.",
+    shogi_sum_step1: "Tap your piece, then a marked square. Your pieces point away from you.",
+    shogi_sum_step2: "In the far three rows most pieces may promote: they become stronger.",
+    shogi_sum_step3: "A captured piece is yours. Instead of moving, you can later drop it on an empty square.",
+    shogi_pic_promote: "The pawn moves over the thick line into the far three rows and becomes a promoted pawn.",
+    shogi_pic_drop: "The rook captures a silver general. It goes into your hand (dashed box) and later back onto the board, now on your side.",
+    shogi_sum_end: "The game ends when a king is checkmated: it is attacked and nothing can save it.",
 });
 I18n.markTextLoaded("en");

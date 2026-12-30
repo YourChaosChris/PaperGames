@@ -32,6 +32,13 @@ Object.assign(STRINGS.zh, {
     slitherlink_history_design_p2: "正是这种不依赖语言的特性，让它像Nikoli的其他逻辑谜题一样得以广泛流传：一份发表在日本杂志上的斯利瑟林克网格，无需任何翻译，便能在世界任何角落被解出。",
     slitherlink_history_modern_title: "加入更广阔的谜题家族",
     slitherlink_history_modern_p1: "一般认为，斯利瑟林克借着人们对Nikoli谜题目录兴趣高涨的同一股浪潮而走向国际——正是这股浪潮在2000年代中期把数独带上了世界各地的报纸——并以多个名称出现，其中Fences和Loop the Loop这两个英文名称都流传了下来，先后出现在谜题书籍、杂志中，最终遍布各类手机应用和网站。",
-    slitherlink_history_modern_p2: "如今，它已是这个家族中一个稳固的成员，而本合集中已经收录了这个家族的好几位成员：这些纯推理谜题不需要共通的语言或计算能力即可享受其乐趣。这里生成的每一份斯利瑟林克，都像本合集中的数独、交叉和数和数织谜题一样，经过计算机验证，保证每个棋盘都恰好只有一个正确答案。"
+    slitherlink_history_modern_p2: "如今，它已是这个家族中一个稳固的成员，而本合集中已经收录了这个家族的好几位成员：这些纯推理谜题不需要共通的语言或计算能力即可享受其乐趣。这里生成的每一份斯利瑟林克，都像本合集中的数独、交叉和数和数织谜题一样，经过计算机验证，保证每个棋盘都恰好只有一个正确答案。",
+  slitherlink_sum_goal: "沿着点画出一条闭合的环。数字表示该格子有多少条边属于环。",
+  slitherlink_sum_step1: "点选两个点之间画线。",
+  slitherlink_sum_step2: "再次点选在该边画叉——这里一定没有线。",
+  slitherlink_sum_step3: "环不能分叉，也不能自相交叉。没有数字的格子可以有任意条线。",
+  slitherlink_pic_step: "0旁边的所有边都不使用，所以3必须使用它的其余三条边。",
+  slitherlink_sum_end: "当所有线条形成一条闭合的环，并且所有数字都匹配时即为完成。",
+  slitherlink_pic_loop: "一个小的完成环：格子的线数分别为3、2、3。"
 });
 I18n.markTextLoaded("zh");

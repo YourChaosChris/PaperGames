@@ -36,6 +36,13 @@ Object.assign(STRINGS.fr, {
     sk_history_rules_p1: "La première tentative d'unifier les règles fut un congrès de joueurs de skat le 7 août 1886 à Altenburg. La fédération allemande de skat a été fondée à Halle (Saale) en 1899 ; son siège est à Altenburg. Aujourd'hui, l'Ordre international du skat fixe les règles officielles.",
     sk_history_modern_title: "Le skat aujourd'hui",
     sk_history_modern_p1: "Le Tribunal international du skat a été fondé à Altenburg le 1er décembre 2001. En décembre 2016, la Commission allemande pour l'UNESCO a inscrit le skat au registre national du patrimoine culturel immatériel. PaperGames joue selon les règles officielles sans Ramsch, avec des cartes françaises ou allemandes dessinées pour l'encre électronique en noir et blanc, et détaille chaque valeur de jeu.",
-    sk_history_modern_p1_store: "Le Tribunal international du skat a été fondé à Altenburg le 1er décembre 2001. En décembre 2016, la Commission allemande pour l'UNESCO a inscrit le skat au registre national du patrimoine culturel immatériel. PaperGames joue selon les règles officielles sans Ramsch, avec des cartes françaises ou allemandes dessinées, et détaille chaque valeur de jeu."
+    sk_history_modern_p1_store: "Le Tribunal international du skat a été fondé à Altenburg le 1er décembre 2001. En décembre 2016, la Commission allemande pour l'UNESCO a inscrit le skat au registre national du patrimoine culturel immatériel. PaperGames joue selon les règles officielles sans Ramsch, avec des cartes françaises ou allemandes dessinées, et détaille chaque valeur de jeu.",
+  skat_sum_goal: "Un joueur, le déclarant, joue contre deux et a besoin d'au moins 61 sur 120 points de cartes.",
+  skat_sum_step1: "Enchères : touche un nombre pour continuer, ou passe. Le plus offrant devient le déclarant.",
+  skat_sum_step2: "Le déclarant prend les deux cartes du skat, en écarte deux et annonce le jeu.",
+  skat_sum_step3: "Fournis la couleur demandée. Dans un jeu à la couleur, les quatre valets et cette couleur sont atouts.",
+  skat_pic_trumps: "Tous les atouts quand on joue trèfle, du plus fort au plus faible.",
+  skat_sum_end: "Après dix levées, on compte les points des cartes : as 11, dix 10, roi 4, dame 3, valet 2.",
+  skat_pic_value: "La valeur du jeu : tu as les deux plus forts valets sans trou (avec 2), plus 1 pour le jeu, fois 12 pour trèfle."
 });
 I18n.markTextLoaded("fr");

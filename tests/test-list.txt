@@ -208,3 +208,5 @@
 20 konane-size.js
 20 fanorona-size.js
 10 wuerfelspur-level.js
+10 rule-pictures.js
+20 guide-letters.js

@@ -28,5 +28,11 @@ Object.assign(STRINGS.fr, {
     fv_history_cards_p1: "Les cartes restent dans votre village après leur construction. Certaines offrent une récompense immédiate ; les cartes de production rapportent leurs biens au début d’un tour sur deux et sont donc particulièrement utiles en début de partie.",
     fv_history_here_title: "Le Village de la forêt dans PaperGames",
     fv_history_here_p1: "Village de la forêt associe une petite carte forestière, une rangée de cartes visibles et les revenus des cartes de production. La version 4 (décembre 2026) remplace l’ancienne structure : un écureuil mobile plutôt que plusieurs figurines envoyées, sans limite de village ni réductions ; les objectifs et bonus de fin comptent les habitats. Des parties contre l’ordinateur ont servi à vérifier que chaque place gagne à peu près aussi souvent.",
+  forestvillage_sum_goal: "Construis un village avec le plus de points.",
+  forestvillage_sum_step1: "Déplace ton écureuil d'un ou deux pas, haut, bas ou de côté, jamais en diagonale.",
+  forestvillage_sum_step2: "Prends ce que le champ donne. Si un autre écureuil est là, tu reçois moins.",
+  forestvillage_sum_step3: "Ensuite, construis une carte si tu peux payer, ou termine ton tour.",
+  forestvillage_pic_move: "Les cases encadrées sont accessibles : depuis le milieu toutes les autres, depuis un coin seulement cinq.",
+  forestvillage_sum_end: "Après 16 tours chacun, le plus de points gagne : les cartes, 3 points pour trois cartes d'un même habitat, et ta mission."
 });
 I18n.markTextLoaded("fr");

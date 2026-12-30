@@ -30,6 +30,13 @@ Object.assign(STRINGS.de, {
     futoshiki_history_spread_p1: "Wie viele Zahlenrätsel dieser Art wurde es zuerst in Japan bekannt. Im Zuge des Sudoku-Booms Mitte der 2000er-Jahre begannen auch anderswo Zeitungen und Rätselhefte, es abzudrucken.",
     futoshiki_history_modern_title: "Bei PaperGames",
     futoshiki_history_modern_p1: "Jedes Rätsel hier wird auf deinem Gerät erzeugt und darauf geprüft, dass es genau eine Lösung hat, die sich ohne Raten erreichen lässt. Die Zeichen werden als kleine Dreiecke gezeichnet statt als getippte Schriftzeichen, damit sie auf einem E-Ink-Bildschirm groß und deutlich bleiben.",
-    futoshiki_history_modern_p1_store: "Jedes Rätsel hier wird auf deinem Gerät erzeugt und darauf geprüft, dass es genau eine Lösung hat, die sich ohne Raten erreichen lässt. Die Zeichen werden als kleine Dreiecke gezeichnet statt als getippte Schriftzeichen, damit sie groß und deutlich bleiben."
+    futoshiki_history_modern_p1_store: "Jedes Rätsel hier wird auf deinem Gerät erzeugt und darauf geprüft, dass es genau eine Lösung hat, die sich ohne Raten erreichen lässt. Die Zeichen werden als kleine Dreiecke gezeichnet statt als getippte Schriftzeichen, damit sie groß und deutlich bleiben.",
+    futoshiki_sum_goal: "Fülle das Gitter so, dass jede Zahl in jeder Zeile und Spalte genau einmal steht und jedes Zeichen stimmt.",
+    futoshiki_sum_step1: "Tippe ein Feld an, dann eine Zahl unter dem Gitter.",
+    futoshiki_sum_step2: "Die Spitze eines Dreiecks zeigt auf die kleinere Zahl.",
+    futoshiki_sum_step3: "Beginne bei den Zeichen: Ein Feld, das kleiner sein muss als ein Nachbar, kann nicht die höchste Zahl sein.",
+    futoshiki_pic_chain: "Vier Felder, jedes kleiner als das nächste: Es passt nur 1, 2, 3, 4.",
+    futoshiki_sum_end: "Gelöst ist das Rätsel, wenn alle Felder gefüllt sind, sich keine Zahl in Zeile oder Spalte wiederholt und jedes Zeichen stimmt.",
+    futoshiki_pic_solved: "Ein gelöstes Rätsel. Prüfe ein Dreieck: Die Spitze liegt bei der kleineren Zahl.",
 });
 I18n.markTextLoaded("de");

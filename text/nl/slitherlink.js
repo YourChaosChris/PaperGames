@@ -32,6 +32,13 @@ Object.assign(STRINGS.nl, {
     slitherlink_history_design_p2: "Die taalonafhankelijkheid is precies wat het, net als Nikoli's andere logicapuzzels, goed liet reizen: een Slitherlink-rooster dat in een Japans tijdschrift wordt gepubliceerd, heeft geen vertaling nodig om ergens anders ter wereld opgelost te worden.",
     slitherlink_history_modern_title: "Onderdeel van de grotere puzzelfamilie",
     slitherlink_history_modern_p1: "Slitherlink verspreidde zich volgens de gangbare lezing internationaal via dezelfde golf van belangstelling voor Nikoli's catalogus die Sudoku halverwege de jaren 2000 wereldwijd in kranten bracht, en verscheen onder verschillende namen - zowel Fences als Loop the Loop bleven in het Engels hangen - in puzzelboeken, tijdschriften en uiteindelijk overal in mobiele apps en op websites.",
-    slitherlink_history_modern_p2: "Het is nu een stevig gevestigd lid van dezelfde familie waar deze verzameling er al meerdere van bevat: pure deductiepuzzels die geen gedeelde taal of rekenkunde vereisen om van te genieten, hier vers gegenereerd met een door de computer geverifieerde garantie dat elk bord precies één geldige oplossing heeft, net als de Sudoku-, Kruissommen- en Nonogram-puzzels in deze verzameling."
+    slitherlink_history_modern_p2: "Het is nu een stevig gevestigd lid van dezelfde familie waar deze verzameling er al meerdere van bevat: pure deductiepuzzels die geen gedeelde taal of rekenkunde vereisen om van te genieten, hier vers gegenereerd met een door de computer geverifieerde garantie dat elk bord precies één geldige oplossing heeft, net als de Sudoku-, Kruissommen- en Nonogram-puzzels in deze verzameling.",
+  slitherlink_sum_goal: "Trek één gesloten lus langs de stippen. Een cijfer vertelt hoeveel zijden van zijn vierkant bij de lus horen.",
+  slitherlink_sum_step1: "Tik tussen twee stippen om een lijn te tekenen.",
+  slitherlink_sum_step2: "Tik nog eens om die kant uit te vinken: hier zit zeker geen lijn.",
+  slitherlink_sum_step3: "De lus vertakt nooit en kruist zichzelf niet. Een vierkant zonder cijfer mag een willekeurig aantal lijnen hebben.",
+  slitherlink_pic_step: "Naast een 0: geen van de zijden wordt gebruikt. Dus de 3 moet zijn andere drie zijden gebruiken.",
+  slitherlink_sum_end: "Opgelost als de lijnen één gesloten lus vormen en elk cijfer klopt.",
+  slitherlink_pic_loop: "Een kleine voltooide lus: de vierkanten hebben precies 3, 2 en 3 lijnen."
 });
 I18n.markTextLoaded("nl");

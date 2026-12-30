@@ -22,6 +22,15 @@ Object.assign(STRINGS.en, {
     hnefatafl_history_design_p1: "Unlike chess, the two sides in Tafl don't mirror each other at all: a small defending force protects a king in the center, badly outnumbered by a larger surrounding army - and each side is chasing a completely different goal, escape versus capture, rather than the shared goal of \"eliminate the enemy king\".",
     hnefatafl_history_design_p2: "That asymmetry is also why so many variants exist: board sizes from 7x7 up to 19x19 and differing capture rules for the king are attested across different regions and centuries, since - unlike chess - no single rulebook survived to standardize it before the game fell out of common use after chess spread throughout Europe.",
     hnefatafl_history_version_title: "This Version",
-    hnefatafl_history_version_p1: "PaperGames plays the smaller Brandub variant (7x7, historically associated with Ireland) with a clearly-defined, self-consistent ruleset for movement and capture - since surviving historical sources genuinely disagree on some of the finer edge cases, rather than picking one specific medieval reconstruction to follow to the letter."
+    hnefatafl_history_version_p1: "PaperGames plays the smaller Brandub variant (7x7, historically associated with Ireland) with a clearly-defined, self-consistent ruleset for movement and capture - since surviving historical sources genuinely disagree on some of the finer edge cases, rather than picking one specific medieval reconstruction to follow to the letter.",
+    hnefatafl_sum_goal: "Two unequal sides. White wants to bring its king (crown) to a corner. Black wants to surround the king.",
+    hnefatafl_sum_step1: "Tap one of your pieces.",
+    hnefatafl_sum_step2: "Tap a free square in a straight line, sideways or up and down, as far as you like. You cannot jump over pieces, and only the king may use the middle square and the corners.",
+    hnefatafl_sum_step3: "If an enemy piece is now caught between your moved piece and another of yours, it is taken off the board.",
+    hnefatafl_pic_capture: "Black moves next to the white piece. It is caught between two black pieces and is taken.",
+    hnefatafl_pic_safe: "Moving between two enemies yourself is safe. Only the piece that just moved captures.",
+    hnefatafl_sum_end: "White wins when the king reaches a corner. Black wins when the king has enemies on all four sides; the edge of the board counts as one of them.",
+    hnefatafl_pic_escape: "The king reaches the corner: White wins.",
+    hnefatafl_pic_surround: "At the edge of the board three black pieces are enough: Black wins.",
 });
 I18n.markTextLoaded("en");

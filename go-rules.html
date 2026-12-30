@@ -79,6 +79,32 @@
       <p class="game-lead" data-i18n="home_go_desc">The ancient territory game. Local 2-player or vs. the built-in engine, three board sizes, three difficulty levels.</p>
       <p data-i18n="go_rules_intro">A quick reference for how PaperGames plays Go - useful if you're rusty, or learning.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="go_sum_goal">Surround more of the board than your opponent.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="go_sum_step1">Tap an empty crossing to place a stone. Black starts. Stones never move.</li>
+          <li data-i18n="go_sum_step2">The free points directly beside a stone or a connected group are its liberties.</li>
+          <li data-i18n="go_sum_step3">Fill the last liberty of an enemy group and it is taken off the board.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="go-liberties"></div>
+          <figcaption data-i18n="go_pic_liberties">A single stone in the open has four liberties (small squares).</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="go-capture"></div>
+          <figcaption data-i18n="go_pic_capture">Black fills the last liberty: the white stone is taken.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="go_sum_end">When both players pass one after the other, the points are counted: your stones plus the empty points only you surround. White gets 7.5 extra.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="go-end"></div>
+          <figcaption data-i18n="go_pic_end">On this tiny board Black has 5 stones and 5 points, White the same plus 7.5: White wins.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="go_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt data-i18n="go_term_stones">Stones</dt>
@@ -136,5 +162,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/go.js"></script>
 </body>
 </html>

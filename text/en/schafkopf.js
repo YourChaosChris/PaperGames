@@ -35,6 +35,13 @@ Object.assign(STRINGS.en, {
     sf_history_name_title: "The name",
     sf_history_name_p1: "Where the name comes from is not known. The story that it comes from chalk lines drawn to form a sheep's head has no proof, and the idea that it comes from a barrel (\"Schaff\") is considered disproved by experts.",
     sf_history_modern_title: "Schafkopf today",
-    sf_history_modern_p1: "Common rules were set down in 1989 by the Bavarian Schafkopf Association; in 2007 the Schafkopfschule published a revised version. PaperGames plays the long game with 32 cards, Sauspiel, Wenz and Solo, scores in points only, and leaves out further variants such as Ramsch."
+    sf_history_modern_p1: "Common rules were set down in 1989 by the Bavarian Schafkopf Association; in 2007 the Schafkopfschule published a revised version. PaperGames plays the long game with 32 cards, Sauspiel, Wenz and Solo, scores in points only, and leaves out further variants such as Ramsch.",
+    schafkopf_sum_goal: "The playing side needs at least 61 of the 120 card points.",
+    schafkopf_sum_step1: "In turn each player passes or announces a game.",
+    schafkopf_sum_step2: "Sauspiel: you call a Sow. Whoever holds it is your partner, secretly at first.",
+    schafkopf_sum_step3: "Follow the suit led. All Obers, all Unters and the hearts are trumps.",
+    schafkopf_pic_trumps: "The trumps of the Sauspiel, strongest first: Obers, then Unters, then hearts.",
+    schafkopf_pic_call: "You hold grass cards but not the Sow of grass: you may call it.",
+    schafkopf_sum_end: "After eight tricks the card points are counted: Sow 11, ten 10, king 4, Ober 3, Unter 2.",
 });
 I18n.markTextLoaded("en");

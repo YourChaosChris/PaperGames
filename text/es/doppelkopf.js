@@ -31,6 +31,13 @@ Object.assign(STRINGS.es, {
     doppelkopf_history_origins_p2: "La baraja doble trajo lo que hace especial al juego: cada carta existe dos veces, importa cuál cae primero y las parejas pueden ser secretas, porque nadie sabe quién tiene la otra dama de tréboles.",
     doppelkopf_history_names_title: "Muchas mesas, muchas reglas",
     doppelkopf_history_names_p1: "Durante mucho tiempo cada región, club y familia jugó con sus propias reglas, desde el rango de los dieces de corazones hasta los solos permitidos. En el siglo XX, asociaciones de jugadores fijaron reglas comunes para los torneos, pero en casa muchos grupos siguen con sus reglas de la casa.",
-    doppelkopf_history_names_p2: "PaperGames ofrece la partida normal con boda, el núcleo que casi todos los grupos juegan igual, y dice en la página de reglas qué añadidos se dejan fuera."
+    doppelkopf_history_names_p2: "PaperGames ofrece la partida normal con boda, el núcleo que casi todos los grupos juegan igual, y dice en la página de reglas qué añadidos se dejan fuera.",
+  doppelkopf_sum_goal: "Dos contra dos: consigue más puntos de cartas que la otra pareja.",
+  doppelkopf_sum_step1: "Sal o añade una carta.",
+  doppelkopf_sum_step2: "Sigue el palo de salida. Los triunfos cuentan como un palo aparte.",
+  doppelkopf_sum_step3: "Gana el triunfo más alto; si no, la carta más alta del palo. De dos cartas iguales gana la primera, pero el segundo diez de corazones supera al primero.",
+  doppelkopf_pic_trumps: "Los triunfos, del más fuerte al más débil. Cada carta está dos veces.",
+  doppelkopf_pic_re: "Los dos jugadores con una reina de tréboles juegan juntos (Re). Al principio nadie sabe quiénes son.",
+  doppelkopf_sum_end: "Tras doce bazas Re necesita al menos 121 de los 240 puntos; si no, gana Kontra."
 });
 I18n.markTextLoaded("es");

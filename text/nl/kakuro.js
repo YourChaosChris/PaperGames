@@ -31,6 +31,12 @@ Object.assign(STRINGS.nl, {
     kakuro_history_spread_p2: "Gedurende de jaren 80 groeide Kruissommen uit tot een van Nikoli's populairste puzzels in Japan, met daar al een trouwe schare liefhebbers ruim voordat de latere Sudoku-hype Nikoli's naam naar de rest van de wereld zou brengen.",
     kakuro_history_modern_title: "Een herontdekte puzzel",
     kakuro_history_modern_p1: "De internationale Kruissommen-bekendheid groeide medio jaren 2000 opnieuw, in de nasleep van Sudoku's wereldwijde krantenhype, toen puzzelredacteuren op zoek naar een opvolger zich tot Nikoli's andere cijferpuzzels wendden - waardoor veel westerse liefhebbers Kruissommen voor het eerst leerden kennen onder zijn Japanse naam, ook al was de puzzel zelf decennia eerder in Noord-Amerika bedacht.",
-    kakuro_history_modern_p2: "Die geschiedenis in twee fasen is terug te zien in hoe de puzzel vandaag de dag nog wordt opgelost: een Kruissommen-rooster vereist nooit gokken, alleen dezelfde reeks-voor-reeks-uitsluiting die de oplossers van Dells oorspronkelijke Cross Sums al gebruikten - simpelweg cijfer voor cijfer uitgedrukt, één aanwijzing tegelijk, precies het principe dat de generator van deze verzameling omgekeerd gebruikt om uit een willekeurig ingevuld rooster een verse puzzel te bouwen."
+    kakuro_history_modern_p2: "Die geschiedenis in twee fasen is terug te zien in hoe de puzzel vandaag de dag nog wordt opgelost: een Kruissommen-rooster vereist nooit gokken, alleen dezelfde reeks-voor-reeks-uitsluiting die de oplossers van Dells oorspronkelijke Cross Sums al gebruikten - simpelweg cijfer voor cijfer uitgedrukt, één aanwijzing tegelijk, precies het principe dat de generator van deze verzameling omgekeerd gebruikt om uit een willekeurig ingevuld rooster een verse puzzel te bouwen.",
+  kakuro_sum_goal: "Vul elk wit vierkant met een cijfer 1‑9, zodat elke rij of kolom optelt tot het getal dat er staat.",
+  kakuro_sum_step1: "Het cijfer rechts‑boven in een zwart vierkant is de som van de vierkanten rechts daarvan.",
+  kakuro_sum_step2: "Het cijfer links‑onder is de som van de vierkanten eronder.",
+  kakuro_sum_step3: "Tik op een wit vierkant, dan op een cijfer. Een cijfer staat maar één keer per rij of kolom.",
+  kakuro_pic_step: "4 in twee vakken is 1+3, en 3 is 1+2. Alleen de 1 past in beide, dus die gaat in de gemeenschappelijke hoek.",
+  kakuro_sum_end: "Opgelost als elk vakje gevuld is en elke som klopt."
 });
 I18n.markTextLoaded("nl");

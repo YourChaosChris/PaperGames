@@ -36,6 +36,13 @@ Object.assign(STRINGS.en, {
     sk_history_rules_p1: "The first attempt to make the rules the same everywhere was a congress of Skat players on 7 August 1886 in Altenburg. The German Skat Association was founded in Halle (Saale) in 1899; its seat is in Altenburg. Today the International Skat Order sets the official rules.",
     sk_history_modern_title: "Skat today",
     sk_history_modern_p1: "The International Skat Court was founded in Altenburg on 1 December 2001. In December 2016 the German Commission for UNESCO added Skat to the national list of intangible cultural heritage. PaperGames plays the official rules without Ramsch, with French or German cards drawn for black-and-white e-ink, and works out every game value step by step.",
-    sk_history_modern_p1_store: "The International Skat Court was founded in Altenburg on 1 December 2001. In December 2016 the German Commission for UNESCO added Skat to the national list of intangible cultural heritage. PaperGames plays the official rules without Ramsch, with French or German cards, and works out every game value step by step."
+    sk_history_modern_p1_store: "The International Skat Court was founded in Altenburg on 1 December 2001. In December 2016 the German Commission for UNESCO added Skat to the national list of intangible cultural heritage. PaperGames plays the official rules without Ramsch, with French or German cards, and works out every game value step by step.",
+    skat_sum_goal: "One player, the declarer, plays against two and needs at least 61 of the 120 card points.",
+    skat_sum_step1: "Bidding: tap a number to go on or pass. The highest bidder is the declarer.",
+    skat_sum_step2: "The declarer takes the two cards of the skat, puts two away and names the game.",
+    skat_sum_step3: "Follow the suit led. In a suit game the four jacks and that suit are trumps.",
+    skat_pic_trumps: "All trumps when clubs are the game, the strongest first.",
+    skat_sum_end: "After ten tricks the card points are counted: ace 11, ten 10, king 4, queen 3, jack 2.",
+    skat_pic_value: "The game value: you have the two top jacks without a gap (with 2), plus 1 for the game, times 12 for clubs.",
 });
 I18n.markTextLoaded("en");

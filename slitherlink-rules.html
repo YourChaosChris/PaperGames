@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_slitherlink_desc">Draw a single loop between the dots so every numbered cell has exactly that many edges on its sides. Freshly generated, in three difficulty levels.</p>
       <p data-i18n="slitherlink_rules_intro">A quick reference for how PaperGames plays Slitherlink (also known as "Fences" or "Loop the Loop") - useful if you're rusty, or learning. Unlike most puzzles in this collection, nothing here is filled in with numbers or letters: the whole puzzle is drawn with lines.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="slitherlink_sum_goal">Draw one single closed loop along the dots. A number says how many sides of its square belong to the loop.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="slitherlink_sum_step1">Tap between two dots to draw a line.</li>
+          <li data-i18n="slitherlink_sum_step2">Tap again to cross that side out: here is surely no line.</li>
+          <li data-i18n="slitherlink_sum_step3">The loop never branches and never crosses itself. A square without a number may have any number of lines.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="slitherlink-step"></div>
+          <figcaption data-i18n="slitherlink_pic_step">Next to a 0: none of its sides is used. So the 3 must use its other three sides.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="slitherlink_sum_end">Solved when the lines form one closed loop and every number fits.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="slitherlink-loop"></div>
+          <figcaption data-i18n="slitherlink_pic_loop">A small finished loop: the squares have exactly 3, 2 and 3 lines.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="slitherlink_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt><span class="slitherlink-icon" aria-hidden="true"></span> <span data-i18n="slitherlink_term_board">The grid</span></dt>
@@ -130,5 +152,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/slitherlink.js"></script>
 </body>
 </html>

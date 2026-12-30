@@ -56,6 +56,14 @@ Object.assign(STRINGS.ja, {
     romme_history_origins_p1: "Rommé はラミーの仲間です。セットとランを集めて場に出すカードゲームの一群で、カードゲームの歴史家はメキシコのゲーム「コンキアン」をこの種の最も古いゲームのひとつに数えています。PaperGames ではコンカンとして収録しています。",
     romme_history_modern_title: "PaperGames では",
     romme_history_modern_p1: "PaperGames では、2〜4人向けに2組のトランプとジョーカー6枚のドイツ版を遊びます。手札は2列に並べ、小さな電子書籍リーダーの画面でもすべてのカードが完全に読めるようにしています。",
-    romme_history_modern_p1_store: "PaperGames では、2〜4人向けに2組のトランプとジョーカー6枚のドイツ版を遊びます。。"
+    romme_history_modern_p1_store: "PaperGames では、2〜4人向けに2組のトランプとジョーカー6枚のドイツ版を遊びます。。",
+  romme_sum_goal: "手札をすべてなくす。ラウンド終了時に残っているカードはペナルティ点となり、点数が少ない方が勝ち。",
+  romme_sum_step1: "山札（裏向き）または捨て札の一番上から1枚引く。",
+  romme_sum_step2: "3枚以上のカードを並べる。セットは同じランク違うスート、ランは同スートで数字順。",
+  romme_sum_step3: "1枚カードを捨てる。その後、次のプレイヤーの番。",
+  romme_pic_melds: "セットとランはどちらも有効。同じスートを2枚揃えてもセットにならない。",
+  romme_pic_first: "最初に出す組は合計40点以上必要。絵札は10点、他は数字どおり。",
+  romme_sum_end: "誰かが手札をなくしたらラウンド終了。",
+  romme_pic_all: "上は手札、下は場に出した組と捨て札の最後のカード。1手で手札全部を出すとラウンド得点が2倍になる。"
 });
 I18n.markTextLoaded("ja");

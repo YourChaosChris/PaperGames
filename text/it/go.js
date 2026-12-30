@@ -38,6 +38,14 @@ Object.assign(STRINGS.it, {
     go_history_spread_p2: "Questa tradizione professionistica è il motivo per cui la terminologia del Go nel mondo usa ancora spesso parole giapponesi - \"go\", \"dan\" e \"sente\" sono entrate nelle lingue occidentali attraverso il Giappone, anche se il gioco stesso è di origine cinese.",
     go_history_modern_title: "Il Go incontra l'intelligenza artificiale",
     go_history_modern_p1: "Il Go raggiunse gradualmente l'Occidente nel corso del Novecento, ma per decenni i computer trovarono molto più difficile giocarlo bene rispetto agli scacchi - il suo enorme fattore di ramificazione sconfiggeva la ricerca a forza bruta.",
-    go_history_modern_p2: "Questo cambiò nel marzo 2016, quando AlphaGo di Google DeepMind sconfisse per 4-1 il campione del mondo 18 volte Lee Sedol, un risultato che molti ricercatori di IA si aspettavano sarebbe arrivato solo un decennio più tardi. Resta uno dei momenti storici nella storia dell'intelligenza artificiale."
+    go_history_modern_p2: "Questo cambiò nel marzo 2016, quando AlphaGo di Google DeepMind sconfisse per 4-1 il campione del mondo 18 volte Lee Sedol, un risultato che molti ricercatori di IA si aspettavano sarebbe arrivato solo un decennio più tardi. Resta uno dei momenti storici nella storia dell'intelligenza artificiale.",
+  go_sum_goal: "Circonda più della scacchiera del tuo avversario.",
+  go_sum_step1: "Tocca un incrocio vuoto per piazzare una pietra. Il nero inizia. Le pietre non si muovono mai.",
+  go_sum_step2: "I punti liberi direttamente accanto a una pietra o a un gruppo connesso sono le sue libertà.",
+  go_sum_step3: "Riempi l'ultima libertà di un gruppo nemico e viene rimosso dalla scacchiera.",
+  go_pic_liberties: "Una pietra singola nell'aperto ha quattro libertà (piccole caselle).",
+  go_pic_capture: "Il nero riempie l'ultima libertà: la pietra bianca è catturata.",
+  go_sum_end: "Quando entrambi i giocatori passano uno dopo l'altro, i punti sono contati: le tue pietre più i punti vuoti che solo tu circondi. Il bianco ottiene 7,5 extra.",
+  go_pic_end: "Su questa minuscola scacchiera il nero ha 5 pietre e 5 punti, il bianco lo stesso più 7,5: il bianco vince."
 });
 I18n.markTextLoaded("it");

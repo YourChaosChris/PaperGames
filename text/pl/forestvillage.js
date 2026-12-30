@@ -28,5 +28,11 @@ Object.assign(STRINGS.pl, {
     fv_history_cards_p1: "Po zbudowaniu karty zostają w twojej osadzie. Niektóre dają natychmiastową nagrodę; karty produkcyjne wypłacają dobra na początku co drugiej twojej tury, więc są najcenniejsze na początku gry.",
     fv_history_here_title: "Leśna osada w PaperGames",
     fv_history_here_p1: "Leśna osada łączy małą leśną mapę, rząd odkrytych kart i dochód z kart produkcyjnych. Wersja 4 (grudzień 2026) zastąpiła wcześniejszą strukturę tur: jedna poruszająca się wiewiórka zamiast kilku wysyłanych pionków, bez limitu osady i zniżek; zadania i premie końcowe liczą siedliska. Gry przeciw komputerowi posłużyły do sprawdzenia, czy każde miejsce wygrywa mniej więcej równie często.",
+  forestvillage_sum_goal: "Zbuduj wioskę z największą liczbą punktów.",
+  forestvillage_sum_step1: "Przesuń swoją wiewiórkę o jeden lub dwa kroki w górę, w dół lub w bok, nigdy po przekątnej.",
+  forestvillage_sum_step2: "Weź to, co daje pole. Jeśli jest tam inna wiewiórka, dostajesz mniej.",
+  forestvillage_sum_step3: "Potem zbuduj jedną kartę, jeśli możesz za nią zapłacić, albo zakończ swoją turę.",
+  forestvillage_pic_move: "Można wejść na pola w ramce: ze środka na wszystkie inne, z rogu tylko na pięć.",
+  forestvillage_sum_end: "Po 16 turach każdego wygrywa ten, kto ma najwięcej punktów: karty, 3 punkty za trzy karty z jednego środowiska i twoje zadanie."
 });
 I18n.markTextLoaded("pl");

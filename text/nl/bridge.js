@@ -39,6 +39,12 @@ Object.assign(STRINGS.nl, {
     br_history_contract_title: "Bieden en contract",
     br_history_contract_p1: "In de jaren 1890 werd bridge populair in Groot-Brittannië en de VS; in 1894 bracht Lord Brougham het naar de Londense Portland Club. Bij veilingbridge (1904) boden de spelers om het contract. In 1925 veranderden Harold Stirling Vanderbilt en anderen de telling zo dat alleen geboden en gemaakte slagen telden voor manche en slem: contractbridge. Binnen enkele jaren betekende \"bridge\" contractbridge.",
     br_history_modern_title: "Vandaag",
-    br_history_modern_p1: "De World Bridge Federation werd in 1958 opgericht. Chicago, de korte vorm met vier spellen, is genoemd naar de Standard Club of Chicago, waar het begon; Gorens spelencyclopedie van 1961 beschrijft het. PaperGames speelt contractbridge met Chicago- of rubbertelling."
+    br_history_modern_p1: "De World Bridge Federation werd in 1958 opgericht. Chicago, de korte vorm met vier spellen, is genoemd naar de Standard Club of Chicago, waar het begon; Gorens spelencyclopedie van 1961 beschrijft het. PaperGames speelt contractbridge met Chicago- of rubbertelling.",
+  bridge_sum_goal: "Jij en je partner willen zoveel slagen winnen als jullie hebben geboden.",
+  bridge_sum_step1: "Bieden: een bod als 2 harten betekent zes plus twee slagen met harten als troef. Drie passen beëindigen het.",
+  bridge_sum_step2: "Elke speler speelt één kaart. Kleur bekennen als je kunt.",
+  bridge_sum_step3: "De hoogste troef wint de slag, anders de hoogste kaart van de gespeelde kleur.",
+  bridge_pic_trick: "Harten zijn troef en schoppen werden gespeeld. De speler zonder schoppen speelt de 2 harten en wint.",
+  bridge_sum_end: "Na 13 slagen is het bod gehaald of niet en krijg je punten. Vier rondes vormen een rubber."
 });
 I18n.markTextLoaded("nl");

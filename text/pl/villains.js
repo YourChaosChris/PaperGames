@@ -32,6 +32,12 @@ Object.assign(STRINGS.pl, {
     vl_history_grimm_title: "Baśnie braci Grimm",
     vl_history_grimm_p1: "Jacob i Wilhelm Grimmowie wydali w 1812 roku pierwszy, a w 1815 drugi tom swoich Baśni dla dzieci i domu i przez dziesięciolecia poprawiali zbiór. Wszyscy złoczyńcy tej gry pochodzą z niego: wiedźma z Jasia i Małgosi, wilk z Wilka i siedmiu koźlątek oraz Czerwonego Kapturka, Titelitury, macocha z Królewny Śnieżki, czarownica z Jorindy i Joringela oraz trzynasta wróżka z Śpiącej Królewny.",
     vl_history_here_title: "Baśniowi złoczyńcy w PaperGames",
-    vl_history_here_p1: "Baśnie są w domenie publicznej. Gra czerpie z nich tylko postacie i kilka szczegółów – kredę i mąkę wilka, dary macochy, przędzenie słomy w złoto, klątwę i wrzeciono trzynastej wróżki – a każdemu złoczyńcy daje własny plan, miejsca i karty. Nazwy, ilustracje i zasady gry są autorstwa PaperGames, a nie zaczerpnięte z filmów ani innych gier."
+    vl_history_here_p1: "Baśnie są w domenie publicznej. Gra czerpie z nich tylko postacie i kilka szczegółów – kredę i mąkę wilka, dary macochy, przędzenie słomy w złoto, klątwę i wrzeciono trzynastej wróżki – a każdemu złoczyńcy daje własny plan, miejsca i karty. Nazwy, ilustracje i zasady gry są autorstwa PaperGames, a nie zaczerpnięte z filmów ani innych gier.",
+  villains_sum_goal: "Bądź pierwszym złoczyńcą, który ukończy wszystkie kroki swojego planu.",
+  villains_sum_step1: "Masz dwie akcje na turę.",
+  villains_sum_step2: "Zbierz: weź dwie karty, z rynku lub z talii.",
+  villains_sum_step3: "Krok: zapłać cenę kroku kartami. Karta ze znakiem miejsca liczy jej liczbę, wróżkowy pył (✦) liczy 2, każda inna karta 1.",
+  villains_pic_pay: "Krok na miejscu ze gwiazdą kosztuje 5, bohater o sile 3 stoi tam: 8. Te cztery karty płacą, a bohater odchodzi.",
+  villains_sum_end: "Gdy ktoś ukończy plan, runda jest grana do końca. Jeśli kilku skończy, wygrywa ten, który ma najwięcej wartości w ręce."
 });
 I18n.markTextLoaded("pl");

@@ -31,6 +31,14 @@ Object.assign(STRINGS.nl, {
     skyscrapers_history_spread_p2: "Die wedstrijdomgeving hielp om de regels en presentatie van de puzzel vast te leggen in de standaardvorm die vandaag wordt gespeeld, ook zonder één erkende uitvinder - net zoals verschillende terugkerende puzzelgenres hun uiteindelijke vorm minder aan één bedenker te danken hebben dan aan herhaald gebruik in puzzeltijdschriften en wedstrijdpuzzelsets.",
     skyscrapers_history_modern_title: "Latijnse vierkanten, van buitenaf bekeken",
     skyscrapers_history_modern_p1: "Wat Skyscrapers conceptueel bijzonder maakt, is hoe het een ruimtelijk, visueel idee - langs een rij gebouwen kijken en tellen hoeveel er hoog genoeg zijn om gezien te worden - stapelt op logica die al bekend is van de rijen en kolommen van Sudoku. Precies die combinatie geeft de puzzel ook zijn naam en zijn thematische presentatie, in tegenstelling tot het simpele rooster van cijfers dat een Sudoku of een kaal Latijns-vierkantpuzzel toont.",
-    skyscrapers_history_modern_p2: "Het is ook precies de eigenschap waarop de generator van PaperGames omgekeerd leunt: omdat een randaanwijzing eigenlijk gewoon een feit is dat uit een voltooid rooster wordt berekend, wordt elke puzzel hier gemaakt door eerst een volledig geldig rooster te bouwen, daaruit elke mogelijke aanwijzing te berekenen, en vervolgens alleen zoveel van die aanwijzingen te bewaren als nodig zijn om het rooster op één unieke oplossing vast te leggen - dezelfde genereer-en-reduceer-aanpak die de Sudoku- en Kruissommen-generators van deze verzameling gebruiken, aangepast aan een andere voorwaarde."
+    skyscrapers_history_modern_p2: "Het is ook precies de eigenschap waarop de generator van PaperGames omgekeerd leunt: omdat een randaanwijzing eigenlijk gewoon een feit is dat uit een voltooid rooster wordt berekend, wordt elke puzzel hier gemaakt door eerst een volledig geldig rooster te bouwen, daaruit elke mogelijke aanwijzing te berekenen, en vervolgens alleen zoveel van die aanwijzingen te bewaren als nodig zijn om het rooster op één unieke oplossing vast te leggen - dezelfde genereer-en-reduceer-aanpak die de Sudoku- en Kruissommen-generators van deze verzameling gebruiken, aangepast aan een andere voorwaarde.",
+  skyscrapers_sum_goal: "Vul elk vakje met een cijfer. Elk cijfer is een huis met dat aantal verdiepingen. Iedere rij en kolom bevat elke hoogte precies één keer.",
+  skyscrapers_sum_step1: "Tik op een vakje.",
+  skyscrapers_sum_step2: "Tik op een cijfer onder het bord.",
+  skyscrapers_sum_step3: "Kijk naar de cijfers aan de rand: ze vertellen hoeveel huizen je vanaf daar ziet. Een hoger huis verbergt lagere huizen erachter.",
+  skyscrapers_pic_view: "Van links zie je alleen twee huizen: de 3 en de 4. De 1 en de 2 zijn verborgen.",
+  skyscrapers_pic_step: "Twee veilige beginposities: naast een 1 staat het hoogste huis. Naast een 4 stijgen de huizen 1, 2, 3, 4.",
+  skyscrapers_sum_end: "De puzzel is opgelost als elk vakje gevuld is, geen hoogte herhaalt in een rij of kolom, en alle randcijfers kloppen.",
+  skyscrapers_pic_solved: "Een opgeloste puzzel."
 });
 I18n.markTextLoaded("nl");

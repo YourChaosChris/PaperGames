@@ -31,6 +31,13 @@ Object.assign(STRINGS.it, {
     doppelkopf_history_origins_p2: "Il mazzo doppio ha portato ciò che rende speciale il gioco: ogni carta esiste due volte, conta quale cade per prima, e le coppie possono restare segrete, perché nessuno sa chi ha l'altra donna di fiori.",
     doppelkopf_history_names_title: "Molti tavoli, molte regole",
     doppelkopf_history_names_p1: "A lungo ogni regione, club e famiglia ha giocato con regole proprie, dal valore dei dieci di cuori agli assoli ammessi. Nel XX secolo associazioni di giocatori hanno fissato regole comuni per i tornei, ma in casa molti gruppi mantengono le proprie regole della casa.",
-    doppelkopf_history_names_p2: "PaperGames offre la partita normale con matrimonio, il nucleo che quasi tutti i gruppi giocano allo stesso modo, e indica nella pagina delle regole quali aggiunte sono escluse."
+    doppelkopf_history_names_p2: "PaperGames offre la partita normale con matrimonio, il nucleo che quasi tutti i gruppi giocano allo stesso modo, e indica nella pagina delle regole quali aggiunte sono escluse.",
+  doppelkopf_sum_goal: "Due contro due: fai più punti dell'altra coppia.",
+  doppelkopf_sum_step1: "Esci o aggiungi una carta.",
+  doppelkopf_sum_step2: "Rispondi al seme d'uscita. Le briscole contano come un seme a sé.",
+  doppelkopf_sum_step3: "Vince la briscola più alta, altrimenti la carta più alta del seme. Di due carte uguali vince la prima, ma il secondo dieci di cuori batte il primo.",
+  doppelkopf_pic_trumps: "Le briscole, dalla più forte. Ogni carta c'è due volte.",
+  doppelkopf_pic_re: "I due giocatori con la donna di fiori giocano insieme (Re). All'inizio nessuno sa chi sono.",
+  doppelkopf_sum_end: "Dopo dodici prese Re ha bisogno di almeno 121 dei 240 punti, altrimenti Kontra vince."
 });
 I18n.markTextLoaded("it");

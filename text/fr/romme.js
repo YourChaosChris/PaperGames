@@ -56,6 +56,14 @@ Object.assign(STRINGS.fr, {
     romme_history_origins_p1: "Le Rommé appartient à la famille du rami : des jeux de cartes où l'on réunit des brelans et des suites pour les poser. Les historiens des jeux de cartes comptent le jeu mexicain Conquian parmi les plus anciens de ce type ; PaperGames le propose sous le nom de Concan.",
     romme_history_modern_title: "Sur PaperGames",
     romme_history_modern_p1: "PaperGames joue la version allemande à deux jeux et six jokers pour 2 à 4 joueurs. La main est disposée sur deux rangées pour que chaque carte reste entièrement lisible sur un petit écran de liseuse.",
-    romme_history_modern_p1_store: "PaperGames joue la version allemande à deux jeux et six jokers pour 2 à 4 joueurs.."
+    romme_history_modern_p1_store: "PaperGames joue la version allemande à deux jeux et six jokers pour 2 à 4 joueurs..",
+  romme_sum_goal: "Débarrasse-toi de toutes tes cartes. Les cartes qu'il te reste à la fin d'une manche comptent comme pénalité ; le moins de points gagne.",
+  romme_sum_step1: "Pioche une carte : dans la pioche face cachée ou le dessus de la défausse.",
+  romme_sum_step2: "Si tu peux, pose des groupes d'au moins trois cartes : un brelan (même valeur, couleurs différentes) ou une suite (une seule couleur, dans l'ordre).",
+  romme_sum_step3: "Défausse une carte. Ensuite, le joueur suivant joue.",
+  romme_pic_melds: "Un brelan et une suite sont valables. Deux fois la même couleur, ce n'est pas un brelan.",
+  romme_pic_first: "La première fois, tes groupes doivent valoir au moins 40 points ensemble. Les figures valent 10, les autres leur nombre.",
+  romme_sum_end: "La manche se termine dès qu'un joueur n'a plus de cartes.",
+  romme_pic_all: "En haut : ta main. En bas : les groupes sur la table et ta dernière carte sur la défausse. Poser toute ta main en un seul tour double le score de la manche."
 });
 I18n.markTextLoaded("fr");

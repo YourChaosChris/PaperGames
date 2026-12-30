@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_skat_desc">Germany's classic card game for three: you against two computers, with bidding, the skat, Hand games, Grand and Null, and game values worked out after the official rules. French or German cards; a score list over many games.</p>
       <p data-i18n="sk_rules_intro">Skat after the official rules: three players, 32 cards, bidding, the skat and the game value.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="skat_sum_goal">One player, the declarer, plays against two and needs at least 61 of the 120 card points.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="skat_sum_step1">Bidding: tap a number to go on or pass. The highest bidder is the declarer.</li>
+          <li data-i18n="skat_sum_step2">The declarer takes the two cards of the skat, puts two away and names the game.</li>
+          <li data-i18n="skat_sum_step3">Follow the suit led. In a suit game the four jacks and that suit are trumps.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="skat-trumps"></div>
+          <figcaption data-i18n="skat_pic_trumps">All trumps when clubs are the game, the strongest first.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="skat_sum_end">After ten tricks the card points are counted: ace 11, ten 10, king 4, queen 3, jack 2.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="skat-value"></div>
+          <figcaption data-i18n="skat_pic_value">The game value: you have the two top jacks without a gap (with 2), plus 1 for the game, times 12 for clubs.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="sk_rules_basics_title">The rules</h2>
       <dl class="rule-list">
         <dt data-i18n="sk_term_deal">Cards and deal</dt>
@@ -133,5 +155,8 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="card-faces.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/skat.js"></script>
 </body>
 </html>

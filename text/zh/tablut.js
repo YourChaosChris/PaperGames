@@ -32,6 +32,15 @@ Object.assign(STRINGS.zh, {
     tablut_history_family_p1: "部分正因为有这样的文献记录，塔布鲁棋成为塔夫尔家族中最广为人知、历史意义也最重大的一员——在复原其众多近亲的规则时，从小巧的 7x7 Brandub 到庞大的 19x19 Alea Evangelii，人们最常以它作为参照基准。",
     tablut_history_brandub_link: "PaperGames 也收录了较小的 7x7 Brandub 变体，如果你想比较一下两种棋盘尺寸，不妨去看看。",
     tablut_history_version_title: "本应用的版本",
-    tablut_history_version_p1: "PaperGames 采用标准的 9x9 棋盘来演绎塔布鲁棋，配置 8 名攻方、8 名护卫和 1 位国王，并使用一套明确定义的现代围王规则（详见规则页面）——因为正如林奈自己的笔记所展示的那样，即便是文献记录最完整的塔夫尔史料，也仍在一些细节上留有解读的空间。"
+    tablut_history_version_p1: "PaperGames 采用标准的 9x9 棋盘来演绎塔布鲁棋，配置 8 名攻方、8 名护卫和 1 位国王，并使用一套明确定义的现代围王规则（详见规则页面）——因为正如林奈自己的笔记所展示的那样，即便是文献记录最完整的塔夫尔史料，也仍在一些细节上留有解读的空间。",
+  tablut_sum_goal: "两支不相等的阵营。白方想把王（王冠）送到角落，黑方想把王围住。",
+  tablut_sum_step1: "轻点你的棋子。",
+  tablut_sum_step2: "在水平或垂直方向上，点选任意远的空格。不能跳过棋子。",
+  tablut_sum_step3: "如果敌方棋子被你移动的棋子和另一枚你的棋子夹在中间，就把它移出棋盘。",
+  tablut_pic_capture: "黑方走到白棋旁边，被两枚黑棋夹住并被拿走。",
+  tablut_pic_safe: "自己走到两个敌人之间是安全的。只有刚移动的棋子会捕获。",
+  tablut_sum_end: "王到达角落则白方获胜。王被四面敌人包围则黑方获胜。无法移动的一方输。",
+  tablut_pic_escape: "王到达角落：白方获胜。",
+  tablut_pic_surround: "第4枚黑棋围住王：黑方获胜。"
 });
 I18n.markTextLoaded("zh");

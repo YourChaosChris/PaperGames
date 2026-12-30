@@ -30,6 +30,13 @@ Object.assign(STRINGS.zh, {
     futoshiki_history_spread_p1: "和许多同类数字谜题一样，它最先在日本为人所知。在2000年代中期的数独热潮之后，其他地方的报纸和谜题杂志也开始刊登它。",
     futoshiki_history_modern_title: "在PaperGames上",
     futoshiki_history_modern_p1: "这里的每道题都在你的设备上生成，并经过检查，确保只有唯一解，而且无需猜测就能解出。符号画成小三角形，而不是输入的字符，这样在电子墨水屏上也能保持又大又清晰。",
-    futoshiki_history_modern_p1_store: "这里的每道题都在你的设备上生成，并经过检查，确保只有唯一解，而且无需猜测就能解出。。"
+    futoshiki_history_modern_p1_store: "这里的每道题都在你的设备上生成，并经过检查，确保只有唯一解，而且无需猜测就能解出。。",
+  futoshiki_sum_goal: "填满格子，使每行每列的数字不重复，并且所有符号都成立。",
+  futoshiki_sum_step1: "点选格子，然后选择下方的数字。",
+  futoshiki_sum_step2: "三角形的尖端指向较小的数字。",
+  futoshiki_sum_step3: "从符号交汇处开始：必须小于相邻格子的格子不可能放最大数字。",
+  futoshiki_pic_chain: "四个格子依次递减，只能是1、2、3、4。",
+  futoshiki_sum_end: "所有格子都填满，行列中数字不重复，且所有符号成立时即为完成。",
+  futoshiki_pic_solved: "已完成的谜题。检查任意三角形，尖端指向较小的数字。"
 });
 I18n.markTextLoaded("zh");

@@ -32,6 +32,13 @@ Object.assign(STRINGS.en, {
     slitherlink_history_design_p2: "That language-independence is exactly what let it, like Nikoli's other logic puzzles, travel well: a Slitherlink grid published in a Japanese magazine needs no translation to be solved anywhere else in the world.",
     slitherlink_history_modern_title: "Joining the Wider Puzzle Family",
     slitherlink_history_modern_p1: "Slitherlink is generally said to have spread internationally on the same wave of interest in Nikoli's catalog that carried Sudoku to newspapers worldwide in the mid-2000s, appearing under various names - Fences and Loop the Loop both stuck in English - in puzzle books, magazines, and eventually mobile apps and websites everywhere.",
-    slitherlink_history_modern_p2: "It's now a well-established member of the same family this collection already includes several of: pure-deduction logic puzzles that need no shared language or arithmetic to enjoy, generated fresh here with a computer-verified guarantee that every board has exactly one valid solution, the same way this collection's Sudoku, Cross Sums, and Nonogram puzzles are."
+    slitherlink_history_modern_p2: "It's now a well-established member of the same family this collection already includes several of: pure-deduction logic puzzles that need no shared language or arithmetic to enjoy, generated fresh here with a computer-verified guarantee that every board has exactly one valid solution, the same way this collection's Sudoku, Cross Sums, and Nonogram puzzles are.",
+    slitherlink_sum_goal: "Draw one single closed loop along the dots. A number says how many sides of its square belong to the loop.",
+    slitherlink_sum_step1: "Tap between two dots to draw a line.",
+    slitherlink_sum_step2: "Tap again to cross that side out: here is surely no line.",
+    slitherlink_sum_step3: "The loop never branches and never crosses itself. A square without a number may have any number of lines.",
+    slitherlink_pic_step: "Next to a 0: none of its sides is used. So the 3 must use its other three sides.",
+    slitherlink_sum_end: "Solved when the lines form one closed loop and every number fits.",
+    slitherlink_pic_loop: "A small finished loop: the squares have exactly 3, 2 and 3 lines.",
 });
 I18n.markTextLoaded("en");

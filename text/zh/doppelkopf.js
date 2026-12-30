@@ -31,6 +31,13 @@ Object.assign(STRINGS.zh, {
     doppelkopf_history_origins_p2: "双副牌带来了这个游戏的独特之处：每张牌都有两张，哪一张先出很重要；而且同伴关系可以是秘密的，因为没人知道另一张梅花 Q 在谁手里。",
     doppelkopf_history_names_title: "牌桌多，规则也多",
     doppelkopf_history_names_p1: "长期以来，每个地区、俱乐部和家庭都按自己的规则玩，从红心 10 的大小到允许哪些独奏各不相同。20 世纪，玩家协会为比赛制定了统一规则，但在家里，许多牌友仍保留着自己的家规。",
-    doppelkopf_history_names_p2: "PaperGames 提供带“结婚”规则的普通局——几乎所有牌友都以同样方式玩的核心部分——并在规则页面说明省略了哪些附加规则。"
+    doppelkopf_history_names_p2: "PaperGames 提供带“结婚”规则的普通局——几乎所有牌友都以同样方式玩的核心部分——并在规则页面说明省略了哪些附加规则。",
+  doppelkopf_sum_goal: "两对两，取得的牌点比对方组合多。",
+  doppelkopf_sum_step1: "先出牌或再加一张牌。",
+  doppelkopf_sum_step2: "跟随领牌花色。主牌视为独立的花色。",
+  doppelkopf_sum_step3: "最大的主牌赢，没有主牌就是领出花色最大的牌赢。两张相同的牌先出的大，但第二张红桃10压过第一张红桃10。",
+  doppelkopf_pic_trumps: "主牌按强弱顺序排列，每张牌都有两张。",
+  doppelkopf_pic_re: "持有梅花皇后的两位玩家组成同盟（Re），起初没人知道是谁。",
+  doppelkopf_sum_end: "十二墩后，Re 需要在240点中取得至少121点，否则 Kontra 获胜。"
 });
 I18n.markTextLoaded("zh");

@@ -32,6 +32,12 @@ Object.assign(STRINGS.nl, {
     vl_history_grimm_title: "De sprookjes van Grimm",
     vl_history_grimm_p1: "Jacob en Wilhelm Grimm gaven in 1812 het eerste en in 1815 het tweede deel van hun Kinder- und Hausmärchen uit en werkten de verzameling tientallen jaren bij. Alle schurken van dit spel komen eruit: de heks uit Hans en Grietje, de wolf uit De wolf en de zeven geitjes en Roodkapje, Repelsteeltje, de stiefmoeder uit Sneeuwwitje, de tovenares uit Jorinde en Joringel en de dertiende wijze vrouw uit Doornroosje.",
     vl_history_here_title: "Sprookjesschurken bij PaperGames",
-    vl_history_here_p1: "De sprookjes zijn publiek domein. Het spel neemt er alleen de personages en een paar details uit over – het krijt en meel van de wolf, de cadeaus van de stiefmoeder, stro tot goud spinnen, de vloek en de spoel van de dertiende wijze vrouw – en geeft elke schurk een eigen plan, plekken en kaarten. De namen, afbeeldingen en spelregels zijn van PaperGames zelf en komen niet uit films of andere spellen."
+    vl_history_here_p1: "De sprookjes zijn publiek domein. Het spel neemt er alleen de personages en een paar details uit over – het krijt en meel van de wolf, de cadeaus van de stiefmoeder, stro tot goud spinnen, de vloek en de spoel van de dertiende wijze vrouw – en geeft elke schurk een eigen plan, plekken en kaarten. De namen, afbeeldingen en spelregels zijn van PaperGames zelf en komen niet uit films of andere spellen.",
+  villains_sum_goal: "Wees de eerste slechterik die alle stappen van je plan voltooit.",
+  villains_sum_step1: "Je hebt twee acties per beurt.",
+  villains_sum_step2: "Verzamel: neem twee kaarten, van de markt of van het deck.",
+  villains_sum_step3: "Stap: betaal de prijs met kaarten. Een kaart met het teken van de plek telt haar getal, feeënstof (✦) telt 2, elke andere kaart 1.",
+  villains_pic_pay: "Een stap op een sterplek kost 5, een held met sterkte 3 staat er: 8. Deze vier kaarten betalen het, en de held vertrekt.",
+  villains_sum_end: "Wanneer iemand het plan voltooit, wordt de ronde tot het einde gespeeld. Als meerdere klaar zijn, wint degene met de meeste waarde in de hand."
 });
 I18n.markTextLoaded("nl");

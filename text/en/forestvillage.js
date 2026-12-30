@@ -27,6 +27,12 @@ Object.assign(STRINGS.en, {
     fv_history_cards_title: "Cards in front of you",
     fv_history_cards_p1: "Cards stay in your village after building. Some give an immediate reward; production cards pay their goods on every second turn of yours, so they are worth most early in the game.",
     fv_history_here_title: "Forest Village in PaperGames",
-    fv_history_here_p1: "Forest Village combines a small forest map, a row of open cards and income from production cards. Version 4 (December 2026) replaced the earlier round structure: one squirrel that moves instead of several that are sent out, no seasons, no village limit and no discounts; the task cards and end bonuses count habitats. Computer games were used to check that every seat wins about equally often."
+    fv_history_here_p1: "Forest Village combines a small forest map, a row of open cards and income from production cards. Version 4 (December 2026) replaced the earlier round structure: one squirrel that moves instead of several that are sent out, no seasons, no village limit and no discounts; the task cards and end bonuses count habitats. Computer games were used to check that every seat wins about equally often.",
+    forestvillage_sum_goal: "Build a village with the most points.",
+    forestvillage_sum_step1: "Move your squirrel one or two steps up, down or sideways, never diagonally.",
+    forestvillage_sum_step2: "Take what the field gives. If another squirrel is there, you get less.",
+    forestvillage_sum_step3: "Then build one card if you can pay for it, or end your turn.",
+    forestvillage_pic_move: "The framed fields can be reached: from the middle all others, from a corner only five.",
+    forestvillage_sum_end: "After 16 turns each, the most points win: cards, 3 points for three cards of one habitat, and your task.",
 });
 I18n.markTextLoaded("en");

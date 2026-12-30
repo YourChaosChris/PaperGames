@@ -28,5 +28,11 @@ Object.assign(STRINGS.es, {
     fv_history_cards_p1: "Las cartas permanecen en tu aldea después de construirlas. Algunas dan una recompensa inmediata; las de producción entregan sus bienes al comienzo de cada segundo turno tuyo, por eso valen más al principio de la partida.",
     fv_history_here_title: "La Aldea del bosque en PaperGames",
     fv_history_here_p1: "Aldea del bosque combina un pequeño mapa del bosque, una fila de cartas abiertas e ingresos de cartas de producción. La versión 4 (diciembre de 2026) sustituyó la estructura anterior: una ardilla que se mueve en vez de varias figuras que salen, sin límite para la aldea ni descuentos; los objetivos y bonificaciones finales cuentan hábitats. Las partidas contra el ordenador sirvieron para comprobar que todos los puestos ganan con una frecuencia parecida.",
+  forestvillage_sum_goal: "Construye un pueblo con los más puntos.",
+  forestvillage_sum_step1: "Mueve tu ardilla uno o dos pasos arriba, abajo o de lado, nunca en diagonal.",
+  forestvillage_sum_step2: "Toma lo que da la casilla. Si hay otra ardilla, recibes menos.",
+  forestvillage_sum_step3: "Entonces construye una carta si puedes pagar, o termina tu turno.",
+  forestvillage_pic_move: "Se puede llegar a las casillas enmarcadas: desde el centro a todas las demás, desde una esquina solo a cinco.",
+  forestvillage_sum_end: "Tras 16 turnos cada uno, gana quien tenga más puntos: las cartas, 3 puntos por tres cartas de un mismo hábitat y tu tarea."
 });
 I18n.markTextLoaded("es");

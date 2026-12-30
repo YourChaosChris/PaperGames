@@ -36,6 +36,13 @@ Object.assign(STRINGS.de, {
     sk_history_rules_p1: "Der erste Versuch, die Regeln überall gleich zu machen, war ein Skatkongress am 7. August 1886 in Altenburg. 1899 wurde in Halle (Saale) der Deutsche Skatverband gegründet; sein Sitz ist Altenburg. Heute legt die Internationale Skatordnung die offiziellen Regeln fest.",
     sk_history_modern_title: "Skat heute",
     sk_history_modern_p1: "Am 1. Dezember 2001 wurde in Altenburg das Internationale Skatgericht gegründet. Im Dezember 2016 nahm die Deutsche UNESCO-Kommission Skat in das Bundesweite Verzeichnis des immateriellen Kulturerbes auf. PaperGames spielt nach den offiziellen Regeln ohne Ramsch, mit französischem oder deutschem Blatt, gezeichnet für Schwarz-Weiß-E-Ink, und rechnet jeden Spielwert Schritt für Schritt vor.",
-    sk_history_modern_p1_store: "Am 1. Dezember 2001 wurde in Altenburg das Internationale Skatgericht gegründet. Im Dezember 2016 nahm die Deutsche UNESCO-Kommission Skat in das Bundesweite Verzeichnis des immateriellen Kulturerbes auf. PaperGames spielt nach den offiziellen Regeln ohne Ramsch, mit französischem oder deutschem Blatt, und rechnet jeden Spielwert Schritt für Schritt vor."
+    sk_history_modern_p1_store: "Am 1. Dezember 2001 wurde in Altenburg das Internationale Skatgericht gegründet. Im Dezember 2016 nahm die Deutsche UNESCO-Kommission Skat in das Bundesweite Verzeichnis des immateriellen Kulturerbes auf. PaperGames spielt nach den offiziellen Regeln ohne Ramsch, mit französischem oder deutschem Blatt, und rechnet jeden Spielwert Schritt für Schritt vor.",
+    skat_sum_goal: "Einer, der Alleinspieler, spielt gegen zwei und braucht mindestens 61 der 120 Augen.",
+    skat_sum_step1: "Reizen: Tippe eine Zahl an oder passe. Wer am höchsten reizt, ist Alleinspieler.",
+    skat_sum_step2: "Der Alleinspieler nimmt die zwei Karten des Skats, drückt zwei und sagt das Spiel an.",
+    skat_sum_step3: "Bediene die angespielte Farbe. Im Farbspiel sind die vier Buben und diese Farbe Trumpf.",
+    skat_pic_trumps: "Alle Trümpfe im Kreuz-Spiel, der stärkste zuerst.",
+    skat_sum_end: "Nach zehn Stichen werden die Augen gezählt: Ass 11, Zehn 10, König 4, Dame 3, Bube 2.",
+    skat_pic_value: "Der Spielwert: Du hast die zwei höchsten Buben ohne Lücke (mit 2), plus 1 fürs Spiel, mal 12 für Kreuz.",
 });
 I18n.markTextLoaded("de");

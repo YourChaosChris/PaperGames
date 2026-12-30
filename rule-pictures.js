@@ -81,8 +81,18 @@ const RulePictures = (function () {
     return '<span class="pc-card pc-card-small">' + face.innerHTML + "</span>";
   }
   // Above and below, without an arrow: the caption says what is where.
-  const stack = (a, b) => '<span class="rule-pic-stack">' + a + b + "</span>";
+  const stack = (...parts) => '<span class="rule-pic-stack">' + parts.flat().join("") + "</span>";
   const cards = (names) => names.map(tile).join("");
+  // A French card name ("J♠") as the games' card object.
+  function french(name) {
+    return { rank: { A: 14, J: 11, Q: 12, K: 13 }[name.slice(0, -1)] || Number(name.slice(0, -1)), suit: { "♠": "S", "♥": "H", "♦": "D", "♣": "C" }[name.slice(-1)] };
+  }
+  // A German-suited card, as on the Schafkopf table: [rank, suit].
+  function gtile(c) {
+    const face = {};
+    GermanCards.renderTall(face, { rank: c[0], suit: c[1] });
+    return '<span class="pc-card pc-card-small">' + face.innerHTML + "</span>";
+  }
   // A group lying on the table, framed as in the game.
   const laid = (names) => '<span class="concan-meld romme-meld">' + cards(names) + "</span>";
   const hand = (names) => '<span class="rule-pic-hand">' + cards(names) + "</span>";
@@ -157,6 +167,8 @@ const RulePictures = (function () {
   }
   if (typeof document !== "undefined") document.addEventListener("DOMContentLoaded", fill);
 
-  return { TABLUT: TABLUT, ROMME: ROMME, ROW: ROW, SOLVED: SOLVED, PICTURES: PICTURES };
+  // The kit for the games in rule-pics/<slug>.js.
+  return { TABLUT: TABLUT, ROMME: ROMME, ROW: ROW, SOLVED: SOLVED, PICTURES: PICTURES,
+    INK: INK, svg: svg, gtile: gtile, french: french, stack: stack, line: line, text: text, pair: pair, group: group, mark: mark, board: board, tile: tile, cards: cards, next: next };
 })();
 if (typeof module !== "undefined") module.exports = RulePictures;

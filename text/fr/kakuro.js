@@ -31,6 +31,12 @@ Object.assign(STRINGS.fr, {
     kakuro_history_spread_p2: "Tout au long des années 1980, le jeu Sommes croisées est devenu l'un des jeux les plus populaires de Nikoli au Japon, se forgeant un public fidèle bien avant l'essor du Sudoku qui porterait plus tard le nom de Nikoli dans le reste du monde.",
     kakuro_history_modern_title: "Un jeu redécouvert",
     kakuro_history_modern_p1: "La notoriété internationale du jeu Sommes croisées est remontée au milieu des années 2000, dans le sillage de l'essor mondial du Sudoku dans les journaux, quand des rédacteurs de jeux en quête d'une suite se sont tournés vers les autres jeux de chiffres de Nikoli - faisant découvrir le jeu Sommes croisées à de nombreux joueurs occidentaux sous son nom japonais, alors même que le jeu avait été inventé des décennies plus tôt en Amérique du Nord.",
-    kakuro_history_modern_p2: "Cette histoire en deux temps se reflète dans la façon dont le jeu se résout encore aujourd'hui : une grille de Sommes croisées ne demande jamais de deviner, seulement la même élimination série par série qu'utilisaient déjà les joueurs du Cross Sums original de Dell - exprimée simplement chiffre par chiffre, un indice à la fois, exactement le principe que le générateur de cette collection utilise à l'envers pour construire une nouvelle grille à partir d'un remplissage aléatoire."
+    kakuro_history_modern_p2: "Cette histoire en deux temps se reflète dans la façon dont le jeu se résout encore aujourd'hui : une grille de Sommes croisées ne demande jamais de deviner, seulement la même élimination série par série qu'utilisaient déjà les joueurs du Cross Sums original de Dell - exprimée simplement chiffre par chiffre, un indice à la fois, exactement le principe que le générateur de cette collection utilise à l'envers pour construire une nouvelle grille à partir d'un remplissage aléatoire.",
+  kakuro_sum_goal: "Remplis chaque case blanche d'un chiffre de 1 à 9, de sorte que chaque ligne de cases donne la somme indiquée.",
+  kakuro_sum_step1: "Le chiffre en haut à droite d'une case noire est la somme des cases à sa droite.",
+  kakuro_sum_step2: "Le chiffre en bas à gauche est la somme des cases en dessous.",
+  kakuro_sum_step3: "Touche une case blanche, puis un chiffre. Un chiffre apparaît une seule fois dans chaque ligne.",
+  kakuro_pic_step: "4 dans deux cases est 1+3, et 3 est 1+2. Seul le 1 convient aux deux, donc il va dans le coin partagé.",
+  kakuro_sum_end: "Résolu quand toutes les cases sont remplies et que toutes les sommes correspondent."
 });
 I18n.markTextLoaded("fr");

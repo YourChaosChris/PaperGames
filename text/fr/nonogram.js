@@ -21,6 +21,14 @@ Object.assign(STRINGS.fr, {
     nonogram_history_spread_p2: "L'attrait du puzzle a fini par dépasser largement le seul jeu vidéo dédié : les pages de jeux des journaux l'ont adopté aux côtés du Sudoku pendant l'engouement pour les puzzles des années 2000, généralement sous le nom de Griddlers ou Hanjie, et il reste aujourd'hui un incontournable des livres de jeux et des applications.",
     nonogram_history_modern_title: "Un puzzle qui ne nécessite pas de deviner (en général)",
     nonogram_history_modern_p1: "Un Nonogramme bien construit est conçu pour être résolu par pure déduction logique, ligne par ligne, sans jamais avoir à deviner - c'est exactement la propriété que les puzzles propres à PaperGames vérifient avant d'être inclus, à l'aide d'un solveur par propagation de contraintes qui confirme que les indices de chaque image n'admettent qu'une seule grille valide.",
-    nonogram_history_modern_p2: "Ce n'est pas vrai de tous les ensembles d'indices possibles, cependant : comme le Démineur, la résolution générale des Nonogrammes a été prouvée NP-complète, ce qui signifie qu'un puzzle assez grand ou délibérément retors peut exiger de véritables tâtonnements par essais-erreurs pour être craqué - les puzzles bien conçus pour des humains sont spécifiquement construits pour éviter cela, ce qui constitue en soi un petit art."
+    nonogram_history_modern_p2: "Ce n'est pas vrai de tous les ensembles d'indices possibles, cependant : comme le Démineur, la résolution générale des Nonogrammes a été prouvée NP-complète, ce qui signifie qu'un puzzle assez grand ou délibérément retors peut exiger de véritables tâtonnements par essais-erreurs pour être craqué - les puzzles bien conçus pour des humains sont spécifiquement construits pour éviter cela, ce qui constitue en soi un petit art.",
+  nonogram_sum_goal: "Noircis les bonnes cases jusqu'à ce que l'image cachée apparaisse.",
+  nonogram_sum_step1: "Les chiffres à côté d'une ligne sont ses blocs noirs, dans l'ordre. Entre deux blocs il y a au moins une case vide.",
+  nonogram_sum_step2: "Choisis « Remplir » et touche une case dont tu es sûr.",
+  nonogram_sum_step3: "Choisis « Cocher X » pour les cases qui restent vides. Les croix ne sont que des notes.",
+  nonogram_pic_full: "3 1 dans cinq cases : il n'y a qu'une façon de le placer.",
+  nonogram_pic_overlap: "Un 4 dans cinq cases commence à gauche ou un plus à droite. Les trois cases du milieu sont noires dans les deux cas.",
+  nonogram_sum_end: "Résolu quand exactement les cases de l'image sont noires.",
+  nonogram_pic_solved: "Une image finie avec ses chiffres."
 });
 I18n.markTextLoaded("fr");

@@ -36,6 +36,13 @@ Object.assign(STRINGS.pl, {
     sk_history_rules_p1: "Pierwszą próbą ujednolicenia zasad był kongres graczy w skata 7 sierpnia 1886 roku w Altenburgu. W 1899 roku założono w Halle (Saale) Niemiecki Związek Skata; jego siedziba mieści się w Altenburgu. Dziś oficjalne zasady określa Międzynarodowy Regulamin Skata.",
     sk_history_modern_title: "Skat dziś",
     sk_history_modern_p1: "1 grudnia 2001 roku założono w Altenburgu Międzynarodowy Sąd Skata. W grudniu 2016 roku Niemiecka Komisja ds. UNESCO wpisała skata na krajową listę niematerialnego dziedzictwa kulturowego. PaperGames gra według oficjalnych zasad bez Ramscha, kartami francuskimi lub niemieckimi narysowanymi dla czarno-białego e-papieru, i wylicza krok po kroku wartość każdej gry.",
-    sk_history_modern_p1_store: "1 grudnia 2001 roku założono w Altenburgu Międzynarodowy Sąd Skata. W grudniu 2016 roku Niemiecka Komisja ds. UNESCO wpisała skata na krajową listę niematerialnego dziedzictwa kulturowego. PaperGames gra według oficjalnych zasad bez Ramscha, kartami francuskimi lub niemieckimi, i wylicza krok po kroku wartość każdej gry."
+    sk_history_modern_p1_store: "1 grudnia 2001 roku założono w Altenburgu Międzynarodowy Sąd Skata. W grudniu 2016 roku Niemiecka Komisja ds. UNESCO wpisała skata na krajową listę niematerialnego dziedzictwa kulturowego. PaperGames gra według oficjalnych zasad bez Ramscha, kartami francuskimi lub niemieckimi, i wylicza krok po kroku wartość każdej gry.",
+  skat_sum_goal: "Jeden gracz, rozgrywający, gra przeciw dwóm i potrzebuje co najmniej 61 ze 120 punktów w kartach.",
+  skat_sum_step1: "Licytacja: dotknij liczby, aby licytować dalej, albo pasuj. Kto da najwięcej, rozgrywa.",
+  skat_sum_step2: "Rozgrywający bierze dwie karty ze skata, odkłada dwie i ogłasza grę.",
+  skat_sum_step3: "Dokładaj do koloru wyjścia. W grze w kolor atu to cztery walety i ten kolor.",
+  skat_pic_trumps: "Wszystkie atu, gdy trefl jest grą, od najsilniejszego.",
+  skat_sum_end: "Po dziesięciu lewach liczy się punkty kart: as 11, dziesiątka 10, król 4, dama 3, walet 2.",
+  skat_pic_value: "Wartość gry: masz dwa najwyższe walety bez przerwy (z 2), plus 1 za grę, razy 12 za trefl."
 });
 I18n.markTextLoaded("pl");

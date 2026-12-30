@@ -29,6 +29,13 @@ Object.assign(STRINGS.es, {
     shogi_history_spread_p2: "Sea cual sea su origen exacto, la regla de colocación transforma el carácter del juego: el material casi nunca se elimina de forma permanente, las partidas rara vez se estancan por un simple intercambio de material, y un ataque agresivo puede alimentarse indefinidamente con todo lo que el atacante ya haya capturado.",
     shogi_history_modern_title: "Una tradición profesional viva",
     shogi_history_modern_p1: "El Shogi ha mantenido una tradición ininterrumpida de torneos profesionales en Japón desde el periodo Edo (siglos XVII-XIX), cuando el shogunato Tokugawa financió un sistema hereditario de casas de jugadores profesionales, un linaje que evolucionó hasta la moderna Asociación Japonesa de Shogi, fundada en 1924.",
-    shogi_history_modern_p2: "El shogi informático quedó durante mucho tiempo por detrás del ajedrez informático debido al enorme factor de ramificación que introduce la regla de colocación, pero a mediados de la década de 2010 programas como Ponanza ya habían derrotado de forma decisiva a los mejores profesionales, provocando los mismos debates sobre el juego entre humanos y ordenadores que el ajedrez había vivido una década o dos antes."
+    shogi_history_modern_p2: "El shogi informático quedó durante mucho tiempo por detrás del ajedrez informático debido al enorme factor de ramificación que introduce la regla de colocación, pero a mediados de la década de 2010 programas como Ponanza ya habían derrotado de forma decisiva a los mejores profesionales, provocando los mismos debates sobre el juego entre humanos y ordenadores que el ajedrez había vivido una década o dos antes.",
+  shogi_sum_goal: "Da jaque mate al rey enemigo.",
+  shogi_sum_step1: "Toca tu pieza, entonces una casilla marcada. Tus piezas apártan de ti.",
+  shogi_sum_step2: "En las tres últimas filas la mayoría de las piezas pueden promoverse: se vuelven más fuertes.",
+  shogi_sum_step3: "Una pieza capturada es tuya. En vez de mover, más tarde puedes soltarla en una casilla vacía.",
+  shogi_pic_promote: "El peón cruza la línea gruesa a las tres filas traseras y se convierte en peón promovido.",
+  shogi_pic_drop: "La torre captura a un general de plata. Va a tu mano (cuadro discontinuo) y más tarde vuelve al tablero, ahora de tu lado.",
+  shogi_sum_end: "La partida termina cuando un rey está en jaque mate: está atacado y nada puede salvarlo."
 });
 I18n.markTextLoaded("es");

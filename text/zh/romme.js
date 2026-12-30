@@ -56,6 +56,14 @@ Object.assign(STRINGS.zh, {
     romme_history_origins_p1: "Rommé 属于拉米牌家族：玩家收集同点组和顺子并摊到桌上的纸牌游戏。纸牌游戏史学者把墨西哥游戏 Conquian 列为这类游戏中最古老的之一；PaperGames 上以 Concan 收录。",
     romme_history_modern_title: "在 PaperGames 上",
     romme_history_modern_p1: "PaperGames 进行德式版本，用两副牌和六张王牌，供2至4人玩。手牌分两行排列，即使在小小的电子阅读器屏幕上，每张牌也能完整看清。",
-    romme_history_modern_p1_store: "PaperGames 进行德式版本，用两副牌和六张王牌，供2至4人玩。手牌分两行排列，每张牌也能完整看清。"
+    romme_history_modern_p1_store: "PaperGames 进行德式版本，用两副牌和六张王牌，供2至4人玩。手牌分两行排列，每张牌也能完整看清。",
+  romme_sum_goal: "把手中的牌全部出完。回合结束时仍持有的牌计为罚分，分数最少者获胜。",
+  romme_sum_step1: "抽一张牌：可以从背面朝上的牌堆或最上面的弃牌堆抽取。",
+  romme_sum_step2: "如果可能，摆出至少三张的组合：套是同点数不同花色的组，顺子是同花色顺序的牌。",
+  romme_sum_step3: "弃掉一张牌。然后轮到下一个玩家。",
+  romme_pic_melds: "套和顺子都可以。同花色的两张不算套。",
+  romme_pic_first: "第一次摆出时，这些组合加起来至少要40分。人头牌算10分，其他按点数算。",
+  romme_sum_end: "只要有玩家手牌为空，回合结束。",
+  romme_pic_all: "上方是你的手牌，下方是桌面上的组合和弃牌堆的最后一张牌。一次性出完手中的所有牌可使该局得分翻倍。"
 });
 I18n.markTextLoaded("zh");

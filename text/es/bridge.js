@@ -39,6 +39,12 @@ Object.assign(STRINGS.es, {
     br_history_contract_title: "Subasta y contrato",
     br_history_contract_p1: "En la década de 1890 el bridge se hizo popular en Gran Bretaña y Estados Unidos; en 1894 Lord Brougham lo llevó al Portland Club de Londres. En el bridge de subasta (1904) los jugadores pujaban por el contrato. En 1925 Harold Stirling Vanderbilt y otros cambiaron la puntuación para que solo las bazas declaradas y hechas contaran para manga y slam: el bridge de contrato. En pocos años, «bridge» pasó a significar bridge de contrato.",
     br_history_modern_title: "Hoy",
-    br_history_modern_p1: "La Federación Mundial de Bridge se fundó en 1958. El Chicago, la forma corta de cuatro manos, debe su nombre al Standard Club de Chicago, donde nació; la enciclopedia de juegos de Goren de 1961 lo describe. PaperGames juega bridge de contrato con puntuación Chicago o rubber."
+    br_history_modern_p1: "La Federación Mundial de Bridge se fundó en 1958. El Chicago, la forma corta de cuatro manos, debe su nombre al Standard Club de Chicago, donde nació; la enciclopedia de juegos de Goren de 1961 lo describe. PaperGames juega bridge de contrato con puntuación Chicago o rubber.",
+  bridge_sum_goal: "Tú y tu socio quieren ganar muchas entronadas como prometiste en la subasta.",
+  bridge_sum_step1: "Subasta: «2 corazones» significa seis más dos bazas con corazones como triunfo. Tres «paso» la terminan.",
+  bridge_sum_step2: "Cada jugador juega una carta. Sigue el palo de salida si puedes.",
+  bridge_sum_step3: "Gana la baza el triunfo más alto; si no hay, la carta más alta del palo de salida.",
+  bridge_pic_trick: "Los corazones son triunfo y se sale con picas. Quien no tiene picas juega el 2 de corazones y gana.",
+  bridge_sum_end: "Tras 13 bazas el contrato se cumple o no y se dan los puntos. Aquí cuatro manos forman un rubber."
 });
 I18n.markTextLoaded("es");

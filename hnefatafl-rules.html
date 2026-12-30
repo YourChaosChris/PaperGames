@@ -79,6 +79,36 @@
       <p class="game-lead" data-i18n="home_hnefatafl_desc">An asymmetric Norse game: the king must escape, the attackers must trap him. Local 2-player or vs. the built-in engine.</p>
       <p data-i18n="hnefatafl_rules_intro">A quick reference for how PaperGames plays this ancient Norse siege game (the Brandub variant, on a 7x7 board) - useful if you're rusty, or learning.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="hnefatafl_sum_goal">Two unequal sides. White wants to bring its king (crown) to a corner. Black wants to surround the king.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="hnefatafl_sum_step1">Tap one of your pieces.</li>
+          <li data-i18n="hnefatafl_sum_step2">Tap a free square in a straight line, sideways or up and down, as far as you like. You cannot jump over pieces, and only the king may use the middle square and the corners.</li>
+          <li data-i18n="hnefatafl_sum_step3">If an enemy piece is now caught between your moved piece and another of yours, it is taken off the board.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="hnefatafl-capture"></div>
+          <figcaption data-i18n="hnefatafl_pic_capture">Black moves next to the white piece. It is caught between two black pieces and is taken.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="hnefatafl-safe"></div>
+          <figcaption data-i18n="hnefatafl_pic_safe">Moving between two enemies yourself is safe. Only the piece that just moved captures.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="hnefatafl_sum_end">White wins when the king reaches a corner. Black wins when the king has enemies on all four sides; the edge of the board counts as one of them.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="hnefatafl-escape"></div>
+          <figcaption data-i18n="hnefatafl_pic_escape">The king reaches the corner: White wins.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="hnefatafl-surround"></div>
+          <figcaption data-i18n="hnefatafl_pic_surround">At the edge of the board three black pieces are enough: Black wins.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="hnefatafl_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt><span class="hnefatafl-icon-piece hnefatafl-icon-piece-defender" aria-hidden="true"></span> <span data-i18n="hnefatafl_term_setup">The setup</span></dt>
@@ -118,5 +148,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/hnefatafl.js"></script>
 </body>
 </html>

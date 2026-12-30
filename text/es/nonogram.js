@@ -21,6 +21,14 @@ Object.assign(STRINGS.es, {
     nonogram_history_spread_p2: "El atractivo del puzle resultó viajar mucho más allá de los videojuegos dedicados: las páginas de puzles de los periódicos lo adoptaron junto al Sudoku durante el auge de los puzles de la década de 2000, normalmente bajo el nombre de Griddlers o Hanjie, y sigue siendo un básico de los libros de puzles y las apps hoy en día.",
     nonogram_history_modern_title: "Un puzle que (normalmente) no necesita adivinar",
     nonogram_history_modern_p1: "Un nonograma bien construido está diseñado para poder resolverse solo mediante deducción lógica pura, línea a línea, sin necesidad de adivinar nunca, que es exactamente la propiedad que se comprueba en los propios puzles de PaperGames antes de incluirlos, usando un solucionador de propagación de restricciones que confirma que las pistas de cada imagen admiten una única cuadrícula válida.",
-    nonogram_history_modern_p2: "Eso no es cierto para cualquier conjunto de pistas posible, sin embargo: al igual que el Buscaminas, se ha demostrado que resolver nonogramas en general es NP-completo, lo que significa que un puzle lo bastante grande o deliberadamente adverso puede requerir auténtico tanteo al estilo de la vuelta atrás para resolverse; los puzles bien diseñados para resolutores humanos están construidos específicamente para evitar eso, lo cual es en sí mismo una pequeña forma de arte."
+    nonogram_history_modern_p2: "Eso no es cierto para cualquier conjunto de pistas posible, sin embargo: al igual que el Buscaminas, se ha demostrado que resolver nonogramas en general es NP-completo, lo que significa que un puzle lo bastante grande o deliberadamente adverso puede requerir auténtico tanteo al estilo de la vuelta atrás para resolverse; los puzles bien diseñados para resolutores humanos están construidos específicamente para evitar eso, lo cual es en sí mismo una pequeña forma de arte.",
+  nonogram_sum_goal: "Ensombrece las casillas correctas hasta que aparezca la imagen oculta.",
+  nonogram_sum_step1: "Los números al lado de una línea son sus bloques negros, en orden. Entre dos bloques hay al menos una casilla vacía.",
+  nonogram_sum_step2: "Elige «Rellenar» y toca una casilla de la que estás seguro.",
+  nonogram_sum_step3: "Elige «Marcar X» para las casillas que están vacías. Las cruces son solo notas.",
+  nonogram_pic_full: "3 1 en cinco casillas: solo hay una manera de colocarlo.",
+  nonogram_pic_overlap: "Un 4 en cinco casillas empieza a la izquierda o una más a la derecha. Las tres casillas del medio son negras en cualquier caso.",
+  nonogram_sum_end: "Resuelto cuando exactamente las casillas de la imagen son negras.",
+  nonogram_pic_solved: "Una imagen terminada con sus números."
 });
 I18n.markTextLoaded("es");

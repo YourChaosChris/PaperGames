@@ -38,6 +38,14 @@ Object.assign(STRINGS.en, {
     go_history_spread_p2: "This professional tradition is why Go terminology worldwide still often uses Japanese words - \"go,\" \"dan\" and \"sente\" all entered English through Japan, even though the game itself is Chinese in origin.",
     go_history_modern_title: "Go Meets Artificial Intelligence",
     go_history_modern_p1: "Go reached the West gradually over the 20th century, but for decades computers found it far harder to play well than chess - its huge branching factor defeated brute-force search.",
-    go_history_modern_p2: "That changed in March 2016, when Google DeepMind's AlphaGo defeated 18-time world champion Lee Sedol 4-1, a result many AI researchers had expected to take another decade. It remains one of the landmark moments in the history of artificial intelligence."
+    go_history_modern_p2: "That changed in March 2016, when Google DeepMind's AlphaGo defeated 18-time world champion Lee Sedol 4-1, a result many AI researchers had expected to take another decade. It remains one of the landmark moments in the history of artificial intelligence.",
+    go_sum_goal: "Surround more of the board than your opponent.",
+    go_sum_step1: "Tap an empty crossing to place a stone. Black starts. Stones never move.",
+    go_sum_step2: "The free points directly beside a stone or a connected group are its liberties.",
+    go_sum_step3: "Fill the last liberty of an enemy group and it is taken off the board.",
+    go_pic_liberties: "A single stone in the open has four liberties (small squares).",
+    go_pic_capture: "Black fills the last liberty: the white stone is taken.",
+    go_sum_end: "When both players pass one after the other, the points are counted: your stones plus the empty points only you surround. White gets 7.5 extra.",
+    go_pic_end: "On this tiny board Black has 5 stones and 5 points, White the same plus 7.5: White wins.",
 });
 I18n.markTextLoaded("en");

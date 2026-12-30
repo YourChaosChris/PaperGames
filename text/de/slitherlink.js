@@ -32,6 +32,13 @@ Object.assign(STRINGS.de, {
     slitherlink_history_design_p2: "Genau diese Sprachunabhängigkeit ließ es, wie Nikolis andere Logikrätsel, sich gut verbreiten: Ein in einem japanischen Magazin veröffentlichtes Slitherlink-Gitter braucht keine Übersetzung, um anderswo auf der Welt gelöst zu werden.",
     slitherlink_history_modern_title: "Teil der größeren Rätselfamilie",
     slitherlink_history_modern_p1: "Slitherlink verbreitete sich nach gängiger Darstellung international durch dieselbe Welle des Interesses an Nikolis Katalog, die Sudoku Mitte der 2000er in Zeitungen weltweit brachte, und tauchte unter verschiedenen Namen auf - im Englischen setzten sich sowohl Fences als auch Loop the Loop durch - in Rätselbüchern, Zeitschriften und schließlich überall in mobilen Apps und auf Webseiten.",
-    slitherlink_history_modern_p2: "Es ist heute ein fest etabliertes Mitglied derselben Familie, von der diese Sammlung bereits mehrere enthält: reine Logikrätsel, die keine gemeinsame Sprache oder Rechenkunst erfordern, hier frisch erzeugt mit einer computergeprüften Garantie, dass jedes Spielfeld genau eine gültige Lösung hat - genauso wie die Sudoku-, Kreuzsummen- und Nonogram-Rätsel dieser Sammlung."
+    slitherlink_history_modern_p2: "Es ist heute ein fest etabliertes Mitglied derselben Familie, von der diese Sammlung bereits mehrere enthält: reine Logikrätsel, die keine gemeinsame Sprache oder Rechenkunst erfordern, hier frisch erzeugt mit einer computergeprüften Garantie, dass jedes Spielfeld genau eine gültige Lösung hat - genauso wie die Sudoku-, Kreuzsummen- und Nonogram-Rätsel dieser Sammlung.",
+    slitherlink_sum_goal: "Zeichne entlang der Punkte eine einzige geschlossene Schleife. Eine Zahl sagt, wie viele Seiten ihres Feldes zur Schleife gehören.",
+    slitherlink_sum_step1: "Tippe zwischen zwei Punkte, um eine Linie zu ziehen.",
+    slitherlink_sum_step2: "Tippe noch einmal, um die Seite auszukreuzen: Hier verläuft sicher keine Linie.",
+    slitherlink_sum_step3: "Die Schleife verzweigt und kreuzt sich nie. Ein Feld ohne Zahl darf beliebig viele Linien haben.",
+    slitherlink_pic_step: "Neben einer 0: Keine ihrer Seiten wird benutzt. Also braucht die 3 ihre drei anderen Seiten.",
+    slitherlink_sum_end: "Gelöst ist das Rätsel, wenn die Linien eine geschlossene Schleife bilden und jede Zahl stimmt.",
+    slitherlink_pic_loop: "Eine kleine fertige Schleife: Die Felder haben genau 3, 2 und 3 Linien.",
 });
 I18n.markTextLoaded("de");

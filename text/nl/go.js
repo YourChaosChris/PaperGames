@@ -38,6 +38,14 @@ Object.assign(STRINGS.nl, {
     go_history_spread_p2: "Aan deze professionele traditie is het te danken dat de Go-terminologie wereldwijd nog vaak Japanse woorden gebruikt - \"go\", \"dan\" en \"sente\" kwamen allemaal via Japan in andere talen terecht, ook al is het spel zelf Chinees van oorsprong.",
     go_history_modern_title: "Go Ontmoet Kunstmatige Intelligentie",
     go_history_modern_p1: "Go bereikte het Westen geleidelijk in de loop van de 20e eeuw, maar computers vonden het decennialang veel moeilijker om goed te spelen dan schaken - de enorme vertakkingsgraad versloeg brute-force-zoekmethodes.",
-    go_history_modern_p2: "Dat veranderde in maart 2016, toen Google DeepMinds AlphaGo de 18-voudig wereldkampioen Lee Sedol met 4-1 versloeg, een resultaat dat veel AI-onderzoekers pas nog een decennium later hadden verwacht. Het blijft een van de mijlpalen in de geschiedenis van kunstmatige intelligentie."
+    go_history_modern_p2: "Dat veranderde in maart 2016, toen Google DeepMinds AlphaGo de 18-voudig wereldkampioen Lee Sedol met 4-1 versloeg, een resultaat dat veel AI-onderzoekers pas nog een decennium later hadden verwacht. Het blijft een van de mijlpalen in de geschiedenis van kunstmatige intelligentie.",
+  go_sum_goal: "Omsluit meer van het bord dan je tegenstander.",
+  go_sum_step1: "Tik op een leeg kruispunt om een steen te plaatsen. Zwart begint. Stenen bewegen nooit.",
+  go_sum_step2: "De vrije punten direct naast een steen of een verbonden groep zijn haar vrijheden.",
+  go_sum_step3: "Vul de laatste vrijheid van een vijandige groep en die wordt van het bord gehaald.",
+  go_pic_liberties: "Een losse steen in de open ruimte heeft vier vrijheden (kleine vakjes).",
+  go_pic_capture: "Zwart vult de laatste vrijheid: de witte steen wordt weggenomen.",
+  go_sum_end: "Wanneer beide spelers achter elkaar passen, worden de punten geteld: jouw stenen plus de lege punten die alleen jij omsluit. Wit krijgt 7,5 extra.",
+  go_pic_end: "Op dit kleine bord heeft Zwart 5 stenen en 5 punten, Wit hetzelfde plus 7,5: Wit wint."
 });
 I18n.markTextLoaded("nl");

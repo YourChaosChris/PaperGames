@@ -32,6 +32,12 @@ Object.assign(STRINGS.fr, {
     vl_history_grimm_title: "Les contes de Grimm",
     vl_history_grimm_p1: "Jacob et Wilhelm Grimm publièrent en 1812 le premier volume de leurs Contes de l’enfance et du foyer, en 1815 le second, et remanièrent le recueil pendant des décennies. Tous les méchants de ce jeu en viennent : la sorcière de Hansel et Gretel, le loup du Loup et les sept chevreaux et du Petit Chaperon rouge, Grigrigredinmenufretin, la belle-mère de Blanche-Neige, la magicienne de Jorinde et Joringel et la treizième fée de La Belle au bois dormant.",
     vl_history_here_title: "Les méchants des contes dans PaperGames",
-    vl_history_here_p1: "Les contes appartiennent au domaine public. Le jeu n’en reprend que les personnages et quelques détails – la craie et la farine du loup, les cadeaux de la belle-mère, la paille changée en or, le sort et le fuseau de la treizième fée – et donne à chaque méchant son propre plan, ses lieux et ses cartes. Les noms, les images et les règles du jeu sont propres à PaperGames et ne viennent pas de films ou d’autres jeux."
+    vl_history_here_p1: "Les contes appartiennent au domaine public. Le jeu n’en reprend que les personnages et quelques détails – la craie et la farine du loup, les cadeaux de la belle-mère, la paille changée en or, le sort et le fuseau de la treizième fée – et donne à chaque méchant son propre plan, ses lieux et ses cartes. Les noms, les images et les règles du jeu sont propres à PaperGames et ne viennent pas de films ou d’autres jeux.",
+  villains_sum_goal: "Sois le premier méchant à finir toutes les étapes de ton plan.",
+  villains_sum_step1: "Tu as deux actions par tour.",
+  villains_sum_step2: "Collecte : prends deux cartes, du marché ou du paquet.",
+  villains_sum_step3: "Étape : paie son prix avec des cartes. Une carte avec le signe du lieu vaut son nombre, la poudre de fée (✦) vaut 2, toute autre carte 1.",
+  villains_pic_pay: "Une étape à un lieu étoilé coûte 5, un héros de force 3 est là : 8. Ces quatre cartes paient, et le héros part.",
+  villains_sum_end: "Quand quelqu'un termine son plan, on finit le tour de table. Si plusieurs terminent, la plus grande valeur restée en main gagne."
 });
 I18n.markTextLoaded("fr");

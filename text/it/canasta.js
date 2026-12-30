@@ -39,6 +39,13 @@ Object.assign(STRINGS.it, {
     cn_history_spread_title: "Verso gli Stati Uniti",
     cn_history_spread_p1: "Josefina Artayeta de Viel portò il gioco a New York nel 1949. Negli anni Cinquanta la canasta divenne una moda negli Stati Uniti; l'interesse calò negli anni Sessanta, ma esistono ancora club e leghe. Dagli Stati Uniti arrivò in Gran Bretagna e nell'Europa continentale.",
     cn_history_name_title: "Il nome",
-    cn_history_name_p1: "«Canasta» in spagnolo significa cesto. Il nome viene probabilmente dal vassoio o cesto che conteneva il mazzo al centro del tavolo. Santos e Serrato non si assicurarono mai alcun diritto sul gioco e quindi non guadagnarono nulla dal suo successo successivo."
+    cn_history_name_p1: "«Canasta» in spagnolo significa cesto. Il nome viene probabilmente dal vassoio o cesto che conteneva il mazzo al centro del tavolo. Santos e Serrato non si assicurarono mai alcun diritto sul gioco e quindi non guadagnarono nulla dal suo successo successivo.",
+  canasta_sum_goal: "Cala combinazioni di carte uguali e arriva per primo a 5000 punti (partita corta: 2000).",
+  canasta_sum_step1: "Pesca due carte, o prendi tutto il pozzo degli scarti.",
+  canasta_sum_step2: "Cala combinazioni di almeno tre carte uguali. I due e i jolly (★) possono sostituire.",
+  canasta_sum_step3: "Scarta una carta.",
+  canasta_pic_melds: "Una combinazione ha bisogno di almeno due carte vere del suo valore.",
+  canasta_sum_end: "La smazzata finisce quando qualcuno non ha più carte e ha almeno due canaste. Una canasta è una combinazione di sette o più carte.",
+  canasta_pic_canasta: "Sette carte con un due e un jolly: una canasta mista, 300 punti in più."
 });
 I18n.markTextLoaded("it");

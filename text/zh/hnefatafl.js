@@ -22,6 +22,15 @@ Object.assign(STRINGS.zh, {
     hnefatafl_history_design_p1: "与国际象棋不同，塔夫尔棋的双方完全不对称：一支规模较小的守护力量，要在棋盘中央保护一位国王，面对数量明显占优的围攻大军——而且双方追求的目标截然不同，一方要逃脱，另一方要围捕，而不是共同追求“消灭对方国王”这一个目标。",
     hnefatafl_history_design_p2: "正是这种不对称性，造就了如此多的变体：不同地区、不同世纪流传下来的棋盘尺寸从 7x7 一直到 19x19 都有记载，围困国王的规则也各不相同——因为与国际象棋不同，在这款游戏随着国际象棋传遍欧洲而逐渐式微之前，从未有过一套统一的规则手册将它标准化。",
     hnefatafl_history_version_title: "本应用的版本",
-    hnefatafl_history_version_p1: "PaperGames 采用规模较小的 Brandub 变体（7x7 棋盘，历史上多与爱尔兰相关），并为移动和吃子制定了一套明确、自洽的规则——因为现存的历史文献在一些细节问题上确实存在分歧，本应用没有选择严格照搬某一个特定的中世纪复原方案。"
+    hnefatafl_history_version_p1: "PaperGames 采用规模较小的 Brandub 变体（7x7 棋盘，历史上多与爱尔兰相关），并为移动和吃子制定了一套明确、自洽的规则——因为现存的历史文献在一些细节问题上确实存在分歧，本应用没有选择严格照搬某一个特定的中世纪复原方案。",
+  hnefatafl_sum_goal: "两支不相等的阵营。白方想把王（王冠）送到角落，黑方想把王围住。",
+  hnefatafl_sum_step1: "轻点你的棋子。",
+  hnefatafl_sum_step2: "在水平或垂直方向上点选任意远的空格，不能跳过棋子，且只有王可以使用中间格子和角落。",
+  hnefatafl_sum_step3: "如果敌方棋子被你移动的棋子和另一枚你的棋子夹在中间，就把它移出棋盘。",
+  hnefatafl_pic_capture: "黑方走到白棋旁边，被两枚黑棋夹住并被拿走。",
+  hnefatafl_pic_safe: "自己走到两个敌人之间是安全的。只有刚移动的棋子会捕获。",
+  hnefatafl_sum_end: "王到达角落则白方获胜。王被四面敌人围住（棋盘边缘算作一个）则黑方获胜。",
+  hnefatafl_pic_escape: "王到达角落：白方获胜。",
+  hnefatafl_pic_surround: "在棋盘边缘只要有三枚黑棋围住即可，黑方获胜。"
 });
 I18n.markTextLoaded("zh");

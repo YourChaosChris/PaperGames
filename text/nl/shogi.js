@@ -29,6 +29,13 @@ Object.assign(STRINGS.nl, {
     shogi_history_spread_p2: "Wat de precieze oorsprong ook is, de neerzetregel verandert het karakter van het spel ingrijpend: materiaal verdwijnt vrijwel nooit permanent, partijen lopen zelden vast door simpele materiaaluitwisseling, en een agressieve aanval kan onbeperkt worden gevoed met wat de aanvaller al heeft geslagen.",
     shogi_history_modern_title: "Een Levende Professionele Traditie",
     shogi_history_modern_p1: "Shogi kent sinds de Edo-periode (17e-19e eeuw) een ononderbroken professionele toernooitraditie in Japan, toen het Tokugawa-shogunaat een erfelijk stelsel van professionele spelershuizen financierde - een lijn die uitgroeide tot de moderne Japan Shogi Association, opgericht in 1924.",
-    shogi_history_modern_p2: "Computer-Shogi liep lange tijd achter op computerschaken door de enorme vertakkingsgraad die de neerzetregel met zich meebrengt, maar halverwege de jaren 2010 versloegen programma's zoals Ponanza de beste menselijke professionals overtuigend, wat dezelfde debatten over mens-tegen-computer op gang bracht die het schaken één of twee decennia eerder had doorgemaakt."
+    shogi_history_modern_p2: "Computer-Shogi liep lange tijd achter op computerschaken door de enorme vertakkingsgraad die de neerzetregel met zich meebrengt, maar halverwege de jaren 2010 versloegen programma's zoals Ponanza de beste menselijke professionals overtuigend, wat dezelfde debatten over mens-tegen-computer op gang bracht die het schaken één of twee decennia eerder had doorgemaakt.",
+  shogi_sum_goal: "Schaakmat de vijandelijke koning.",
+  shogi_sum_step1: "Tik op je stuk, dan op een gemarkeerd vakje. Je stukken wijzen van je af.",
+  shogi_sum_step2: "In de drie verste rijen kunnen de meeste stukken promoveren: ze worden sterker.",
+  shogi_sum_step3: "Een gevangen stuk is van jou. In plaats van te verplaatsen kun je het later op een leeg vakje laten vallen.",
+  shogi_pic_promote: "De pion beweegt over de dikke lijn naar de drie verste rijen en wordt een gepromoveerde pion.",
+  shogi_pic_drop: "De toren slaat een zilveren generaal. Hij gaat in je hand (gestippelde vak) en later terug op het bord, nu aan jouw kant.",
+  shogi_sum_end: "Het spel eindigt als een koning schaakmat staat: hij wordt aangevallen en niets kan hem redden."
 });
 I18n.markTextLoaded("nl");

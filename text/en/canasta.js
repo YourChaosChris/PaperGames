@@ -39,6 +39,13 @@ Object.assign(STRINGS.en, {
     cn_history_spread_title: "To the United States",
     cn_history_spread_p1: "Josefina Artayeta de Viel brought the game to New York in 1949. In the 1950s Canasta became a craze in the United States; interest fell in the 1960s, but there are still clubs and leagues. From the United States it came to Great Britain and continental Europe.",
     cn_history_name_title: "The name",
-    cn_history_name_p1: "\"Canasta\" is Spanish for basket. The name probably comes from the tray or basket that held the stock in the middle of the table. Santos and Serrato never secured any rights to the game, so they earned nothing from its later success."
+    cn_history_name_p1: "\"Canasta\" is Spanish for basket. The name probably comes from the tray or basket that held the stock in the middle of the table. Santos and Serrato never secured any rights to the game, so they earned nothing from its later success.",
+    canasta_sum_goal: "Lay down sets of equal cards and reach 5000 points first (short game: 2000).",
+    canasta_sum_step1: "Draw two cards, or take the whole discard pile.",
+    canasta_sum_step2: "Lay down sets of at least three equal cards. Twos and jokers (★) can stand in.",
+    canasta_sum_step3: "Discard one card.",
+    canasta_pic_melds: "A set needs at least two real cards of its rank.",
+    canasta_sum_end: "A hand ends when someone has no cards left and has at least two canastas. A canasta is a set of seven or more.",
+    canasta_pic_canasta: "Seven cards with a two and a joker: a mixed canasta, 300 bonus points.",
 });
 I18n.markTextLoaded("en");

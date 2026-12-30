@@ -32,6 +32,12 @@ Object.assign(STRINGS.es, {
     vl_history_grimm_title: "Los cuentos de Grimm",
     vl_history_grimm_p1: "Jacob y Wilhelm Grimm publicaron en 1812 el primer tomo de sus Cuentos de la infancia y del hogar y en 1815 el segundo, y revisaron la colección durante décadas. Todos los villanos de este juego vienen de ella: la bruja de Hansel y Gretel, el lobo de El lobo y las siete cabritas y de Caperucita Roja, Rumpelstiltskin, la madrastra de Blancanieves, la hechicera de Jorinde y Joringel y la decimotercera sabia de La Bella Durmiente.",
     vl_history_here_title: "Villanos de cuento en PaperGames",
-    vl_history_here_p1: "Los cuentos son de dominio público. El juego solo toma de ellos los personajes y algunos detalles – la tiza y la harina del lobo, los regalos de la madrastra, hilar paja y convertirla en oro, la maldición y el huso de la decimotercera sabia – y da a cada villano un plan, lugares y cartas propios. Los nombres, las imágenes y las reglas del juego son de PaperGames y no proceden de películas ni de otros juegos."
+    vl_history_here_p1: "Los cuentos son de dominio público. El juego solo toma de ellos los personajes y algunos detalles – la tiza y la harina del lobo, los regalos de la madrastra, hilar paja y convertirla en oro, la maldición y el huso de la decimotercera sabia – y da a cada villano un plan, lugares y cartas propios. Los nombres, las imágenes y las reglas del juego son de PaperGames y no proceden de películas ni de otros juegos.",
+  villains_sum_goal: "Sé el primer villano en terminar todas las etapas de tu plan.",
+  villains_sum_step1: "Tienes dos acciones por turno.",
+  villains_sum_step2: "Recoge: toma dos cartas, del mercado o del mazo.",
+  villains_sum_step3: "Etapa: paga su precio con cartas. Una carta con el signo del lugar vale su número, el polvo de hadas (✦) vale 2, cualquier otra carta 1.",
+  villains_pic_pay: "Una etapa en un lugar estrellado cuesta 5, un héroe de fuerza 3 está ahí: 8. Estas cuatro cartas lo pagan, y el héroe se va.",
+  villains_sum_end: "Cuando alguien termina el plan, la ronda se juega hasta su fin. Si varios terminan, el que tenga más valor en la mano gana."
 });
 I18n.markTextLoaded("es");

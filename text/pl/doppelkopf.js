@@ -31,6 +31,13 @@ Object.assign(STRINGS.pl, {
     doppelkopf_history_origins_p2: "Podwójna talia wniosła to, co wyróżnia tę grę: każda karta występuje dwa razy, liczy się, która padnie pierwsza, a sojusze mogą być tajne, bo nikt nie wie, kto ma drugą damę trefl.",
     doppelkopf_history_names_title: "Wiele stołów, wiele zasad",
     doppelkopf_history_names_p1: "Przez długi czas każdy region, klub i rodzina grali według własnych zasad, od starszeństwa dziesiątek kier po dozwolone solówki. W XX wieku związki graczy ustaliły wspólne zasady turniejowe, ale w domu wiele grup trzyma się własnych zasad.",
-    doppelkopf_history_names_p2: "PaperGames oferuje grę normalną z weselem – rdzeń, który prawie każda grupa gra tak samo – i podaje na stronie zasad, jakie dodatki zostały pominięte."
+    doppelkopf_history_names_p2: "PaperGames oferuje grę normalną z weselem – rdzeń, który prawie każda grupa gra tak samo – i podaje na stronie zasad, jakie dodatki zostały pominięte.",
+  doppelkopf_sum_goal: "Dwa przeciw dwóm: wygrywaj więcej punktów kart niż druga para.",
+  doppelkopf_sum_step1: "Zagraj kartę lub dodaj jedną.",
+  doppelkopf_sum_step2: "Dokładaj do koloru wyjścia. Atu to osobny kolor.",
+  doppelkopf_sum_step3: "Wygrywa najstarsze atu, inaczej najstarsza karta w kolorze. Z dwóch równych kart wygrywa pierwsza, ale druga dziesiątka kier bije pierwszą.",
+  doppelkopf_pic_trumps: "Atu, od najsilniejszego. Każda karta występuje dwa razy.",
+  doppelkopf_pic_re: "Dwaj gracze z damą trefl grają razem (Re). Na początku nikt nie wie, kto to.",
+  doppelkopf_sum_end: "Po dwunastu lewach Re potrzebuje przynajmniej 121 z 240 punktów, w przeciwnym razie wygrywa Kontra."
 });
 I18n.markTextLoaded("pl");

@@ -39,6 +39,12 @@ Object.assign(STRINGS.de, {
     br_history_contract_title: "Reizung und Kontrakt",
     br_history_contract_p1: "In den 1890er-Jahren wurde Bridge in Großbritannien und den USA beliebt; 1894 brachte Lord Brougham es in den Londoner Portland Club. Beim Auktions-Bridge (1904) reizten die Spieler um den Kontrakt. 1925 änderten Harold Stirling Vanderbilt und andere die Wertung so, dass nur gereizte und gemachte Stiche für Partie und Schlemm zählten: Kontrakt-Bridge. Nach wenigen Jahren meinte „Bridge“ Kontrakt-Bridge.",
     br_history_modern_title: "Heute",
-    br_history_modern_p1: "1958 wurde die World Bridge Federation gegründet. Chicago, die Kurzform mit vier Spielen, ist nach dem Standard Club of Chicago benannt, wo es entstand; Gorens Spiele-Enzyklopädie von 1961 beschreibt es. PaperGames spielt Kontrakt-Bridge mit Chicago- oder Robber-Wertung."
+    br_history_modern_p1: "1958 wurde die World Bridge Federation gegründet. Chicago, die Kurzform mit vier Spielen, ist nach dem Standard Club of Chicago benannt, wo es entstand; Gorens Spiele-Enzyklopädie von 1961 beschreibt es. PaperGames spielt Kontrakt-Bridge mit Chicago- oder Robber-Wertung.",
+    bridge_sum_goal: "Du und dein Partner wollt so viele Stiche holen, wie ihr beim Reizen versprochen habt.",
+    bridge_sum_step1: "Reizen: Ein Gebot wie 2 Herz heißt sechs plus zwei Stiche mit Herz als Trumpf. Dreimal Passen beendet es.",
+    bridge_sum_step2: "Jeder spielt eine Karte. Bedient die angespielte Farbe, wenn ihr könnt.",
+    bridge_sum_step3: "Der höchste Trumpf gewinnt den Stich, sonst die höchste Karte der angespielten Farbe.",
+    bridge_pic_trick: "Herz ist Trumpf, Pik wurde angespielt. Wer kein Pik hat, spielt die Herz 2 und gewinnt.",
+    bridge_sum_end: "Nach 13 Stichen ist der Kontrakt erfüllt oder nicht, und es gibt Punkte. Vier Spiele bilden hier eine Runde.",
 });
 I18n.markTextLoaded("de");

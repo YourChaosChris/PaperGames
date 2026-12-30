@@ -30,6 +30,13 @@ Object.assign(STRINGS.it, {
     futoshiki_history_spread_p1: "Come molti rompicapi numerici del suo genere, si è fatto conoscere prima in Giappone. Sull'onda del boom del Sudoku a metà degli anni 2000, giornali e riviste di enigmistica di altri paesi hanno cominciato a pubblicarlo anche loro.",
     futoshiki_history_modern_title: "Su PaperGames",
     futoshiki_history_modern_p1: "Ogni rompicapo qui viene generato sul tuo dispositivo e controllato perché abbia esattamente una soluzione raggiungibile senza tirare a indovinare. I segni sono disegnati come piccoli triangoli invece che come caratteri digitati, così restano grandi e nitidi su uno schermo e-ink.",
-    futoshiki_history_modern_p1_store: "Ogni rompicapo qui viene generato sul tuo dispositivo e controllato perché abbia esattamente una soluzione raggiungibile senza tirare a indovinare.."
+    futoshiki_history_modern_p1_store: "Ogni rompicapo qui viene generato sul tuo dispositivo e controllato perché abbia esattamente una soluzione raggiungibile senza tirare a indovinare..",
+  futoshiki_sum_goal: "Riempi la griglia in modo che ogni numero appaia una volta in ogni riga e ogni colonna, e ogni segno regga.",
+  futoshiki_sum_step1: "Tocca una casella, poi un numero sotto la griglia.",
+  futoshiki_sum_step2: "La punta di un triangolo punta al numero più piccolo.",
+  futoshiki_sum_step3: "Inizia dove gli segni si incontrano: una casella che deve essere più piccola di un vicino non può contenere il numero più alto.",
+  futoshiki_pic_chain: "Quattro caselle, ognuna più piccola della successiva: solo 1, 2, 3, 4 va bene.",
+  futoshiki_sum_end: "Risolto quando ogni casella è piena, nessun numero si ripete in una riga o colonna e ogni segno regge.",
+  futoshiki_pic_solved: "Un puzzle risolto. Controlla qualsiasi triangolo: la punta è al numero più piccolo."
 });
 I18n.markTextLoaded("it");

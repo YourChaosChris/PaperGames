@@ -31,6 +31,13 @@ Object.assign(STRINGS.de, {
     doppelkopf_history_origins_p2: "Durch das doppelte Blatt kam das Besondere des Spiels hinzu: Jede Karte gibt es zweimal, also zählt, welche zuerst fällt, und Partnerschaften können geheim sein, weil niemand weiß, wer die andere Kreuz-Dame hat.",
     doppelkopf_history_names_title: "Viele Tische, viele Regeln",
     doppelkopf_history_names_p1: "Lange spielte jede Gegend, jeder Verein und jede Familie nach eigenen Regeln, von der Rangfolge der Herz-Zehnen bis zu den erlaubten Soli. Im 20. Jahrhundert legten Spielerverbände gemeinsame Regeln für Turniere fest, aber zu Hause behalten viele Runden ihre eigenen Hausregeln.",
-    doppelkopf_history_names_p2: "PaperGames bietet das Normalspiel mit Hochzeit – den Kern, den fast jede Runde gleich spielt – und sagt auf der Regelseite, welche Ergänzungen weggelassen sind."
+    doppelkopf_history_names_p2: "PaperGames bietet das Normalspiel mit Hochzeit – den Kern, den fast jede Runde gleich spielt – und sagt auf der Regelseite, welche Ergänzungen weggelassen sind.",
+    doppelkopf_sum_goal: "Zwei gegen zwei: Holt mehr Augen als das andere Paar.",
+    doppelkopf_sum_step1: "Spiele eine Karte aus oder lege eine dazu.",
+    doppelkopf_sum_step2: "Bediene die angespielte Farbe. Trumpf zählt als eigene Farbe.",
+    doppelkopf_sum_step3: "Der höchste Trumpf gewinnt, sonst die höchste Karte der Farbe. Von zwei gleichen gewinnt die erste, aber die zweite Herz 10 schlägt die erste.",
+    doppelkopf_pic_trumps: "Die Trümpfe, der stärkste zuerst. Jede Karte gibt es zweimal.",
+    doppelkopf_pic_re: "Die zwei Spieler mit einer Kreuz-Dame spielen zusammen (Re). Anfangs weiß niemand, wer das ist.",
+    doppelkopf_sum_end: "Nach zwölf Stichen braucht Re mindestens 121 der 240 Augen, sonst gewinnt Kontra.",
 });
 I18n.markTextLoaded("de");

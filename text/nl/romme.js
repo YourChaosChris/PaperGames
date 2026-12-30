@@ -56,6 +56,14 @@ Object.assign(STRINGS.nl, {
     romme_history_origins_p1: "Rommé hoort bij de rummyfamilie: kaartspellen waarin je sets en reeksen verzamelt en uitlegt. Kaartspelhistorici rekenen het Mexicaanse Conquian tot de oudste spellen van deze soort; op PaperGames staat het als Concan.",
     romme_history_modern_title: "Op PaperGames",
     romme_history_modern_p1: "PaperGames speelt de Duitse versie met twee spellen en zes jokers voor 2 tot 4 spelers. De hand ligt in twee rijen, zodat elke kaart ook op een klein e-readerscherm volledig leesbaar blijft.",
-    romme_history_modern_p1_store: "PaperGames speelt de Duitse versie met twee spellen en zes jokers voor 2 tot 4 spelers. De hand ligt in twee rijen, zodat elke kaart ook op een klein scherm volledig leesbaar blijft."
+    romme_history_modern_p1_store: "PaperGames speelt de Duitse versie met twee spellen en zes jokers voor 2 tot 4 spelers. De hand ligt in twee rijen, zodat elke kaart ook op een klein scherm volledig leesbaar blijft.",
+  romme_sum_goal: "Kom van al je kaarten af. Wat je nog houdt als een ronde eindigt, telt als strafpunten; de minste punten winnen.",
+  romme_sum_step1: "Pak één kaart: van de gedekte stapel of de bovenste van de aflegstapel.",
+  romme_sum_step2: "Als je kunt, leg groepen van minstens drie kaarten neer: een set (zelfde rang, verschillende kleuren) of een reeks (één kleur in volgorde).",
+  romme_sum_step3: "Leg één kaart af. Dan is de volgende speler aan de beurt.",
+  romme_pic_melds: "Een set en een reeks zijn oké. Twee keer dezelfde kleur is geen set.",
+  romme_pic_first: "De eerste keer moeten je groepen samen minstens 40 punten waard zijn. Beeldkaarten tellen 10, de anderen hun cijfer.",
+  romme_sum_end: "De ronde eindigt zodra iemand geen kaarten meer heeft.",
+  romme_pic_all: "Boven: je hand. Onder: de groepen op tafel en je laatste kaart op de aflegstapel. Als je je hele hand in één beurt neerlegt, verdubbelt de ronde."
 });
 I18n.markTextLoaded("nl");

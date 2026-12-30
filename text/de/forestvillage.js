@@ -28,5 +28,11 @@ Object.assign(STRINGS.de, {
     fv_history_cards_p1: "Karten bleiben nach dem Bau in deiner Siedlung. Manche bringen sofort einen Ertrag; Produktionskarten zahlen ihre Waren zu Beginn jedes zweiten eigenen Zugs und sind deshalb früh im Spiel besonders wertvoll.",
     fv_history_here_title: "Waldsiedlung in PaperGames",
     fv_history_here_p1: "Waldsiedlung verbindet eine kleine Waldkarte, eine Reihe offener Karten und Erträge aus Produktionskarten. Version 4 (Dezember 2026) hat die frühere Rundenstruktur ersetzt: ein ziehendes Eichhörnchen statt mehrerer ausgesandter Figuren, keine Obergrenze für die Siedlung und keine Rabatte; Aufgaben und Endboni zählen Lebensräume. Computerspiele dienten dazu zu prüfen, ob alle Plätze ungefähr gleich oft gewinnen.",
+    forestvillage_sum_goal: "Baue das Dorf mit den meisten Punkten.",
+    forestvillage_sum_step1: "Ziehe dein Eichhörnchen ein oder zwei Schritte nach oben, unten oder zur Seite, nie schräg.",
+    forestvillage_sum_step2: "Nimm, was das Feld gibt. Steht dort schon ein anderes Eichhörnchen, gibt es weniger.",
+    forestvillage_sum_step3: "Baue dann eine Karte, wenn du sie bezahlen kannst, oder beende den Zug.",
+    forestvillage_pic_move: "Die umrahmten Felder sind erreichbar: von der Mitte aus alle anderen, von einer Ecke nur fünf.",
+    forestvillage_sum_end: "Nach je 16 Zügen gewinnen die meisten Punkte: Karten, 3 Punkte für drei Karten eines Lebensraums und deine Aufgabe.",
 });
 I18n.markTextLoaded("de");

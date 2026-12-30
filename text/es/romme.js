@@ -56,6 +56,14 @@ Object.assign(STRINGS.es, {
     romme_history_origins_p1: "El Rommé pertenece a la familia del rummy: juegos de cartas en los que se reúnen tríos y escaleras y se bajan a la mesa. Los historiadores de los juegos de cartas cuentan el juego mexicano Conquián entre los más antiguos de este tipo; PaperGames lo ofrece como Concan.",
     romme_history_modern_title: "En PaperGames",
     romme_history_modern_p1: "PaperGames juega la versión alemana con dos barajas y seis comodines para 2 a 4 jugadores. La mano se muestra en dos filas para que cada carta se lea por completo en una pequeña pantalla de lector electrónico.",
-    romme_history_modern_p1_store: "PaperGames juega la versión alemana con dos barajas y seis comodines para 2 a 4 jugadores. La mano se muestra en dos filas para que cada carta se lea por completo."
+    romme_history_modern_p1_store: "PaperGames juega la versión alemana con dos barajas y seis comodines para 2 a 4 jugadores. La mano se muestra en dos filas para que cada carta se lea por completo.",
+  romme_sum_goal: "Deshazte de todas tus cartas. Las que te queden al final de una ronda cuentan como penalización; gana quien tenga menos puntos.",
+  romme_sum_step1: "Roba una carta: del mazo boca abajo o la de arriba del descarte.",
+  romme_sum_step2: "Si puedes, baja grupos de al menos tres cartas: un trío (mismo valor, palos distintos) o una escalera (un palo en orden).",
+  romme_sum_step3: "Descarta una carta. Entones, el siguiente jugador mueve.",
+  romme_pic_melds: "Un trío y una escalera valen. El mismo palo dos veces no es un trío.",
+  romme_pic_first: "La primera vez, tus grupos deben valer al menos 40 puntos juntos. Las figuras valen 10, las demás su número.",
+  romme_sum_end: "La ronda termina en cuanto alguien no tiene cartas.",
+  romme_pic_all: "Arriba: tu mano. Abajo: los grupos en la mesa y tu última carta en el descarte. Bajar toda la mano en un solo turno puntúa doble."
 });
 I18n.markTextLoaded("es");

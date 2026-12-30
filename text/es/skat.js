@@ -36,6 +36,13 @@ Object.assign(STRINGS.es, {
     sk_history_rules_p1: "El primer intento de unificar las reglas fue un congreso de jugadores de skat el 7 de agosto de 1886 en Altenburg. La federación alemana de skat se fundó en Halle (Saale) en 1899; su sede está en Altenburg. Hoy el Reglamento Internacional del Skat fija las reglas oficiales.",
     sk_history_modern_title: "El skat hoy",
     sk_history_modern_p1: "El Tribunal Internacional del Skat se fundó en Altenburg el 1 de diciembre de 2001. En diciembre de 2016, la Comisión Alemana para la UNESCO incluyó el skat en el registro nacional del patrimonio cultural inmaterial. PaperGames juega con las reglas oficiales sin Ramsch, con cartas francesas o alemanas dibujadas para tinta electrónica en blanco y negro, y calcula paso a paso el valor de cada juego.",
-    sk_history_modern_p1_store: "El Tribunal Internacional del Skat se fundó en Altenburg el 1 de diciembre de 2001. En diciembre de 2016, la Comisión Alemana para la UNESCO incluyó el skat en el registro nacional del patrimonio cultural inmaterial. PaperGames juega con las reglas oficiales sin Ramsch, con cartas francesas o alemanas dibujadas, y calcula paso a paso el valor de cada juego."
+    sk_history_modern_p1_store: "El Tribunal Internacional del Skat se fundó en Altenburg el 1 de diciembre de 2001. En diciembre de 2016, la Comisión Alemana para la UNESCO incluyó el skat en el registro nacional del patrimonio cultural inmaterial. PaperGames juega con las reglas oficiales sin Ramsch, con cartas francesas o alemanas dibujadas, y calcula paso a paso el valor de cada juego.",
+  skat_sum_goal: "Un jugador, el declarante, juega contra dos y necesita al menos 61 de los 120 puntos de las cartas.",
+  skat_sum_step1: "Subasta: toca un número para seguir, o pasa. Quien más puja es el declarante.",
+  skat_sum_step2: "El declarante toma las dos cartas del skat, descarta dos y anuncia el juego.",
+  skat_sum_step3: "Sigue el palo de salida. En un juego de palo, las cuatro jotas y ese palo son triunfos.",
+  skat_pic_trumps: "Todos los triunfos cuando se juega a tréboles, del más fuerte al más débil.",
+  skat_sum_end: "Tras diez bazas se cuentan los puntos: as 11, diez 10, rey 4, reina 3, jota 2.",
+  skat_pic_value: "El valor del juego: tienes las dos jotas más altas seguidas (con 2), más 1 por el juego, por 12 de los tréboles."
 });
 I18n.markTextLoaded("es");

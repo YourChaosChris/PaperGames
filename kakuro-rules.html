@@ -79,6 +79,24 @@
       <p class="game-lead" data-i18n="home_kakuro_desc">Fill white cells with digits 1-9 so every run sums to its clue, with no digit repeated within a run. Freshly generated, in three difficulty levels.</p>
       <p data-i18n="kakuro_rules_intro">A quick reference for how PaperGames plays Cross Sums - useful if you're rusty, or learning. Cross Sums is sometimes described as "crossword sudoku": instead of letters, every white square holds a digit, and instead of words, the clues are sums.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="kakuro_sum_goal">Fill every white square with a digit from 1 to 9, so that each line of squares adds up to its number.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="kakuro_sum_step1">The number in the top right of a black square is the sum of the squares to its right.</li>
+          <li data-i18n="kakuro_sum_step2">The number in the bottom left is the sum of the squares below it.</li>
+          <li data-i18n="kakuro_sum_step3">Tap a white square, then a digit. A digit appears only once in each line.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="kakuro-step"></div>
+          <figcaption data-i18n="kakuro_pic_step">4 in two squares is 1+3, and 3 is 1+2. Only the 1 fits both, so it goes into the shared corner.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="kakuro_sum_end">Solved when every square is filled and every sum fits.</p>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="kakuro_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt><span class="kakuro-icon" aria-hidden="true"></span> <span data-i18n="kakuro_term_board">The grid</span></dt>
@@ -129,5 +147,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/kakuro.js"></script>
 </body>
 </html>

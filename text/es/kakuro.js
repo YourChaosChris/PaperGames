@@ -31,6 +31,12 @@ Object.assign(STRINGS.es, {
     kakuro_history_spread_p2: "A lo largo de los años ochenta, el juego Sumas cruzadas se convirtió en uno de los pasatiempos más populares de Nikoli en Japón, ganando allí seguidores mucho antes del auge del Sudoku que después llevaría el nombre de Nikoli al resto del mundo.",
     kakuro_history_modern_title: "Un pasatiempo redescubierto",
     kakuro_history_modern_p1: "La proyección internacional del juego Sumas cruzadas volvió a crecer a mediados de la década de 2000, a raíz del auge mundial del Sudoku en los periódicos, cuando los editores de pasatiempos que buscaban un sucesor recurrieron a otros puzles numéricos de Nikoli - lo que hizo que muchos aficionados occidentales conocieran el juego Sumas cruzadas por primera vez bajo su nombre japonés, aunque el puzle en sí se había inventado décadas antes en Norteamérica.",
-    kakuro_history_modern_p2: "Esa historia en dos etapas se refleja en cómo se resuelve el puzle todavía hoy: una cuadrícula de Sumas cruzadas nunca requiere adivinar, solo la misma eliminación serie por serie que ya usaban los aficionados al Cross Sums original de Dell - expresada simplemente dígito a dígito, una pista cada vez, el mismo principio que el generador de esta colección usa al revés para construir un puzle nuevo a partir de una cuadrícula rellenada al azar."
+    kakuro_history_modern_p2: "Esa historia en dos etapas se refleja en cómo se resuelve el puzle todavía hoy: una cuadrícula de Sumas cruzadas nunca requiere adivinar, solo la misma eliminación serie por serie que ya usaban los aficionados al Cross Sums original de Dell - expresada simplemente dígito a dígito, una pista cada vez, el mismo principio que el generador de esta colección usa al revés para construir un puzle nuevo a partir de una cuadrícula rellenada al azar.",
+  kakuro_sum_goal: "Rellena cada casilla blanca con un dígito del 1 al 9, de modo que cada línea de casillas sume su número.",
+  kakuro_sum_step1: "El número en la esquina superior derecha de una casilla negra es la suma de las casillas a su derecha.",
+  kakuro_sum_step2: "El número en la esquina inferior izquierda es la suma de las casillas debajo.",
+  kakuro_sum_step3: "Toca una casilla blanca, entonces un dígito. Un dígito aparece solo una vez en cada línea.",
+  kakuro_pic_step: "4 en dos casillas es 1+3, y 3 es 1+2. Solo el 1 encaja en ambas, así que va a la esquina compartida.",
+  kakuro_sum_end: "Resuelto cuando todas las casillas están llenas y todas las sumas encajan."
 });
 I18n.markTextLoaded("es");

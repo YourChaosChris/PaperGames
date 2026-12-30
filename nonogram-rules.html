@@ -79,6 +79,32 @@
       <p class="game-lead" data-i18n="home_nonograms_desc">Use row and column number clues to reveal a hidden picture, one cell at a time. A fresh, uniquely-solvable puzzle in three sizes.</p>
       <p data-i18n="nonogram_rules_intro">A quick reference for how PaperGames plays Nonograms (also called Griddlers) - useful if you're rusty, or learning.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="nonogram_sum_goal">Blacken the right squares until the hidden picture appears.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="nonogram_sum_step1">The numbers beside a line are its black blocks, in order. Between two blocks there is at least one empty square.</li>
+          <li data-i18n="nonogram_sum_step2">Choose “Fill” and tap a square you are sure about.</li>
+          <li data-i18n="nonogram_sum_step3">Choose “Mark X” for squares that stay empty. The crosses are only notes.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="nonogram-full"></div>
+          <figcaption data-i18n="nonogram_pic_full">3 1 in five squares: there is only one way to place it.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="nonogram-overlap"></div>
+          <figcaption data-i18n="nonogram_pic_overlap">A 4 in five squares starts left or one further right. The three middle squares are black either way.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="nonogram_sum_end">Solved when exactly the squares of the picture are black.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="nonogram-solved"></div>
+          <figcaption data-i18n="nonogram_pic_solved">A finished picture with its numbers.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="nonogram_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt><span class="nonogram-icon" aria-hidden="true"></span> <span data-i18n="nonogram_term_clues">Reading the clues</span></dt>
@@ -116,5 +142,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/nonogram.js"></script>
 </body>
 </html>

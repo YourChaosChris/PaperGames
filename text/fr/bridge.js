@@ -39,6 +39,12 @@ Object.assign(STRINGS.fr, {
     br_history_contract_title: "Enchères et contrat",
     br_history_contract_p1: "Dans les années 1890, le bridge est devenu populaire en Grande-Bretagne et aux États-Unis ; en 1894, Lord Brougham l'a introduit au Portland Club de Londres. Au bridge aux enchères (1904), les joueurs enchérissaient pour le contrat. En 1925, Harold Stirling Vanderbilt et d'autres ont changé la marque pour que seules les levées annoncées et faites comptent pour la manche et le chelem : le bridge contrat. En quelques années, « bridge » a désigné le bridge contrat.",
     br_history_modern_title: "Aujourd'hui",
-    br_history_modern_p1: "La Fédération mondiale de bridge a été fondée en 1958. Le Chicago, la forme courte en quatre donnes, porte le nom du Standard Club de Chicago, où il est né ; l'encyclopédie des jeux de Goren de 1961 le décrit. PaperGames joue le bridge contrat avec la marque Chicago ou robre."
+    br_history_modern_p1: "La Fédération mondiale de bridge a été fondée en 1958. Le Chicago, la forme courte en quatre donnes, porte le nom du Standard Club de Chicago, où il est né ; l'encyclopédie des jeux de Goren de 1961 le décrit. PaperGames joue le bridge contrat avec la marque Chicago ou robre.",
+  bridge_sum_goal: "Toi et ton partenaire voulez gagner autant de levées que promis à l'enchère.",
+  bridge_sum_step1: "Enchères : « 2 cœurs » veut dire six plus deux levées avec cœur comme atout. Trois « passe » les terminent.",
+  bridge_sum_step2: "Chaque joueur joue une carte. Fournis la couleur demandée si tu peux.",
+  bridge_sum_step3: "Le plus fort atout remporte la levée, sinon la plus forte carte de la couleur demandée.",
+  bridge_pic_trick: "Cœur est atout et pique est demandé. Le joueur sans pique joue le 2 de cœur et gagne.",
+  bridge_sum_end: "Après 13 levées, le contrat est réussi ou chuté et les points sont donnés. Ici, quatre donnes font un robre."
 });
 I18n.markTextLoaded("fr");

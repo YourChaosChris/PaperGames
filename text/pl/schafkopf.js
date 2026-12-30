@@ -35,6 +35,13 @@ Object.assign(STRINGS.pl, {
     sf_history_name_title: "Nazwa",
     sf_history_name_p1: "Nie wiadomo, skąd pochodzi nazwa. Wyjaśnienie z kreskami kredy tworzącymi głowę owcy nie jest udowodnione, a wywodzenie jej od beczki („Schaff”) znawcy uważają za obalone.",
     sf_history_modern_title: "Schafkopf dziś",
-    sf_history_modern_p1: "Wspólne zasady ustaliło w 1989 roku Bawarskie Stowarzyszenie Schafkopfa; w 2007 roku Schafkopfschule opublikowała poprawioną wersję. PaperGames gra w długi Schafkopf 32 kartami, Sauspiel, Wenz i Solo, liczy tylko punkty i pomija inne odmiany, takie jak Ramsch."
+    sf_history_modern_p1: "Wspólne zasady ustaliło w 1989 roku Bawarskie Stowarzyszenie Schafkopfa; w 2007 roku Schafkopfschule opublikowała poprawioną wersję. PaperGames gra w długi Schafkopf 32 kartami, Sauspiel, Wenz i Solo, liczy tylko punkty i pomija inne odmiany, takie jak Ramsch.",
+  schafkopf_sum_goal: "Strona grająca potrzebuje co najmniej 61 z 120 punktów kart.",
+  schafkopf_sum_step1: "Po kolei każdy gracz pasuje lub ogłasza grę.",
+  schafkopf_sum_step2: "Sauspiel: wzywasz asa („świnię”). Kto go ma, jest twoim partnerem, na początku w tajemnicy.",
+  schafkopf_sum_step3: "Dokładaj do koloru wyjścia. Atu to wszystkie obery, wszystkie untery i kiery.",
+  schafkopf_pic_trumps: "Atu w Sauspiel, od najsilniejszego: Ober, potem Unter, potem kier.",
+  schafkopf_pic_call: "Masz karty zielone, ale nie masz zielonego asa: możesz go wezwać.",
+  schafkopf_sum_end: "Po ośmiu lewach liczy się punkty w kartach: as 11, dziesiątka 10, król 4, ober 3, unter 2."
 });
 I18n.markTextLoaded("pl");

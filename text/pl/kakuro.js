@@ -31,6 +31,12 @@ Object.assign(STRINGS.pl, {
     kakuro_history_spread_p2: "W latach 80. Zadanie „Krzyżówka sumowa” stało się jedną z najpopularniejszych łamigłówek Nikoli w Japonii, zdobywając tam wiernych fanów na długo przed boomem na Sudoku, który później poniósł nazwę Nikoli na resztę świata.",
     kakuro_history_modern_title: "Odkryta na nowo łamigłówka",
     kakuro_history_modern_p1: "Międzynarodowa popularność zadania „Krzyżówka sumowa” wzrosła ponownie w połowie lat 2000., w cieniu światowego, gazetowego boomu na Sudoku, gdy redaktorzy łamigłówek szukający następcy zwrócili się ku innym liczbowym łamigłówkom Nikoli - dzięki czemu wielu zachodnich graczy po raz pierwszy poznało zadanie „Krzyżówka sumowa” pod jego japońską nazwą, choć sama łamigłówka została wynaleziona dekady wcześniej w Ameryce Północnej.",
-    kakuro_history_modern_p2: "Ta dwuetapowa historia znajduje odbicie w tym, jak łamigłówkę rozwiązuje się do dziś: plansza zadania „Krzyżówka sumowa” nigdy nie wymaga zgadywania, tylko tej samej eliminacji ciąg po ciągu, jakiej używali gracze rozwiązujący oryginalne Cross Sums wydawnictwa Dell - wyrażonej po prostu cyfra po cyfrze, jedna wskazówka naraz, dokładnie tej samej zasady, którą generator tej kolekcji stosuje odwrotnie, by zbudować nową łamigłówkę z losowo wypełnionej planszy."
+    kakuro_history_modern_p2: "Ta dwuetapowa historia znajduje odbicie w tym, jak łamigłówkę rozwiązuje się do dziś: plansza zadania „Krzyżówka sumowa” nigdy nie wymaga zgadywania, tylko tej samej eliminacji ciąg po ciągu, jakiej używali gracze rozwiązujący oryginalne Cross Sums wydawnictwa Dell - wyrażonej po prostu cyfra po cyfrze, jedna wskazówka naraz, dokładnie tej samej zasady, którą generator tej kolekcji stosuje odwrotnie, by zbudować nową łamigłówkę z losowo wypełnionej planszy.",
+  kakuro_sum_goal: "Wypełnij każde białe pole cyfrą od 1 do 9, tak by każda linia kwadratów sumowała się do podanej liczby.",
+  kakuro_sum_step1: "Liczba w prawym górnym rogu czarnego kwadratu jest sumą kwadratów po jego prawej stronie.",
+  kakuro_sum_step2: "Liczba w lewym dolnym rogu jest sumą kwadratów pod nim.",
+  kakuro_sum_step3: "Dotknij białego kwadratu, potem cyfrę. Cyfra pojawia się tylko raz w każdym wierszu lub kolumnie.",
+  kakuro_pic_step: "4 w dwóch kwadratach to 1+3, a 3 to 1+2. Tylko 1 pasuje do obu, więc trafia do wspólnego rogu.",
+  kakuro_sum_end: "Rozwiązane, gdy każde pole jest wypełnione i wszystkie sumy pasują."
 });
 I18n.markTextLoaded("pl");

@@ -31,6 +31,12 @@ Object.assign(STRINGS.de, {
     kakuro_history_spread_p2: "In den 1980er-Jahren wurde das Rätsel zu einem von Nikolis beliebtesten Rätseln in Japan und gewann dort schon lange vor dem Sudoku-Boom eine treue Anhängerschaft, der später auch Nikolis Namen in den Rest der Welt tragen sollte.",
     kakuro_history_modern_title: "Ein wiederentdecktes Rätsel",
     kakuro_history_modern_p1: "Die internationale Bekanntheit des Rätsels stieg Mitte der 2000er-Jahre erneut, im Windschatten von Sudokus weltweitem Zeitungs-Boom, als Rätselredakteure auf der Suche nach einem Nachfolgehit sich Nikolis anderen Zahlenrätseln zuwandten - wodurch viele westliche Löser das Rätsel zum ersten Mal unter seinem japanischen Namen kennenlernten, obwohl das Rätsel selbst Jahrzehnte zuvor in Nordamerika erfunden worden war.",
-    kakuro_history_modern_p2: "Diese zweistufige Geschichte spiegelt sich darin, wie das Rätsel bis heute gelöst wird: Ein Kreuzsummen-Gitter erfordert nie Raten, sondern nur dasselbe lauf-für-lauf-Ausschlussverfahren, das schon die Löser von Dells ursprünglichem Cross Sums nutzten - nur Ziffer für Ziffer, ein Hinweis nach dem anderen ausgedrückt, genau das Prinzip, das der Generator dieser Sammlung umgekehrt nutzt, um aus einem zufällig gefüllten Gitter ein frisches Rätsel zu bauen."
+    kakuro_history_modern_p2: "Diese zweistufige Geschichte spiegelt sich darin, wie das Rätsel bis heute gelöst wird: Ein Kreuzsummen-Gitter erfordert nie Raten, sondern nur dasselbe lauf-für-lauf-Ausschlussverfahren, das schon die Löser von Dells ursprünglichem Cross Sums nutzten - nur Ziffer für Ziffer, ein Hinweis nach dem anderen ausgedrückt, genau das Prinzip, das der Generator dieser Sammlung umgekehrt nutzt, um aus einem zufällig gefüllten Gitter ein frisches Rätsel zu bauen.",
+    kakuro_sum_goal: "Fülle jedes weiße Feld mit einer Ziffer von 1 bis 9, so dass jede Feldreihe zusammen ihre Zahl ergibt.",
+    kakuro_sum_step1: "Die Zahl oben rechts in einem schwarzen Feld ist die Summe der Felder rechts davon.",
+    kakuro_sum_step2: "Die Zahl unten links ist die Summe der Felder darunter.",
+    kakuro_sum_step3: "Tippe ein weißes Feld an, dann eine Ziffer. In jeder Feldreihe kommt eine Ziffer nur einmal vor.",
+    kakuro_pic_step: "4 in zwei Feldern ist 1+3, und 3 ist 1+2. Nur die 1 passt zu beiden, also gehört sie in das gemeinsame Feld.",
+    kakuro_sum_end: "Gelöst ist das Rätsel, wenn jedes Feld gefüllt ist und jede Summe stimmt.",
 });
 I18n.markTextLoaded("de");

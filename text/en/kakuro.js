@@ -31,6 +31,12 @@ Object.assign(STRINGS.en, {
     kakuro_history_spread_p2: "Through the 1980s, the puzzle grew into one of Nikoli's most popular puzzles in Japan, developing a following there well before the Sudoku boom that would later carry Nikoli's name to the rest of the world.",
     kakuro_history_modern_title: "A Puzzle Rediscovered",
     kakuro_history_modern_p1: "The puzzle's international profile rose again in the mid-2000s in the wake of Sudoku's worldwide newspaper boom, as puzzle editors looking for a follow-up act turned to Nikoli's other number puzzles - introducing the puzzle to many Western solvers for the first time under its Japanese name, even though the puzzle itself had been invented decades earlier in North America.",
-    kakuro_history_modern_p2: "That two-stage history is reflected in how the puzzle is still solved today: a Cross Sums grid never needs guesswork, only the same run-by-run elimination Dell's original Cross Sums solvers used - simply expressed digit by digit, one clue at a time, the same principle this collection's generator uses in reverse to build a fresh puzzle out of a randomly filled grid."
+    kakuro_history_modern_p2: "That two-stage history is reflected in how the puzzle is still solved today: a Cross Sums grid never needs guesswork, only the same run-by-run elimination Dell's original Cross Sums solvers used - simply expressed digit by digit, one clue at a time, the same principle this collection's generator uses in reverse to build a fresh puzzle out of a randomly filled grid.",
+    kakuro_sum_goal: "Fill every white square with a digit from 1 to 9, so that each line of squares adds up to its number.",
+    kakuro_sum_step1: "The number in the top right of a black square is the sum of the squares to its right.",
+    kakuro_sum_step2: "The number in the bottom left is the sum of the squares below it.",
+    kakuro_sum_step3: "Tap a white square, then a digit. A digit appears only once in each line.",
+    kakuro_pic_step: "4 in two squares is 1+3, and 3 is 1+2. Only the 1 fits both, so it goes into the shared corner.",
+    kakuro_sum_end: "Solved when every square is filled and every sum fits.",
 });
 I18n.markTextLoaded("en");

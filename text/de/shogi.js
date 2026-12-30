@@ -29,6 +29,13 @@ Object.assign(STRINGS.de, {
     shogi_history_spread_p2: "Wie auch immer ihr genauer Ursprung war – die Einsetzregel verändert den Charakter des Spiels grundlegend: Material verschwindet fast nie dauerhaft, Partien kommen selten durch bloßen Materialtausch zum Stillstand, und ein aggressiver Angriff kann unbegrenzt mit bereits geschlagenem Material weitergeführt werden.",
     shogi_history_modern_title: "Eine lebendige professionelle Tradition",
     shogi_history_modern_p1: "Shogi trägt seit der Edo-Zeit (17.–19. Jahrhundert) eine durchgehende professionelle Turniertradition in Japan, als das Tokugawa-Shogunat ein erbliches Haussystem professioneller Spieler finanzierte – eine Linie, aus der die moderne, 1924 gegründete Japan Shogi Association hervorging.",
-    shogi_history_modern_p2: "Computer-Shogi hinkte dem Computerschach lange wegen des durch die Einsetzregel enorm vergrößerten Verzweigungsfaktors hinterher, doch Mitte der 2010er-Jahre besiegten Programme wie Ponanza die besten menschlichen Profispieler deutlich – und lösten damit dieselben Debatten über Mensch-gegen-Computer aus, die das Schach ein bis zwei Jahrzehnte zuvor durchlaufen hatte."
+    shogi_history_modern_p2: "Computer-Shogi hinkte dem Computerschach lange wegen des durch die Einsetzregel enorm vergrößerten Verzweigungsfaktors hinterher, doch Mitte der 2010er-Jahre besiegten Programme wie Ponanza die besten menschlichen Profispieler deutlich – und lösten damit dieselben Debatten über Mensch-gegen-Computer aus, die das Schach ein bis zwei Jahrzehnte zuvor durchlaufen hatte.",
+    shogi_sum_goal: "Setze den gegnerischen König matt.",
+    shogi_sum_step1: "Tippe deine Figur an, dann ein markiertes Feld. Deine Figuren zeigen von dir weg.",
+    shogi_sum_step2: "In den drei hintersten Reihen dürfen die meisten Figuren befördert werden: Sie werden stärker.",
+    shogi_sum_step3: "Eine geschlagene Figur gehört dir. Statt zu ziehen kannst du sie später auf ein freies Feld einsetzen.",
+    shogi_pic_promote: "Der Bauer zieht über die dicke Linie in die drei hinteren Reihen und wird zum beförderten Bauern.",
+    shogi_pic_drop: "Der Turm schlägt einen Silbergeneral. Er wandert in deine Hand (gestrichelter Kasten) und kommt später wieder aufs Brett, jetzt auf deiner Seite.",
+    shogi_sum_end: "Das Spiel endet, wenn ein König matt ist: Er wird angegriffen, und nichts kann ihn retten.",
 });
 I18n.markTextLoaded("de");

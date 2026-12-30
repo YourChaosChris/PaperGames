@@ -36,6 +36,13 @@ Object.assign(STRINGS.it, {
     sk_history_rules_p1: "Il primo tentativo di rendere le regole uguali ovunque fu un congresso di giocatori di skat il 7 agosto 1886 ad Altenburg. La federazione tedesca di skat fu fondata a Halle (Saale) nel 1899; la sua sede è ad Altenburg. Oggi il Regolamento internazionale dello skat fissa le regole ufficiali.",
     sk_history_modern_title: "Lo skat oggi",
     sk_history_modern_p1: "Il Tribunale internazionale dello skat fu fondato ad Altenburg il 1° dicembre 2001. Nel dicembre 2016 la Commissione tedesca per l'UNESCO ha inserito lo skat nell'elenco nazionale del patrimonio culturale immateriale. PaperGames gioca con le regole ufficiali senza Ramsch, con carte francesi o tedesche disegnate per l'inchiostro elettronico in bianco e nero, e calcola passo per passo il valore di ogni gioco.",
-    sk_history_modern_p1_store: "Il Tribunale internazionale dello skat fu fondato ad Altenburg il 1° dicembre 2001. Nel dicembre 2016 la Commissione tedesca per l'UNESCO ha inserito lo skat nell'elenco nazionale del patrimonio culturale immateriale. PaperGames gioca con le regole ufficiali senza Ramsch, con carte francesi o tedesche disegnate, e calcola passo per passo il valore di ogni gioco."
+    sk_history_modern_p1_store: "Il Tribunale internazionale dello skat fu fondato ad Altenburg il 1° dicembre 2001. Nel dicembre 2016 la Commissione tedesca per l'UNESCO ha inserito lo skat nell'elenco nazionale del patrimonio culturale immateriale. PaperGames gioca con le regole ufficiali senza Ramsch, con carte francesi o tedesche disegnate, e calcola passo per passo il valore di ogni gioco.",
+  skat_sum_goal: "Un giocatore, il dichiarante, gioca contro due e ha bisogno di almeno 61 dei 120 punti carta.",
+  skat_sum_step1: "Asta: tocca un numero per continuare, o passa. Chi offre di più è il dichiarante.",
+  skat_sum_step2: "Il dichiarante prende le due carte dello skat, ne scarta due e dichiara il gioco.",
+  skat_sum_step3: "Rispondi al seme d'uscita. In un gioco a seme, i quattro fanti e quel seme sono briscole.",
+  skat_pic_trumps: "Tutte le briscole quando si gioca a fiori, dalla più forte.",
+  skat_sum_end: "Dopo dieci prese si contano i punti: asso 11, dieci 10, re 4, donna 3, fante 2.",
+  skat_pic_value: "Il valore del gioco: hai i due fanti più alti di fila (con 2), più 1 per il gioco, per 12 dei fiori."
 });
 I18n.markTextLoaded("it");

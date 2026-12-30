@@ -31,6 +31,13 @@ Object.assign(STRINGS.fr, {
     doppelkopf_history_origins_p2: "Le paquet doublé a apporté ce qui fait la particularité du jeu : chaque carte existe deux fois, l'ordre dans lequel elles tombent compte, et les alliances peuvent rester secrètes, car personne ne sait qui a l'autre dame de trèfle.",
     doppelkopf_history_names_title: "Beaucoup de tables, beaucoup de règles",
     doppelkopf_history_names_p1: "Pendant longtemps, chaque région, chaque club et chaque famille a joué selon ses propres règles, du rang des dix de cœur aux solos autorisés. Au XXe siècle, des associations de joueurs ont fixé des règles communes pour les tournois, mais à la maison beaucoup de tablées gardent leurs règles maison.",
-    doppelkopf_history_names_p2: "PaperGames propose la partie normale avec mariage – le cœur du jeu que presque toutes les tablées jouent de la même façon – et indique sur la page des règles quels ajouts sont laissés de côté."
+    doppelkopf_history_names_p2: "PaperGames propose la partie normale avec mariage – le cœur du jeu que presque toutes les tablées jouent de la même façon – et indique sur la page des règles quels ajouts sont laissés de côté.",
+  doppelkopf_sum_goal: "Deux contre deux : gagne plus de points de cartes que l'autre paire.",
+  doppelkopf_sum_step1: "Entame, ou ajoute une carte.",
+  doppelkopf_sum_step2: "Fournis la couleur demandée. Les atouts forment une couleur à part.",
+  doppelkopf_sum_step3: "Le plus fort atout gagne, sinon la plus forte carte de la couleur. De deux cartes égales, la première gagne, mais le second dix de cœurs bat le premier.",
+  doppelkopf_pic_trumps: "Les atouts, le plus fort d'abord. Chaque carte est présente deux fois.",
+  doppelkopf_pic_re: "Les deux joueurs qui ont une dame de trèfle jouent ensemble (Re). Au début, personne ne sait qui c'est.",
+  doppelkopf_sum_end: "Après douze levées, Re a besoin d'au moins 121 sur 240 points, sinon Kontra gagne."
 });
 I18n.markTextLoaded("fr");

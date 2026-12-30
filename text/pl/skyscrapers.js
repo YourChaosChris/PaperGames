@@ -31,6 +31,14 @@ Object.assign(STRINGS.pl, {
     skyscrapers_history_spread_p2: "Ten kontekst zawodowy pomógł ustalić zasady i sposób prezentacji łamigłówki w standardowej formie granej dziś, nawet bez jednego uznanego wynalazcy - podobnie jak kilka powtarzających się gatunków łamigłówek zawdzięcza swoją ostateczną formę mniej jednemu twórcy, a bardziej powtarzalnemu użyciu w magazynach z łamigłówkami i zestawach zadań turniejowych.",
     skyscrapers_history_modern_title: "Kwadraty łacińskie widziane z zewnątrz",
     skyscrapers_history_modern_p1: "To, co czyni Drapacze Chmur koncepcyjnie wyjątkowymi, to sposób, w jaki nakładają przestrzenny, wizualny pomysł - patrzenie wzdłuż rzędu budynków i liczenie, ile z nich jest wystarczająco wysokich, by je zobaczyć - na logikę znaną już z wierszy i kolumn Sudoku. To właśnie to połączenie nadaje łamigłówce jej nazwę i tematyczną prezentację, w przeciwieństwie do zwykłej planszy cyfr, jaką prezentuje Sudoku czy goła łamigłówka z kwadratem łacińskim.",
-    skyscrapers_history_modern_p2: "To także dokładnie ta właściwość, na której - w odwrotnym kierunku - opiera się generator PaperGames: skoro wskazówka na brzegu jest tak naprawdę tylko faktem obliczonym na podstawie ukończonej planszy, każda łamigłówka powstaje tu przez zbudowanie najpierw pełnej, poprawnej planszy, obliczenie na jej podstawie każdej możliwej wskazówki, a następnie zachowanie tylko tylu z nich, ile wystarcza, by plansza wciąż miała dokładnie jedno rozwiązanie - to samo podejście generuj-a-potem-redukuj, którego używają generatory Sudoku i zadania „Krzyżówka sumowa” w tej kolekcji, dostosowane do innego ograniczenia."
+    skyscrapers_history_modern_p2: "To także dokładnie ta właściwość, na której - w odwrotnym kierunku - opiera się generator PaperGames: skoro wskazówka na brzegu jest tak naprawdę tylko faktem obliczonym na podstawie ukończonej planszy, każda łamigłówka powstaje tu przez zbudowanie najpierw pełnej, poprawnej planszy, obliczenie na jej podstawie każdej możliwej wskazówki, a następnie zachowanie tylko tylu z nich, ile wystarcza, by plansza wciąż miała dokładnie jedno rozwiązanie - to samo podejście generuj-a-potem-redukuj, którego używają generatory Sudoku i zadania „Krzyżówka sumowa” w tej kolekcji, dostosowane do innego ograniczenia.",
+  skyscrapers_sum_goal: "Wypełnij każde pole liczbą. Każda liczba to budynek z taką liczbą pięter. Każdy wiersz i kolumna zawierają każdą wysokość dokładnie raz.",
+  skyscrapers_sum_step1: "Dotknij pola.",
+  skyscrapers_sum_step2: "Dotknij liczby pod planszą.",
+  skyscrapers_sum_step3: "Sprawdź liczby przy krawędzi: mówią, ile budynków widzisz z tego miejsca. Wyższy budynek zasłania niższe za sobą.",
+  skyscrapers_pic_view: "Patrząc od lewej widzisz tylko dwa budynki: 3 i 4. 1 i 2 są schowane.",
+  skyscrapers_pic_step: "Dwa bezpieczne początki: obok 1 stoi najwyższy budynek. Obok 4 budynki rosną 1,2,3,4.",
+  skyscrapers_sum_end: "Zagadkę rozwiązujesz, gdy każde pole jest wypełnione, żadna wysokość się nie powtarza w wierszu ani kolumnie i wszystkie liczby przy krawędzi pasują.",
+  skyscrapers_pic_solved: "Rozwiązana zagadka."
 });
 I18n.markTextLoaded("pl");

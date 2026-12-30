@@ -39,6 +39,13 @@ Object.assign(STRINGS.fr, {
     cn_history_spread_title: "Vers les États-Unis",
     cn_history_spread_p1: "Josefina Artayeta de Viel a apporté le jeu à New York en 1949. Dans les années 1950, la canasta est devenue une mode aux États-Unis ; l'intérêt a baissé dans les années 1960, mais il existe encore des clubs et des ligues. Des États-Unis, elle est arrivée en Grande-Bretagne et en Europe continentale.",
     cn_history_name_title: "Le nom",
-    cn_history_name_p1: "« Canasta » signifie panier en espagnol. Le nom vient probablement du plateau ou du panier qui contenait le talon au milieu de la table. Santos et Serrato ne se sont jamais assuré de droits sur le jeu et n'ont donc rien gagné à son succès ultérieur."
+    cn_history_name_p1: "« Canasta » signifie panier en espagnol. Le nom vient probablement du plateau ou du panier qui contenait le talon au milieu de la table. Santos et Serrato ne se sont jamais assuré de droits sur le jeu et n'ont donc rien gagné à son succès ultérieur.",
+  canasta_sum_goal: "Pose des combinaisons de cartes de même valeur et atteins 5000 points le premier (partie courte : 2000).",
+  canasta_sum_step1: "Pioche deux cartes, ou prends toute la défausse.",
+  canasta_sum_step2: "Pose des combinaisons d'au moins trois cartes de même valeur. Les deux et les jokers (★) peuvent remplacer.",
+  canasta_sum_step3: "Défausse une carte.",
+  canasta_pic_melds: "Une combinaison a besoin d'au moins deux vraies cartes de sa valeur.",
+  canasta_sum_end: "La donne se termine quand un joueur n'a plus de cartes et possède au moins deux canastas. Une canasta est une combinaison de sept cartes ou plus.",
+  canasta_pic_canasta: "Sept cartes avec un deux et un joker : une canasta mixte, 300 points bonus."
 });
 I18n.markTextLoaded("fr");

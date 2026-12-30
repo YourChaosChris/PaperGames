@@ -39,6 +39,13 @@ Object.assign(STRINGS.es, {
     cn_history_spread_title: "Hacia Estados Unidos",
     cn_history_spread_p1: "Josefina Artayeta de Viel llevó el juego a Nueva York en 1949. En los años cincuenta la canasta fue una moda en Estados Unidos; el interés bajó en los sesenta, pero aún hay clubes y ligas. Desde Estados Unidos llegó a Gran Bretaña y a la Europa continental.",
     cn_history_name_title: "El nombre",
-    cn_history_name_p1: "«Canasta» significa cesta en español. El nombre viene probablemente de la bandeja o cesta que contenía el mazo en el centro de la mesa. Santos y Serrato nunca se aseguraron derechos sobre el juego, así que no ganaron nada con su éxito posterior."
+    cn_history_name_p1: "«Canasta» significa cesta en español. El nombre viene probablemente de la bandeja o cesta que contenía el mazo en el centro de la mesa. Santos y Serrato nunca se aseguraron derechos sobre el juego, así que no ganaron nada con su éxito posterior.",
+  canasta_sum_goal: "Baja grupos de cartas iguales y llega primero a 5000 puntos (partida corta: 2000).",
+  canasta_sum_step1: "Roba dos cartas, o toma todo el descarte.",
+  canasta_sum_step2: "Baja grupos de al menos tres cartas iguales. Los doses y los comodines (★) pueden sustituir.",
+  canasta_sum_step3: "Descarta una carta.",
+  canasta_pic_melds: "Un grupo necesita al menos dos cartas auténticas de su valor.",
+  canasta_sum_end: "Una mano termina cuando alguien se queda sin cartas y tiene al menos dos canastas. Una canasta es un grupo de siete o más.",
+  canasta_pic_canasta: "Siete cartas con un dos y un comodín: una canasta mixta, 300 puntos extra."
 });
 I18n.markTextLoaded("es");

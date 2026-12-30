@@ -21,6 +21,14 @@ Object.assign(STRINGS.en, {
     nonogram_history_spread_p2: "The puzzle's appeal turned out to travel well beyond dedicated video games: newspaper puzzle pages picked it up alongside Sudoku during the 2000s puzzle boom, usually under the name Griddlers or Hanjie, and it remains a staple of puzzle books and apps today.",
     nonogram_history_modern_title: "A Puzzle That Needs No Guessing (Usually)",
     nonogram_history_modern_p1: "A well-constructed Nonogram is designed to be solvable through pure logical deduction alone, line by line, without ever needing to guess - which is exactly the property PaperGames's own puzzles are checked for before being included, using a constraint-propagation solver that confirms each picture's clues admit one and only one valid grid.",
-    nonogram_history_modern_p2: "That's not true of every possible clue set, though: like Minesweeper, general Nonogram solving has been proven NP-complete, meaning a large enough or deliberately adversarial puzzle can require genuine backtracking-style guesswork to crack - well-designed puzzles for human solvers are specifically built to avoid that, which is itself a small art form."
+    nonogram_history_modern_p2: "That's not true of every possible clue set, though: like Minesweeper, general Nonogram solving has been proven NP-complete, meaning a large enough or deliberately adversarial puzzle can require genuine backtracking-style guesswork to crack - well-designed puzzles for human solvers are specifically built to avoid that, which is itself a small art form.",
+    nonogram_sum_goal: "Blacken the right squares until the hidden picture appears.",
+    nonogram_sum_step1: "The numbers beside a line are its black blocks, in order. Between two blocks there is at least one empty square.",
+    nonogram_sum_step2: "Choose “Fill” and tap a square you are sure about.",
+    nonogram_sum_step3: "Choose “Mark X” for squares that stay empty. The crosses are only notes.",
+    nonogram_pic_full: "3 1 in five squares: there is only one way to place it.",
+    nonogram_pic_overlap: "A 4 in five squares starts left or one further right. The three middle squares are black either way.",
+    nonogram_sum_end: "Solved when exactly the squares of the picture are black.",
+    nonogram_pic_solved: "A finished picture with its numbers.",
 });
 I18n.markTextLoaded("en");

@@ -32,6 +32,13 @@ Object.assign(STRINGS.es, {
     slitherlink_history_design_p2: "Esa independencia del idioma es precisamente lo que le permitió, como a los demás puzles lógicos de Nikoli, viajar bien: una cuadrícula de Slitherlink publicada en una revista japonesa no necesita traducción para resolverse en cualquier otra parte del mundo.",
     slitherlink_history_modern_title: "Uniéndose a la familia más amplia de puzles",
     slitherlink_history_modern_p1: "Según se suele contar, el Slitherlink se extendió internacionalmente gracias a la misma ola de interés por el catálogo de Nikoli que llevó al Sudoku a los periódicos de todo el mundo a mediados de la década de 2000, apareciendo bajo varios nombres - tanto Fences como Loop the Loop se popularizaron en inglés - en libros de puzles, revistas y, finalmente, en aplicaciones móviles y sitios web de todas partes.",
-    slitherlink_history_modern_p2: "Hoy es un miembro bien establecido de la misma familia de la que esta colección ya incluye varios: puzles de pura deducción que no requieren ningún idioma común ni aritmética para disfrutarse, generados aquí de forma fresca con una garantía verificada por ordenador de que cada tablero tiene exactamente una solución válida, igual que los puzles de Sudoku, Sumas cruzadas y Nonogram de esta colección."
+    slitherlink_history_modern_p2: "Hoy es un miembro bien establecido de la misma familia de la que esta colección ya incluye varios: puzles de pura deducción que no requieren ningún idioma común ni aritmética para disfrutarse, generados aquí de forma fresca con una garantía verificada por ordenador de que cada tablero tiene exactamente una solución válida, igual que los puzles de Sudoku, Sumas cruzadas y Nonogram de esta colección.",
+  slitherlink_sum_goal: "Dibuja una sola cerrada a lo largo de los puntos. Un número dice cuántos lados de su casilla pertenecen a el bucle.",
+  slitherlink_sum_step1: "Toca entre dos puntos para trazar una línea.",
+  slitherlink_sum_step2: "Toca de nuevo para tachar ese lado: aquí no hay seguro una línea.",
+  slitherlink_sum_step3: "El bucle nunca se bifurca y nunca se cruza. Una casilla sin número puede tener cualquier número de líneas.",
+  slitherlink_pic_step: "Junto a un 0: ninguno de sus lados se usa. Así que el 3 debe usar sus otros tres lados.",
+  slitherlink_sum_end: "Resuelto cuando las líneas forman un bucle cerrado y todos los números encajan.",
+  slitherlink_pic_loop: "Un pequeño bucle terminado: las casillas tienen exactamente 3, 2 y 3 líneas."
 });
 I18n.markTextLoaded("es");

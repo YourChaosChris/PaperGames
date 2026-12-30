@@ -30,6 +30,13 @@ Object.assign(STRINGS.ja, {
     futoshiki_history_spread_p1: "この種の多くの数字パズルと同じく、まず日本で知られるようになりました。2000年代半ばのナンプレブームを受けて、ほかの国々の新聞やパズル雑誌にも掲載されるようになりました。",
     futoshiki_history_modern_title: "PaperGamesでは",
     futoshiki_history_modern_p1: "ここでの問題はすべてお使いの端末上で作られ、当てずっぽうなしでたどり着ける答えがちょうど1通りであることを確認しています。記号は入力した文字ではなく小さな三角形として描かれるので、電子ペーパーの画面でも大きくはっきり見えます。",
-    futoshiki_history_modern_p1_store: "ここでの問題はすべてお使いの端末上で作られ、当てずっぽうなしでたどり着ける答えがちょうど1通りであることを確認しています。。"
+    futoshiki_history_modern_p1_store: "ここでの問題はすべてお使いの端末上で作られ、当てずっぽうなしでたどり着ける答えがちょうど1通りであることを確認しています。。",
+  futoshiki_sum_goal: "マスを埋め、各行・列に数字が重複せず、すべての記号が正しくなるようにする。",
+  futoshiki_sum_step1: "マスをタップし、下の数字を選ぶ。",
+  futoshiki_sum_step2: "三角形の先端は小さい方の数字を指す。",
+  futoshiki_sum_step3: "記号が交わる場所から始めよう。隣より小さくなる必要があるマスは最大の数字を置けない。",
+  futoshiki_pic_chain: "4つのマスが順に小さくなるので、1,2,3,4だけが入る。",
+  futoshiki_sum_end: "全マスが埋まり、行列で数字が重複せず、すべての記号が正しければ完成。",
+  futoshiki_pic_solved: "完成したパズル。どの三角形でも先端は小さい数字側。"
 });
 I18n.markTextLoaded("ja");

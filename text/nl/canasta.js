@@ -39,6 +39,13 @@ Object.assign(STRINGS.nl, {
     cn_history_spread_title: "Naar de Verenigde Staten",
     cn_history_spread_p1: "Josefina Artayeta de Viel bracht het spel in 1949 naar New York. In de jaren vijftig werd canasta een rage in de Verenigde Staten; in de jaren zestig nam de belangstelling af, maar er zijn nog clubs en competities. Vanuit de Verenigde Staten kwam het naar Groot-Brittannië en het Europese vasteland.",
     cn_history_name_title: "De naam",
-    cn_history_name_p1: "‘Canasta’ is Spaans voor mand. De naam komt waarschijnlijk van het blad of de mand waarin de stapel midden op tafel lag. Santos en Serrato hebben nooit rechten op het spel vastgelegd en verdienden dus niets aan het latere succes."
+    cn_history_name_p1: "‘Canasta’ is Spaans voor mand. De naam komt waarschijnlijk van het blad of de mand waarin de stapel midden op tafel lag. Santos en Serrato hebben nooit rechten op het spel vastgelegd en verdienden dus niets aan het latere succes.",
+  canasta_sum_goal: "Leg sets van gelijke kaarten neer en behaal als eerste 5000 punten (korte spel: 2000).",
+  canasta_sum_step1: "Pak twee kaarten, of neem de hele aflegstapel.",
+  canasta_sum_step2: "Leg sets van minstens drie gelijke kaarten neer. Tweeën en jokers (★) mogen invallen.",
+  canasta_sum_step3: "Leg één kaart af.",
+  canasta_pic_melds: "Een set moet minstens twee echte kaarten van dezelfde rang bevatten.",
+  canasta_sum_end: "Een hand eindigt als iemand geen kaarten meer heeft en minstens twee canasta's heeft. Een canasta is een set van zeven of meer.",
+  canasta_pic_canasta: "Zeven kaarten met een twee en een joker: een gemengde canasta, 300 bonuspunten."
 });
 I18n.markTextLoaded("nl");

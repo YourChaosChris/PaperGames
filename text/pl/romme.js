@@ -56,6 +56,14 @@ Object.assign(STRINGS.pl, {
     romme_history_origins_p1: "Rommé należy do rodziny remika: gier karcianych, w których zbiera się grupy i sekwensy i wykłada je na stół. Historycy gier karcianych zaliczają meksykańską grę Conquian do najstarszych gier tego typu; w PaperGames jest jako Concan.",
     romme_history_modern_title: "W PaperGames",
     romme_history_modern_p1: "PaperGames gra w niemiecką wersję z dwiema taliami i sześcioma jokerami dla 2–4 osób. Ręka jest ułożona w dwóch rzędach, żeby każda karta była w pełni czytelna także na małym ekranie czytnika.",
-    romme_history_modern_p1_store: "PaperGames gra w niemiecką wersję z dwiema taliami i sześcioma jokerami dla 2–4 osób.."
+    romme_history_modern_p1_store: "PaperGames gra w niemiecką wersję z dwiema taliami i sześcioma jokerami dla 2–4 osób..",
+  romme_sum_goal: "Pozbądź się wszystkich kart. To, co zostanie w ręce po zakończeniu rundy, liczy się jako kary; najmniej punktów wygrywa.",
+  romme_sum_step1: "Dobierz jedną kartę: z zakrytego stosu lub z wierzchu stosu kart odrzuconych.",
+  romme_sum_step2: "Jeśli możesz, połóż grupy przynajmniej trzech kart: układ (ta sama wartość, różne kolory) lub sekwens (jedna barwa w kolejności).",
+  romme_sum_step3: "Odrzuć jedną kartę. Potem ruch przechodzi na kolejnego gracza.",
+  romme_pic_melds: "Układ i sekwens są w porządku. Ten sam kolor dwa razy nie jest układem.",
+  romme_pic_first: "Pierwszy raz twoje grupy muszą razem mieć co najmniej 40 punktów. Figury liczą 10, pozostałe swoją wartość.",
+  romme_sum_end: "Runda kończy się, gdy ktoś nie ma już kart.",
+  romme_pic_all: "U góry: twoja ręka. Na dole: grupy na stole i twoja ostatnia karta w stosie kart odrzuconych. Położenie całej ręki w jednej turze podwaja wynik rundy."
 });
 I18n.markTextLoaded("pl");
