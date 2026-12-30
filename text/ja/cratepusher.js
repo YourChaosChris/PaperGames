@@ -27,6 +27,14 @@ Object.assign(STRINGS.ja, {
     cratepusher_history_origins_p2: "単純なルールの裏には本物の奥深さがあります。小さな部屋でも長く慎重に計画した手順が必要になることがあり、計算機科学者はこの種のパズルを一般に解くのが非常に難しいことを示しています。その後このアイデアは数えきれないパズルゲームに取り入れられました。",
     cratepusher_history_names_title: "別の名前を使う理由",
     cratepusher_history_names_p1: "SokobanはFalcon Co., Ltd.の登録商標です。PaperGamesはFalconとも元のゲームとも関係がないため、独自の名前「箱押し」を使っています。同じ理由で独自の名前で遊べるCalcudokuと同じ扱いです。",
-    cratepusher_history_names_p2: "ここにあるレベルは、元のゲームやレベル集から取ったものは1つもありません。すべてのレベルは、あなたが求めたときにPaperGames独自のプログラムが作ります。解けた状態から逆向きに組み立て、独自のソルバーで確認しています。"
+    cratepusher_history_names_p2: "ここにあるレベルは、元のゲームやレベル集から取ったものは1つもありません。すべてのレベルは、あなたが求めたときにPaperGames独自のプログラムが作ります。解けた状態から逆向きに組み立て、独自のソルバーで確認しています。",
+  cratepusher_sum_goal: "すべての箱をゴールに押し込もう。",
+  cratepusher_sum_step1: "となりのマスをタップすると、そこへ進みます。",
+  cratepusher_sum_step2: "箱に向かって進むと、箱を1マス押せます。",
+  cratepusher_sum_step3: "引くことはできず、押せるのは1箱だけです。",
+  cratepusher_pic_push: "黒丸：あなた。×の四角：箱。小さい四角：ゴール。",
+  cratepusher_sum_end: "すべての箱がゴールに乗ればクリアです。",
+  cratepusher_pic_solved: "箱がゴールに乗りました。",
+  cratepusher_pic_stuck: "注意：角に押した箱はもう動かせません。"
 });
 I18n.markTextLoaded("ja");

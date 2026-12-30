@@ -23,6 +23,13 @@ Object.assign(STRINGS.it, {
     wuerfelspur_history_chance_title: "Il caso come arbitro",
     wuerfelspur_history_chance_p1: "Quando è un dado a decidere il passo, nessuno può pianificare un percorso perfetto. Il divertimento sta nei lanci fortunati o sfortunati, e in un percorso che a volte intrappola il suo stesso autore. I giochi di corsa con i dadi sono tra i più antichi tipi di giochi di dadi.",
     wuerfelspur_history_here_title: "Via del dado qui",
-    wuerfelspur_history_here_p1: "L'idea è venuta a qualcuno che aveva visto un breve video di una corsa a matita sui punti. Le regole qui sono le nostre: una nuova tabella di passi che non va mai verso l'alto, un passo bloccato viene perso e il secondo giocatore ha un ultimo lancio affinché entrambi abbiano lanciato lo stesso numero di volte."
+    wuerfelspur_history_here_p1: "L'idea è venuta a qualcuno che aveva visto un breve video di una corsa a matita sui punti. Le regole qui sono le nostre: una nuova tabella di passi che non va mai verso l'alto, un passo bloccato viene perso e il secondo giocatore ha un ultimo lancio affinché entrambi abbiano lanciato lo stesso numero di volte.",
+  wuerfelspur_sum_goal: "Arriva per primo all'ultima riga.",
+  wuerfelspur_sum_step1: "Tocca «Lancia il dado».",
+  wuerfelspur_sum_step2: "Dal tuo ultimo punto traccia un passo nella direzione del numero.",
+  wuerfelspur_sum_step3: "Un passo bloccato è perso: resti dove sei.",
+  wuerfelspur_pic_table: "Ogni numero ha la sua direzione.",
+  wuerfelspur_pic_trails: "Due tracce dall'alto: una continua, una tratteggiata. Non condividono mai un punto.",
+  wuerfelspur_sum_end: "Il primo nell'ultima riga vince. La linea tratteggiata può tirare ancora una volta."
 });
 I18n.markTextLoaded("it");

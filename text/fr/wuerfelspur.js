@@ -23,6 +23,13 @@ Object.assign(STRINGS.fr, {
     wuerfelspur_history_chance_title: "Le hasard comme arbitre",
     wuerfelspur_history_chance_p1: "Quand un dé décide du pas, personne ne peut planifier un parcours parfait. Le plaisir vient des lancers chanceux ou malchanceux, et d'un chemin qui enferme parfois son propre auteur. Les jeux de course avec un dé comptent parmi les plus anciens jeux de dés.",
     wuerfelspur_history_here_title: "Piste de dés ici",
-    wuerfelspur_history_here_p1: "L'idée est venue de quelqu'un qui avait vu une courte vidéo d'une course au crayon sur des points. Les règles ici sont les nôtres : un nouveau tableau de pas qui ne remonte jamais, un pas bloqué est perdu, et le second joueur obtient un dernier lancer pour que tous deux aient lancé le dé le même nombre de fois."
+    wuerfelspur_history_here_p1: "L'idée est venue de quelqu'un qui avait vu une courte vidéo d'une course au crayon sur des points. Les règles ici sont les nôtres : un nouveau tableau de pas qui ne remonte jamais, un pas bloqué est perdu, et le second joueur obtient un dernier lancer pour que tous deux aient lancé le dé le même nombre de fois.",
+  wuerfelspur_sum_goal: "Sois le premier à atteindre la ligne du bas.",
+  wuerfelspur_sum_step1: "Touche « Lancer le dé ».",
+  wuerfelspur_sum_step2: "Depuis ton dernier point, trace un pas dans la direction du nombre.",
+  wuerfelspur_sum_step3: "Un pas bloqué est perdu : tu restes où tu es.",
+  wuerfelspur_pic_table: "Chaque nombre a sa direction.",
+  wuerfelspur_pic_trails: "Deux chemins depuis le haut : l'un en trait plein, l'autre en pointillés. Ils ne se partagent pas de point.",
+  wuerfelspur_sum_end: "Le premier à la ligne du bas gagne. Le tracé en pointillés peut encore lancer une fois."
 });
 I18n.markTextLoaded("fr");

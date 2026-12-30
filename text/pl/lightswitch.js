@@ -40,6 +40,14 @@ Object.assign(STRINGS.pl, {
     lightswitch_history_variants_p1: "Prosta zasada przełączania sąsiadów okazała się łatwa do uogólnienia i zainspirowała długą linię wariantów: inne kształty i rozmiary siatki poza oryginalnym 5x5, plansze zawijające się na krawędziach (wersja toroidalna, gdzie sąsiad pola brzegowego znajdujący się „poza planszą” pojawia się ponownie po przeciwnej stronie), siatki trójkątne i sześciokątne z innymi wzorami sąsiedztwa oraz wersje, w których naciśnięcie przełącza pole przez więcej niż dwa stany zamiast prostego włącz/wyłącz.",
     lightswitch_history_variants_p2: "Podstawowy pomysł od tamtej pory wielokrotnie powracał w książkach z łamigłówkami, grach wideo i materiałach edukacyjnych dotyczących algebry liniowej nad ciałami skończonymi, co czyni ją rzadkim przypadkiem masowej zabawki z lat 90., która dekady później wciąż pozostaje naprawdę użytecznym przykładem dydaktycznym.",
     lightswitch_history_names_title: "Dlaczego inna nazwa",
-    lightswitch_history_names_p1: "Łamigłówka jest znana jako Lights Out, wydana w 1995 roku przez Tiger Electronics. Lights Out to zarejestrowany znak towarowy. PaperGames nie ma żadnego związku z właścicielami znaku i dlatego używa własnej nazwy: Włącznik światła."
+    lightswitch_history_names_p1: "Łamigłówka jest znana jako Lights Out, wydana w 1995 roku przez Tiger Electronics. Lights Out to zarejestrowany znak towarowy. PaperGames nie ma żadnego związku z właścicielami znaku i dlatego używa własnej nazwy: Włącznik światła.",
+  lightswitch_sum_goal: "Zgaś wszystkie światła.",
+  lightswitch_sum_step1: "Dotknij pola.",
+  lightswitch_sum_step2: "Zmienia się ono i sąsiednie pola: górne, dolne, lewe i prawe.",
+  lightswitch_sum_step3: "Zapalone gaśnie, zgaszone się zapala.",
+  lightswitch_pic_press: "Jedno dotknięcie w środku zmienia pięć pól.",
+  lightswitch_pic_corner: "W rogu zmieniają się tylko trzy pola.",
+  lightswitch_sum_end: "Rozwiązane, gdy wszystkie światła są zgaszone.",
+  lightswitch_pic_solved: "To samo pole jeszcze raz: wszystko zgaszone."
 });
 I18n.markTextLoaded("pl");

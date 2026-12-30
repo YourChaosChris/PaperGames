@@ -23,6 +23,14 @@ Object.assign(STRINGS.es, {
     lr_history_old_title: "Antiguos rompecabezas de anillos",
     lr_history_old_p1: "Los rompecabezas en los que hay que liberar anillos son antiguos. El más conocido, los anillos chinos, lo describe Luca Pacioli hacia 1500 en su manuscrito De viribus quantitatis y lo imprimió en 1550 Gerolamo Cardano; en China se menciona por primera vez a comienzos del siglo XVI. No se sabe dónde se inventó.",
     lr_history_new_title: "Un rompecabezas nuevo en papel",
-    lr_history_new_p1: "Soltar los anillos se creó para PaperGames: anillos planos con una abertura, vistos desde arriba, que giran como engranajes. Como un anillo solo se suelta donde su vecino queda encima, el entrelazado del dibujo forma parte del rompecabezas."
+    lr_history_new_p1: "Soltar los anillos se creó para PaperGames: anillos planos con una abertura, vistos desde arriba, que giran como engranajes. Como un anillo solo se suelta donde su vecino queda encima, el entrelazado del dibujo forma parte del rompecabezas.",
+  loosen_sum_goal: "Saca todos los anillos.",
+  loosen_sum_step1: "Toca un anillo: gira un cuarto. Los anillos enganchados giran al revés.",
+  loosen_sum_step2: "Un anillo está libre cuando su hueco está donde el otro anillo está encima.",
+  loosen_sum_step3: "Toca un anillo libre para sacarlo.",
+  loosen_pic_free: "El anillo 1 está libre: su hueco está donde el anillo 2 pasa por encima. El anillo 2 aún no está libre.",
+  loosen_pic_turn: "Arriba: antes. Abajo: el anillo 2 giró una vez, el anillo 1 al revés.",
+  loosen_sum_end: "Resuelto cuando no quede ningún anillo.",
+  loosen_pic_out: "El anillo 1 sale. Ahora el anillo 2 cuelga libre."
 });
 I18n.markTextLoaded("es");

@@ -19,6 +19,13 @@ Object.assign(STRINGS.de, {
     zahlenschritt_history_origins_title: "Auf Papier erfunden",
     zahlenschritt_history_origins_p1: "Einfache Zahlenspiele auf Papier denken sich oft Kinder am Tisch aus: ein paar Spalten, ein Stapel Zahlenkarten und die Regel, dass eine Karte nur dort eingetragen wird, wo sie passt. Solche Nachbarzahl-Spiele gibt es auch im Unterricht in vielen Fassungen, und niemand besitzt die Idee.",
     zahlenschritt_history_here_title: "Zahlenschritt hier",
-    zahlenschritt_history_here_p1: "PaperGames macht aus so einem Papierspiel ein Spiel für eine oder zwei Personen. Die Zahlen bleiben klein, eine Partie braucht keine Uhr, und die drei Stufen ändern, wie viele Zahlen ein Blatt hat."
+    zahlenschritt_history_here_p1: "PaperGames macht aus so einem Papierspiel ein Spiel für eine oder zwei Personen. Die Zahlen bleiben klein, eine Partie braucht keine Uhr, und die drei Stufen ändern, wie viele Zahlen ein Blatt hat.",
+    zahlenschritt_sum_goal: "Fülle als Erster dein ganzes Blatt.",
+    zahlenschritt_sum_step1: "Zuerst schreibt jede Seite ihre Zahlen in die mittlere Spalte.",
+    zahlenschritt_sum_step2: "Zieh eine Karte.",
+    zahlenschritt_sum_step3: "Eins kleiner kommt links, eins größer rechts.",
+    zahlenschritt_pic_place: "Zur 3 brauchst du eine 2 und eine 4. Schraffierte Felder gelten schon als gefüllt.",
+    zahlenschritt_sum_end: "Wer zuerst sein Blatt voll hat, gewinnt.",
+    zahlenschritt_pic_full: "Ein volles Blatt.",
 });
 I18n.markTextLoaded("de");

@@ -21,6 +21,13 @@ Object.assign(STRINGS.en, {
     zahlenschloss_history_puzzle_title: "A puzzle with fixed clues",
     zahlenschloss_history_puzzle_p1: "Later the guessing game turned into a puzzle: all answers are given at once, and the code has to be worked out from them. Such lock puzzles with five clues spread widely on the internet in the 2010s and are now found in puzzle books and classrooms. Nobody owns the idea.",
     zahlenschloss_history_here_title: "Lock Logic here",
-    zahlenschloss_history_here_p1: "A player sent in the idea. PaperGames makes its own puzzles: a computer tries every possible code, keeps only puzzles with exactly one solution and drops every clue that is not needed."
+    zahlenschloss_history_here_p1: "A player sent in the idea. PaperGames makes its own puzzles: a computer tries every possible code, keeps only puzzles with exactly one solution and drops every clue that is not needed.",
+    zahlenschloss_sum_goal: "Find the secret code.",
+    zahlenschloss_sum_step1: "Read the clues: how many digits are right, and are they in the right place?",
+    zahlenschloss_sum_step2: "No digit appears twice in the code.",
+    zahlenschloss_sum_step3: "Type the code and tap Unlock.",
+    zahlenschloss_pic_clue: "The clue 471 says: one digit is in the right place, one is in the code but elsewhere.",
+    zahlenschloss_sum_end: "The lock opens with the right code. A wrong one is a mistake, but you may try again.",
+    zahlenschloss_pic_open: "427: the 4 was right, the 7 belongs elsewhere, the 1 is not in it.",
 });
 I18n.markTextLoaded("en");

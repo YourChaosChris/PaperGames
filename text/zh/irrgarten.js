@@ -25,6 +25,13 @@ Object.assign(STRINGS.zh, {
     ig_history_puzzle_title: "树篱和谜题书",
     ig_history_puzzle_p1: "从16世纪起，人们在花园里种植树篱迷宫，游客可能会在里面迷路。19和20世纪，纸上迷宫成为儿童杂志和谜题书的常见内容。数学家把它们描述为图，计算机程序则能不断生成新的迷宫。",
     ig_history_here_title: "这个版本",
-    ig_history_here_p1: "这里的每个迷宫都由程序生成：程序走遍网格并拆除墙壁，直到每个格子都能到达。没有迷宫是从书上复制的。"
+    ig_history_here_p1: "这里的每个迷宫都由程序生成：程序走遍网格并拆除墙壁，直到每个格子都能到达。没有迷宫是从书上复制的。",
+  irrgarten_sum_goal: "找出通往旗子的道路。",
+  irrgarten_sum_step1: "轻点你旁边的格子。",
+  irrgarten_sum_step2: "不能穿墙走。",
+  irrgarten_sum_step3: "卡住了？轻点你走过的前面一个格子回去。",
+  irrgarten_pic_start: "点是你，旗子是目标。",
+  irrgarten_sum_end: "到达旗子时完成。",
+  irrgarten_pic_way: "恰好只有一条路。"
 });
 I18n.markTextLoaded("zh");

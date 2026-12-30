@@ -23,6 +23,13 @@ Object.assign(STRINGS.ja, {
     wuerfelspur_history_chance_title: "審判としての偶然",
     wuerfelspur_history_chance_p1: "サイコロが一歩を決めるとき、完璧な道筋を計画できる人はいません。面白さは、運のいい目と悪い目、そして時には自分の描いた道が自分を閉じ込めてしまうところにあります。サイコロを使った競走ゲームは、最も古い種類のサイコロゲームの一つです。",
     wuerfelspur_history_here_title: "ここでの「サイコロの道」",
-    wuerfelspur_history_here_p1: "このアイデアは、点の上でえんぴつの競走をする短い動画を見た人から生まれました。ここでのルールは独自のものです。上へは進まない新しい一歩の表、進めない一歩は無効、そして両者が同じ回数振れるように後攻に最後の1回を与えます。"
+    wuerfelspur_history_here_p1: "このアイデアは、点の上でえんぴつの競走をする短い動画を見た人から生まれました。ここでのルールは独自のものです。上へは進まない新しい一歩の表、進めない一歩は無効、そして両者が同じ回数振れるように後攻に最後の1回を与えます。",
+  wuerfelspur_sum_goal: "一番下の列に最初に着こう。",
+  wuerfelspur_sum_step1: "「サイコロを振る」をタップします。",
+  wuerfelspur_sum_step2: "最後の点から、出た数の向きに1歩分の線を引きます。",
+  wuerfelspur_sum_step3: "ふさがれた1歩は無効で、その場にとどまります。",
+  wuerfelspur_pic_table: "数ごとに向きが決まっています。",
+  wuerfelspur_pic_trails: "上から2本の道：実線と点線。同じ点を通ることはありません。",
+  wuerfelspur_sum_end: "先に一番下に着いた方の勝ちです。点線の側はもう1回振れます。"
 });
 I18n.markTextLoaded("ja");

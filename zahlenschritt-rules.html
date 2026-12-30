@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_zahlenschritt_desc">Write numbers into the middle of your sheet, then turn up cards and write each one next to its neighbour: one less on the left, one more on the right. Local 2-player or vs. the built-in engine, three levels with 0-5, 0-9 and 0-15, and a hint.</p>
       <p data-i18n="zahlenschritt_rules_intro">Each side writes numbers into the middle column of its sheet, then cards are turned up. A card is written in only next to a neighbouring number: one less on the left, one more on the right. Whoever first fills every field wins.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="zahlenschritt_sum_goal">Fill your whole sheet first.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="zahlenschritt_sum_step1">First each side writes its numbers into the middle column.</li>
+          <li data-i18n="zahlenschritt_sum_step2">Draw a card.</li>
+          <li data-i18n="zahlenschritt_sum_step3">One lower goes left, one higher goes right.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="zahlenschritt-place"></div>
+          <figcaption data-i18n="zahlenschritt_pic_place">For the 3 you need a 2 and a 4. Hatched fields already count as filled.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="zahlenschritt_sum_end">The first with a full sheet wins.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="zahlenschritt-full"></div>
+          <figcaption data-i18n="zahlenschritt_pic_full">A full sheet.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="zahlenschritt_rules_basics_title">The rules</h2>
       <dl class="rule-list">
         <dt data-i18n="zahlenschritt_term_sheet">Your sheet</dt>
@@ -116,5 +138,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/zahlenschritt.js"></script>
 </body>
 </html>

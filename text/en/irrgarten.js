@@ -25,6 +25,13 @@ Object.assign(STRINGS.en, {
     ig_history_puzzle_title: "Hedges and puzzle books",
     ig_history_puzzle_p1: "From the 16th century on, gardens were planted with hedge mazes in which visitors could get lost. In the 19th and 20th centuries mazes on paper became a fixed part of children's magazines and puzzle books. Mathematicians describe them as graphs, and computer programs can make new ones without end.",
     ig_history_here_title: "This version",
-    ig_history_here_p1: "Every maze here is made by the program itself: a walk through the grid that knocks down walls until every cell can be reached. No maze is copied from a book."
+    ig_history_here_p1: "Every maze here is made by the program itself: a walk through the grid that knocks down walls until every cell can be reached. No maze is copied from a book.",
+    irrgarten_sum_goal: "Find the way to the flag.",
+    irrgarten_sum_step1: "Tap the field next to you.",
+    irrgarten_sum_step2: "You cannot walk through walls.",
+    irrgarten_sum_step3: "Stuck? Tap an earlier field of your way to go back.",
+    irrgarten_pic_start: "The dot is you, the flag is the goal.",
+    irrgarten_sum_end: "Solved when you reach the flag.",
+    irrgarten_pic_way: "There is exactly one way.",
 });
 I18n.markTextLoaded("en");

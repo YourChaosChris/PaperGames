@@ -79,6 +79,32 @@
       <p class="game-lead" data-i18n="home_loosen_desc">Rings hooked into each other, each with a gap: turn them - hooked rings turn along the other way - until one after the other slips off. Three levels, with the fewest moves, undo and hints.</p>
       <p data-i18n="lr_rules_intro">Loosen the Rings is a puzzle of rings hooked into each other: turn them until one after the other slips off.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="loosen_sum_goal">Take out all the rings.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="loosen_sum_step1">Tap a ring: it turns a quarter. Hooked rings turn the other way.</li>
+          <li data-i18n="loosen_sum_step2">A ring is free when its gap sits where the other ring lies on top.</li>
+          <li data-i18n="loosen_sum_step3">Tap a free ring to take it out.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="loosen-free"></div>
+          <figcaption data-i18n="loosen_pic_free">Ring 1 is free: its gap is where ring 2 lies on top. Ring 2 is not free yet.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="loosen-turn"></div>
+          <figcaption data-i18n="loosen_pic_turn">Above: before. Below: ring 2 turned once, ring 1 turned the other way.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="loosen_sum_end">Solved when no ring is left.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="loosen-out"></div>
+          <figcaption data-i18n="loosen_pic_out">Ring 1 comes out. Now ring 2 hangs free.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="lr_rules_basics_title">The rules</h2>
       <dl class="rule-list">
         <dt data-i18n="lr_term_rings">Rings</dt>
@@ -123,5 +149,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/loosen.js"></script>
 </body>
 </html>

@@ -24,6 +24,13 @@ Object.assign(STRINGS.de, {
     zf_history_path_p1: "In den 2000er-Jahren druckten Rätselhefte und Zeitungen viele Gitter, in denen aufeinanderfolgende Zahlen einen Weg bilden. In den letzten Jahren wurde im Netz eine Variante beliebt, bei der nur wenige Zahlen vorgegeben sind und man die Linie selbst zieht.",
     zf_history_here_title: "Diese Version",
     zf_history_here_p1: "Zahlenfaden ist unsere eigene Version mit eigenen Rätseln, die das Gerät aus einem zufälligen Startwert erzeugt. Es gibt keine Trennwände, keine Uhr und keine Tagesserie, und die Seiten sind für E-Ink-Bildschirme gezeichnet.",
-    zf_history_here_p1_store: "Zahlenfaden ist unsere eigene Version mit eigenen Rätseln, die aus einem zufälligen Startwert erzeugt werden. Es gibt keine Trennwände, keine Uhr und keine Tagesserie."
+    zf_history_here_p1_store: "Zahlenfaden ist unsere eigene Version mit eigenen Rätseln, die aus einem zufälligen Startwert erzeugt werden. Es gibt keine Trennwände, keine Uhr und keine Tagesserie.",
+    zahlenfaden_sum_goal: "Zieh eine Linie durch jedes Feld.",
+    zahlenfaden_sum_step1: "Beginne bei 1 und tippe das Feld neben dem Linienende an.",
+    zahlenfaden_sum_step2: "Hoch, runter, links oder rechts, nie schräg.",
+    zahlenfaden_sum_step3: "Triff die Zahlen der Reihe nach: 1, 2, 3.",
+    zahlenfaden_pic_start: "Die Linie beginnt bei 1.",
+    zahlenfaden_sum_end: "Gelöst, wenn die Linie jedes Feld einmal besucht hat und bei der höchsten Zahl endet.",
+    zahlenfaden_pic_solved: "Alle neun Felder, in der richtigen Reihenfolge.",
 });
 I18n.markTextLoaded("de");

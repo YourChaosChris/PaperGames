@@ -24,6 +24,13 @@ Object.assign(STRINGS.fr, {
     zf_history_path_p1: "Dans les années 2000, des magazines et des journaux ont publié de nombreuses grilles où des nombres consécutifs forment un chemin. Ces dernières années, une variante avec seulement quelques nombres, où l'on trace la ligne, est devenue populaire en ligne.",
     zf_history_here_title: "Cette version",
     zf_history_here_p1: "Fil des nombres est notre propre version, avec ses propres énigmes créées sur l'appareil à partir d'une valeur aléatoire. Pas de murs, pas d'horloge ni de série quotidienne, et les pages sont dessinées pour les écrans e-ink.",
-    zf_history_here_p1_store: "Fil des nombres est notre propre version, avec ses propres énigmes créées sur l'appareil à partir d'une valeur aléatoire.."
+    zf_history_here_p1_store: "Fil des nombres est notre propre version, avec ses propres énigmes créées sur l'appareil à partir d'une valeur aléatoire..",
+  zahlenfaden_sum_goal: "Trace une ligne qui passe par chaque case.",
+  zahlenfaden_sum_step1: "Commence par 1 et touche la case à côté de la fin de la ligne.",
+  zahlenfaden_sum_step2: "Haut, bas, gauche ou droite, jamais en diagonale.",
+  zahlenfaden_sum_step3: "Passe par les nombres dans l'ordre : 1, 2, 3.",
+  zahlenfaden_pic_start: "La ligne commence à 1.",
+  zahlenfaden_sum_end: "C'est gagné quand la ligne a visité chaque case une fois et finit au plus grand nombre.",
+  zahlenfaden_pic_solved: "Les neuf cases, dans le bon ordre."
 });
 I18n.markTextLoaded("fr");

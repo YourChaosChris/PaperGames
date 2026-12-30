@@ -33,6 +33,13 @@ Object.assign(STRINGS.de, {
     gw_history_pig_title: "Pig",
     gw_history_pig_p1: "Ein bekanntes Beispiel ist Pig, zuerst gedruckt beschrieben 1945 von dem amerikanischen Zauberkünstler John Scarne. Man würfelt mit einem Würfel, so oft man will, und zählt die Augen zusammen; eine 1 beendet den Zug, und die Punkte des Zuges sind verloren. Wer aufhört, behält die Summe. Das Spiel ist wohl älter als seine erste Beschreibung.",
     gw_history_modern_title: "Diese Fassung",
-    gw_history_modern_p1: "Gipfelwurf wurde für PaperGames gemacht, mit eigenem Brett, eigenen Regeln und Texten: sieben Grate für die Summen zweier Würfel mit eigenen Längen, drei Würfel, von denen einer die Schritte gibt, ein Grat pro Zug, Hütten und Gletscherspalten sowie Punkte für Lager und Gipfel."
+    gw_history_modern_p1: "Gipfelwurf wurde für PaperGames gemacht, mit eigenem Brett, eigenen Regeln und Texten: sieben Grate für die Summen zweier Würfel mit eigenen Längen, drei Würfel, von denen einer die Schritte gibt, ein Grat pro Zug, Hütten und Gletscherspalten sowie Punkte für Lager und Gipfel.",
+    gipfelwurf_sum_goal: "Steig die Grate hinauf und erreiche als Erster das Punkteziel.",
+    gipfelwurf_sum_step1: "Würfle drei Würfel. Einer gibt die Schritte: 1-2 einen, 3-4 zwei, 5-6 drei.",
+    gipfelwurf_sum_step2: "Die Summe der beiden anderen nennt den Grat. Er gilt für den ganzen Zug.",
+    gipfelwurf_sum_step3: "Hör auf und schlag dein Lager auf, oder würfle weiter und riskiere den Aufstieg.",
+    gipfelwurf_pic_dice: "5, 2 und 4: drei Möglichkeiten. Der umrahmte Würfel gibt die Schritte.",
+    gipfelwurf_pic_ridge: "Grat 7 hat Hütte und Gletscherspalte. Die Hütte rettet dich, die Spalte wirft dich zwei Schritte zurück.",
+    gipfelwurf_sum_end: "Jede Lagerstufe ist ein Punkt, ein Gipfel bringt extra. Ist das Ziel erreicht, endet die Runde; die meisten Punkte gewinnen.",
 });
 I18n.markTextLoaded("de");

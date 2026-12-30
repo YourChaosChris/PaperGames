@@ -27,6 +27,14 @@ Object.assign(STRINGS.pl, {
     cratepusher_history_origins_p2: "Za prostymi zasadami kryje się prawdziwa głębia: nawet małe pomieszczenia mogą wymagać długich, starannie zaplanowanych ciągów ruchów, a informatycy wykazali, że rozwiązywanie takich łamigłówek jest w ogólności bardzo trudne. Pomysł podjęły od tego czasu niezliczone gry logiczne.",
     cratepusher_history_names_title: "Dlaczego inna nazwa",
     cratepusher_history_names_p1: "Sokoban jest zarejestrowanym znakiem towarowym firmy Falcon Co., Ltd. PaperGames nie ma żadnego związku z firmą Falcon ani z oryginalną grą i dlatego używa własnej nazwy: Przesuwanie skrzyń. Tak samo jest z Calcudoku, w które z tego samego powodu gra się pod własną nazwą.",
-    cratepusher_history_names_p2: "Żaden z tutejszych poziomów nie pochodzi z oryginalnej gry ani z żadnego zbioru poziomów. Każdy poziom tworzy własny program PaperGames, gdy o niego poprosisz – zbudowany wstecz od pozycji rozwiązanej i sprawdzony własnym solverem."
+    cratepusher_history_names_p2: "Żaden z tutejszych poziomów nie pochodzi z oryginalnej gry ani z żadnego zbioru poziomów. Każdy poziom tworzy własny program PaperGames, gdy o niego poprosisz – zbudowany wstecz od pozycji rozwiązanej i sprawdzony własnym solverem.",
+  cratepusher_sum_goal: "Wepchnij każdą skrzynię na pole docelowe.",
+  cratepusher_sum_step1: "Dotknij pola obok siebie, aby tam przejść.",
+  cratepusher_sum_step2: "Idź na skrzynię, aby przesunąć ją o jedno pole.",
+  cratepusher_sum_step3: "Nie możesz ciągnąć i pchasz tylko jedną skrzynię.",
+  cratepusher_pic_push: "Kropka: ty. Kwadrat z krzyżykiem: skrzynia. Mały kwadrat: cel.",
+  cratepusher_sum_end: "Rozwiązane, gdy każda skrzynia stoi na celu.",
+  cratepusher_pic_solved: "Skrzynia stoi na celu.",
+  cratepusher_pic_stuck: "Uwaga: skrzyni w rogu nie da się już ruszyć."
 });
 I18n.markTextLoaded("pl");

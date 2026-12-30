@@ -19,6 +19,13 @@ Object.assign(STRINGS.ar, {
     zahlenschritt_history_origins_title: "ابتُكرت على الورق",
     zahlenschritt_history_origins_p1: "كثيرًا ما يبتكر الأطفال ألعاب أرقام بسيطة على الورق حول الطاولة: بضعة أعمدة وحزمة بطاقات أرقام وقاعدة أن البطاقة لا تُكتب إلا حيث تناسب. تُستخدم ألعاب الأرقام المتجاورة من هذا النوع أيضًا في الصفوف الدراسية بصيغ كثيرة، ولا يملك أحد هذه الفكرة.",
     zahlenschritt_history_here_title: "خطوة الأرقام هنا",
-    zahlenschritt_history_here_p1: "تحوّل PaperGames لعبة ورقية كهذه إلى لعبة للاعب واحد أو اثنين. تبقى الأرقام صغيرة، ولا تحتاج الجولة إلى ساعة، وتغيّر المستويات الثلاثة عدد الأرقام في الورقة."
+    zahlenschritt_history_here_p1: "تحوّل PaperGames لعبة ورقية كهذه إلى لعبة للاعب واحد أو اثنين. تبقى الأرقام صغيرة، ولا تحتاج الجولة إلى ساعة، وتغيّر المستويات الثلاثة عدد الأرقام في الورقة.",
+  zahlenschritt_sum_goal: "املأ الورقة كلها أولاً.",
+  zahlenschritt_sum_step1: "أولاً يكتب كل جانب أرقامه في العمود الأوسط.",
+  zahlenschritt_sum_step2: "اسحب بطاقة.",
+  zahlenschritt_sum_step3: "الأصغر يذهب إلى اليسار، والأكبر إلى اليمين.",
+  zahlenschritt_pic_place: "للرقم 3 تحتاج إلى 2 و4. الخانات المظللة تُحتسب مملوءة.",
+  zahlenschritt_sum_end: "الأول الذي يملأ ورقته بالكامل يفوز.",
+  zahlenschritt_pic_full: "ورقة كاملة."
 });
 I18n.markTextLoaded("ar");

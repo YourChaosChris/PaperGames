@@ -40,6 +40,14 @@ Object.assign(STRINGS.it, {
     lightswitch_history_variants_p1: "La semplice regola di invertire le proprie vicine si è rivelata facile da generalizzare, e ha ispirato una lunga serie di varianti: forme e dimensioni di griglia diverse oltre al 5x5 originale, tabelloni che si avvolgono ai bordi (versione toroidale, dove la vicina «fuori dal tabellone» di una cella di bordo riappare sul lato opposto), griglie triangolari ed esagonali con schemi di vicinato diversi, e versioni in cui una pressione fa passare una cella attraverso più di due stati invece di un semplice acceso/spento.",
     lightswitch_history_variants_p2: "L'idea di fondo è riemersa molte volte da allora in libri di puzzle, videogiochi e materiale didattico sull'algebra lineare su campi finiti, rendendolo un raro caso di giocattolo di massa degli anni '90 che rimane, decenni dopo, un esempio didattico genuinamente utile.",
     lightswitch_history_names_title: "Perché un altro nome",
-    lightswitch_history_names_p1: "Il rompicapo è noto come Lights Out, pubblicato nel 1995 da Tiger Electronics. Lights Out è un marchio registrato. PaperGames non ha alcun legame con i titolari del marchio e usa quindi un nome proprio: Interruttore."
+    lightswitch_history_names_p1: "Il rompicapo è noto come Lights Out, pubblicato nel 1995 da Tiger Electronics. Lights Out è un marchio registrato. PaperGames non ha alcun legame con i titolari del marchio e usa quindi un nome proprio: Interruttore.",
+  lightswitch_sum_goal: "Spegni tutte le luci.",
+  lightswitch_sum_step1: "Tocca una casella.",
+  lightswitch_sum_step2: "Cambiano essa e i suoi vicini: sopra, sotto, sinistra e destra.",
+  lightswitch_sum_step3: "Accesa diventa spenta, spenta diventa accesa.",
+  lightswitch_pic_press: "Un tocco al centro cambia cinque caselle.",
+  lightswitch_pic_corner: "In un angolo cambiano solo tre caselle.",
+  lightswitch_sum_end: "Vinto quando tutte le luci sono spente.",
+  lightswitch_pic_solved: "La stessa casella di nuovo: tutte spente."
 });
 I18n.markTextLoaded("it");

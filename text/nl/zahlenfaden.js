@@ -24,6 +24,13 @@ Object.assign(STRINGS.nl, {
     zf_history_path_p1: "In de jaren 2000 drukten puzzelbladen en kranten veel rasters waarin opeenvolgende getallen een pad vormen. De laatste jaren is online een variant populair geworden met slechts enkele getallen, waarbij je zelf de lijn trekt.",
     zf_history_here_title: "Deze versie",
     zf_history_here_p1: "Getallendraad is onze eigen versie, met eigen puzzels die het apparaat uit een willekeurige startwaarde maakt. Geen muren, geen klok en geen dagreeks, en de pagina's zijn getekend voor e-inkschermen.",
-    zf_history_here_p1_store: "Getallendraad is onze eigen versie, met eigen puzzels die het apparaat uit een willekeurige startwaarde maakt. Geen muren, geen klok en geen dagreeks,."
+    zf_history_here_p1_store: "Getallendraad is onze eigen versie, met eigen puzzels die het apparaat uit een willekeurige startwaarde maakt. Geen muren, geen klok en geen dagreeks,.",
+  zahlenfaden_sum_goal: "Trek één lijn door alle vakken.",
+  zahlenfaden_sum_step1: "Begin bij 1 en tik op het vak naast het einde van de lijn.",
+  zahlenfaden_sum_step2: "Boven, onder, links of rechts, nooit schuin.",
+  zahlenfaden_sum_step3: "Volg de getallen in volgorde: 1, 2, 3.",
+  zahlenfaden_pic_start: "De lijn begint bij 1.",
+  zahlenfaden_sum_end: "Opgelost als de lijn elk vak één keer heeft bezocht en eindigt op het hoogste getal.",
+  zahlenfaden_pic_solved: "Alle negen vakken, in de juiste volgorde."
 });
 I18n.markTextLoaded("nl");

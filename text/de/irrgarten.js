@@ -25,6 +25,13 @@ Object.assign(STRINGS.de, {
     ig_history_puzzle_title: "Hecken und Rätselhefte",
     ig_history_puzzle_p1: "Ab dem 16. Jahrhundert wurden in Gärten Heckenirrgärten gepflanzt, in denen sich Besucher verlaufen konnten. Im 19. und 20. Jahrhundert wurden Irrgärten auf Papier ein fester Teil von Kinderzeitschriften und Rätselheften. Mathematiker beschreiben sie als Graphen, und Computerprogramme können ohne Ende neue erzeugen.",
     ig_history_here_title: "Diese Fassung",
-    ig_history_here_p1: "Jeder Irrgarten hier wird vom Programm selbst erzeugt: ein Gang durch das Gitter, der Wände einreißt, bis jedes Feld erreichbar ist. Kein Irrgarten ist aus einem Buch übernommen."
+    ig_history_here_p1: "Jeder Irrgarten hier wird vom Programm selbst erzeugt: ein Gang durch das Gitter, der Wände einreißt, bis jedes Feld erreichbar ist. Kein Irrgarten ist aus einem Buch übernommen.",
+    irrgarten_sum_goal: "Finde den Weg zur Fahne.",
+    irrgarten_sum_step1: "Tippe das Feld neben dir an.",
+    irrgarten_sum_step2: "Durch Wände geht es nicht.",
+    irrgarten_sum_step3: "Sackgasse? Tippe ein früheres Feld deines Wegs an.",
+    irrgarten_pic_start: "Der Punkt bist du, die Fahne ist das Ziel.",
+    irrgarten_sum_end: "Gelöst, wenn du die Fahne erreichst.",
+    irrgarten_pic_way: "Es gibt genau einen Weg.",
 });
 I18n.markTextLoaded("de");

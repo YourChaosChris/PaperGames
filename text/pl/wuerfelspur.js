@@ -23,6 +23,13 @@ Object.assign(STRINGS.pl, {
     wuerfelspur_history_chance_title: "Przypadek jako sędzia",
     wuerfelspur_history_chance_p1: "Gdy o kroku decyduje kostka, nikt nie jest w stanie zaplanować idealnej ścieżki. Zabawa polega na szczęśliwych i pechowych rzutach oraz na ścieżce, która czasem osacza własnego twórcę. Gry wyścigowe z kostką należą do najstarszych rodzajów gier w kości.",
     wuerfelspur_history_here_title: "Kostkowy szlak tutaj",
-    wuerfelspur_history_here_p1: "Pomysł wyszedł od kogoś, kto zobaczył krótki filmik z wyścigiem ołówkowym na kropkach. Zasady są tutaj nasze własne: nowa tabela kroków, w której nigdy nie idzie się w górę, zablokowany krok przepada, a drugi gracz dostaje ostatni rzut, aby obaj rzucili tyle samo razy."
+    wuerfelspur_history_here_p1: "Pomysł wyszedł od kogoś, kto zobaczył krótki filmik z wyścigiem ołówkowym na kropkach. Zasady są tutaj nasze własne: nowa tabela kroków, w której nigdy nie idzie się w górę, zablokowany krok przepada, a drugi gracz dostaje ostatni rzut, aby obaj rzucili tyle samo razy.",
+  wuerfelspur_sum_goal: "Dojdź jako pierwszy do dolnego rzędu.",
+  wuerfelspur_sum_step1: "Dotknij „Rzuć kostką”.",
+  wuerfelspur_sum_step2: "Od ostatniego punktu narysuj jeden krok w kierunku, który wskazuje liczba.",
+  wuerfelspur_sum_step3: "Zablokowany krok przepada: zostajesz na miejscu.",
+  wuerfelspur_pic_table: "Każda liczba ma swój kierunek.",
+  wuerfelspur_pic_trails: "Dwie ścieżki od góry: jedna ciągła, jedna przerywana. Nigdy nie mają wspólnego punktu.",
+  wuerfelspur_sum_end: "Kto pierwszy jest na dole, wygrywa. Linia przerywana może rzucić jeszcze raz."
 });
 I18n.markTextLoaded("pl");

@@ -25,6 +25,13 @@ Object.assign(STRINGS.nl, {
     ig_history_puzzle_title: "Heggen en puzzelboeken",
     ig_history_puzzle_p1: "Vanaf de 16e eeuw werden in tuinen heggen aangeplant als doolhoven waarin bezoekers konden verdwalen. In de 19e en 20e eeuw werden doolhoven op papier een vast onderdeel van kindertijdschriften en puzzelboeken. Wiskundigen beschrijven ze als grafen en computers kunnen er eindeloos nieuwe maken.",
     ig_history_here_title: "Deze versie",
-    ig_history_here_p1: "Elk doolhof hier maakt het programma zelf: het loopt door het rooster en breekt muren af tot elk vakje bereikbaar is. Geen doolhof is uit een boek gekopieerd."
+    ig_history_here_p1: "Elk doolhof hier maakt het programma zelf: het loopt door het rooster en breekt muren af tot elk vakje bereikbaar is. Geen doolhof is uit een boek gekopieerd.",
+  irrgarten_sum_goal: "Vind de weg naar de vlag.",
+  irrgarten_sum_step1: "Tik op het vak naast je.",
+  irrgarten_sum_step2: "Je kunt niet door muren lopen.",
+  irrgarten_sum_step3: "Vastgelopen? Tik op een eerder vak van je weg om terug te gaan.",
+  irrgarten_pic_start: "Het punt ben jij, de vlag is het doel.",
+  irrgarten_sum_end: "Opgelost als je de vlag bereikt.",
+  irrgarten_pic_way: "Er is precies één weg."
 });
 I18n.markTextLoaded("nl");

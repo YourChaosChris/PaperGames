@@ -19,6 +19,13 @@ Object.assign(STRINGS.es, {
     zahlenschritt_history_origins_title: "Inventado en papel",
     zahlenschritt_history_origins_p1: "Los niños suelen inventar en la mesa juegos de números sencillos en papel: unas columnas, un mazo de cartas numeradas y la regla de que una carta solo se anota donde encaja. Juegos de números vecinos como este se usan también en clase en muchas versiones, y la idea no es de nadie.",
     zahlenschritt_history_here_title: "Paso de números aquí",
-    zahlenschritt_history_here_p1: "PaperGames convierte un juego de papel así en un juego para una o dos personas. Los números siguen siendo pequeños, una partida no necesita reloj y los tres niveles cambian cuántos números tiene una hoja."
+    zahlenschritt_history_here_p1: "PaperGames convierte un juego de papel así en un juego para una o dos personas. Los números siguen siendo pequeños, una partida no necesita reloj y los tres niveles cambian cuántos números tiene una hoja.",
+  zahlenschritt_sum_goal: "Rellena toda tu hoja primero.",
+  zahlenschritt_sum_step1: "Primero cada lado escribe sus números en la columna del medio.",
+  zahlenschritt_sum_step2: "Saca una carta.",
+  zahlenschritt_sum_step3: "Uno más bajo va a la izquierda, uno más alto va a la derecha.",
+  zahlenschritt_pic_place: "Para el 3 necesitas un 2 y un 4. Las casillas rayadas ya cuentan como llenas.",
+  zahlenschritt_sum_end: "El primero con una hoja completa gana.",
+  zahlenschritt_pic_full: "Una hoja completa."
 });
 I18n.markTextLoaded("es");

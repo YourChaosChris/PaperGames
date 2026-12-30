@@ -21,6 +21,13 @@ Object.assign(STRINGS.pl, {
     zahlenschloss_history_puzzle_title: "Łamigłówka ze znanymi podpowiedziami",
     zahlenschloss_history_puzzle_p1: "Z czasem gra w zgadywanie zmieniła się w łamigłówkę: wszystkie odpowiedzi podaje się naraz i trzeba z nich wywnioskować kod. Takie zagadki o kłódkach z pięcioma podpowiedziami rozpowszechniły się w internecie w latach 2010. Dziś można je znaleźć w książkach z łamigłówkami i w klasach. Nikt nie jest właścicielem tego pomysłu.",
     zahlenschloss_history_here_title: "Szyfr kłódki tutaj",
-    zahlenschloss_history_here_p1: "Pomysł przysłał gracz. PaperGames tworzy własne łamigłówki: komputer sprawdza wszystkie możliwe kody, zostawia tylko te z jednym rozwiązaniem i usuwa każdą zbędną podpowiedź."
+    zahlenschloss_history_here_p1: "Pomysł przysłał gracz. PaperGames tworzy własne łamigłówki: komputer sprawdza wszystkie możliwe kody, zostawia tylko te z jednym rozwiązaniem i usuwa każdą zbędną podpowiedź.",
+  zahlenschloss_sum_goal: "Znajdź tajny kod.",
+  zahlenschloss_sum_step1: "Czytaj wskazówki: ile cyfr się zgadza i czy stoją na właściwym miejscu?",
+  zahlenschloss_sum_step2: "Żadna cyfra nie występuje w kodzie dwa razy.",
+  zahlenschloss_sum_step3: "Wpisz kod i dotknij „Otwórz”.",
+  zahlenschloss_pic_clue: "Wskazówka 471 mówi: jedna cyfra jest na właściwym miejscu, jedna jest w kodzie, ale gdzie indziej.",
+  zahlenschloss_sum_end: "Zamek otwiera się właściwym kodem. Zły kod to błąd, ale możesz próbować dalej.",
+  zahlenschloss_pic_open: "427: 4 się zgadzała, 7 należy gdzie indziej, 1 nie ma w kodzie."
 });
 I18n.markTextLoaded("pl");

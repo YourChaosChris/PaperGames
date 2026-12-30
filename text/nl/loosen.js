@@ -23,6 +23,14 @@ Object.assign(STRINGS.nl, {
     lr_history_old_title: "Oude ringpuzzels",
     lr_history_old_p1: "Puzzels waarbij ringen bevrijd moeten worden, zijn oud. De bekendste, de Chinese ringen, wordt rond 1500 beschreven door Luca Pacioli in zijn handschrift De viribus quantitatis en werd in 1550 gedrukt door Girolamo Cardano; in China wordt hij voor het eerst in het begin van de 16e eeuw genoemd. Waar hij is uitgevonden, is niet bekend.",
     lr_history_new_title: "Een nieuwe puzzel op papier",
-    lr_history_new_p1: "Ringen los is gemaakt voor PaperGames: platte ringen met een opening, van boven getekend, die draaien als tandwielen. Omdat een ring alleen loskomt waar zijn buur bovenop ligt, hoort het vlechtwerk van de tekening bij de puzzel."
+    lr_history_new_p1: "Ringen los is gemaakt voor PaperGames: platte ringen met een opening, van boven getekend, die draaien als tandwielen. Omdat een ring alleen loskomt waar zijn buur bovenop ligt, hoort het vlechtwerk van de tekening bij de puzzel.",
+  loosen_sum_goal: "Haal alle ringen eruit.",
+  loosen_sum_step1: "Tik op een ring: hij draait een kwart. Gehaakte ringen draaien de andere kant op.",
+  loosen_sum_step2: "Een ring is vrij als de opening er is waar de andere ring bovenop ligt.",
+  loosen_sum_step3: "Tik op een vrije ring om hem te verwijderen.",
+  loosen_pic_free: "Ring 1 is vrij: de opening is waar ring 2 bovenop ligt. Ring 2 is nog niet vrij.",
+  loosen_pic_turn: "Boven: vóór. Onder: ring 2 één keer gedraaid, ring 1 de andere kant op.",
+  loosen_sum_end: "Opgelost als er geen ring meer over is.",
+  loosen_pic_out: "Ring 1 komt eruit. Nu hangt ring 2 vrij."
 });
 I18n.markTextLoaded("nl");

@@ -21,6 +21,13 @@ Object.assign(STRINGS.ja, {
     zahlenschloss_history_puzzle_title: "決まった手がかりのパズル",
     zahlenschloss_history_puzzle_p1: "やがて数字を当てるゲームはパズルに変わりました。答えがすべて一度に示され、そこからコードを導きます。5つの手がかりがある錠前パズルは2010年代にインターネットで広まり、今ではパズル本や教室でも見かけます。このアイデアは誰かの所有物ではありません。",
     zahlenschloss_history_here_title: "ここで遊ぶ数字錠",
-    zahlenschloss_history_here_p1: "このアイデアはプレイヤーから届きました。PaperGamesでは独自のパズルを作っています。コンピューターがすべてのコードを試し、答えが1つだけの問題を残して、不要な手がかりを取り除きます。"
+    zahlenschloss_history_here_p1: "このアイデアはプレイヤーから届きました。PaperGamesでは独自のパズルを作っています。コンピューターがすべてのコードを試し、答えが1つだけの問題を残して、不要な手がかりを取り除きます。",
+  zahlenschloss_sum_goal: "ひみつの番号を当てよう。",
+  zahlenschloss_sum_step1: "ヒントを読みます。合っている数字はいくつ？位置は正しい？",
+  zahlenschloss_sum_step2: "番号に同じ数字は2回出ません。",
+  zahlenschloss_sum_step3: "番号を入れて「解錠」をタップします。",
+  zahlenschloss_pic_clue: "ヒント471の意味：1つは位置も合っていて、1つは番号にあるが位置が違います。",
+  zahlenschloss_sum_end: "正しい番号で開きます。間違いはミスに数えますが、何度でも試せます。",
+  zahlenschloss_pic_open: "427：4は合っていて、7は別の位置、1は入っていません。"
 });
 I18n.markTextLoaded("ja");

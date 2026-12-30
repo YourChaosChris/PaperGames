@@ -23,6 +23,14 @@ Object.assign(STRINGS.de, {
     lr_history_old_title: "Alte Ringrätsel",
     lr_history_old_p1: "Rätsel, bei denen Ringe befreit werden müssen, sind alt. Das bekannteste, die chinesischen Ringe, beschreibt Luca Pacioli um 1500 in seiner Handschrift De viribus quantitatis; gedruckt hat es 1550 Girolamo Cardano. In China wird es zuerst im frühen 16. Jahrhundert erwähnt. Wo es erfunden wurde, ist nicht bekannt.",
     lr_history_new_title: "Ein neues Rätsel auf Papier",
-    lr_history_new_p1: "Ringe lösen ist für PaperGames entstanden: flache Ringe mit Lücke, von oben gezeichnet, die sich wie Zahnräder drehen. Weil ein Ring nur dort frei wird, wo sein Nachbar oben liegt, gehört das Geflecht der Zeichnung zum Rätsel."
+    lr_history_new_p1: "Ringe lösen ist für PaperGames entstanden: flache Ringe mit Lücke, von oben gezeichnet, die sich wie Zahnräder drehen. Weil ein Ring nur dort frei wird, wo sein Nachbar oben liegt, gehört das Geflecht der Zeichnung zum Rätsel.",
+    loosen_sum_goal: "Nimm alle Ringe heraus.",
+    loosen_sum_step1: "Tippe einen Ring an: Er dreht sich eine Vierteldrehung. Verhakte Ringe drehen andersherum.",
+    loosen_sum_step2: "Ein Ring ist frei, wenn seine Lücke dort sitzt, wo der andere oben liegt.",
+    loosen_sum_step3: "Tippe einen freien Ring an, um ihn herauszunehmen.",
+    loosen_pic_free: "Ring 1 ist frei: Seine Lücke ist dort, wo Ring 2 oben liegt. Ring 2 ist noch nicht frei.",
+    loosen_pic_turn: "Oben: vorher. Unten: Ring 2 einmal gedreht, Ring 1 andersherum.",
+    loosen_sum_end: "Gelöst, wenn kein Ring mehr da ist.",
+    loosen_pic_out: "Ring 1 kommt heraus. Jetzt hängt Ring 2 frei.",
 });
 I18n.markTextLoaded("de");

@@ -25,6 +25,13 @@ Object.assign(STRINGS.fr, {
     ig_history_puzzle_title: "Haies et livres de jeux",
     ig_history_puzzle_p1: "À partir du XVIe siècle, on plante dans les jardins des labyrinthes de haies où les visiteurs peuvent se perdre. Aux XIXe et XXe siècles, les labyrinthes sur papier deviennent incontournables dans les magazines pour enfants et les livres de jeux. Les mathématiciens les décrivent comme des graphes, et les programmes peuvent en créer sans fin.",
     ig_history_here_title: "Cette version",
-    ig_history_here_p1: "Chaque labyrinthe est créé ici par le programme : il parcourt la grille et abat des murs jusqu’à ce que chaque case soit accessible. Aucun labyrinthe n’est copié d’un livre."
+    ig_history_here_p1: "Chaque labyrinthe est créé ici par le programme : il parcourt la grille et abat des murs jusqu’à ce que chaque case soit accessible. Aucun labyrinthe n’est copié d’un livre.",
+  irrgarten_sum_goal: "Trouve le chemin vers le drapeau.",
+  irrgarten_sum_step1: "Touche la case à côté de toi.",
+  irrgarten_sum_step2: "Tu ne peux pas marcher à travers les murs.",
+  irrgarten_sum_step3: "Bloqué ? Touche une case précédente de ton chemin pour revenir.",
+  irrgarten_pic_start: "Le point c'est toi, le drapeau est l'arrivée.",
+  irrgarten_sum_end: "C'est gagné quand tu atteins le drapeau.",
+  irrgarten_pic_way: "Il n'y a qu'un seul chemin."
 });
 I18n.markTextLoaded("fr");

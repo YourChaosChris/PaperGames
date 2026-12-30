@@ -33,6 +33,13 @@ Object.assign(STRINGS.en, {
     gw_history_pig_title: "Pig",
     gw_history_pig_p1: "A well-known example is Pig, first described in print by the American magician John Scarne in 1945. You roll one die as often as you like and add up the numbers; a 1 ends the turn and the points of the turn are lost. Whoever stops keeps the sum. The game is probably older than its first description.",
     gw_history_modern_title: "This Version",
-    gw_history_modern_p1: "Ridge Roll was made for PaperGames, with its own board, rules and texts: seven ridges for the sums of two dice with their own lengths, three dice of which one gives the steps, one ridge per turn, huts and crevasses, and points for camps and summits."
+    gw_history_modern_p1: "Ridge Roll was made for PaperGames, with its own board, rules and texts: seven ridges for the sums of two dice with their own lengths, three dice of which one gives the steps, one ridge per turn, huts and crevasses, and points for camps and summits.",
+    gipfelwurf_sum_goal: "Climb ridges and be the first to reach the point target.",
+    gipfelwurf_sum_step1: "Roll three dice. One gives the steps: 1-2 one, 3-4 two, 5-6 three.",
+    gipfelwurf_sum_step2: "The sum of the other two names the ridge. Keep that ridge for the whole turn.",
+    gipfelwurf_sum_step3: "Stop to make a camp, or roll again and risk the climb.",
+    gipfelwurf_pic_dice: "5, 2 and 4: three choices. The framed die gives the steps.",
+    gipfelwurf_pic_ridge: "Ridge 7 has a hut and a crevasse. The hut saves you, the crevasse throws you back two steps.",
+    gipfelwurf_sum_end: "Each camp step is one point, a summit more. At the target the round is finished, then most points win.",
 });
 I18n.markTextLoaded("en");

@@ -40,6 +40,14 @@ Object.assign(STRINGS.fr, {
     lightswitch_history_variants_p1: "La règle simple consistant à inverser ses voisines s'est avérée facile à généraliser, et elle a inspiré une longue lignée de variantes : d'autres formes et tailles de grille au-delà du 5x5 d'origine, des plateaux qui s'enroulent sur les bords (version toroïdale, où la voisine « hors plateau » d'une case de bord réapparaît du côté opposé), des grilles triangulaires et hexagonales avec des motifs de voisinage différents, et des versions où une pression fait passer une case par plus de deux états au lieu d'un simple basculement allumé/éteint.",
     lightswitch_history_variants_p2: "L'idée centrale a ressurgi de nombreuses fois depuis, dans des livres de puzzles, des jeux vidéo et du matériel pédagogique sur l'algèbre linéaire sur des corps finis, faisant de ce casse-tête un cas rare de jouet grand public des années 1990 qui reste, des décennies plus tard, un exemple pédagogique réellement utile.",
     lightswitch_history_names_title: "Pourquoi un autre nom",
-    lightswitch_history_names_p1: "Ce casse-tête est connu sous le nom de Lights Out, publié en 1995 par Tiger Electronics. Lights Out est une marque déposée. PaperGames n'a aucun lien avec les titulaires de la marque et utilise donc son propre nom : Interrupteur."
+    lightswitch_history_names_p1: "Ce casse-tête est connu sous le nom de Lights Out, publié en 1995 par Tiger Electronics. Lights Out est une marque déposée. PaperGames n'a aucun lien avec les titulaires de la marque et utilise donc son propre nom : Interrupteur.",
+  lightswitch_sum_goal: "Éteins toutes les lumières.",
+  lightswitch_sum_step1: "Touche une case.",
+  lightswitch_sum_step2: "Elle change, et ses voisines au-dessus, en dessous, à gauche et à droite aussi.",
+  lightswitch_sum_step3: "Allumé devient éteint, éteint devient allumé.",
+  lightswitch_pic_press: "Un appui au centre change cinq cases.",
+  lightswitch_pic_corner: "Dans un coin, seulement trois cases changent.",
+  lightswitch_sum_end: "C'est gagné quand toutes les lumières sont éteintes.",
+  lightswitch_pic_solved: "La même case une fois de plus : tout éteint."
 });
 I18n.markTextLoaded("fr");

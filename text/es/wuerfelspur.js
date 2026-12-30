@@ -23,6 +23,13 @@ Object.assign(STRINGS.es, {
     wuerfelspur_history_chance_title: "El azar como árbitro",
     wuerfelspur_history_chance_p1: "Cuando un dado decide el paso, nadie puede planear un camino perfecto. La diversión está en las tiradas con suerte o sin ella, y en un camino que a veces acorrala a su propio creador. Los juegos de carreras con dado están entre los tipos más antiguos de juegos de dados.",
     wuerfelspur_history_here_title: "Ruta de dado aquí",
-    wuerfelspur_history_here_p1: "La idea surgió de alguien que había visto un breve vídeo de una carrera a lápiz sobre puntos. Las reglas de aquí son nuestras: una nueva tabla de pasos que nunca sube, un paso bloqueado se pierde y el segundo jugador tiene un último tiro para que ambos hayan tirado las mismas veces."
+    wuerfelspur_history_here_p1: "La idea surgió de alguien que había visto un breve vídeo de una carrera a lápiz sobre puntos. Las reglas de aquí son nuestras: una nueva tabla de pasos que nunca sube, un paso bloqueado se pierde y el segundo jugador tiene un último tiro para que ambos hayan tirado las mismas veces.",
+  wuerfelspur_sum_goal: "Sé el primero en llegar a la fila inferior.",
+  wuerfelspur_sum_step1: "Toca «Lanzar el dado».",
+  wuerfelspur_sum_step2: "Desde tu último punto, dibuja una línea un paso en la dirección que dice el número.",
+  wuerfelspur_sum_step3: "Un paso bloqueado se pierde: te quedas donde estás.",
+  wuerfelspur_pic_table: "Cada número tiene su dirección.",
+  wuerfelspur_pic_trails: "Dos caminos desde arriba: uno continuo, otro de rayas. Nunca comparten un punto.",
+  wuerfelspur_sum_end: "El primero en la fila de abajo gana. La línea de rayas aún puede lanzar una vez más."
 });
 I18n.markTextLoaded("es");

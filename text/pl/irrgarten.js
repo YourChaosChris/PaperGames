@@ -25,6 +25,13 @@ Object.assign(STRINGS.pl, {
     ig_history_puzzle_title: "Żywopłoty i książki z zagadkami",
     ig_history_puzzle_p1: "Od XVI wieku sadzono w ogrodach labirynty z żywopłotów, w których goście mogli zabłądzić. W XIX i XX wieku labirynty na papierze stały się częścią czasopism dla dzieci i książek z zagadkami. Matematycy opisują je jako grafy, a programy mogą tworzyć nowe bez końca.",
     ig_history_here_title: "Ta wersja",
-    ig_history_here_p1: "Każdy labirynt tworzy tu sam program: przechodzi przez siatkę i usuwa ściany, aż można dotrzeć do każdego pola. Żaden labirynt nie jest skopiowany z książki."
+    ig_history_here_p1: "Każdy labirynt tworzy tu sam program: przechodzi przez siatkę i usuwa ściany, aż można dotrzeć do każdego pola. Żaden labirynt nie jest skopiowany z książki.",
+  irrgarten_sum_goal: "Znajdź drogę do flagi.",
+  irrgarten_sum_step1: "Dotknij pola obok siebie.",
+  irrgarten_sum_step2: "Przez ściany nie przejdziesz.",
+  irrgarten_sum_step3: "Ślepy zaułek? Dotknij wcześniejszego pola swojej drogi.",
+  irrgarten_pic_start: "Kropka to ty, flaga to cel.",
+  irrgarten_sum_end: "Rozwiązane, gdy dojdziesz do flagi.",
+  irrgarten_pic_way: "Jest dokładnie jedna droga."
 });
 I18n.markTextLoaded("pl");

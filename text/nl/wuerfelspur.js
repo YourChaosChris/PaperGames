@@ -23,6 +23,13 @@ Object.assign(STRINGS.nl, {
     wuerfelspur_history_chance_title: "Het toeval als scheidsrechter",
     wuerfelspur_history_chance_p1: "Wanneer een dobbelsteen de stap bepaalt, kan niemand een perfect pad plannen. Het plezier zit in gelukkige en ongelukkige worpen, en in een pad dat soms zijn eigen maker insluit. Racespellen met een dobbelsteen behoren tot de oudste soorten dobbelspellen.",
     wuerfelspur_history_here_title: "Dobbelspoor hier",
-    wuerfelspur_history_here_p1: "Het idee ontstond bij iemand die een korte video van een potloodrace op stippen had gezien. De regels hier zijn van ons eigen ontwerp: een nieuwe stappentabel waarin je nooit omhoog gaat, een geblokkeerde stap vervalt, en de tweede speler krijgt een laatste worp zodat beiden even vaak hebben gegooid."
+    wuerfelspur_history_here_p1: "Het idee ontstond bij iemand die een korte video van een potloodrace op stippen had gezien. De regels hier zijn van ons eigen ontwerp: een nieuwe stappentabel waarin je nooit omhoog gaat, een geblokkeerde stap vervalt, en de tweede speler krijgt een laatste worp zodat beiden even vaak hebben gegooid.",
+  wuerfelspur_sum_goal: "Wees de eerste die de onderste rij bereikt.",
+  wuerfelspur_sum_step1: "Tik op “Gooi de dobbelsteen”.",
+  wuerfelspur_sum_step2: "Teken vanaf je laatste punt één stap in de richting van het getal.",
+  wuerfelspur_sum_step3: "Een geblokkeerde stap is verloren: je blijft waar je bent.",
+  wuerfelspur_pic_table: "Elk getal heeft een eigen richting.",
+  wuerfelspur_pic_trails: "Twee paden van boven: één doorgetrokken, één gestippeld. Ze delen nooit een punt.",
+  wuerfelspur_sum_end: "Wie het eerst onderaan is, wint. De stippellijn mag nog één keer gooien."
 });
 I18n.markTextLoaded("nl");

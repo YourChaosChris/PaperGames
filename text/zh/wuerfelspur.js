@@ -23,6 +23,13 @@ Object.assign(STRINGS.zh, {
     wuerfelspur_history_chance_title: "以偶然为裁判",
     wuerfelspur_history_chance_p1: "当骰子决定每一步时，没有人能规划出完美的路径。乐趣在于运气好或不好的点数，以及有时会把画线者自己困住的路线。带骰子的竞速游戏是最古老的骰子游戏类型之一。",
     wuerfelspur_history_here_title: "这里的《骰子之路》",
-    wuerfelspur_history_here_p1: "这个创意来自一位看过点阵上铅笔赛跑短视频的人。这里的规则是原创的：绝不向上的全新步法表、走不通的一步作废，以及为了让双方掷骰次数相同而给后手玩家的最后一次掷骰机会。"
+    wuerfelspur_history_here_p1: "这个创意来自一位看过点阵上铅笔赛跑短视频的人。这里的规则是原创的：绝不向上的全新步法表、走不通的一步作废，以及为了让双方掷骰次数相同而给后手玩家的最后一次掷骰机会。",
+  wuerfelspur_sum_goal: "谁先到达最底下一行谁就赢。",
+  wuerfelspur_sum_step1: "轻点“掷骰子”。",
+  wuerfelspur_sum_step2: "从你的最后一个点出发，按数字指示的方向画一步。",
+  wuerfelspur_sum_step3: "被挡住的一步作废：你停在原地。",
+  wuerfelspur_pic_table: "每个数字都有自己的方向。",
+  wuerfelspur_pic_trails: "从上面出发的两条路线：一条实线，一条虚线。它们永远不共用一个点。",
+  wuerfelspur_sum_end: "最先到达最底下一行的玩家赢。虚线还能再走一次。"
 });
 I18n.markTextLoaded("zh");

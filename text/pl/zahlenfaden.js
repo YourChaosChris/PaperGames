@@ -24,6 +24,13 @@ Object.assign(STRINGS.pl, {
     zf_history_path_p1: "W latach 2000 czasopisma łamigłówkowe i gazety drukowały wiele siatek, w których kolejne liczby tworzą ścieżkę. W ostatnich latach w sieci stała się popularna odmiana z kilkoma liczbami, w której rysuje się linię.",
     zf_history_here_title: "Ta wersja",
     zf_history_here_p1: "Nitka liczb to nasza własna wersja z własnymi łamigłówkami, tworzonymi na urządzeniu z losowej wartości. Nie ma ścianek, zegara ani dziennej serii, a strony są rysowane dla ekranów e-ink.",
-    zf_history_here_p1_store: "Nitka liczb to nasza własna wersja z własnymi łamigłówkami, tworzonymi na urządzeniu z losowej wartości.."
+    zf_history_here_p1_store: "Nitka liczb to nasza własna wersja z własnymi łamigłówkami, tworzonymi na urządzeniu z losowej wartości..",
+  zahlenfaden_sum_goal: "Narysuj jedną linię przez wszystkie pola.",
+  zahlenfaden_sum_step1: "Zacznij od 1 i dotykaj pola obok końca linii.",
+  zahlenfaden_sum_step2: "W górę, w dół, w lewo lub w prawo, nigdy na skos.",
+  zahlenfaden_sum_step3: "Przechodź przez liczby po kolei: 1, 2, 3.",
+  zahlenfaden_pic_start: "Linia zaczyna się od 1.",
+  zahlenfaden_sum_end: "Rozwiązane, gdy linia przeszła przez każde pole raz i kończy się na największej liczbie.",
+  zahlenfaden_pic_solved: "Wszystkie dziewięć pól w dobrej kolejności."
 });
 I18n.markTextLoaded("pl");

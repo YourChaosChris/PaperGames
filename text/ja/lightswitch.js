@@ -40,6 +40,14 @@ Object.assign(STRINGS.ja, {
     lightswitch_history_variants_p1: "隣接するセルを切り替えるというシンプルなルールは一般化しやすく、多くの派生版を生み出しました。もとの5x5とは異なる形やサイズの盤面、端でつながるトーラス状の盤面(端のセルの「盤面の外」にあたる隣接セルが反対側に現れる)、異なる隣接パターンを持つ三角形や六角形の盤面、単純なオン・オフではなく1回押すごとに3つ以上の状態を巡回するバージョンなどです。",
     lightswitch_history_variants_p2: "その中心となるアイデアは、その後もパズル本やビデオゲーム、有限体上の線形代数の教材の中で何度も登場しています。このパズルは、1990年代の大衆向けおもちゃでありながら、数十年後の今でも本当に役立つ教材の例であり続ける珍しい存在です。",
     lightswitch_history_names_title: "別の名前を使う理由",
-    lightswitch_history_names_p1: "このパズルはLights Outという名前で知られ、1995年にTiger Electronicsから発売されました。Lights Outは登録商標です。PaperGamesはこの商標の権利者と関係がないため、ライトスイッチという独自の名前を使っています。"
+    lightswitch_history_names_p1: "このパズルはLights Outという名前で知られ、1995年にTiger Electronicsから発売されました。Lights Outは登録商標です。PaperGamesはこの商標の権利者と関係がないため、ライトスイッチという独自の名前を使っています。",
+  lightswitch_sum_goal: "ライトを全部消そう。",
+  lightswitch_sum_step1: "マスをタップします。",
+  lightswitch_sum_step2: "そのマスと、上下左右のマスが切り替わります。",
+  lightswitch_sum_step3: "点いていれば消え、消えていれば点きます。",
+  lightswitch_pic_press: "真ん中を押すと5マスが変わります。",
+  lightswitch_pic_corner: "角では3マスだけ変わります。",
+  lightswitch_sum_end: "全部消えればクリアです。",
+  lightswitch_pic_solved: "同じマスをもう一度押すと、全部消えます。"
 });
 I18n.markTextLoaded("ja");

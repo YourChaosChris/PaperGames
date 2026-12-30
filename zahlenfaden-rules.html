@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_zahlenfaden_desc">Draw one line from number 1 upwards that goes through every square exactly once. A logic puzzle in three sizes, with one solution each, undo and hint.</p>
       <p data-i18n="zf_rules_intro">A square grid with some numbered squares. Draw one single line through all of it.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="zahlenfaden_sum_goal">Draw one line through every field.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="zahlenfaden_sum_step1">Start at 1 and tap the field next to the end of the line.</li>
+          <li data-i18n="zahlenfaden_sum_step2">Up, down, left or right, never diagonally.</li>
+          <li data-i18n="zahlenfaden_sum_step3">Meet the numbers in order: 1, 2, 3.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="zahlenfaden-start"></div>
+          <figcaption data-i18n="zahlenfaden_pic_start">The line starts at 1.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="zahlenfaden_sum_end">Solved when the line has visited every field once and ends at the highest number.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="zahlenfaden-solved"></div>
+          <figcaption data-i18n="zahlenfaden_pic_solved">All nine fields, in the right order.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="zf_rules_basics_title">The rules</h2>
       <dl class="rule-list">
         <dt data-i18n="zf_term_line">The line</dt>
@@ -117,5 +139,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/zahlenfaden.js"></script>
 </body>
 </html>

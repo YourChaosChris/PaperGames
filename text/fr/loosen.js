@@ -23,6 +23,14 @@ Object.assign(STRINGS.fr, {
     lr_history_old_title: "Anciens casse-tête d'anneaux",
     lr_history_old_p1: "Les casse-tête où il faut libérer des anneaux sont anciens. Le plus connu, les anneaux chinois, est décrit par Luca Pacioli vers 1500 dans son manuscrit De viribus quantitatis et fut imprimé en 1550 par Jérôme Cardan ; en Chine, il est mentionné pour la première fois au début du XVIe siècle. On ne sait pas où il a été inventé.",
     lr_history_new_title: "Un nouveau casse-tête sur papier",
-    lr_history_new_p1: "Anneaux à défaire a été créé pour PaperGames : des anneaux plats avec une ouverture, vus de dessus, qui tournent comme des engrenages. Comme un anneau ne se libère que là où son voisin passe dessus, l'entrelacs du dessin fait partie du casse-tête."
+    lr_history_new_p1: "Anneaux à défaire a été créé pour PaperGames : des anneaux plats avec une ouverture, vus de dessus, qui tournent comme des engrenages. Comme un anneau ne se libère que là où son voisin passe dessus, l'entrelacs du dessin fait partie du casse-tête.",
+  loosen_sum_goal: "Retire tous les anneaux.",
+  loosen_sum_step1: "Touche un anneau : il tourne d'un quart de tour. Les anneaux accrochés tournent dans l'autre sens.",
+  loosen_sum_step2: "Un anneau est libre quand son ouverture est là où l'autre anneau passe dessus.",
+  loosen_sum_step3: "Touche un anneau libre pour le retirer.",
+  loosen_pic_free: "L'anneau 1 est libre : son ouverture est là où l'anneau 2 passe dessus. L'anneau 2 n'est pas encore libre.",
+  loosen_pic_turn: "En haut : avant. En bas : l'anneau 2 a tourné une fois, l'anneau 1 dans l'autre sens.",
+  loosen_sum_end: "C'est gagné quand il ne reste plus d'anneau.",
+  loosen_pic_out: "L'anneau 1 sort. L'anneau 2 est maintenant libre."
 });
 I18n.markTextLoaded("fr");

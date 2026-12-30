@@ -19,6 +19,13 @@ Object.assign(STRINGS.pl, {
     zahlenschritt_history_origins_title: "Wymyślone na papierze",
     zahlenschritt_history_origins_p1: "Proste gry z liczbami na papierze dzieci często wymyślają przy stole: kilka kolumn, talia kart z liczbami i zasada, że kartę zapisuje się tylko tam, gdzie pasuje. Takie gry z sąsiednimi liczbami używane są też w szkole w wielu wersjach i nikt nie jest właścicielem tego pomysłu.",
     zahlenschritt_history_here_title: "Krok liczb tutaj",
-    zahlenschritt_history_here_p1: "PaperGames robi z takiej gry na papierze grę dla jednej lub dwóch osób. Liczby pozostają małe, partia nie potrzebuje zegara, a trzy poziomy zmieniają, ile liczb ma kartka."
+    zahlenschritt_history_here_p1: "PaperGames robi z takiej gry na papierze grę dla jednej lub dwóch osób. Liczby pozostają małe, partia nie potrzebuje zegara, a trzy poziomy zmieniają, ile liczb ma kartka.",
+  zahlenschritt_sum_goal: "Zapełnij jako pierwszy całą swoją kartkę.",
+  zahlenschritt_sum_step1: "Najpierw każda strona wpisuje swoje liczby w środkową kolumnę.",
+  zahlenschritt_sum_step2: "Dobierz kartę.",
+  zahlenschritt_sum_step3: "O jeden mniejsza idzie w lewo, o jeden większa w prawo.",
+  zahlenschritt_pic_place: "Do 3 potrzebujesz 2 i 4. Zakreskowane pola liczą się już jako zapełnione.",
+  zahlenschritt_sum_end: "Kto pierwszy ma pełną kartkę, wygrywa.",
+  zahlenschritt_pic_full: "Pełna kartka."
 });
 I18n.markTextLoaded("pl");

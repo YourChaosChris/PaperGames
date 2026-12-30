@@ -27,6 +27,14 @@ Object.assign(STRINGS.nl, {
     cratepusher_history_origins_p2: "Achter de eenvoudige regels schuilt echte diepgang: zelfs kleine ruimtes kunnen lange, zorgvuldig geplande reeksen zetten vragen, en informatici hebben aangetoond dat zulke puzzels in het algemeen erg moeilijk op te lossen zijn. Het idee is sindsdien door talloze puzzelspellen overgenomen.",
     cratepusher_history_names_title: "Waarom een andere naam",
     cratepusher_history_names_p1: "Sokoban is een geregistreerd handelsmerk van Falcon Co., Ltd. PaperGames heeft geen enkele band met Falcon of met het oorspronkelijke spel en gebruikt daarom een eigen naam: Kistenschuiver. Hetzelfde gebeurt bij Calcudoku, dat om dezelfde reden onder een eigen naam wordt gespeeld.",
-    cratepusher_history_names_p2: "Geen van de levels hier komt uit het oorspronkelijke spel of uit een levelverzameling. Elk level wordt door het eigen programma van PaperGames gemaakt als je erom vraagt – achterstevoren gebouwd vanuit de opgeloste stand en gecontroleerd met een eigen oplosser."
+    cratepusher_history_names_p2: "Geen van de levels hier komt uit het oorspronkelijke spel of uit een levelverzameling. Elk level wordt door het eigen programma van PaperGames gemaakt als je erom vraagt – achterstevoren gebouwd vanuit de opgeloste stand en gecontroleerd met een eigen oplosser.",
+  cratepusher_sum_goal: "Duw elke kist naar een doelvak.",
+  cratepusher_sum_step1: "Tik op een vak naast je om erheen te lopen.",
+  cratepusher_sum_step2: "Loop tegen een kist aan om hem één vak te duwen.",
+  cratepusher_sum_step3: "Je kunt niet trekken en duwt slechts één kist.",
+  cratepusher_pic_push: "Punt: jij. Gekruist vak: een kist. Klein vierkant: het doel.",
+  cratepusher_sum_end: "Opgelost als elke kist op een doel staat.",
+  cratepusher_pic_solved: "De kist staat op het doel.",
+  cratepusher_pic_stuck: "Let op: een kist in een hoek kan niet meer worden bewogen."
 });
 I18n.markTextLoaded("nl");

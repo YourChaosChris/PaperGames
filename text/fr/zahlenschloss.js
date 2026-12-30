@@ -21,6 +21,13 @@ Object.assign(STRINGS.fr, {
     zahlenschloss_history_puzzle_title: "Une énigme aux indices connus",
     zahlenschloss_history_puzzle_p1: "Plus tard, le jeu de devinettes est devenu une énigme : toutes les réponses sont données d’un coup et il faut en déduire le code. Ces énigmes de cadenas à cinq indices se sont répandues sur Internet dans les années 2010. On les trouve aujourd’hui dans des livres d’énigmes et des classes. Personne ne possède cette idée.",
     zahlenschloss_history_here_title: "Le Code du cadenas ici",
-    zahlenschloss_history_here_p1: "Un joueur a envoyé l’idée. PaperGames crée ses propres énigmes : l’ordinateur essaie tous les codes possibles, ne garde que ceux qui ont une seule solution et retire les indices inutiles."
+    zahlenschloss_history_here_p1: "Un joueur a envoyé l’idée. PaperGames crée ses propres énigmes : l’ordinateur essaie tous les codes possibles, ne garde que ceux qui ont une seule solution et retire les indices inutiles.",
+  zahlenschloss_sum_goal: "Trouve le code secret.",
+  zahlenschloss_sum_step1: "Lis les indices : combien de chiffres sont justes, et sont-ils à la bonne place ?",
+  zahlenschloss_sum_step2: "Aucun chiffre n'apparaît deux fois dans le code.",
+  zahlenschloss_sum_step3: "Tape le code et touche « Déverrouiller ».",
+  zahlenschloss_pic_clue: "L'indice 471 dit : un chiffre est à la bonne place, un est dans le code mais ailleurs.",
+  zahlenschloss_sum_end: "La serrure s'ouvre avec le bon code. Un mauvais code compte comme une erreur, mais tu peux réessayer.",
+  zahlenschloss_pic_open: "427 : le 4 était juste, le 7 va ailleurs, le 1 n'y est pas."
 });
 I18n.markTextLoaded("fr");

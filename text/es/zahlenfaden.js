@@ -24,6 +24,13 @@ Object.assign(STRINGS.es, {
     zf_history_path_p1: "En los años 2000, revistas y periódicos publicaron muchas cuadrículas en las que números consecutivos forman un camino. En los últimos años se hizo popular en internet una variante con solo unos pocos números, donde se dibuja la línea.",
     zf_history_here_title: "Esta versión",
     zf_history_here_p1: "Hilo numérico es nuestra propia versión, con acertijos propios creados en el dispositivo a partir de un valor aleatorio. No hay muros, reloj ni racha diaria, y las páginas están dibujadas para pantallas de tinta electrónica.",
-    zf_history_here_p1_store: "Hilo numérico es nuestra propia versión, con acertijos propios creados a partir de un valor aleatorio. No hay muros, reloj ni racha diaria."
+    zf_history_here_p1_store: "Hilo numérico es nuestra propia versión, con acertijos propios creados a partir de un valor aleatorio. No hay muros, reloj ni racha diaria.",
+  zahlenfaden_sum_goal: "Dibuja una línea por todas las casillas.",
+  zahlenfaden_sum_step1: "Empieza en 1 y toca la casilla junto al final de la línea.",
+  zahlenfaden_sum_step2: "Arriba, abajo, izquierda o derecha, nunca en diagonal.",
+  zahlenfaden_sum_step3: "Pasa por los números en orden: 1, 2, 3.",
+  zahlenfaden_pic_start: "La línea comienza en 1.",
+  zahlenfaden_sum_end: "Resuelto cuando la línea pasa por cada casilla una vez y termina en el número más alto.",
+  zahlenfaden_pic_solved: "Las nueve casillas, en el orden correcto."
 });
 I18n.markTextLoaded("es");

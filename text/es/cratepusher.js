@@ -27,6 +27,14 @@ Object.assign(STRINGS.es, {
     cratepusher_history_origins_p2: "Detrás de sus reglas sencillas hay verdadera profundidad: incluso salas pequeñas pueden exigir largas secuencias de movimientos cuidadosamente planeadas, y los informáticos han demostrado que resolver este tipo de rompecabezas es, en general, muy difícil. Desde entonces la idea ha sido adoptada por innumerables juegos de ingenio.",
     cratepusher_history_names_title: "Por qué otro nombre",
     cratepusher_history_names_p1: "Sokoban es una marca registrada de Falcon Co., Ltd. PaperGames no tiene ninguna relación con Falcon ni con el juego original y por eso usa un nombre propio: Empujacajas. Lo mismo ocurre con Calcudoku, que se juega con nombre propio por el mismo motivo.",
-    cratepusher_history_names_p2: "Ninguno de los niveles de aquí procede del juego original ni de ninguna colección de niveles. Cada nivel lo genera el propio programa de PaperGames cuando pides uno, construido hacia atrás desde la posición resuelta y comprobado con su propio solucionador."
+    cratepusher_history_names_p2: "Ninguno de los niveles de aquí procede del juego original ni de ninguna colección de niveles. Cada nivel lo genera el propio programa de PaperGames cuando pides uno, construido hacia atrás desde la posición resuelta y comprobado con su propio solucionador.",
+  cratepusher_sum_goal: "Empuja cada caja a una casilla meta.",
+  cratepusher_sum_step1: "Toca una casilla junto a ti para ir allí.",
+  cratepusher_sum_step2: "Camina contra una caja para empujarla una casilla.",
+  cratepusher_sum_step3: "No puedes tirar de ella, y solo empujas una caja.",
+  cratepusher_pic_push: "Punto: tú. Cuadro con aspa: una caja. Cuadro pequeño: la meta.",
+  cratepusher_sum_end: "Resuelto cuando cada caja está en una meta.",
+  cratepusher_pic_solved: "La caja está en la meta.",
+  cratepusher_pic_stuck: "Cuidado: una caja en una esquina ya no se puede mover."
 });
 I18n.markTextLoaded("es");

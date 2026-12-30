@@ -33,6 +33,13 @@ Object.assign(STRINGS.nl, {
     gw_history_pig_title: "Pig",
     gw_history_pig_p1: "Een bekend voorbeeld is Pig, voor het eerst op papier beschreven in 1945 door de Amerikaanse goochelaar John Scarne. Je gooit met één dobbelsteen zo vaak je wilt en telt de ogen op; een 1 beëindigt de beurt en de punten van die beurt zijn weg. Wie stopt, houdt de som. Het spel is waarschijnlijk ouder dan de eerste beschrijving.",
     gw_history_modern_title: "Deze versie",
-    gw_history_modern_p1: "Bergkamworp is gemaakt voor PaperGames, met een eigen bord, regels en teksten: zeven kammen voor sommen van twee dobbelstenen met elk een eigen lengte, drie dobbelstenen waarvan één de stappen aangeeft, één kam per beurt, berghutten en gletsjerspleten, en punten voor kampen en toppen."
+    gw_history_modern_p1: "Bergkamworp is gemaakt voor PaperGames, met een eigen bord, regels en teksten: zeven kammen voor sommen van twee dobbelstenen met elk een eigen lengte, drie dobbelstenen waarvan één de stappen aangeeft, één kam per beurt, berghutten en gletsjerspleten, en punten voor kampen en toppen.",
+  gipfelwurf_sum_goal: "Beklim de bergkammen en haal als eerste het puntendoel.",
+  gipfelwurf_sum_step1: "Gooi drie dobbelstenen. Eén geeft de stappen: 1-2 één, 3-4 twee, 5-6 drie.",
+  gipfelwurf_sum_step2: "De som van de andere twee noemt de kam. Die kam geldt de hele beurt.",
+  gipfelwurf_sum_step3: "Stop om een kamp te maken, of gooi opnieuw en riskeer de klim.",
+  gipfelwurf_pic_dice: "5, 2 en 4: drie keuzes. De omrande dobbelsteen geeft de stappen.",
+  gipfelwurf_pic_ridge: "Kam 7 heeft een hut en een gletsjerspleet. De hut redt je, de spleet zet je twee stappen terug.",
+  gipfelwurf_sum_end: "Elke trede van je kamp is een punt, een top levert meer op. Is het doel bereikt, dan eindigt de ronde en wint wie de meeste punten heeft."
 });
 I18n.markTextLoaded("nl");

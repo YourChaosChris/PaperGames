@@ -23,6 +23,13 @@ Object.assign(STRINGS.en, {
     wuerfelspur_history_chance_title: "Chance as the referee",
     wuerfelspur_history_chance_p1: "When a die decides the step, nobody can plan a perfect path. The fun lies in lucky and unlucky rolls, and in a path that sometimes boxes in its own maker. Race games with a die are among the oldest kinds of dice games.",
     wuerfelspur_history_here_title: "Dice Drift here",
-    wuerfelspur_history_here_p1: "The idea came from someone who had seen a short video of a pencil race on dots. The rules here are our own: a new table of steps that never goes up, a blocked step is lost, and the second player gets a last roll so that both have rolled equally often."
+    wuerfelspur_history_here_p1: "The idea came from someone who had seen a short video of a pencil race on dots. The rules here are our own: a new table of steps that never goes up, a blocked step is lost, and the second player gets a last roll so that both have rolled equally often.",
+    wuerfelspur_sum_goal: "Be the first to reach the bottom row.",
+    wuerfelspur_sum_step1: "Tap Roll.",
+    wuerfelspur_sum_step2: "Draw from your last point one step the way the number says.",
+    wuerfelspur_sum_step3: "A blocked step is lost: you stay where you are.",
+    wuerfelspur_pic_table: "Each number has its direction.",
+    wuerfelspur_pic_trails: "Two trails from the top: one solid, one dashed. They never share a point.",
+    wuerfelspur_sum_end: "The first in the bottom row wins. The dashed line may still roll once more.",
 });
 I18n.markTextLoaded("en");

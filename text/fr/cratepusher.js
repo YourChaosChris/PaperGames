@@ -27,6 +27,14 @@ Object.assign(STRINGS.fr, {
     cratepusher_history_origins_p2: "Derrière ces règles simples se cache une vraie profondeur : même de petites salles peuvent exiger de longues séquences de coups soigneusement planifiées, et des informaticiens ont montré que résoudre ce genre de casse-tête est en général très difficile. L'idée a depuis été reprise par d'innombrables jeux de réflexion.",
     cratepusher_history_names_title: "Pourquoi un autre nom",
     cratepusher_history_names_p1: "Sokoban est une marque déposée de Falcon Co., Ltd. PaperGames n'a aucun lien avec Falcon ni avec le jeu original et utilise donc son propre nom : Pousse-caisses. C'est la même chose pour le Calcudoku, joué sous son propre nom pour la même raison.",
-    cratepusher_history_names_p2: "Aucun des niveaux proposés ici ne vient du jeu original ni d'une collection de niveaux. Chaque niveau est créé par le programme de PaperGames quand vous en demandez un – construit à rebours à partir de la position résolue et vérifié par son propre solveur."
+    cratepusher_history_names_p2: "Aucun des niveaux proposés ici ne vient du jeu original ni d'une collection de niveaux. Chaque niveau est créé par le programme de PaperGames quand vous en demandez un – construit à rebours à partir de la position résolue et vérifié par son propre solveur.",
+  cratepusher_sum_goal: "Pousse toutes les caisses sur une case d'arrivée.",
+  cratepusher_sum_step1: "Touche la case à côté de toi pour t'y rendre.",
+  cratepusher_sum_step2: "Marche contre une caisse pour la pousser d'une case.",
+  cratepusher_sum_step3: "Tu ne peux pas tirer, et tu ne pousses qu'une seule caisse.",
+  cratepusher_pic_push: "Point : c'est toi. Case avec une croix : une caisse. Petite case : l'arrivée.",
+  cratepusher_sum_end: "C'est gagné quand toutes les caisses sont sur une arrivée.",
+  cratepusher_pic_solved: "La caisse est sur l'arrivée.",
+  cratepusher_pic_stuck: "Attention : une caisse dans un coin ne peut plus être bougée."
 });
 I18n.markTextLoaded("fr");

@@ -403,5 +403,96 @@ for (const [core, d, name] of [["calcudoku", P.CALCUDOKU, "calcudoku"], ["killer
   }
 }
 
+// ---- group 4: the last hard games, checked against their cores ----
+{
+  const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+  const load = (g) => { require("../rule-pics/" + g + ".js"); return P[g.toUpperCase()]; };
+  global.RulePictures = P;
+
+  const L = require("../loosen-core.js"), lo = load("loosen");
+  {
+    const pz = { cells: lo.cells, gaps: lo.gaps }, st = L.startState(pz);
+    ok(L.isFree(pz, st, 0) && !L.isFree(pz, st, 1), "loosen: ring 1 free, ring 2 not");
+    ok(same(L.turn(pz, st, 1, 1).gaps, lo.turned), "loosen: the turn");
+    const out = L.remove(st, 0);
+    ok(L.isFree(pz, out, 1), "loosen: ring 2 hangs free");
+  }
+
+  const W = require("../wuerfelspur-core.js"), wu = load("wuerfelspur");
+  {
+    ok(same(W.TABLE, wu.table), "wuerfelspur: the table");
+    ok(same(W.STARTS.map((q) => q.x), [wu.solid[0], wu.dashed[0]]), "wuerfelspur: the starts");
+    let st = W.createInitialState();
+    for (let i = 0; i < 3; i++) for (const [t, p] of [[wu.solid, 0], [wu.dashed, 1]]) {
+      const n = t[1][i];
+      ok(W.freeFaces(st, st.turn).indexOf(n) >= 0, "wuerfelspur: roll " + n + " of line " + p + " is possible");
+      st = W.applyRoll(st, n);
+    }
+  }
+
+  const Li = require("../lightswitch-core.js"), li = load("lightswitch");
+  {
+    const rows = (g) => g.map((r) => r.map((v) => (v ? "L" : ".")).join(""));
+    const press = (r, c) => { const g = Li.createEmptyGrid(5), n = Li.pressCell(g, r, c); return rows(n || g); };
+    ok(same(press(2, 2), li.cross), "lightswitch: the cross");
+    ok(same(press(0, 0), li.corner), "lightswitch: the corner");
+  }
+
+  const K = require("../cratepusher-core.js"), cr = load("cratepusher");
+  {
+    const read = (rows) => {
+      const all = rows.join("");
+      const where = (set) => all.split("").map((ch, i) => (set.indexOf(ch) >= 0 ? i : -1)).filter((i) => i >= 0);
+      return { level: { width: rows[0].length, height: rows.length, walls: all.split("").map((ch) => ch === "#"), targets: where("o*") }, pos: { pusher: where("@")[0], crates: where("$*") } };
+    };
+    const a = read(cr.push.before), b = read(cr.push.after), m = K.move(a.level, a.pos, "right");
+    ok(m.ok && m.pusher === b.pos.pusher && same(m.crates, b.pos.crates), "cratepusher: the push");
+    const done = K.move(b.level, b.pos, "right");
+    ok(done.ok && K.isSolved(a.level, done.crates), "cratepusher: solved");
+    const c = read(cr.stuck);
+    ok(!!K.cornerStuck(c.level, c.pos.crates), "cratepusher: stuck in a corner");
+  }
+
+  const F = require("../zahlenfaden-core.js"), fa = load("zahlenfaden");
+  {
+    const cells = Object.keys(fa.marks).map(Number).sort((a, b) => fa.marks[a] - fa.marks[b]);
+    const r = F.solve(fa.n, cells, 2, 100000);
+    ok(r.count === 1 && same(r.solution, fa.path), "zahlenfaden: exactly this one line");
+  }
+
+  const I = require("../irrgarten-core.js"), ir = load("irrgarten");
+  {
+    const m = I.maze(ir.level, ir.k, "one"), r = I.route(m, m.start, m.goal);
+    ok(r.length > 3 && r[0] === m.start && r[r.length - 1] === m.goal, "irrgarten: a way to the flag");
+  }
+
+  const Z = require("../zahlenschloss-core.js"), zs = load("zahlenschloss");
+  ok(same(Z.feedback(zs.code, zs.guess), { right: 1, wrong: 1 }), "zahlenschloss: the clue");
+
+  const T2 = require("../zahlenschritt-core.js"), zr = load("zahlenschritt");
+  {
+    let st = T2.createInitialState(1, () => 0.5);
+    ok(st.max === zr.max, "zahlenschritt: the highest number");
+    st.rows = 3;
+    for (const m of zr.mids.concat(zr.mids)) st = T2.addMid(st, m);
+    for (const card of zr.card) {
+      st.phase = "place"; st.turn = "b"; st.card = card;
+      const f = T2.fits(st);
+      ok(f.some((x) => x.row === 0), "zahlenschritt: the card " + card + " fits the first row");
+      const g = f.find((x) => x.row === 0); st = T2.place(st, g.row, g.col);
+    }
+  }
+
+  const G = require("../gipfelwurf-core.js"), gi = load("gipfelwurf");
+  {
+    let st = G.roll(G.newGame({}, () => 0.1), null, gi.dice);
+    const opts = G.options(st);
+    ok(opts.length === gi.picks.length, "gipfelwurf: three choices");
+    for (const [die, sum, up] of gi.picks) ok(opts.some((o) => G.SUMS[o.ridge].indexOf(sum) >= 0 && o.steps === up), "gipfelwurf: die " + die + " gives ridge " + sum + " up " + up);
+    const i = G.ridgeOf(gi.ridge.sum);
+    ok(G.LENGTHS[i] === gi.ridge.length && G.HUTS[i] === gi.ridge.hut && G.CREVASSES[i] === gi.ridge.crevasse, "gipfelwurf: ridge 7");
+  }
+}
+
 console.log("rule-pictures: " + fails + " failures");
 process.exit(fails ? 1 : 0);

@@ -23,6 +23,14 @@ Object.assign(STRINGS.pl, {
     lr_history_old_title: "Dawne łamigłówki z pierścieniami",
     lr_history_old_p1: "Łamigłówki, w których trzeba uwolnić pierścienie, są stare. Najbardziej znaną, chińskie pierścienie, opisuje Luca Pacioli około 1500 roku w rękopisie De viribus quantitatis, a w 1550 roku wydrukował ją Girolamo Cardano; w Chinach po raz pierwszy wspomniano o niej na początku XVI wieku. Nie wiadomo, gdzie ją wymyślono.",
     lr_history_new_title: "Nowa łamigłówka na papierze",
-    lr_history_new_p1: "Rozepnij pierścienie powstało dla PaperGames: płaskie pierścienie z przerwą, rysowane z góry, które obracają się jak koła zębate. Ponieważ pierścień uwalnia się tylko tam, gdzie sąsiad leży na wierzchu, splot rysunku jest częścią łamigłówki."
+    lr_history_new_p1: "Rozepnij pierścienie powstało dla PaperGames: płaskie pierścienie z przerwą, rysowane z góry, które obracają się jak koła zębate. Ponieważ pierścień uwalnia się tylko tam, gdzie sąsiad leży na wierzchu, splot rysunku jest częścią łamigłówki.",
+  loosen_sum_goal: "Wyjmij wszystkie pierścienie.",
+  loosen_sum_step1: "Dotknij pierścienia: obróci się o ćwierć obrotu. Połączone pierścienie obracają się w drugą stronę.",
+  loosen_sum_step2: "Pierścień jest wolny, gdy jego przerwa jest tam, gdzie drugi pierścień leży na wierzchu.",
+  loosen_sum_step3: "Dotknij wolnego pierścienia, aby go wyjąć.",
+  loosen_pic_free: "Pierścień 1 jest wolny: jego przerwa jest tam, gdzie pierścień 2 leży na wierzchu. Pierścień 2 jeszcze nie jest wolny.",
+  loosen_pic_turn: "U góry: przed. U dołu: pierścień 2 obrócony raz, pierścień 1 w drugą stronę.",
+  loosen_sum_end: "Rozwiązane, gdy nie zostanie żaden pierścień.",
+  loosen_pic_out: "Pierścień 1 wychodzi. Teraz pierścień 2 jest wolny."
 });
 I18n.markTextLoaded("pl");

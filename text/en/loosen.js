@@ -23,6 +23,14 @@ Object.assign(STRINGS.en, {
     lr_history_old_title: "Old ring puzzles",
     lr_history_old_p1: "Puzzles in which rings have to be freed are old. The best known, the Chinese rings, is described by Luca Pacioli in his manuscript De viribus quantitatis around 1500 and was printed in 1550 by Girolamo Cardano; in China it is first mentioned in the early 16th century. Where it was invented is not known.",
     lr_history_new_title: "A new puzzle on paper",
-    lr_history_new_p1: "Loosen the Rings was made for PaperGames: flat rings with a gap, drawn from above, that turn like gears. Because a ring slips off only where its neighbour lies on top, the weave of the drawing is part of the puzzle."
+    lr_history_new_p1: "Loosen the Rings was made for PaperGames: flat rings with a gap, drawn from above, that turn like gears. Because a ring slips off only where its neighbour lies on top, the weave of the drawing is part of the puzzle.",
+    loosen_sum_goal: "Take out all the rings.",
+    loosen_sum_step1: "Tap a ring: it turns a quarter. Hooked rings turn the other way.",
+    loosen_sum_step2: "A ring is free when its gap sits where the other ring lies on top.",
+    loosen_sum_step3: "Tap a free ring to take it out.",
+    loosen_pic_free: "Ring 1 is free: its gap is where ring 2 lies on top. Ring 2 is not free yet.",
+    loosen_pic_turn: "Above: before. Below: ring 2 turned once, ring 1 turned the other way.",
+    loosen_sum_end: "Solved when no ring is left.",
+    loosen_pic_out: "Ring 1 comes out. Now ring 2 hangs free.",
 });
 I18n.markTextLoaded("en");

@@ -79,6 +79,32 @@
       <p class="game-lead" data-i18n="home_cratepusher_desc">Push every crate onto a target - but crates can only be pushed, never pulled. Freshly generated levels, each one checked to be solvable, in three difficulty levels.</p>
       <p data-i18n="cratepusher_rules_intro">How Crate Pusher works on PaperGames: a puzzle for one, about moving crates in a small storeroom.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="cratepusher_sum_goal">Push every crate onto a goal square.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="cratepusher_sum_step1">Tap a square next to you to walk there.</li>
+          <li data-i18n="cratepusher_sum_step2">Walk against a crate to push it one square.</li>
+          <li data-i18n="cratepusher_sum_step3">You cannot pull, and you push only one crate.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="cratepusher-push"></div>
+          <figcaption data-i18n="cratepusher_pic_push">Dot: you. Crossed square: a crate. Small square: the goal.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="cratepusher_sum_end">Solved when every crate is on a goal.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="cratepusher-solved"></div>
+          <figcaption data-i18n="cratepusher_pic_solved">The crate is on the goal.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="cratepusher-stuck"></div>
+          <figcaption data-i18n="cratepusher_pic_stuck">Careful: a crate in a corner cannot be moved again.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="sudoku_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt data-i18n="cratepusher_term_board">The board</dt>
@@ -123,5 +149,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/cratepusher.js"></script>
 </body>
 </html>

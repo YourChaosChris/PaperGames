@@ -27,6 +27,14 @@ Object.assign(STRINGS.it, {
     cratepusher_history_origins_p2: "Dietro le regole semplici si nasconde una vera profondità: anche stanze piccole possono richiedere lunghe sequenze di mosse pianificate con cura, e gli informatici hanno dimostrato che risolvere rompicapi di questo tipo è in generale molto difficile. Da allora l'idea è stata ripresa da innumerevoli giochi di logica.",
     cratepusher_history_names_title: "Perché un altro nome",
     cratepusher_history_names_p1: "Sokoban è un marchio registrato di Falcon Co., Ltd. PaperGames non ha alcun legame con Falcon né con il gioco originale e usa quindi un nome proprio: Spingicasse. Lo stesso vale per Calcudoku, che per lo stesso motivo si gioca con un nome proprio.",
-    cratepusher_history_names_p2: "Nessuno dei livelli qui proviene dal gioco originale o da una raccolta di livelli. Ogni livello è generato dal programma di PaperGames quando ne chiedi uno, costruito all'indietro dalla posizione risolta e verificato con un proprio risolutore."
+    cratepusher_history_names_p2: "Nessuno dei livelli qui proviene dal gioco originale o da una raccolta di livelli. Ogni livello è generato dal programma di PaperGames quando ne chiedi uno, costruito all'indietro dalla posizione risolta e verificato con un proprio risolutore.",
+  cratepusher_sum_goal: "Spingi ogni cassa su una casella obiettivo.",
+  cratepusher_sum_step1: "Tocca una casella vicina per camminarci.",
+  cratepusher_sum_step2: "Cammina contro una cassa per spingerla di una casella.",
+  cratepusher_sum_step3: "Non puoi tirare e spingi solo una cassa.",
+  cratepusher_pic_push: "Punto: tu. Casella barrata: una cassa. Quadrato piccolo: l'obiettivo.",
+  cratepusher_sum_end: "Vinto quando ogni cassa è su un obiettivo.",
+  cratepusher_pic_solved: "La cassa è sull'obiettivo.",
+  cratepusher_pic_stuck: "Attenzione: una cassa in un angolo non si muove più."
 });
 I18n.markTextLoaded("it");

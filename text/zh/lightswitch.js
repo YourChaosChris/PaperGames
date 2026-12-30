@@ -40,6 +40,14 @@ Object.assign(STRINGS.zh, {
     lightswitch_history_variants_p1: "这种“切换相邻格子”的简单规则很容易被推广，并启发了大量变体：除了最初的5x5之外的各种网格形状和尺寸；边缘首尾相连的棋盘(环面版本，即边缘格子“棋盘外”的相邻格子会出现在棋盘的另一侧)；采用不同相邻规则的三角形和六边形网格；以及按一次会让格子在两种以上状态间循环、而不是简单开关切换的版本。",
     lightswitch_history_variants_p2: "从那时起，这一核心创意在益智书籍、电子游戏以及关于有限域上线性代数的教学材料中反复出现，使它成为少有的一款诞生于20世纪90年代的大众玩具，数十年后依然是一个真正有用的教学范例。",
     lightswitch_history_names_title: "为什么用另一个名字",
-    lightswitch_history_names_p1: "这个谜题以 Lights Out 之名为人所知，由 Tiger Electronics 于 1995 年发布。Lights Out 是注册商标。PaperGames 与该商标的所有者没有任何关联，因此使用自己的名称“电灯开关”。"
+    lightswitch_history_names_p1: "这个谜题以 Lights Out 之名为人所知，由 Tiger Electronics 于 1995 年发布。Lights Out 是注册商标。PaperGames 与该商标的所有者没有任何关联，因此使用自己的名称“电灯开关”。",
+  lightswitch_sum_goal: "把所有灯都关掉。",
+  lightswitch_sum_step1: "轻点一个格子。",
+  lightswitch_sum_step2: "它会改变状态，周围上、下、左、右的格子也会一起改变。",
+  lightswitch_sum_step3: "开变关，关变开。",
+  lightswitch_pic_press: "在中间点一次会改变五个格子。",
+  lightswitch_pic_corner: "在角落点一次只会改变三个格子。",
+  lightswitch_sum_end: "所有灯都关掉时游戏结束。",
+  lightswitch_pic_solved: "再点一次同一个格子，全部灯都会关掉。"
 });
 I18n.markTextLoaded("zh");

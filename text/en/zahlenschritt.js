@@ -19,6 +19,13 @@ Object.assign(STRINGS.en, {
     zahlenschritt_history_origins_title: "Made up on paper",
     zahlenschritt_history_origins_p1: "Simple number games on sheets of paper are often invented at a table by children: a few columns, a pack of number cards and the rule that a card is only written in where it fits. Number-neighbour games of this kind are also used in classrooms in many versions, and nobody owns the idea.",
     zahlenschritt_history_here_title: "Step Numbers here",
-    zahlenschritt_history_here_p1: "PaperGames turns such a paper game into a game for one or two players. The numbers stay small, a game needs no clock, and the three levels change how many numbers a sheet holds."
+    zahlenschritt_history_here_p1: "PaperGames turns such a paper game into a game for one or two players. The numbers stay small, a game needs no clock, and the three levels change how many numbers a sheet holds.",
+    zahlenschritt_sum_goal: "Fill your whole sheet first.",
+    zahlenschritt_sum_step1: "First each side writes its numbers into the middle column.",
+    zahlenschritt_sum_step2: "Draw a card.",
+    zahlenschritt_sum_step3: "One lower goes left, one higher goes right.",
+    zahlenschritt_pic_place: "For the 3 you need a 2 and a 4. Hatched fields already count as filled.",
+    zahlenschritt_sum_end: "The first with a full sheet wins.",
+    zahlenschritt_pic_full: "A full sheet.",
 });
 I18n.markTextLoaded("en");

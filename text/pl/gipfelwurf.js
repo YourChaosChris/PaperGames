@@ -33,6 +33,13 @@ Object.assign(STRINGS.pl, {
     gw_history_pig_title: "Pig",
     gw_history_pig_p1: "Znanym przykładem jest Pig, po raz pierwszy opisana drukiem w 1945 roku przez amerykańskiego iluzjonistę Johna Scarne’a. Rzuca się jedną kością dowolnie wiele razy i sumuje oczka; jedynka kończy turę, a punkty z tej tury przepadają. Kto przestanie, zachowuje sumę. Gra jest zapewne starsza niż jej pierwszy opis.",
     gw_history_modern_title: "Ta wersja",
-    gw_history_modern_p1: "Gra w granię została stworzona dla PaperGames, z własną planszą, zasadami i tekstami: siedem grani dla sum dwóch kości o różnych długościach, trzy kości, z których jedna wskazuje kroki, jedna grań na turę, schroniska i szczeliny oraz punkty za obozy i szczyty."
+    gw_history_modern_p1: "Gra w granię została stworzona dla PaperGames, z własną planszą, zasadami i tekstami: siedem grani dla sum dwóch kości o różnych długościach, trzy kości, z których jedna wskazuje kroki, jedna grań na turę, schroniska i szczeliny oraz punkty za obozy i szczyty.",
+  gipfelwurf_sum_goal: "Wspinaj się po graniach i jako pierwszy zdobądź wymaganą liczbę punktów.",
+  gipfelwurf_sum_step1: "Rzuć trzema kostkami. Jedna daje kroki: 1-2 jeden, 3-4 dwa, 5-6 trzy.",
+  gipfelwurf_sum_step2: "Suma dwóch pozostałych wskazuje grań. Obowiązuje ona przez cały ruch.",
+  gipfelwurf_sum_step3: "Zatrzymaj się i rozbij obóz albo rzucaj dalej i ryzykuj wspinaczkę.",
+  gipfelwurf_pic_dice: "5, 2 i 4: trzy możliwości. Kostka w ramce daje kroki.",
+  gipfelwurf_pic_ridge: "Grań 7 ma schronisko i szczelinę. Schronisko cię ratuje, szczelina cofa o dwa kroki.",
+  gipfelwurf_sum_end: "Każdy stopień obozu to punkt, szczyt daje więcej. Po osiągnięciu celu kończy się runda i wygrywa ten, kto ma najwięcej punktów."
 });
 I18n.markTextLoaded("pl");

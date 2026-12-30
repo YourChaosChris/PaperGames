@@ -33,6 +33,13 @@ Object.assign(STRINGS.zh, {
     gw_history_pig_title: "猪骰（Pig）",
     gw_history_pig_p1: "一个著名的例子是 Pig，1945 年由美国魔术师约翰·斯卡尼首次见诸文字。用一颗骰子想掷几次就掷几次，把点数加起来；掷出 1 回合结束，本回合的分数作废。停下的人保住总和。这个游戏大概比它最早的记载还要古老。",
     gw_history_modern_title: "这个版本",
-    gw_history_modern_p1: "山脊骰是为PaperGames创作的，拥有自己的棋盘、规则和文本：两颗骰子点数和对应的七道不同长度的山脊；三颗骰子中一颗决定步数；每回合一道山脊；山间小屋和冰隙；营地和顶峰得分。"
+    gw_history_modern_p1: "山脊骰是为PaperGames创作的，拥有自己的棋盘、规则和文本：两颗骰子点数和对应的七道不同长度的山脊；三颗骰子中一颗决定步数；每回合一道山脊；山间小屋和冰隙；营地和顶峰得分。",
+  gipfelwurf_sum_goal: "爬上山脊，谁先到达目标点谁赢。",
+  gipfelwurf_sum_step1: "掷三个骰子。一个决定步数：1‑2代表一步，3‑4代表两步，5‑6代表三步。",
+  gipfelwurf_sum_step2: "另外两个骰子的点数决定山脊的名字。整个回合都用同一条山脊。",
+  gipfelwurf_sum_step3: "可以停下来扎营，或者再掷一次冒险继续爬。",
+  gipfelwurf_pic_dice: "数字5、2、4各代表一种选择。带框的骰子决定步数。",
+  gipfelwurf_pic_ridge: "山脊7上有小屋和裂缝。小屋可以保存你，裂缝会让你后退两步。",
+  gipfelwurf_sum_end: "营地每高一级得一分，登顶另有加分。有人达到目标后打完本轮，分数最高者获胜。"
 });
 I18n.markTextLoaded("zh");

@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_wuerfelspur_desc">Roll the die and draw one line from your last dot in the direction the table shows. Who reaches the bottom row first wins. Local 2-player or vs. the built-in engine.</p>
       <p data-i18n="wuerfelspur_rules_intro">A race on a sheet of dots. You roll a die and draw one line from your last dot, in the direction the table shows. Whoever reaches the bottom row first wins.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="wuerfelspur_sum_goal">Be the first to reach the bottom row.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="wuerfelspur_sum_step1">Tap Roll.</li>
+          <li data-i18n="wuerfelspur_sum_step2">Draw from your last point one step the way the number says.</li>
+          <li data-i18n="wuerfelspur_sum_step3">A blocked step is lost: you stay where you are.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="wuerfelspur-table"></div>
+          <figcaption data-i18n="wuerfelspur_pic_table">Each number has its direction.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="wuerfelspur-trails"></div>
+          <figcaption data-i18n="wuerfelspur_pic_trails">Two trails from the top: one solid, one dashed. They never share a point.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="wuerfelspur_sum_end">The first in the bottom row wins. The dashed line may still roll once more.</p>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="wuerfelspur_rules_basics_title">The rules</h2>
       <dl class="rule-list">
         <dt data-i18n="wuerfelspur_term_board">The board</dt>
@@ -118,5 +140,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/wuerfelspur.js"></script>
 </body>
 </html>

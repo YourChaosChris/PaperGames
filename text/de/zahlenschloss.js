@@ -21,6 +21,13 @@ Object.assign(STRINGS.de, {
     zahlenschloss_history_puzzle_title: "Ein Rätsel mit festen Hinweisen",
     zahlenschloss_history_puzzle_p1: "Später wurde aus dem Ratespiel ein Rätsel: Alle Antworten stehen von Anfang an da, und der Code muss aus ihnen erschlossen werden. Solche Schloss-Rätsel mit fünf Hinweisen verbreiteten sich in den 2010er Jahren stark im Internet und stehen heute in Rätselheften und Schulbüchern. Die Idee gehört niemandem.",
     zahlenschloss_history_here_title: "Zahlenschloss hier",
-    zahlenschloss_history_here_p1: "Eine Spielerin hat die Idee geschickt. PaperGames macht eigene Rätsel: Ein Rechner probiert jeden möglichen Code durch, behält nur Rätsel mit genau einer Lösung und streicht jeden Hinweis, der nicht nötig ist."
+    zahlenschloss_history_here_p1: "Eine Spielerin hat die Idee geschickt. PaperGames macht eigene Rätsel: Ein Rechner probiert jeden möglichen Code durch, behält nur Rätsel mit genau einer Lösung und streicht jeden Hinweis, der nicht nötig ist.",
+    zahlenschloss_sum_goal: "Finde den geheimen Code.",
+    zahlenschloss_sum_step1: "Lies die Hinweise: Wie viele Ziffern stimmen, und stehen sie richtig?",
+    zahlenschloss_sum_step2: "Keine Ziffer kommt im Code zweimal vor.",
+    zahlenschloss_sum_step3: "Tippe den Code ein und dann auf Aufschließen.",
+    zahlenschloss_pic_clue: "Der Hinweis 471 sagt: Eine Ziffer steht richtig, eine kommt woanders vor.",
+    zahlenschloss_sum_end: "Mit dem richtigen Code geht das Schloss auf. Ein falscher zählt als Fehler, du darfst weiter.",
+    zahlenschloss_pic_open: "427: Die 4 stimmte, die 7 gehört woandershin, die 1 kommt nicht vor.",
 });
 I18n.markTextLoaded("de");

@@ -24,6 +24,13 @@ Object.assign(STRINGS.zh, {
     zf_history_path_p1: "2000年代，谜题杂志和报纸刊登了许多连续数字连成一条路径的网格。近年网上流行一种只给少量数字、由玩家画线的变体。",
     zf_history_here_title: "本版本",
     zf_history_here_p1: "数字丝线是我们自己的版本，题目在设备上由随机初始值生成。没有墙、没有时钟、没有每日连续记录，页面为电子墨水屏绘制。",
-    zf_history_here_p1_store: "数字丝线是我们自己的版本，题目在设备上由随机初始值生成。。"
+    zf_history_here_p1_store: "数字丝线是我们自己的版本，题目在设备上由随机初始值生成。。",
+  zahlenfaden_sum_goal: "在每个格子上画一条线，使线经过所有格子。",
+  zahlenfaden_sum_step1: "从数字1开始，轻点线段末端相邻的格子。",
+  zahlenfaden_sum_step2: "只能向上、下、左、右走，不能斜着走。",
+  zahlenfaden_sum_step3: "按顺序经过数字：1，2，3。",
+  zahlenfaden_pic_start: "线从数字1开始。",
+  zahlenfaden_sum_end: "当线走遍所有格子一次并在最高数字处结束时完成。",
+  zahlenfaden_pic_solved: "所有九个格子都按正确顺序走过。"
 });
 I18n.markTextLoaded("zh");

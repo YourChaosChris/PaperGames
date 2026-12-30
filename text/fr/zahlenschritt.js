@@ -19,6 +19,13 @@ Object.assign(STRINGS.fr, {
     zahlenschritt_history_origins_title: "Inventé sur papier",
     zahlenschritt_history_origins_p1: "Des enfants inventent souvent à table des jeux de nombres simples sur papier : quelques colonnes, un tas de cartes numérotées et la règle qu'une carte ne s'écrit que là où elle convient. Les jeux de nombres voisins de ce genre existent aussi en classe sous de nombreuses formes, et l'idée n'appartient à personne.",
     zahlenschritt_history_here_title: "Pas des nombres ici",
-    zahlenschritt_history_here_p1: "PaperGames fait d'un tel jeu sur papier un jeu pour une ou deux personnes. Les nombres restent petits, une partie n'a pas besoin d'horloge, et les trois niveaux changent le nombre de nombres sur une feuille."
+    zahlenschritt_history_here_p1: "PaperGames fait d'un tel jeu sur papier un jeu pour une ou deux personnes. Les nombres restent petits, une partie n'a pas besoin d'horloge, et les trois niveaux changent le nombre de nombres sur une feuille.",
+  zahlenschritt_sum_goal: "Remplis toute ta feuille en premier.",
+  zahlenschritt_sum_step1: "Chaque joueur écrit d'abord ses chiffres dans la colonne du milieu.",
+  zahlenschritt_sum_step2: "Tire une carte.",
+  zahlenschritt_sum_step3: "Un chiffre plus petit va à gauche, un plus grand à droite.",
+  zahlenschritt_pic_place: "Pour le 3 tu as besoin d'un 2 et d'un 4. Les cases hachurées comptent déjà comme remplies.",
+  zahlenschritt_sum_end: "Le premier avec une feuille complète gagne.",
+  zahlenschritt_pic_full: "Une feuille complète."
 });
 I18n.markTextLoaded("fr");

@@ -21,6 +21,13 @@ Object.assign(STRINGS.zh, {
     zahlenschloss_history_puzzle_title: "线索固定的谜题",
     zahlenschloss_history_puzzle_p1: "后来，猜数字游戏变成了谜题：所有反馈一次给出，你要从中推导出密码。这类带五条线索的数字锁谜题在2010年代通过互联网广泛传播，如今也出现在谜题书和课堂中。这个点子不属于任何人。",
     zahlenschloss_history_here_title: "这里的数字锁",
-    zahlenschloss_history_here_p1: "这个点子由一位玩家提交。PaperGames制作自己的谜题：电脑尝试所有可能的密码，只保留恰好有一个解的题目，并删去不必要的线索。"
+    zahlenschloss_history_here_p1: "这个点子由一位玩家提交。PaperGames制作自己的谜题：电脑尝试所有可能的密码，只保留恰好有一个解的题目，并删去不必要的线索。",
+  zahlenschloss_sum_goal: "找出秘密代码。",
+  zahlenschloss_sum_step1: "阅读提示：有多少数字是对的，且它们在不在正确的位置？",
+  zahlenschloss_sum_step2: "代码里每个数字只出现一次。",
+  zahlenschloss_sum_step3: "输入密码后轻点“开锁”。",
+  zahlenschloss_pic_clue: "提示471说：有一个数字在正确位置，另一个数字在代码里但位置不对。",
+  zahlenschloss_sum_end: "正确的代码会打开锁。错误的代码算作错误，但可以再试。",
+  zahlenschloss_pic_open: "提示427说：4在正确位置，7在别的地方，1不在代码里。"
 });
 I18n.markTextLoaded("zh");

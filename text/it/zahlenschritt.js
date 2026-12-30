@@ -19,6 +19,13 @@ Object.assign(STRINGS.it, {
     zahlenschritt_history_origins_title: "Inventato su carta",
     zahlenschritt_history_origins_p1: "Semplici giochi di numeri su carta li inventano spesso i bambini a tavola: qualche colonna, un mazzo di carte numerate e la regola che una carta si scrive solo dove va bene. Giochi di numeri vicini di questo tipo si usano anche a scuola in molte versioni, e l'idea non appartiene a nessuno.",
     zahlenschritt_history_here_title: "Passo dei numeri qui",
-    zahlenschritt_history_here_p1: "PaperGames trasforma un gioco su carta così in un gioco per una o due persone. I numeri restano piccoli, una partita non ha bisogno di orologio e i tre livelli cambiano quanti numeri ha un foglio."
+    zahlenschritt_history_here_p1: "PaperGames trasforma un gioco su carta così in un gioco per una o due persone. I numeri restano piccoli, una partita non ha bisogno di orologio e i tre livelli cambiano quanti numeri ha un foglio.",
+  zahlenschritt_sum_goal: "Riempi per primo tutta la tua scheda.",
+  zahlenschritt_sum_step1: "Prima ogni giocatore scrive i suoi numeri nella colonna centrale.",
+  zahlenschritt_sum_step2: "Estrai una carta.",
+  zahlenschritt_sum_step3: "Uno in meno va a sinistra, uno in più a destra.",
+  zahlenschritt_pic_place: "Per il 3 ti servono un 2 e un 4. Le caselle tratteggiate contano già come piene.",
+  zahlenschritt_sum_end: "Il primo con la scheda piena vince.",
+  zahlenschritt_pic_full: "Una scheda piena."
 });
 I18n.markTextLoaded("it");

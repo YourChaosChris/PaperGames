@@ -40,6 +40,14 @@ Object.assign(STRINGS.es, {
     lightswitch_history_variants_p1: "La sencilla regla de invertir a tus vecinas resultó fácil de generalizar, e inspiró una larga serie de variantes: formas y tamaños de cuadrícula distintos más allá del 5x5 original, tableros que se envuelven en los bordes (versión toroidal, donde la vecina «fuera del tablero» de una celda de borde reaparece en el lado opuesto), cuadrículas triangulares y hexagonales con patrones de vecindad diferentes, y versiones en las que una pulsación hace pasar una celda por más de dos estados en lugar de un simple encendido/apagado.",
     lightswitch_history_variants_p2: "La idea central ha resurgido muchas veces desde entonces en libros de rompecabezas, videojuegos y material educativo sobre álgebra lineal en cuerpos finitos, convirtiéndolo en un raro caso de juguete de consumo masivo de los años noventa que sigue siendo, décadas después, un ejemplo didáctico genuinamente útil.",
     lightswitch_history_names_title: "Por qué otro nombre",
-    lightswitch_history_names_p1: "El rompecabezas se conoce como Lights Out, publicado en 1995 por Tiger Electronics. Lights Out es una marca registrada. PaperGames no tiene relación con los titulares de la marca y por eso usa un nombre propio: Interruptor."
+    lightswitch_history_names_p1: "El rompecabezas se conoce como Lights Out, publicado en 1995 por Tiger Electronics. Lights Out es una marca registrada. PaperGames no tiene relación con los titulares de la marca y por eso usa un nombre propio: Interruptor.",
+  lightswitch_sum_goal: "Apaga todas las luces.",
+  lightswitch_sum_step1: "Toca una casilla.",
+  lightswitch_sum_step2: "Cambia, y también sus vecinas de arriba, abajo, izquierda y derecha.",
+  lightswitch_sum_step3: "Encendida pasa a apagada, y apagada a encendida.",
+  lightswitch_pic_press: "Un toque en el centro cambia cinco casillas.",
+  lightswitch_pic_corner: "En una esquina solo cambian tres casillas.",
+  lightswitch_sum_end: "Resuelto cuando todas las luces están apagadas.",
+  lightswitch_pic_solved: "La misma casilla otra vez: todo apagado."
 });
 I18n.markTextLoaded("es");

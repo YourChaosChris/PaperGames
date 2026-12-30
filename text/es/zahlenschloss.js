@@ -21,6 +21,13 @@ Object.assign(STRINGS.es, {
     zahlenschloss_history_puzzle_title: "Un acertijo con pistas fijas",
     zahlenschloss_history_puzzle_p1: "Más adelante, el juego de adivinar se convirtió en un acertijo: se dan todas las respuestas a la vez y hay que deducir el código. Estos acertijos de candados con cinco pistas se difundieron mucho por internet en la década de 2010 y hoy aparecen en libros de pasatiempos y aulas. La idea no pertenece a nadie.",
     zahlenschloss_history_here_title: "Código del candado aquí",
-    zahlenschloss_history_here_p1: "La idea la envió una persona jugadora. PaperGames crea sus propios acertijos: un ordenador prueba todos los códigos posibles, conserva solo los que tienen una única solución y elimina las pistas innecesarias."
+    zahlenschloss_history_here_p1: "La idea la envió una persona jugadora. PaperGames crea sus propios acertijos: un ordenador prueba todos los códigos posibles, conserva solo los que tienen una única solución y elimina las pistas innecesarias.",
+  zahlenschloss_sum_goal: "Encuentra el código secreto.",
+  zahlenschloss_sum_step1: "Lee las pistas: ¿cuántas cifras son correctas y están en su sitio?",
+  zahlenschloss_sum_step2: "Ninguna cifra aparece dos veces en el código.",
+  zahlenschloss_sum_step3: "Escribe el código y toca «Abrir».",
+  zahlenschloss_pic_clue: "La pista 471 dice: una cifra está en su sitio, otra está en el código pero en otro lugar.",
+  zahlenschloss_sum_end: "La cerradura se abre con el código correcto. Uno incorrecto es un error, pero puedes intentarlo de nuevo.",
+  zahlenschloss_pic_open: "427: el 4 era correcto, el 7 va en otro sitio, el 1 no está."
 });
 I18n.markTextLoaded("es");

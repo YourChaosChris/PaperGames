@@ -40,6 +40,14 @@ Object.assign(STRINGS.nl, {
     lightswitch_history_variants_p1: "De simpele regel om je buren te wisselen bleek makkelijk te generaliseren, en inspireerde een lange reeks varianten: andere rastervormen en -groottes dan het oorspronkelijke 5x5, borden die aan de randen om elkaar heen lopen (een toroïdale versie, waarbij de „buiten het bord” liggende buur van een randvakje aan de tegenoverliggende kant weer opduikt), driehoekige en zeshoekige rasters met andere buurpatronen, en versies waarbij een druk een vakje door meer dan twee toestanden laat gaan in plaats van een simpele aan/uit-wissel.",
     lightswitch_history_variants_p2: "Het kernidee is sindsdien vaak teruggekeerd in puzzelboeken, videogames en lesmateriaal over lineaire algebra over eindige velden, waardoor de puzzel een zeldzaam geval is van een massaal verkocht speeltje uit de jaren negentig dat tientallen jaren later nog steeds een echt nuttig lesvoorbeeld is.",
     lightswitch_history_names_title: "Waarom een andere naam",
-    lightswitch_history_names_p1: "De puzzel staat bekend als Lights Out, in 1995 uitgebracht door Tiger Electronics. Lights Out is een geregistreerd merk. PaperGames heeft geen band met de houders van het merk en gebruikt daarom een eigen naam: Lichtschakelaar."
+    lightswitch_history_names_p1: "De puzzel staat bekend als Lights Out, in 1995 uitgebracht door Tiger Electronics. Lights Out is een geregistreerd merk. PaperGames heeft geen band met de houders van het merk en gebruikt daarom een eigen naam: Lichtschakelaar.",
+  lightswitch_sum_goal: "Schakel alle lichten uit.",
+  lightswitch_sum_step1: "Tik op een vak.",
+  lightswitch_sum_step2: "Het verandert, en ook zijn buren boven, onder, links en rechts.",
+  lightswitch_sum_step3: "Aan betekent uit, uit betekent aan.",
+  lightswitch_pic_press: "Eén druk in het midden verandert vijf vakken.",
+  lightswitch_pic_corner: "In een hoek veranderen slechts drie vakken.",
+  lightswitch_sum_end: "Opgelost als elk licht uit is.",
+  lightswitch_pic_solved: "Hetzelfde vak nogmaals: alles uit."
 });
 I18n.markTextLoaded("nl");

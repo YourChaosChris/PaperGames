@@ -40,6 +40,14 @@ Object.assign(STRINGS.de, {
     lightswitch_history_variants_p1: "Die einfache Regel, die eigenen Nachbarn umzuschalten, ließ sich leicht verallgemeinern und inspirierte eine lange Reihe von Varianten: andere Rasterformen und -größen jenseits des ursprünglichen 5x5, Spielfelder, die sich an den Rändern umschließen (ein toroidales Brett, bei dem der „außerhalb des Feldes“ liegende Nachbar eines Randfeldes auf der gegenüberliegenden Seite wieder auftaucht), dreieckige und sechseckige Raster mit anderen Nachbarschaftsmustern sowie Versionen, bei denen ein Druck ein Feld durch mehr als zwei Zustände statt eines einfachen An/Aus schaltet.",
     lightswitch_history_variants_p2: "Die Grundidee ist seither immer wieder in Rätselbüchern, Videospielen und Lehrmaterial zu linearer Algebra über endlichen Körpern aufgetaucht - damit ist das Rätsel ein seltener Fall eines massentauglichen Spielzeugs aus den 1990ern, das noch Jahrzehnte später ein wirklich nützliches Lehrbeispiel bleibt.",
     lightswitch_history_names_title: "Warum ein anderer Name",
-    lightswitch_history_names_p1: "Das Rätsel ist als Lights Out bekannt, veröffentlicht 1995 von Tiger Electronics. Lights Out ist eine eingetragene Marke. PaperGames steht in keiner Verbindung zu den Inhabern der Marke und verwendet deshalb einen eigenen Namen: Lichtschalter."
+    lightswitch_history_names_p1: "Das Rätsel ist als Lights Out bekannt, veröffentlicht 1995 von Tiger Electronics. Lights Out ist eine eingetragene Marke. PaperGames steht in keiner Verbindung zu den Inhabern der Marke und verwendet deshalb einen eigenen Namen: Lichtschalter.",
+    lightswitch_sum_goal: "Mach alle Lichter aus.",
+    lightswitch_sum_step1: "Tippe ein Feld an.",
+    lightswitch_sum_step2: "Es wechselt, und auch seine Nachbarn oben, unten, links und rechts.",
+    lightswitch_sum_step3: "An wird aus, aus wird an.",
+    lightswitch_pic_press: "Ein Druck in der Mitte ändert fünf Felder.",
+    lightswitch_pic_corner: "In der Ecke ändern sich nur drei Felder.",
+    lightswitch_sum_end: "Gelöst, wenn jedes Licht aus ist.",
+    lightswitch_pic_solved: "Noch einmal dasselbe Feld: alles aus.",
 });
 I18n.markTextLoaded("de");

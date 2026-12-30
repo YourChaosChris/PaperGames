@@ -33,6 +33,13 @@ Object.assign(STRINGS.fr, {
     gw_history_pig_title: "Pig",
     gw_history_pig_p1: "Un exemple connu est Pig, décrit pour la première fois par écrit en 1945 par le magicien américain John Scarne. On lance un dé autant de fois qu'on veut et on additionne les points ; un 1 termine le tour et les points du tour sont perdus. Celui qui s'arrête garde la somme. Le jeu est sans doute plus ancien que sa première description.",
     gw_history_modern_title: "Cette version",
-    gw_history_modern_p1: "Crête aux dés a été créé pour PaperGames, avec son propre plateau, ses règles et ses textes : sept crêtes pour les sommes de deux dés, chacune avec sa longueur, trois dés dont l'un donne les marches, une crête par tour, des refuges et des crevasses, et des points pour les camps et les sommets."
+    gw_history_modern_p1: "Crête aux dés a été créé pour PaperGames, avec son propre plateau, ses règles et ses textes : sept crêtes pour les sommes de deux dés, chacune avec sa longueur, trois dés dont l'un donne les marches, une crête par tour, des refuges et des crevasses, et des points pour les camps et les sommets.",
+  gipfelwurf_sum_goal: "Grimpe les crêtes et sois le premier à atteindre l'objectif de points.",
+  gipfelwurf_sum_step1: "Lance trois dés. L'un donne les pas : 1-2 un, 3-4 deux, 5-6 trois.",
+  gipfelwurf_sum_step2: "La somme des deux autres dés donne le nom de la crête. Garde cette crête pour tout le tour.",
+  gipfelwurf_sum_step3: "Arrête-toi pour faire un camp, ou lance encore et risque la montée.",
+  gipfelwurf_pic_dice: "5, 2 et 4 : trois choix. Le dé encadré donne les pas.",
+  gipfelwurf_pic_ridge: "La crête 7 a un refuge et une crevasse. Le refuge te sauve, la crevasse te fait reculer de deux pas.",
+  gipfelwurf_sum_end: "Chaque marche de camp vaut un point, un sommet en vaut plus. Quand l'objectif est atteint, la manche se termine, puis le plus de points gagne."
 });
 I18n.markTextLoaded("fr");

@@ -25,6 +25,13 @@ Object.assign(STRINGS.es, {
     ig_history_puzzle_title: "Setos y libros de pasatiempos",
     ig_history_puzzle_p1: "Desde el siglo XVI se plantaban laberintos de setos en jardines, donde los visitantes podían perderse. En los siglos XIX y XX, los laberintos de papel se hicieron habituales en revistas infantiles y libros de pasatiempos. Los matemáticos los describen como grafos, y los programas pueden crear nuevos sin fin.",
     ig_history_here_title: "Esta versión",
-    ig_history_here_p1: "El programa crea aquí cada laberinto: recorre la cuadrícula y derriba paredes hasta que se puede llegar a todas las casillas. No se copia ningún laberinto de un libro."
+    ig_history_here_p1: "El programa crea aquí cada laberinto: recorre la cuadrícula y derriba paredes hasta que se puede llegar a todas las casillas. No se copia ningún laberinto de un libro.",
+  irrgarten_sum_goal: "Encuentra el camino a la bandera.",
+  irrgarten_sum_step1: "Toca la casilla junto a ti.",
+  irrgarten_sum_step2: "No puedes caminar a través de paredes.",
+  irrgarten_sum_step3: "¿Atascado? Toca una casilla anterior de tu camino para volver.",
+  irrgarten_pic_start: "El punto es tú, la bandera es la meta.",
+  irrgarten_sum_end: "Resuelto cuando llegues a la bandera.",
+  irrgarten_pic_way: "Hay exactamente un camino."
 });
 I18n.markTextLoaded("es");

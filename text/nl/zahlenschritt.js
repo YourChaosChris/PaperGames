@@ -19,6 +19,13 @@ Object.assign(STRINGS.nl, {
     zahlenschritt_history_origins_title: "Op papier bedacht",
     zahlenschritt_history_origins_p1: "Eenvoudige getalspellen op papier bedenken kinderen vaak aan tafel: een paar kolommen, een stapel getalkaarten en de regel dat een kaart alleen wordt ingevuld waar ze past. Zulke buurgetalspellen worden ook in de klas in veel varianten gebruikt, en niemand bezit het idee.",
     zahlenschritt_history_here_title: "Getalstap hier",
-    zahlenschritt_history_here_p1: "PaperGames maakt van zo'n papieren spel een spel voor een of twee personen. De getallen blijven klein, een partij heeft geen klok nodig en de drie niveaus veranderen hoeveel getallen een blad heeft."
+    zahlenschritt_history_here_p1: "PaperGames maakt van zo'n papieren spel een spel voor een of twee personen. De getallen blijven klein, een partij heeft geen klok nodig en de drie niveaus veranderen hoeveel getallen een blad heeft.",
+  zahlenschritt_sum_goal: "Vul eerst je hele vel in.",
+  zahlenschritt_sum_step1: "Eerst schrijft elke speler zijn getallen in de middelste kolom.",
+  zahlenschritt_sum_step2: "Trek een kaart.",
+  zahlenschritt_sum_step3: "Eén lager gaat links, één hoger gaat rechts.",
+  zahlenschritt_pic_place: "Voor de 3 heb je een 2 en een 4 nodig. Gearceerde vakken tellen al als gevuld.",
+  zahlenschritt_sum_end: "De eerste met een vol vel wint.",
+  zahlenschritt_pic_full: "Een vol vel."
 });
 I18n.markTextLoaded("nl");

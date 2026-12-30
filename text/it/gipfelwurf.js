@@ -33,6 +33,13 @@ Object.assign(STRINGS.it, {
     gw_history_pig_title: "Pig",
     gw_history_pig_p1: "Un esempio noto è Pig, descritto per la prima volta per iscritto nel 1945 dal prestigiatore americano John Scarne. Si lancia un dado quante volte si vuole e si sommano i punti; un 1 chiude il turno e i punti del turno sono persi. Chi si ferma tiene la somma. Il gioco è probabilmente più antico della sua prima descrizione.",
     gw_history_modern_title: "Questa versione",
-    gw_history_modern_p1: "Cresta dei dadi è stata creata per PaperGames, con tabellone, regole e testi propri: sette creste per le somme di due dadi, ciascuna con una lunghezza propria, tre dadi di cui uno indica i gradini, una cresta per turno, rifugi e crepacci, e punti per campi e cime."
+    gw_history_modern_p1: "Cresta dei dadi è stata creata per PaperGames, con tabellone, regole e testi propri: sette creste per le somme di due dadi, ciascuna con una lunghezza propria, tre dadi di cui uno indica i gradini, una cresta per turno, rifugi e crepacci, e punti per campi e cime.",
+  gipfelwurf_sum_goal: "Scala le creste e sii il primo a raggiungere il punteggio target.",
+  gipfelwurf_sum_step1: "Tira tre dadi. Uno indica i passi: 1-2 uno, 3-4 due, 5-6 tre.",
+  gipfelwurf_sum_step2: "La somma degli altri due indica la cresta. Vale per tutto il turno.",
+  gipfelwurf_sum_step3: "Fermati e monta il campo, oppure tira ancora e rischia la salita.",
+  gipfelwurf_pic_dice: "5, 2 e 4: tre scelte. Il dado in cornice indica i passi.",
+  gipfelwurf_pic_ridge: "La cresta 7 ha un rifugio e un crepaccio. Il rifugio ti salva, il crepaccio ti fa tornare indietro di due passi.",
+  gipfelwurf_sum_end: "Ogni gradino di campo vale un punto, una vetta di più. Raggiunto l'obiettivo si finisce il giro, poi vince chi ha più punti."
 });
 I18n.markTextLoaded("it");

@@ -21,6 +21,13 @@ Object.assign(STRINGS.nl, {
     zahlenschloss_history_puzzle_title: "Een puzzel met vaste aanwijzingen",
     zahlenschloss_history_puzzle_p1: "Later werd het raadspel een puzzel: alle antwoorden staan er tegelijk en je moet de code eruit afleiden. Zulke slotpuzzels met vijf aanwijzingen verspreidden zich in de jaren 2010 via internet en staan nu in puzzelboeken en klaslokalen. Niemand is eigenaar van het idee.",
     zahlenschloss_history_here_title: "Cijferslot hier",
-    zahlenschloss_history_here_p1: "Een speler stuurde het idee in. PaperGames maakt eigen puzzels: een computer probeert elke mogelijke code, bewaart alleen puzzels met precies één oplossing en schrapt elke overbodige aanwijzing."
+    zahlenschloss_history_here_p1: "Een speler stuurde het idee in. PaperGames maakt eigen puzzels: een computer probeert elke mogelijke code, bewaart alleen puzzels met precies één oplossing en schrapt elke overbodige aanwijzing.",
+  zahlenschloss_sum_goal: "Vind de geheime code.",
+  zahlenschloss_sum_step1: "Lees de aanwijzingen: hoeveel cijfers zijn goed, en staan ze op de juiste plek?",
+  zahlenschloss_sum_step2: "Geen cijfer komt tweemaal in de code voor.",
+  zahlenschloss_sum_step3: "Typ de code en tik op “Openen”.",
+  zahlenschloss_pic_clue: "De aanwijzing 471 zegt: één cijfer is op de juiste plek, één staat erin maar elders.",
+  zahlenschloss_sum_end: "Het slot gaat open met de juiste code. Een foute code telt als fout, maar je mag opnieuw.",
+  zahlenschloss_pic_open: "427: de 4 was goed, de 7 hoort elders, de 1 zit er niet in."
 });
 I18n.markTextLoaded("nl");

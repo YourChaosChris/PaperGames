@@ -27,6 +27,14 @@ Object.assign(STRINGS.de, {
     cratepusher_history_origins_p2: "Hinter den einfachen Regeln steckt echte Tiefe: Schon kleine Räume können lange, sorgfältig geplante Zugfolgen verlangen, und Informatiker haben gezeigt, dass solche Rätsel allgemein sehr schwer zu lösen sind. Die Idee ist seitdem von unzähligen Rätselspielen aufgegriffen worden.",
     cratepusher_history_names_title: "Warum ein anderer Name",
     cratepusher_history_names_p1: "Sokoban ist eine eingetragene Marke von Falcon Co., Ltd. PaperGames steht in keiner Verbindung zu Falcon oder zum ursprünglichen Spiel und benutzt deshalb einen eigenen Namen: Kistenschieber. Genauso wird es bei Calcudoku gehandhabt, das aus demselben Grund unter eigenem Namen gespielt wird.",
-    cratepusher_history_names_p2: "Keines der Level hier stammt aus dem ursprünglichen Spiel oder aus einer Levelsammlung. Jedes Level erzeugt das eigene Programm von PaperGames, wenn du eines anforderst – rückwärts aus der gelösten Stellung gebaut und mit einem eigenen Löser geprüft."
+    cratepusher_history_names_p2: "Keines der Level hier stammt aus dem ursprünglichen Spiel oder aus einer Levelsammlung. Jedes Level erzeugt das eigene Programm von PaperGames, wenn du eines anforderst – rückwärts aus der gelösten Stellung gebaut und mit einem eigenen Löser geprüft.",
+    cratepusher_sum_goal: "Schieb jede Kiste auf ein Zielfeld.",
+    cratepusher_sum_step1: "Tippe ein Feld neben dir an, um dorthin zu gehen.",
+    cratepusher_sum_step2: "Lauf gegen eine Kiste, um sie ein Feld zu schieben.",
+    cratepusher_sum_step3: "Ziehen geht nicht, und du schiebst nur eine Kiste.",
+    cratepusher_pic_push: "Punkt: du. Quadrat mit Kreuz: Kiste. Kleines Quadrat: Ziel.",
+    cratepusher_sum_end: "Gelöst, wenn jede Kiste auf einem Ziel steht.",
+    cratepusher_pic_solved: "Die Kiste steht auf dem Ziel.",
+    cratepusher_pic_stuck: "Vorsicht: Eine Kiste in der Ecke lässt sich nicht mehr bewegen.",
 });
 I18n.markTextLoaded("de");

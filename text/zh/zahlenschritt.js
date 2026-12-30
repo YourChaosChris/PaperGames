@@ -19,6 +19,13 @@ Object.assign(STRINGS.zh, {
     zahlenschritt_history_origins_title: "在纸上想出来的",
     zahlenschritt_history_origins_p1: "简单的纸上数字游戏常常是孩子们在桌边想出来的：几列、一叠数字牌，以及牌只能写在合适位置的规则。这类相邻数字游戏在课堂上也有许多版本，这个想法不属于任何人。",
     zahlenschritt_history_here_title: "这里的数字一步",
-    zahlenschritt_history_here_p1: "PaperGames 把这样的纸上游戏做成一人或两人的游戏。数字保持很小，一局不需要计时，三个难度改变一张纸上有多少个数字。"
+    zahlenschritt_history_here_p1: "PaperGames 把这样的纸上游戏做成一人或两人的游戏。数字保持很小，一局不需要计时，三个难度改变一张纸上有多少个数字。",
+  zahlenschritt_sum_goal: "先把整张纸填满。",
+  zahlenschritt_sum_step1: "先让每一边把它们的数字写在中间那一列。",
+  zahlenschritt_sum_step2: "抽一张卡片。",
+  zahlenschritt_sum_step3: "较小的数字往左，较大的往右。",
+  zahlenschritt_pic_place: "对于数字3，你需要2和4。已经填好的格子用斜线标记。",
+  zahlenschritt_sum_end: "先把纸填满的玩家获胜。",
+  zahlenschritt_pic_full: "填满的一张纸。"
 });
 I18n.markTextLoaded("zh");

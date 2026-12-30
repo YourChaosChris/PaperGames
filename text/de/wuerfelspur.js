@@ -23,6 +23,13 @@ Object.assign(STRINGS.de, {
     wuerfelspur_history_chance_title: "Der Zufall als Schiedsrichter",
     wuerfelspur_history_chance_p1: "Wenn ein Würfel den Schritt bestimmt, kann niemand den perfekten Weg planen. Der Reiz liegt in glücklichen und unglücklichen Würfen und in einem Weg, der seinen Zeichner manchmal selbst einsperrt. Rennspiele mit Würfel gehören zu den ältesten Arten von Würfelspielen.",
     wuerfelspur_history_here_title: "Die Würfelspur hier",
-    wuerfelspur_history_here_p1: "Die Idee kam von einer Person, die ein kurzes Video von einem Stiftrennen auf Punkten gesehen hatte. Die Regeln hier sind unsere eigenen: eine neue Schritt-Tabelle, die nie nach oben geht, ein gesperrter Schritt verfällt, und der zweite Spieler bekommt einen letzten Wurf, damit beide gleich oft gewürfelt haben."
+    wuerfelspur_history_here_p1: "Die Idee kam von einer Person, die ein kurzes Video von einem Stiftrennen auf Punkten gesehen hatte. Die Regeln hier sind unsere eigenen: eine neue Schritt-Tabelle, die nie nach oben geht, ein gesperrter Schritt verfällt, und der zweite Spieler bekommt einen letzten Wurf, damit beide gleich oft gewürfelt haben.",
+    wuerfelspur_sum_goal: "Erreiche als Erster die unterste Reihe.",
+    wuerfelspur_sum_step1: "Tippe auf Würfeln.",
+    wuerfelspur_sum_step2: "Zeichne von deinem letzten Punkt einen Schritt, wie die Zahl es vorgibt.",
+    wuerfelspur_sum_step3: "Ein versperrter Schritt verfällt: Du bleibst stehen.",
+    wuerfelspur_pic_table: "Jede Zahl hat ihre Richtung.",
+    wuerfelspur_pic_trails: "Zwei Spuren von oben: eine durchgezogen, eine gestrichelt. Sie teilen nie einen Punkt.",
+    wuerfelspur_sum_end: "Wer zuerst unten ist, gewinnt. Die gestrichelte Linie darf noch einmal würfeln.",
 });
 I18n.markTextLoaded("de");

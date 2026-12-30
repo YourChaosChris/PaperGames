@@ -27,6 +27,14 @@ Object.assign(STRINGS.zh, {
     cratepusher_history_origins_p2: "简单的规则背后有真正的深度：即使是小房间也可能需要很长、经过仔细计划的步骤序列，计算机科学家还证明了这类谜题在一般情况下非常难解。此后，这一构想被无数益智游戏采用。",
     cratepusher_history_names_title: "为什么用另一个名字",
     cratepusher_history_names_p1: "Sokoban 是 Falcon Co., Ltd. 的注册商标。PaperGames 与 Falcon 或原版游戏没有任何关系，因此使用自己的名字：推箱子。Calcudoku 也是出于同样的原因使用自己的名字。",
-    cratepusher_history_names_p2: "这里的关卡没有一个来自原版游戏或任何关卡合集。每一关都是在你需要时由 PaperGames 自己的程序生成的——从已完成的局面倒推构建，并用自己的求解器检查。"
+    cratepusher_history_names_p2: "这里的关卡没有一个来自原版游戏或任何关卡合集。每一关都是在你需要时由 PaperGames 自己的程序生成的——从已完成的局面倒推构建，并用自己的求解器检查。",
+  cratepusher_sum_goal: "把每个箱子推到目标格子上。",
+  cratepusher_sum_step1: "轻点你旁边的格子，你就走过去。",
+  cratepusher_sum_step2: "走到箱子前面可以把它推到前面一个格子。",
+  cratepusher_sum_step3: "不能拉箱子，一次只能推一个箱子。",
+  cratepusher_pic_push: "圆点是你。带叉的方块是箱子。小方块是目标。",
+  cratepusher_sum_end: "所有箱子都在目标上时完成。",
+  cratepusher_pic_solved: "箱子已经在目标上了。",
+  cratepusher_pic_stuck: "小心，箱子如果被推到角落里就再也动不了了。"
 });
 I18n.markTextLoaded("zh");

@@ -24,6 +24,13 @@ Object.assign(STRINGS.it, {
     zf_history_path_p1: "Negli anni 2000 riviste e giornali hanno pubblicato molte griglie in cui numeri consecutivi formano un percorso. Negli ultimi anni è diventata popolare in rete una variante con pochi numeri, in cui si traccia la linea.",
     zf_history_here_title: "Questa versione",
     zf_history_here_p1: "Filo dei numeri è la nostra versione, con enigmi propri creati sul dispositivo da un valore casuale. Non ci sono muri, orologi né serie giornaliere, e le pagine sono disegnate per schermi e-ink.",
-    zf_history_here_p1_store: "Filo dei numeri è la nostra versione, con enigmi propri creati sul dispositivo da un valore casuale.."
+    zf_history_here_p1_store: "Filo dei numeri è la nostra versione, con enigmi propri creati sul dispositivo da un valore casuale..",
+  zahlenfaden_sum_goal: "Disegna una linea attraverso ogni casella.",
+  zahlenfaden_sum_step1: "Parti da 1 e tocca la casella vicino alla fine della linea.",
+  zahlenfaden_sum_step2: "Sopra, sotto, sinistra o destra, mai in diagonale.",
+  zahlenfaden_sum_step3: "Prosegui con i numeri in ordine: 1, 2, 3.",
+  zahlenfaden_pic_start: "La linea parte da 1.",
+  zahlenfaden_sum_end: "Vinto quando la linea ha visitato ogni casella una volta e finisce al numero più alto.",
+  zahlenfaden_pic_solved: "Tutte e nove le caselle, nell'ordine giusto."
 });
 I18n.markTextLoaded("it");

@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_irrgarten_desc">Find the way through a maze from the start to the goal. Easy with wide passages for children, up to very hard with a big grid. Every maze made by the program, tap or draw, hint and back. Also with two or three figures, each to its own goal.</p>
       <p data-i18n="ig_rules_intro">A square maze of cells and walls. Find the way from the start to the goal.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="irrgarten_sum_goal">Find the way to the flag.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="irrgarten_sum_step1">Tap the field next to you.</li>
+          <li data-i18n="irrgarten_sum_step2">You cannot walk through walls.</li>
+          <li data-i18n="irrgarten_sum_step3">Stuck? Tap an earlier field of your way to go back.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="irrgarten-start"></div>
+          <figcaption data-i18n="irrgarten_pic_start">The dot is you, the flag is the goal.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="irrgarten_sum_end">Solved when you reach the flag.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="irrgarten-way"></div>
+          <figcaption data-i18n="irrgarten_pic_way">There is exactly one way.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="ig_rules_basics_title">The rules</h2>
       <dl class="rule-list">
         <dt data-i18n="ig_term_move">Walking</dt>
@@ -119,5 +141,8 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="irrgarten-core.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/irrgarten.js"></script>
 </body>
 </html>

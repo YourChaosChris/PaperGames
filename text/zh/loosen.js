@@ -23,6 +23,14 @@ Object.assign(STRINGS.zh, {
     lr_history_old_title: "古老的圆环谜题",
     lr_history_old_p1: "需要把圆环解开的谜题由来已久。最著名的九连环，卢卡·帕乔利在约1500年的手稿《论数量的力量》中有所描述，1550年由吉罗拉莫·卡尔达诺印刷出版；在中国，它最早在16世纪初见于记载。它在哪里发明尚不清楚。",
     lr_history_new_title: "纸上的新谜题",
-    lr_history_new_p1: "解开圆环是为PaperGames制作的：从上方看的、带缺口的平面圆环，像齿轮一样转动。因为圆环只能在邻环压在上面的地方脱开，图中的编织关系就是谜题的一部分。"
+    lr_history_new_p1: "解开圆环是为PaperGames制作的：从上方看的、带缺口的平面圆环，像齿轮一样转动。因为圆环只能在邻环压在上面的地方脱开，图中的编织关系就是谜题的一部分。",
+  loosen_sum_goal: "把所有的环全部取出来。",
+  loosen_sum_step1: "轻点一个环：它会转四分之一圈。挂在一起的环会朝相反方向转。",
+  loosen_sum_step2: "当一个环的缺口正好在另一环的上方时，这个环是自由的。",
+  loosen_sum_step3: "轻点自由的环把它取出来。",
+  loosen_pic_free: "环1是自由的：它的缺口在环2的上方。环2还不能取出来。",
+  loosen_pic_turn: "上面是之前的样子。下面：环2转了一次，环1向相反方向转了一次。",
+  loosen_sum_end: "当没有环剩下时就完成了。",
+  loosen_pic_out: "环1取出来了。现在环2也自由了。"
 });
 I18n.markTextLoaded("zh");

@@ -19,6 +19,13 @@ Object.assign(STRINGS.ja, {
     zahlenschritt_history_origins_title: "紙の上で生まれた",
     zahlenschritt_history_origins_p1: "数字を使った簡単な紙のゲームは、子どもたちがテーブルで考え出すことがよくあります。いくつかの列、数字のカードの山、そしてカードは合うところにしか書けないというルールです。このような隣の数字のゲームは学校でもさまざまな形で使われていて、このアイデアは誰のものでもありません。",
     zahlenschritt_history_here_title: "ここでのナンバーステップ",
-    zahlenschritt_history_here_p1: "PaperGamesは、そのような紙のゲームを1人または2人で遊べるゲームにしました。数字は小さいままで、時計は要らず、3つの段階で紙に書く数字の数が変わります。"
+    zahlenschritt_history_here_p1: "PaperGamesは、そのような紙のゲームを1人または2人で遊べるゲームにしました。数字は小さいままで、時計は要らず、3つの段階で紙に書く数字の数が変わります。",
+  zahlenschritt_sum_goal: "自分のシートを先に全部埋めよう。",
+  zahlenschritt_sum_step1: "まず、それぞれが真ん中の列に数字を書きます。",
+  zahlenschritt_sum_step2: "カードを1枚引きます。",
+  zahlenschritt_sum_step3: "1小さい数は左、1大きい数は右に入れます。",
+  zahlenschritt_pic_place: "3には2と4が必要です。斜線のマスは埋まったものとします。",
+  zahlenschritt_sum_end: "先にシートを全部埋めた方の勝ちです。",
+  zahlenschritt_pic_full: "埋まったシートです。"
 });
 I18n.markTextLoaded("ja");

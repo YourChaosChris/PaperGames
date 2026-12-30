@@ -25,6 +25,13 @@ Object.assign(STRINGS.it, {
     ig_history_puzzle_title: "Siepi e libri di enigmi",
     ig_history_puzzle_p1: "Dal XVI secolo si piantavano nei giardini labirinti di siepi in cui i visitatori potevano perdersi. Nei secoli XIX e XX i labirinti di carta divennero comuni nelle riviste per bambini e nei libri di enigmi. I matematici li descrivono come grafi e i programmi possono crearne senza fine.",
     ig_history_here_title: "Questa versione",
-    ig_history_here_p1: "Qui ogni labirinto è creato dal programma: percorre la griglia e abbatte muri finché ogni casella è raggiungibile. Nessun labirinto è copiato da un libro."
+    ig_history_here_p1: "Qui ogni labirinto è creato dal programma: percorre la griglia e abbatte muri finché ogni casella è raggiungibile. Nessun labirinto è copiato da un libro.",
+  irrgarten_sum_goal: "Trova la via verso la bandiera.",
+  irrgarten_sum_step1: "Tocca la casella vicino a te.",
+  irrgarten_sum_step2: "Non puoi passare attraverso i muri.",
+  irrgarten_sum_step3: "Bloccato? Tocca una casella precedente del tuo percorso per tornare indietro.",
+  irrgarten_pic_start: "Il punto sei tu, la bandiera è l'obiettivo.",
+  irrgarten_sum_end: "Vinto quando raggiungi la bandiera.",
+  irrgarten_pic_way: "C'è una sola strada."
 });
 I18n.markTextLoaded("it");

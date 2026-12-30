@@ -40,6 +40,14 @@ Object.assign(STRINGS.en, {
     lightswitch_history_variants_p1: "The simple toggle-your-neighbors rule turned out to generalize easily, and it inspired a long line of variants: different grid shapes and sizes beyond the original 5x5, boards that wrap around at the edges (toroidal versions, where an edge cell's \"off-board\" neighbor reappears on the opposite side), triangular and hexagonal grids with different neighbor patterns, and versions where a press cycles a cell through more than two states instead of a simple on/off toggle.",
     lightswitch_history_variants_p2: "The core idea has resurfaced many times since in puzzle books, videogames, and educational material about linear algebra over finite fields, making it a rare case of a mass-market 1990s toy that remains a genuinely useful teaching example decades later.",
     lightswitch_history_names_title: "Why a Different Name",
-    lightswitch_history_names_p1: "The puzzle is known as Lights Out, released in 1995 by Tiger Electronics. Lights Out is a registered trademark. PaperGames is not affiliated with the owners of the trademark and therefore uses a name of its own, Light Switch."
+    lightswitch_history_names_p1: "The puzzle is known as Lights Out, released in 1995 by Tiger Electronics. Lights Out is a registered trademark. PaperGames is not affiliated with the owners of the trademark and therefore uses a name of its own, Light Switch.",
+    lightswitch_sum_goal: "Switch all the lights off.",
+    lightswitch_sum_step1: "Tap a field.",
+    lightswitch_sum_step2: "It changes, and so do its neighbours above, below, left and right.",
+    lightswitch_sum_step3: "On means off, off means on.",
+    lightswitch_pic_press: "One press in the middle changes five fields.",
+    lightswitch_pic_corner: "In a corner only three fields change.",
+    lightswitch_sum_end: "Solved when every light is off.",
+    lightswitch_pic_solved: "The same field once more: all off.",
 });
 I18n.markTextLoaded("en");

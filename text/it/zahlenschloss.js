@@ -21,6 +21,13 @@ Object.assign(STRINGS.it, {
     zahlenschloss_history_puzzle_title: "Un rompicapo con indizi fissi",
     zahlenschloss_history_puzzle_p1: "In seguito il gioco di indovinare è diventato un rompicapo: tutte le risposte sono date insieme e bisogna ricavarne il codice. Questi enigmi con lucchetto e cinque indizi si sono diffusi molto su Internet negli anni 2010 e oggi si trovano nei libri di rompicapi e nelle classi. L’idea non appartiene a nessuno.",
     zahlenschloss_history_here_title: "Il Codice del lucchetto qui",
-    zahlenschloss_history_here_p1: "L’idea è arrivata da un giocatore. PaperGames crea enigmi propri: un computer prova tutti i codici possibili, tiene quelli con una sola soluzione ed elimina gli indizi che non servono."
+    zahlenschloss_history_here_p1: "L’idea è arrivata da un giocatore. PaperGames crea enigmi propri: un computer prova tutti i codici possibili, tiene quelli con una sola soluzione ed elimina gli indizi che non servono.",
+  zahlenschloss_sum_goal: "Trova il codice segreto.",
+  zahlenschloss_sum_step1: "Leggi gli indizi: quante cifre sono giuste e sono al posto giusto?",
+  zahlenschloss_sum_step2: "Nessuna cifra appare due volte nel codice.",
+  zahlenschloss_sum_step3: "Scrivi il codice e tocca «Apri».",
+  zahlenschloss_pic_clue: "L'indizio 471 dice: una cifra è al posto giusto, una è nel codice ma altrove.",
+  zahlenschloss_sum_end: "La serratura si apre con il codice giusto. Un codice sbagliato conta come errore, ma puoi riprovare.",
+  zahlenschloss_pic_open: "427: il 4 era giusto, il 7 va altrove, l'1 non c'è."
 });
 I18n.markTextLoaded("it");

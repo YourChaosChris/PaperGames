@@ -24,6 +24,13 @@ Object.assign(STRINGS.ja, {
     zf_history_path_p1: "2000年代には、連続する数字が一本の道になる盤がパズル雑誌や新聞に数多く載りました。近年は、少しの数字だけが示され、自分で線を引く形式がネットで人気になりました。",
     zf_history_here_title: "このゲームについて",
     zf_history_here_p1: "数の糸は独自の問題を使う私たち自身の版で、ランダムな初期値から端末で問題を作ります。壁も時計も連続記録もなく、画面は電子ペーパー向けに描いています。",
-    zf_history_here_p1_store: "数の糸は独自の問題を使う私たち自身の版で、ランダムな初期値から端末で問題を作ります。。"
+    zf_history_here_p1_store: "数の糸は独自の問題を使う私たち自身の版で、ランダムな初期値から端末で問題を作ります。。",
+  zahlenfaden_sum_goal: "すべてのマスを通る1本の線を引こう。",
+  zahlenfaden_sum_step1: "1から始めて、線の先のとなりのマスをタップします。",
+  zahlenfaden_sum_step2: "上下左右に進みます。斜めはだめです。",
+  zahlenfaden_sum_step3: "数字は1、2、3の順に通ります。",
+  zahlenfaden_pic_start: "線は1から始まります。",
+  zahlenfaden_sum_end: "すべてのマスを1回ずつ通り、一番大きい数字で終わればクリアです。",
+  zahlenfaden_pic_solved: "9マス全部を正しい順に通りました。"
 });
 I18n.markTextLoaded("ja");

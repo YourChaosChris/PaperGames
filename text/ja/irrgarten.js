@@ -25,6 +25,13 @@ Object.assign(STRINGS.ja, {
     ig_history_puzzle_title: "生け垣とパズル本",
     ig_history_puzzle_p1: "16世紀ごろから、庭に生け垣の迷路が作られ、訪れた人が迷うこともありました。19〜20世紀には紙の迷路が子ども向け雑誌やパズル本の定番になりました。数学ではグラフとして表され、コンピューターは新しい迷路をいくらでも作れます。",
     ig_history_here_title: "このゲーム",
-    ig_history_here_p1: "ここにある迷路はすべてプログラムが作ります。マス目を進み、すべてのマスに行けるまで壁を取り除きます。本から写した迷路はありません。"
+    ig_history_here_p1: "ここにある迷路はすべてプログラムが作ります。マス目を進み、すべてのマスに行けるまで壁を取り除きます。本から写した迷路はありません。",
+  irrgarten_sum_goal: "旗までの道を見つけよう。",
+  irrgarten_sum_step1: "となりのマスをタップします。",
+  irrgarten_sum_step2: "壁は通れません。",
+  irrgarten_sum_step3: "行き止まりなら、通ってきたマスをタップして戻ります。",
+  irrgarten_pic_start: "黒丸があなた、旗がゴールです。",
+  irrgarten_sum_end: "旗に着けばクリアです。",
+  irrgarten_pic_way: "道はひとつだけです。"
 });
 I18n.markTextLoaded("ja");

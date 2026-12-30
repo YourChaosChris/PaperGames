@@ -33,6 +33,13 @@ Object.assign(STRINGS.es, {
     gw_history_pig_title: "Pig",
     gw_history_pig_p1: "Un ejemplo conocido es Pig, descrito por escrito por primera vez en 1945 por el mago estadounidense John Scarne. Se lanza un dado tantas veces como se quiera y se suman los puntos; un 1 termina el turno y se pierden los puntos del turno. Quien para conserva la suma. Probablemente el juego es más antiguo que su primera descripción.",
     gw_history_modern_title: "Esta versión",
-    gw_history_modern_p1: "Cresta de dados se creó para PaperGames, con tablero, reglas y textos propios: siete crestas para las sumas de dos dados, cada una con su longitud; tres dados, uno de los cuales indica los pasos; una cresta por turno; refugios y grietas; y puntos por campamentos y cimas."
+    gw_history_modern_p1: "Cresta de dados se creó para PaperGames, con tablero, reglas y textos propios: siete crestas para las sumas de dos dados, cada una con su longitud; tres dados, uno de los cuales indica los pasos; una cresta por turno; refugios y grietas; y puntos por campamentos y cimas.",
+  gipfelwurf_sum_goal: "Sube por las crestas y sé el primero en llegar a la meta de puntos.",
+  gipfelwurf_sum_step1: "Lanza tres dados. Uno da los pasos: 1-2 uno, 3-4 dos, 5-6 tres.",
+  gipfelwurf_sum_step2: "La suma de los otros dos dice la cresta. Esa cresta vale para todo el turno.",
+  gipfelwurf_sum_step3: "Para y monta tu campamento, o vuelve a lanzar y arriesga la subida.",
+  gipfelwurf_pic_dice: "5, 2 y 4: tres opciones. El dado enmarcado da los pasos.",
+  gipfelwurf_pic_ridge: "La cresta 7 tiene un refugio y una grieta. El refugio te salva, la grieta te hace retroceder dos pasos.",
+  gipfelwurf_sum_end: "Cada peldaño del campamento es un punto, una cima da más. Al llegar a la meta se termina la ronda y gana quien tenga más puntos."
 });
 I18n.markTextLoaded("es");

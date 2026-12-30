@@ -23,6 +23,14 @@ Object.assign(STRINGS.it, {
     lr_history_old_title: "Antichi rompicapi ad anelli",
     lr_history_old_p1: "I rompicapi in cui bisogna liberare degli anelli sono antichi. Il più noto, gli anelli cinesi, è descritto da Luca Pacioli intorno al 1500 nel suo manoscritto De viribus quantitatis e fu stampato nel 1550 da Gerolamo Cardano; in Cina è menzionato per la prima volta all'inizio del Cinquecento. Non si sa dove sia stato inventato.",
     lr_history_new_title: "Un nuovo rompicapo su carta",
-    lr_history_new_p1: "Sciogli gli anelli è nato per PaperGames: anelli piatti con un'apertura, visti dall'alto, che girano come ingranaggi. Poiché un anello si libera solo dove il vicino sta sopra, l'intreccio del disegno fa parte del rompicapo."
+    lr_history_new_p1: "Sciogli gli anelli è nato per PaperGames: anelli piatti con un'apertura, visti dall'alto, che girano come ingranaggi. Poiché un anello si libera solo dove il vicino sta sopra, l'intreccio del disegno fa parte del rompicapo.",
+  loosen_sum_goal: "Rimuovi tutti gli anelli.",
+  loosen_sum_step1: "Tocca un anello: gira di un quarto. Gli anelli agganciati girano nella direzione opposta.",
+  loosen_sum_step2: "Un anello è libero quando la sua fessura si trova dove l'altro anello sta sopra.",
+  loosen_sum_step3: "Tocca un anello libero per rimuoverlo.",
+  loosen_pic_free: "L'anello 1 è libero: la sua fessura è dove l'anello 2 sta sopra. L'anello 2 non è ancora libero.",
+  loosen_pic_turn: "Sopra: prima. Sotto: l'anello 2 è girato una volta, l'anello 1 nella direzione opposta.",
+  loosen_sum_end: "Vinto quando non resta alcun anello.",
+  loosen_pic_out: "L'anello 1 esce. Ora l'anello 2 è libero."
 });
 I18n.markTextLoaded("it");
