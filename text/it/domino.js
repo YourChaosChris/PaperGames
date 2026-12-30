@@ -46,6 +46,13 @@ Object.assign(STRINGS.it, {
     domino_history_name_title: "Un nome di origine incerta",
     domino_history_name_p1: "La parola stessa «domino» è un enigma. Una spiegazione diffusa la collega al mantello nero con cappuccio e maschera bianca indossato ai balli in maschera, chiamato anch'esso domino, ma non è mai stato dimostrato.",
     domino_history_version_title: "Questa versione",
-    domino_history_version_p1: "Tra i tanti giochi che si fanno con le tessere del domino, PaperGames propone il semplice gioco con pesca: abbina le estremità, pesca quando sei bloccato, e chi finisce per primo vince. Una mano bloccata si decide con il totale di punti più basso, e ogni partita è una sola mano."
+    domino_history_version_p1: "Tra i tanti giochi che si fanno con le tessere del domino, PaperGames propone il semplice gioco con pesca: abbina le estremità, pesca quando sei bloccato, e chi finisce per primo vince. Una mano bloccata si decide con il totale di punti più basso, e ogni partita è una sola mano.",
+  domino_sum_goal: "Sii il primo a posare l'ultima tessera.",
+  domino_sum_step1: "Posa una tessera a un'estremità della catena.",
+  domino_sum_step2: "Le metà che si toccano mostrano lo stesso numero.",
+  domino_sum_step3: "Niente va bene? Pesca finché una va bene.",
+  domino_pic_lay: "Il 5 va sul 5.",
+  domino_sum_end: "Chi per primo ha la mano vuota vince.",
+  domino_pic_end: "L'ultima tessera è posata."
 });
 I18n.markTextLoaded("it");

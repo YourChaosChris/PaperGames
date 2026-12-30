@@ -29,6 +29,14 @@ Object.assign(STRINGS.nl, {
     admiralsgrid_history_milton_p1: "De versie die de meeste mensen vandaag herkennen, verkocht onder de gedeponeerde naam \"Battleship\", werd vanaf 1967 uitgegeven door de Milton Bradley Company en veranderde het pen-en-papier-origineel in een spel met twee plastic prikborden en pinnetjes om raak en mis te markeren.",
     admiralsgrid_history_milton_p2: "Latere edities voegden gegoten plastic scheepjes toe die op de prikbord-rasters pasten, film- en videogame-aanpassingen, en elektronische pratende versies - maar het onderliggende mechanisme veranderde nooit: verborgen rasterposities raden via een reeks schoten, die worden teruggemeld als raak of mis.",
     admiralsgrid_history_version_title: "Deze versie",
-    admiralsgrid_history_version_p1: "PaperGames biedt het klassieke zeeslag-raadspel op een rooster aan onder de algemene naam \"Vlootslag\" in plaats van de beschermde naam \"Battleship\", zoals deze verzameling ook voor een paar andere spellen waarvan de bekendste namen merken zijn eigen beschrijvende namen gebruikt, zoals Vier op een rij, Muurlabyrint en Kaarttactiek."
+    admiralsgrid_history_version_p1: "PaperGames biedt het klassieke zeeslag-raadspel op een rooster aan onder de algemene naam \"Vlootslag\" in plaats van de beschermde naam \"Battleship\", zoals deze verzameling ook voor een paar andere spellen waarvan de bekendste namen merken zijn eigen beschrijvende namen gebruikt, zoals Vier op een rij, Muurlabyrint en Kaarttactiek.",
+  admiralsgrid_sum_goal: "Breng als eerste alle vijf vijandelijke schepen tot zinken.",
+  admiralsgrid_sum_step1: "Plaats eerst je vijf schepen.",
+  admiralsgrid_sum_step2: "Tik dan op een vak in het vijandelijke raster.",
+  admiralsgrid_sum_step3: "Eén schot per beurt.",
+  admiralsgrid_pic_own: "Een schip van drie vakken.",
+  admiralsgrid_pic_shots: "Kruis: raak. Stip: gemist.",
+  admiralsgrid_sum_end: "Wie het eerst alle vijf schepen tot zinken brengt, wint.",
+  admiralsgrid_pic_sunk: "Alle vakken geraakt: het schip is gezonken en ingelijst."
 });
 I18n.markTextLoaded("nl");

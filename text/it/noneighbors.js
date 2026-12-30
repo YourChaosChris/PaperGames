@@ -25,6 +25,13 @@ Object.assign(STRINGS.it, {
     numberblocks_history_origins_p2: "Il rompicapo unisce due idee note: zone che devono contenere ciascuna un insieme fisso di cifre, come i riquadri del Sudoku, e una regola di vicinato presa dal re degli scacchi: una cifra non può ripetersi in nessuna casella dove potrebbe muoversi un re.",
     numberblocks_history_names_title: "Con altri nomi",
     numberblocks_history_names_p1: "Il rompicapo è noto anche a livello internazionale come Suguru o Tectonic; questi nomi indicano le stesse regole di aree e vicinato.",
-    numberblocks_history_names_p2: "Ogni rompicapo viene creato sul tuo dispositivo: i blocchi e una soluzione valida vengono costruiti insieme casella per casella, poi le cifre vengono tolte una alla volta finché un risolutore integrato trova ancora esattamente una soluzione."
+    numberblocks_history_names_p2: "Ogni rompicapo viene creato sul tuo dispositivo: i blocchi e una soluzione valida vengono costruiti insieme casella per casella, poi le cifre vengono tolte una alla volta finché un risolutore integrato trova ancora esattamente una soluzione.",
+  noneighbors_sum_goal: "Riempi ogni campo vuoto.",
+  noneighbors_sum_step1: "Un blocco di 3 campi riceve 1, 2 e 3, un blocco di 5 riceve 1 a 5.",
+  noneighbors_sum_step2: "I numeri uguali non devono toccarsi, nemmeno in un angolo.",
+  noneighbors_sum_step3: "Tocca un campo, poi un numero.",
+  noneighbors_pic_start: "Le linee spesse mostrano i blocchi.",
+  noneighbors_sum_end: "Risolto quando ogni campo è pieno e le regole rispettate.",
+  noneighbors_pic_done: "Riempito correttamente."
 });
 I18n.markTextLoaded("it");

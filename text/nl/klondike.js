@@ -24,6 +24,13 @@ Object.assign(STRINGS.nl, {
     klondike_history_spread_p1: "Klondikes overweldigende populariteit vandaag de dag heeft minder te maken met zijn 19e-eeuwse oorsprong aan de speeltafel dan met één specifiek stuk software: Microsoft leverde in 1990 een versie, simpelweg \"Solitaire\" genoemd, mee met Windows 3.0 - naar verluidt mede om een nieuwe generatie Windows-gebruikers zachtjes te leren klikken en met de muis te slepen.",
     klondike_history_spread_p2: "Het werkte bijna te goed: binnen een paar jaar gold Windows Solitaire als een van de meestgebruikte softwareprogramma's ter wereld, geïnstalleerd op vrijwel elke pc die met Windows werd geleverd, ongeacht of de eigenaar ooit van plan was een spel te openen. Het herdefinieerde wat \"solitaire\" betekende voor miljoenen mensen die nog nooit één fysiek kaartspel onder die naam hadden gespeeld.",
     klondike_history_modern_title: "Deze versie",
-    klondike_history_modern_p1: "PaperGames speelt het klassieke regelstelsel met één kaart trekken en zonder limiet op het opnieuw delen, en geeft daarmee de voorkeur aan de soepelere versie van de regels, net als de Patience met vier vakken van deze verzameling - elke partij een echt nieuwe schudbeurt in plaats van een vaste set genummerde potjes, en geen limiet op hoe vaak je de trekstapel opnieuw kunt doorlopen."
+    klondike_history_modern_p1: "PaperGames speelt het klassieke regelstelsel met één kaart trekken en zonder limiet op het opnieuw delen, en geeft daarmee de voorkeur aan de soepelere versie van de regels, net als de Patience met vier vakken van deze verzameling - elke partij een echt nieuwe schudbeurt in plaats van een vaste set genummerde potjes, en geen limiet op hoe vaak je de trekstapel opnieuw kunt doorlopen.",
+  klondike_sum_goal: "Verplaats alle kaarten naar de vier basisstapels, van aas tot koning.",
+  klondike_sum_step1: "In de kolommen, leg kaarten naar beneden, rood op zwart, zwart op rood.",
+  klondike_sum_step2: "Alleen een koning mag een lege kolom vullen.",
+  klondike_sum_step3: "Geblokkeerd? Draai een kaart van de stapel.",
+  klondike_pic_move: "De rode 6 gaat op de zwarte 7.",
+  klondike_pic_base: "Een basisstapel groeit in één kleur: aas, 2, 3.",
+  klondike_sum_end: "Gewonnen als alle vier de basisstapels compleet zijn."
 });
 I18n.markTextLoaded("nl");

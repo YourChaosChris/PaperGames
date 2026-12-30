@@ -24,6 +24,13 @@ Object.assign(STRINGS.de, {
     pegsolitaire_history_spread_p2: "Da jeder Zug genau einen Stift entfernt, braucht eine vollständige Partie von n Stiften bis zu einem einzigen immer genau n-1 Sprünge – eines der wenigen Brettspiele, bei denen die Zuganzahl einer gewonnenen Partie von vornherein feststeht, unabhängig davon, welche konkrete Sprungfolge dorthin führt.",
     pegsolitaire_history_modern_title: "Ein gelöstes Rätsel mit einer Pointe",
     pegsolitaire_history_modern_p1: "Peg Solitaire zog in den 1960er- und 70er-Jahren ernsthafte mathematische Aufmerksamkeit auf sich, als Forscher wie John Conway es mit Werkzeugen wie Ressourcenzählungen (sogenannten Pagodenfunktionen) und algebraischen Argumenten analysierten, um genau zu bestimmen, welche letzten Ein-Stift-Positionen von der Standard-Ausgangsstellung aus erreichbar sind – die Mitte ist eine davon, aber nicht die einzige.",
-    pegsolitaire_history_modern_p2: "Eine spätere Computersuche klärte die Frage für das 33-Loch-Brett vollständig: Eine Partie, die mit leerer Mitte beginnt, lässt sich bis auf einen Stift zu Ende spielen, und die genaue Anzahl der Gewinnpartien wurde berechnet – ein seltener Fall, in dem ein physisches Rätsel zu einem vollständig gelösten kombinatorischen Problem wurde."
+    pegsolitaire_history_modern_p2: "Eine spätere Computersuche klärte die Frage für das 33-Loch-Brett vollständig: Eine Partie, die mit leerer Mitte beginnt, lässt sich bis auf einen Stift zu Ende spielen, und die genaue Anzahl der Gewinnpartien wurde berechnet – ein seltener Fall, in dem ein physisches Rätsel zu einem vollständig gelösten kombinatorischen Problem wurde.",
+    pegsolitaire_sum_goal: "Spring, bis nur noch ein Stift übrig ist.",
+    pegsolitaire_sum_step1: "Tippe einen Stift an.",
+    pegsolitaire_sum_step2: "Spring über einen Nachbarn in das leere Loch dahinter, nie schräg.",
+    pegsolitaire_sum_step3: "Der übersprungene Stift kommt weg.",
+    pegsolitaire_pic_jump: "Ein Sprung: Aus zwei Stiften wird einer.",
+    pegsolitaire_sum_end: "Geht kein Sprung mehr, ist Schluss.",
+    pegsolitaire_pic_one: "Das beste Ergebnis: ein Stift.",
 });
 I18n.markTextLoaded("de");

@@ -28,6 +28,13 @@ Object.assign(STRINGS.nl, {
     spidersolitaire_history_spread_p1: "Het beroemdste moment van massale populariteit van Spider Solitaire kwam in 1998, toen Microsoft het als ingebouwd spel in Windows bundelde - eerst verschenen in het Windows 98 Plus!-pakket en het Windows Me-tijdperk, en later een standaardonderdeel vanaf Windows XP.",
     spidersolitaire_history_spread_p2: "Die ene beslissing bracht Spider onder een enorm wereldwijd publiek, op precies dezelfde manier waarop Windows dat eerder had gedaan voor Klondike (simpelweg \"Solitaire\" genoemd) en later voor Patience met vier vakken - waardoor een kaartspel dat tientallen jaren rustig op echte kaarttafels had geleefd, een van de meest gespeelde stukjes software ter wereld werd, zonder dat spelers ooit een echt kaartspel hoefden te bezitten.",
     spidersolitaire_history_modern_title: "Deze versie",
-    spidersolitaire_history_modern_p1: "PaperGames speelt de standaardregels met alle drie de traditionele kleurenaantal-moeilijkheden vooraf te kiezen - 1 kleur, 2 kleuren, of het volledige 4-kleurenspel - dezelfde soepelere aanpak met een echt nieuwe schudbeurt bij elke partij die het Klondike en Patience met vier vakken van deze verzameling al gebruiken, aangepast aan de eigen indeling van Spider met tien kolommen en zonder basissen."
+    spidersolitaire_history_modern_p1: "PaperGames speelt de standaardregels met alle drie de traditionele kleurenaantal-moeilijkheden vooraf te kiezen - 1 kleur, 2 kleuren, of het volledige 4-kleurenspel - dezelfde soepelere aanpak met een echt nieuwe schudbeurt bij elke partij die het Klondike en Patience met vier vakken van deze verzameling al gebruiken, aangepast aan de eigen indeling van Spider met tien kolommen en zonder basissen.",
+  spidersolitaire_sum_goal: "Bouw acht rijen van koning naar aas.",
+  spidersolitaire_sum_step1: "Leg een kaart op één die één hoger is.",
+  spidersolitaire_sum_step2: "Meerdere kaarten gaan alleen samen als ze van één kleur zijn.",
+  spidersolitaire_sum_step3: "Tik op de stapel: elke kolom krijgt een nieuwe kaart.",
+  spidersolitaire_pic_move: "9, 8, 7 van één kleur gaan samen op een 10.",
+  spidersolitaire_sum_end: "Een volledige rij van één kleur verlaat de tafel. Acht rijen winnen.",
+  spidersolitaire_pic_full: "Een volledige rij van koning naar aas."
 });
 I18n.markTextLoaded("nl");

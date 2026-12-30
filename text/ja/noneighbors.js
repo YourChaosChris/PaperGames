@@ -25,6 +25,13 @@ Object.assign(STRINGS.ja, {
     numberblocks_history_origins_p2: "このパズルは2つのよく知られた考えを組み合わせています。ナンプレのブロックのように決まった数字の組を入れる領域と、チェスのキングの動きにならった近所のルールです。キングが進めるマスには同じ数字を置けません。",
     numberblocks_history_names_title: "ほかの名前で",
     numberblocks_history_names_p1: "このパズルはSuguruやTectonicの名でも知られています。いずれも領域と隣接に関する同じルールです。",
-    numberblocks_history_names_p2: "ここのパズルはすべてお使いの端末で新しく作られます。ブロックと正しい答えを1マスずつ一緒に組み立て、内蔵のソルバーが答えをちょうど1通り見つけられる限り、数字を1つずつ取り除いていきます。"
+    numberblocks_history_names_p2: "ここのパズルはすべてお使いの端末で新しく作られます。ブロックと正しい答えを1マスずつ一緒に組み立て、内蔵のソルバーが答えをちょうど1通り見つけられる限り、数字を1つずつ取り除いていきます。",
+  noneighbors_sum_goal: "すべての空きマスを埋めます。",
+  noneighbors_sum_step1: "3マスのブロックには1、2、3が入り、5マスのブロックには1から5が入ります。",
+  noneighbors_sum_step2: "同じ数字は角を含めて隣り合ってはいけません。",
+  noneighbors_sum_step3: "マスをタップしてから数字をタップします。",
+  noneighbors_pic_start: "太い線がブロックを示しています。",
+  noneighbors_sum_end: "すべてのマスが埋まり、ルールを満たしていればクリアです。",
+  noneighbors_pic_done: "正しく埋められました。"
 });
 I18n.markTextLoaded("ja");

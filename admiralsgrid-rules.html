@@ -79,6 +79,32 @@
       <p class="game-lead" data-i18n="home_admiralsgrid_desc">Sink the computer's hidden fleet before it sinks yours - classic grid-guessing naval combat, one shot per turn.</p>
       <p data-i18n="admiralsgrid_rules_intro">A quick reference for how PaperGames plays Admiral's Grid - useful if you're rusty, or learning.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="admiralsgrid_sum_goal">Sink all five enemy ships first.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="admiralsgrid_sum_step1">First place your five ships.</li>
+          <li data-i18n="admiralsgrid_sum_step2">Then tap a field on the enemy grid.</li>
+          <li data-i18n="admiralsgrid_sum_step3">One shot each, in turns.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="admiralsgrid-own"></div>
+          <figcaption data-i18n="admiralsgrid_pic_own">A ship of three fields.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="admiralsgrid-shots"></div>
+          <figcaption data-i18n="admiralsgrid_pic_shots">Cross: hit. Dot: miss.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="admiralsgrid_sum_end">The first to sink all five ships wins.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="admiralsgrid-sunk"></div>
+          <figcaption data-i18n="admiralsgrid_pic_sunk">All fields hit: the ship is sunk and framed.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="admiralsgrid_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt data-i18n="admiralsgrid_term_fleet">The fleet</dt>
@@ -126,5 +152,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/admiralsgrid.js"></script>
 </body>
 </html>

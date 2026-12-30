@@ -24,6 +24,13 @@ Object.assign(STRINGS.pl, {
     klondike_history_spread_p1: "Dzisiejsza ogromna popularność Klondike zawdzięcza mniej swoim XIX-wiecznym korzeniom przy karcianym stoliku, a bardziej jednemu konkretnemu oprogramowaniu: Microsoft dołączył jego wersję, nazwaną po prostu \"Pasjans\", do Windows 3.0 w 1990 roku - podobno między innymi po to, by delikatnie nauczyć całe pokolenie nowych użytkowników Windows klikania i przeciągania myszką.",
     klondike_history_spread_p2: "Zadziałało niemal zbyt dobrze: w ciągu kilku lat Pasjans z Windows uchodził za jeden z najczęściej używanych programów na świecie, zainstalowany praktycznie na każdym pececie sprzedawanym z Windows, niezależnie od tego, czy jego właściciel kiedykolwiek zamierzał otworzyć jakąś grę. Na nowo określił, co \"pasjans\" znaczył dla milionów ludzi, którzy nigdy wcześniej nie zagrali ani jednej fizycznej partii kart pod tą nazwą.",
     klondike_history_modern_title: "Ta wersja",
-    klondike_history_modern_p1: "PaperGames rozgrywa klasyczny wariant z dobieraniem pojedynczej karty i bez limitu ponownych rozdań, preferując mniej uciążliwą wersję zasad - tak jak Pasjans czterech pól w tej kolekcji - z prawdziwie nowym tasowaniem przy każdej grze zamiast stałego zestawu ponumerowanych rozdań, i bez ograniczenia, ile razy można ponownie przejść przez stos dobierania."
+    klondike_history_modern_p1: "PaperGames rozgrywa klasyczny wariant z dobieraniem pojedynczej karty i bez limitu ponownych rozdań, preferując mniej uciążliwą wersję zasad - tak jak Pasjans czterech pól w tej kolekcji - z prawdziwie nowym tasowaniem przy każdej grze zamiast stałego zestawu ponumerowanych rozdań, i bez ograniczenia, ile razy można ponownie przejść przez stos dobierania.",
+  klondike_sum_goal: "Przenieś wszystkie karty na cztery stosy bazowe, od asa do króla.",
+  klondike_sum_step1: "W kolumnach układaj karty malejąco, czerwone na czarne, czarne na czerwone.",
+  klondike_sum_step2: "Tylko król może zająć pustą kolumnę.",
+  klondike_sum_step3: "Utknąłeś? Dobierz kartę ze stosu dobierania.",
+  klondike_pic_move: "Czerwona 6 trafia na czarną 7.",
+  klondike_pic_base: "Stos bazowy rośnie w jednym kolorze: as, 2, 3.",
+  klondike_sum_end: "Wygrana, gdy wszystkie cztery stosy bazowe są kompletne."
 });
 I18n.markTextLoaded("pl");

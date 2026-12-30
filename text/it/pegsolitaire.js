@@ -24,6 +24,13 @@ Object.assign(STRINGS.it, {
     pegsolitaire_history_spread_p2: "Poiché ogni mossa rimuove esattamente un piolo, una partita completa da n pioli a 1 richiede sempre esattamente n-1 salti - uno dei pochi giochi da tavolo in cui il numero di mosse di una partita vinta è fissato in anticipo, indipendentemente da quale particolare sequenza di salti ci arrivi.",
     pegsolitaire_history_modern_title: "Un rompicapo risolto, con un colpo di scena",
     pegsolitaire_history_modern_p1: "Il solitario attirò una seria attenzione matematica negli anni '60 e '70, quando ricercatori tra cui John Conway lo analizzarono usando strumenti come i conteggi di risorse (le cosiddette funzioni pagoda) e argomenti algebrici per stabilire esattamente quali posizioni finali a un solo piolo sono raggiungibili dalla posizione di partenza standard - il centro è una di queste, ma non l'unica.",
-    pegsolitaire_history_modern_p2: "Una successiva ricerca computerizzata risolse completamente la questione per il tavoliere a 33 buchi: una partita che inizia con il centro vuoto può essere portata a termine fino a un solo piolo, e il numero esatto di partite vincenti è stato calcolato - un raro caso di un rompicapo fisico trasformato in un problema combinatorio completamente risolto."
+    pegsolitaire_history_modern_p2: "Una successiva ricerca computerizzata risolse completamente la questione per il tavoliere a 33 buchi: una partita che inizia con il centro vuoto può essere portata a termine fino a un solo piolo, e il numero esatto di partite vincenti è stato calcolato - un raro caso di un rompicapo fisico trasformato in un problema combinatorio completamente risolto.",
+  pegsolitaire_sum_goal: "Salta finché non resta un solo piolo.",
+  pegsolitaire_sum_step1: "Tocca un piolo.",
+  pegsolitaire_sum_step2: "Salta sopra un vicino verso il buco vuoto dietro, mai in diagonale.",
+  pegsolitaire_sum_step3: "Il piolo saltato viene rimosso.",
+  pegsolitaire_pic_jump: "Un salto: due pioli diventano uno.",
+  pegsolitaire_sum_end: "Il gioco finisce quando nessun salto è possibile.",
+  pegsolitaire_pic_one: "Miglior risultato: un piolo rimasto."
 });
 I18n.markTextLoaded("it");

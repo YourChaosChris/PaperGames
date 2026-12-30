@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_pyramidsolitaire_desc">Clear the 28-card pyramid by removing exposed pairs that add up to 13, or a lone King. A stock/waste pile with two redeals to work through.</p>
       <p data-i18n="pyramidsolitaire_rules_intro">A quick reference for how PaperGames plays Pyramid Solitaire - useful if you're rusty, or learning.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="pyramidsolitaire_sum_goal">Clear the whole pyramid.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="pyramidsolitaire_sum_step1">Take two free cards that add up to 13.</li>
+          <li data-i18n="pyramidsolitaire_sum_step2">A king is 13 and goes alone. Jack 11, queen 12, ace 1.</li>
+          <li data-i18n="pyramidsolitaire_sum_step3">A card is free when no card lies on it. Stuck? Turn the stock.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="pyramidsolitaire-start"></div>
+          <figcaption data-i18n="pyramidsolitaire_pic_start">Only the bottom row is free at first.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="pyramidsolitaire-pair"></div>
+          <figcaption data-i18n="pyramidsolitaire_pic_pair">9 and 4 make 13.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="pyramidsolitaire_sum_end">Won when the pyramid is gone.</p>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="pyramidsolitaire_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt><span class="pyramidsolitaire-icon" aria-hidden="true">13</span> <span data-i18n="pyramidsolitaire_term_layout">The layout</span></dt>
@@ -128,5 +150,8 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="card-faces.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/pyramidsolitaire.js"></script>
 </body>
 </html>

@@ -28,6 +28,13 @@ Object.assign(STRINGS.es, {
     spidersolitaire_history_spread_p1: "El momento más famoso de popularización masiva del Solitario Spider llegó en 1998, cuando Microsoft lo incluyó como juego integrado en Windows - apareciendo primero en el paquete Windows 98 Plus! y en la era de Windows Me, para luego convertirse en una inclusión estándar a partir de Windows XP.",
     spidersolitaire_history_spread_p2: "Esa única decisión presentó Spider a una enorme audiencia global, de la misma forma en que Windows ya lo había hecho antes con el Klondike (llamado simplemente «Solitario») y más tarde con el juego Solitario de cuatro celdas - convirtiendo un juego de cartas que había vivido tranquilamente en mesas de cartas físicas durante décadas en uno de los programas más jugados del mundo, sin que sus jugadores tuvieran nunca que poseer una baraja de cartas real.",
     spidersolitaire_history_modern_title: "Esta versión",
-    spidersolitaire_history_modern_p1: "PaperGames juega con las reglas estándar con las tres dificultades tradicionales de número de palos seleccionables desde el principio - 1 palo, 2 palos, o el juego completo de 4 palos - con el mismo enfoque de menor fricción y baraja realmente nueva en cada partida que ya usan el Klondike y el juego Solitario de cuatro celdas de esta colección, adaptado al propio diseño de diez columnas sin fundaciones del Spider."
+    spidersolitaire_history_modern_p1: "PaperGames juega con las reglas estándar con las tres dificultades tradicionales de número de palos seleccionables desde el principio - 1 palo, 2 palos, o el juego completo de 4 palos - con el mismo enfoque de menor fricción y baraja realmente nueva en cada partida que ya usan el Klondike y el juego Solitario de cuatro celdas de esta colección, adaptado al propio diseño de diez columnas sin fundaciones del Spider.",
+  spidersolitaire_sum_goal: "Forma ocho escaleras del rey al as.",
+  spidersolitaire_sum_step1: "Coloca una carta sobre una que sea una mayor.",
+  spidersolitaire_sum_step2: "Varias cartas se mueven juntas solo si son del mismo palo.",
+  spidersolitaire_sum_step3: "Toca el mazo: cada columna recibe una nueva carta.",
+  spidersolitaire_pic_move: "El 9, 8 y 7 de un palo se mueven juntos sobre un 10.",
+  spidersolitaire_sum_end: "Una escalera completa de un palo sale de la mesa. Ocho escaleras ganan.",
+  spidersolitaire_pic_full: "Una escalera completa del rey al as."
 });
 I18n.markTextLoaded("es");

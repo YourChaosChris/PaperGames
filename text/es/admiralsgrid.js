@@ -29,6 +29,14 @@ Object.assign(STRINGS.es, {
     admiralsgrid_history_milton_p1: "La versión que la mayoría reconoce hoy, vendida bajo el nombre registrado \"Battleship\", fue publicada por Milton Bradley Company a partir de 1967, convirtiendo el original de lápiz y papel en un juego de dos tableros de plástico con clavijas para marcar aciertos y fallos.",
     admiralsgrid_history_milton_p2: "Ediciones posteriores añadieron barcos de plástico moldeado que se colocaban sobre los tableros de clavijas, adaptaciones a cine y videojuegos, y versiones electrónicas parlantes - pero el mecanismo subyacente nunca cambió: adivinar posiciones ocultas en una cuadrícula mediante una serie de disparos, informados de vuelta como aciertos o fallos.",
     admiralsgrid_history_version_title: "Esta versión",
-    admiralsgrid_history_version_p1: "PaperGames ofrece el clásico juego de combate naval sobre una cuadrícula con el nombre genérico de «Batalla de flotas» en lugar del nombre registrado «Battleship», del mismo modo que esta colección usa nombres descriptivos propios para algunos otros juegos cuyos nombres más conocidos son marcas, como Cuatro en raya, Laberinto de Muros y Táctica de cartas."
+    admiralsgrid_history_version_p1: "PaperGames ofrece el clásico juego de combate naval sobre una cuadrícula con el nombre genérico de «Batalla de flotas» en lugar del nombre registrado «Battleship», del mismo modo que esta colección usa nombres descriptivos propios para algunos otros juegos cuyos nombres más conocidos son marcas, como Cuatro en raya, Laberinto de Muros y Táctica de cartas.",
+  admiralsgrid_sum_goal: "Hunde todos los cinco barcos enemigos primero.",
+  admiralsgrid_sum_step1: "Primero coloca tus cinco barcos.",
+  admiralsgrid_sum_step2: "Luego toca una casilla en la cuadrícula enemiga.",
+  admiralsgrid_sum_step3: "Un disparo cada uno, por turnos.",
+  admiralsgrid_pic_own: "Un barco de tres casillas.",
+  admiralsgrid_pic_shots: "Cruz: acierto. Punto: fallo.",
+  admiralsgrid_sum_end: "El primero en hundir los cinco barcos gana.",
+  admiralsgrid_pic_sunk: "Todas las casillas tocadas: el barco está hundido y enmarcado."
 });
 I18n.markTextLoaded("es");

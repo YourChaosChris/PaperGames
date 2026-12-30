@@ -46,6 +46,13 @@ Object.assign(STRINGS.en, {
     domino_history_name_title: "A Name With an Unclear Origin",
     domino_history_name_p1: "The word \"domino\" is itself a puzzle. A popular explanation links it to the black hooded cloak with a white mask worn at masquerades, which was also called a domino, but this has never been proven.",
     domino_history_version_title: "This Version",
-    domino_history_version_p1: "Of the many games played with dominoes, PaperGames implements the simple draw game: match the ends, draw when you're stuck, and whoever goes out first wins. A blocked round is decided by the lowest pip total, and each game is a single round."
+    domino_history_version_p1: "Of the many games played with dominoes, PaperGames implements the simple draw game: match the ends, draw when you're stuck, and whoever goes out first wins. A blocked round is decided by the lowest pip total, and each game is a single round.",
+    domino_sum_goal: "Be the first to lay your last tile.",
+    domino_sum_step1: "Lay a tile at one end of the chain.",
+    domino_sum_step2: "The touching halves show the same number.",
+    domino_sum_step3: "Nothing fits? Draw until one does.",
+    domino_pic_lay: "The 5 goes to the 5.",
+    domino_sum_end: "The first with an empty hand wins.",
+    domino_pic_end: "The last tile is laid.",
 });
 I18n.markTextLoaded("en");

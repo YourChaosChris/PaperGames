@@ -46,6 +46,13 @@ Object.assign(STRINGS.pl, {
     domino_history_name_title: "Nazwa o niejasnym pochodzeniu",
     domino_history_name_p1: "Samo słowo „domino” jest zagadką. Popularne wyjaśnienie łączy je z czarną peleryną z kapturem i białą maską noszoną na balach maskowych, również zwaną domino, ale nigdy tego nie udowodniono.",
     domino_history_version_title: "Ta wersja",
-    domino_history_version_p1: "Spośród wielu gier rozgrywanych kamieniami domina PaperGames oferuje prostą grę z dobieraniem: dopasowuj końce, dobieraj, gdy utkniesz, a kto pierwszy się pozbędzie kamieni, wygrywa. Zablokowaną rundę rozstrzyga najniższa suma oczek, a każda gra to jedna runda."
+    domino_history_version_p1: "Spośród wielu gier rozgrywanych kamieniami domina PaperGames oferuje prostą grę z dobieraniem: dopasowuj końce, dobieraj, gdy utkniesz, a kto pierwszy się pozbędzie kamieni, wygrywa. Zablokowaną rundę rozstrzyga najniższa suma oczek, a każda gra to jedna runda.",
+  domino_sum_goal: "Bądź pierwszym, który wyłoży swój ostatni kamień.",
+  domino_sum_step1: "Połóż kamień na jednym końcu łańcucha.",
+  domino_sum_step2: "Stykające się połówki pokazują tę samą liczbę.",
+  domino_sum_step3: "Nic nie pasuje? Dobieraj, aż coś będzie pasować.",
+  domino_pic_lay: "5 pasuje do 5.",
+  domino_sum_end: "Wygrywa ten, kto jako pierwszy opróżni rękę.",
+  domino_pic_end: "Ostatni kamień został wyłożony."
 });
 I18n.markTextLoaded("pl");

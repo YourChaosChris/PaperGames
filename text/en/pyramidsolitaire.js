@@ -29,6 +29,13 @@ Object.assign(STRINGS.en, {
     pyramidsolitaire_history_spread_p1: "Pyramid Solitaire had already circulated in physical card-game reference books and early digital solitaire collections for years, but it reached a genuinely mainstream audience the same way Klondike did decades earlier: by being bundled with Windows. Microsoft included it as one of the games in the Microsoft Solitaire Collection, built into Windows 8 and later, alongside Klondike, Spider, and Four Cells Patience.",
     pyramidsolitaire_history_spread_p2: "For a huge number of players who grew up with Windows Solitaire meaning Klondike specifically, the Solitaire Collection was many people's first real exposure to the pairing-based style of patience game Pyramid represents - a different kind of puzzle hiding under the same familiar \"Solitaire\" name.",
     pyramidsolitaire_history_modern_title: "This Version",
-    pyramidsolitaire_history_modern_p1: "PaperGames plays the standard ruleset: a fresh shuffle every game, all 28 pyramid cards dealt face-up from the start, a one-at-a-time stock/waste draw with up to 2 redeals, and the common \"clear the pyramid\" win condition - the stock and waste don't need to be emptied too, matching how most modern implementations of this game are played."
+    pyramidsolitaire_history_modern_p1: "PaperGames plays the standard ruleset: a fresh shuffle every game, all 28 pyramid cards dealt face-up from the start, a one-at-a-time stock/waste draw with up to 2 redeals, and the common \"clear the pyramid\" win condition - the stock and waste don't need to be emptied too, matching how most modern implementations of this game are played.",
+    pyramidsolitaire_sum_goal: "Clear the whole pyramid.",
+    pyramidsolitaire_sum_step1: "Take two free cards that add up to 13.",
+    pyramidsolitaire_sum_step2: "A king is 13 and goes alone. Jack 11, queen 12, ace 1.",
+    pyramidsolitaire_sum_step3: "A card is free when no card lies on it. Stuck? Turn the stock.",
+    pyramidsolitaire_pic_start: "Only the bottom row is free at first.",
+    pyramidsolitaire_pic_pair: "9 and 4 make 13.",
+    pyramidsolitaire_sum_end: "Won when the pyramid is gone.",
 });
 I18n.markTextLoaded("en");

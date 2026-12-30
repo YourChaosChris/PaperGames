@@ -25,6 +25,13 @@ Object.assign(STRINGS.es, {
     numberblocks_history_origins_p2: "El puzle une dos ideas conocidas: zonas que deben contener cada una un conjunto fijo de cifras, como las cajas del Sudoku, y una regla de vecindad tomada del rey del ajedrez: una cifra no puede repetirse en ninguna casilla a la que podría moverse un rey.",
     numberblocks_history_names_title: "Con otros nombres",
     numberblocks_history_names_p1: "El rompecabezas también se conoce internacionalmente como Suguru o Tectonic; esos nombres designan las mismas reglas de regiones y vecindad.",
-    numberblocks_history_names_p2: "Cada puzle se crea en tu dispositivo: los bloques y una solución válida se construyen juntos casilla a casilla, y luego se quitan cifras una a una mientras un solucionador integrado siga encontrando exactamente una solución."
+    numberblocks_history_names_p2: "Cada puzle se crea en tu dispositivo: los bloques y una solución válida se construyen juntos casilla a casilla, y luego se quitan cifras una a una mientras un solucionador integrado siga encontrando exactamente una solución.",
+  noneighbors_sum_goal: "Rellena cada casilla vacía.",
+  noneighbors_sum_step1: "Un bloque de 3 casillas recibe 1, 2 y 3, un bloque de 5 recibe 1 a 5.",
+  noneighbors_sum_step2: "Los números iguales no deben tocarse, ni siquiera en una esquina.",
+  noneighbors_sum_step3: "Toca una casilla, luego un número.",
+  noneighbors_pic_start: "Las líneas gruesas muestran los bloques.",
+  noneighbors_sum_end: "Resuelto cuando cada casilla esté llena y las reglas se cumplan.",
+  noneighbors_pic_done: "Rellenado correctamente."
 });
 I18n.markTextLoaded("es");

@@ -29,6 +29,14 @@ Object.assign(STRINGS.fr, {
     admiralsgrid_history_milton_p1: "La version que la plupart des gens reconnaissent aujourd'hui, vendue sous le nom déposé \"Battleship\", a été publiée par la société Milton Bradley à partir de 1967, transformant l'original papier-crayon en un jeu à deux plateaux en plastique avec des chevilles pour marquer les touchés et les manqués.",
     admiralsgrid_history_milton_p2: "Les éditions ultérieures ont ajouté des navires en plastique moulé posés sur les plateaux à chevilles, des adaptations au cinéma et en jeu vidéo, ainsi que des versions électroniques parlantes - mais le mécanisme sous-jacent n'a jamais changé : deviner des positions cachées sur une grille au moyen d'une série de tirs, annoncés en retour comme touchés ou manqués.",
     admiralsgrid_history_version_title: "Cette version",
-    admiralsgrid_history_version_p1: "PaperGames propose le jeu classique de bataille navale sur grille sous le nom générique de « Bataille de flottes » plutôt que sous le nom déposé « Battleship », de la même façon que cette collection utilise ses propres noms descriptifs pour quelques autres jeux dont les noms les plus connus sont des marques, comme Quatre en ligne, Labyrinthe de Murs et Tactique de cartes."
+    admiralsgrid_history_version_p1: "PaperGames propose le jeu classique de bataille navale sur grille sous le nom générique de « Bataille de flottes » plutôt que sous le nom déposé « Battleship », de la même façon que cette collection utilise ses propres noms descriptifs pour quelques autres jeux dont les noms les plus connus sont des marques, comme Quatre en ligne, Labyrinthe de Murs et Tactique de cartes.",
+  admiralsgrid_sum_goal: "Coule d'abord les cinq navires ennemis.",
+  admiralsgrid_sum_step1: "Place d'abord tes cinq navires.",
+  admiralsgrid_sum_step2: "Puis touche une case sur la grille ennemie.",
+  admiralsgrid_sum_step3: "Un tir chacun, à tour de rôle.",
+  admiralsgrid_pic_own: "Un navire de trois cases.",
+  admiralsgrid_pic_shots: "Croix : touché. Point : raté.",
+  admiralsgrid_sum_end: "Le premier à faire couler les cinq navires gagne.",
+  admiralsgrid_pic_sunk: "Toutes les cases touchées : le navire est coulé et encadré."
 });
 I18n.markTextLoaded("fr");

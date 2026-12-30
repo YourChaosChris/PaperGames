@@ -26,6 +26,13 @@ Object.assign(STRINGS.es, {
     bullsandcows_history_spread_p1: "En 1970 la idea se convirtió en un juego de tablero con clavijas de colores, famoso en todo el mundo con el nombre de Mastermind. Mastermind es una marca; los derechos pertenecen a Invicta Plastics. PaperGames no tiene relación con Invicta Plastics ni con ese juego de tablero y por eso usa el nombre más antiguo, Bulls and Cows, Toros y vacas.",
     bullsandcows_history_modern_title: "Un rompecabezas favorito de los informáticos",
     bullsandcows_history_modern_p1: "Como se reduce a buscar una respuesta oculta con solo el recuento de coincidencias, el juego se convirtió en un caso de estudio habitual en informática y combinatoria para analizar estrategias de adivinanza y algoritmos de búsqueda.",
-    bullsandcows_history_modern_p2: "En un conocido artículo de 1976/77, Donald Knuth demostró que la versión clásica de cuatro posiciones y seis símbolos siempre puede resolverse en cinco intentos como máximo con una estrategia óptima, un resultado que se sigue citando cuando se habla de búsqueda algorítmica."
+    bullsandcows_history_modern_p2: "En un conocido artículo de 1976/77, Donald Knuth demostró que la versión clásica de cuatro posiciones y seis símbolos siempre puede resolverse en cinco intentos como máximo con una estrategia óptima, un resultado que se sigue citando cuando se habla de búsqueda algorítmica.",
+  bullsandcows_sum_goal: "Encuentra el código oculto de cuatro formas.",
+  bullsandcows_sum_step1: "Toca una casilla para cambiar su forma.",
+  bullsandcows_sum_step2: "Envía tu supuesto.",
+  bullsandcows_sum_step3: "Clavo negro: forma correcta, lugar correcto. Clavo blanco: forma correcta, lugar incorrecto.",
+  bullsandcows_pic_guess: "Una forma está en su lugar, otra está en otro sitio.",
+  bullsandcows_sum_end: "Cuatro clavos negros ganan. El número de suposiciones es limitado.",
+  bullsandcows_pic_won: "Las cuatro están correctas."
 });
 I18n.markTextLoaded("es");

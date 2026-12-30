@@ -29,6 +29,14 @@ Object.assign(STRINGS.en, {
     admiralsgrid_history_milton_p1: "The version most people recognize today, sold under the trademarked name \"Battleship\", was published by the Milton Bradley Company starting in 1967, turning the pencil-and-paper original into a plastic two-board game with pegs to mark hits and misses.",
     admiralsgrid_history_milton_p2: "Later editions added molded plastic ships to sit on the pegboard grids, movie and video game adaptations, and electronic talking versions - but the underlying mechanic never changed: guess hidden grid positions through a sequence of shots, reported back as hits or misses.",
     admiralsgrid_history_version_title: "This Version",
-    admiralsgrid_history_version_p1: "PaperGames implements the classic grid-guessing naval combat mechanic under the generic name \"Admiral's Grid\" rather than the trademarked name \"Battleship\", in the same way this collection uses its own descriptive names for a few other games whose best-known names are trademarks, such as Four in a Row, Wall Maze and Card Tactics."
+    admiralsgrid_history_version_p1: "PaperGames implements the classic grid-guessing naval combat mechanic under the generic name \"Admiral's Grid\" rather than the trademarked name \"Battleship\", in the same way this collection uses its own descriptive names for a few other games whose best-known names are trademarks, such as Four in a Row, Wall Maze and Card Tactics.",
+    admiralsgrid_sum_goal: "Sink all five enemy ships first.",
+    admiralsgrid_sum_step1: "First place your five ships.",
+    admiralsgrid_sum_step2: "Then tap a field on the enemy grid.",
+    admiralsgrid_sum_step3: "One shot each, in turns.",
+    admiralsgrid_pic_own: "A ship of three fields.",
+    admiralsgrid_pic_shots: "Cross: hit. Dot: miss.",
+    admiralsgrid_sum_end: "The first to sink all five ships wins.",
+    admiralsgrid_pic_sunk: "All fields hit: the ship is sunk and framed.",
 });
 I18n.markTextLoaded("en");

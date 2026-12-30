@@ -28,6 +28,13 @@ Object.assign(STRINGS.ja, {
     spidersolitaire_history_spread_p1: "スパイダーソリティアが爆発的に広まった最も有名な瞬間は1998年、Microsoftがこれを標準搭載ゲームとしてWindowsに組み込んだ時です - 最初はWindows 98 Plus!パックとWindows Me世代に登場し、その後Windows XP以降は標準搭載になりました。",
     spidersolitaire_history_spread_p2: "その一つの決定が、Windowsが以前クロンダイク（単に「ソリティア」と呼ばれていました）で、そして後に四つの置き場ソリティアで行ったのと同じように、スパイダーを世界中の膨大な数の人々に紹介することになりました。何十年もの間、実際のカードテーブルでひっそりと遊ばれてきたカードゲームは、プレイヤーが実物のトランプを一切持たなくても、世界で最もよく使われるソフトウェアの一つへと姿を変えたのです。",
     spidersolitaire_history_modern_title: "このバージョンについて",
-    spidersolitaire_history_modern_p1: "PaperGamesでは、1スート・2スート・4スートという伝統的な3つのスート数の難易度を最初から選べる標準ルールで遊びます - このコレクションのクロンダイクや四つの置き場ソリティアがすでに採用している、毎回本当に新しくシャッフルされる、より手間の少ないアプローチを、スパイダー独自の10列・組札なしのレイアウトに合わせて採用しています。"
+    spidersolitaire_history_modern_p1: "PaperGamesでは、1スート・2スート・4スートという伝統的な3つのスート数の難易度を最初から選べる標準ルールで遊びます - このコレクションのクロンダイクや四つの置き場ソリティアがすでに採用している、毎回本当に新しくシャッフルされる、より手間の少ないアプローチを、スパイダー独自の10列・組札なしのレイアウトに合わせて採用しています。",
+  spidersolitaire_sum_goal: "キングからエースまでの8つの降順の列を作ります。",
+  spidersolitaire_sum_step1: "1つ大きい数字の上にカードを置きます。",
+  spidersolitaire_sum_step2: "複数のカードは、同じスートの場合のみ一緒に移動できます。",
+  spidersolitaire_sum_step3: "山札をタップすると、すべての列に新しいカードが配られます。",
+  spidersolitaire_pic_move: "同じスートの9、8、7は10の上に一緒に移動できます。",
+  spidersolitaire_sum_end: "同じスートの完全な列がボードから取り除かれます。8つ作ると勝利です。",
+  spidersolitaire_pic_full: "キングからエースまでの完全な列。"
 });
 I18n.markTextLoaded("ja");

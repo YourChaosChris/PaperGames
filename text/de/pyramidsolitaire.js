@@ -29,6 +29,13 @@ Object.assign(STRINGS.de, {
     pyramidsolitaire_history_spread_p1: "Pyramide-Solitaire kursierte schon jahrelang in gedruckten Kartenspiel-Nachschlagewerken und frühen digitalen Solitaire-Sammlungen, erreichte aber ein wirklich breites Publikum auf dieselbe Weise wie Jahrzehnte zuvor Klondike: durch die Auslieferung mit Windows. Microsoft nahm es als eines der Spiele in die Microsoft Solitaire Collection auf, die fest in Windows 8 und später integriert ist, neben Klondike, Spider und Vier-Felder-Patience.",
     pyramidsolitaire_history_spread_p2: "Für sehr viele Spieler, die mit Windows Solitaire aufwuchsen und darunter speziell Klondike verstanden, war die Solitaire Collection die erste echte Begegnung mit dem paarungsbasierten Patience-Stil, den Pyramide vertritt - ein völlig anderes Rätsel unter demselben vertrauten Namen \"Solitaire\".",
     pyramidsolitaire_history_modern_title: "Diese Version",
-    pyramidsolitaire_history_modern_p1: "PaperGames spielt das Standardregelwerk: eine frische Mischung bei jeder Partie, alle 28 Pyramidenkarten von Anfang an offen ausgeteilt, ein Nachzieh-/Ablagestapel mit Einzelziehen und bis zu 2 Neuverteilungen sowie die verbreitete Gewinnbedingung \"Pyramide leeren\" - Nachzieh- und Ablagestapel müssen dafür nicht geleert werden, so wie es die meisten modernen Umsetzungen dieses Spiels handhaben."
+    pyramidsolitaire_history_modern_p1: "PaperGames spielt das Standardregelwerk: eine frische Mischung bei jeder Partie, alle 28 Pyramidenkarten von Anfang an offen ausgeteilt, ein Nachzieh-/Ablagestapel mit Einzelziehen und bis zu 2 Neuverteilungen sowie die verbreitete Gewinnbedingung \"Pyramide leeren\" - Nachzieh- und Ablagestapel müssen dafür nicht geleert werden, so wie es die meisten modernen Umsetzungen dieses Spiels handhaben.",
+    pyramidsolitaire_sum_goal: "Räum die ganze Pyramide ab.",
+    pyramidsolitaire_sum_step1: "Nimm zwei freie Karten, die zusammen 13 ergeben.",
+    pyramidsolitaire_sum_step2: "Ein König ist 13 und geht allein. Bube 11, Dame 12, Ass 1.",
+    pyramidsolitaire_sum_step3: "Frei ist eine Karte, wenn keine auf ihr liegt. Geht nichts, deck vom Stapel auf.",
+    pyramidsolitaire_pic_start: "Zuerst ist nur die unterste Reihe frei.",
+    pyramidsolitaire_pic_pair: "9 und 4 ergeben 13.",
+    pyramidsolitaire_sum_end: "Gewonnen, wenn die Pyramide weg ist.",
 });
 I18n.markTextLoaded("de");

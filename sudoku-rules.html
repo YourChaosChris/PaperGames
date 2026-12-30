@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_sudoku_desc">Fill a 9x9 grid with digits so every row, column and 3x3 box contains 1-9 exactly once. Freshly generated with a unique solution, in three difficulty levels.</p>
       <p data-i18n="sudoku_rules_intro">A quick reference for how PaperGames plays Sudoku - useful if you're rusty, or learning.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="sudoku_sum_goal">Fill every empty field with a number from 1 to 9.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="sudoku_sum_step1">Tap an empty field.</li>
+          <li data-i18n="sudoku_sum_step2">Choose a number.</li>
+          <li data-i18n="sudoku_sum_step3">No number twice in a row, a column or a 3x3 block.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="sudoku-start"></div>
+          <figcaption data-i18n="sudoku_pic_start">The given numbers stay.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="sudoku_sum_end">Solved when the grid is full and nothing appears twice.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="sudoku-done"></div>
+          <figcaption data-i18n="sudoku_pic_done">The filled grid.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="sudoku_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt><span class="sudoku-icon" aria-hidden="true">9</span> <span data-i18n="sudoku_term_board">The grid</span></dt>
@@ -122,5 +144,8 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="sudoku-core.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/sudoku.js"></script>
 </body>
 </html>

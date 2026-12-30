@@ -24,6 +24,13 @@ Object.assign(STRINGS.zh, {
     klondike_history_spread_p1: "克朗代克如今压倒性的知名度，与其说源自 19 世纪牌桌上的起源，不如说来自一款非常具体的软件：1990 年，微软在 Windows 3.0 中附带了一个简单命名为\"接龙\"（Solitaire）的版本——据说部分原因是想借此温和地教会新一代 Windows 用户如何用鼠标点击和拖放。",
     klondike_history_spread_p2: "这一招几乎起到了过头的效果：短短几年内，Windows 版接龙就被认为是全世界使用最广泛的软件之一，几乎装在每一台预装 Windows 的电脑上，不管机主是否真打算打开哪款游戏来玩。它重新定义了\"接龙\"这个词，对数百万从未以这个名字玩过一局实体纸牌的人来说都是如此。",
     klondike_history_modern_title: "本站的这个版本",
-    klondike_history_modern_p1: "PaperGames 采用经典的单张抽牌规则，且不限制重新洗牌的次数，就像本站的四格接龙一样，选择了摩擦更小的规则版本——每局都是真正全新的洗牌，而不是固定编号的一套牌局，也不限制你可以把发牌堆再过几遍。"
+    klondike_history_modern_p1: "PaperGames 采用经典的单张抽牌规则，且不限制重新洗牌的次数，就像本站的四格接龙一样，选择了摩擦更小的规则版本——每局都是真正全新的洗牌，而不是固定编号的一套牌局，也不限制你可以把发牌堆再过几遍。",
+  klondike_sum_goal: "将所有牌移到四个基础牌堆上，从 A 到 K。",
+  klondike_sum_step1: "在列中，向下放置卡片，红牌在黑牌上，黑牌在红牌上。",
+  klondike_sum_step2: "只有 K 可以填充空列。",
+  klondike_sum_step3: "卡住了？翻一张卡牌。",
+  klondike_pic_move: "红 6 放在黑 7 上。",
+  klondike_pic_base: "基础牌堆按同一花色增长：A, 2, 3。",
+  klondike_sum_end: "四个基础牌堆都完成时获胜。"
 });
 I18n.markTextLoaded("zh");

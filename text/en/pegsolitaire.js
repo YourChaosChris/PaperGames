@@ -24,6 +24,13 @@ Object.assign(STRINGS.en, {
     pegsolitaire_history_spread_p2: "Because every move removes exactly one peg, a full game from n pegs to 1 always takes exactly n-1 jumps - one of the few board games where the move count of a won game is fixed in advance, regardless of which particular sequence of jumps gets there.",
     pegsolitaire_history_modern_title: "A Solved Puzzle, With a Twist",
     pegsolitaire_history_modern_p1: "Peg solitaire attracted serious mathematical attention in the 1960s and 70s, when researchers including John Conway analyzed it using tools like resource counts (so-called pagoda functions) and algebraic arguments to work out exactly which final single-peg positions are reachable from the standard starting position - the center is one of them, though not the only one.",
-    pegsolitaire_history_modern_p2: "Later computer search settled the question completely for the 33-hole board: a game starting with the center empty can be finished down to one peg, and the exact number of winning games has been computed - a rare case of a physical puzzle turning into a fully solved combinatorial problem."
+    pegsolitaire_history_modern_p2: "Later computer search settled the question completely for the 33-hole board: a game starting with the center empty can be finished down to one peg, and the exact number of winning games has been computed - a rare case of a physical puzzle turning into a fully solved combinatorial problem.",
+    pegsolitaire_sum_goal: "Jump until only one peg is left.",
+    pegsolitaire_sum_step1: "Tap a peg.",
+    pegsolitaire_sum_step2: "Jump over a neighbour into the empty hole behind it, never diagonally.",
+    pegsolitaire_sum_step3: "The jumped peg is removed.",
+    pegsolitaire_pic_jump: "One jump: two pegs become one.",
+    pegsolitaire_sum_end: "The game ends when no jump is possible.",
+    pegsolitaire_pic_one: "Best result: one peg left.",
 });
 I18n.markTextLoaded("en");

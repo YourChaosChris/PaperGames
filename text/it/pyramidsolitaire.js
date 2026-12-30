@@ -29,6 +29,13 @@ Object.assign(STRINGS.it, {
     pyramidsolitaire_history_spread_p1: "Piramide Solitario circolava già da anni nei manuali di riferimento sui giochi di carte e nelle prime raccolte digitali di solitari, ma ha raggiunto un pubblico davvero di massa nello stesso modo in cui lo fece Klondike decenni prima: venendo incluso con Windows. Microsoft lo ha inserito tra i giochi della Microsoft Solitaire Collection, integrata in Windows 8 e versioni successive, accanto a Klondike, Spider e Solitario a quattro celle.",
     pyramidsolitaire_history_spread_p2: "Per moltissimi giocatori cresciuti con Windows Solitaire inteso specificamente come Klondike, la Solitaire Collection è stata per molti il primo vero incontro con lo stile di solitario basato sugli abbinamenti che Piramide rappresenta - un tipo di rompicapo diverso nascosto sotto lo stesso familiare nome \"Solitario\".",
     pyramidsolitaire_history_modern_title: "Questa versione",
-    pyramidsolitaire_history_modern_p1: "PaperGames gioca con il regolamento standard: un mazzo davvero nuovo a ogni partita, tutte le 28 carte della piramide distribuite scoperte fin dall'inizio, un tallone/scarti a pesca singola con fino a 2 rimescolamenti, e la comune condizione di vittoria \"libera la piramide\" - tallone e scarti non devono essere svuotati anch'essi, proprio come fanno la maggior parte delle implementazioni moderne di questo gioco."
+    pyramidsolitaire_history_modern_p1: "PaperGames gioca con il regolamento standard: un mazzo davvero nuovo a ogni partita, tutte le 28 carte della piramide distribuite scoperte fin dall'inizio, un tallone/scarti a pesca singola con fino a 2 rimescolamenti, e la comune condizione di vittoria \"libera la piramide\" - tallone e scarti non devono essere svuotati anch'essi, proprio come fanno la maggior parte delle implementazioni moderne di questo gioco.",
+  pyramidsolitaire_sum_goal: "Svuota tutta la piramide.",
+  pyramidsolitaire_sum_step1: "Prendi due carte libere che sommano 13.",
+  pyramidsolitaire_sum_step2: "Un re è 13 e va da solo. Fante 11, donna 12, asso 1.",
+  pyramidsolitaire_sum_step3: "Una carta è libera quando non c'è nessuna sopra. Bloccato? Gira il mazzo.",
+  pyramidsolitaire_pic_start: "All'inizio è libera solo la riga inferiore.",
+  pyramidsolitaire_pic_pair: "9 e 4 fanno 13.",
+  pyramidsolitaire_sum_end: "Vinto quando la piramide è sparita."
 });
 I18n.markTextLoaded("it");

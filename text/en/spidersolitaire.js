@@ -28,6 +28,13 @@ Object.assign(STRINGS.en, {
     spidersolitaire_history_spread_p1: "Spider Solitaire's most famous moment of mass popularization came in 1998, when Microsoft bundled it as a built-in game in Windows - first appearing in the Windows 98 Plus! pack and the Windows Me era, then becoming a standard inclusion from Windows XP onward.",
     spidersolitaire_history_spread_p2: "That one decision introduced Spider to a huge global audience the same way Windows had earlier done for Klondike (simply called \"Solitaire\") and later for Four Cells Patience - turning a card game that had lived quietly on physical card tables for decades into one of the most-played pieces of software in the world, all without its players ever needing to own an actual deck of cards.",
     spidersolitaire_history_modern_title: "This Version",
-    spidersolitaire_history_modern_p1: "PaperGames plays the standard rules with all three traditional suit-count difficulties selectable up front - 1 suit, 2 suits, or the full 4-suit game - the same lower-friction, fresh-shuffle-every-game approach this collection's Klondike and Four Cells Patience already use, adapted for Spider's own ten-column, no-foundation layout."
+    spidersolitaire_history_modern_p1: "PaperGames plays the standard rules with all three traditional suit-count difficulties selectable up front - 1 suit, 2 suits, or the full 4-suit game - the same lower-friction, fresh-shuffle-every-game approach this collection's Klondike and Four Cells Patience already use, adapted for Spider's own ten-column, no-foundation layout.",
+    spidersolitaire_sum_goal: "Build eight runs from king down to ace.",
+    spidersolitaire_sum_step1: "Put a card on one that is one higher.",
+    spidersolitaire_sum_step2: "Several cards move together only if they are of one suit.",
+    spidersolitaire_sum_step3: "Tap the stock: every column gets a new card.",
+    spidersolitaire_pic_move: "9, 8, 7 of one suit move together onto a 10.",
+    spidersolitaire_sum_end: "A full run of one suit leaves the table. Eight runs win.",
+    spidersolitaire_pic_full: "A full run from king to ace.",
 });
 I18n.markTextLoaded("en");

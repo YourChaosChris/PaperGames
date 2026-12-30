@@ -26,6 +26,13 @@ Object.assign(STRINGS.pl, {
     bullsandcows_history_spread_p1: "W 1970 roku z tego pomysłu powstała gra planszowa z kolorowymi kołeczkami, znana na całym świecie pod nazwą Mastermind. Mastermind to znak towarowy; prawa należą do Invicta Plastics. PaperGames nie ma żadnego związku z Invicta Plastics ani z tą grą planszową i dlatego używa starszej nazwy Bulls and Cows, czyli Byki i krowy.",
     bullsandcows_history_modern_title: "Ulubiona łamigłówka informatyków",
     bullsandcows_history_modern_p1: "Ponieważ sprowadza się do szukania ukrytej odpowiedzi wyłącznie na podstawie liczby trafień, gra stała się standardowym przykładem w informatyce i kombinatoryce do badania strategii zgadywania i algorytmów wyszukiwania.",
-    bullsandcows_history_modern_p2: "W znanym artykule z lat 1976/77 Donald Knuth wykazał, że klasyczną wersję z czterema pozycjami i sześcioma symbolami przy optymalnej strategii zawsze da się rozwiązać w najwyżej pięciu próbach - wynik ten jest cytowany do dziś, gdy mowa o algorytmach wyszukiwania."
+    bullsandcows_history_modern_p2: "W znanym artykule z lat 1976/77 Donald Knuth wykazał, że klasyczną wersję z czterema pozycjami i sześcioma symbolami przy optymalnej strategii zawsze da się rozwiązać w najwyżej pięciu próbach - wynik ten jest cytowany do dziś, gdy mowa o algorytmach wyszukiwania.",
+  bullsandcows_sum_goal: "Znajdź ukryty kod złożony z czterech kształtów.",
+  bullsandcows_sum_step1: "Dotknij pola, aby zmienić jego kształt.",
+  bullsandcows_sum_step2: "Wyślij swoją próbę.",
+  bullsandcows_sum_step3: "Czarny kołek: właściwy kształt, właściwe miejsce. Biały kołek: właściwy kształt, niewłaściwe miejsce.",
+  bullsandcows_pic_guess: "Jeden kształt jest w dobrym miejscu, inny jest gdzie indziej.",
+  bullsandcows_sum_end: "Cztery czarne kołki wygrywają. Liczba prób jest ograniczona.",
+  bullsandcows_pic_won: "Wszystkie cztery poprawne."
 });
 I18n.markTextLoaded("pl");

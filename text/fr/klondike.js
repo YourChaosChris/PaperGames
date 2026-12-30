@@ -24,6 +24,13 @@ Object.assign(STRINGS.fr, {
     klondike_history_spread_p1: "La popularité écrasante du Klondike aujourd'hui doit moins à ses origines au 19e siècle sur une table de jeu qu'à un logiciel bien précis : Microsoft a inclus une version simplement nommée \"Solitaire\" avec Windows 3.0 en 1990 - en partie, dit-on, pour apprendre en douceur à toute une génération de nouveaux utilisateurs de Windows à cliquer et à faire du glisser-déposer avec une souris.",
     klondike_history_spread_p2: "Cela a presque trop bien fonctionné : en quelques années, Windows Solitaire aurait été l'un des logiciels les plus utilisés au monde, installé sur pratiquement tous les PC vendus avec Windows, que son propriétaire ait ou non l'intention d'ouvrir un jeu un jour. Il a redéfini ce que \"solitaire\" signifiait pour des millions de personnes qui n'avaient jamais joué à un seul jeu de cartes physique sous ce nom.",
     klondike_history_modern_title: "Cette version",
-    klondike_history_modern_p1: "PaperGames joue avec le règlement classique à tirage d'une carte, sans limite de recommencement, privilégiant la version la moins contraignante des règles tout comme le jeu Patience aux quatre cases de cette collection - un mélange véritablement nouveau à chaque partie plutôt qu'un ensemble fixe de donnes numérotées, et aucune limite au nombre de fois où vous pouvez reparcourir la pioche."
+    klondike_history_modern_p1: "PaperGames joue avec le règlement classique à tirage d'une carte, sans limite de recommencement, privilégiant la version la moins contraignante des règles tout comme le jeu Patience aux quatre cases de cette collection - un mélange véritablement nouveau à chaque partie plutôt qu'un ensemble fixe de donnes numérotées, et aucune limite au nombre de fois où vous pouvez reparcourir la pioche.",
+  klondike_sum_goal: "Déplace toutes les cartes sur les quatre fondations, de l'as au roi.",
+  klondike_sum_step1: "Dans les colonnes, place les cartes vers le bas, rouge sur noir, noir sur rouge.",
+  klondike_sum_step2: "Seul un roi peut remplir une colonne vide.",
+  klondike_sum_step3: "Coincé ? Retourne une carte du talon.",
+  klondike_pic_move: "Le 6 rouge va sur le 7 noir.",
+  klondike_pic_base: "Une fondation grandit d'une couleur : as, 2, 3.",
+  klondike_sum_end: "Gagné quand les quatre fondations sont complètes."
 });
 I18n.markTextLoaded("fr");

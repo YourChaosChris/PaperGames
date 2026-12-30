@@ -29,6 +29,13 @@ Object.assign(STRINGS.ja, {
     pyramidsolitaire_history_spread_p1: "ピラミッド・ソリティアは、それ以前から何年もカードゲームの解説書や初期のデジタルソリティア集に登場していましたが、本当に幅広い層に広まったのは、何十年も前にクロンダイクがそうだったのと同じ方法でした: Windowsに同梱されることです。Microsoftは、Windows 8以降に組み込まれたMicrosoft Solitaire Collectionのゲームの一つとして、クロンダイク、スパイダー、四つの置き場ソリティアと並べてピラミッドを収録しました。",
     pyramidsolitaire_history_spread_p2: "Windowsのソリティアといえばクロンダイクのことだと思って育った非常に多くのプレイヤーにとって、このSolitaire Collectionは、ピラミッドが代表するペア合わせ型のペイシェンスに初めて本格的に触れる機会になりました - 同じおなじみの\"ソリティア\"という名前の下に隠れていた、まったく別種のパズルです。",
     pyramidsolitaire_history_modern_title: "このバージョンについて",
-    pyramidsolitaire_history_modern_p1: "PaperGamesでは標準的なルールで遊びます: 毎回本当に新しいシャッフルを行い、28枚のピラミッドのカードは最初からすべて表向きで配られ、山札・捨て札は1枚引きで最大2回までやり直しでき、勝利条件は一般的な\"ピラミッドを片付ける\"というものです - 山札と捨て札まで空にする必要はなく、これはこのゲームのほとんどの現代的な実装と同じです。"
+    pyramidsolitaire_history_modern_p1: "PaperGamesでは標準的なルールで遊びます: 毎回本当に新しいシャッフルを行い、28枚のピラミッドのカードは最初からすべて表向きで配られ、山札・捨て札は1枚引きで最大2回までやり直しでき、勝利条件は一般的な\"ピラミッドを片付ける\"というものです - 山札と捨て札まで空にする必要はなく、これはこのゲームのほとんどの現代的な実装と同じです。",
+  pyramidsolitaire_sum_goal: "ピラミッドをすべて崩します。",
+  pyramidsolitaire_sum_step1: "足して13になる2枚の自由なカードを取ります。",
+  pyramidsolitaire_sum_step2: "キングは13で単独で消えます。ジャックは11、クイーンは12、エースは1。",
+  pyramidsolitaire_sum_step3: "上に重なっているカードがない場合、そのカードは自由です。行き詰まりましたか？山札をめくります。",
+  pyramidsolitaire_pic_start: "最初は一番下の行のみが自由です。",
+  pyramidsolitaire_pic_pair: "9と4で13になります。",
+  pyramidsolitaire_sum_end: "ピラミッドがなくなると勝利です。"
 });
 I18n.markTextLoaded("ja");

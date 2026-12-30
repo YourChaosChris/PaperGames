@@ -33,6 +33,13 @@ Object.assign(STRINGS.fr, {
     marblepush_history_award_p1: "Comme une bille ne peut être perdue que si une ligne strictement plus longue la pousse hors du plateau, rien ne compte plus que de garder ses billes en groupes solides. Une bille isolée ne peut jamais pousser, et un groupe près du bord est toujours en danger.",
     marblepush_history_award_p2: "Chaque partie devient ainsi une lutte patiente pour le centre : le camp qui tient le milieu peut pousser vers l'extérieur dans toutes les directions, tandis que l'autre est repoussé vers le bord.",
     marblepush_history_legacy_title: "Un jeu sans hasard",
-    marblepush_history_legacy_p1: "Pas de dés, pas d'information cachée, pas de pièces spéciales - seulement deux jeux de billes identiques et quelques règles simples sur quelle ligne peut pousser laquelle. C'est donc une pure épreuve de planification, dans l'esprit de classiques plus anciens comme le go et les dames."
+    marblepush_history_legacy_p1: "Pas de dés, pas d'information cachée, pas de pièces spéciales - seulement deux jeux de billes identiques et quelques règles simples sur quelle ligne peut pousser laquelle. C'est donc une pure épreuve de planification, dans l'esprit de classiques plus anciens comme le go et les dames.",
+  marblepush_sum_goal: "Fais sortir six billes adverses du plateau.",
+  marblepush_sum_step1: "Déplace une bille vers une case voisine libre.",
+  marblepush_sum_step2: "Ou déplace 2 ou 3 de tes billes alignées ensemble.",
+  marblepush_sum_step3: "Une rangée plus longue peut pousser une rangée ennemie plus courte, droit devant.",
+  marblepush_pic_step: "Deux billes avancent d'un pas.",
+  marblepush_pic_push: "Trois en poussent deux. Une tombe hors du plateau.",
+  marblepush_sum_end: "Le premier à faire sortir six billes gagne."
 });
 I18n.markTextLoaded("fr");

@@ -26,6 +26,13 @@ Object.assign(STRINGS.nl, {
     sudoku_history_modern_title: "Van Krantenkolom tot Informatica",
     sudoku_history_modern_p1: "Sudoku's plotselinge populariteit trok net zo veel wiskundigen en computerwetenschappers aan als gelegenheidsoplossers: in 2005 werd het totale aantal verschillende volledig ingevulde 9x9-roosters exact berekend (iets meer dan 6,6 triljard), en in 2012 toonde een uitputtende computerzoektocht aan dat geen enkele geldige 9x9-puzzel met minder dan 17 vooringevulde cijfers een unieke oplossing kan hebben.",
     sudoku_history_modern_p2: "Dat tweede resultaat is precies het soort feit waarop PaperGames' generator omgekeerd vertrouwt: omdat uniciteit moeilijker te behouden wordt naarmate er meer vooringevulde cijfers worden verwijderd, wordt elke puzzel hier gemaakt door te beginnen met een volledig opgelost rooster en er één voor één velden uit te verwijderen zolang er een unieke oplossing overblijft.",
-    puzzle_rules_hint: "De knop ‘Tip’ helpt in drie stappen. De eerste druk markeert waar de volgende stap zit. De tweede geeft de reden, dus de regel die daar geldt. De derde voert de stap uit (vult het getal in of bouwt de brug). De tip gaat uit van je huidige stand: staat er ergens een fout getal of een foute brug, dan zegt hij dat eerst. Hij gokt nooit – kan het alleen verder door te proberen, dan zegt hij dat eerlijk. Tips zijn onbeperkt. Een puzzel die je met tips oplost, telt gewoon als overwinning; de statistieken laten daarnaast zien hoeveel overwinningen met tips waren."
+    puzzle_rules_hint: "De knop ‘Tip’ helpt in drie stappen. De eerste druk markeert waar de volgende stap zit. De tweede geeft de reden, dus de regel die daar geldt. De derde voert de stap uit (vult het getal in of bouwt de brug). De tip gaat uit van je huidige stand: staat er ergens een fout getal of een foute brug, dan zegt hij dat eerst. Hij gokt nooit – kan het alleen verder door te proberen, dan zegt hij dat eerlijk. Tips zijn onbeperkt. Een puzzel die je met tips oplost, telt gewoon als overwinning; de statistieken laten daarnaast zien hoeveel overwinningen met tips waren.",
+  sudoku_sum_goal: "Vul elk leeg vak in met een getal van 1 tot 9.",
+  sudoku_sum_step1: "Tik op een leeg vak.",
+  sudoku_sum_step2: "Kies een getal.",
+  sudoku_sum_step3: "Geen getal tweemaal in een rij, kolom of 3x3 blok.",
+  sudoku_pic_start: "De gegeven getallen blijven.",
+  sudoku_sum_end: "Opgelost wanneer het raster vol is en niets tweemaal voorkomt.",
+  sudoku_pic_done: "Het gevulde raster."
 });
 I18n.markTextLoaded("nl");

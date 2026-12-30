@@ -33,6 +33,13 @@ Object.assign(STRINGS.nl, {
     marblepush_history_award_p1: "Omdat een knikker alleen verloren gaat als een echt langere rij hem van het bord duwt, is niets belangrijker dan je knikkers in stevige groepen bij elkaar te houden. Een losse knikker kan nooit duwen, en een groep aan de rand is altijd in gevaar.",
     marblepush_history_award_p2: "Zo wordt elke partij een taaie strijd om het midden: wie het midden heeft, kan in alle richtingen naar buiten duwen, terwijl de ander naar de rand wordt gedrongen.",
     marblepush_history_legacy_title: "Een spel zonder geluk",
-    marblepush_history_legacy_p1: "Er zijn geen dobbelstenen, geen verborgen informatie en geen bijzondere stukken - alleen twee sets gelijke knikkers en een paar eenvoudige regels over welke rij welke mag duwen. Daarmee is het een zuivere test van planning, in de geest van oudere klassiekers als go en dammen."
+    marblepush_history_legacy_p1: "Er zijn geen dobbelstenen, geen verborgen informatie en geen bijzondere stukken - alleen twee sets gelijke knikkers en een paar eenvoudige regels over welke rij welke mag duwen. Daarmee is het een zuivere test van planning, in de geest van oudere klassiekers als go en dammen.",
+  marblepush_sum_goal: "Duw zes knikkers van de ander van het bord.",
+  marblepush_sum_step1: "Verplaats één knikker naar een vrij vak ernaast.",
+  marblepush_sum_step2: "Of verplaats 2 of 3 van je knikkers op een rij samen.",
+  marblepush_sum_step3: "Een langere rij kan een kortere vijandelijke rij recht vooruit duwen.",
+  marblepush_pic_step: "Twee knikkers gaan één stap.",
+  marblepush_pic_push: "Drie duwen twee. Eén valt over de rand.",
+  marblepush_sum_end: "Wie het eerst zes knikkers van het bord duwt, wint."
 });
 I18n.markTextLoaded("nl");

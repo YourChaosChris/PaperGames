@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_domino_desc">The classic draw game with a double-six set: match the pips on either open end, draw when you're stuck, and be the first to play your last tile. Against the computer or with 2-4 players on one device. Variants: classic, or triangles with three numbers each.</p>
       <p data-i18n="domino_rules_intro">A quick reference for how PaperGames plays the classic draw game with a double-six set - useful if you're rusty, or learning.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="domino_sum_goal">Be the first to lay your last tile.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="domino_sum_step1">Lay a tile at one end of the chain.</li>
+          <li data-i18n="domino_sum_step2">The touching halves show the same number.</li>
+          <li data-i18n="domino_sum_step3">Nothing fits? Draw until one does.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="domino-lay"></div>
+          <figcaption data-i18n="domino_pic_lay">The 5 goes to the 5.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="domino_sum_end">The first with an empty hand wins.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="domino-end"></div>
+          <figcaption data-i18n="domino_pic_end">The last tile is laid.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="domino_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt data-i18n="domino_term_set">The tiles</dt>
@@ -146,5 +168,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/domino.js"></script>
 </body>
 </html>

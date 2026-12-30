@@ -25,6 +25,13 @@ Object.assign(STRINGS.nl, {
     numberblocks_history_origins_p2: "De puzzel combineert twee bekende ideeën: gebieden die elk een vaste reeks cijfers moeten bevatten, zoals de blokken van Sudoku, en een buurregel naar het voorbeeld van de koning bij schaken - een cijfer mag nergens terugkomen waar een koning naartoe zou kunnen stappen.",
     numberblocks_history_names_title: "Onder andere namen",
     numberblocks_history_names_p1: "De puzzel staat internationaal ook bekend als Suguru of Tectonic; die namen verwijzen naar dezelfde regels voor gebieden en buren.",
-    numberblocks_history_names_p2: "Elke puzzel wordt vers op je apparaat gemaakt: blokken en een geldige oplossing worden samen vakje voor vakje opgebouwd, daarna worden cijfers één voor één weggehaald zolang een ingebouwde oplosser nog precies één oplossing vindt."
+    numberblocks_history_names_p2: "Elke puzzel wordt vers op je apparaat gemaakt: blokken en een geldige oplossing worden samen vakje voor vakje opgebouwd, daarna worden cijfers één voor één weggehaald zolang een ingebouwde oplosser nog precies één oplossing vindt.",
+  noneighbors_sum_goal: "Vul elk leeg vak in.",
+  noneighbors_sum_step1: "Een blok van 3 velden krijgt 1, 2 en 3, een blok van 5 krijgt 1 tot 5.",
+  noneighbors_sum_step2: "Gelijke getallen mogen elkaar niet raken, zelfs niet op een hoek.",
+  noneighbors_sum_step3: "Tik op een vak, dan een getal.",
+  noneighbors_pic_start: "Dikke lijnen tonen de blokken.",
+  noneighbors_sum_end: "Opgelost wanneer elk vak gevuld is en de regels gelden.",
+  noneighbors_pic_done: "Correct ingevuld."
 });
 I18n.markTextLoaded("nl");

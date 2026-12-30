@@ -25,6 +25,13 @@ Object.assign(STRINGS.pl, {
     numberblocks_history_origins_p2: "Łamigłówka łączy dwa znane pomysły: obszary, z których każdy musi zawierać określony zestaw cyfr, jak bloki w Sudoku, oraz zasadę sąsiedztwa zapożyczoną od szachowego króla - cyfra nie może się powtórzyć nigdzie, gdzie mógłby przejść król.",
     numberblocks_history_names_title: "Pod innymi nazwami",
     numberblocks_history_names_p1: "Łamigłówka jest znana na świecie także jako Suguru lub Tectonic; nazwy te oznaczają te same zasady obszarów i sąsiedztwa.",
-    numberblocks_history_names_p2: "Każda łamigłówka powstaje na twoim urządzeniu: bloki i poprawne rozwiązanie są budowane razem pole po polu, a potem cyfry są usuwane jedna po drugiej, dopóki wbudowany solver wciąż znajduje dokładnie jedno rozwiązanie."
+    numberblocks_history_names_p2: "Każda łamigłówka powstaje na twoim urządzeniu: bloki i poprawne rozwiązanie są budowane razem pole po polu, a potem cyfry są usuwane jedna po drugiej, dopóki wbudowany solver wciąż znajduje dokładnie jedno rozwiązanie.",
+  noneighbors_sum_goal: "Wypełnij każde puste pole.",
+  noneighbors_sum_step1: "Blok składający się z 3 pól otrzymuje 1, 2 i 3, blok z 5 pól otrzymuje od 1 do 5.",
+  noneighbors_sum_step2: "Takie same liczby nie mogą się stykać, nawet rogami.",
+  noneighbors_sum_step3: "Dotknij pola, a następnie liczby.",
+  noneighbors_pic_start: "Grube linie oznaczają bloki.",
+  noneighbors_sum_end: "Rozwiązane, gdy każde pole jest wypełnione i zasady są spełnione.",
+  noneighbors_pic_done: "Wypełnione poprawnie."
 });
 I18n.markTextLoaded("pl");

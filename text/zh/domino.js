@@ -46,6 +46,13 @@ Object.assign(STRINGS.zh, {
     domino_history_name_title: "来历不明的名字",
     domino_history_name_p1: "“多米诺”这个词本身就是个谜。一种流行的说法把它与化装舞会上配白色面具穿的黑色连帽斗篷联系起来，那种斗篷也叫 domino，但这从未得到证实。",
     domino_history_version_title: "本版本",
-    domino_history_version_p1: "在众多用多米诺骨牌玩的游戏中，PaperGames 提供简单的摸牌玩法：按端接牌，接不上就摸，谁先出完谁赢。卡死的牌局按最低点数总和决定胜负，每场游戏只打一局。"
+    domino_history_version_p1: "在众多用多米诺骨牌玩的游戏中，PaperGames 提供简单的摸牌玩法：按端接牌，接不上就摸，谁先出完谁赢。卡死的牌局按最低点数总和决定胜负，每场游戏只打一局。",
+  domino_sum_goal: "成为第一个放下最后一块牌的人。",
+  domino_sum_step1: "在链的一端放一块牌。",
+  domino_sum_step2: "接触的一半显示相同的数字。",
+  domino_sum_step3: "没有合适的？抽牌直到有一块合适。",
+  domino_pic_lay: "5 放在 5 上。",
+  domino_sum_end: "第一个手空的人获胜。",
+  domino_pic_end: "最后一块牌已放下。"
 });
 I18n.markTextLoaded("zh");

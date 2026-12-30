@@ -33,6 +33,13 @@ Object.assign(STRINGS.es, {
     marblepush_history_award_p1: "Como una canica solo se pierde si una línea estrictamente más larga la saca del tablero, nada importa más que mantener las canicas juntas en grupos sólidos. Una canica sola nunca puede empujar, y un grupo junto al borde siempre está en peligro.",
     marblepush_history_award_p2: "Así cada partida se convierte en una lenta lucha por el centro: quien domina el medio puede empujar hacia fuera en todas las direcciones, mientras el otro es arrinconado contra el borde.",
     marblepush_history_legacy_title: "Un juego sin suerte",
-    marblepush_history_legacy_p1: "No hay dados, ni información oculta, ni piezas especiales: solo dos juegos de canicas idénticas y unas pocas reglas sencillas sobre qué línea puede empujar a cuál. Eso lo convierte en una prueba pura de planificación, en el espíritu de clásicos más antiguos como el go y las damas."
+    marblepush_history_legacy_p1: "No hay dados, ni información oculta, ni piezas especiales: solo dos juegos de canicas idénticas y unas pocas reglas sencillas sobre qué línea puede empujar a cuál. Eso lo convierte en una prueba pura de planificación, en el espíritu de clásicos más antiguos como el go y las damas.",
+  marblepush_sum_goal: "Empuja seis canicas del otro lado fuera del tablero.",
+  marblepush_sum_step1: "Mueve una canica a una casilla vecina libre.",
+  marblepush_sum_step2: "O mueve 2 o 3 de tus canicas en fila juntas.",
+  marblepush_sum_step3: "Una fila más larga puede empujar una fila enemiga más corta, recto hacia adelante.",
+  marblepush_pic_step: "Dos canicas se mueven un paso.",
+  marblepush_pic_push: "Tres empujan dos. Una cae por el borde.",
+  marblepush_sum_end: "El primero en empujar seis canicas fuera gana."
 });
 I18n.markTextLoaded("es");

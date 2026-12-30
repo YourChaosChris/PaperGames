@@ -24,6 +24,13 @@ Object.assign(STRINGS.pl, {
     pegsolitaire_history_spread_p2: "Ponieważ każdy ruch usuwa dokładnie jeden kołeczek, pełna gra od n kołeczków do 1 zawsze zajmuje dokładnie n-1 skoków - jeden z niewielu przypadków gry planszowej, w której liczba ruchów w wygranej partii jest ustalona z góry, niezależnie od tego, jaka konkretna sekwencja skoków do niej doprowadzi.",
     pegsolitaire_history_modern_title: "Rozwiązana łamigłówka, z pewnym zwrotem",
     pegsolitaire_history_modern_p1: "Soliter przyciągnął poważną uwagę matematyków w latach 60. i 70. XX wieku, gdy badacze, w tym John Conway, analizowali go za pomocą narzędzi takich jak liczniki zasobów (tak zwane funkcje pagodowe) i argumenty algebraiczne, by dokładnie ustalić, które końcowe pozycje z jednym kołeczkiem są osiągalne ze standardowej pozycji startowej - środek jest jedną z nich, choć nie jedyną.",
-    pegsolitaire_history_modern_p2: "Późniejsze przeszukiwanie komputerowe rozstrzygnęło tę kwestię całkowicie dla planszy z 33 otworami: gra zaczynająca się od pustego środka może zostać doprowadzona do jednego kołeczka, a dokładna liczba wygrywających gier została obliczona - rzadki przypadek, gdy fizyczna łamigłówka przekształciła się w problem kombinatoryczny rozwiązany w pełni."
+    pegsolitaire_history_modern_p2: "Późniejsze przeszukiwanie komputerowe rozstrzygnęło tę kwestię całkowicie dla planszy z 33 otworami: gra zaczynająca się od pustego środka może zostać doprowadzona do jednego kołeczka, a dokładna liczba wygrywających gier została obliczona - rzadki przypadek, gdy fizyczna łamigłówka przekształciła się w problem kombinatoryczny rozwiązany w pełni.",
+  pegsolitaire_sum_goal: "Skacz, aż zostanie tylko jeden pionek.",
+  pegsolitaire_sum_step1: "Dotknij pionka.",
+  pegsolitaire_sum_step2: "Skocz nad sąsiadem w puste pole za nim, nigdy po przekątnej.",
+  pegsolitaire_sum_step3: "Przeskoczony pionek zostaje usunięty.",
+  pegsolitaire_pic_jump: "Jeden skok: dwa pionki stają się jednym.",
+  pegsolitaire_sum_end: "Gra kończy się, gdy żaden skok nie jest możliwy.",
+  pegsolitaire_pic_one: "Najlepszy wynik: został jeden pionek."
 });
 I18n.markTextLoaded("pl");

@@ -78,6 +78,28 @@
       <p class="game-lead" data-i18n="home_numberblocks_desc">Fill each region with the digits 1 to its size. Equal digits may never touch, even diagonally. Three difficulty levels; every puzzle has one solution.</p>
       <p data-i18n="numberblocks_rules_intro">A quick reference for how PaperGames plays No Neighbors - useful if you're rusty, or learning.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="noneighbors_sum_goal">Fill every empty field.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="noneighbors_sum_step1">A block of 3 fields gets 1, 2 and 3, a block of 2 gets 1 and 2.</li>
+          <li data-i18n="noneighbors_sum_step2">Equal numbers must not touch, not even at a corner.</li>
+          <li data-i18n="noneighbors_sum_step3">Tap a field, then a number.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="noneighbors-start"></div>
+          <figcaption data-i18n="noneighbors_pic_start">Thick lines show the blocks.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="noneighbors_sum_end">Solved when every field is filled and the rules hold.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="noneighbors-done"></div>
+          <figcaption data-i18n="noneighbors_pic_done">Filled in correctly.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="sudoku_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt><span class="rule-term-icon" aria-hidden="true"><svg viewBox="0 0 100 100"><rect x="8" y="8" width="84" height="84" fill="#ffffff" stroke="#141413" stroke-width="6"/><path d="M36 8V92M64 8V92M8 36H92M8 64H92" stroke="#141413" stroke-width="2" fill="none"/><path d="M8 64H36V36H64V92M64 36V8" stroke="#141413" stroke-width="6" fill="none"/><text x="22" y="31" text-anchor="middle" font-size="22" font-weight="700" font-family="sans-serif" fill="#141413">1</text><text x="50" y="87" text-anchor="middle" font-size="22" font-weight="700" font-family="sans-serif" fill="#141413">2</text><text x="78" y="59" text-anchor="middle" font-size="22" font-weight="700" font-family="sans-serif" fill="#141413">3</text></svg></span> <span data-i18n="numberblocks_term_board">The grid</span></dt>
@@ -123,5 +145,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/noneighbors.js"></script>
 </body>
 </html>

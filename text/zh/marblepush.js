@@ -33,6 +33,13 @@ Object.assign(STRINGS.zh, {
     marblepush_history_award_p1: "由于弹珠只有被严格更长的一排推出棋盘时才会损失，把弹珠聚成坚固的群体比什么都重要。单独一颗弹珠永远推不动别人，而靠近边缘的群体总是处境危险。",
     marblepush_history_award_p2: "因此每一局都会变成争夺棋盘中央的持久战：占据中央的一方可以向四面八方往外推，另一方则被逼向边缘。",
     marblepush_history_legacy_title: "没有运气的游戏",
-    marblepush_history_legacy_p1: "没有骰子，没有隐藏信息，也没有特殊棋子——只有两套相同的弹珠和几条关于哪一排可以推动哪一排的简单规则。因此它纯粹考验计划能力，与围棋和跳棋等更古老的抽象棋类一脉相承。"
+    marblepush_history_legacy_p1: "没有骰子，没有隐藏信息，也没有特殊棋子——只有两套相同的弹珠和几条关于哪一排可以推动哪一排的简单规则。因此它纯粹考验计划能力，与围棋和跳棋等更古老的抽象棋类一脉相承。",
+  marblepush_sum_goal: "把对方六颗弹珠推出棋盘。",
+  marblepush_sum_step1: "将一颗弹珠移动到相邻的空位。",
+  marblepush_sum_step2: "或一起移动 2 或 3 颗排成一行的你的弹珠。",
+  marblepush_sum_step3: "更长的行可以向前推更短的敌方行。",
+  marblepush_pic_step: "两颗弹珠移动一步。",
+  marblepush_pic_push: "三颗推两颗。一颗掉出边缘。",
+  marblepush_sum_end: "第一个推出六颗弹珠的人获胜。"
 });
 I18n.markTextLoaded("zh");

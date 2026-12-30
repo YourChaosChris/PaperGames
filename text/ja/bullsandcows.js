@@ -26,6 +26,13 @@ Object.assign(STRINGS.ja, {
     bullsandcows_history_spread_p1: "1970年、このアイデアは色付きのピンを使うボードゲームになり、Mastermindという名前で世界的に知られるようになりました。Mastermindは商標で、権利はInvicta Plasticsにあります。PaperGamesはInvicta Plasticsともそのボードゲームとも関係がないため、より古い名前であるブルズ・アンド・カウズを使っています。",
     bullsandcows_history_modern_title: "計算機科学者に愛されるパズル",
     bullsandcows_history_modern_p1: "一致した数だけを手がかりに隠れた答えを探すという性質から、このゲームは推理戦略や探索アルゴリズムを研究する計算機科学や組合せ論の定番の題材になりました。",
-    bullsandcows_history_modern_p2: "1976/77年の有名な論文で、ドナルド・クヌースは、4つの位置と6種類の記号を使う古典的な形なら、最適な戦略で必ず5回以内に解けることを示しました。この結果は、探索アルゴリズムの話題になると今でも引用されます。"
+    bullsandcows_history_modern_p2: "1976/77年の有名な論文で、ドナルド・クヌースは、4つの位置と6種類の記号を使う古典的な形なら、最適な戦略で必ず5回以内に解けることを示しました。この結果は、探索アルゴリズムの話題になると今でも引用されます。",
+  bullsandcows_sum_goal: "4つの図形による隠されたコードを見つけてください。",
+  bullsandcows_sum_step1: "マスをタップして図形を変更します。",
+  bullsandcows_sum_step2: "推測を送信します。",
+  bullsandcows_sum_step3: "黒のペグ：正しい図形、正しい位置。白のペグ：正しい図形、間違った位置。",
+  bullsandcows_pic_guess: "1つの図形は位置も含めて正しく、もう1つは別の場所にあります。",
+  bullsandcows_sum_end: "黒のペグが4つ揃えば勝利です。推測回数には制限があります。",
+  bullsandcows_pic_won: "4つすべて正解です。"
 });
 I18n.markTextLoaded("ja");

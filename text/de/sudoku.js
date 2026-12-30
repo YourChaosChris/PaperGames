@@ -26,6 +26,13 @@ Object.assign(STRINGS.de, {
     sudoku_history_modern_title: "Von der Zeitungsspalte zur Informatik",
     sudoku_history_modern_p1: "Sudokus plötzliche Beliebtheit zog ebenso Mathematiker und Informatiker an wie Gelegenheitslöser: 2005 wurde die Gesamtzahl unterschiedlicher vollständiger 9x9-Gitter exakt berechnet (etwas mehr als 6,6 Trilliarden), und 2012 zeigte eine erschöpfende Computersuche, dass kein gültiges 9x9-Rätsel mit weniger als 17 Vorgaben eine eindeutige Lösung haben kann.",
     sudoku_history_modern_p2: "Dieses zweite Ergebnis ist genau die Tatsache, auf die sich PaperGames' Generator umgekehrt verlässt: Weil die Eindeutigkeit mit jeder entfernten Vorgabe schwerer zu bewahren ist, entsteht jedes Rätsel hier, indem von einem vollständig gelösten Gitter ausgehend Felder einzeln entfernt werden, solange eine eindeutige Lösung erhalten bleibt.",
-    puzzle_rules_hint: "Der Knopf „Tipp“ hilft in drei Stufen. Der erste Druck markiert, wo der nächste Schritt liegt. Der zweite nennt den Grund, also die Regel, die dort greift. Der dritte führt den Schritt aus (trägt die Zahl ein oder baut die Brücke). Der Tipp arbeitet mit deinem aktuellen Stand: Steht irgendwo eine falsche Zahl oder Brücke, sagt er dir das zuerst. Er rät nie – geht es nur mit Ausprobieren weiter, sagt er das ehrlich. Tipps sind unbegrenzt. Ein Rätsel, das du mit Tipps löst, zählt ganz normal als Sieg; die Statistik zeigt zusätzlich, wie viele Siege mit Tipps waren."
+    puzzle_rules_hint: "Der Knopf „Tipp“ hilft in drei Stufen. Der erste Druck markiert, wo der nächste Schritt liegt. Der zweite nennt den Grund, also die Regel, die dort greift. Der dritte führt den Schritt aus (trägt die Zahl ein oder baut die Brücke). Der Tipp arbeitet mit deinem aktuellen Stand: Steht irgendwo eine falsche Zahl oder Brücke, sagt er dir das zuerst. Er rät nie – geht es nur mit Ausprobieren weiter, sagt er das ehrlich. Tipps sind unbegrenzt. Ein Rätsel, das du mit Tipps löst, zählt ganz normal als Sieg; die Statistik zeigt zusätzlich, wie viele Siege mit Tipps waren.",
+    sudoku_sum_goal: "Fülle jedes leere Feld mit einer Zahl von 1 bis 9.",
+    sudoku_sum_step1: "Tippe ein leeres Feld an.",
+    sudoku_sum_step2: "Wähle eine Zahl.",
+    sudoku_sum_step3: "Keine Zahl doppelt in einer Zeile, Spalte oder einem 3x3-Block.",
+    sudoku_pic_start: "Die vorgegebenen Zahlen bleiben.",
+    sudoku_sum_end: "Gelöst, wenn alles ausgefüllt ist und nichts doppelt vorkommt.",
+    sudoku_pic_done: "Das ausgefüllte Gitter.",
 });
 I18n.markTextLoaded("de");

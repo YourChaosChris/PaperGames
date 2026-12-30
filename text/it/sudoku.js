@@ -26,6 +26,13 @@ Object.assign(STRINGS.it, {
     sudoku_history_modern_title: "Dalla rubrica del giornale all'informatica",
     sudoku_history_modern_p1: "L'improvvisa popolarità del Sudoku attirò matematici e informatici tanto quanto risolutori occasionali: nel 2005 fu calcolato esattamente il numero totale di griglie 9x9 completate distinte (poco più di 6,6 sestilioni), e nel 2012 una ricerca computerizzata esaustiva stabilì che nessuno schema 9x9 valido richiede meno di 17 indizi per avere una soluzione unica.",
     sudoku_history_modern_p2: "Questo secondo risultato è esattamente il tipo di fatto su cui il generatore di PaperGames si basa al contrario: poiché l'unicità diventa più difficile da preservare man mano che gli indizi vengono rimossi, ogni schema qui viene prodotto partendo da una griglia completamente risolta e rimuovendo celle una alla volta finché sopravvive una soluzione unica.",
-    puzzle_rules_hint: "Il pulsante «Suggerimento» aiuta in tre fasi. La prima pressione segna dove si trova il passo successivo. La seconda dà il motivo, cioè la regola che vale lì. La terza esegue il passo (inserisce il numero o costruisce il ponte). Il suggerimento parte dalla tua situazione attuale: se da qualche parte c'è un numero o un ponte sbagliato, te lo dice prima. Non tira mai a indovinare: se si può andare avanti solo provando, lo dice onestamente. I suggerimenti sono illimitati. Un rompicapo risolto con i suggerimenti conta comunque come vittoria; le statistiche mostrano in più quante vittorie sono arrivate con i suggerimenti."
+    puzzle_rules_hint: "Il pulsante «Suggerimento» aiuta in tre fasi. La prima pressione segna dove si trova il passo successivo. La seconda dà il motivo, cioè la regola che vale lì. La terza esegue il passo (inserisce il numero o costruisce il ponte). Il suggerimento parte dalla tua situazione attuale: se da qualche parte c'è un numero o un ponte sbagliato, te lo dice prima. Non tira mai a indovinare: se si può andare avanti solo provando, lo dice onestamente. I suggerimenti sono illimitati. Un rompicapo risolto con i suggerimenti conta comunque come vittoria; le statistiche mostrano in più quante vittorie sono arrivate con i suggerimenti.",
+  sudoku_sum_goal: "Riempi ogni campo vuoto con un numero da 1 a 9.",
+  sudoku_sum_step1: "Tocca un campo vuoto.",
+  sudoku_sum_step2: "Scegli un numero.",
+  sudoku_sum_step3: "Nessun numero due volte in una riga, una colonna o un blocco 3x3.",
+  sudoku_pic_start: "I numeri dati restano.",
+  sudoku_sum_end: "Risolto quando la griglia è piena e nulla appare due volte.",
+  sudoku_pic_done: "La griglia piena."
 });
 I18n.markTextLoaded("it");

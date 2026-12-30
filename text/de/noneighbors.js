@@ -25,6 +25,13 @@ Object.assign(STRINGS.de, {
     numberblocks_history_origins_p2: "Das Rätsel verbindet zwei bekannte Ideen: Bereiche, die jeweils eine feste Menge von Ziffern enthalten müssen, wie die Blöcke beim Sudoku, und eine Nachbarschaftsregel nach dem Vorbild des Königs im Schach – eine Ziffer darf sich nirgends wiederholen, wohin ein König ziehen könnte.",
     numberblocks_history_names_title: "Unter anderen Namen",
     numberblocks_history_names_p1: "International ist das Rätsel auch als Suguru oder Tectonic bekannt; diese Namen bezeichnen dieselben Bereichs- und Nachbarschaftsregeln.",
-    numberblocks_history_names_p2: "Jedes Rätsel hier entsteht frisch auf deinem Gerät: Blöcke und eine gültige Lösung werden Feld für Feld gemeinsam aufgebaut, dann werden Ziffern eine nach der anderen entfernt, solange ein eingebauter Löser noch genau eine Lösung findet."
+    numberblocks_history_names_p2: "Jedes Rätsel hier entsteht frisch auf deinem Gerät: Blöcke und eine gültige Lösung werden Feld für Feld gemeinsam aufgebaut, dann werden Ziffern eine nach der anderen entfernt, solange ein eingebauter Löser noch genau eine Lösung findet.",
+    noneighbors_sum_goal: "Fülle jedes leere Feld.",
+    noneighbors_sum_step1: "Ein Block aus 3 Feldern bekommt 1, 2 und 3, ein Block aus 5 bekommt 1 bis 5.",
+    noneighbors_sum_step2: "Gleiche Zahlen dürfen sich nicht berühren, auch nicht über Eck.",
+    noneighbors_sum_step3: "Tippe ein Feld an, dann eine Zahl.",
+    noneighbors_pic_start: "Dicke Linien zeigen die Blöcke.",
+    noneighbors_sum_end: "Gelöst, wenn alles ausgefüllt ist und die Regeln stimmen.",
+    noneighbors_pic_done: "Richtig ausgefüllt.",
 });
 I18n.markTextLoaded("de");

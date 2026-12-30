@@ -33,6 +33,13 @@ Object.assign(STRINGS.it, {
     marblepush_history_award_p1: "Poiché una biglia si perde solo se una fila strettamente più lunga la spinge fuori dal tabellone, niente conta più che tenere le biglie unite in gruppi compatti. Una biglia isolata non può mai spingere, e un gruppo vicino al bordo è sempre in pericolo.",
     marblepush_history_award_p2: "Così ogni partita diventa una lenta lotta per il centro: chi tiene il mezzo può spingere verso l'esterno in ogni direzione, mentre l'altro viene schiacciato verso il bordo.",
     marblepush_history_legacy_title: "Un gioco senza fortuna",
-    marblepush_history_legacy_p1: "Non ci sono dadi, informazioni nascoste o pezzi speciali - solo due serie di biglie identiche e poche regole semplici su quale fila può spingere quale. È quindi una pura prova di pianificazione, nello spirito di classici più antichi come il go e la dama."
+    marblepush_history_legacy_p1: "Non ci sono dadi, informazioni nascoste o pezzi speciali - solo due serie di biglie identiche e poche regole semplici su quale fila può spingere quale. È quindi una pura prova di pianificazione, nello spirito di classici più antichi come il go e la dama.",
+  marblepush_sum_goal: "Spingi sei biglie del lato avversario fuori dalla tavola.",
+  marblepush_sum_step1: "Muovi una biglia verso un campo vicino libero.",
+  marblepush_sum_step2: "O muovi 2 o 3 delle tue biglie in fila insieme.",
+  marblepush_sum_step3: "Una fila più lunga può spingere una fila nemica più corta, dritto in avanti.",
+  marblepush_pic_step: "Due biglie si muovono di un passo.",
+  marblepush_pic_push: "Tre ne spingono due. Una cade oltre il bordo.",
+  marblepush_sum_end: "Chi per primo fa uscire sei biglie vince."
 });
 I18n.markTextLoaded("it");

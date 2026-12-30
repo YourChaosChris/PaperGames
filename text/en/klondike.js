@@ -24,6 +24,13 @@ Object.assign(STRINGS.en, {
     klondike_history_spread_p1: "Klondike's overwhelming popularity today owes less to its 19th-century card-table origins than to one specific piece of software: Microsoft bundled a version of it, simply named \"Solitaire\", with Windows 3.0 in 1990 - reportedly included in part to gently teach a generation of new Windows users how to click, drag, and drop with a mouse.",
     klondike_history_spread_p2: "It worked almost too well: within a few years Windows Solitaire was reputed to be one of the most-used pieces of software in the world, installed on effectively every PC that shipped with Windows whether or not its owner ever meant to open a game. It reshaped what \"solitaire\" meant to millions of people who had never played a single physical card game by that name.",
     klondike_history_modern_title: "This Version",
-    klondike_history_modern_p1: "PaperGames plays the standard draw-one ruleset with no redeal limit, favoring the lower-friction version of the rules the same way this collection's Four Cells Patience does - a fresh shuffle every game rather than a fixed set of numbered deals, and no cap on how many times you can cycle back through the stock."
+    klondike_history_modern_p1: "PaperGames plays the standard draw-one ruleset with no redeal limit, favoring the lower-friction version of the rules the same way this collection's Four Cells Patience does - a fresh shuffle every game rather than a fixed set of numbered deals, and no cap on how many times you can cycle back through the stock.",
+    klondike_sum_goal: "Move all cards onto the four foundations, from ace to king.",
+    klondike_sum_step1: "In the columns, place cards downwards, red on black, black on red.",
+    klondike_sum_step2: "Only a king may fill an empty column.",
+    klondike_sum_step3: "Stuck? Turn a card from the stock.",
+    klondike_pic_move: "The red 6 goes on the black 7.",
+    klondike_pic_base: "A foundation grows in one suit: ace, 2, 3.",
+    klondike_sum_end: "Won when all four foundations are complete.",
 });
 I18n.markTextLoaded("en");

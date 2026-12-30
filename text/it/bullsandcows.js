@@ -26,6 +26,13 @@ Object.assign(STRINGS.it, {
     bullsandcows_history_spread_p1: "Nel 1970 l'idea divenne un gioco da tavolo con pioli colorati, famoso in tutto il mondo con il nome Mastermind. Mastermind è un marchio; i diritti appartengono a Invicta Plastics. PaperGames non ha alcun legame con Invicta Plastics né con quel gioco da tavolo e usa quindi il nome più antico, Bulls and Cows, Tori e mucche.",
     bullsandcows_history_modern_title: "Un rompicapo amato dagli informatici",
     bullsandcows_history_modern_p1: "Poiché si riduce a cercare una risposta nascosta usando solo il conteggio delle corrispondenze, il gioco è diventato un caso di studio classico in informatica e combinatoria per analizzare strategie di indovinello e algoritmi di ricerca.",
-    bullsandcows_history_modern_p2: "In un noto articolo del 1976/77, Donald Knuth dimostrò che la versione classica con quattro posizioni e sei simboli si può sempre risolvere in al massimo cinque tentativi con una strategia ottimale - un risultato ancora citato quando si parla di ricerca algoritmica."
+    bullsandcows_history_modern_p2: "In un noto articolo del 1976/77, Donald Knuth dimostrò che la versione classica con quattro posizioni e sei simboli si può sempre risolvere in al massimo cinque tentativi con una strategia ottimale - un risultato ancora citato quando si parla di ricerca algoritmica.",
+  bullsandcows_sum_goal: "Trova il codice nascosto di quattro forme.",
+  bullsandcows_sum_step1: "Tocca un campo per cambiarne la forma.",
+  bullsandcows_sum_step2: "Invia la tua ipotesi.",
+  bullsandcows_sum_step3: "Piolo nero: forma giusta, posto giusto. Piolo bianco: forma giusta, posto sbagliato.",
+  bullsandcows_pic_guess: "Una forma è al posto giusto, una è altrove.",
+  bullsandcows_sum_end: "Quattro pioli neri vincono. Il numero di ipotesi è limitato.",
+  bullsandcows_pic_won: "Tutte e quattro sono giuste."
 });
 I18n.markTextLoaded("it");

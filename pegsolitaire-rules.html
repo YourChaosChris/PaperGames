@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_peg_solitaire_desc">Jump pegs over each other until only one remains - on the English cross or one of several other boards, from a 6x6 square to Wiegleb's 45-hole cross.</p>
       <p data-i18n="pegsolitaire_rules_intro">A quick reference for how PaperGames plays Peg Solitaire - useful if you're rusty, or learning.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="pegsolitaire_sum_goal">Jump until only one peg is left.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="pegsolitaire_sum_step1">Tap a peg.</li>
+          <li data-i18n="pegsolitaire_sum_step2">Jump over a neighbour into the empty hole behind it, never diagonally.</li>
+          <li data-i18n="pegsolitaire_sum_step3">The jumped peg is removed.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="pegsolitaire-jump"></div>
+          <figcaption data-i18n="pegsolitaire_pic_jump">One jump: two pegs become one.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="pegsolitaire_sum_end">The game ends when no jump is possible.</p>
+        <figure class="rule-figure">
+          <div data-rule-pic="pegsolitaire-one"></div>
+          <figcaption data-i18n="pegsolitaire_pic_one">Best result: one peg left.</figcaption>
+        </figure>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="pegsolitaire_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt><span class="peg-icon" aria-hidden="true"></span> <span data-i18n="pegsolitaire_term_board">The board and starting position</span></dt>
@@ -119,5 +141,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/pegsolitaire.js"></script>
 </body>
 </html>

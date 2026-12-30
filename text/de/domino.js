@@ -46,6 +46,13 @@ Object.assign(STRINGS.de, {
     domino_history_name_title: "Ein Name mit unklarer Herkunft",
     domino_history_name_p1: "Schon das Wort „Domino“ ist ein Rätsel. Eine beliebte Erklärung verbindet es mit dem schwarzen Kapuzenmantel mit weißer Maske, der auf Maskenbällen getragen wurde und ebenfalls Domino hieß – belegt ist das aber nie.",
     domino_history_version_title: "Diese Version",
-    domino_history_version_p1: "Von den vielen Spielen mit Dominosteinen setzt PaperGames das einfache Anlegespiel mit Nachziehen um: Enden bedienen, nachziehen, wenn nichts passt, und wer zuerst fertig ist, gewinnt. Eine blockierte Runde entscheidet die niedrigste Augensumme, und jedes Spiel ist eine einzelne Runde."
+    domino_history_version_p1: "Von den vielen Spielen mit Dominosteinen setzt PaperGames das einfache Anlegespiel mit Nachziehen um: Enden bedienen, nachziehen, wenn nichts passt, und wer zuerst fertig ist, gewinnt. Eine blockierte Runde entscheidet die niedrigste Augensumme, und jedes Spiel ist eine einzelne Runde.",
+    domino_sum_goal: "Leg als Erster deinen letzten Stein.",
+    domino_sum_step1: "Leg einen Stein an ein Ende der Kette.",
+    domino_sum_step2: "Die Hälften, die sich berühren, zeigen dieselbe Zahl.",
+    domino_sum_step3: "Passt nichts, zieh nach, bis einer passt.",
+    domino_pic_lay: "Die 5 kommt an die 5.",
+    domino_sum_end: "Wer zuerst keinen Stein mehr hat, gewinnt.",
+    domino_pic_end: "Der letzte Stein ist gelegt.",
 });
 I18n.markTextLoaded("de");

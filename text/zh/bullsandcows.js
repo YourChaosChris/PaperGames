@@ -26,6 +26,13 @@ Object.assign(STRINGS.zh, {
     bullsandcows_history_spread_p1: "1970 年，这个想法被做成了使用彩色插针的棋盘游戏，并以 Mastermind 之名风靡全球。Mastermind 是一个商标，权利属于 Invicta Plastics。PaperGames 与 Invicta Plastics 及该棋盘游戏没有任何关联，因此使用更古老的名称“公牛与母牛”（Bulls and Cows）。",
     bullsandcows_history_modern_title: "计算机科学家钟爱的谜题",
     bullsandcows_history_modern_p1: "由于它归结为只凭匹配数量去寻找隐藏的答案，这个游戏成为计算机科学和组合数学中研究猜测策略与搜索算法的标准案例。",
-    bullsandcows_history_modern_p2: "在 1976/77 年一篇著名的论文中，高德纳证明：四个位置、六种符号的经典版本，用最优策略总能在五次以内猜中——每当谈到算法搜索，这一结果至今仍被引用。"
+    bullsandcows_history_modern_p2: "在 1976/77 年一篇著名的论文中，高德纳证明：四个位置、六种符号的经典版本，用最优策略总能在五次以内猜中——每当谈到算法搜索，这一结果至今仍被引用。",
+  bullsandcows_sum_goal: "找出四个形状的隐藏代码。",
+  bullsandcows_sum_step1: "点击一个格子以改变其形状。",
+  bullsandcows_sum_step2: "发送你的猜测。",
+  bullsandcows_sum_step3: "黑子：形状对，位置对。白子：形状对，位置错。",
+  bullsandcows_pic_guess: "一个形状位置正确，另一个在别处。",
+  bullsandcows_sum_end: "四个黑子获胜。猜测次数有限。",
+  bullsandcows_pic_won: "四个都对。"
 });
 I18n.markTextLoaded("zh");

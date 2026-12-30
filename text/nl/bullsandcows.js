@@ -26,6 +26,13 @@ Object.assign(STRINGS.nl, {
     bullsandcows_history_spread_p1: "In 1970 werd het idee een bordspel met gekleurde pinnen, dat wereldwijd bekend werd onder de naam Mastermind. Mastermind is een merk; de rechten liggen bij Invicta Plastics. PaperGames heeft geen band met Invicta Plastics of dat bordspel en gebruikt daarom de oudere naam Bulls and Cows, Stieren en koeien.",
     bullsandcows_history_modern_title: "Een geliefde puzzel voor informatici",
     bullsandcows_history_modern_p1: "Omdat het neerkomt op het zoeken naar een verborgen antwoord met alleen het aantal treffers als hulp, werd het spel in informatica en combinatoriek een standaardvoorbeeld om raadstrategieën en zoekalgoritmen te bestuderen.",
-    bullsandcows_history_modern_p2: "In een bekend artikel uit 1976/77 liet Donald Knuth zien dat de klassieke versie met vier posities en zes symbolen met de beste strategie altijd in hooguit vijf pogingen op te lossen is - een resultaat dat nog steeds wordt aangehaald als het over zoekalgoritmen gaat."
+    bullsandcows_history_modern_p2: "In een bekend artikel uit 1976/77 liet Donald Knuth zien dat de klassieke versie met vier posities en zes symbolen met de beste strategie altijd in hooguit vijf pogingen op te lossen is - een resultaat dat nog steeds wordt aangehaald als het over zoekalgoritmen gaat.",
+  bullsandcows_sum_goal: "Vind de verborgen code van vier vormen.",
+  bullsandcows_sum_step1: "Tik op een vak om de vorm te veranderen.",
+  bullsandcows_sum_step2: "Stuur je gok.",
+  bullsandcows_sum_step3: "Zwarte pin: juiste vorm, juiste plek. Witte pin: juiste vorm, verkeerde plek.",
+  bullsandcows_pic_guess: "Eén vorm staat goed, een ander staat ergens anders.",
+  bullsandcows_sum_end: "Vier zwarte pinnen winnen. Het aantal pogingen is beperkt.",
+  bullsandcows_pic_won: "Alle vier zijn goed."
 });
 I18n.markTextLoaded("nl");

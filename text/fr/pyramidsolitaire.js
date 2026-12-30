@@ -29,6 +29,13 @@ Object.assign(STRINGS.fr, {
     pyramidsolitaire_history_spread_p1: "Le Pyramide circulait déjà depuis des années dans des ouvrages de référence sur les jeux de cartes et dans les premières collections de solitaires numériques, mais il a touché un public vraiment large de la même façon que le Klondike des décennies plus tôt : en étant inclus avec Windows. Microsoft l'a intégré parmi les jeux de la Microsoft Solitaire Collection, livrée avec Windows 8 et les versions suivantes, aux côtés du Klondike, du Spider et du jeu Patience aux quatre cases.",
     pyramidsolitaire_history_spread_p2: "Pour un très grand nombre de joueurs ayant grandi avec Windows Solitaire signifiant spécifiquement Klondike, la Solitaire Collection a souvent été leur première vraie rencontre avec le style de patience basé sur les paires que représente le Pyramide - un genre de casse-tête différent caché sous le même nom familier de \"Solitaire\".",
     pyramidsolitaire_history_modern_title: "Cette version",
-    pyramidsolitaire_history_modern_p1: "PaperGames joue avec le règlement standard : un mélange véritablement nouveau à chaque partie, les 28 cartes de la pyramide distribuées face visible dès le départ, un tirage pioche/talon carte par carte avec jusqu'à 2 redistributions, et la condition de victoire courante \"dégager la pyramide\" - la pioche et le talon n'ont pas besoin d'être vidés aussi, comme le font la plupart des versions modernes de ce jeu."
+    pyramidsolitaire_history_modern_p1: "PaperGames joue avec le règlement standard : un mélange véritablement nouveau à chaque partie, les 28 cartes de la pyramide distribuées face visible dès le départ, un tirage pioche/talon carte par carte avec jusqu'à 2 redistributions, et la condition de victoire courante \"dégager la pyramide\" - la pioche et le talon n'ont pas besoin d'être vidés aussi, comme le font la plupart des versions modernes de ce jeu.",
+  pyramidsolitaire_sum_goal: "Vide toute la pyramide.",
+  pyramidsolitaire_sum_step1: "Prends deux cartes libres qui font 13.",
+  pyramidsolitaire_sum_step2: "Le roi vaut 13 et va seul. Valet 11, dame 12, as 1.",
+  pyramidsolitaire_sum_step3: "Une carte est libre quand aucune n'est dessus. Coincé ? Retourne le talon.",
+  pyramidsolitaire_pic_start: "Au début, seule la rangée du bas est libre.",
+  pyramidsolitaire_pic_pair: "9 et 4 font 13.",
+  pyramidsolitaire_sum_end: "Gagné quand la pyramide a disparu."
 });
 I18n.markTextLoaded("fr");

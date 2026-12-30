@@ -33,6 +33,13 @@ Object.assign(STRINGS.de, {
     marblepush_history_award_p1: "Weil eine Kugel nur verloren geht, wenn eine echt längere Reihe sie vom Brett schiebt, ist nichts wichtiger, als die Kugeln in festen Gruppen zusammenzuhalten. Eine einzelne Kugel kann nie schieben, und eine Gruppe am Rand ist immer in Gefahr.",
     marblepush_history_award_p2: "So wird jede Partie zu einem zähen Kampf um die Brettmitte: Wer die Mitte hält, kann in alle Richtungen nach außen schieben, während die andere Seite an den Rand gedrängt wird.",
     marblepush_history_legacy_title: "Ein Spiel ohne Glück",
-    marblepush_history_legacy_p1: "Es gibt keine Würfel, keine verdeckten Informationen und keine besonderen Figuren – nur zwei Sätze gleicher Kugeln und ein paar einfache Regeln, welche Reihe welche schieben darf. Damit ist es eine reine Prüfung des Planens, ganz im Geist älterer Denkspiele wie Go und Dame."
+    marblepush_history_legacy_p1: "Es gibt keine Würfel, keine verdeckten Informationen und keine besonderen Figuren – nur zwei Sätze gleicher Kugeln und ein paar einfache Regeln, welche Reihe welche schieben darf. Damit ist es eine reine Prüfung des Planens, ganz im Geist älterer Denkspiele wie Go und Dame.",
+    marblepush_sum_goal: "Schieb sechs gegnerische Kugeln vom Brett.",
+    marblepush_sum_step1: "Zieh eine Kugel auf ein freies Nachbarfeld.",
+    marblepush_sum_step2: "Oder zieh 2 oder 3 eigene Kugeln in einer Reihe gemeinsam.",
+    marblepush_sum_step3: "Eine längere Reihe darf eine kürzere gegnerische Reihe geradeaus schieben.",
+    marblepush_pic_step: "Zwei Kugeln ziehen einen Schritt.",
+    marblepush_pic_push: "Drei schieben zwei. Eine fällt über den Rand.",
+    marblepush_sum_end: "Wer zuerst sechs Kugeln hinausschiebt, gewinnt.",
 });
 I18n.markTextLoaded("de");

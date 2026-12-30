@@ -29,6 +29,14 @@ Object.assign(STRINGS.pl, {
     admiralsgrid_history_milton_p1: "Wersja rozpoznawana dziś przez większość ludzi, sprzedawana pod zastrzeżoną nazwą \"Battleship\", została wydana przez firmę Milton Bradley Company od 1967 roku, zamieniając papierowy pierwowzór w grę z dwiema plastikowymi planszami z kołeczkami do zaznaczania trafień i pudeł.",
     admiralsgrid_history_milton_p2: "Późniejsze edycje dodały odlewane plastikowe statki ustawiane na planszach z kołeczkami, adaptacje filmowe i gry wideo oraz elektroniczne, mówiące wersje - ale sam mechanizm nigdy się nie zmienił: zgadywanie ukrytych pozycji na siatce za pomocą serii strzałów, zgłaszanych jako trafienia lub pudła.",
     admiralsgrid_history_version_title: "Ta wersja",
-    admiralsgrid_history_version_p1: "PaperGames udostępnia klasyczną grę w bitwę morską na siatce pod ogólną nazwą „Bitwa flot” zamiast zastrzeżonej nazwy „Battleship”, tak samo jak ta kolekcja używa własnych opisowych nazw dla kilku innych gier, których najbardziej znane nazwy są znakami towarowymi, na przykład Cztery w rzędzie, Labirynt Murów i Taktyka kart."
+    admiralsgrid_history_version_p1: "PaperGames udostępnia klasyczną grę w bitwę morską na siatce pod ogólną nazwą „Bitwa flot” zamiast zastrzeżonej nazwy „Battleship”, tak samo jak ta kolekcja używa własnych opisowych nazw dla kilku innych gier, których najbardziej znane nazwy są znakami towarowymi, na przykład Cztery w rzędzie, Labirynt Murów i Taktyka kart.",
+  admiralsgrid_sum_goal: "Zatop najpierw wszystkie pięć statków wroga.",
+  admiralsgrid_sum_step1: "Najpierw ustaw swoje pięć statków.",
+  admiralsgrid_sum_step2: "Następnie dotknij pola na planszy wroga.",
+  admiralsgrid_sum_step3: "Po jednym strzale, na zmianę.",
+  admiralsgrid_pic_own: "Statek o długości trzech pól.",
+  admiralsgrid_pic_shots: "Krzyżyk: trafienie. Kropka: pudło.",
+  admiralsgrid_sum_end: "Ten, kto pierwszy zatopi wszystkie pięć statków, wygrywa.",
+  admiralsgrid_pic_sunk: "Wszystkie pola trafione: statek jest zatopiony i otoczony ramką."
 });
 I18n.markTextLoaded("pl");

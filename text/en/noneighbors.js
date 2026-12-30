@@ -25,6 +25,13 @@ Object.assign(STRINGS.en, {
     numberblocks_history_origins_p2: "The puzzle combines two familiar ideas: regions that must each hold a fixed set of digits, as in Sudoku's boxes, and a neighbourhood rule borrowed from the king in chess - a digit may not repeat anywhere a king could step to.",
     numberblocks_history_names_title: "Under Other Names",
     numberblocks_history_names_p1: "The puzzle is also known internationally as Suguru or Tectonic; these names refer to the same region-and-neighbour rule set.",
-    numberblocks_history_names_p2: "Every puzzle here is created fresh on your device: blocks and a valid solution are built together cell by cell, then digits are removed one at a time for as long as a built-in solver still finds exactly one solution."
+    numberblocks_history_names_p2: "Every puzzle here is created fresh on your device: blocks and a valid solution are built together cell by cell, then digits are removed one at a time for as long as a built-in solver still finds exactly one solution.",
+    noneighbors_sum_goal: "Fill every empty field.",
+    noneighbors_sum_step1: "A block of 3 fields gets 1, 2 and 3, a block of 5 gets 1 to 5.",
+    noneighbors_sum_step2: "Equal numbers must not touch, not even at a corner.",
+    noneighbors_sum_step3: "Tap a field, then a number.",
+    noneighbors_pic_start: "Thick lines show the blocks.",
+    noneighbors_sum_end: "Solved when every field is filled and the rules hold.",
+    noneighbors_pic_done: "Filled in correctly.",
 });
 I18n.markTextLoaded("en");

@@ -26,6 +26,13 @@ Object.assign(STRINGS.de, {
     bullsandcows_history_spread_p1: "1970 wurde aus der Idee ein Brettspiel mit farbigen Steckern, das unter dem Namen Mastermind weltweit bekannt wurde. Mastermind ist eine Marke; die Rechte liegen bei Invicta Plastics. PaperGames steht in keiner Verbindung zu Invicta Plastics oder diesem Brettspiel und verwendet deshalb den älteren Namen Bulls and Cows, auf Deutsch Kühe und Bullen.",
     bullsandcows_history_modern_title: "Ein beliebtes Rätsel für Informatiker",
     bullsandcows_history_modern_p1: "Weil es darauf hinausläuft, eine verborgene Antwort nur mithilfe gezählter Treffer zu finden, wurde das Spiel in Informatik und Kombinatorik zu einem Standardbeispiel, um Ratestrategien und Suchverfahren zu untersuchen.",
-    bullsandcows_history_modern_p2: "In einem bekannten Aufsatz von 1976/77 zeigte Donald Knuth, dass die klassische Fassung mit vier Stellen und sechs Symbolen mit der besten Strategie immer in höchstens fünf Versuchen gelöst werden kann – ein Ergebnis, das bis heute zitiert wird, wenn es um Suchverfahren geht."
+    bullsandcows_history_modern_p2: "In einem bekannten Aufsatz von 1976/77 zeigte Donald Knuth, dass die klassische Fassung mit vier Stellen und sechs Symbolen mit der besten Strategie immer in höchstens fünf Versuchen gelöst werden kann – ein Ergebnis, das bis heute zitiert wird, wenn es um Suchverfahren geht.",
+    bullsandcows_sum_goal: "Finde den versteckten Code aus vier Formen.",
+    bullsandcows_sum_step1: "Tippe ein Feld an, um die Form zu wechseln.",
+    bullsandcows_sum_step2: "Schick deinen Rateversuch ab.",
+    bullsandcows_sum_step3: "Schwarzer Stift: richtige Form am richtigen Platz. Weißer Stift: richtige Form, falscher Platz.",
+    bullsandcows_pic_guess: "Eine Form sitzt richtig, eine gehört woanders hin.",
+    bullsandcows_sum_end: "Vier schwarze Stifte gewinnen. Die Versuche sind begrenzt.",
+    bullsandcows_pic_won: "Alle vier richtig.",
 });
 I18n.markTextLoaded("de");

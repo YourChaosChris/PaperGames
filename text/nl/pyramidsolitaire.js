@@ -29,6 +29,13 @@ Object.assign(STRINGS.nl, {
     pyramidsolitaire_history_spread_p1: "Piramide Solitaire circuleerde al jarenlang in gedrukte naslagwerken over kaartspellen en vroege digitale patience-verzamelingen, maar bereikte pas echt een breed publiek op dezelfde manier als Klondike decennia eerder: door meegeleverd te worden met Windows. Microsoft nam het op als een van de spellen in de Microsoft Solitaire Collection, ingebouwd in Windows 8 en later, naast Klondike, Spider en Patience met vier vakken.",
     pyramidsolitaire_history_spread_p2: "Voor heel veel spelers die opgroeiden met Windows Solitaire dat specifiek Klondike betekende, was de Solitaire Collection voor velen de eerste echte kennismaking met de combineer-gebaseerde patience-stijl die Piramide vertegenwoordigt - een heel ander soort puzzel verstopt onder dezelfde vertrouwde naam \"Solitaire\".",
     pyramidsolitaire_history_modern_title: "Deze versie",
-    pyramidsolitaire_history_modern_p1: "PaperGames speelt met het standaardregelwerk: elke partij een echt nieuwe schudding, alle 28 piramidekaarten vanaf het begin open uitgedeeld, een trekstapel/aflegstapel met één kaart per keer en tot 2 herverdelingen, en de gangbare winvoorwaarde \"piramide leegmaken\" - trekstapel en aflegstapel hoeven daarvoor niet ook leeg te zijn, net zoals de meeste moderne uitvoeringen van dit spel het doen."
+    pyramidsolitaire_history_modern_p1: "PaperGames speelt met het standaardregelwerk: elke partij een echt nieuwe schudding, alle 28 piramidekaarten vanaf het begin open uitgedeeld, een trekstapel/aflegstapel met één kaart per keer en tot 2 herverdelingen, en de gangbare winvoorwaarde \"piramide leegmaken\" - trekstapel en aflegstapel hoeven daarvoor niet ook leeg te zijn, net zoals de meeste moderne uitvoeringen van dit spel het doen.",
+  pyramidsolitaire_sum_goal: "Ruim de hele piramide op.",
+  pyramidsolitaire_sum_step1: "Neem twee vrije kaarten die op 13 uitkomen.",
+  pyramidsolitaire_sum_step2: "Een koning is 13 en gaat alleen. Boer 11, dame 12, aas 1.",
+  pyramidsolitaire_sum_step3: "Een kaart is vrij als er geen kaart op ligt. Geblokkeerd? Draai de stapel om.",
+  pyramidsolitaire_pic_start: "Allereerst is alleen de onderste rij vrij.",
+  pyramidsolitaire_pic_pair: "9 en 4 maken 13.",
+  pyramidsolitaire_sum_end: "Gewonnen wanneer de piramide weg is."
 });
 I18n.markTextLoaded("nl");

@@ -24,6 +24,13 @@ Object.assign(STRINGS.zh, {
     pegsolitaire_history_spread_p2: "由于每一步都恰好移除一枚棋钉，从 n 枚棋钉跳到剩下 1 枚，必然正好需要 n-1 次跳跃——这是极少数一局取胜所需步数在开局前就已注定的棋类游戏之一，无论具体走的是哪一种跳跃顺序都不会改变。",
     pegsolitaire_history_modern_title: "一道已被破解、却别有意味的谜题",
     pegsolitaire_history_modern_p1: "孔明棋在 20 世纪六七十年代吸引了严肃的数学关注，包括约翰·康威（John Conway）在内的研究者，运用资源计数（即所谓的“宝塔函数”）与代数论证等工具，精确推算出从标准起始局面出发，最终能留下单枚棋钉的具体位置有哪些——棋盘正中央正是其中之一，但并非唯一的一个。",
-    pegsolitaire_history_modern_p2: "后来的计算机搜索为 33 孔棋盘彻底解答了这个问题：从中央为空开始的一局，可以一路跳到只剩一枚棋钉，获胜走法的确切数量也已被计算出来——这是实体解谜游戏演变为一个被完全解开的组合数学问题的罕见案例。"
+    pegsolitaire_history_modern_p2: "后来的计算机搜索为 33 孔棋盘彻底解答了这个问题：从中央为空开始的一局，可以一路跳到只剩一枚棋钉，获胜走法的确切数量也已被计算出来——这是实体解谜游戏演变为一个被完全解开的组合数学问题的罕见案例。",
+  pegsolitaire_sum_goal: "跳跃直到只剩一个棋子。",
+  pegsolitaire_sum_step1: "点击一个棋子。",
+  pegsolitaire_sum_step2: "跳过相邻的棋子进入其后的空位，永远不斜跳。",
+  pegsolitaire_sum_step3: "被跳过的棋子被移除。",
+  pegsolitaire_pic_jump: "一次跳跃：两个棋子变成一个。",
+  pegsolitaire_sum_end: "当无法跳跃时游戏结束。",
+  pegsolitaire_pic_one: "最佳结果：剩一个棋子。"
 });
 I18n.markTextLoaded("zh");

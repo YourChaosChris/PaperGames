@@ -33,6 +33,13 @@ Object.assign(STRINGS.en, {
     marblepush_history_award_p1: "Because a marble can only be lost by being pushed off the board by a strictly longer line, keeping marbles together in solid groups matters more than anything else. A lone marble can never push, and a group near the edge is always in danger.",
     marblepush_history_award_p2: "That turns every game into a slow struggle for the middle of the board: the side that holds the centre can push outward in every direction, while the other side is pressed towards the edge.",
     marblepush_history_legacy_title: "A Game Without Luck",
-    marblepush_history_legacy_p1: "There are no dice, no hidden information and no special pieces - just two sets of identical marbles and a few simple rules about which lines may push which. That makes it a pure test of planning, in the same spirit as older abstract classics like Go and checkers."
+    marblepush_history_legacy_p1: "There are no dice, no hidden information and no special pieces - just two sets of identical marbles and a few simple rules about which lines may push which. That makes it a pure test of planning, in the same spirit as older abstract classics like Go and checkers.",
+    marblepush_sum_goal: "Push six of the other side's marbles off the board.",
+    marblepush_sum_step1: "Move one marble to a free neighbouring field.",
+    marblepush_sum_step2: "Or move 2 or 3 of your marbles in a row together.",
+    marblepush_sum_step3: "A longer row may push a shorter enemy row, straight ahead.",
+    marblepush_pic_step: "Two marbles move one step.",
+    marblepush_pic_push: "Three push two. One falls over the edge.",
+    marblepush_sum_end: "The first to push six marbles off wins.",
 });
 I18n.markTextLoaded("en");

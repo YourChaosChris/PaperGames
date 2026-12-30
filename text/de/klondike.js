@@ -24,6 +24,13 @@ Object.assign(STRINGS.de, {
     klondike_history_spread_p1: "Klondikes überwältigende Beliebtheit heute verdankt sich weniger seinen Ursprüngen am Kartentisch des 19. Jahrhunderts als einem ganz bestimmten Stück Software: Microsoft lieferte 1990 eine schlicht \"Solitaire\" genannte Version mit Windows 3.0 aus – Berichten zufolge auch, um einer neuen Generation von Windows-Nutzern sanft beizubringen, wie man mit der Maus klickt und Objekte per Ziehen bewegt.",
     klondike_history_spread_p2: "Es funktionierte fast zu gut: Innerhalb weniger Jahre galt Windows Solitaire als eine der meistgenutzten Softwareanwendungen der Welt, installiert auf praktisch jedem mit Windows ausgelieferten PC, ganz gleich, ob dessen Besitzer je vorhatte, ein Spiel zu öffnen. Es prägte, was \"Solitär\" für Millionen Menschen bedeutete, die zuvor nie ein einziges physisches Kartenspiel unter diesem Namen gespielt hatten.",
     klondike_history_modern_title: "Diese Version",
-    klondike_history_modern_p1: "PaperGames spielt das klassische Regelwerk mit Einzelziehen ohne Begrenzung der Neudurchläufe und bevorzugt damit, ganz wie die Vier-Felder-Patience dieser Sammlung, die reibungsärmere Variante der Regeln – eine frische Mischung bei jeder Partie statt eines festen Satzes nummerierter Runden, und keine Obergrenze dafür, wie oft du den Nachziehstapel erneut durchlaufen kannst."
+    klondike_history_modern_p1: "PaperGames spielt das klassische Regelwerk mit Einzelziehen ohne Begrenzung der Neudurchläufe und bevorzugt damit, ganz wie die Vier-Felder-Patience dieser Sammlung, die reibungsärmere Variante der Regeln – eine frische Mischung bei jeder Partie statt eines festen Satzes nummerierter Runden, und keine Obergrenze dafür, wie oft du den Nachziehstapel erneut durchlaufen kannst.",
+    klondike_sum_goal: "Bring alle Karten auf die vier Ablagen, vom Ass bis zum König.",
+    klondike_sum_step1: "In den Spalten legst du absteigend, Rot auf Schwarz, Schwarz auf Rot.",
+    klondike_sum_step2: "In eine leere Spalte darf nur ein König.",
+    klondike_sum_step3: "Geht nichts, deck eine Karte vom Stapel auf.",
+    klondike_pic_move: "Die rote 6 kommt auf die schwarze 7.",
+    klondike_pic_base: "Eine Ablage wächst in einer Farbe: Ass, 2, 3.",
+    klondike_sum_end: "Gewonnen, wenn alle vier Ablagen voll sind.",
 });
 I18n.markTextLoaded("de");

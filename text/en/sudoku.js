@@ -26,6 +26,13 @@ Object.assign(STRINGS.en, {
     sudoku_history_modern_title: "From Newspaper Column to Computer Science",
     sudoku_history_modern_p1: "Sudoku's sudden popularity attracted mathematicians and computer scientists as much as casual solvers: in 2005, the total number of distinct completed 9x9 grids was computed exactly (a little over 6.6 sextillion), and in 2012 an exhaustive computer search established that no valid 9x9 puzzle needs fewer than 17 givens to have a unique solution.",
     sudoku_history_modern_p2: "That second result is exactly the kind of fact PaperGames's generator relies on in reverse: because uniqueness gets harder to preserve as givens are removed, every puzzle here is produced by starting from a full solved grid and removing cells one at a time for as long as a unique solution survives.",
-    puzzle_rules_hint: "The \"Hint\" button helps in three stages. The first press marks where the next step is. The second press gives the reason, that is, the rule that applies there. The third press carries out the step (enters the number or builds the bridge). The hint works on your current position: if a number or bridge is wrong somewhere, it tells you that first. It never guesses - if the only way on is trying things out, it says so honestly. Hints are unlimited. A puzzle solved with hints still counts as a win; the statistics also show how many wins were with hints."
+    puzzle_rules_hint: "The \"Hint\" button helps in three stages. The first press marks where the next step is. The second press gives the reason, that is, the rule that applies there. The third press carries out the step (enters the number or builds the bridge). The hint works on your current position: if a number or bridge is wrong somewhere, it tells you that first. It never guesses - if the only way on is trying things out, it says so honestly. Hints are unlimited. A puzzle solved with hints still counts as a win; the statistics also show how many wins were with hints.",
+    sudoku_sum_goal: "Fill every empty field with a number from 1 to 9.",
+    sudoku_sum_step1: "Tap an empty field.",
+    sudoku_sum_step2: "Choose a number.",
+    sudoku_sum_step3: "No number twice in a row, a column or a 3x3 block.",
+    sudoku_pic_start: "The given numbers stay.",
+    sudoku_sum_end: "Solved when the grid is full and nothing appears twice.",
+    sudoku_pic_done: "The filled grid.",
 });
 I18n.markTextLoaded("en");

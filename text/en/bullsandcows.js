@@ -26,6 +26,13 @@ Object.assign(STRINGS.en, {
     bullsandcows_history_spread_p1: "In 1970 the idea was turned into a board game with colored pegs, which became famous worldwide under the name Mastermind. Mastermind is a trademark; the rights lie with Invicta Plastics. PaperGames is not affiliated with Invicta Plastics or that board game and therefore uses the older name, Bulls and Cows.",
     bullsandcows_history_modern_title: "A Favorite Puzzle for Computer Scientists",
     bullsandcows_history_modern_p1: "Because it boils down to searching for a hidden answer using nothing but match-count feedback, the game became a standard test case in computer science and combinatorics for studying guessing strategies and search algorithms.",
-    bullsandcows_history_modern_p2: "In a well-known paper from 1976/77, Donald Knuth showed that the classic version with four positions and six symbols can always be solved in at most five guesses using an optimal strategy - a result still cited whenever the game comes up in discussions of algorithmic search."
+    bullsandcows_history_modern_p2: "In a well-known paper from 1976/77, Donald Knuth showed that the classic version with four positions and six symbols can always be solved in at most five guesses using an optimal strategy - a result still cited whenever the game comes up in discussions of algorithmic search.",
+    bullsandcows_sum_goal: "Find the hidden code of four shapes.",
+    bullsandcows_sum_step1: "Tap a field to change its shape.",
+    bullsandcows_sum_step2: "Send your guess.",
+    bullsandcows_sum_step3: "Black peg: right shape, right place. White peg: right shape, wrong place.",
+    bullsandcows_pic_guess: "One shape is right in place, one is elsewhere.",
+    bullsandcows_sum_end: "Four black pegs win. The number of guesses is limited.",
+    bullsandcows_pic_won: "All four right.",
 });
 I18n.markTextLoaded("en");

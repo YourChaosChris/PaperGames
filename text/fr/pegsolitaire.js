@@ -24,6 +24,13 @@ Object.assign(STRINGS.fr, {
     pegsolitaire_history_spread_p2: "Comme chaque coup retire exactement une bille, une partie complète de n billes à 1 prend toujours exactement n-1 sauts - l'un des rares jeux de plateau où le nombre de coups d'une partie gagnée est fixé à l'avance, quelle que soit la séquence particulière de sauts qui y mène.",
     pegsolitaire_history_modern_title: "Un casse-tête résolu, avec un rebondissement",
     pegsolitaire_history_modern_p1: "Le Solitaire a attiré une attention mathématique sérieuse dans les années 1960 et 1970, quand des chercheurs dont John Conway l'ont analysé à l'aide d'outils comme les comptages de ressources (les « fonctions pagodes ») et des arguments algébriques pour déterminer exactement quelles positions finales à une seule bille sont atteignables depuis la position de départ standard - le centre en fait partie, mais ce n'est pas la seule.",
-    pegsolitaire_history_modern_p2: "Une recherche informatique ultérieure a réglé complètement la question pour le plateau à 33 trous : une partie commençant avec le centre vide peut être menée jusqu'à une seule bille, et le nombre exact de parties gagnantes a été calculé - un cas rare où un casse-tête physique s'est transformé en un problème combinatoire entièrement résolu."
+    pegsolitaire_history_modern_p2: "Une recherche informatique ultérieure a réglé complètement la question pour le plateau à 33 trous : une partie commençant avec le centre vide peut être menée jusqu'à une seule bille, et le nombre exact de parties gagnantes a été calculé - un cas rare où un casse-tête physique s'est transformé en un problème combinatoire entièrement résolu.",
+  pegsolitaire_sum_goal: "Saute jusqu'à ce qu'il ne reste qu'un seul pion.",
+  pegsolitaire_sum_step1: "Touche un pion.",
+  pegsolitaire_sum_step2: "Saute par-dessus un voisin vers le trou vide derrière, jamais en diagonale.",
+  pegsolitaire_sum_step3: "Le pion sauté est retiré.",
+  pegsolitaire_pic_jump: "Un saut : deux pions deviennent un.",
+  pegsolitaire_sum_end: "La partie finit quand aucun saut n'est possible.",
+  pegsolitaire_pic_one: "Meilleur résultat : un seul pion restant."
 });
 I18n.markTextLoaded("fr");

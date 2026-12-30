@@ -26,6 +26,13 @@ Object.assign(STRINGS.es, {
     sudoku_history_modern_title: "De la columna de periódico a la informática",
     sudoku_history_modern_p1: "La repentina popularidad del Sudoku atrajo tanto a matemáticos e informáticos como a resolutores casuales: en 2005 se calculó exactamente el número total de cuadrículas de 9x9 completadas distintas (algo más de 6,6 trillones), y en 2012 una búsqueda informática exhaustiva estableció que ningún puzle válido de 9x9 necesita menos de 17 pistas iniciales para tener una solución única.",
     sudoku_history_modern_p2: "Ese segundo resultado es exactamente el tipo de hecho en el que se apoya, a la inversa, el generador de PaperGames: como la unicidad se vuelve más difícil de preservar a medida que se retiran pistas, cada puzle aquí se produce partiendo de una cuadrícula completa resuelta y retirando celdas una a una mientras sobreviva una solución única.",
-    puzzle_rules_hint: "El botón «Pista» ayuda en tres pasos. La primera pulsación marca dónde está el siguiente paso. La segunda da el motivo, es decir, la regla que se aplica allí. La tercera realiza el paso (anota el número o construye el puente). La pista parte de tu situación actual: si en algún sitio hay un número o un puente equivocado, te lo dice primero. Nunca adivina: si solo se puede seguir probando, lo dice con sinceridad. Las pistas son ilimitadas. Un pasatiempo resuelto con pistas cuenta igualmente como victoria; las estadísticas muestran además cuántas victorias fueron con pistas."
+    puzzle_rules_hint: "El botón «Pista» ayuda en tres pasos. La primera pulsación marca dónde está el siguiente paso. La segunda da el motivo, es decir, la regla que se aplica allí. La tercera realiza el paso (anota el número o construye el puente). La pista parte de tu situación actual: si en algún sitio hay un número o un puente equivocado, te lo dice primero. Nunca adivina: si solo se puede seguir probando, lo dice con sinceridad. Las pistas son ilimitadas. Un pasatiempo resuelto con pistas cuenta igualmente como victoria; las estadísticas muestran además cuántas victorias fueron con pistas.",
+  sudoku_sum_goal: "Rellena cada casilla vacía con un número del 1 al 9.",
+  sudoku_sum_step1: "Toca una casilla vacía.",
+  sudoku_sum_step2: "Elige un número.",
+  sudoku_sum_step3: "Ningún número se repite en una fila, columna o bloque 3x3.",
+  sudoku_pic_start: "Los números dados permanecen.",
+  sudoku_sum_end: "Resuelto cuando la cuadrícula esté llena y nada se repita.",
+  sudoku_pic_done: "La cuadrícula llena."
 });
 I18n.markTextLoaded("es");

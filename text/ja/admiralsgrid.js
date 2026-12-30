@@ -29,6 +29,14 @@ Object.assign(STRINGS.ja, {
     admiralsgrid_history_milton_p1: "今日多くの人が思い浮かべるバージョンは、商標名\"Battleship\"として売られ、1967年からミルトン・ブラッドリー社によって発売されました。紙と鉛筆のオリジナルを、命中とはずれをピンで記録する2枚のプラスチック製ボードのゲームへと変えたのです。",
     admiralsgrid_history_milton_p2: "その後の版では、ピンボードに立てる成形プラスチック製の艦や、映画・ビデオゲームへの翻案、しゃべる電子版まで加わりましたが、根底にある仕組みは変わりませんでした: 一連の攻撃を通じて、マス目上に隠された位置を推理し、その結果を命中かはずれかで知らされるというものです。",
     admiralsgrid_history_version_title: "このバージョンについて",
-    admiralsgrid_history_version_p1: "PaperGamesは、マス目で相手の艦隊を当てる古典的な海戦ゲームを、商標である「Battleship」ではなく「艦隊戦」という一般的な名前で提供しています。最もよく知られた名前が商標になっているほかのいくつかのゲームにも、四目並べ、壁の迷路、カード戦術のように、このコレクションでは独自の説明的な名前を使っています。"
+    admiralsgrid_history_version_p1: "PaperGamesは、マス目で相手の艦隊を当てる古典的な海戦ゲームを、商標である「Battleship」ではなく「艦隊戦」という一般的な名前で提供しています。最もよく知られた名前が商標になっているほかのいくつかのゲームにも、四目並べ、壁の迷路、カード戦術のように、このコレクションでは独自の説明的な名前を使っています。",
+  admiralsgrid_sum_goal: "最初に敵の船5隻すべてを沈めます。",
+  admiralsgrid_sum_step1: "最初に自分の船5隻を配置します。",
+  admiralsgrid_sum_step2: "次に、敵のグリッド上のマスをタップします。",
+  admiralsgrid_sum_step3: "交互に1発ずつ撃ちます。",
+  admiralsgrid_pic_own: "3マスの船。",
+  admiralsgrid_pic_shots: "バツ：命中。点：外れ。",
+  admiralsgrid_sum_end: "最初に5隻すべてを沈めた方の勝ちです。",
+  admiralsgrid_pic_sunk: "すべてのマスが命中しました：船が沈没し、枠で囲まれます。"
 });
 I18n.markTextLoaded("ja");

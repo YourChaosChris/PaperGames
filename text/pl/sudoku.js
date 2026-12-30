@@ -26,6 +26,13 @@ Object.assign(STRINGS.pl, {
     sudoku_history_modern_title: "Od rubryki w gazecie do informatyki",
     sudoku_history_modern_p1: "Nagła popularność Sudoku przyciągnęła matematyków i informatyków niemal tak samo jak zwykłych fanów łamigłówek: w 2005 roku dokładnie obliczono całkowitą liczbę różnych ukończonych siatek 9x9 (nieco ponad 6,6 tryliarda), a w 2012 roku wyczerpujące przeszukiwanie komputerowe ustaliło, że żadna prawidłowa łamigłówka 9x9 nie potrzebuje mniej niż 17 podpowiedzi startowych, by mieć jedno rozwiązanie.",
     sudoku_history_modern_p2: "Ten drugi wynik to dokładnie ten rodzaj faktu, na którym generator PaperGames opiera się w odwrotnym kierunku: ponieważ jednoznaczność coraz trudniej zachować w miarę usuwania podpowiedzi, każda łamigłówka tutaj powstaje przez rozpoczęcie od pełnej, rozwiązanej siatki i usuwanie pól jedno po drugim, dopóki jednoznaczne rozwiązanie przetrwa.",
-    puzzle_rules_hint: "Przycisk „Podpowiedź” pomaga w trzech etapach. Pierwsze naciśnięcie zaznacza, gdzie jest następny krok. Drugie podaje powód, czyli zasadę, która tam działa. Trzecie wykonuje krok (wpisuje liczbę albo buduje most). Podpowiedź wychodzi od twojego obecnego stanu: jeśli gdzieś stoi błędna liczba albo błędny most, najpierw ci to powie. Nigdy nie zgaduje – jeśli dalej da się iść tylko przez próbowanie, mówi to uczciwie. Podpowiedzi są bez limitu. Łamigłówka rozwiązana z podpowiedziami liczy się normalnie jako wygrana; statystyki pokazują dodatkowo, ile wygranych było z podpowiedziami."
+    puzzle_rules_hint: "Przycisk „Podpowiedź” pomaga w trzech etapach. Pierwsze naciśnięcie zaznacza, gdzie jest następny krok. Drugie podaje powód, czyli zasadę, która tam działa. Trzecie wykonuje krok (wpisuje liczbę albo buduje most). Podpowiedź wychodzi od twojego obecnego stanu: jeśli gdzieś stoi błędna liczba albo błędny most, najpierw ci to powie. Nigdy nie zgaduje – jeśli dalej da się iść tylko przez próbowanie, mówi to uczciwie. Podpowiedzi są bez limitu. Łamigłówka rozwiązana z podpowiedziami liczy się normalnie jako wygrana; statystyki pokazują dodatkowo, ile wygranych było z podpowiedziami.",
+  sudoku_sum_goal: "Wypełnij każde puste pole liczbą od 1 do 9.",
+  sudoku_sum_step1: "Dotknij pustego pola.",
+  sudoku_sum_step2: "Wybierz liczbę.",
+  sudoku_sum_step3: "Żadna liczba nie może się powtórzyć w wierszu, kolumnie ani bloku 3x3.",
+  sudoku_pic_start: "Podane liczby pozostają na swoich miejscach.",
+  sudoku_sum_end: "Rozwiązane, gdy plansza jest pełna i nic się nie powtarza.",
+  sudoku_pic_done: "Wypełniona plansza."
 });
 I18n.markTextLoaded("pl");

@@ -29,6 +29,13 @@ Object.assign(STRINGS.pl, {
     pyramidsolitaire_history_spread_p1: "Piramida krążyła już od lat w drukowanych poradnikach o grach karcianych i wczesnych cyfrowych zbiorach pasjansów, ale naprawdę masowego odbiorcę zdobyła w taki sam sposób jak dekady wcześniej Klondike: dzięki dołączeniu do Windows. Microsoft umieścił ją wśród gier w Microsoft Solitaire Collection, wbudowanej w Windows 8 i nowsze wersje, obok Klondike, Pająka i Pasjansa czterech pól.",
     pyramidsolitaire_history_spread_p2: "Dla ogromnej liczby graczy, dla których pasjans w Windows oznaczał konkretnie Klondike, Solitaire Collection była dla wielu pierwszym prawdziwym zetknięciem ze stylem pasjansa opartym na parowaniu, który reprezentuje Piramida - zupełnie innym rodzajem układanki ukrytym pod tą samą znajomą nazwą \"pasjans\".",
     pyramidsolitaire_history_modern_title: "Ta wersja",
-    pyramidsolitaire_history_modern_p1: "PaperGames prowadzi rozgrywkę według standardowych zasad: prawdziwie nowe tasowanie w każdej grze, wszystkie 28 kart piramidy rozdanych odkrytych od początku, stos dobierania/stos odrzuconych kart dobierany po jednej karcie z maksymalnie 2 rozdaniami oraz powszechny warunek zwycięstwa \"rozbierz piramidę\" - stos dobierania i stos odrzuconych kart nie muszą przy tym zostać opróżnione, tak jak robi to większość nowoczesnych implementacji tej gry."
+    pyramidsolitaire_history_modern_p1: "PaperGames prowadzi rozgrywkę według standardowych zasad: prawdziwie nowe tasowanie w każdej grze, wszystkie 28 kart piramidy rozdanych odkrytych od początku, stos dobierania/stos odrzuconych kart dobierany po jednej karcie z maksymalnie 2 rozdaniami oraz powszechny warunek zwycięstwa \"rozbierz piramidę\" - stos dobierania i stos odrzuconych kart nie muszą przy tym zostać opróżnione, tak jak robi to większość nowoczesnych implementacji tej gry.",
+  pyramidsolitaire_sum_goal: "Oczyść całą piramidę.",
+  pyramidsolitaire_sum_step1: "Weź dwie wolne karty, które sumują się do 13.",
+  pyramidsolitaire_sum_step2: "Król ma wartość 13 i chodzi sam. Walet 11, dama 12, as 1.",
+  pyramidsolitaire_sum_step3: "Karta jest wolna, gdy żadna karta na niej nie leży. Utknąłeś? Odwróć stos.",
+  pyramidsolitaire_pic_start: "Na początku wolny jest tylko dolny rząd.",
+  pyramidsolitaire_pic_pair: "9 i 4 dają 13.",
+  pyramidsolitaire_sum_end: "Wygrana, gdy piramida znika."
 });
 I18n.markTextLoaded("pl");

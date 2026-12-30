@@ -26,6 +26,13 @@ Object.assign(STRINGS.fr, {
     bullsandcows_history_spread_p1: "En 1970, l'idée devint un jeu de plateau à fiches colorées, connu dans le monde entier sous le nom de Mastermind. Mastermind est une marque ; les droits appartiennent à Invicta Plastics. PaperGames n'a aucun lien avec Invicta Plastics ni avec ce jeu de plateau et utilise donc le nom plus ancien de Bulls and Cows, Taureaux et vaches.",
     bullsandcows_history_modern_title: "Un casse-tête prisé des informaticiens",
     bullsandcows_history_modern_p1: "Comme il revient à chercher une réponse cachée à l'aide du seul nombre de correspondances, le jeu est devenu un cas d'école en informatique et en combinatoire pour étudier les stratégies de devinette et les algorithmes de recherche.",
-    bullsandcows_history_modern_p2: "Dans un article célèbre de 1976/77, Donald Knuth a montré que la version classique à quatre positions et six symboles peut toujours être résolue en cinq essais au plus avec une stratégie optimale - un résultat encore cité dès qu'il est question de recherche algorithmique."
+    bullsandcows_history_modern_p2: "Dans un article célèbre de 1976/77, Donald Knuth a montré que la version classique à quatre positions et six symboles peut toujours être résolue en cinq essais au plus avec une stratégie optimale - un résultat encore cité dès qu'il est question de recherche algorithmique.",
+  bullsandcows_sum_goal: "Trouve le code caché de quatre formes.",
+  bullsandcows_sum_step1: "Touche une case pour changer sa forme.",
+  bullsandcows_sum_step2: "Envoie ton essai.",
+  bullsandcows_sum_step3: "Pion noir : bonne forme, bonne place. Pion blanc : bonne forme, mauvaise place.",
+  bullsandcows_pic_guess: "Une forme est bien placée, une autre est ailleurs.",
+  bullsandcows_sum_end: "Quatre pions noirs gagnent. Le nombre d'essais est limité.",
+  bullsandcows_pic_won: "Les quatre sont bien placées."
 });
 I18n.markTextLoaded("fr");

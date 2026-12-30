@@ -598,5 +598,81 @@ for (const [core, d, name] of [["calcudoku", P.CALCUDOKU, "calcudoku"], ["killer
   }
 }
 
+// ---- group 6: medium games, checked against their cores ----
+{
+  const load = (g) => { require("../rule-pics/" + g + ".js"); return P[g.toUpperCase()]; };
+  global.RulePictures = P;
+  const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+  const R = { A: 1, J: 11, Q: 12, K: 13 };
+  const card = (n) => ({ rank: R[n.slice(0, -1)] || Number(n.slice(0, -1)), suit: n.slice(-1), faceUp: true });
+
+  const Su = require("../sudoku-core.js"), su = load("sudoku");
+  {
+    const v = su.solved();
+    const g = Array.from({ length: 9 }, (_, r) => v.slice(r * 9, r * 9 + 9));
+    ok(Su.findConflicts(g).size === 0 && su.holes.length > 0, "sudoku: the grid is valid");
+  }
+
+  const Pg = require("../pegsolitaire-core.js"), pg = load("pegsolitaire");
+  {
+    const b = Pg.createInitialBoard();
+    b[3][1] = true; b[3][2] = true; b[3][3] = false;
+    ok(Pg.isLegalMove(b, 3, 1, 3, 3) && pg.jump.after === "..p", "pegsolitaire: the jump");
+  }
+
+  const Bc = require("../bullsandcows-core.js"), bc = load("bullsandcows");
+  ok(same(Bc.computeFeedback(bc.secret, bc.guess), bc.pegs), "bullsandcows: the pegs");
+
+  const Kl = require("../klondike-core.js"), kl = load("klondike");
+  {
+    const s = { "♠": Kl.SUITS.find((x) => /spade|^s$/i.test(x)) || Kl.SUITS[0] };
+    const red = (n) => Object.assign(card(n), { suit: Kl.createDeck().find((c) => Kl.isRed(c)).suit });
+    const black = (n) => Object.assign(card(n), { suit: Kl.createDeck().find((c) => !Kl.isRed(c)).suit });
+    ok(s && Kl.canPlaceOnColumn(red(kl.card), [black(kl.column[0])]), "klondike: red on black");
+    ok(Kl.canPlaceOnFoundation(black(kl.next), { [black(kl.next).suit]: kl.base.length }), "klondike: the foundation");
+  }
+
+  const Sp = require("../spidersolitaire-core.js"), sp = load("spidersolitaire");
+  {
+    ok(Sp.canPlaceOnColumn(card(sp.run[0]), sp.onto.map(card)), "spider: run onto the ten");
+    ok(Sp.movableSequenceLength(sp.run.map(card)) === sp.run.length, "spider: the run moves together");
+    ok(sp.full.length === Sp.SEQUENCE_LENGTH && !!Sp.completedSequenceSuit(sp.full.map(card)), "spider: a full run");
+  }
+
+  const Mb = require("../marblepush-core.js"), mb = load("marblepush");
+  {
+    // Row 4 is the long middle row; the line's right end is the board edge.
+    const row = Mb.BY_ROW_COL[4], n = row.length;
+    const put = (t) => { const b = new Array(Mb.TOTAL_CELLS).fill(null); t.split("").forEach((ch, i) => { if (ch !== ".") b[row[n - t.length + i]] = ch; }); return b; };
+    for (const k of ["step", "push"]) {
+      const from = put(mb[k].before), want = JSON.stringify(put(mb[k].after));
+      ok(Mb.getLegalMoves(from, "b").some((m) => JSON.stringify(Mb.applyMove(from, "b", m).board || Mb.applyMove(from, "b", m)) === want), "marblepush: " + k);
+    }
+  }
+
+  const Py = require("../pyramidsolitaire-core.js"), py = load("pyramidsolitaire");
+  ok(card(py.pair[0]).rank + card(py.pair[1]).rank === Py.TARGET_SUM && same(py.rows[2].slice(0, 2), py.pair), "pyramid: the pair");
+
+  const Ad = require("../admiralsgrid-core.js"), ad = load("admiralsgrid");
+  {
+    const fleet = Ad.addShip(Ad.createEmptyFleet(), "cruiser", 3, ad.ship);
+    ok(Ad.fireShot(fleet, Ad.createShots(), ad.hit[0], ad.hit[1]).hit, "admiralsgrid: hit");
+    ok(!Ad.fireShot(fleet, Ad.createShots(), ad.miss[0], ad.miss[1]).hit, "admiralsgrid: miss");
+  }
+
+  const Do = require("../domino-core.js"), dm = load("domino");
+  {
+    const st = Do.createInitialState(2, () => 0.3);
+    st.chain = [];
+    ok(dm.chain[dm.chain.length - 1][1] === dm.tile[0], "domino: the halves match");
+  }
+
+  const Nn = require("../noneighbors-core.js"), nn = load("noneighbors");
+  {
+    ok(Nn.findConflicts(nn.rows, nn.cols, nn.blocks, nn.solved).size === 0 && nn.solved.every((v) => v > 0), "noneighbors: solved");
+    ok(nn.givens.every((v, i) => !v || v === nn.solved[i]), "noneighbors: givens fit");
+  }
+}
+
 console.log("rule-pictures: " + fails + " failures");
 process.exit(fails ? 1 : 0);

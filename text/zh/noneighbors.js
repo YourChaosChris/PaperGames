@@ -25,6 +25,13 @@ Object.assign(STRINGS.zh, {
     numberblocks_history_origins_p2: "这个谜题结合了两个熟悉的想法：每个区域必须包含一组固定的数字，就像数独的宫；以及借鉴国际象棋中国王走法的邻接规则——国王能走到的地方，都不能出现相同的数字。",
     numberblocks_history_names_title: "其他名称",
     numberblocks_history_names_p1: "这类谜题也以Suguru或Tectonic之名广为人知，规则同样围绕区域与相邻关系。",
-    numberblocks_history_names_p2: "这里的每道题都在你的设备上新生成：方块和一个有效解被一格一格地同时构建，然后逐个去掉数字，只要内置的求解器仍然只找到唯一解。"
+    numberblocks_history_names_p2: "这里的每道题都在你的设备上新生成：方块和一个有效解被一格一格地同时构建，然后逐个去掉数字，只要内置的求解器仍然只找到唯一解。",
+  noneighbors_sum_goal: "填满每个空格。",
+  noneighbors_sum_step1: "3 格块得 1、2 和 3，5 格块得 1 到 5。",
+  noneighbors_sum_step2: "相同数字不能接触，即使是在角上。",
+  noneighbors_sum_step3: "点击一个空格，然后一个数字。",
+  noneighbors_pic_start: "粗线表示块。",
+  noneighbors_sum_end: "当每个空格填满且规则成立时解决。",
+  noneighbors_pic_done: "正确填满。"
 });
 I18n.markTextLoaded("zh");

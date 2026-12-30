@@ -29,6 +29,14 @@ Object.assign(STRINGS.it, {
     admiralsgrid_history_milton_p1: "La versione che la maggior parte delle persone riconosce oggi, venduta con il nome depositato \"Battleship\", fu pubblicata dalla Milton Bradley Company a partire dal 1967, trasformando l'originale con carta e matita in un gioco a due plance di plastica con piolini per segnare colpi e mancati.",
     admiralsgrid_history_milton_p2: "Le edizioni successive aggiunsero navi di plastica stampata da posizionare sulle plance a piolini, adattamenti cinematografici e videoludici, e versioni elettroniche parlanti - ma il meccanismo di base non è mai cambiato: indovinare posizioni nascoste su una griglia tramite una serie di colpi, comunicati come a segno o a vuoto.",
     admiralsgrid_history_version_title: "Questa versione",
-    admiralsgrid_history_version_p1: "PaperGames propone il classico gioco di battaglia navale su griglia con il nome generico di «Battaglia di flotte» invece del nome registrato «Battleship», nello stesso modo in cui questa raccolta usa nomi descrittivi propri per alcuni altri giochi i cui nomi più noti sono marchi, come Quattro in fila, Labirinto di Muri e Tattica di carte."
+    admiralsgrid_history_version_p1: "PaperGames propone il classico gioco di battaglia navale su griglia con il nome generico di «Battaglia di flotte» invece del nome registrato «Battleship», nello stesso modo in cui questa raccolta usa nomi descrittivi propri per alcuni altri giochi i cui nomi più noti sono marchi, come Quattro in fila, Labirinto di Muri e Tattica di carte.",
+  admiralsgrid_sum_goal: "Affonda per primo tutte e cinque le navi nemiche.",
+  admiralsgrid_sum_step1: "Prima piazza le tue cinque navi.",
+  admiralsgrid_sum_step2: "Poi tocca un campo sulla griglia nemica.",
+  admiralsgrid_sum_step3: "Un colpo a turno.",
+  admiralsgrid_pic_own: "Una nave di tre caselle.",
+  admiralsgrid_pic_shots: "Croce: colpito. Punto: mancato.",
+  admiralsgrid_sum_end: "Chi per primo affonda tutte e cinque le navi vince.",
+  admiralsgrid_pic_sunk: "Tutti i campi colpiti: la nave è affondata e incorniciata."
 });
 I18n.markTextLoaded("it");

@@ -24,6 +24,13 @@ Object.assign(STRINGS.nl, {
     pegsolitaire_history_spread_p2: "Omdat elke zet precies één pin verwijdert, kost een volledige partij van n pinnen naar 1 altijd precies n-1 sprongen - een van de weinige bordspellen waarbij het aantal zetten van een gewonnen partij van tevoren vaststaat, ongeacht welke specifieke reeks sprongen daar uiteindelijk toe leidt.",
     pegsolitaire_history_modern_title: "Een Opgeloste Puzzel, met een Wending",
     pegsolitaire_history_modern_p1: "Solitaire trok in de jaren 60 en 70 serieuze wiskundige aandacht, toen onderzoekers waaronder John Conway het analyseerden met hulpmiddelen als hulpbrontellingen (zogeheten pagodefuncties) en algebraïsche argumenten, om precies uit te zoeken welke uiteindelijke één-pin-posities bereikbaar zijn vanaf de standaard startopstelling - het midden is er één van, maar niet de enige.",
-    pegsolitaire_history_modern_p2: "Latere computerzoektochten losten de vraag voor het 33-gaatjes-bord volledig op: een partij die begint met een leeg midden kan worden afgemaakt tot één pin, en het exacte aantal winnende partijen is berekend - een zeldzaam geval waarin een fysieke puzzel uitgroeide tot een volledig opgelost combinatorisch probleem."
+    pegsolitaire_history_modern_p2: "Latere computerzoektochten losten de vraag voor het 33-gaatjes-bord volledig op: een partij die begint met een leeg midden kan worden afgemaakt tot één pin, en het exacte aantal winnende partijen is berekend - een zeldzaam geval waarin een fysieke puzzel uitgroeide tot een volledig opgelost combinatorisch probleem.",
+  pegsolitaire_sum_goal: "Spring totdat er maar één pin over is.",
+  pegsolitaire_sum_step1: "Tik op een pin.",
+  pegsolitaire_sum_step2: "Spring over een buurman naar het lege gat erachter, nooit schuin.",
+  pegsolitaire_sum_step3: "De overgesprongen pin gaat weg.",
+  pegsolitaire_pic_jump: "Eén sprong: twee pinnen worden er één.",
+  pegsolitaire_sum_end: "Het spel eindigt wanneer geen sprong mogelijk is.",
+  pegsolitaire_pic_one: "Beste resultaat: één pin over."
 });
 I18n.markTextLoaded("nl");

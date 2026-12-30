@@ -28,6 +28,13 @@ Object.assign(STRINGS.pl, {
     spidersolitaire_history_spread_p1: "Najsłynniejszy moment masowej popularyzacji Pasjansa Pająk nastąpił w 1998 roku, gdy Microsoft dołączył go jako wbudowaną grę w Windows - pojawił się najpierw w pakiecie Windows 98 Plus! oraz w erze Windows Me, a następnie stał się standardowym elementem od Windows XP.",
     spidersolitaire_history_spread_p2: "Ta jedna decyzja wprowadziła Pająka do ogromnej, globalnej publiczności, tak samo jak Windows wcześniej zrobił to dla Klondike'a (nazywanego po prostu „Pasjansem”), a później dla Pasjansa czterech pól - zamieniając grę karcianą, która przez dekady spokojnie żyła przy prawdziwych stołach kartowych, w jeden z najczęściej używanych programów na świecie, bez konieczności posiadania przez graczy prawdziwej talii kart.",
     spidersolitaire_history_modern_title: "Ta wersja",
-    spidersolitaire_history_modern_p1: "PaperGames rozgrywa standardowe zasady, dając od razu do wyboru wszystkie trzy tradycyjne poziomy trudności liczby kolorów - 1 kolor, 2 kolory lub pełną grę na 4 kolory - w tym samym mniej uciążliwym podejściu z prawdziwie nowym tasowaniem przy każdej grze, jakiego używają już Klondike i Pasjans czterech pól w tej kolekcji, dostosowanym do własnego, dziesięciokolumnowego układu Pająka bez fundamentów."
+    spidersolitaire_history_modern_p1: "PaperGames rozgrywa standardowe zasady, dając od razu do wyboru wszystkie trzy tradycyjne poziomy trudności liczby kolorów - 1 kolor, 2 kolory lub pełną grę na 4 kolory - w tym samym mniej uciążliwym podejściu z prawdziwie nowym tasowaniem przy każdej grze, jakiego używają już Klondike i Pasjans czterech pól w tej kolekcji, dostosowanym do własnego, dziesięciokolumnowego układu Pająka bez fundamentów.",
+  spidersolitaire_sum_goal: "Ułóż osiem ciągów od króla do asa.",
+  spidersolitaire_sum_step1: "Połóż kartę na innej o jeden wyższej.",
+  spidersolitaire_sum_step2: "Kilka kart porusza się razem tylko wtedy, gdy są w tym samym kolorze.",
+  spidersolitaire_sum_step3: "Dotknij stosu: każda kolumna otrzymuje nową kartę.",
+  spidersolitaire_pic_move: "9, 8, 7 w jednym kolorze przesuwają się razem na 10.",
+  spidersolitaire_sum_end: "Pełny ciąg w jednym kolorze schodzi ze stołu. Osiem ciągów wygrywa.",
+  spidersolitaire_pic_full: "Pełny ciąg od króla do asa."
 });
 I18n.markTextLoaded("pl");

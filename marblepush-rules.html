@@ -79,6 +79,28 @@
       <p class="game-lead" data-i18n="home_marblepush_desc">Push 6 of your opponent's marbles off the hexagonal board to win. Local 2-player or vs. the built-in engine, with full rules for pushing and for sideways line moves.</p>
       <p data-i18n="marblepush_rules_intro">A quick reference for how PaperGames plays Marble Brink - useful if you're rusty, or learning.</p>
 
+      <section class="rule-summary">
+        <h3 data-i18n="rule_sum_goal_title">The goal</h3>
+        <p data-i18n="marblepush_sum_goal">Push six of the other side's marbles off the board.</p>
+        <h3 data-i18n="rule_sum_turn_title">A turn, step by step</h3>
+        <ol>
+          <li data-i18n="marblepush_sum_step1">Move one marble to a free neighbouring field.</li>
+          <li data-i18n="marblepush_sum_step2">Or move 2 or 3 of your marbles in a row together.</li>
+          <li data-i18n="marblepush_sum_step3">Along the row you push fewer enemy marbles.</li>
+        </ol>
+        <figure class="rule-figure">
+          <div data-rule-pic="marblepush-step"></div>
+          <figcaption data-i18n="marblepush_pic_step">Two marbles move one step.</figcaption>
+        </figure>
+        <figure class="rule-figure">
+          <div data-rule-pic="marblepush-push"></div>
+          <figcaption data-i18n="marblepush_pic_push">Three push two. One falls over the edge.</figcaption>
+        </figure>
+        <h3 data-i18n="rule_sum_end_title">How it ends</h3>
+        <p data-i18n="marblepush_sum_end">The first to push six marbles off wins.</p>
+      </section>
+
+      <h2 data-i18n="rule_sum_details_title">All the details</h2>
       <h2 data-i18n="marblepush_rules_basics_title">The basic idea</h2>
       <dl class="rule-list">
         <dt><span class="marblepush-icon-disc marblepush-icon-disc-black" aria-hidden="true"></span> <span data-i18n="marblepush_term_board">The board</span></dt>
@@ -153,5 +175,7 @@
 <script src="game-switcher.js"></script>
 <script src="sw-register.js"></script>
 <script src="update-banner.js"></script>
+<script src="rule-pictures.js"></script>
+<script src="rule-pics/marblepush.js"></script>
 </body>
 </html>

@@ -24,6 +24,13 @@ Object.assign(STRINGS.it, {
     klondike_history_spread_p1: "La schiacciante popolarità odierna del Klondike deve meno alle sue origini ottocentesche al tavolo da gioco che a un software ben preciso: Microsoft incluse una versione, chiamata semplicemente \"Solitario\", con Windows 3.0 nel 1990 - a quanto si dice, in parte per insegnare dolcemente a una nuova generazione di utenti Windows a fare clic e a trascinare con il mouse.",
     klondike_history_spread_p2: "Ha funzionato quasi troppo bene: nel giro di pochi anni il Solitario di Windows si guadagnò la fama di uno dei programmi più usati al mondo, installato praticamente su ogni PC venduto con Windows, che il proprietario avesse mai intenzione di aprire un gioco o no. Ha ridefinito cosa significasse \"solitario\" per milioni di persone che non avevano mai giocato una sola partita fisica di carte con quel nome.",
     klondike_history_modern_title: "Questa versione",
-    klondike_history_modern_p1: "PaperGames gioca con il regolamento classico a pesca singola e senza limiti di rimescolamento, privilegiando la versione meno macchinosa delle regole proprio come il Solitario a quattro celle di questa raccolta - un mazzo davvero nuovo a ogni partita invece di un insieme fisso di mani numerate, e nessun limite a quante volte puoi ripercorrere il tallone."
+    klondike_history_modern_p1: "PaperGames gioca con il regolamento classico a pesca singola e senza limiti di rimescolamento, privilegiando la versione meno macchinosa delle regole proprio come il Solitario a quattro celle di questa raccolta - un mazzo davvero nuovo a ogni partita invece di un insieme fisso di mani numerate, e nessun limite a quante volte puoi ripercorrere il tallone.",
+  klondike_sum_goal: "Porta tutte le carte sulle quattro basi, dall'asso al re.",
+  klondike_sum_step1: "Nelle colonne, piazza le carte in giù, rosso su nero, nero su rosso.",
+  klondike_sum_step2: "Solo un re può riempire una colonna vuota.",
+  klondike_sum_step3: "Bloccato? Gira una carta dal mazzo.",
+  klondike_pic_move: "Il 6 rosso va sul 7 nero.",
+  klondike_pic_base: "Una base cresce in un seme: asso, 2, 3.",
+  klondike_sum_end: "Vinto quando tutte e quattro le basi sono complete."
 });
 I18n.markTextLoaded("it");

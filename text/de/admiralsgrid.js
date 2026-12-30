@@ -29,6 +29,14 @@ Object.assign(STRINGS.de, {
     admiralsgrid_history_milton_p1: "Die heute meistbekannte Version, verkauft unter dem markenrechtlich geschützten Namen \"Battleship\", veröffentlichte die Milton Bradley Company ab 1967 und machte aus dem Papier-und-Bleistift-Original ein Spiel mit zwei Plastik-Steckbrettern und Stiften zum Markieren von Treffern und Fehlschüssen.",
     admiralsgrid_history_milton_p2: "Spätere Ausgaben ergänzten geformte Plastikschiffe für die Steckbretter, Film- und Videospielumsetzungen sowie elektronische, sprechende Versionen - doch der zugrunde liegende Mechanismus änderte sich nie: verborgene Gitterpositionen durch eine Folge von Schüssen erraten, die als Treffer oder Fehlschuss zurückgemeldet werden.",
     admiralsgrid_history_version_title: "Diese Version",
-    admiralsgrid_history_version_p1: "PaperGames setzt das klassische Seeschlacht-Ratespiel auf einem Gitter unter dem allgemeinen Namen „Flottenschlacht“ um statt unter dem markenrechtlich geschützten Namen „Battleship“ – so wie diese Sammlung auch für einige andere Spiele, deren bekannteste Namen Marken sind, eigene beschreibende Namen verwendet, etwa Vier in einer Reihe, Mauerlabyrinth und Kartentaktik."
+    admiralsgrid_history_version_p1: "PaperGames setzt das klassische Seeschlacht-Ratespiel auf einem Gitter unter dem allgemeinen Namen „Flottenschlacht“ um statt unter dem markenrechtlich geschützten Namen „Battleship“ – so wie diese Sammlung auch für einige andere Spiele, deren bekannteste Namen Marken sind, eigene beschreibende Namen verwendet, etwa Vier in einer Reihe, Mauerlabyrinth und Kartentaktik.",
+    admiralsgrid_sum_goal: "Versenke zuerst alle fünf gegnerischen Schiffe.",
+    admiralsgrid_sum_step1: "Zuerst stellst du deine fünf Schiffe auf.",
+    admiralsgrid_sum_step2: "Dann tippe ein Feld im gegnerischen Gitter an.",
+    admiralsgrid_sum_step3: "Jede Seite schießt abwechselnd einmal.",
+    admiralsgrid_pic_own: "Ein Schiff aus drei Feldern.",
+    admiralsgrid_pic_shots: "Kreuz: Treffer. Punkt: daneben.",
+    admiralsgrid_sum_end: "Wer zuerst alle fünf Schiffe versenkt, gewinnt.",
+    admiralsgrid_pic_sunk: "Alle Felder getroffen: Das Schiff ist versenkt und umrahmt.",
 });
 I18n.markTextLoaded("de");

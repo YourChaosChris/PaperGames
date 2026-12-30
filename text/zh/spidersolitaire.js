@@ -28,6 +28,13 @@ Object.assign(STRINGS.zh, {
     spidersolitaire_history_spread_p1: "空当蜘蛛纸牌最著名的大众化时刻出现在1998年，微软将它作为内置游戏捆绑进了Windows——最早出现在Windows 98 Plus!增强包和Windows Me时代，随后从Windows XP起成为标准内置项目。",
     spidersolitaire_history_spread_p2: "这一个决定，把蜘蛛纸牌介绍给了庞大的全球用户群，就像Windows此前对克朗代克（当时干脆就叫“接龙”）以及后来对四格接龙所做的那样——把一款几十年来只是安静地存在于真实牌桌上的纸牌游戏，变成了世界上使用最广泛的软件之一，而玩家们甚至完全不需要拥有一副真正的扑克牌。",
     spidersolitaire_history_modern_title: "本站的这个版本",
-    spidersolitaire_history_modern_p1: "本站按照标准规则来实现空当蜘蛛纸牌，并在开局前就可以选择全部三种传统的花色数量难度——1种、2种，或完整的4种花色版本——沿用了本站克朗代克和四格接龙已经采用的那种摩擦更小、每局都真正重新洗牌的方式，并针对蜘蛛纸牌自身十列、无基础堆的布局做了相应调整。"
+    spidersolitaire_history_modern_p1: "本站按照标准规则来实现空当蜘蛛纸牌，并在开局前就可以选择全部三种传统的花色数量难度——1种、2种，或完整的4种花色版本——沿用了本站克朗代克和四格接龙已经采用的那种摩擦更小、每局都真正重新洗牌的方式，并针对蜘蛛纸牌自身十列、无基础堆的布局做了相应调整。",
+  spidersolitaire_sum_goal: "建立八个从 K 到 A 的序列。",
+  spidersolitaire_sum_step1: "把一张牌放在比它大一点的牌上。",
+  spidersolitaire_sum_step2: "多张牌一起移动仅当它们是同一花色。",
+  spidersolitaire_sum_step3: "点击卡牌堆：每列获得一张新牌。",
+  spidersolitaire_pic_move: "同一花色的 9、8、7 一起移到 10 上。",
+  spidersolitaire_sum_end: "同一花色的完整序列离开桌面。八个序列获胜。",
+  spidersolitaire_pic_full: "从 K 到 A 的完整序列。"
 });
 I18n.markTextLoaded("zh");

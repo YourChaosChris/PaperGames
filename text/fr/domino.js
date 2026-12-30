@@ -46,6 +46,13 @@ Object.assign(STRINGS.fr, {
     domino_history_name_title: "Un nom d'origine incertaine",
     domino_history_name_p1: "Le mot « domino » est lui-même une énigme. Une explication répandue le rattache à la cape noire à capuchon portée avec un masque blanc lors des bals masqués, qu'on appelait aussi domino, mais cela n'a jamais été prouvé.",
     domino_history_version_title: "Cette version",
-    domino_history_version_p1: "Parmi les nombreux jeux qui se jouent avec des dominos, PaperGames propose le jeu simple avec pioche : associer les extrémités, piocher quand on est bloqué, et le premier qui a fini gagne. Une manche bloquée se décide au plus petit total de points, et chaque partie est une seule manche."
+    domino_history_version_p1: "Parmi les nombreux jeux qui se jouent avec des dominos, PaperGames propose le jeu simple avec pioche : associer les extrémités, piocher quand on est bloqué, et le premier qui a fini gagne. Une manche bloquée se décide au plus petit total de points, et chaque partie est une seule manche.",
+  domino_sum_goal: "Sois le premier à poser ton dernier domino.",
+  domino_sum_step1: "Pose un domino à un bout de la chaîne.",
+  domino_sum_step2: "Les moitiés qui se touchent montrent le même chiffre.",
+  domino_sum_step3: "Rien ne va ? Pioche jusqu'à ce qu'un domino aille.",
+  domino_pic_lay: "Le 5 va sur le 5.",
+  domino_sum_end: "Le premier avec la main vide gagne.",
+  domino_pic_end: "Le dernier domino est posé."
 });
 I18n.markTextLoaded("fr");

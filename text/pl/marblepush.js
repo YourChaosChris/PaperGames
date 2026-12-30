@@ -33,6 +33,13 @@ Object.assign(STRINGS.pl, {
     marblepush_history_award_p1: "Ponieważ kulkę traci się tylko wtedy, gdy wyraźnie dłuższy rząd zepchnie ją z planszy, nic nie jest ważniejsze niż trzymanie kulek w zwartych grupach. Samotna kulka nigdy nie może pchać, a grupa przy krawędzi jest zawsze w niebezpieczeństwie.",
     marblepush_history_award_p2: "Dlatego każda partia staje się mozolną walką o środek planszy: kto trzyma środek, może pchać na zewnątrz w każdym kierunku, a druga strona jest spychana ku krawędzi.",
     marblepush_history_legacy_title: "Gra bez szczęścia",
-    marblepush_history_legacy_p1: "Nie ma kości, ukrytych informacji ani specjalnych pionków - tylko dwa komplety jednakowych kulek i kilka prostych zasad, który rząd może pchać który. To czysty sprawdzian planowania, w duchu starszych klasyków, takich jak go i warcaby."
+    marblepush_history_legacy_p1: "Nie ma kości, ukrytych informacji ani specjalnych pionków - tylko dwa komplety jednakowych kulek i kilka prostych zasad, który rząd może pchać który. To czysty sprawdzian planowania, w duchu starszych klasyków, takich jak go i warcaby.",
+  marblepush_sum_goal: "Wypchnij sześć kulek przeciwnika poza planszę.",
+  marblepush_sum_step1: "Przesuń jedną kulkę na wolne sąsiednie pole.",
+  marblepush_sum_step2: "Albo przesuń razem 2 lub 3 swoje kulki w rzędzie.",
+  marblepush_sum_step3: "Dłuższy rząd może wypchnąć krótszy rząd wroga, prosto przed siebie.",
+  marblepush_pic_step: "Dwie kulki przesuwają się o jeden krok.",
+  marblepush_pic_push: "Trzy wypychają dwie. Jedna spada przez krawędź.",
+  marblepush_sum_end: "Kto pierwszy wypchnie sześć kulek, wygrywa."
 });
 I18n.markTextLoaded("pl");

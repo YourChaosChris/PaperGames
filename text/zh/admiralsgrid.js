@@ -29,6 +29,14 @@ Object.assign(STRINGS.zh, {
     admiralsgrid_history_milton_p1: "如今大多数人所熟悉的版本，以注册商标名称\"Battleship\"出售，由美国米尔顿·布拉德利公司(Milton Bradley)自1967年起发行，把纸笔原版变成了带有插钉、用来标记命中和未命中的双棋盘塑料游戏。",
     admiralsgrid_history_milton_p2: "后来的版本又加入了摆放在插钉棋盘上的塑料成型军舰模型、电影和电子游戏改编版，以及会说话的电子版本 - 但其核心机制从未改变: 通过一连串的射击猜测棋盘上隐藏的位置，并得到命中或未命中的反馈。",
     admiralsgrid_history_version_title: "本站的这个版本",
-    admiralsgrid_history_version_p1: "PaperGames 以通用名称“舰队之战”而不是注册商标名称“Battleship”来提供经典的网格海战猜测游戏，这与本合集为其他几款最知名名称属于商标的游戏使用自己的描述性名称一样，例如四子连线、墙壁迷宫和卡牌战术。"
+    admiralsgrid_history_version_p1: "PaperGames 以通用名称“舰队之战”而不是注册商标名称“Battleship”来提供经典的网格海战猜测游戏，这与本合集为其他几款最知名名称属于商标的游戏使用自己的描述性名称一样，例如四子连线、墙壁迷宫和卡牌战术。",
+  admiralsgrid_sum_goal: "首先击沉所有五艘敌船。",
+  admiralsgrid_sum_step1: "首先放置你的五艘船。",
+  admiralsgrid_sum_step2: "然后点击敌方网格上的一个格子。",
+  admiralsgrid_sum_step3: "每人轮流开一枪。",
+  admiralsgrid_pic_own: "一艘三格船。",
+  admiralsgrid_pic_shots: "叉：命中。点：未中。",
+  admiralsgrid_sum_end: "第一个击沉五艘船的人获胜。",
+  admiralsgrid_pic_sunk: "所有格子命中：船被击沉并框出。"
 });
 I18n.markTextLoaded("zh");

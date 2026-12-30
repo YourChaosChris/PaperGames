@@ -28,6 +28,13 @@ Object.assign(STRINGS.it, {
     spidersolitaire_history_spread_p1: "Il momento più famoso della popolarizzazione di massa dello Spider Solitario arrivò nel 1998, quando Microsoft lo incluse come gioco integrato in Windows - apparendo prima nel pacchetto Windows 98 Plus! e nell'era di Windows Me, per poi diventare un'inclusione standard a partire da Windows XP.",
     spidersolitaire_history_spread_p2: "Quella singola decisione fece conoscere Spider a un enorme pubblico globale, proprio come Windows aveva già fatto prima per il Klondike (chiamato semplicemente «Solitario») e poi per il Solitario a quattro celle - trasformando un gioco di carte che era vissuto tranquillamente sui tavoli da gioco fisici per decenni in uno dei software più giocati al mondo, senza che i suoi giocatori dovessero mai possedere un vero mazzo di carte.",
     spidersolitaire_history_modern_title: "Questa versione",
-    spidersolitaire_history_modern_p1: "PaperGames gioca con le regole standard con tutte e tre le tradizionali difficoltà di numero di semi selezionabili fin dall'inizio - 1 seme, 2 semi, o il gioco completo a 4 semi - lo stesso approccio a bassa frizione e mazzo davvero nuovo a ogni partita già usato dal Klondike e dal Solitario a quattro celle di questa raccolta, adattato alla disposizione a dieci colonne senza fondazioni propria dello Spider."
+    spidersolitaire_history_modern_p1: "PaperGames gioca con le regole standard con tutte e tre le tradizionali difficoltà di numero di semi selezionabili fin dall'inizio - 1 seme, 2 semi, o il gioco completo a 4 semi - lo stesso approccio a bassa frizione e mazzo davvero nuovo a ogni partita già usato dal Klondike e dal Solitario a quattro celle di questa raccolta, adattato alla disposizione a dieci colonne senza fondazioni propria dello Spider.",
+  spidersolitaire_sum_goal: "Costruisci otto sequenze dal re all'asso.",
+  spidersolitaire_sum_step1: "Metti una carta su una che è un punto più alta.",
+  spidersolitaire_sum_step2: "Più carte si muovono insieme solo se sono dello stesso seme.",
+  spidersolitaire_sum_step3: "Tocca il mazzo: ogni colonna riceve una nuova carta.",
+  spidersolitaire_pic_move: "9, 8, 7 di un seme si muovono insieme su un 10.",
+  spidersolitaire_sum_end: "Una sequenza completa di un seme lascia il tavolo. Otto sequenze vincono.",
+  spidersolitaire_pic_full: "Una sequenza completa dal re all'asso."
 });
 I18n.markTextLoaded("it");

@@ -26,6 +26,13 @@ Object.assign(STRINGS.fr, {
     sudoku_history_modern_title: "De la rubrique de journal à l'informatique théorique",
     sudoku_history_modern_p1: "La popularité soudaine du Sudoku a autant attiré les mathématiciens et informaticiens que les amateurs occasionnels : en 2005, le nombre total de grilles 9x9 complètes distinctes a été calculé exactement (un peu plus de 6,6 milliards de milliards), et en 2012, une recherche informatique exhaustive a établi qu'aucune grille 9x9 valide n'a besoin de moins de 17 indices pour avoir une solution unique.",
     sudoku_history_modern_p2: "Ce second résultat est exactement le genre de fait sur lequel le générateur d'PaperGames s'appuie, mais à l'envers : comme l'unicité devient plus difficile à préserver à mesure que l'on retire des indices, chaque grille ici est produite en partant d'une grille complète résolue et en retirant les cases une à une tant qu'une solution unique subsiste.",
-    puzzle_rules_hint: "Le bouton « Indice » aide en trois étapes. Le premier appui marque l'endroit de la prochaine étape. Le deuxième donne la raison, c'est-à-dire la règle qui s'y applique. Le troisième effectue l'étape (inscrit le chiffre ou construit le pont). L'indice part de votre position actuelle : si un chiffre ou un pont est faux quelque part, il vous le dit d'abord. Il ne devine jamais – si on ne peut avancer qu'en essayant, il le dit honnêtement. Les indices sont illimités. Une grille résolue avec des indices compte quand même comme une victoire ; les statistiques montrent en plus combien de victoires ont été obtenues avec des indices."
+    puzzle_rules_hint: "Le bouton « Indice » aide en trois étapes. Le premier appui marque l'endroit de la prochaine étape. Le deuxième donne la raison, c'est-à-dire la règle qui s'y applique. Le troisième effectue l'étape (inscrit le chiffre ou construit le pont). L'indice part de votre position actuelle : si un chiffre ou un pont est faux quelque part, il vous le dit d'abord. Il ne devine jamais – si on ne peut avancer qu'en essayant, il le dit honnêtement. Les indices sont illimités. Une grille résolue avec des indices compte quand même comme une victoire ; les statistiques montrent en plus combien de victoires ont été obtenues avec des indices.",
+  sudoku_sum_goal: "Remplis chaque case vide avec un chiffre de 1 à 9.",
+  sudoku_sum_step1: "Touche une case vide.",
+  sudoku_sum_step2: "Choisis un chiffre.",
+  sudoku_sum_step3: "Aucun chiffre ne se répète dans une ligne, une colonne ou un bloc 3x3.",
+  sudoku_pic_start: "Les chiffres donnés restent.",
+  sudoku_sum_end: "Résolu quand la grille est pleine et qu'aucun chiffre ne se répète.",
+  sudoku_pic_done: "La grille remplie."
 });
 I18n.markTextLoaded("fr");

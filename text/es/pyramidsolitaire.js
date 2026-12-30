@@ -29,6 +29,13 @@ Object.assign(STRINGS.es, {
     pyramidsolitaire_history_spread_p1: "El Solitario Pirámide ya circulaba desde hacía años en libros de referencia de juegos de cartas y en las primeras colecciones digitales de solitarios, pero alcanzó un público realmente masivo de la misma forma que el Klondike décadas antes: viniendo incluido con Windows. Microsoft lo incorporó como uno de los juegos de la Microsoft Solitaire Collection, integrada en Windows 8 y versiones posteriores, junto al Klondike, el Spider y el juego Solitario de cuatro celdas.",
     pyramidsolitaire_history_spread_p2: "Para muchísimos jugadores que crecieron con el Solitario de Windows significando específicamente el Klondike, la Solitaire Collection fue su primer contacto real con el estilo de solitario basado en emparejar cartas que representa el Pirámide - un tipo de rompecabezas distinto escondido bajo el mismo nombre familiar de \"Solitario\".",
     pyramidsolitaire_history_modern_title: "Esta versión",
-    pyramidsolitaire_history_modern_p1: "PaperGames juega con el reglamento estándar: una baraja realmente nueva en cada partida, las 28 cartas de la pirámide repartidas boca arriba desde el principio, un mazo/descarte de robo de una carta cada vez con hasta 2 rebarajados, y la condición de victoria habitual de \"despejar la pirámide\" - el mazo y el descarte no hace falta vaciarlos también, tal como lo hacen la mayoría de las implementaciones modernas de este juego."
+    pyramidsolitaire_history_modern_p1: "PaperGames juega con el reglamento estándar: una baraja realmente nueva en cada partida, las 28 cartas de la pirámide repartidas boca arriba desde el principio, un mazo/descarte de robo de una carta cada vez con hasta 2 rebarajados, y la condición de victoria habitual de \"despejar la pirámide\" - el mazo y el descarte no hace falta vaciarlos también, tal como lo hacen la mayoría de las implementaciones modernas de este juego.",
+  pyramidsolitaire_sum_goal: "Vacía toda la pirámide.",
+  pyramidsolitaire_sum_step1: "Toma dos cartas libres que sumen 13.",
+  pyramidsolitaire_sum_step2: "El rey vale 13 y va solo. Jota 11, reina 12, as 1.",
+  pyramidsolitaire_sum_step3: "Una carta es libre cuando no hay ninguna encima. ¿Atascado? Voltea el mazo.",
+  pyramidsolitaire_pic_start: "Al principio, solo la fila de abajo es libre.",
+  pyramidsolitaire_pic_pair: "9 y 4 suman 13.",
+  pyramidsolitaire_sum_end: "Ganado cuando la pirámide haya desaparecido."
 });
 I18n.markTextLoaded("es");

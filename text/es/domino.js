@@ -46,6 +46,13 @@ Object.assign(STRINGS.es, {
     domino_history_name_title: "Un nombre de origen incierto",
     domino_history_name_p1: "La propia palabra «dominó» es un enigma. Una explicación popular la relaciona con la capa negra con capucha y máscara blanca que se llevaba en los bailes de máscaras, también llamada dominó, pero nunca se ha demostrado.",
     domino_history_version_title: "Esta versión",
-    domino_history_version_p1: "De los muchos juegos que se juegan con fichas de dominó, PaperGames ofrece el sencillo juego con robo: empareja los extremos, roba cuando no puedas jugar, y quien termina primero gana. Una ronda bloqueada se decide por la suma de puntos más baja, y cada partida es una sola ronda."
+    domino_history_version_p1: "De los muchos juegos que se juegan con fichas de dominó, PaperGames ofrece el sencillo juego con robo: empareja los extremos, roba cuando no puedas jugar, y quien termina primero gana. Una ronda bloqueada se decide por la suma de puntos más baja, y cada partida es una sola ronda.",
+  domino_sum_goal: "Sé el primero en colocar tu última ficha.",
+  domino_sum_step1: "Coloca una ficha en un extremo de la cadena.",
+  domino_sum_step2: "Las mitades que se tocan muestran el mismo número.",
+  domino_sum_step3: "¿Nada encaja? Roba hasta que una encaje.",
+  domino_pic_lay: "El 5 va al 5.",
+  domino_sum_end: "El primero con la mano vacía gana.",
+  domino_pic_end: "La última ficha está colocada."
 });
 I18n.markTextLoaded("es");

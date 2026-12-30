@@ -25,6 +25,13 @@ Object.assign(STRINGS.fr, {
     numberblocks_history_origins_p2: "Le jeu réunit deux idées connues : des zones qui doivent contenir chacune un ensemble fixe de chiffres, comme les blocs du Sudoku, et une règle de voisinage empruntée au roi des échecs - un chiffre ne peut se répéter sur aucune case où un roi pourrait aller.",
     numberblocks_history_names_title: "Sous d'autres noms",
     numberblocks_history_names_p1: "Le jeu est également connu à l’international sous les noms Suguru ou Tectonic ; ces noms désignent les mêmes règles de régions et de voisinage.",
-    numberblocks_history_names_p2: "Chaque grille est créée sur votre appareil : les blocs et une solution valable sont construits ensemble case par case, puis des chiffres sont retirés un à un tant qu'un solveur intégré trouve encore exactement une solution."
+    numberblocks_history_names_p2: "Chaque grille est créée sur votre appareil : les blocs et une solution valable sont construits ensemble case par case, puis des chiffres sont retirés un à un tant qu'un solveur intégré trouve encore exactement une solution.",
+  noneighbors_sum_goal: "Remplis chaque case vide.",
+  noneighbors_sum_step1: "Un bloc de 3 cases reçoit 1, 2 et 3, un bloc de 5 reçoit 1 à 5.",
+  noneighbors_sum_step2: "Les chiffres égaux ne doivent pas se toucher, même en coin.",
+  noneighbors_sum_step3: "Touche une case, puis un chiffre.",
+  noneighbors_pic_start: "Les lignes épaisses montrent les blocs.",
+  noneighbors_sum_end: "Résolu quand chaque case est remplie et que les règles sont respectées.",
+  noneighbors_pic_done: "Rempli correctement."
 });
 I18n.markTextLoaded("fr");

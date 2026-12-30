@@ -28,6 +28,13 @@ Object.assign(STRINGS.fr, {
     spidersolitaire_history_spread_p1: "Le moment le plus célèbre de la popularisation massive du Spider Solitaire est survenu en 1998, lorsque Microsoft l'a intégré comme jeu natif de Windows - apparaissant d'abord dans le pack Windows 98 Plus ! et à l'époque de Windows Me, puis devenant un composant standard à partir de Windows XP.",
     spidersolitaire_history_spread_p2: "Cette seule décision a fait découvrir Spider à un immense public mondial, tout comme Windows l'avait fait auparavant pour le Klondike (simplement appelé « Solitaire ») puis pour le jeu Patience aux quatre cases - transformant un jeu de cartes qui avait vécu discrètement sur de vraies tables de jeu pendant des décennies en l'un des logiciels les plus joués au monde, sans que ses joueurs n'aient jamais besoin de posséder un vrai jeu de cartes.",
     spidersolitaire_history_modern_title: "Cette version",
-    spidersolitaire_history_modern_p1: "PaperGames joue avec les règles standard, avec les trois difficultés traditionnelles de nombre de couleurs sélectionnables dès le départ - 1 couleur, 2 couleurs, ou le jeu complet à 4 couleurs - la même approche à faible friction et au mélange vraiment nouveau à chaque partie que le Klondike et le jeu Patience aux quatre cases de cette collection utilisent déjà, adaptée à la disposition propre du Spider à dix colonnes et sans fondations."
+    spidersolitaire_history_modern_p1: "PaperGames joue avec les règles standard, avec les trois difficultés traditionnelles de nombre de couleurs sélectionnables dès le départ - 1 couleur, 2 couleurs, ou le jeu complet à 4 couleurs - la même approche à faible friction et au mélange vraiment nouveau à chaque partie que le Klondike et le jeu Patience aux quatre cases de cette collection utilisent déjà, adaptée à la disposition propre du Spider à dix colonnes et sans fondations.",
+  spidersolitaire_sum_goal: "Construis huit suites du roi vers l'as.",
+  spidersolitaire_sum_step1: "Mets une carte sur une carte d'une valeur supérieure d'une unité.",
+  spidersolitaire_sum_step2: "Plusieurs cartes bougent ensemble seulement si elles sont de la même couleur.",
+  spidersolitaire_sum_step3: "Touche le talon : chaque colonne reçoit une nouvelle carte.",
+  spidersolitaire_pic_move: "Le 9, le 8 et le 7 d'une couleur bougent ensemble sur un 10.",
+  spidersolitaire_sum_end: "Une suite complète d'une couleur quitte la table. Huit suites gagnent.",
+  spidersolitaire_pic_full: "Une suite complète du roi à l'as."
 });
 I18n.markTextLoaded("fr");

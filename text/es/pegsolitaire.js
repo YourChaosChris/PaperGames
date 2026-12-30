@@ -24,6 +24,13 @@ Object.assign(STRINGS.es, {
     pegsolitaire_history_spread_p2: "Como cada jugada retira exactamente una clavija, una partida completa de n clavijas a 1 siempre requiere exactamente n-1 saltos: uno de los pocos juegos de mesa donde el número de jugadas de una partida ganada queda fijado de antemano, sin importar qué secuencia concreta de saltos se use para llegar hasta ahí.",
     pegsolitaire_history_modern_title: "Un puzle resuelto, con un giro",
     pegsolitaire_history_modern_p1: "El Solitario atrajo una atención matemática seria en las décadas de 1960 y 1970, cuando investigadores como John Conway lo analizaron usando herramientas como recuentos de recursos (las llamadas funciones pagoda) y argumentos algebraicos para determinar exactamente qué posiciones finales de una sola clavija son alcanzables desde la posición inicial estándar: el centro es una de ellas, aunque no la única.",
-    pegsolitaire_history_modern_p2: "Búsquedas informáticas posteriores resolvieron por completo la cuestión para el tablero de 33 agujeros: una partida que empieza con el centro vacío puede terminarse hasta quedar en una sola clavija, y se ha calculado el número exacto de partidas ganadoras: un caso poco frecuente de un puzle físico que se convierte en un problema combinatorio completamente resuelto."
+    pegsolitaire_history_modern_p2: "Búsquedas informáticas posteriores resolvieron por completo la cuestión para el tablero de 33 agujeros: una partida que empieza con el centro vacío puede terminarse hasta quedar en una sola clavija, y se ha calculado el número exacto de partidas ganadoras: un caso poco frecuente de un puzle físico que se convierte en un problema combinatorio completamente resuelto.",
+  pegsolitaire_sum_goal: "Salta hasta que solo quede un clavo.",
+  pegsolitaire_sum_step1: "Toca un clavo.",
+  pegsolitaire_sum_step2: "Salta sobre un vecino hacia el agujero vacío detrás, nunca en diagonal.",
+  pegsolitaire_sum_step3: "El clavo saltado se retira.",
+  pegsolitaire_pic_jump: "Un salto: dos clavos se convierten en uno.",
+  pegsolitaire_sum_end: "El juego termina cuando no se puede saltar.",
+  pegsolitaire_pic_one: "Mejor resultado: un clavo restante."
 });
 I18n.markTextLoaded("es");

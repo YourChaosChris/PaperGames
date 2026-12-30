@@ -28,6 +28,13 @@ Object.assign(STRINGS.de, {
     spidersolitaire_history_spread_p1: "Der berühmteste Moment der Massenverbreitung von Spider Solitaire kam 1998, als Microsoft es als eingebautes Spiel in Windows bündelte - zuerst im Windows-98-Plus!-Paket und in der Windows-Me-Ära, dann ab Windows XP als Standardbestandteil.",
     spidersolitaire_history_spread_p2: "Diese eine Entscheidung brachte Spider einem riesigen, weltweiten Publikum nahe, genau wie Windows es zuvor mit Klondike (schlicht „Solitaire“ genannt) und später mit der Vier-Felder-Patience getan hatte - und machte aus einem Kartenspiel, das jahrzehntelang still auf echten Kartentischen gelebt hatte, eine der meistgespielten Software der Welt, ganz ohne dass seine Spieler jemals ein echtes Kartenspiel besitzen mussten.",
     spidersolitaire_history_modern_title: "Diese Version",
-    spidersolitaire_history_modern_p1: "PaperGames spielt die Standardregeln mit allen drei traditionellen Farben-Schwierigkeitsgraden von Anfang an wählbar - 1 Farbe, 2 Farben oder das volle 4-Farben-Spiel - im selben reibungsärmeren Ansatz mit einer wirklich neuen Mischung bei jeder Partie, den Klondike und die Vier-Felder-Patience dieser Sammlung bereits verwenden, angepasst an Spiders eigenes Zehn-Spalten-Layout ohne Ablagestapel."
+    spidersolitaire_history_modern_p1: "PaperGames spielt die Standardregeln mit allen drei traditionellen Farben-Schwierigkeitsgraden von Anfang an wählbar - 1 Farbe, 2 Farben oder das volle 4-Farben-Spiel - im selben reibungsärmeren Ansatz mit einer wirklich neuen Mischung bei jeder Partie, den Klondike und die Vier-Felder-Patience dieser Sammlung bereits verwenden, angepasst an Spiders eigenes Zehn-Spalten-Layout ohne Ablagestapel.",
+    spidersolitaire_sum_goal: "Bau acht Folgen vom König bis zum Ass.",
+    spidersolitaire_sum_step1: "Leg eine Karte auf eine, die um eins höher ist.",
+    spidersolitaire_sum_step2: "Mehrere Karten ziehen nur zusammen, wenn sie eine Farbe haben.",
+    spidersolitaire_sum_step3: "Tippe auf den Talon: Jede Spalte bekommt eine neue Karte.",
+    spidersolitaire_pic_move: "9, 8, 7 einer Farbe wandern zusammen auf eine 10.",
+    spidersolitaire_sum_end: "Eine volle Folge einer Farbe wird abgeräumt. Acht Folgen gewinnen.",
+    spidersolitaire_pic_full: "Eine volle Folge vom König bis zum Ass.",
 });
 I18n.markTextLoaded("de");

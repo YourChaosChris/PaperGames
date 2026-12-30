@@ -46,6 +46,13 @@ Object.assign(STRINGS.nl, {
     domino_history_name_title: "Een naam met een onduidelijke herkomst",
     domino_history_name_p1: "Het woord 'domino' is zelf een raadsel. Een populaire verklaring verbindt het met de zwarte mantel met kap en wit masker die op gemaskerde bals werd gedragen en ook domino heette, maar bewezen is dat nooit.",
     domino_history_version_title: "Deze versie",
-    domino_history_version_p1: "Van de vele spellen die met dominostenen worden gespeeld, biedt PaperGames het eenvoudige spel met kopen: uiteinden aansluiten, kopen als je vastzit, en wie het eerst uit is, wint. Een vastgelopen ronde wordt beslist door het laagste aantal ogen, en elk spel is één ronde."
+    domino_history_version_p1: "Van de vele spellen die met dominostenen worden gespeeld, biedt PaperGames het eenvoudige spel met kopen: uiteinden aansluiten, kopen als je vastzit, en wie het eerst uit is, wint. Een vastgelopen ronde wordt beslist door het laagste aantal ogen, en elk spel is één ronde.",
+  domino_sum_goal: "Leg als eerste je laatste steen.",
+  domino_sum_step1: "Leg een steen aan één uiteinde van de ketting.",
+  domino_sum_step2: "De helften die elkaar raken tonen hetzelfde getal.",
+  domino_sum_step3: "Niets past? Trek totdat er één past.",
+  domino_pic_lay: "De 5 gaat op de 5.",
+  domino_sum_end: "De eerste met een lege hand wint.",
+  domino_pic_end: "De laatste steen ligt."
 });
 I18n.markTextLoaded("nl");

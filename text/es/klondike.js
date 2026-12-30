@@ -24,6 +24,13 @@ Object.assign(STRINGS.es, {
     klondike_history_spread_p1: "La abrumadora popularidad del Klondike hoy en día se debe menos a sus orígenes decimonónicos en la mesa de cartas que a un programa muy concreto: Microsoft incluyó una versión, llamada simplemente \"Solitario\", con Windows 3.0 en 1990, según se dice en parte para enseñar suavemente a toda una generación de nuevos usuarios de Windows a hacer clic y arrastrar y soltar con el ratón.",
     klondike_history_spread_p2: "Funcionó casi demasiado bien: en pocos años, el Solitario de Windows tenía fama de ser uno de los programas más usados del mundo, instalado en prácticamente todos los PC que llevaban Windows, quisiera o no su dueño abrir alguna vez un juego. Redefinió lo que \"solitario\" significaba para millones de personas que nunca habían jugado a una sola partida física de cartas con ese nombre.",
     klondike_history_modern_title: "Esta versión",
-    klondike_history_modern_p1: "PaperGames juega con el reglamento clásico de robar una carta cada vez y sin límite de rebarajados, favoreciendo la versión de menor fricción de las reglas igual que el juego Solitario de cuatro celdas de esta colección: una baraja realmente nueva en cada partida en vez de un conjunto fijo de repartos numerados, y sin límite de cuántas veces puedes volver a recorrer el mazo."
+    klondike_history_modern_p1: "PaperGames juega con el reglamento clásico de robar una carta cada vez y sin límite de rebarajados, favoreciendo la versión de menor fricción de las reglas igual que el juego Solitario de cuatro celdas de esta colección: una baraja realmente nueva en cada partida en vez de un conjunto fijo de repartos numerados, y sin límite de cuántas veces puedes volver a recorrer el mazo.",
+  klondike_sum_goal: "Mueve todas las cartas a las cuatro fundaciones, del as al rey.",
+  klondike_sum_step1: "En las columnas, coloca las cartas hacia abajo, rojo sobre negro, negro sobre rojo.",
+  klondike_sum_step2: "Solo un rey puede llenar una columna vacía.",
+  klondike_sum_step3: "¿Atascado? Voltea una carta del mazo.",
+  klondike_pic_move: "El 6 rojo va sobre el 7 negro.",
+  klondike_pic_base: "Una fundación crece en un palo: as, 2, 3.",
+  klondike_sum_end: "Ganado cuando las cuatro fundaciones estén completas."
 });
 I18n.markTextLoaded("es");

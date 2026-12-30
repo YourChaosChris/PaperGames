@@ -46,6 +46,13 @@ Object.assign(STRINGS.ja, {
     domino_history_name_title: "由来のはっきりしない名前",
     domino_history_name_p1: "「ドミノ」という言葉そのものも謎です。仮面舞踏会で白い仮面とともに着られた黒いフード付きマントもドミノと呼ばれ、それに結びつける説が広く知られていますが、証明されたことはありません。",
     domino_history_version_title: "このバージョン",
-    domino_history_version_p1: "ドミノ牌で遊ぶ数多くのゲームのうち、PaperGamesでは山から引く単純なゲームを遊べます。端に合わせて出し、出せなければ引き、最初に上がった人の勝ちです。行き詰まったラウンドは目の合計の少なさで決まり、1ゲームは1ラウンドです。"
+    domino_history_version_p1: "ドミノ牌で遊ぶ数多くのゲームのうち、PaperGamesでは山から引く単純なゲームを遊べます。端に合わせて出し、出せなければ引き、最初に上がった人の勝ちです。行き詰まったラウンドは目の合計の少なさで決まり、1ゲームは1ラウンドです。",
+  domino_sum_goal: "最後のタイルを最初に置いた人の勝ちです。",
+  domino_sum_step1: "チェーンの片端にタイルを置きます。",
+  domino_sum_step2: "接する半分同士が同じ数字を示します。",
+  domino_sum_step3: "合うものがない？合うまで引きます。",
+  domino_pic_lay: "5は5に繋がります。",
+  domino_sum_end: "手札が最初に空になった人の勝ちです。",
+  domino_pic_end: "最後のタイルが置かれました。"
 });
 I18n.markTextLoaded("ja");

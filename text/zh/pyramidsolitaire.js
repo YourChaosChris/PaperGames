@@ -29,6 +29,13 @@ Object.assign(STRINGS.zh, {
     pyramidsolitaire_history_spread_p1: "金字塔接龙早在多年前就已出现在纸牌游戏的参考书籍和早期的数字接龙合集中，但它真正走向大众，靠的是和当年克朗代克一样的方式:随Windows一起附带发行。微软将它收录进Windows 8及后续版本内置的Microsoft Solitaire Collection中,与克朗代克、蜘蛛纸牌和四格接龙并列。",
     pyramidsolitaire_history_spread_p2: "对于许多从小以为Windows上的\"接龙\"专指克朗代克的玩家来说，这套Solitaire Collection往往是他们第一次真正接触到金字塔接龙所代表的这种以配对为核心的接龙玩法——一种藏在同一个熟悉的\"接龙\"名字之下、却截然不同的解谜游戏。",
     pyramidsolitaire_history_modern_title: "本站的这个版本",
-    pyramidsolitaire_history_modern_p1: "PaperGames采用标准规则:每局都是真正全新的洗牌，全部28张金字塔牌从一开始就正面朝上摆放，发牌堆/弃牌堆每次翻一张，最多可以重洗2次，并采用常见的\"清空金字塔\"获胜条件——发牌堆和弃牌堆不需要也清空，这与大多数现代版本的这款游戏做法一致。"
+    pyramidsolitaire_history_modern_p1: "PaperGames采用标准规则:每局都是真正全新的洗牌，全部28张金字塔牌从一开始就正面朝上摆放，发牌堆/弃牌堆每次翻一张，最多可以重洗2次，并采用常见的\"清空金字塔\"获胜条件——发牌堆和弃牌堆不需要也清空，这与大多数现代版本的这款游戏做法一致。",
+  pyramidsolitaire_sum_goal: "清空整个金字塔。",
+  pyramidsolitaire_sum_step1: "取两张自由牌，加起来等于 13。",
+  pyramidsolitaire_sum_step2: "K 是 13 并单独移动。J 11，Q 12，A 1。",
+  pyramidsolitaire_sum_step3: "当没有牌在上面时，牌是自由的。卡住了？翻牌堆。",
+  pyramidsolitaire_pic_start: "起初只有最下面一行是自由的。",
+  pyramidsolitaire_pic_pair: "9 和 4 加起来是 13。",
+  pyramidsolitaire_sum_end: "当金字塔消失时获胜。"
 });
 I18n.markTextLoaded("zh");
