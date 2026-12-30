@@ -36,7 +36,7 @@
         ar: "اسحب من الرزمة أو المهملات، كوّن مجموعات ثم ارمِ ورقة."
       } },
       // picture: first meld totals at least 40 in one turn
-      { pics: () => face(11)+face(12)+face(13)+Howto.card("10♦")+Howto.sign("≥ 40")+Howto.tile("","mark",30), t: {
+      { pics: () => face(11)+face(12)+face(13)+Howto.sign("+")+Howto.card("4♦")+Howto.card("4♣")+Howto.card("4♥")+Howto.sign("≥ 40")+Howto.tile("","mark",30), t: {
         en: "Your first meld must reach the points minimum in one turn.",
         de: "Deine erste Auslage muss in einem Zug den Punktwert erreichen.",
         fr: "Ta première pose doit atteindre le minimum en un seul tour.",

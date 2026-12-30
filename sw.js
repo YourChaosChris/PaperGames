@@ -2115,7 +2115,7 @@ const FILE_HASHES = {
   "howto/seega.js": "b42badc3",
   "howto/schwimmen.js": "3a7d8c84",
   "howto/schafkopf.js": "c7e99972",
-  "howto/romme.js": "61ec5b7e",
+  "howto/romme.js": "d32f6179",
   "howto/poker.js": "8f5052a4",
   "howto/poch.js": "23f2e71b",
   "howto/nim.js": "76210ef3",

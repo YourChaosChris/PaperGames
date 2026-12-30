@@ -376,6 +376,26 @@ const overflow = (page) => page.evaluate(() => document.documentElement.scrollWi
     const faces = await page.evaluate(() => [...document.querySelectorAll("#howto .howto-item:nth-child(3) .howto-pics svg.howto-svg text:first-of-type")]
       .map((t) => t.textContent).filter((t) => !/^\d/.test(t)).join(" "));
     check("guide " + lang + ": face cards " + want + " (" + faces + ")", faces === want);
+    // The third picture is a first meld the game accepts (groups split by "+").
+    const meld = await page.evaluate(() => {
+      const pics = document.querySelector("#howto .howto-item:nth-child(3) .howto-pics");
+      const ranks = { [CardFaces.label({ rank: 11, suit: "S" }).slice(0, -1)]: 11, [CardFaces.label({ rank: 12, suit: "S" }).slice(0, -1)]: 12, [CardFaces.label({ rank: 13, suit: "S" }).slice(0, -1)]: 13 };
+      let id = 9000;
+      const groups = [[]];
+      for (const el of pics.children) {
+        if (el.textContent === "+") groups.push([]);
+        const t = el.querySelectorAll("text");
+        if (t.length === 2) groups[groups.length - 1].push({ id: id++, rank: ranks[t[0].textContent] || Number(t[0].textContent), suit: { "♠": "S", "♥": "H", "♦": "D", "♣": "C" }[t[1].textContent[0]] });
+      }
+      let s = RommeCore.createInitialState({ n: 2 });
+      s.turn = 0; s.phase = "play"; s.pending = []; s.melds = [];
+      s.players[0].opened = false;
+      s.players[0].hand = [].concat(...groups, [{ id: id++, rank: 2, suit: "C" }]);
+      for (const g of groups) { const r = RommeCore.applyMove(s, { type: "meld", ids: g.map((c) => c.id) }); if (!r.ok) return { groups: groups.length, ok: r.reason }; s = r.state; }
+      const points = RommeCore.pendingValue(s);
+      return { groups: groups.length, points, ok: RommeCore.applyMove(s, { type: "confirmOpen" }).ok };
+    });
+    check("guide " + lang + ": third picture is a first meld of two groups " + JSON.stringify(meld), meld.groups === 2 && meld.ok === true && meld.points >= 40);
     await ctx.close();
   }
   await browser.close();
