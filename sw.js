@@ -1427,7 +1427,7 @@ const FILE_HASHES = {
   "impressum.html": "bfa98ccb",
   "datenschutz.html": "98795ab7",
   "donate-qr.png": "f17a17e8",
-  "base.css": "c684b63e",
+  "base.css": "ce76b9d1",
   "css/adventurebook.css": "56da7d24",
   "css/alquerque.css": "b9ca65a4",
   "css/amazons.css": "f9c7f58b",

@@ -80,6 +80,8 @@ const RulePictures = (function () {
     CardFaces.renderTall(face, { rank: { A: 1, J: 11, Q: 12, K: 13 }[name.slice(0, -1)] || Number(name.slice(0, -1)), suit: { "♠": "S", "♥": "H", "♦": "D", "♣": "C" }[name.slice(-1)] });
     return '<span class="pc-card pc-card-small">' + face.innerHTML + "</span>";
   }
+  // Above and below, without an arrow: the caption says what is where.
+  const stack = (a, b) => '<span class="rule-pic-stack">' + a + b + "</span>";
   const cards = (names) => names.map(tile).join("");
   // A group lying on the table, framed as in the game.
   const laid = (names) => '<span class="concan-meld romme-meld">' + cards(names) + "</span>";
@@ -138,14 +140,14 @@ const RulePictures = (function () {
     "romme-melds": () => group(laid(ROMME.set) + mark(true)) + group(laid(ROMME.run) + mark(true)) + group(laid(ROMME.twice) + mark(false)),
     "romme-first": () => group(ROMME.first.map(laid).join("") + text_("42", true)) + group(ROMME.short.map(laid).join("") + text_("30", false)),
     // Above: the hand. Below: the groups on the table and the last card discarded.
-    "romme-all": () => pair(hand([ROMME.all[1][1], ROMME.all[0][0], ROMME.last, ROMME.all[1][0], ROMME.all[0][2], ROMME.all[1][2], ROMME.all[0][1]]),
+    "romme-all": () => stack(hand([ROMME.all[1][1], ROMME.all[0][0], ROMME.last, ROMME.all[1][0], ROMME.all[0][2], ROMME.all[1][2], ROMME.all[0][1]]),
       group(ROMME.all.map(laid).join("") + discard(ROMME.last) + '<span class="rule-pic-times">×2</span>')),
     "skyscrapers-view": () => houses(ROW),
     "skyscrapers-solved": () => city(SOLVED, cluesOf(SOLVED)),
     "skyscrapers-step": () => pair(city([[0, 0, 0, 0]], { left: [1] }), city([[4, 0, 0, 0]], { left: [1] })) +
       pair(city([[0, 0, 0, 0]], { left: [4] }), city([[1, 2, 3, 4]], { left: [4] }))
   };
-  function text_(points, ok) { return '<span class="rule-pic-times">' + points + "</span>" + mark(ok); }
+  function text_(points, ok) { return '<span class="rule-pic-points"><span class="rule-pic-times">' + points + "</span>" + mark(ok) + "</span>"; }
 
   function fill() {
     document.querySelectorAll("[data-rule-pic]").forEach(function (el) {
