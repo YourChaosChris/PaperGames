@@ -639,6 +639,7 @@ STRINGS.nl = {
     release_v328: "Kaartachterkanten (in de instellingen) en het lettermotief bij Paren zijn nu voor iedereen beschikbaar.",
     release_v329: "Twee spellen hebben nieuwe namen: Patience met vier vakken en Kruissommen. Opgeslagen spellen blijven bewaard.",
     release_v333: "Een rustigere startpagina met grotere tekst en knoppen, en de geschiedenispagina is nu een tijdlijn van alle spellen. Kaarten tonen de letters van je taal.",
+    release_v336: "De regels van veel spellen zijn nu korter en hebben plaatjes. Bij Ludo zie je duidelijk welke pionnen je kunt verzetten.",
     release_v335: "Rummy: wie de hele hand in één beurt uitlegt, telt de ronde nu altijd dubbel, ook zonder de Hand-Rommé-knop.",
     release_v334: "‘Puzzel van de dag’ start nu de puzzel en vraagt eerst als je al met een spel bezig bent.",
     release_v332: "Luchtigere pagina's: geen kaders, spellenlijsten in twee kolommen per soort en zelden gebruikte knoppen onder Meer. De Skat-computer loopt niet meer vast.",

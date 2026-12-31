@@ -811,6 +811,7 @@ STRINGS.it = {
     release_v328: "I dorsi delle carte (nelle impostazioni) e il motivo a lettere di Coppie ora sono disponibili per tutti.",
     release_v329: "Due giochi hanno nuovi nomi: Solitario a quattro celle e Somme incrociate. Le partite salvate restano.",
     release_v333: "Pagina iniziale più ordinata, con testo e pulsanti più grandi, e la pagina della storia è ora una linea del tempo di tutti i giochi. Le carte mostrano le lettere della tua lingua.",
+    release_v336: "Le regole di molti giochi ora sono più brevi e hanno immagini. Nel Ludo si vede chiaramente quali pedine puoi muovere.",
     release_v335: "Ramino: chi cala tutta la mano in un solo turno ora fa sempre valere doppia la mano, anche senza il pulsante Hand-Rommé.",
     release_v334: "La «Sfida del giorno» ora avvia il rompicapo e prima chiede se hai una partita in corso.",
     release_v332: "Pagine più ariose: senza riquadri, elenchi dei giochi in due colonne per tipo e pulsanti rari sotto Altro. Il computer di Skat non si blocca più.",

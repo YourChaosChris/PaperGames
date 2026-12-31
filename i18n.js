@@ -893,6 +893,7 @@ const STRINGS = {
     release_v328: "Card backs (in the settings) and the letters motif for Pairs are now there for everyone.",
     release_v329: "Two games have new names: Four Cells Patience and Cross Sums. Saved games are kept.",
     release_v333: "Tidier start page with larger text and buttons, and the history page is now a timeline of all games. Cards show the letters of your language.",
+    release_v336: "Rules of many games are now shorter, with pictures. In Ludo you can clearly see which pieces you can move.",
     release_v335: "Rummy: laying out your whole hand in one turn now always scores the round double, also without the Hand-Rommé button.",
     rule_sum_goal_title: "The goal",
     rule_sum_turn_title: "A turn, step by step",

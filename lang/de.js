@@ -881,6 +881,7 @@ STRINGS.de = {
     release_v328: "Kartenrückseiten (in den Einstellungen) und das Buchstaben-Motiv bei Paare gibt es jetzt für alle.",
     release_v329: "Zwei Spiele heißen jetzt anders: Vier-Felder-Patience und Kreuzsummen. Spielstände bleiben erhalten.",
     release_v333: "Aufgeräumte Startseite mit größerer Schrift und größeren Knöpfen, und die Geschichtsseite ist jetzt ein Zeitstrahl aller Spiele. Karten zeigen die Buchstaben deiner Sprache.",
+    release_v336: "Die Regeln vieler Spiele sind jetzt kürzer und haben Bilder. Bei Ludo siehst du deutlich, welche Figuren ziehen können.",
     release_v335: "Rommé: Wer die ganze Hand in einem Zug auslegt, bekommt die Runde jetzt immer doppelt gezählt, auch ohne den Hand-Rommé-Knopf.",
     rule_sum_goal_title: "Ziel",
     rule_sum_turn_title: "So geht ein Zug",

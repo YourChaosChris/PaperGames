@@ -12,6 +12,7 @@
 // them from games-catalog.js (`added`) and names them itself.
 
 const RELEASE_NOTES = [
+  { version: "v336", date: "2027-01-01", key: "release_v336", text: "Rules of many games are now shorter, with pictures. In Ludo you can clearly see which pieces you can move." },
   { version: "v335", date: "2026-12-31", key: "release_v335", text: "Rummy: laying out your whole hand in one turn now always scores the round double, also without the Hand-Rommé button." },
   { version: "v334", date: "2026-12-30", key: "release_v334", text: "“Puzzle of the day” now starts the puzzle, and asks first if you have a game going." },
   { version: "v333", date: "2026-12-30", key: "release_v333", text: "Tidier start page with larger text and buttons, and the history page is now a timeline of all games. Cards show the letters of your language." },

@@ -811,6 +811,7 @@ STRINGS.fr = {
     release_v328: "Les dos de cartes (dans les réglages) et le motif à lettres des paires sont maintenant disponibles pour tous.",
     release_v329: "Deux jeux ont de nouveaux noms : Patience aux quatre cases et Sommes croisées. Les parties sauvegardées sont conservées.",
     release_v333: "Page d’accueil plus claire avec un texte et des boutons plus grands ; la page d’histoire est désormais une frise de tous les jeux. Les cartes portent les lettres de votre langue.",
+    release_v336: "Les règles de nombreux jeux sont maintenant plus courtes et illustrées. Au Ludo, on voit clairement quels pions peuvent avancer.",
     release_v335: "Rami : poser toute sa main en un seul tour compte désormais toujours double, même sans le bouton Hand-Rommé.",
     release_v334: "« Énigme du jour » lance maintenant l’énigme et demande d’abord si une partie est en cours.",
     release_v332: "Des pages plus aérées : sans cadres, listes de jeux sur deux colonnes par type, boutons rares sous Plus. L'ordinateur du Skat ne se bloque plus.",

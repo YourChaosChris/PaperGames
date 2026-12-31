@@ -820,6 +820,7 @@ STRINGS.pl = {
     release_v328: "Rewersy kart (w ustawieniach) i motyw z literami w grze w pary są teraz dostępne dla wszystkich.",
     release_v329: "Dwie gry mają nowe nazwy: Pasjans czterech pól i Krzyżówka sumowa. Zapisane gry zostają zachowane.",
     release_v333: "Uporządkowana strona główna z większym tekstem i przyciskami, a strona historii to teraz oś czasu wszystkich gier. Karty mają litery używane w Twoim języku.",
+    release_v336: "Zasady wielu gier są teraz krótsze i mają obrazki. W Ludo wyraźnie widać, którymi pionkami możesz się ruszyć.",
     release_v335: "Remik: wyłożenie całej ręki w jednej turze liczy się teraz zawsze podwójnie, także bez przycisku Hand-Rommé.",
     release_v334: "„Zagadka dnia” uruchamia teraz zagadkę, a jeśli masz rozpoczętą grę, najpierw pyta.",
     release_v332: "Przejrzystsze strony: bez ramek, listy gier w dwóch kolumnach według rodzaju, rzadkie przyciski pod „Więcej”. Komputer w Skacie już się nie zawiesza.",

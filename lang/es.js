@@ -811,6 +811,7 @@ STRINGS.es = {
     release_v328: "Los reversos de cartas (en los ajustes) y el motivo de letras de Parejas están ahora disponibles para todos.",
     release_v329: "Dos juegos tienen nuevos nombres: Solitario de cuatro celdas y Sumas cruzadas. Las partidas guardadas se conservan.",
     release_v333: "Portada más ordenada, con texto y botones más grandes, y la página de historia es ahora una línea del tiempo de todos los juegos. Las cartas muestran las letras de tu idioma.",
+    release_v336: "Las reglas de muchos juegos ahora son más cortas y tienen imágenes. En el Ludo se ve claramente qué fichas puedes mover.",
     release_v335: "Rummy: si bajas toda la mano en un solo turno, la ronda cuenta ahora siempre doble, también sin el botón Hand-Rommé.",
     release_v334: "«Reto del día» ahora inicia el reto y pregunta antes si tienes una partida empezada.",
     release_v332: "Páginas más despejadas: sin recuadros, listas de juegos en dos columnas por tipo y botones poco usados en Más. El ordenador de Skat ya no se atasca.",
