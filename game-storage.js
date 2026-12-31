@@ -22,13 +22,24 @@ const GameStorage = (function () {
   // to the new one once, on the first page load after the rename.
   const RENAMED_SLUGS = { rechengitter: ["calcgrid", "mathcross"], bullsandcows: ["mastermind"], marblepush: ["abalone"], lightswitch: ["lightsout"], reversi: ["othello"], wallmaze: ["quoridor"], fourinarow: ["connectfour"], cardtactics: ["onitama"], noneighbors: ["touchingdigits", "numberblocks"], pfotenwurf: ["tieryatzy"], glidelanes: ["arrows"], admiralsgrid: ["fleetbattle"] };
 
+  function readRecent() {
+    try {
+      if (!window.localStorage) return {};
+      const raw = window.localStorage.getItem(RECENT_KEY);
+      const parsed = raw ? JSON.parse(raw) : null;
+      return parsed && typeof parsed === "object" && !Array.isArray(parsed) ? parsed : {};
+    } catch (e) {
+      return {};
+    }
+  }
+
   function migrateRenamedSaves() {
     try {
       if (!window.localStorage) return;
+      const recent = readRecent();
+      let recentChanged = false;
       Object.keys(RENAMED_SLUGS).forEach((slug) => {
         const newKey = SAVE_PREFIX + slug;
-        let recentRaw = window.localStorage.getItem(RECENT_KEY);
-        const recent = recentRaw ? JSON.parse(recentRaw) : {};
         RENAMED_SLUGS[slug].forEach((oldSlug) => {
           const oldKey = SAVE_PREFIX + oldSlug;
           const raw = window.localStorage.getItem(oldKey);
@@ -39,10 +50,11 @@ const GameStorage = (function () {
           if (recent[oldSlug] !== undefined) {
             if (recent[slug] === undefined) recent[slug] = recent[oldSlug];
             delete recent[oldSlug];
+            recentChanged = true;
           }
         });
-        window.localStorage.setItem(RECENT_KEY, JSON.stringify(recent));
       });
+      if (recentChanged) window.localStorage.setItem(RECENT_KEY, JSON.stringify(recent));
     } catch (e) { /* ignore */ }
   }
   migrateRenamedSaves();
@@ -54,8 +66,7 @@ const GameStorage = (function () {
   function touchRecent(slug) {
     if (!slug || !window.localStorage) return;
     try {
-      const raw = window.localStorage.getItem(RECENT_KEY);
-      const recent = raw ? JSON.parse(raw) : {};
+      const recent = readRecent();
       recent[slug] = Date.now();
       window.localStorage.setItem(RECENT_KEY, JSON.stringify(recent));
     } catch (e) { /* ignore */ }
@@ -102,8 +113,7 @@ const GameStorage = (function () {
   function getRecentSlugs() {
     try {
       if (!window.localStorage) return [];
-      const raw = window.localStorage.getItem(RECENT_KEY);
-      const recent = raw ? JSON.parse(raw) : {};
+      const recent = readRecent();
       const slugs = [];
       for (let i = 0; i < window.localStorage.length; i++) {
         const slug = slugFromKey(window.localStorage.key(i));

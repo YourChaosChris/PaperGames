@@ -16,12 +16,21 @@ const GameStats = (function () {
     try {
       if (!window.localStorage) return {};
       const raw = window.localStorage.getItem(KEY);
-      const all = raw ? JSON.parse(raw) : {};
+      const parsed = raw ? JSON.parse(raw) : null;
+      const all = parsed && typeof parsed === "object" && !Array.isArray(parsed) ? parsed : {};
       let moved = false;
       Object.keys(RENAMED).forEach((name) => {
         RENAMED[name].forEach((old) => {
-          if (!all[old]) return;
-          if (!all[name]) all[name] = all[old];
+          if (!all[old] || typeof all[old] !== "object") return;
+          if (!all[name] || typeof all[name] !== "object") {
+            all[name] = all[old];
+          } else {
+            all[name].wins = (all[name].wins || 0) + (all[old].wins || 0);
+            all[name].losses = (all[name].losses || 0) + (all[old].losses || 0);
+            all[name].draws = (all[name].draws || 0) + (all[old].draws || 0);
+            all[name].hintedWins = (all[name].hintedWins || 0) + (all[old].hintedWins || 0);
+            all[name].bestStreak = Math.max(all[name].bestStreak || 0, all[old].bestStreak || 0);
+          }
           delete all[old];
           moved = true;
         });
