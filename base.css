@@ -4483,16 +4483,22 @@ button.concan-meld {
   height: 12%;
 }
 
-/* A token that may move: a solid black wedge in the cell's bottom-right
-   corner. A light grey fill was invisible on e-ink (213 vs 253 grey), and
-   the wedge can't be mistaken for a token (shape), the last move's origin
-   (dashed square) or its target (thin frame). Drawn as a background
-   gradient so it leaves ::before (safe-square star) and ::after (origin
-   mark) free; it stays clear of the centred token. */
+/* A token that may move: the same thick double frame as around a waiting
+   token in its base, and the token itself larger. It can't be mistaken for
+   the last move's origin (dashed square) or its target (thin frame), and
+   it is as clear on e-ink as in colour. */
 .ludo-cell-movable,
 .ludo-cell-home-column.ludo-cell-movable {
-  background: var(--square-light) linear-gradient(135deg, transparent 72%, var(--text) 72%) no-repeat;
+  outline: 5px double var(--text);
+  outline-offset: 0;
+  z-index: 2;
 }
+.ludo-cell-movable .ludo-token { width: 80%; height: 80%; }
+
+/* Right under the die, where the player looks after rolling. The line
+   keeps its height, so the page does not jump. */
+.ludo-choose { margin: 0 0 var(--space-2); text-align: center; font-weight: 700; }
+.ludo-choose-off { visibility: hidden; }
 
 /* Width/height 100% here is load-bearing, not decorative: .ludo-token
    below sizes itself as a PERCENTAGE of this element, and a percentage

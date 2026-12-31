@@ -365,6 +365,8 @@ function initLudoApp() {
   }
 
   if (rollBtn) rollBtn.addEventListener("click", humanRollLudo);
+  const ludoBoardEl = document.getElementById("ludo-board");
+  if (ludoBoardEl) ludoBoardEl.addEventListener("click", onLudoBoardTap);
   const hintBtn = document.getElementById("ludo-hint-button");
   if (hintBtn) hintBtn.addEventListener("click", showHintLudo);
 
@@ -977,6 +979,26 @@ function ensureLudoResizeHandler() {
   });
 }
 
+// A finger often lands beside a small square: a tap that hits no token of
+// one's own counts for the nearest token that may move, up to a square and
+// a half away. A tap on an own token that can't move still says why.
+function onLudoBoardTap(e) {
+  if (!e.detail || !AppStateLudo.started || AppStateLudo.gameOver || AppStateLudo.roll === null) return;
+  const color = currentColorLudo();
+  if (isAiColorLudo(color)) return;
+  const boardEl = document.getElementById("ludo-board");
+  const hit = e.target.closest(".ludo-cell, .ludo-home-slot");
+  if (hit && (hit.classList.contains("ludo-home-slot-" + color) || hit.querySelector(".ludo-token-" + color))) return;
+  const reach = boardEl.querySelector(".ludo-cell").offsetWidth * 1.5;
+  let best = null, bestDistance = Infinity;
+  boardEl.querySelectorAll(".ludo-cell-movable, .ludo-home-slot-movable").forEach((el) => {
+    const r = el.getBoundingClientRect();
+    const d = Math.hypot(r.left + r.width / 2 - e.clientX, r.top + r.height / 2 - e.clientY);
+    if (d < bestDistance) { best = el; bestDistance = d; }
+  });
+  if (best && bestDistance <= reach) best.click();
+}
+
 function onLudoTrackCellClick(absIndex) {
   if (AppStateLudo.gameOver || !AppStateLudo.started) return;
   const color = currentColorLudo();
@@ -1233,6 +1255,8 @@ function updateThrowButtonVisibilityLudo() {
   const color = AppStateLudo.started ? currentColorLudo() : null;
   const isHumanTurn = AppStateLudo.started && !isAiColorLudo(color);
   rollBtn.disabled = AppStateLudo.gameOver || !isHumanTurn || AppStateLudo.roll !== null;
+  const chooseEl = document.getElementById("ludo-choose");
+  if (chooseEl) chooseEl.classList.toggle("ludo-choose-off", AppStateLudo.gameOver || !isHumanTurn || AppStateLudo.roll === null || !AppStateLudo.legalMoves.length);
 }
 
 document.addEventListener("DOMContentLoaded", initLudoApp);

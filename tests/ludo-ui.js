@@ -106,6 +106,44 @@ async function openSettings(page) {
   const normalPx = await page.evaluate(() => Math.round(document.querySelector("#ludo-board .ludo-cell").offsetWidth));
   console.log("six-arm board cells: " + normalPx + " px normal, " + cellPx + " px large (360 px screen)");
 
+  // Choosing a token by finger, both games: two tokens may move; a tap
+  // beside a token moves the nearest one, a tap on empty board nothing.
+  for (const game of ["ludo", "arrowludo"]) {
+    const p = await browser.newPage({ viewport: { width: 390, height: 800 } });
+    p.on("pageerror", (e) => errors.push(e.message));
+    await p.goto(new URL(game + ".html", page.url()).href);
+    await p.waitForTimeout(400);
+    await p.evaluate(() => { const m = document.getElementById("settings-panel"); if (m.classList.contains("hidden")) document.getElementById("menu-toggle").click(); });
+    await p.click("#start-" + game + "-game, #start-ludo-game");
+    await p.evaluate(() => {
+      const s = AppStateLudo, c = s.humanColor;
+      s.state = LudoCore.cloneState(s.state);
+      s.state.turnIndex = s.state.activeColors.indexOf(c);
+      s.state.tokens[c][0] = { state: "active", rel: 2 };
+      s.state.tokens[c][1] = { state: "active", rel: 20 };
+      s.roll = null; s.sixStreak = 0; s.started = true;
+      LudoCore.rollDie = () => 3;
+      updateLudoBoard(); updateGameLabelsLudo();
+    });
+    const off = () => p.evaluate(() => document.getElementById("ludo-choose").classList.contains("ludo-choose-off"));
+    check(game + ": no choice line before the roll", await off());
+    await p.click("#ludo-roll-button");
+    check(game + ": choice line under the die", !(await off()));
+    check(game + ": both tokens marked", (await p.locator(".ludo-cell-movable").count()) === 2);
+    const spot = await p.evaluate(() => {
+      const c = AppStateLudo.humanColor, abs = LudoCore.absTrackIndex(c, 20, AppStateLudo.state);
+      const r = document.querySelector(".ludo-cell-track[data-track-index='" + abs + "']").getBoundingClientRect();
+      const b = document.getElementById("ludo-board").getBoundingClientRect();
+      return { x: r.left + r.width / 2, y: r.top + r.height / 2, w: r.width, cx: b.left + b.width / 2, cy: b.top + b.height / 2 };
+    });
+    await p.mouse.click(spot.cx, spot.cy);
+    check(game + ": a tap far away moves nothing", await p.evaluate(() => AppStateLudo.roll === 3));
+    await p.mouse.click(spot.x, spot.y + (spot.y < spot.cy ? 1 : -1) * spot.w);
+    const got = await p.evaluate(() => AppStateLudo.lastMove && [AppStateLudo.lastMove.tokenIndex, AppStateLudo.lastMove.fromRel]);
+    check(game + ": a tap beside token 2 moves it " + JSON.stringify(got), !!got && got[0] === 1 && got[1] === 20);
+    await p.close();
+  }
+
   check("no page error " + errors.join(" | "), !errors.length);
   await browser.close();
   fails.forEach((f) => console.log("FAIL " + f));
