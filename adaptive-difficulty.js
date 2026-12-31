@@ -41,6 +41,12 @@ const AdaptiveDifficulty = (function () {
   const SLUG_BY_PREFIX = { dk: "doppelkopf", tx: "trix" };
 
   function slugForSelect(select) {
+    if (typeof window !== "undefined" && window.location && window.location.pathname) {
+      const pageSlug = window.location.pathname.split("/").pop().replace(/\.html$/, "");
+      if (typeof GameStats !== "undefined" && GameStats.GAMES.indexOf(pageSlug) !== -1) {
+        return pageSlug;
+      }
+    }
     if (select.id === "ai-level-inline") return "chess";
     const prefix = select.id.replace(/-level-inline$/, "");
     return SLUG_BY_PREFIX[prefix] || prefix;
@@ -120,6 +126,12 @@ const AdaptiveDifficulty = (function () {
       text.textContent = (window.I18n && typeof I18n.t === "function")
         ? I18n.t("adaptive_difficulty_toggle")
         : "\u{1F3AF} Suggest difficulty";
+      const note = document.getElementById("adaptive-difficulty-note");
+      if (note) {
+        note.textContent = (window.I18n && typeof I18n.t === "function")
+          ? I18n.t("adaptive_difficulty_note")
+          : "\u{1F3AF} Difficulty adjusted based on your recent results.";
+      }
     }
     setLabelText();
 
