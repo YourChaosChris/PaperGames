@@ -51,6 +51,7 @@ function initRgApp() {
   document.getElementById("start-rg-game").addEventListener("click", () => startNewRgGame(levelSel.value, false));
   document.getElementById("daily-rings-button").addEventListener("click", () => startNewRgGame("medium", true));
   document.getElementById("rg-undo").addEventListener("click", undoRg);
+  document.getElementById("rg-board").addEventListener("click", tapRingRg);
   document.getElementById("rg-hint").addEventListener("click", hintRg);
   if (typeof I18n !== "undefined" && typeof I18n.onChange === "function") {
     I18n.onChange(() => { if (AppStateRg.puzzle) renderRg(); });
@@ -99,6 +100,17 @@ function startNewRgGame(level, isDaily) {
   showBoardRg();
   setStatusRg(p.coupled ? "Turn the rings until every ray shows one shape. Each ring turns the next ring outwards along." : "Turn the rings until every ray shows one shape.");
   saveRgGame();
+}
+
+// A tap on a ring in the picture: left half turns it left, right half right.
+function tapRingRg(e) {
+  const p = AppStateRg.puzzle, svg = document.querySelector("#rg-board svg");
+  if (!p || !svg) return;
+  const r = svg.getBoundingClientRect(), n = p.rings.length;
+  const unit = 2 * (40 + n * 40 + 4) / r.width; // as in ringsSvgRg
+  const x = (e.clientX - r.left - r.width / 2) * unit, y = (e.clientY - r.top - r.height / 2) * unit;
+  const k = Math.floor((Math.sqrt(x * x + y * y) - 40) / 40);
+  if (k >= 0 && k < n) turnRg(k, x < 0 ? -1 : 1);
 }
 
 function turnRg(k, dir) {
@@ -177,7 +189,9 @@ function shapeSvgRg(id, x, y, s) {
     }
     case "diamond": return '<path d="M' + f(x) + " " + f(y - h) + "L" + f(x + h * 0.75) + " " + f(y) + "L" + f(x) + " " + f(y + h) + "L" + f(x - h * 0.75) + " " + f(y) + 'Z" fill="#fff" stroke="' + K + '" stroke-width="' + (s / 7).toFixed(2) + '"/>';
     case "cross": return '<path d="M' + f(x - h * 0.3) + " " + f(y - h) + "H" + f(x + h * 0.3) + "V" + f(y - h * 0.3) + "H" + f(x + h) + "V" + f(y + h * 0.3) + "H" + f(x + h * 0.3) + "V" + f(y + h) + "H" + f(x - h * 0.3) + "V" + f(y + h * 0.3) + "H" + f(x - h) + "V" + f(y - h * 0.3) + "H" + f(x - h * 0.3) + 'Z" fill="' + K + '"/>';
-    case "moon": return '<path d="M' + f(x + h * 0.2) + " " + f(y - h) + "A" + f(h) + " " + f(h) + " 0 1 0 " + f(x + h * 0.2) + " " + f(y + h) + "A" + f(h * 0.75) + " " + f(h * 0.75) + ' 0 1 1 ' + f(x + h * 0.2) + " " + f(y - h) + 'Z" fill="' + K + '"/>';
+    // The way back needs the larger radius: a smaller one is stretched to the
+    // first arc and the moon has no area.
+    case "moon": return '<path d="M' + f(x + h * 0.4) + " " + f(y - h) + "A" + f(h) + " " + f(h) + " 0 1 0 " + f(x + h * 0.4) + " " + f(y + h) + "A" + f(h * 1.25) + " " + f(h * 1.25) + " 0 0 1 " + f(x + h * 0.4) + " " + f(y - h) + 'Z" fill="' + K + '"/>';
   }
   return "";
 }

@@ -428,6 +428,10 @@ all parts back into one log in list order. The last line is exactly
   the field, so does the gliding hint alone; a random player gets stuck
   in at least 60 % of all tries (share printed). Easy and Medium make the
   same puzzles as before (fingerprint). About 3 minutes.
+- `node tests/rings-ui.js` - needs the server and Playwright. Turn the
+  Rings: every shape has a painted area (the moon once had none), a tap on
+  the left or right half of a ring and its two buttons turn that ring by one
+  field on all three levels.
 - `node tests/rings-core.js` - no server or browser needed. 500 "Turn the
   Rings" puzzles per level: 3 / 4 / 5 rings with 4 / 6 / 8 shapes,
   coupling only on Hard, the fewest moves in the level's range and
