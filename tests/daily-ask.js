@@ -36,7 +36,7 @@ async function open(p, slug, daily) {
 }
 
 // Plays on the page like a person until the save changes.
-async function makeMove(p, slug, before) {
+async function makeMove(p, slug, before, from = 0) {
   const targets = "#board-section button:visible, #board-section [role=button]:visible, #board-section [role=gridcell]:visible, #board-section .pc-card:visible, #board-section svg [data-index]:visible";
   const skip = /daily|start|new|hint|resign|restart|menu|rules|print|more|undo|level|size|mode/i;
   const changed = async () => { await p.waitForTimeout(40); return (await read(p, slug)) !== before; };
@@ -44,7 +44,7 @@ async function makeMove(p, slug, before) {
   for (const k of ["ArrowLeft", "ArrowUp", "ArrowRight", "ArrowDown"]) if (slug === "twenty48" && await key(k)) return true;
   const n = await p.locator(targets).count();
   let clicks = 0;
-  for (let i = 0; i < n && clicks < 260; i++) {
+  for (let i = from; i < n && clicks < 260; i++) {
     const el = p.locator(targets).nth(i);
     const label = await el.evaluate((e) => (e.id || "") + " " + (e.getAttribute("data-i18n") || "")).catch(() => null);
     if (label === null || skip.test(label)) continue;
@@ -120,9 +120,17 @@ async function makeMove(p, slug, before) {
       }
       // 4. Today's puzzle begun: it goes on without a question.
       await p.evaluate(() => localStorage.clear());
-      const daily = await open(p, slug, true);
-      if (await makeMove(p, slug, daily)) {
+      let daily = await open(p, slug, true);
+      let movedDaily = await makeMove(p, slug, daily);
+      // Some days the first cell is a mine: the game is over and its save gone. Try another cell.
+      for (let from = 1; from < 20 && movedDaily && (await read(p, slug)) === null; from++) {
+        await p.evaluate(() => localStorage.clear());
+        daily = await open(p, slug, true);
+        movedDaily = await makeMove(p, slug, daily, from);
+      }
+      if (movedDaily) {
         const playing = puzzleOf(await settle(p, slug));
+        check(slug + ": begun daily puzzle is saved", playing !== null);
         const again = puzzleOf(await open(p, slug, true));
         check(slug + ": begun daily puzzle -> no question", !(await prompt(p)));
         check(slug + ": begun daily puzzle goes on", again === playing);
