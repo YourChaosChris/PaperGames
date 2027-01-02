@@ -3,6 +3,10 @@
 Neueste zuerst. Eine Zeile je Änderung: was sich für den Nutzer oder die Entwicklung ändert, nicht wie.
 Ältere Stände stehen in `release-notes.js`.
 
+## Ohne neue Fassung (2027-01-02)
+
+- Entwicklung: unbenutzte Hilfsfunktion im Test von Teufelssieben entfernt.
+
 ## v330 (2026-12-27)
 
 - Neu: Farbdarstellung für alle Spiele, unter Einstellungen > Darstellung (Papier oder Farbe); hell und dunkel folgt dem Gerät. Papier bleibt Standard und unverändert.

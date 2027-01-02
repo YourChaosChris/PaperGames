@@ -21,7 +21,6 @@ function fixed(players, deck, extra) {
   s.phase = "turn"; s.roundPoints = null; s.turnsLeft = Array.from({ length: players }, (_, i) => i); s.current = 0; s.hands[0].status = "in";
   return Object.assign(s, extra || {});
 }
-function advanceByStop(s) { return s.hands[s.current].drawn ? C.stop(s) : s; }
 
 {
   let s = fixed(3, [5, 7, 7, 2]);
